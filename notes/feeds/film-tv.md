@@ -1,58 +1,78 @@
-# Film & TV — harvested 2026-11-28T00:14:18.575Z
+# Film & TV — harvested 2026-11-28T13:36:32.579Z
 
 ## Variety
 
-### Farhan Akhtar, Ashutosh Gowariker and Madhur Bhandarkar Look Back at Dil Chahta Hai, Lagaan and Chandni Bar at 25
-Fri, 27 Nov 2026 23:42:45 +0000 — https://variety.com/2026/film/festivals/farhan-akhtar-ashutosh-gowariker-madhur-bhandarkar-iffi-goa-1236959836/
+### A Demon Baby and a Contract-Killing Company Anchor Indonesian Dark Comedy Gokill at JAFF Market
+Sat, 28 Nov 2026 12:19:48 +0000 — https://variety.com/2026/film/markets-festivals/demon-baby-contract-killers-indonesian-dark-comedy-gokill-1236959976/
 
-In 2001, three films challenged familiar conventions of Hindi-language cinema in very different ways. Farhan Akhtar s Dil Chahta Hai offered a new screen language for friendship and young adulthood; Ashutosh Gowariker s Lagaan turned a village cricket match into an epic about resistance; and Madhur Bhandarkar s Chandni Bar took audiences into the largely unseen world of [ ]
+Selected for the 2026 JAFF Future Project, supernatural dark comedy Gokill follows Sugeng and Ratna, a married couple who finally conceive a child after years of trying. Their joy turns to desperation when doctors discover that their unborn child is unlikely to survive. The couple turns to black magic, binding Sugeng to Silly, a demon [ ]
 
-### NBC Pulls Spot Advocating for End of U.S. Military Aid to Israel, Will Review Approval Procedures After Outcry
-Fri, 27 Nov 2026 23:13:47 +0000 — https://variety.com/2026/tv/news/nbc-israel-military-aid-spot-middle-east-girl-1236959795/
+### Beauty and the Beast Becomes a Tale of Coercive Control in Romantic Thriller Wreck and Ruin at JAFF Market
+Sat, 28 Nov 2026 12:02:39 +0000 — https://variety.com/2026/film/markets-festivals/beauty-and-the-beast-flipped-thriller-wreck-and-ruin-jaff-1236959968/
 
-NBC has pulled an ad from a Middle East advocacy organization that calls for the end of U.S. military aid to Israel. The network will review its ad approval procedures after criticism from the Simon Wiesenthal Center and other organizations. The spot, purchased by the Institute for Middle East Understanding Policy Project, pushes for the [ ]
+Australian director Rosie Lourde s debut project Wreck and Ruin is being presented at the 2026 JAFF Future Project at JAFF Market. Set in 1893 on a tropical volcanic island with black-sand coastlines, the story follows Elizabeth, who has just lost her sister Christina in a shipwreck, as she falls in love with Louis. As Christina s [ ]
 
-### Predicting Awards Season’s First Big Week: Who Wins at the Gothams, NYFCC, NBR and More
-Fri, 27 Nov 2026 23:10:42 +0000 — https://variety.com/lists/gotham-nyfcc-nbr-afi-lafca-predictions-2026/
+### Indonesian Social Thriller A Quiet Sunshine Speaks Up for Women s Bodily Autonomy at JAFF Market
+Sat, 28 Nov 2026 11:45:39 +0000 — https://variety.com/2026/film/markets-festivals/indonesian-thriller-quiet-sunshine-women-autonomy-1236959964/
 
-The starting gun of the Oscar season starts Monday, and by next Sunday, it will have a shape that many of us will be able to see clearly. For months, the Oscar race has run on festival premieres, studio screenings and ever more elaborate predictions, mine included. This week, the people with ballots finally speak. [ ]
+Indonesian writer-director Ninndi Raras debut project A Quiet Sunshine is among the projects selected for the 2026 JAFF Future Project at JAFF Market. The story follows the intuitive bond between two women living on a remote Indonesian island: Melyana, a midwife, and Amira, a 17-year-old who became pregnant as a result of a sexual assault. [ ]
 
-### ‘Percy Jackson and the Olympians’ Star Leah Sava Jeffries on Her Idea for Annabeth s Gray Contacts and the Big Fan Surprise Coming in the Season 3 Finale: A Dream Came True
-Fri, 27 Nov 2026 22:45:00 +0000 — https://variety.com/2026/tv/news/percy-jackson-season-3-gray-contacts-finale-1236958463/
+### Migrant Worker Tale Luz and Flor Finds Prehistoric Filipino and Indonesian Humans in Spain at JAFF Market
+Sat, 28 Nov 2026 11:35:19 +0000 — https://variety.com/2026/film/markets-festivals/migrant-worker-tale-luz-and-flor-prehistoric-humans-spain-1236959961/
 
-SPOILER ALERT: The following story contains plot details from I Learn How to Grow Zombies, Season 3, Episode 3 of “Percy Jackson and the Olympians,” now streaming on Disney+. Seventeen-year-old Leah Sava Jeffries carries the weight of the world on her shoulders in Season 3 of Percy Jackson and the Olympians — literally. The story [ ]
+Two prehistoric humans, one from the Philippines and one from Indonesia, cross paths as laborers in Spain in Luz and Flor, the new feature project from Filipino filmmaker Glenn Barit ( Cleaners ). The project, also known as Luzonensis and Floresiensis, is among the 2026 JAFF Future Project selections at JAFF Market. With Spain s property market collapsing [ ]
 
-### The Hunting Wives Stars and Creator Break Down Margo and Sophie s Dangerous Love Affair in Season 2: It s a F -ed Up Commitment to Move Past Murder
-Fri, 27 Nov 2026 22:30:00 +0000 — https://variety.com/2026/tv/news/hunting-wives-brittany-snow-malin-akerman-season-2-sex-murder-1236952232/
+### Filmmakers Behind Lebanon s Oscar Contender ‘Furies’ on Cinema as ‘an Act of Resilience and Catharsis’
+Sat, 28 Nov 2026 11:23:39 +0000 — https://variety.com/2026/film/global/furies-rami-kodeih-nora-mariana-lebanon-doha-1236959954/
 
-SPOILER ALERT: This story contains spoilers for Season 2 of The Hunting Wives, now streaming on Netflix. Earlier this month, Texas shocked the nation by electing Democrats to the governorship, the U.S. Senate and several more key positions during this year s midterm elections. But the Lone Star State s politics have always been seen as dynamic [ ]
+There’s a line in the screenplay of Lebanese filmmaker Rami Kodeih’s heist thriller “Furies” describing how its protagonists, two sisters plotting an overnight bank heist, move as though they are on borrowed time. It reflects as much the film’s frenetic pace as it does the experience of living in contemporary Lebanon. “There’s an uncertainty day [ ]
 
-### Gayle King s Son-in-Law Virgil Miller Dies at 45
-Fri, 27 Nov 2026 22:27:18 +0000 — https://variety.com/2026/tv/news/gayle-king-son-in-law-virgil-miller-dead-1236959774/
+### Indonesian Body Horror Primal Turns a Mother s Grief Monstrous at JAFF Market
+Sat, 28 Nov 2026 11:20:02 +0000 — https://variety.com/2026/film/markets-festivals/indonesian-body-horror-primal-jaff-market-1236959958/
 
-Gayle King s son-in-law Virgil Miller has died at 45 following a battle with cancer. “CBS Mornings” executive producer Jon Tower delivered the sad news to the morning show s staff on Friday in a memo obtained by Variety. In the note, Tower shared that Miller died “over the Thanksgiving holiday” following a “courageous battle with cancer.” [ ]
+A veterinarian s abducted teenage daughter comes home alive but emptied of her vital organs in Primal, the debut feature from Indonesian filmmaker Rein Maychaelson. The body horror-thriller is among the titles selected for the 2026 JAFF Future Project and is being presented to the industry for the first time at JAFF Market. Mira, a single [ ]
 
-### BAFTA 2027 Entries Revealed: 126 Best Film Contenders, 728 Performances and No Spot for You Can See Everything Star Amanda Seyfried
-Fri, 27 Nov 2026 22:20:32 +0000 — https://variety.com/2026/film/awards/bafta-2027-entries-full-list-amanda-seyfried-1236959765/
+### Indonesian Drama Alpa (Absence) Explores a Son s Descent Into Extremism at JAFF Future Project
+Sat, 28 Nov 2026 08:50:27 +0000 — https://variety.com/2026/film/markets-festivals/indonesian-drama-alpa-absence-son-slide-extremism-1236959940/
 
-There are 44 movies that want it all. That s how many titles appear on BAFTA s draft Entered Films List for the 2027 EE BAFTA Film Awards, with submissions across every category open to them: best film, director, screenplay and all nine craft races, right down to special visual effects. There are 126 best film entries, [ ]
+A teenage punk vocalist s arrest reunites him with his estranged father, a respected cleric, at a religious paramilitary boot camp in Alpa (Absence), a feature film in development at Lune Features. Writer-director Dhiwangkara Seta s feature debut is among the projects selected for the 2026 JAFF Future Project, a development platform at the JAFF Market. The [ ]
 
-### Oscar-Nominated Director Rachid Bouchareb on the Challenges of Shooting ‘Reggane’: ‘We’re Making a Period Film in the Depths of the Sahara’
-Fri, 27 Nov 2026 22:09:28 +0000 — https://variety.com/2026/film/global/rachid-bouchareb-reggane-1236959750/
+### The Hunchback, Soul of Paris Review: Quasimodo Gets an Origin Story, for Some Reason
+Sat, 28 Nov 2026 08:14:35 +0000 — https://variety.com/2026/film/reviews/the-hunchback-soul-of-paris-review-1236959927/
 
-Among the challenges facing Franco-Algerian filmmaker Rachid Bouchareb as he prepares to shoot his next feature, “Reggane,” are rebuilding a French military base in the Algerian Sahara, sourcing military vehicles dating back to the final years of French colonial rule and dressing some 2,000 extras. The three-time Oscar-nominated director, whose companion documentary short “Boomerang Atomic” [ ]
+It isn’t necessarily a recession indicator when cinema resorts to 19th-century IP, but the raft of recent Victor Hugo and Alexandre Dumas adaptations ( The Count of Monte Cristo, The Three Musketeers, Les Misérables ) surely doesn’t point to a resolutely confident industry either. Now a new film joins these ranks, as director Jean-François Richet and star [ ]
 
-### ‘Hunger Games: Sunrise on the Reaping’ Soundtrack: The Best Music Moments From Haymitch Abernathy’s Prequel Movie
-Fri, 27 Nov 2026 21:28:36 +0000 — https://variety.com/lists/hunger-games-sunrise-on-the-reaping-soundtrack-best-songs/
+### Indonesian Cinema s Next Chapter Is Reaching the World Without Losing Our Cultural Identity, Says JAFF Market Director Linda Gozali
+Sat, 28 Nov 2026 05:07:09 +0000 — https://variety.com/2026/film/markets-festivals/indonesian-cinema-next-chapter-global-jaff-market-1236959893/
 
-The “Hunger Games: Sunrise on the Reaping” album is an absolute behemoth befitting the blockbuster movie. With 29 entries ranging from in-movie needle drops and ditties written for the dystopian movie to existing songs remixed for the occasion, it’s longer than any previous “Hunger Games” soundtrack album. (“Mockingjay Part 2” leads with 19 tracks, “Ballad [ ]
+Indonesia s film industry has momentum at home. JAFF Market director Linda Gozali wants to help it travel. Gozali runs the industry market attached to the Jogja-Netpac Asian Film Festival (JAFF), now in its third edition. The 2024 launch tested whether Indonesia needed a film market at all, and the industry s answer was an emphatic yes. [ ]
 
-### Filming the Moroccan Horse-Riding Doc ‘Bardi’ Took Director Tala Hadid Into a ‘Terrain That Was Totally Unknown’ to Her: ‘I Was Almost Like an Alien’
-Fri, 27 Nov 2026 21:20:59 +0000 — https://variety.com/2026/film/global/bardi-tala-hadid-documentary-1236959520/
+### Southeast Asian Cinema s Global Rise Needs Long-Term Backing to Last, Says JAFF Chief Ifa Isfansyah
+Sat, 28 Nov 2026 04:59:08 +0000 — https://variety.com/2026/film/markets-festivals/southeast-asian-cinema-rise-long-term-backing-jaff-chief-1236959870/
 
-For the making of “Bardi,” director Tala Hadid spent over four years embedded in the Moroccan communities involved in the centuries-old tradition of the Tbourida, an equestrian ritual rooted in warfare where horsemen charge in a single line and fire their rifles in calculated alignment. Still, despite living and breathing the rituals around the horse-riding [ ]
+The quality and international profile of Southeast Asian cinema have grown sharply, and Ifa Isfansyah, festival director of Indonesia s Jogja-Netpac Asian Film Festival (JAFF), wants countries to build on that by treating film as part of their cultural strategy. He singles out the Philippines for its consistency in developing talent and keeping a presence abroad. [ ]
 
 ## The Hollywood Reporter
+
+### Jermaine Haley, WWE Wrestler Known as Bronson Reed, Dies at 38
+Sat, 28 Nov 2026 05:41:38 +0000 — https://www.hollywoodreporter.com/news/general-news/jermaine-haley-dead-wwe-wrestler-bronson-reed-1236764314/
+
+Haley died Friday following medical complications, the WWE announced.
+
+### T-Mobile Offering Free iPhone 18 Pro, iPad and Apple Watch Bundle for Black Friday
+Sat, 28 Nov 2026 04:18:54 +0000 — https://www.hollywoodreporter.com/lifestyle/shopping/black-friday-cell-phone-deals-t-mobile-2026-free-iphone-18-1236764297/
+
+The three-piece bundle is one of T-Mobile's many Cyber Week offerings across Apple, Samsung and more.
+
+### Strong I Play Rocky, How to Rob a Bank KO and More: Amazon MGM Distribution Head on 2026 Highs and Lows
+Sat, 28 Nov 2026 02:49:07 +0000 — https://www.hollywoodreporter.com/movies/movie-features/amazon-mgm-theatrical-i-play-rocky-rob-a-bank-bond-madden-1236764040/
+
+Kevin Wilson tells The Hollywood Reporter about the 'Rocky' origin story's "great start," 'How to Rob a Bank' underperforming ("Still trying to figure it out") and the 'Ali G' strategy: "That theatrical hurdle is just tough."
+
+### When and Where to Stream the 100th Macy s Thanksgiving Day Parade After Its Historic Delay
+Sat, 28 Nov 2026 02:30:07 +0000 — https://www.hollywoodreporter.com/tv/tv-news/watch-macys-thanksgiving-day-parade-2026-free-saturday-time-1236764275/
+
+For the first time since its inaugural 1924 march, the annual event was postponed due to weather.
 
 ### Luxury Beauty Advent Calendar (Worth $350) Drops Below $60 for Macy s Black Friday Sale
 Fri, 27 Nov 2026 23:53:02 +0000 — https://www.hollywoodreporter.com/lifestyle/shopping/macys-beauty-advent-calendar-black-friday-sale-2026-promo-1236764260/
@@ -84,27 +104,32 @@ Fri, 27 Nov 2026 20:26:09 +0000 — https://www.hollywoodreporter.com/movies/mov
 
 The actor also tells The Hollywood Reporter about filming a musical scene in front of the pop star and whether there's more story to tell in the 26-year-old franchise.
 
-### Black Friday 2026: The 50 Best Sales From Streaming to Designer Fashion
-Fri, 27 Nov 2026 18:47:25 +0000 — https://www.hollywoodreporter.com/lifestyle/shopping/best-black-friday-deals-2026-cyber-week-sales-promo-codes-1236763898/
-
-Plus, the best beauty, home, tech and travel deals.
-
-### How This Year s Black Friday Deals Explain the Tumultuous State of Streaming
-Fri, 27 Nov 2026 18:35:29 +0000 — https://www.hollywoodreporter.com/business/digital/how-black-friday-streaming-deals-explain-streaming-1236761117/
-
-There's a method to the discount madness, and the deals quietly signal where corporate priorities lie.
-
-### Denis Villeneuve Pledges Traditional, Unapologetic Bond: Not Here to Change the DNA
-Fri, 27 Nov 2026 17:47:36 +0000 — https://www.hollywoodreporter.com/movies/movie-news/robert-pattinson-bond-movie-denis-villeneuve-1236764148/
-
-The director teases a classic approach to his Amazon MGM film starring Robert Pattinson: "I love the way the character behaves."
-
-### Masaaki Yuasa’s Daisy’s Life Unveils First Look Images From Japanese Anime Giant s Next Feature
-Fri, 27 Nov 2026 17:10:39 +0000 — https://www.hollywoodreporter.com/movies/movie-news/masaaki-yuasas-daisys-life-first-look-1236764141/
-
-The first images from the animated adaptation of Banana Yoshimoto’s novel comes ahead of the movie now scheduled to hit theaters in Japan in 2027.
-
 ## Deadline
+
+### Channel 4 Defends Huw Edwards Doc After Government Criticism: There Is Clear Public Interest In Confronting Him With Questions
+Sat, 28 Nov 2026 10:07:17 +0000 — https://deadline.com/2026/11/channel-4-responds-huw-edwards-doc-government-criticism-1237234520/
+
+Channel 4 has been forced to defend its Huw Edwards doc three days before it premieres, with the network s news chief saying the film has clear public interest. Channel 4 unveiled Huw Edwards Guilty last week and it will air Tuesday night. It has already been met with a barrage of criticism including from [ ]
+
+### BET Announces New Chaka Khan Humanitarian Prize At Friday s Soul Train Awards
+Sat, 28 Nov 2026 03:43:24 +0000 — https://deadline.com/2026/11/bet-announces-new-chaka-khan-humanitarian-award-1237234511/
+
+BET on Friday announced the creation of the Chaka Khan Humanitarian Award to recognize musicians and cultural figures who have made outstanding contributions to humanitarianism, community service and social justice. The award will be presented annually beginning in 2027 at the Soul Train Awards. The new honor was revealed at Friday s Soul Train Awards on [ ]
+
+### Bob Greenblatt Opines Why Viewers Aren t Sampling New Shows Today: It s Easier To Just Escape To Seinfeld or Downton Abbey
+Sat, 28 Nov 2026 03:18:47 +0000 — https://deadline.com/2026/11/bob-greenblatt-talks-challenge-launching-new-shows-today-1237234508/
+
+Veteran TV producer Bob Greenblatt understands why streaming old shows like Cheers or Mad Men is a far more appealing alternative to viewers these days than trying to vibe with a new series. In an interview with the New York Times, Greenblatt admitted that it s easier to be a producer on an old hit that s [ ]
+
+### Jermaine Haley Dies; WWE Star Known To Fans As Bronson Reed was 38
+Sat, 28 Nov 2026 02:03:40 +0000 — https://deadline.com/2026/11/jermaine-haley-dies-wwe-bronson-reed-was-38-1237234503/
+
+The World Wrestling Federation announced the passing of Jermaine Haley, aka Bronson Reed. The 38-year-old died Nov. 26 of medical complications. Jermaine was a larger-than-life figure in WWE, the organization posted via Instagram. More importantly, he was a phenomenal person, a devoted family man, and a beloved colleague. Our t thoughts and deepest condolences are [ ]
+
+### NBC Pulls Ad That Criticizes U.S. Israel Policy Aired During SNL Thanksgiving Special
+Sat, 28 Nov 2026 01:02:47 +0000 — https://deadline.com/2026/11/nbc-pulls-ad-israel-gaza-1237234472/
+
+NBC has pulled from its air a controversial ad that is critical of the United States policy of sending financial aid to Israel. The ad ran Wednesday night during the network s Saturday Night Live Thanksgiving special. Titled Every Three Seconds, the half-minute spot shows a young girl working to save $400 to buy a coveted [ ]
 
 ### Donald Trump Jr. s Outrage Gifts Netflix s Hunting Wives Some Priceless Streisand Effect PR
 Fri, 27 Nov 2026 23:46:48 +0000 — https://deadline.com/2026/11/trump-jr-hunting-wives-kiss-1237234421/
@@ -140,31 +165,6 @@ Thursday was a dual celebration for Justin Timberlake s visit with Jimmy Fallon 
 Fri, 27 Nov 2026 19:00:00 +0000 — https://deadline.com/2026/11/david-byrne-musk-song-1237234312/
 
 On today s Crew Call we chat with near EGOT winner David Byrne about Let Me Sell You A Dream, his new song for Alex Gibney s controversial documentary Musk about, yes, Elon Musk. Byrne tells us about co-writing the ditty during the European leg of his latest tour Who is the Sky? and biking to a [ ]
-
-### Doha Winners: ‘A Girl Unknown’ ‘Concrete Land’ Scoop Top Prizes
-Fri, 27 Nov 2026 18:21:54 +0000 — https://deadline.com/2026/11/doha-2026-winners-girl-unknown-concrete-land-1237234325/
-
-Chinese director Zou Jing’s A Girl Unknown won the top $75,000 Best Narrative prize at the Doha Film Festival as the second edition of its revamped format came to a close on Friday evening. The China-set first feature follows the fate of a young girl who is found abandoned as a baby in a rubbish [ ]
-
-### Kate Middleton Describes Lonely Road Of Navigating Cancer As She Meets Fellow Survivors In New Clip For Upcoming Doc
-Fri, 27 Nov 2026 17:59:52 +0000 — https://deadline.com/2026/11/kate-middleton-describes-cancer-recovery-clip-heal-1237234313/
-
-Kate Middleton is seen joining a cancer support group in a new clip for the BBC and Universal s upcoming documentary Heal, which launches Sunday. I haven t really explored this outside my family walls, the Princess of Wales tells a group of people from Shine Cancer Support. The documentary will explore her thoughts on her illness [ ]
-
-### Denis Villeneuve Deeply Disappointed That Avengers: Doomsday Will Launch On Same Weekend As Dune: Part Three
-Fri, 27 Nov 2026 17:39:23 +0000 — https://deadline.com/2026/11/denis-villeneuve-disappointed-avengers-dune-release-date-1237234307/
-
-Denis Villeneuve says he is deeply disappointed that Disney chose to release box office juggernaut Avengers: Doomsday over the same December 18 weekend as the third instalment in his Dune franchise. In a new interview with Time Magazine, Villeneuve said his first two Dune films had to contend with the tail end of the pandemic [ ]
-
-### Neil Patrick Harris Patton Oswalt Get Behind iPhone-Shot Short Dropping Off About LA Rideshare Driver
-Fri, 27 Nov 2026 17:10:00 +0000 — https://deadline.com/2026/11/neil-patrick-harris-patton-oswalt-back-short-dropping-off-1237234254/
-
-EXCLUSIVE: Neil Patrick Harris and Patton Oswalt have signed on as executive producers of Will Mayo and Ian Scott McGregor’s short film, Dropping Off. Shot almost entirely on security cameras and iPhones in Hollywood, the short follows Thom (newcomer Tanner Agpoon-Steinbock), an aspiring musician gigging as a rideshare driver who is asked by a grieving [ ]
-
-### Sunrise On The Reaping Cooks Up $11M+ Thanksgiving, 2nd Best For Franchise; Focker In-Law Seeing $40M 5-Day Update
-Fri, 27 Nov 2026 16:45:00 +0000 — https://deadline.com/2026/11/box-office-hunger-games-hexed-focker-in-law-thanksgiving-1237233281/
-
-FRIDAY AM: Lionsgate s The Hunger Games: Sunrise on the Reaping saw the second best Thanksgiving and Thursday of the franchise with $11.6M after Catching Fire s $14.95M 13 years ago and ahead of Mockingjay Part 2 s $11M in 2014. The running cume of the sixth feature adaptation of the Suzanne Collins series is $174.9M with an [ ]
 
 ## befores & afters
 
@@ -222,10 +222,35 @@ The creator explains how he wrote a monologue worthy of Tommy Lee Jones (that do
 
 ## The Wrap
 
+### Pride and Prejudice Star Reveals Gorgeous Personal Message From Ex Mr. Darcys
+Sat, 28 Nov 2026 05:29:40 +0000 — https://www.thewrap.com/creative-content/tv-shows/pride-and-prejudice-jack-lowden-message-from-colin-firth-matthew-macfadyen/
+
+Jack Lowden knows it ll take a lot to fill Mr. Darcy s (wet) shoes , but he has the support of two previous Pride and Prejudice stars. The Scottish actor, best known for his role on Slow Horses, will play the iconic Jane Austen character in Netflix s new adaptation , streaming Dec. 3. During a press tour for the upcoming series, Lowden revealed that he received words of support from two former and iconic Mr. Darcys: Colin Firth and Matthew Macfadyen. View this post on Instagram A post shared by Stylist Magazine (@stylistmagazine) I got a joint email from Colin and Matthew titled The audacity, sir,' Lowden recalled to Stylist magazine. They wished me all the best. They said welcome to the club, he added. It was a really gorgeous email to get when they found out I was going to play him. You gotta frame that or something, that s so cool, chimed in his costar Emma Corrin, who plays Elizabeth Bennet. I m going to print it out, Lowden replied. It s a cool club. Firth played Mr. Darcy in the 1995 BBC series, not to be confused with Mark Darcy, the character he played in four Bridget Jones movies spanning 2001 through 2025. Macfadyen brought a brooding Mr. Darcy to the big screen adaptation of Pride & Prejudice in 2005, opposite Keira Knightley. There have been numerous adaptations of Jane Austen s 1813 novel including a Bollywood version called Bride and Prejudice, as well as a horror satire called Pride and Prejudice and Zombies. Netflix s Pride and Prejudice, written by Dolly Alde
+
+### Bronson Reed, WWE Star, Dead at 38
+Sat, 28 Nov 2026 04:42:23 +0000 — https://www.thewrap.com/culture-lifestyle/culture/bronson-reed-dead-wwe-star-38/
+
+Bronson Reed, World Wrestling Entertainment (WWE) star, has died at 38. Reed s real name was Jermaine Haley. WWE announced his death on Friday, Nov. 27 from medical complications. The organization did not elaborate further. Jermaine was a larger-than-life figure in WWE, but more importantly, a devoted family man, and a beloved colleague, WWE said in a statement posted online. WWE is devastated to announce that Jermaine Haley, known to WWE fans as Bronson Reed, passed away earlier today. Our thoughts and deepest condolences are with Jermaine’s family, friends and fans. pic.twitter.com/5ttxdSi3kb &mdash; WWE (@WWE) November 28, 2026 Our thoughts and deepest condolences are with Jermaine s entire family, including his pregnant wife, Paige, their daughter, as well as his friends, co-workers and fans, the statement continued. Bronson wrestled on the independent circuit in his native Australia before being signed by WWE in 2019, per Yahoo! Sports . He was associated with The Vision wrestling stable that includes Logan Paul. His last event was the WWE Crown Jewel in Riyadh, Saudi Arabia early this month. Reed wasn t part of the Crown Jewel card but interfered in a match. He was tossed out of the ring by wrestler Oba Femi and onto a table. Reed reportedly sustained multiple broken and a lacerated kidney which left him hospitalized in Saudi Arabia, according to Sports Illustrated . The wrestling community was stunned by Reed s death, and many took to social media to mourn him. I’m at 
+
+### BET Announces Chaka Khan Humanitarian Award at the 2026 Soul Train Awards
+Sat, 28 Nov 2026 04:00:08 +0000 — https://www.thewrap.com/creative-content/music/chaka-khan-humanitarian-award-announced-at-2026-soul-train-awards/
+
+BET announced on Friday that it has established the Chaka Khan Humanitarian Award, a new annual honor which will recognize musicians and cultural figures who have made outstanding contributions to humanitarianism, community service and social justice. The announcement was made at the 2026 Soul Train Awards. The first award will be bestowed at next year s 2027 Soul Train Awards. The award will honor individuals demonstrating a longstanding commitment to creating meaningful change, particularly through efforts supporting children’s welfare, women’s empowerment and marginalized communities, per the press release. It is named in recognition of Khan’s enduring dedication to advocacy and service, the honor celebrates artists whose impact extends beyond music and entertainment to improve the lives of others. My music has given me a voice, but love has given me purpose,” the 11-time Grammy winner said at the awards show. This award isn’t about me; it’s about all of us who believe in lifting others, holding each other up, and building a world where compassion lives. I’m grateful to everyone who walks that path and future generations to carry this forward. Khan, affectionately known as the Queen of Funk, founded the Chaka Khan Foundation in 1999. Initially focused on autism awareness and providing resources to underserved communities, the foundation later expanded its mission to support at-risk women and children, while continuing to champion inclusive support and vocational developmen
+
+### Storm Displaces Kennedy Center Tarp, Confirming Trump’s Name Was Removed
+Sat, 28 Nov 2026 03:20:19 +0000 — https://www.thewrap.com/culture-lifestyle/culture/storm-displaces-kennedy-center-tarp-donald-trump-name-removed/
+
+The powerful storms that pummeled the Northeast and postponed the Macy s Thanksgiving Parade have had another unintended effect. On Thanksgiving, strong winds displaced the tarp-covered scaffolding in front of the John F. Kennedy Memorial Center for the Performing Arts in Washington D.C., revealing that President Trump s name is no longer on the building. Back in December 2025, the Kennedy Center s board of trustees mostly handpicked by Trump voted to add Trump s name to the landmark, long considered a living memorial to John F. Kennedy since its groundbreaking in 1964. The following day, metal letters were added above the existing name to read The Donald J. Trump and the John F. Kennedy Memorial Center for the Performing Arts, despite protests from the public, historical preservationists and the Kennedy family. In May 2026, judge Christopher Cooper ruled that Trump s name could not be added to the building without congressional approval, nor could it be associated with any promotional materials and signs. “Congress gave the Kennedy Center its name, and only Congress can change it, Cooper wrote at the time, ordering the letters be removed within 14 days. Scaffolding was erected and workers were heard working, but no one actually knew if the letters were removed because a giant tarp blocked the view. However, Thursday s nor easter blew away that tarp, confirming Trumps name was indeed removed, as you can see in NBC 4 s post below: Most of the tarp remains attached to the scaff
+
+### Everything to Know About Raye, the Macy s Thanksgiving Parade Opening Act
+Sat, 28 Nov 2026 00:34:45 +0000 — https://www.thewrap.com/creative-content/music/raye-songs-macys-thanksgiving-day-parade-opening-act/
+
+Raye has been burning up the charts for over a year, but if you just discovered her talent during the Macy s Thanksgiving Day Parade, you re in luck. Here s everything you need to know about the British singer-songwriter. What is Raye s real name? Raye was born Rachel Agatha Keen on Oct. 24, 1997 to a Swiss-German/ Ghanaian mother and English father. Her younger sisters Amma (Lauren Amma Keen) and Absolutely (Abby-Lynn Keen) are also singers. Hold old is Raye? Raye recently turned 29 years old on Oct. 24, 2026. Why is Raye famous? Before performing the opening musical number for the 2026 Macy s Thanksgiving Day Parade with her sisters Amma and Absolutely, Raye had a breakout year in 2025. Although she has been performing since she was a teen and released one solo and one studio album, Raye received the Best New Artist nomination at the 67th Annual Grammy Awards in February. She was also nominated for Songwriter of the Year, Non-Classical and Best Engineered Album (Non-Classical for Algorithm). At the ceremony, she performed a medley with her fellow Best New Artist nominees, though she did not win any awards that night. One month later at the 97th Academy Awards, Raye performed Adele s Skyfall as part of a James Bond tribute . In September, she released Where Is My Husband! (often mistakenly called Where the Hell Is My Husband from its lyrics). The catchy song peaked at No. 1 in her native U.K. and No. 11 in the United States and earned Raye a slew of award nominations. Where 
+
 ### John Carpenter Cheekily Accepts William Shatner s Apology for Dissing Him at Fan Event: I m Nothing if Not Generous
 Sat, 28 Nov 2026 00:01:33 +0000 — https://www.thewrap.com/culture-lifestyle/culture/john-carpenter-accepts-william-shatner-apology/
 
-John Carpenter and William Shatner were ensnared in an unlikely but brief feud this week after the Star Trek icon apparently snubbed the Halloween maestro while attending the same fan convention in Orlando. All was forgiven Friday, however, when Carpenter cheekily responded to Shatner s public apology on his Instagram account, writing, “I’m willing to give you another chance. I’m nothing if not generous After all, even Captain Kirk deserves a second chance at first contact.” The kerfuffle came about after Carpenter recalled on the Dropping Names podcast earlier this month how Shatner gave him the cold shoulder when he went to introduce himself in their shared greenroom, calling the actor a piece of s t for not looking up from his phone during the encounter. “This guy, he’s sitting in the greenroom, on his phone like this [scrolling]. And I just thought, ‘Well, I’m going to go in and introduce myself.’ I said, ‘Hello, Mr. Shatner, I’m John Carpenter,’” Carpenter said. “‘Pleasure.’ Did not look up from the phone. This piece of s did not look up from the phone. He’s an asshole.” View this post on Instagram A post shared by John Carpenter (Official) (@johncarpenterofficial) On Friday, Shatner addressed the incident in a written and hand-signed apology on his own social media pages , explaining, “Obviously I didn’t hear you. I was probably reading a great review of one of your movies and it occupied my attention to the point where I didn’t look up. “Next time you see me, please co
+John Carpenter and William Shatner were ensnared in an unlikely but brief feud this week after the Star Trek icon apparently snubbed the Halloween maestro while attending the same fan convention in Orlando, Fla. All was forgiven Friday, however, when Carpenter cheekily responded to Shatner s public apology on his Instagram account, writing, “I’m willing to give you another chance. I’m nothing if not generous After all, even Captain Kirk deserves a second chance at first contact.” The kerfuffle came about after Carpenter recalled on the Dropping Names podcast earlier this month how Shatner gave him the cold shoulder when he went to introduce himself in their shared greenroom, calling the actor a piece of s t for not looking up from his phone during the encounter. “This guy, he’s sitting in the greenroom, on his phone like this [scrolling]. And I just thought, ‘Well, I’m going to go in and introduce myself.’ I said, ‘Hello, Mr. Shatner, I’m John Carpenter,’” Carpenter said. “‘Pleasure.’ Did not look up from the phone. This piece of s t did not look up from the phone. He’s an asshole.” View this post on Instagram A post shared by John Carpenter (Official) (@johncarpenterofficial) On Friday, Shatner addressed the incident in a written and hand-signed apology on his own social media pages , explaining, “Obviously I didn’t hear you. I was probably reading a great review of one of your movies and it occupied my attention to the point where I didn’t look up. “Next time you see me, pl
 
 ### Gayle King to Step Away From ‘CBS Mornings’ After Son-in-Law’s Death at 45
 Fri, 27 Nov 2026 23:14:10 +0000 — https://www.thewrap.com/media-platforms/tv/gayle-king-step-away-cbs-morning-son-in-law-death/
@@ -247,80 +272,55 @@ Fri, 27 Nov 2026 21:11:05 +0000 — https://www.thewrap.com/creative-content/tv-
 
 Note: Major spoilers ahead for Episode 4 of Percy Jackson and the Olympians Percy Jackson and the Olympians officially featured its first death of the series this week, and it was just as heartbreaking as fans expected, even as it differed from the books a bit. So, what comes next? In episode 4, Percy (Walker Scobell) and the rest of the quest team find themselves in the junkyard of the gods. Upon their entrance, they wake Talos 1.0, a massive sentry that, while less of a problem than the real Talos, is an exceedingly hard thing to defeat. But, thanks to Tyson (a surprise appearance from Season 2 star Daniel Diemer), the demigods figure out how to shut Talos down. It requires entering the giant robot through its ankle, and hitting a kill switch in its head. In the end, it s Bianca di Angelo (Olive Abercrombie) who pulls it off. But, as she waves at her new friends in victory, the sentry falls to the ground, and no demigod could survive that, right? Here s your final spoiler warning, folks. Alas, Bianca doesn t survive, and in her dying moments, she pledges herself officially to the Hunters of Artemis and tells Percy to watch out for her little brother Nico (Levi Chrisopulos). Nico himself is back at camp, but he certainly feels his sister s death, and Chrisopulos teases rough times ahead for the young demigod. I mean, losing a sibling, and not only that, but really, your only family, he told TheWrap. Bianca and Nico are literally they ve only had each other their whole lives.
 
-### The 7 Best New Movies on Netflix in November
-Fri, 27 Nov 2026 21:00:00 +0000 — https://www.thewrap.com/creative-content/what-to-watch/7-best-new-movies-netflix-november-2026/
-
-The end of the year brings plenty of time for streaming, and Netflix has a slate of films coming to the service that will satisfy your holiday desires. This November library contains movies old and new, including one of the best new releases of the year. Here are the seven best new movies streaming on Netflix in November. Bridesmaids (Universal Pictures. Bridesmaids You can t go wrong with Bridesmaids, one of the defining comedies of the 2010s. Annie Mumolo and Kristen Wiig s screenplay is razor-sharp with a staggering number of laugh-out-loud moments, while Paul Feig directs an all-timer comedy ensemble. Both of the film s nominations at the Academy Awards — Best Original Screenplay for Mumolo and Wiig, Best Supporting Actress for Melissa McCarthy — are incredibly well-deserved. Kyle Gallner and Samara Weaving in Carolina Caroline (Magnolia Pictures) Carolina Caroline Adam Carter Rehmeier s Carolina Caroline is a delightful crime thriller, starring Samara Weaving and Kyle Gallner in a stylish and sexy Bonnie & Clyde riff. Rehmeier has been on a strong run this decade, delivering a series of under-the-radar gems like Snack Shack and Dinner in America. Now s the perfect time to catch up with his latest. Netflix Gentle Monster Léa Seydoux returned to the Cannes Film Festival in 2026 with a duo of films in competition for the Palme d Or: Arthur Harari s The Unknown and Marie Kreutzer s Gentle Monster. Now on Netflix, the latter is a bleak drama about a pianist who makes a shocki
-
-### Amelia Dimoldenberg Cries Through Final Chicken Shop Date : I m Ready to Try Something Else
-Fri, 27 Nov 2026 20:52:12 +0000 — https://www.thewrap.com/creative-content/tv-shows/amelia-dimoldenberg-chicken-shop-date-final-episode/
-
-Amelia Dimoldenberg s final episode of Chicken Shop Date was extra special and extra emotional on Friday, as the creator and host cried through the top of the episode with guest Ester Perel. After announcing the show was coming to an end earlier this year, the last episode dropped with the Belgian relationship therapist. The waterworks came fast as Dimoldenberg explained that she wanted to have a real relationship and was unsure if that was going to be possible with the show running. “I think I have to end the show to meet somebody,” Dimoldenberg said. “I definitely would love to meet someone that wasn’t a celebrity, if I’m being honest. It seems very intense to go out with a celebrity.” Perel told the host to treat their conversation as if Dimoldenberg was talking to the show itself. She wanted to know exactly what she would say to Chicken Shop Date as things were ending. “Thank you for allowing me to be where I am today,” Dimoldenberg said, speaking to the show itself. “I’ve learned so much. I’ve grown up so much and I’ve had so much fun. But I feel now trapped in a cage of my own making and I’m ready to try something else. I never thought I would be able to say goodbye. I thought you would be part of my life forever.” She added: It was quite a shock to realize that doesn’t need to be the case. And now I feel kind of liberated in the farewell, in thinking there could be another path.” Earlier this week, the host of the viral interview series penned an essay for The Cut that
-
-### NBC Won’t Air Ad Opposing US Military Aid to Israel Again After Backlash
-Fri, 27 Nov 2026 20:12:00 +0000 — https://www.thewrap.com/culture-lifestyle/culture/nbc-snl-israel-ad-review-backlash/
-
-NBC will not air a commercial opposing U.S. military aid to Israel again after the spot ran during Wednesday s Saturday Night Live Thanksgiving special, drawing backlash from Jewish and pro-Israel advocacy groups. NBCUniversal s senior management was unaware of the commercial until after it aired, a person familiar with the matter told TheWrap. The company will evaluate its advertising approval process to ensure appropriate levels of review. Wall Street Journal media reporter Joe Flint reported the developments Friday. It s unclear whether additional airings had been scheduled or whether NBC determined the commercial violated its advertising standards. The IMEU Policy Project did not immediately respond to TheWrap s request for comment. NBCUniversal s advertising guidelines , updated in October, state that the company generally accepts political and issue-based advertising from groups with differing viewpoints, provided their claims are factually grounded and fall within the bounds of reasonable debate. NBCU also reserves the right to reject commercials containing graphic or offensive material it deems unsuitable for its programming. The 30-second commercial, titled Every Three Seconds and paid for by the pro-Palestinian nonprofit Institute for Middle East Understanding Policy Project, depicts an American girl saving $400 to buy a bicycle before cutting to a Palestinian girl in Gaza who is missing a leg. The narrator claims that the U.S. sends Israel $400 in taxpayer money ev
-
-### Bill Maher Believes Trump Doesn t Appreciate How Fair He Has Been to Him
-Fri, 27 Nov 2026 19:09:27 +0000 — https://www.thewrap.com/media-platforms/politics/bill-maher-piers-morgan-interview-trump-white-house-dinners/
-
-Real Time host Bill Maher believes President Trump does not appreciate just how fair he has been to him over the course of his two presidential terms. Maher appeared this week as the first guest on the first episode of Piers Morgan s new interview series with TIME Studios. Throughout the wide-ranging, 41-minute conversation, Morgan spoke with Maher about everything from his early career as an up-and-coming comedian to his potential future retirement. At one point, Maher even touched on his controversial White House dinners with Trump. In October, Maher s second dinner with Trump was followed just days later by a 1,300-word social media rant from the president in which he lambasted the Real Time host, calling him a complete and total loser. In his interview with Morgan, Maher seemed unfazed by Trump s rant. He did the same thing after the first dinner, Maher said. It s amazing to me that he didn t see that the same thing was going to happen, especially since we had texted in between the dinners and he had said to me, I get it, you know, I m not going to try to convert you. This is about two people who don t agree, who can still talk.' Kid Rock invited me to the first one. [Trump] invited me to the second one, Maher added of his White House dinners. I brought Kid Rock with me as a friend because he brought me to the first one, and I brought Stephen A. Smith, who I now see was back at the White House, which is great. You know, I think I did a good thing. Now, he has a Black frie
-
-### The Real Cost of Semafor s $100,000 Speaker Booker Conflict Analysis
-Fri, 27 Nov 2026 18:30:00 +0000 — https://www.thewrap.com/media-platforms/journalism/semafor-jason-miller-political-booker-credibility-conflict/
-
-Semafor says its journalists are insulated from commercial influence, but its $100,000 consulting deal with Jason Miller exposed a problem in the other direction: Reporters covering one of his corporate clients weren t told their employer was paying him. For a publisher that has built a profitable events business around independent journalism, that information gap threatens something far harder to price than a speaker-booking fee: the credibility that makes its reporting — and the events built around it — valuable. The company paid Scipio Strategic, a firm run by longtime Trump adviser Miller, $100,000 in April to help recruit guests for its World Economy summit. Paramount Skydance paid Miller s separate firm, SHW Partners, $420,000 in March and June, according to financial records first reported by The Washington Post . Semafor reporters covering Paramount s pursuit of Warner Bros. Discovery considered Miller part of the story given that he was paid by David Ellison s company, but didn t know their employer was also paying him, as the outlet s media editor later acknowledged. The disclosure failure carries particular weight for a news organization founded partly on the promise of greater transparency. Semafor has promoted its journalism as a way to rebuild audience trust by distinguishing facts from analysis and opinion. Its journalists may have remained free from business-side interference, but they weren t informed about a financial relationship relevant to their coverage.
-
 ## Collider
 
-### Richard Madden Officially Returns to Netflix With New Thriller Landing This Week
-Sat, 28 Nov 2026 00:00:12 GMT — https://collider.com/richard-madden-netflix-trinity-december-premiere-date/
+### ‘The Bear’ Star’s ‘Social Network’ Successor Is Officially a Streaming Hit
+Sat, 28 Nov 2026 13:30:12 GMT — https://collider.com/jeremy-allen-white-the-social-reckoning-streaming-hit-apple-tv-november-2026/
 
-There's an unmistakable quality in a Richard Madden -led thriller. The actor defines the modern thriller lead through simmering intensity that doesn't overshadow human vulnerability. Rather than playing invincible action archetypes, he anchors high-tension narratives with a vigilant stillness that sets up the rough parts perfectly. From Bodyguard to Citadel , Madden has shown that a thriller doesn't have to be all gas, no brakes. The braking part is what makes the thrill worth it. And for his next series, Madden brings this quality to life in a star-studded Netflix thriller.
+It's been a mixed year for Jeremy Allen White . On the small screen, the actor led his talented kitchen staff through one more round of culinary chaos in the fifth and final season of Christopher Storer 's The Bear . Alongside the likes of Sydney ( Ayo Edebiri ), Richie ( Ebon Moss-Bachrach ), and Natalie "Sugar" ( Abby Elliott ), White helped the show bounce back from a disappointing fourth installment to go out on a high, with Therese Lacson calling Season 5 a "masterpiece" in her review for Collider .
 
-### Hulu’s 6-Part Murder Mystery Series Officially Returns This December
-Sat, 28 Nov 2026 00:00:12 GMT — https://collider.com/only-murders-in-the-building-season-6-release-date-hulu-december-2026/
+### The 8 Best Cormac McCarthy Books, Ranked
+Sat, 28 Nov 2026 13:29:12 GMT — https://collider.com/best-cormac-mccarthy-books-ranked/
 
-Hulu is quietly building its reputation as the perfect destination for comedy fans. Many of its comedy shows over the past several years have been positively received by fans and critics. From Deli Boys to The Great and, recently, Phony , the streamer is doing something right. However, one of its comedies towers over the others in critical reception and longevity. With five seasons and an average score of 95% on Rotten Tomatoes, the dramedy Only Murders in the Building is Hulu's undisputed flagship mystery series. Now, the show is set to return for a sixth season that shakes things up by trading the familiar halls of Manhattan's Arconia for a brand-new setting.
+Cormac McCarthy was one of the most impactful writers of his era, crafting a series of grim, unflinching classics that stared straight into the darkest corners of human nature. His work was concerned with big, urgent questions : survival, mortality, evil.
 
-### 8 Perfect Thriller Books That Pretty Much Anyone Can Enjoy
-Fri, 27 Nov 2026 23:49:12 GMT — https://collider.com/perfect-thriller-books-anyone-can-enjoy/
+### ABC’s Benson and Stabler Replacement Is Already One of the Best Slow Burns on TV
+Sat, 28 Nov 2026 13:02:12 GMT — https://collider.com/high-potential-benson-stabler-replacement-morgan-karadec/
 
-Who doesn't love a good thriller? When handled right, it's one of the most entertaining genres in fiction . That said, there are only a select few thrillers with true broad appeal. They're so good, so gripping and strongly written, that almost anyone will be hooked from the opening pages.
+For decades now, we've been shipping Detectives Olivia Benson ( Mariska Hargitay ) and Elliot Stabler ( Christopher Meloni ) on Law & Order: Special Victims Unit . When Stabler exited in 2011, after 12 seasons of their beautiful partnership , we were left without a truly fantastic slow-burn relationship to pour our energy into. Now, ABC has created another law enforcement couple that we're excited to watch, in a perfect, developing, will-they-won't-they friendship .
 
-### 10 Netflix Series To Watch Before Kicking the Bucket (#1 Is Actually Flawless)
-Fri, 27 Nov 2026 23:44:12 GMT — https://collider.com/netflix-shows-to-watch-bucket-list/
+### ‘Resident Evil’ Star’s New Survival Thriller Officially Removed From 99% of Theaters
+Sat, 28 Nov 2026 13:00:12 GMT — https://collider.com/josh-brolin-whalefall-removed-from-1625-theaters/
 
-Netflix has completely changed the game in terms of the future of television, as the format of binge-watching has now become the standard for which all streaming services release their content. Although HBO was the network that kicked off the era of “prestige television” through its high-quality writing and acting, Netflix is responsible for getting bigger stars, bigger budgets, and more eyeballs on its programming.
+Given what Brian Duffield managed to do with a movie in which his leading lady didn't utter a single word for the best part of 90 minutes, there was something rather intriguing about the No One Will Save You director's decision to make a movie in which his leading man spent much of his time inside a whale. Throw in Josh Brolin as the deceased father whose relationship with his son is explored throughout the movie, and you've got something altogether different from the sort of aquatic survival thrillers we've become accustomed to seeing. Unfortunately for Duffield and 20th Century Studios , the Austin Abrams -led thriller's time in theaters is slowly coming to an end.
 
-### Taylor Sheridan Star’s Breakout Franchise-Starter Officially Leaving HBO Max
-Fri, 27 Nov 2026 23:31:12 GMT — https://collider.com/ali-larter-final-destination-leaving-hbo-max-november-2026/
+### We Officially Ranked the 10 Best Animated Movies of All Time
+Sat, 28 Nov 2026 12:48:12 GMT — https://collider.com/best-animated-movies-ranked/
 
-Taylor Sheridan 's neo-Western Landman is successful for several reasons . Beyond the writing and setting, the show is anchored by strong performances from industry veterans and rising stars. The incredible Billy Bob Thornton leads as Tommy Norris, the no-nonsense landman who makes things happen in Texas' gritty oil industry. Thornton brings weathered charisma, sharp wit, and lived-in authenticity to Tommy, effortlessly balancing corporate boardroom pressure with dangerous oilfield crises .
+Feature-length animation has a deep-rooted history nearly as long as cinema itself, having massively grown and evolved over the years from the striking hand-drawn animation of yesteryear to the groundbreaking high-resolution computer-animated 3D films of today. What hasn't changed, however, is the ingenious quality and charm that animation has held over audiences from the very beginning, with it continuing to be one of the most approachable and widely beloved forms of filmmaking out there.
 
-### The 3 Best Fantasy Movies to Watch on Netflix This Weekend (November 28-29)
-Fri, 27 Nov 2026 23:19:12 GMT — https://collider.com/best-netflix-fantasy-movies-watch-weekend-november-28-2026/
+### Charlie Cox's Gripping 2-Part Crime Thriller Is the Perfect Binge for 'MobLand' Fans
+Sat, 28 Nov 2026 12:48:12 GMT — https://collider.com/charlie-cox-crime-thriller-kin-perfect-binge-mobland-fans/
 
-November is a time to be thankful and celebrate with family and friends, and what better way to celebrate than by watching a great movie? Once Black Friday is done and all your relevant purchases are done, why not sit back and relax with a great movie set in a distant, fantastical land of magic, danger, and wonder? Indeed, the fantasy genre is a fan favorite, and it has many incredible movies to appeal to any and every cinematic taste.
+Narrative trends always come and go, but crime dramas don't seem capable of going out of style for too long . From The Godfather to The Sopranos to Peaky Blinders and even The Penguin , audiences are routinely captivated by the provocative darkness that powers morally compromised protagonists, feuding crime syndicates, and their corrupt underworld dealings. For recent evidence, look no further than Paramount+'s MobLand ; Season 2 of the Tom Hardy -starring vehicle has remained a dynamite hit , thanks in large part to its plethora of vicious London-based turf wars and nasty (to put it lightly) family dynamics.
 
-### Jim Caviezel’s Latest Action Flop Officially Removed From 1,300 Theaters
-Fri, 27 Nov 2026 23:16:12 GMT — https://collider.com/jim-caviezel-ghost-soldier-action-movie-removed-from-1300-theaters-box-office/
+### Ridley Scott’s New Series Officially Wins Big as Prime Video’s No. 1 Sci-Fi Show
+Sat, 28 Nov 2026 12:46:12 GMT — https://collider.com/ridley-scott-blade-runner-2099-streaming-success-prime-video-november-2026/
 
-Jim Caviezel 's absence from The Passion of the Christ sequels is a lot like Russell Crowe being replaced as the lead of Gladiator II . Both sequels arrive over two decades after the record-breaking originals, which saw their protagonists perish at the end. The only difference is that there is a textual basis for Caviezel to reprise the role of Jesus , while Crowe's return was entirely up to the studio and the writers. In fact, Caviezel was attached to star in The Resurrection of the Christ movies for the longest time, before it was announced that he was being replaced by newcomer Jaakko Ohtonen . That said, Caviezel appears in three movies this year , one of which has already come and gone, while the second is currently playing in theaters.
+2026 hasn’t exactly been a great year for Ridley Scott , who is well-regarded as one of the most important of all time. In the late 1970s, Scott expanded the world of sci-fi to new levels with the premiere of the first Alien movie, which launched off a franchise that’s still ongoing with new movies and TV shows. Scott hasn’t directed an Alien project in nine years, but he remains involved in the franchise as a producer thanks to his Scott Free production banner. Scott also confirmed while on the press tour for his new sci-fi movie, The Dog Stars , that he was going back into the Alien franchise for a new movie with Michael Fassbender . Before he dips his toes back into the Alien world, though, he will look to get back on track at the box office next year with a new Treasure Island movie.
 
-### New Rocky Movie Officially Lands a Box Office Knockout With a 3,000% Boost
-Fri, 27 Nov 2026 23:00:12 GMT — https://collider.com/i-play-rocky-box-office-20-million/
+### ‘GTA 6’ Meets ‘Tiger King’ in the HBO Max Sensation Officially Returning Next Week
+Sat, 28 Nov 2026 12:30:12 GMT — https://collider.com/its-florida-man-season-3-release-date-december-2026/
 
-This year marks the 50th anniversary of one of cinema's most inspiring stories . Despite being broke with almost no reputation within the industry, one man's self-belief and unstoppable determination shone through, eventually leading him to write and star in one of the greatest movies of the 1970s. Of course, that man is Sylvester Stallone , and the movie is Rocky , which caught fire via word-of-mouth to become the highest-grossing movie of 1976 ($225 million), despite being made for just $1 million.
+Miami is currently trending thanks to GTA 6, and there could’ve been no better time to release an HBO favorite's latest installment. The series zeroes in on the very elements that make Vice City and the rest of Florida’s culture so wild. The show is a late-night anthology series that mines outrageous true stories from across the Sunshine State and it’s filmed in just as bizarre a way to bring true-to-life Florida news stories to life through local interviews and comedic reenactments.
 
-### The 10 Best Mahershala Ali Movies, Ranked
-Fri, 27 Nov 2026 22:59:12 GMT — https://collider.com/best-mahershala-ali-movies-ranked/
+### 8 Thriller Miniseries That Are Bangers From Start to Finish
+Sat, 28 Nov 2026 12:21:12 GMT — https://collider.com/best-thriller-miniseries-bangers/
 
-Mahershala Ali gained mainstream recognition through House of Cards after over a decade of consistent work on TV. He then starred in key supporting roles on films and TV, starring in projects like The Hunger Games franchise and Marvel's Luke Cage . Through Moonlight and Green Book, he earned two Academy Awards for Best Supporting Actor. He briefly returned to TV with a starring role in T rue Detective , carrying the third season alone superbly. Then, he was booked as Blade by the Marvel Cinematic Universe.
+A few years ago, a friend begged me to start a crime show she loved. So I did. The first season was brilliant, the second was decent, and by the fifth, the plot had become so silly that I quit halfway through an episode. I never found out who the killer was, and honestly, I stopped caring by that time.
 
-### 3 Best Prime Video Movies To Watch This Weekend (Nov 28-29)
-Fri, 27 Nov 2026 22:48:12 GMT — https://collider.com/best-prime-video-movies-watch-weekend-november-28-2026/
+### Boycotting HBO’s ‘Harry Potter’ Won’t Change J.K. Rowling’s Actions, Historian Says
+Sat, 28 Nov 2026 12:16:12 GMT — https://collider.com/harry-potter-hbo-series-jk-rowling-boycott-melissa-anelli/
 
-Following her performance as Glinda in both of the Wicked movies, Ariana Grande is back at the box office this Thanksgiving weekend as the new face in a 26-year-old comedy franchise. Focker-in-Law , the fourth film in the Fockers franchise, also stars Robert De Niro , Ben Stiller , Owen Wilson , and more, and will hope to fight less-than-stellar reviews to become a Thanksgiving hit. However, it will have to do battle with The Hunger Games: Sunrise on the Reaping , which is set to top the charts once more. But neither of these films will suffice for those wanting to enjoy their Thanksgiving weekend at home. With that in mind, here's a look at three Prime Video movies you should watch this weekend .
+For those of us who grew up reading Harry Potter , the prospect of somebody adapting each of J.K. Rowling 's seven novels for television was something we'd talked about long before HBO ever announced it was doing so. What's particularly sad about the circumstances under which we're finally getting that adaptation is that for some of the people who spent years championing Rowling's work, the author's controversial politics have turned them away from the franchise entirely. Few people understand that better than Melissa Anelli , whose work with the Leaky Cauldron earned her a personal relationship with Rowling, who even contributed the foreword to the original edition of Anelli's book, Harry: A History .
 

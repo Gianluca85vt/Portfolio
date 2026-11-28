@@ -1,6 +1,26 @@
-# Games — harvested 2026-11-28T00:14:18.575Z
+# Games — harvested 2026-11-28T13:36:32.579Z
 
 ## Eurogamer
+
+### It looks like GTA 6's Jason and Mandy might have had a history after all
+Sat, 28 Nov 2026 13:05:00 +0000 — https://www.eurogamer.net/gta-6-jason-mandy-history-lucia-meditation-dialogue
+
+Warning: spoilers for GTA 6 follow. Read more
+
+### ArcheAge Chronicles developer XL Games faces major layoffs and possible closure after disappointing sales
+Sat, 28 Nov 2026 10:44:50 +0000 — https://www.eurogamer.net/archeage-chronicles-xl-games-restructuring-layoffs-closure
+
+XL Games, the South Korean studio behind ArcheAge Chronicles, is planning a major restructuring and has not ruled out closing altogether after the game failed to meet sales expectations. Read more
+
+### A game of cards that could change the world - All Will Rise appeals because it's unafraid to have a perspective
+Sat, 28 Nov 2026 10:00:00 +0000 — https://www.eurogamer.net/all-will-rise-speculative-agency-preview
+
+I'm a big fan of the moment when, years into a gaming subgenre's existence, people start rethinking what those games are capable of. All the expected ideas, they've been done, so the latecomers are by necessity inventors if they want to stand out. All Will Rise is one of them. In essence, it's a deck-building card game that was volcanoed into existence by the popularity of Slay the Spire several years ago, or perhaps Magic: The Gathering before, or perhaps Pok&eacute;mon. Although to compare it to any of those would be misleading, because it's got more in common with courtroom drama series Phoenix Wright. Read more
+
+### What we've been playing - "It is 2014 and a woman on a bus calls me disgusting and a charlatan"
+Sat, 28 Nov 2026 08:00:00 +0000 — https://www.eurogamer.net/what-weve-been-playing-woman-on-a-bus
+
+It's nearly December. In fact, it will be next week. How do you feel about that? I'm undecided and I also have cold feet. But enough of that, welcome back to our regular feature where we say a bit about the games we've been playing this week! This week, Bertie has been enjoying Leonida but also rural England in the 17th century; Connor has been being a total scumbag and has also found himself coincidentally imprisoned; Matt keeps having revelations and can't stop discovering new things; and Dom's getting dirty looks. Again. Read more
 
 ### Marvel's Iron Man might be planning to rear its head at The Game Awards, if EA Motive's updated website is any indication
 Fri, 27 Nov 2026 20:27:30 +0000 — https://www.eurogamer.net/iron-man-game-awards-ea-motive
@@ -41,26 +61,6 @@ Hollow Knight: Silksong developer Team Cherry debuted a special 'Cherry Time Spe
 Fri, 27 Nov 2026 14:43:00 +0000 — https://www.eurogamer.net/gta-6-cinematic-camera-hidden-gem
 
 Spoilers for Chapter 1-3 of GTA 6 follow. Read more
-
-### At last, I've finally played Faraway, an enigma I've been waiting 16 years to see
-Fri, 27 Nov 2026 12:33:00 +0000 — https://www.eurogamer.net/faraway-eliss-annapurna-interactive-16-years-finally-here
-
-For 16 years I've been watching the skies. It was 16 years ago, back in the first giddy rush of smartphone gaming, that I saw a 30-second trailer for a game set in space. It was a game about a comet, hurtling through the unknown. It wasn't clear what you'd do in this game, whether you'd control the comet itself or the space it moved through. It wasn't clear if this was some kind of arcade game, or a new spin on the endless runner, or even just a kind of cosmic sandbox. All I had was the comet and a name: Faraway. Faraway! I was captivated. Read more
-
-### Are you a warlock tired of being summon-kicked in World of Warcraft: Forever? There's now a mod to fight back with
-Fri, 27 Nov 2026 12:09:10 +0000 — https://www.eurogamer.net/world-of-warcraft-forever-summon-kicking-warlock-addon
-
-Being recruited to a World of Warcraft party as a warlock, only to be swiftly kicked again after using your powers to magically summon the party members together in the same place, may soon become a thing of the past. All thanks to a mod made by one especially peeved warlock. Read more
-
-### Rockstar boss "so grateful" to have kept GTA 6's big prologue twist a secret - and reveals Tomás' story could have been very different
-Fri, 27 Nov 2026 11:31:00 +0000 — https://www.eurogamer.net/gta-6-rockstar-debated-changing-jason-lucias-big-secret
-
-If you've played the first 20 minutes or so of Grand Theft Auto 6 , you'll know there's a hugely significant plot revelation there - one Rockstar somehow managed to keep entirely secret until the game's launch. Read more
-
-### Marvelous, developer of the Story of Seasons series, opens up voluntary redundancy scheme as it seeks to reduce headcount by 65 employees
-Fri, 27 Nov 2026 09:52:10 +0000 — https://www.eurogamer.net/marvelous-developer-volentary-redundancy-amidst-console-business-restructuring
-
-Marvelous, the studio known for its work on the Story of Seasons series as well as the upcoming Eternal Anima, has announced the introduction of a voluntary redundancy scheme. Through this program, it's aiming to lower its headcount by 65 employees. Read more
 
 ## GamesIndustry.biz
 
@@ -109,26 +109,36 @@ Thu, 26 Nov 2026 14:59:10 +0000 — https://www.gamesindustry.biz/nearly-500-new
 
 Almost 500 people from 71 countries joined the Women in Games Individual Ambassador Programme over the past year, with 14 countries represented for the first time since its founding in 2016. Read more
 
-### NielsenIQ: GTA 6 boosts UK games retail revenue by 99% to £142m during launch period
-Thu, 26 Nov 2026 11:55:50 +0000 — https://www.gamesindustry.biz/nielseniq-gta-6-boosts-uk-games-retail-revenue-by-99-to-142m-during-launch-period
-
-UK games retail revenue increased 99% week-on-week to &pound;142 million during Grand Theft Auto 6's three-day launch period. Read more
-
-### GTA 6 launch drives combined 2.3m downloads of franchise's mobile ports, according to AppMagic
-Thu, 26 Nov 2026 10:07:50 +0000 — https://www.gamesindustry.biz/gta-6-launch-drives-combined-23m-downloads-of-franchises-mobile-ports-according-to-appmagic
-
-The record-breaking launch of Grand Theft Auto 6 drove a combined 2.3 million downloads of the franchise's mobile ports in its first week. Read more
-
 ## VG247
 
 _Nothing in the last 48 hours._
 
 ## Push Square
 
-### Site News: Push Square s Black Friday Sale
-Fri, 27 Nov 2026 18:00:00 GMT — https://www.pushsquare.com/news/2026/11/site-news-push-squares-black-friday-sale
+### Guide: These 25+ PS5 & PS Plus Games Are Coming Out Next Week (30th-6th December)
+Sat, 28 Nov 2026 12:00:00 GMT — https://www.pushsquare.com/guides/these-25plus-ps5-and-ps-plus-games-are-coming-out-next-week-30th-6th-december
 
-Support us with 10% off. 'Tis the season for Black Friday deals and we've got a couple of our own to offer to you. We hope that you are already aware that Push Square relies on advertising revenue to continue to operate. However, a few years ago, we introduced an alternative way to support us, in the form of a subscription fee which will allow you to view our content without any ads. Read the full article on pushsquare.com
+A post-GTA 6 world. With GTA 6 now out, the release schedule is going into overdrive again. Next week has a ton of titles, including some pretty major releases like Dragon Quest Monsters: The Withered World and Rayman Legends Retold . Other highlights include the JRPG-inspired Edge of Memories and the stunning Hela: of Mice & Magic . Read the full article on pushsquare.com
+
+### Earn Cashback on PS5 Games in Sony s Black Friday Sale
+Sat, 28 Nov 2026 01:30:00 GMT — https://www.pushsquare.com/news/2026/11/earn-cashback-on-ps5-games-in-sonys-black-friday-sale
+
+Save this holiday season. Sony’s giving cashback if you purchase games included in its Black Friday PS Store promo this weekend. The offer – available in the UK, although we’re still working to get confirmation in the US – will award you with £5 in PS Store credit if you purchase £50 of games from its latest sale. Read the full article on pushsquare.com
+
+### Talking Point: What Are You Playing This Weekend? - Issue 660
+Sat, 28 Nov 2026 01:00:00 GMT — https://www.pushsquare.com/features/talking-point-what-are-you-playing-this-weekend-issue-660
+
+Real dimez. We're hurtling towards Christmas now, and the miserable weather outside is evidence enough. Fortunately, there's always Leonida to escape to. How are you getting on with GTA 6 now it's a week old? Aaron Bayne Another week of GTA 6. I'm about 35 hours in now, and I'm just in awe of what Rockstar has conjured up here. Read the full article on pushsquare.com
+
+### Feature: 80+ PS5, PS4 Games to Buy in PS Store s Updated Black Friday Sale (North America/Europe)
+Sat, 28 Nov 2026 00:30:00 GMT — https://www.pushsquare.com/features/80plus-ps5-ps4-games-to-buy-in-ps-stores-updated-black-friday-sale-north-americaeurope
+
+PS5 and PS4 games going cheap we recommend. The PS Store's Black Friday sale is on now, running until 30th November, 2026. As with nearly every offer in Sony's digital store, there are literally thousands of PS5 and PS4 games going cheap. Obviously, nobody has the time to scroll through all those deals, which is where this guide hopefully comes in handy. Read the full article on pushsquare.com
+
+### Site News: Save 5% on PS5 Games with Push Square s Black Friday Deals
+Sat, 28 Nov 2026 00:00:00 GMT — https://www.pushsquare.com/news/2026/11/site-news-save-5percent-on-ps5-games-with-push-squares-black-friday-deals
+
+Plus, support us with 10% off our site subscription. 'Tis the season for Black Friday deals and we've got a couple of our own to offer to you. We hope that you are already aware that Push Square relies on advertising revenue to continue to operate. However, a few years ago, we introduced an alternative way to support us, in the form of a subscription fee which will allow you to view our content without any ads. Read the full article on pushsquare.com
 
 ### The Much-Rumoured Simpsons Hit & Run Remake May Have Been Cancelled
 Fri, 27 Nov 2026 17:30:00 GMT — https://www.pushsquare.com/news/2026/11/the-much-rumoured-simpsons-hit-and-run-remake-may-have-been-cancelled
@@ -164,26 +174,6 @@ Worked on game for almost a decade. Manni L. Perez – the actress who plays Luc
 Fri, 27 Nov 2026 01:00:00 GMT — https://www.pushsquare.com/news/2026/11/gta-6s-car-physics-were-tuned-by-a-gran-turismo-pro
 
 From GT to GTA. Rockstar hired a former Gran Turismo pro to help master the car handling in GTA 6 . Lewis Bentley, a 2018 GT World Series Finalist , says he spent the last three-and-a-half years with the studio’s physics team, working on how the cars feel to drive. Read the full article on pushsquare.com
-
-### Despite No Disc, GTA 6 Recorded the UK s Biggest Physical Launch Since 2019
-Thu, 26 Nov 2026 18:00:00 GMT — https://www.pushsquare.com/news/2026/11/despite-no-disc-gta-6-recorded-the-uks-biggest-physical-launch-since-2019
-
-People love plastic boxes. GTA 6 has been breaking records all over the place, so it doesn't come as much of a surprise to learn that its performance at physical retail has been mighty impressive. As reported by The Game Business , based on data from UK tracker Nielsen IQ, GTA 6 has recorded the country's largest physical launch since 2019's FIFA 20 . Turns out only the nation's love of football can compete. Read the full article on pushsquare.com
-
-### New Phantom Blade Zero PS5 Update Brings Features, Upgrades, and Fixes
-Thu, 26 Nov 2026 17:30:00 GMT — https://www.pushsquare.com/news/2026/11/new-phantom-blade-zero-ps5-update-brings-features-upgrades-and-fixes
-
-Out on Saturday, 28th November. Phantom Blade Zero studio S-Game has announced the game's next PS5 patch will arrive this Saturday, 28th November 2026, weighing in at around 7GB. It's already posted the patch notes ahead of pushing the PS5 update live at the weekend, and they reveal new features, technical enhancements, and bug fixes coming to the game. Read the full article on pushsquare.com
-
-### Feature: Everything You Need to Know Ahead of the Delta Force Invitationals Grand Final
-Thu, 26 Nov 2026 17:00:00 GMT — https://www.pushsquare.com/features/everything-you-need-to-know-ahead-of-the-delta-force-invitationals-grand-final
-
-The tactical shooter’s 3-day LAN championship kicks off in Sweden this weekend - with huge in-game rewards for tuning in. After last year’s inaugural event in Hangzhou, this weekend sees the Delta Force Invitational make its first move outside Asia, as an official competitive title at DreamHack in Stockholm, Sweden, from 27th-29th November. The Grand Final of the tournament will take place on November 29th at 11am UTC+0 through to 4pm UTC+0 after three days of global competitive action. Read the full article on pushsquare.com
-
-### PS Plus Premium Members Can Try One of This Year s Best Games in a 2-Hour Trial
-Thu, 26 Nov 2026 16:30:00 GMT — https://www.pushsquare.com/news/2026/11/ps-plus-premium-members-can-try-one-of-this-years-best-games-in-a-2-hour-trial
-
-Take Star Wars: Galactic Racer for a spin. Everyone is (understandably) going gaga over GTA 6 right now, but real ones will know that 2026 has also brought us one of the best racing games of the PS5 generation — Star Wars: Galactic Racer . The arcade racing title is the debut effort from Fuse Games, and it's tremendous. If you're a PS Plus Premium member, you don't need to take my word for it. Read the full article on pushsquare.com
 
 ## Game Developer
 
@@ -243,57 +233,72 @@ The company wants to outsource more of its work… Source
 
 ## Polygon
 
-### It’s Officially the End of an Era for HBO’s The Last of Us
-Fri, 27 Nov 2026 22:31:19 GMT — https://www.polygon.com/the-last-of-us-season-3-end-finale-hbo-2027/
+### 007 First Light's Brilliant Tutorial Is a Game Direction Miracle
+Sat, 28 Nov 2026 13:00:18 GMT — https://www.polygon.com/007-first-lights-tutorial-interview-io-interactive/
 
-It's officially the end of the road for The Last of Us at HBO. While the upcoming third season was already set to conclude the show's adaptation of the second game in Naughty Dog's acclaimed PlayStation series, there was some hope it could continue on after. Those hopes have now been squashed by HBO's boss.
+How did James Bond become James Bond? Through a 1980s movie montage, of course! Come on. Everyone knows that one.
 
-### 10 New Movies to Watch This Weekend on Netflix, Prime Video, and Hulu (November 27-29)
-Fri, 27 Nov 2026 22:00:18 GMT — https://www.polygon.com/new-movies-streaming-this-weekend-netflix-november-27-29/
+### Stephen King's Near-Perfect 2-Part Thriller Is Officially Being Removed From Netflix
+Sat, 28 Nov 2026 12:00:18 GMT — https://www.polygon.com/castle-rock-leaving-netflix/
 
-Happy Thanksgiving! As expected, it’s a big one for movies . Disney’s latest, Hexed , is out in theaters. There’s also Focker-In-Law , the newest addition to the Meet the Parents franchise. The most intriguing film this weekend, though, is The Further Misadventures of Cliff Booth , which finds Quentin Tarantino continuing the story of Brad Pitt’s character from Once Upon a Time… in Hollywood through David Fincher’s lens. It at least has to be an interesting experiment in different cinematic styles.
+Widow’s Bay was one of the most discussed shows of the year. Set on a small island, the series is a mix of seemingly opposing genres, following Mayor Tom Loftis (Matthew Rhys) as he tries to reshape the cursed town of Widow’s Bay into a worthwhile vacation spot. Throughout its episodes, the series straddles the line between comedy and horror, pairing hilarious workplace banter with a horrifying cursed party. It’s a show that owes equally to Parks and Rec and the mythos of Stephen King .
 
-### 8 New TV Shows to Watch This Weekend on Netflix and Prime Video (November 27-29)
-Fri, 27 Nov 2026 21:00:18 GMT — https://www.polygon.com/new-tv-shows-streaming-this-weekend-netflix-november-27-29/
+### 12 Years Later, Hbo's Near-Perfect Vampire Series Still Has an Unwatchable Ending
+Sat, 28 Nov 2026 11:00:17 GMT — https://www.polygon.com/true-blood-series-finale-look-back/
 
-Happy Thanksgiving! There’s a lot of TV to watch this weekend, whether you’re tuning in to shows that are already airing or looking for your next binge .
+My passion for HBO’s True Blood eventually led me to visit an alleged vampire’s grave in real life. I started watching the summer before my senior year of college in 2010, and by the time I visited Mercy Brown’s grave in Exeter, Rhode Island, I was into vampires enough to get college credit for it.
 
-### Magic: The Gathering Designer Reveals 2026’s 11 Best New Commanders
-Fri, 27 Nov 2026 21:00:18 GMT — https://www.polygon.com/mtg-best-commanders-of-2026-gavin-verhey-interview/
+### Alan Ritchson's Reacher Officially Hits Major Milestone Ahead of Season 5
+Sat, 28 Nov 2026 10:30:18 GMT — https://www.polygon.com/alan-ritchson-reacher-prime-streaming-milestone/
 
-With 2026 delivering a packed release schedule for Magic: The Gathering exploring classic planes and several Universes Beyond crossovers, Commander players have had plenty of exciting new legends to build around. From returning to familiar fantasy worlds in sets like Lorwyn Eclipsed and Secrets of Strixhaven to epic crossovers like Marvel Super Heroes , The Hobbit , and Star Trek , the year brought an unprecedented wave of Commanders for casual and competitive tables alike.
+Alan Ritchson has had a busy year. Between seasons of Prime Video's Reacher , he's taken starring roles in numerous film and TV projects , including Netflix's sci-fi thriller War Machine and the action comedy Runner. But of course, his best-known role is the wandering renegade Jack Reacher, and the role has earned him praise from Amazon and MGM Studios' top executives . In a 2024 interview, Jennifer Salke, head of Amazon and MGM Studios, told The Hollywood Reporter , “ We’ll have Alan as long as he will play Jack Reacher. No end in sight for that, hopefully that’s for a very, very, very long time.”
 
-### Dune Director Admits He’s ‘Deeply Disappointed’ by Showdown With Avengers: Doomsday
-Fri, 27 Nov 2026 20:53:19 GMT — https://www.polygon.com/dune-3-avengers-doomsday-box-office-showdown-december-18/
+### 30 Years Later, Star Trek's Greatest 'Next Generation' Movie Is Officially Free to Stream
+Sat, 28 Nov 2026 10:00:17 GMT — https://www.polygon.com/star-trek-first-contact-best-next-generation-movie/
 
-Denis Villeneuve isn't thrilled about having to share a release date with Marvel's next Avengers movie. The Dune: Part Three director has admitted he's "deeply disappointed" after Disney scheduled Avengers: Doomsday for the same December release date as his upcoming sci-fi sequel. In an interview with Time , Villeneuve discussed the unusual box-office showdown between the two highly anticipated films, both of which are scheduled to open Dec. 18.
+Turning a successful television series into a movie isn't as easy as just giving the cast a bigger budget and adding in more explosions. What works on the small screen doesn't always translate to theaters, especially when filmmakers lose sight of what made audiences fall in love with the characters in the first place. Fortunately, Star Trek : First Contact understood that bigger could be better, provided the spectacle didn't come at the expense of the characters.
 
-### New Dungeon Crawler Carl Release Officially Set for 2027
-Fri, 27 Nov 2026 20:06:18 GMT — https://www.polygon.com/dungeon-crawler-carl-new-comic-series-release-date-january-2027/
+### 8 Sci-Fi Books That Get Even Better the Second Time You Read Them
+Sat, 28 Nov 2026 09:00:18 GMT — https://www.polygon.com/sci-fi-books-better-second-time/
 
-Even if you haven't read any of the books , you've probably heard of Dungeon Crawler Carl at this point. The LitRPG book series (a genre defined by its use of video game and tabletop RPG mechanics) by Matt Dinniman has become a cultural juggernaut, and it is only getting bigger. In addition to a television adaptation , Dungeon Crawler Carl is also getting another new adaptation in 2027.
+Science fiction is a genre built on far-out ideas, strange new worlds, and scientific possibilities that can fundamentally change how we understand our own. Some of the most unforgettable sci-fi novels offer just as much intrigue on a second reading as they do on the first. Whether it's a carefully constructed mystery, an intricate timeline, or a seemingly insignificant detail that takes on entirely new meaning once you know the ending, such books reward readers willing to go back for another speculative look.
 
-### Steve Rogers Steals Another Thor Power in Official New Official Avengers: Doomsday Trailer
-Fri, 27 Nov 2026 20:04:19 GMT — https://www.polygon.com/avengers-doomsday-tv-spot-steve-rogers-latveria/
+### 7 Funniest 'Far Side' Comics About Food
+Sat, 28 Nov 2026 05:00:18 GMT — https://www.polygon.com/7-funniest-far-side-comics-about-food/
 
-Avengers: Doomsday trailers have played up Thor's simmering jealousy over Steve Rogers wielding an intact Mjölnir , Thor's enchanted hammer. Steve has summoned lightning with it, like in Avengers: Endgame , and a new TV spot for Doomsday shows him utilizing another of Thor's powers.
+Anything can be the star of a Far Side comic . While most of them featured stupid humans or talking animals as their main characters, the surrealist streak in cartoonist Gary Larson sometimes gave life to inanimate objects as well. For example, there’s a strip where a jogger tells a living pair of scissors that they can no longer run together. And if scissors can be alive in The Far Side comics, just about anything can, including food.
 
-### Brainwashing Easter egg walkthrough in GTA 6
-Fri, 27 Nov 2026 20:02:54 GMT — https://www.polygon.com/gta-6-brainwashing-president-easter-egg-walkthrough/
+### 8 Classic PlayStation Games That Are Barely Playable Today
+Sat, 28 Nov 2026 03:31:15 GMT — https://www.polygon.com/classic-playstation-games-unplayable-today/
 
-The brainwashing Easter egg in Grand Theft Auto 6 is a long side mission in which you get the chance to investigate long-forgotten bunkers where a certain president spent some time (and listened to rumba) and where brainwashing experiments had taken place. Like the Vice City portal Easter egg , you'll need to go through a series of steps to finish this mission, but there's no other option if you want to learn the truth about what the government hid from you.
+If you’ve ever watched someone play an old PlayStation game and wondered why their character keeps spinning around in circles, congratulations, you’ve already met tank controls. If you’re unfamiliar, here’s your quick introduction: With tank controls, pressing up moves your character forward in whatever direction they’re facing, and pressing left or right only rotates them, so with the stick alone, you can’t sidestep or turn on a dime. That’s manageable in a hallway. It’s much less so when you’re sneaking past a guard, lining up a shot, or timing a leap across a pit, which is why the same scheme caused trouble in just about every genre during the PS1 era. These eight classic games are the hardest to go back to, whether the culprit is tank controls or something else entirely.
 
-### Black Friday 2026's 10 Best Magic: The Gathering Deals
-Fri, 27 Nov 2026 19:43:24 GMT — https://www.polygon.com/mtg-best-black-friday-2026-magic-the-gathering-deals/
+### Every Free Game This Week on Steam, Epic, and Xbox (Nov. 27-Dec. 3)
+Sat, 28 Nov 2026 03:14:12 GMT — https://www.polygon.com/free-games-right-now-steam-epic-ps-plus-nov-27-dec-3/
 
-Black Friday is here, and if you’ve been waiting to pick up a new Magic: The Gathering Commander deck, this is a good weekend to do it. Best Buy has the Fantastic Four deck for under $40, and Amazon has deals on precons from Final Fantasy and Star Trek .
+Every week, there are limited-time offers that allow players to enjoy games for free, whether as temporary or permanent additions to their digital libraries. Here's everything that frugal and curious gaming fans can enjoy between Nov. 27 and Dec. 3, so they can make the most of their week without spending a dime.
 
-### GTA 6 Officially Passes a Massive Sales Milestone Just 1 Week In
-Fri, 27 Nov 2026 18:56:45 GMT — https://www.polygon.com/gta-6-how-much-sold-week-one-rockstar-games/
+### 63 Years Later, CBS's Legendary 70-Episode Series Still Has the Only Vampire Worth Watching
+Sat, 28 Nov 2026 02:00:17 GMT — https://www.polygon.com/the-only-vampire-i-care-about-is-grandpa-munster/
 
-We might have to stop saying something sold like hotcakes and start saying something sold like Grand Theft Auto 6 . Rockstar's latest has sold about as well as we expected, with estimates after only one week putting sales at over 50 million copies . That number will only go up in the weeks and months to come, especially if a new GTA Online mode and a PC version are eventually announced, as rumored .
+It’s Fangsgiving here at Polygon, our Thanksgiving celebration of stories about fanged creatures of all types and especially vampires . I didn't want to be left out, but, to be honest, I always thought vampires were kind of dumb. They're a horror movie staple, but they’re rarely all that scary. There’s usually a romantic element to their stories that I also find tiresome . Perhaps I’ve just never seen the right vampire movies, but overall I find vampires to be pretty lame.
 
 ## PC Gamer
+
+### A purported remake of The Simpsons: Hit & Run may have been scrapped, after a developer says their project was part of 'a gaggle of cancellations'
+Sat, 28 Nov 2026 12:24:39 +0000 — https://www.pcgamer.com/gaming-industry/a-purported-remake-of-the-simpsons-hit-and-run-may-have-been-scrapped-after-a-developer-says-their-project-was-part-of-a-gaggle-of-cancellations/
+
+Earlier this year, rumours began to circulate that a remake of The Simpsons: Hit & Run was in the works, rumours which were lent further credence after Simpsons creator Matt Groening implied that a return of the PS2-era GTA clone was on the cards. Now though, it appears that this ephemeral project may have been scrapped as part of a larger swath of cancellations. On LinkedIn (via Eurogamer ) game designer Darren Evenson announced that he had been let go from New Radical Games, a studio formed from the ashes of Radical Entertainment , which developed The Simpsons: Hit & Run as well as the open-world superhero game Prototype. New Radical was rumoured to be working on a redux of Hit & Run, but it seems that, if that was indeed the case, it no longer is. "It seems that not even a fantastic project with an incredible team is immune from the current state of the industry right now, as what we were working on at New Radical Games (although mind blowingly awesome) was part of a whole gaggle of cancellations. A gaggle I say!" Evenson wrote. He then added: "Oh you silly suits with spreadsheets… will you EVER learn? If you don't make the game, you can't make the money…and if you don't make the money then you don't get the power…and… well, there's more to that quote, but I digress." As for why this post may refer to The Simpsons: Hit & Run, alongside New Radical's historical connection to the tie-in, Evenson's post contains several phrases that echo lines spoken in the TV Show. For examp
+
+### The cancelled Doom 4 was 'actually a fun game', according to a former id Software developer, but it had one big problem
+Sat, 28 Nov 2026 10:52:25 +0000 — https://www.pcgamer.com/games/fps/the-cancelled-doom-4-was-actually-a-fun-game-according-to-a-former-id-software-developer-but-it-had-one-big-problem/
+
+Before id Software created its excellent 2016 reboot of Doom , the studio was working on a more direct follow-up to its earlier demon-blasters. Doom 4 was in production between 2008 and 2011, and much like Doom 3 , followed popular trends of first-person shooters at the time. But after multiple false-starts, id Software went back to the drawing board, resulting in the glory-killing FPS that has defined the series' direction ever since. But according to one former id Software developer, Doom 4 was by no means a terrible game, and possibly should have even been released in some form. It just had one big problem—it wasn't Doom. Speaking to FRVR , former id Software principal programmer Dustin Land said that he thought Doom 4 showed a lot of promise. "I never thought there was anything wrong with that game", he explained. Unlike the 2016 reboot, Doom 4 aimed to be more of a narrative and spectacle-driven experience, channeling the approach of concurrent shooters like Call of Duty . "Playing Call of Duty but you're shooting demons is actually a fun game," Land continued. "The problem is always that it's not Doom. And so the question is always 'What's Doom'?" Yet while Doom 4 may not have been a fit for the series, Land believes that Doom 4 could have stood up on its own merits. "I thought it could've just been a new IP. It could've been sold under some other brand." Obviously, this didn't happen. After three years of trying, Doom 4 was canned, and afterward id Software spent a goo
+
+### Cyber Monday gaming mouse deals 2026
+Sat, 28 Nov 2026 10:10:17 +0000 — https://www.pcgamer.com/hardware/gaming-mice/cyber-monday-gaming-mouse-deals/
+
+It's all about Cyber Monday now in deals-land. Black Friday is receding in the rearview mirror now, and we're heading on through the weekend with the promise of fresh Cyber Monday gaming mouse deals on the horizon. We've already had some excellent discounts on our favorite rodents, but there's a chance at least one retailer has been holding back something special for this coming week's fresh sales. So, keep them peepers peeled, I know we will. 👉 All our favorite Cyber Monday PC gaming deals 👈 We're PC gamers, so the best gaming mice are our bread and butter. We spend a lot of time through the year testing the latest mice and the latest tech, so check out our guide to get an idea of what might be the right one for you. In the meantime, though, there are lots of tempting options below. Where to find the best Cyber Monday gaming mice deals Amazon: All the gaming mice you could ever want Walmart: Speedy gaming mice, superb savings Best Buy: Big name meeces with big value discounts Newegg: Big savings on big brand gaming mice Cyber Monday gaming mouse deals DeathAdder Essential | Wired: was $29.99 now $14.99 Yes, it's only rated to 6,400 DPI, and yes, it's a little light on features. But the fact you can get one of Razer's much loved DeathAdder mice for around the cost of takeout for one is undoubtedly impressive. For this kind of cash, if you've been making do with a no-name budget wonder that's in need of retirement, it's a bit of a no-brainer. Key specs: Wired | 6,400 DPI | 5
 
 ### The better version of the wireless headset I love is $40 off right now
 Sat, 28 Nov 2026 00:01:20 +0000 — https://www.pcgamer.com/hardware/the-better-version-of-the-wireless-headset-i-love-is-usd40-off-right-now/
@@ -340,21 +345,6 @@ Fri, 27 Nov 2026 14:21:18 +0000 — https://www.pcgamer.com/hardware/make-the-pc
 
 As a wise jingle once sang, holidays are coming, holidays are coming, holidays are coming. Yes, gifting season is just around the corner and Black Friday is a great time to grab some great Christmas gifting ideas for your loved ones. We're curating all the Black Friday PC gaming deals right here PC gaming is an expensive hobby, there's no getting away from it. But, while full systems, and graphics cards, and memory, and storage, are prohibitively expensive right now, there are some genuine bargains to be had from peripherals and other 'hobby adjacent' goodies, such as board games , videogame vinyl , and card games . Below is a curated list of our favorite Black Friday deals that come in under the $50/£50 price point. Just keep hitting the 'Load more' button to, well, you get the idea... Save $60.99 HyperX Cloud III | Wired We really like the Cloud III for its excellent comfort, bass response, and connectivity options—but at the time of our review, it was a bit too pricey at $100. With this discount, though, it's definitely worth considering. Key specs: 53 mm drivers | 10-21,000 Hz | Closed-back | Wired Price check: Amazon $67.11 | Best Buy $57.99 READ MORE $ 39 $99.99 Walmart deal recommended by: James Bentley • Hardware writer • 1 day ago VIEW DEAL Save $57 Razer Kiyo V2 X Disappointing at full price, but a steal at less than half price, you will struggle to find a solid 1440p webcam capable of 60 fps right now, and you will struggle even more to find a good one for less tha
 
-### Physical media is cool again, baby, so drop the needle on some videogame vinyls this Black Friday
-Fri, 27 Nov 2026 12:56:27 +0000 — https://www.pcgamer.com/hardware/physical-media-is-cool-again-baby-so-drop-the-needle-on-some-videogame-vinyls-this-black-friday/
-
-I am an absolute sucker for physical media—my bookshelves are adorned with generations of console games, I have a CD stash tucked away in my Mum's attic, and I still refuse to buy a Kindle in favour of good ol' fashioned paper and ink. And as we increasingly veer into a more digital age, I've noticed a huge uptick in people yearning to bring their hobbies and collections back into a more tangible form. Music, especially, has seen a huge resurgence in physical popularity. Y'all, my best friend is buying CDs and ripping them onto his PC. Like the good old days! And we've also seen an increasing number of videogame soundtracks make their way onto CD and vinyl, which is something that I am a huge fan of. I love music. I love videogames. I love things I can hold in my hands. It's a triple win! We're curating all the Black Friday PC gaming deals right here Unfortunately, this Black Friday hasn't brought about a ton of good deals on videogame vinyl. But that doesn't mean there aren't little offers to be found here and there. So if you're fixing to expand your physical media collection—or seeking out a gift for the videogame music lover in your life—I've got you covered. If you're looking to scoop up a few albums at once, Target is currently doing a Buy 2 Get 1 Free deal on all its music. It's got a pretty tasty library of videogame OSTs among its 49 pages of soundtrack music, such as: Rockstar Games Grand Theft Auto VI: the Album C418 Minecraft Volume Alpha Jagex Audio Team Runescap
-
-### Witcher 3 Remastered patch has lighting fixes, sign nerfs, and gets rid of a nasty werewolf bug
-Fri, 27 Nov 2026 04:27:55 +0000 — https://www.pcgamer.com/games/the-witcher/witcher-3-remastered-patch-has-lighting-fixes-sign-nerfs-and-gets-rid-of-a-nasty-werewolf-bug/
-
-If you replayed The Witcher 3 in its shiny new remastered form and got absolutely bodied by a couple of werewolf fights you thought were easier back when you had more youthful reflexes, don't worry—the problem wasn't your aging brain and hands after all. It was a bug that's been caught and exterminated in patch 5.02 . "Fixed an issue where werewolves could regenerate health too quickly on higher difficulty settings," the patch notes say, "making them impossible to defeat." Another problem some players had with The Witcher 3 Remastered was its lighting, with interiors in particular looking too dark while some other locations were washed-out flashbangs. Good news: "Fixed various lighting issues across multiple locations and cutscenes," the patch notes say, "including overly bright or dark areas, inconsistent lighting transitions and flickering." They've also "Fixed various lighting issues with hair when Path Tracing is enabled" and "Made various Path Tracing and Ray Reconstruction optimizations and visual improvements, including lighting, shadows, and water rendering." That's all positive stuff, but the balance changes to various signs and mutations will be more controversial. The Remastered version launched with buffs to Witcher signs that made them useful even if you didn't specialize in them, but it may have overdone things a little. This patch walks back some of the potential for you to dominate the entire game with an Aard build, though changes like reducing the Catalyst s
-
-### Microsoft announces it's deprecating the Telnet client in Windows, giving me a sudden flashback to when I used to use Telnet
-Fri, 27 Nov 2026 01:39:07 +0000 — https://www.pcgamer.com/software/windows/microsoft-announces-its-deprecating-the-telnet-client-in-windows-giving-me-a-sudden-flashback-to-when-i-used-to-use-telnet/
-
-In its latest update on deprecated features in Windows , Microsoft casually mentioned that "Telnet Client is deprecated and will be removed from Windows in a future release." This may not mean much to you if you didn't do a lot of computer networking in the 1990s or earlier, but the text-based protocol for remotely opening command-line interfaces was a workhorse we used for a bunch of things. It's how antique university lab computers that didn't even have Netscape Navigator installed connected to the internet, how I played text-based online games like the Discworld MUD back in the day, and how we used to connect to our routers. By default, Telnet didn't encrypt all the data it was swapping back and forth between computers, which is why it's since been replaced by tools like SSH and PowerShell. So it's not a surprise that it's being deprecated, and honestly I'm impressed that it outlived both WordPad and Cortana . A Windows feature being deprecated means that it won't be in active development and is a candidate for removal in a future update, so Telnet isn't being 86ed immediately. If you're still using it to test network connections because that's what you're used to then carry on as you were, but get ready to grumble and switch over to PowerShell when Microsoft finally does pull the plug. ]]>
-
 ## GameSpot
 
 ### Xbox Game Pass Kicks Off December With Horror, Cozy Adventures, And More
@@ -367,17 +357,12 @@ Thu, 26 Nov 2026 17:05:21 +0000 — https://www.gamespot.com/articles/rockstar-g
 
 Roughly 75% of Rockstar Games staff in the UK have voted against a formal recognition agreement with the Independent Workers' Union of Great Britain (IWGB). The news came in the wake of GTA 6 's record-breaking launch , and had the IWGB been recognized, Rockstar Games management would have been legally obligated to negotiate collective bargaining terms with the union on topics such as pay, hours, and conditions. Voting took place across two weeks, and turnout was massive, with over 93% of UK staff casting their ballot (roughly 1,544 employees). The IWGB said it was undeterred by the result and would continue working to build support among Rockstar employees. "While the result means Rockstar will not be formally required to hold regular meetings with union representatives under a recognition agreement, it does not prevent workers from continuing to organize and push for workplace improvements through the IWGB, joining the union or exercising their individual trade union rights and protections," the union said in a statement. https://www.youtube.com/watch?v=GVyCl_Euhmo The vote also comes hot on the heels of the IWGB taking Rockstar to an employment tribunal, alleging unlawful dismissal and union busting after it fired over 30 employees last year for gross misconduct over alleged leaks of confidential information. Closing submissions were wrapped up shortly before the vote results came out, and a ruling is still pending. While game dev unionizing has gained significant momentum
 
-### GTA 6 s Furry Rescue Mission Is A Little Weird, But The Rewards Are Worth It
-Thu, 26 Nov 2026 12:42:42 +0000 — https://www.gamespot.com/articles/gta-6-furry-rescue-mission-is-a-little-weird-but-the-rewards-are-worth-it/
-
-No matter what you do in GTA 6 , it pales in comparison to being a Furry in that game. Anyone looking to externalize their inner animal spirit is in danger of being hunted, and you'll find out for yourself just how much the fictional state of Leonida hates Furries when you're given the chance to save one of them from being murdered by the cops. Should you help them? Absolutely, if you want an easy payday or a new weapon for your arsenal. How to find Chase the Fox Like several other missions in GTA 6, helping out the Furry resistance appears to trigger randomly. The mission takes place after Chapter 3, on Miramar Drive in Crosstown, Vice City, and you'll want to be cruising around that area at night, between midnight and 4 AM. Once it starts, you'll see cops pull up to hunt down a Furry by the name of Chase, and if you drive up to him, you can either give him a lift or leave him to his brutal fate. Outrun the cops If you do choose to help Chase, then get ready to be hunted down by cops. You'll pick up a three-star Wanted level, which means the cops will be in mildly hot pursuit of your vehicle. Reach the parking garage Chase will direct you to a nearby parking garage, where his Furry allies are waiting. After a short standoff, they'll welcome you into their ranks as an honorary Furry. Courier the group to safety To get the law off your polyester tail, one of your new allies will take your car and use it to distract the cops. Get inside the van, and you can bring the other Furr
-
-### Mario, Pikachu, And Other Gaming Icon Balloons Won t Be Flying This Thanksgiving
-Thu, 26 Nov 2026 01:05:39 +0000 — https://www.gamespot.com/articles/mario-pikachu-and-other-gaming-icon-balloons-wont-be-flying-this-thanksgiving/
-
-New York City is no stranger to bad weather, be it blazing-hot summers, snow-packed winters, or fierce windstorms. Unfortunately for countless families who have made it a holiday tradition to turn on the TV and watch giant totems of pop culture sail in the streets of the great city, the Macy's Thanksgiving Day Parade has been officially delayed due to a forecast of rain and windstorms--a first in its 100-year history. In recent years, gaming icons have become more and more prominent during the parade. Beginning in 1993, a balloon of Sonic the Hedgehog marked the first game character to float among the procession. Since then, more characters have joined the festivities, including Mario, Pac-Man, Pikachu, and even Red the Angry Bird, among others. However, those who have followed the history of Macy's balloons know that the mix of bad weather and massive, floating objects can result in genuine danger for balloon handlers, bystanders, and objects on the streets. Rather infamously, Sonic's 1993 appearance was marred by an incident where the balloon got stuck on a lamppost, popping the balloon and injuring two bystanders. https://www.youtube.com/watch?v=DmTC0m7wQbs Other balloon bursts have proved even more catastrophic, with a series of mishaps in 1997 leading to a Cat in the Hat balloon causing injuries that left a woman comatose for days . Since then, more emphasis has rightfully been put on safety. While it might be disappointing to not be able to point at the TV and go "Mario
-
 ## Rock Paper Shotgun
+
+### What are we all playing this weekend?
+Sat, 28 Nov 2026 10:00:00 +0000 — https://www.rockpapershotgun.com/what-are-we-all-playing-this-weekend-410
+
+RPS' regular ritual of sharing the games we&rsquo;re playing this weekend has taken a slightly unsettling turn, now that this year&rsquo;s Advent Calendar Guessing Game is up and running and victory-hungry game taste estimators &ndash; you know who you are! &ndash; have begun combing them for hints at our Gee-Oh-Tee-Why picks. It feels like we&rsquo;re being watched . Which, if you&rsquo;re wondering how that differs from our usual state of being read , is colder, and a little bit chalkier. Still, maybe I can throw some of 'em off. Gosh, wasn&rsquo;t I Am Jesus Christ a banger? April&rsquo;s best, by far. They gone? Okay, here&rsquo;s what we&rsquo;re actually playing. Read more
 
 ### The PC specs for Mass Effect-like RPG Exodus are basically bearable for a blockbuster space opera in 2026
 Fri, 27 Nov 2026 17:30:00 +0000 — https://www.rockpapershotgun.com/the-pc-specs-for-mass-effect-like-rpg-exodus-are-basically-bearable-for-a-blockbuster-space-opera-in-2026
@@ -433,9 +418,4 @@ Pinball remains such an intoxicating game because it's one where you have to con
 Thu, 26 Nov 2026 18:53:30 +0000 — https://www.rockpapershotgun.com/hark-the-ghoul-is-a-victorian-gothic-dungeon-crawler-rpg-that-features-a-trench-coat-wearing-rat-man-who-wants-to-sell-you-rats-a-la-counterfeit-watches
 
 I'm a simple person. I see an anthropomorphic rat man who opens up his trench coat that is filled with regular rats in the same manner as one would with counterfeit watches in a trailer for a video game, I add it to my wishlist. There really isn't much I need in life, but that certainly fulfills those needs. And it's exactly what HARK THE GHOUL is offering, an action-adventure, dungeon crawler RPG set in a weird and nasty Victorian gothic city with an emphasis on free exploration. Read more
-
-### Warhammer 40,000: Space Marine 2's latest updates introduces a Weekly Clash mode that shakes up PvP with some constricting modifiers
-Thu, 26 Nov 2026 17:58:30 +0000 — https://www.rockpapershotgun.com/warhammer-40000-space-marine-2s-latest-updates-introduces-a-weekly-clash-mode-that-shakes-up-pvp-with-some-constricting-modifiers
-
-In as booming a monster truck rally commentator voice as you can imagine: ARE YOU READY TO GET DECIMATED??? Yes? Yippee! Because I've got some good news for you. The latest update for Warhammer 40,000: Space Marine 2 is here, appropriately dubbed the Decimation update, which adds in a new mode and more. Read more
 

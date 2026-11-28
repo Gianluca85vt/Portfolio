@@ -1,72 +1,92 @@
-# Manga — harvested 2026-11-28T00:14:18.575Z
+# Manga — harvested 2026-11-28T13:36:32.579Z
 
 ## Anime News Network
 
-### Father, I Don't Want This Marriage Volumes 1-4 K-Comic Review
-Fri, 27 Nov 2026 12:00:00 -0500 — https://www.animenewsnetwork.com/review/father-i-dont-want-this-marriage/volumes-1-4/.243392
+### Naver Webtoon's Cuts Make App Wins Google Play's Best App of the Year Award for 2026 in S. Korea
+Sat, 28 Nov 2026 08:30:00 -0500 — https://www.animenewsnetwork.com/news/2026-11-28/naver-webtoon-cuts-make-app-wins-google-play-best-app-of-the-year-award-for-2026-in-s-korea/.244076
 
-<i>Father, I Don’t Want This Marriage</i> rapidly becomes a case of misunderstandings fueling misconceptions in delightful romcom fashion, albeit with a dark underbelly.
+Cuts Make allows users to create short-form animated videos using officially licensed webtoon IP
 
-### The World's Strongest Witch ‒ Episode 8
-Fri, 27 Nov 2026 09:30:00 -0500 — https://www.animenewsnetwork.com/review/the-world-strongest-witch/episode-8/.244209
+### Singer LiSA, Voice Actor Tatsuhisa Suzuki Announce Divorce
+Sat, 28 Nov 2026 07:45:11 -0500 — https://www.animenewsnetwork.com/interest/2026-11-28/singer-lisa-voice-actor-tatsuhisa-suzuki-announce-divorce/.244275
 
-Like every prior episode, this week's <i>The World’s Strongest Witch</i> is cute and pokes fun at video games in a genuinely clever way. I’m glad it's become part of my regular routine this fall.
+2 entertainers made the announcement separately
 
-### PelleK: From Posting Anime Covers on YouTube, to Singing Skeleton Knight's Openings
-Fri, 27 Nov 2026 09:00:00 -0500 — https://www.animenewsnetwork.com/interview/2026-11-27/pellek-from-posting-anime-covers-on-youtube-to-singing-skeleton-knight-openings/.244085
+### Temppal: Overgeared PC, Mobile Game Debuts in Korea, Taiwan, Hong Kong, Macau
+Sat, 28 Nov 2026 07:30:00 -0500 — https://www.animenewsnetwork.com/news/2026-11-28/temppal-overgeared-pc-mobile-game-debuts-in-korea-taiwan-hong-kong-macau/.244240
 
-How does some guy in Norway—who doesn't speak fluent Japanese—go from doing anime covers on YouTube to actually singing anime openings?
+Game is based on <cite>Overgeared</cite> web novel, webtoon that have 1.3+ billion combined views on Kakao Page in South Korea
 
-### Ranma ½ Season 3 ‒ Episode 8
-Fri, 27 Nov 2026 08:30:00 -0500 — https://www.animenewsnetwork.com/review/ranma-season-3/episode-8/.244208
+### Korea's EBS TV Network to Premiere 5 Generative AI-Assisted Animated Series in December
+Sat, 28 Nov 2026 06:30:00 -0500 — https://www.animenewsnetwork.com/news/2026-11-28/korea-ebs-tv-network-to-premiere-5-generative-ai-assisted-animated-series-in-december/.244244
 
-With Ukyo and Tsubasa, Takahashi returns to a plot contrivance she used in her previous series, <i>Urusei Yatsura</i>
+Series were selected through broadcaster's 2026 Generative AI Animation Series Co-Production Project
 
-### Nia Liston: The Merciless Maiden ‒ Episode 8
-Fri, 27 Nov 2026 07:30:00 -0500 — https://www.animenewsnetwork.com/review/nia-liston-the-merciless-maiden/episode-8/.244172
+### Wit Studio's Original TV Anime LONA Reveals 7 More Cast Members, Confirms April 2027 Debut
+Sat, 28 Nov 2026 05:30:00 -0500 — https://www.animenewsnetwork.com/news/2026-11-28/wit-studio-original-tv-anime-lona-reveals-7-more-cast-members-confirms-april-2027-debut/.244266
 
-I love that this silly show can make me feel so seen.
+Shōya Chiba, Chō, Yumi Uchiyama, Junichi Suwabe, more join cast for Takashi Katagiri's original anime
 
-### Pokémon Anime Gets New Season Featuring Liko, Roy in October 2027
-Fri, 27 Nov 2026 06:45:46 -0500 — https://www.animenewsnetwork.com/news/2026-11-27/pokemon-anime-gets-new-season-featuring-liko-roy-in-october-2027/.244257
+### Living It Up in Another World Until I Get Bored Anime Announces Ending Song, January Debut
+Sat, 28 Nov 2026 05:04:43 -0500 — https://www.animenewsnetwork.com/news/2026-11-28/living-it-up-in-another-world-until-i-get-bored-anime-announces-ending-song-january-debut/.244273
 
-Separate new <cite>Pokémon</cite> program to air starting on January 8
+Sumina Maruyama creates song as her 1st anime tie-in
 
-### Gero Performs Opening Theme for Welcome to Demon School! Iruma-kun: IruMafia Edition TV Anime
-Fri, 27 Nov 2026 06:16:41 -0500 — https://www.animenewsnetwork.com/news/2026-11-27/gero-performs-opening-theme-for-welcome-to-demon-school-iruma-kun-irumafia-edition-tv-anime/.244256
+### Medaka Kuroiwa is Impervious to My Charms Season 2 Reveals Song Artists, January 5 Debut in Video
+Sat, 28 Nov 2026 04:48:56 -0500 — https://www.animenewsnetwork.com/news/2026-11-28/medaka-kuroiwa-is-impervious-to-my-charms-season-2-reveals-song-artists-january-5-debut-in-video/.244272
 
-12-episode spinoff series debuts on January 4
+Virtual YouTuber duo HIMEHINA, Straight Angeli idols perform opening, ending songs
 
-### Red Cat Ramen Anime's 2nd Season Reveals Main Promo Video, January 10 Debut
-Fri, 27 Nov 2026 05:57:31 -0500 — https://www.animenewsnetwork.com/news/2026-11-27/red-cat-ramen-anime-2nd-season-reveals-main-promo-video-january-10-debut/.244255
+### Gundam Seed Freedom Zero Anime's Trailer Unveils Theme Songs
+Sat, 28 Nov 2026 04:28:57 -0500 — https://www.animenewsnetwork.com/news/2026-11-28/gundam-seed-freedom-zero-anime-trailer-unveils-theme-songs/.244270
 
-Rikon Densetsu, Hana Hope perform theme songs
+Takanori Nishikawa with t.komuro, See-Saw perform opening, ending songs
 
-### The Cat and the Dragon Anime's 2nd Season Reveals January Debut, More Cast in 1st Promo Video
-Fri, 27 Nov 2026 05:31:14 -0500 — https://www.animenewsnetwork.com/news/2026-11-27/the-cat-and-the-dragon-anime-2nd-season-reveals-january-debut-more-cast-in-1st-promo-video/.244253
+### The Eminence in Shadow: Lost Echoes Film Reveals Trailer, Visual, May 2027 Debut, New Cast Member
+Sat, 28 Nov 2026 04:00:00 -0500 — https://www.animenewsnetwork.com/news/2026-11-28/the-eminence-in-shadow-lost-echoes-film-reveals-trailer-visual-may-2027-debut-new-cast-member/.244265
 
-Emiri Iwai, Satoshi Hino, more join cast; Harutya performs opening theme
+HIDIVE distributes film in N. America in 2027
 
-### Inherit the Winds TV Anime Reveals January 10 Debut in Video
-Fri, 27 Nov 2026 05:14:01 -0500 — https://www.animenewsnetwork.com/news/2026-11-27/inherit-the-winds-tv-anime-reveals-january-10-debut-in-video/.244248
+### 'Noa Is My Senior, and My Friend' TV Anime Reveals Teaser Video
+Sat, 28 Nov 2026 04:00:00 -0500 — https://www.animenewsnetwork.com/news/2026-11-28/noa-is-my-senior-and-my-friend-tv-anime-reveals-teaser-video/.244268
 
-Main promo video also previews opening theme song
+Anime based on Enma Akiyama's manga premieres in 2027
 
-### Odekake Kozame Gets 1st Stop-Motion Short
-Fri, 27 Nov 2026 04:13:17 -0500 — https://www.animenewsnetwork.com/news/2026-11-27/odekake-kozame-gets-1st-stop-motion-short/.244247
+### Webtoon-Based Live-Action Series Portraits of Delusion Sets January 6 Premiere on Disney+
+Sat, 28 Nov 2026 02:30:00 -0500 — https://www.animenewsnetwork.com/news/2026-11-28/webtoon-based-live-action-series-portraits-of-delusion-sets-january-6-premiere-on-disney/.244246
 
-Short debuted on Friday
+Series set in 1930s colonial Korea follows artist fleeing authorities who takes commission to paint portrait of owner of mysterious hotel
 
-### Monogatari Off & Monster Season Anime's New Episode Airs on December 31
-Fri, 27 Nov 2026 04:10:25 -0500 — https://www.animenewsnetwork.com/news/2026-11-27/monogatari-off-and-monster-season-anime-new-episode-airs-on-december-31/.244241
+### New Live-Action Hana-Kimi Series Unveils More Cast, New Trailer
+Fri, 27 Nov 2026 19:18:43 -0500 — https://www.animenewsnetwork.com/news/2026-11-27/new-live-action-hana-kimi-series-unveils-more-cast-new-trailer/.244263
 
-Mulasaki Ima performs theme song
+Kei Hosogai, Miu Arai, Ryōko Yūi, Yūto Adachi join series debuting next Saturday
 
 ## Crunchyroll News
 
 _Nothing in the last 48 hours._
 
 ## Anime Corner
+
+### Medaka Kuroiwa Is Impervious to My Charms Season 2 Unveils New Visual, Trailer, Theme Song Artists
+Sat, 28 Nov 2026 11:56:32 GMT — https://animecorner.me/medaka-kuroiwa-is-impervious-to-my-charms-season-2-unveils-new-visual-trailer-theme-song-artists/
+
+Medaka Kuroiwa Is Impervious to My Charms Season 2 unveiled a new visual and&hellip;
+
+### Noa Is My Senior and My Friend Anime Unveils Teaser Trailer
+Sat, 28 Nov 2026 11:44:13 GMT — https://animecorner.me/noa-is-my-senior-and-my-friend-anime-unveils-teaser-trailer/
+
+Noa Is My Senior and My Friend anime unveiled a teaser trailer on Saturday.&hellip;
+
+### LiSA and Tatsuhisa Suzuki Announce Divorce
+Sat, 28 Nov 2026 10:47:48 GMT — https://animecorner.me/lisa-and-tatsuhisa-suzuki-announce-divorce/
+
+Japanese singer and artist LiSA and voice actor Tatsuhisa Suzuki released a statement on&hellip;
+
+### The Eminence in Shadow: Lost Echoes Reveals Main Visual and Trailer, HIDIVE Confirms 2027 Release and Ongoing Production
+Sat, 28 Nov 2026 09:00:00 GMT — https://animecorner.me/the-eminence-in-shadow-lost-echoes-reveals-main-visual-and-trailer-hidive-confirms-2027-release-and-ongoing-production/
+
+The Eminence in Shadow: Lost Echoes reveals new main visual and trailer, HIDIVE confirms it will distribute the anime film internationally in 2027.
 
 ### Fall 2026 Anime Rankings – Week 8
 Fri, 27 Nov 2026 12:30:00 GMT — https://animecorner.me/fall-2026-anime-rankings-week-8/
@@ -78,17 +98,27 @@ Thu, 26 Nov 2026 15:33:37 GMT — https://animecorner.me/killer-shark-in-another
 
 An anime adaptation of Killer Shark in Another World manga by Kuboken has been&hellip;
 
-### Fool Night Now Streaming, Creditless Opening Featuring Tempalay Released
-Thu, 26 Nov 2026 09:41:42 GMT — https://animecorner.me/fool-night-releases-creditless-opening-featuring-tempalay-ahead-of-todays-netflix-premiere/
-
-FOOL NIGHT anime has released its creditless opening sequence ahead of the series’ worldwide Netflix premiere today (November 26, 2026).
-
-### Black Clover Season 2 Episode 9 Preview Images Show Yuno vs Zenon
-Thu, 26 Nov 2026 08:33:03 GMT — https://animecorner.me/black-clover-season-2-episode-9-preview-images-show-yuno-vs-zenon/
-
-Black Clover Season 2 has released preview images and synopsis for Episode 9 (Episode 179 overall) ahead of its November 30 premiere.
-
 ## MyAnimeList News
+
+### Singer LiSA and Voice Actor Tatsuhisa Suzuki Announce Divorce
+Sat, 28 Nov 2026 03:34:09 -0800 — https://myanimelist.net/news/74991913?_location=rss
+
+Singer LiSA and voice actor Tatsuhisa Suzuki announced on Saturday that they have divorced after nearly seven years of marriage. The announcements were made through separate statements on their respective official websites. In her statement, LiSA wrote, "After repeated discussions based on mutual respect and consideration, this is the conclusion we reached together." She also expressed her gratitude to Suzuki, saying, "I am sincerely grateful for all the efforts he has made for o...
+
+### LONA Announces Additional Cast
+Sat, 28 Nov 2026 02:57:48 -0800 — https://myanimelist.net/news/74991843?_location=rss
+
+The official website for the LONA (Laboratory of Optics and Neural Analysis) original television anime announced additional cast on Saturday. The sci-fi original anime is scheduled to premiere in April 2027 on 28 MBS and TBS-affiliated stations in the Super Animeism TURBO programming block. Cast Yamabuki: Hirofumi Nojima (Hidarikiki no Eren) Raimu: Shouya Chiba (Kill Ao) Negishi: Cho (Trigun Stargaze) Ginnezu: Junichi Suwabe (Black Torch) Benifuji: Asaki Yuikawa (Eris no Seihai) Kujirai: Hiroki...
+
+### Kidou Senshi Gundam SEED Freedom Zero Reveals Production Staff, Theme Song, Main Trailer
+Sat, 28 Nov 2026 02:02:20 -0800 — https://myanimelist.net/news/74991767?_location=rss
+
+The official website for the Kidou Senshi Gundam SEED Freedom Zero (Mobile Suit Gundam SEED Freedom Zero) revealed production staff, theme songs, a main visual (pictured), and the main promotional video on Saturday. The prequel anime movie to Kidou Senshi Gundam SEED Freedom (Mobile Suit Gundam SEED Freedom) is scheduled to premiere in Japanese theaters on January 15, 2027. Staff Director: Mitsuo Fukuda (Kidou Senshi Gundam SEED Freedom) Screenplay: Mitsuo Fukuda, Chiaki Morosawa (Kidou Senshi G...
+
+### Kage no Jitsuryokusha ni Naritakute! Movie: Zankyou-hen Reveals Additional Cast, Staff, Main Trailer, May 2027 Premiere
+Sat, 28 Nov 2026 01:05:16 -0800 — https://myanimelist.net/news/74991633?_location=rss
+
+The Shadow s Gathering 4th Anniversary special livestream event revealed additional cast, staff, a key visual (pictured), and the main trailer for the Kage no Jitsuryokusha ni Naritakute! Movie: Zankyou-hen (The Eminence in Shadow: Lost Echoes) sequel film on Saturday. The movie adapting Daisuke Aizawa s comedy fantasy light novel is scheduled to open in Japanese theaters in May 2027. Cast Cid Kagenou: Seiichirou Yamashita (Horimiya) Beta: Inori Minase (Re:Zero kara Hajimeru Isekai Sei...
 
 ### Kaze wo Tsugumono Reveals Additional Staff, Second Promo
 Fri, 27 Nov 2026 03:24:16 -0800 — https://myanimelist.net/news/74987772?_location=rss
@@ -120,34 +150,14 @@ Thu, 26 Nov 2026 07:39:48 -0800 — https://myanimelist.net/news/74984559?_locat
 
 Production company Kadokawa opened an official website for a television anime adaptation of Kuboken s Isekai Kuimetsu no Same (Killer Shark in Another World) on Thursday, revealing the main staff, a teaser visual (pictured), and teaser promotional video. Staff Director: Shigeru Fukase (Shin Shinka no Mi: Shiranai Uchi ni Kachigumi Jinsei) Series Composition, Script: Shigeru Murakoshi (Ballpark de Tsukamaete!) Character Design: Sou Ikuyama (Watashi wo Tabetai, Hitodenashi) Shark Design: Iroh...
 
-### Arcanadea Unveils Additional Cast Pair
-Thu, 26 Nov 2026 01:36:50 -0800 — https://myanimelist.net/news/74983748?_location=rss
-
-The official website for a television anime adaptation of Arcanadea model series unveiled an additional cast pair on Thursday. The anime series will premiere in January 2027 on TV Asahi s NUMAnimation programming block and BS Asahi. Voice actress Mao Ichimichi (Sakamoto Days) and Ai Kakuma (Dragon Ball Daima) are joining the cast as Elmeda and Sophiela, respectively. Keiichirou Kawaguchi (Spy Kyoushitsu) is directing the anime at Yokohama Animation Lab. Atsuhiro Tomioka (Sentai Red Isekai...
-
-### Supporting Cast Pair for Fool Night Announced
-Thu, 26 Nov 2026 01:16:40 -0800 — https://myanimelist.net/news/74983696?_location=rss
-
-The official website of the Fool Night original net anime announced a supporting cast pair on Thursday. The anime adapting Kasumi Yasuda s sci-fi drama manga is streaming worldwide exclusively on Netflix, with all 12 episodes released simultaneously on November 26. Voice actors Nobuo Tobita (Cyberpunk: Edgerunners 2) and Akiko Yajima (Hanyou no Yashahime: Sengoku Otogizoushi) are joining in the anime as Outarou Kuudai and Shiika Izumi, respectively. Voice actress Yumiko Kobayashi (Ibitte Ko...
-
-### Main Cast for Monster Strike: Mera×Death - Shinigami to Boku no Ijou na Koi Announced
-Thu, 26 Nov 2026 01:03:38 -0800 — https://myanimelist.net/news/74983668?_location=rss
-
-The official website of the Monster Strike: Mera&times;Death - Shinigami to Boku no Ijou na Koi (Mera&times;Death: The Unusual Love Between Me and the Grim Reaper) television anime announced the main cast on Thursday. The anime series is scheduled to premiere on Tokyo MX and other stations on January 5. Cast Mera Kagari: Kaito Ishikawa (Seishun Buta Yarou wa Bunny Girl Senpai no Yume wo Minai) Thirteen: Shion Wakayama (Dandadan) Mizuki Kagari: Hana Hishikawa (Sayonara Lara) Renge: Misaki Kuno (3...
-
-### Sasaki to Pii-chan Season 2 Unveils Additional Cast
-Wed, 25 Nov 2026 18:45:25 -0800 — https://myanimelist.net/news/74983014?_location=rss
-
-The official website for the television anime adaptation of Buncololi&rsquo;s Sasaki to Pii-chan (Sasaki and Peeps) reveals additional cast on Wednesday. The anime series premiered on October 7 and is currently airing on AT-X, Tokyo MX and BS Nippon Television, with the first episode broadcasting as a one-hour special. Cast Magical Pink: Inori Minase (Dungeon ni Deai wo Motomeru no wa Machigatteiru Darou ka) Magical Red: Sumire Uesaka (Urusei Yatsura (2022)) Magical Blue: Akira Sekine (Nisekoi)...
-
 ## Otaku USA
 
 _Nothing in the last 48 hours._
 
 ## Anime UK News
 
-### Smoking Behind the Supermarket with You Volume 8 Review
-Thu, 26 Nov 2026 10:00:34 +0000 — https://animeuknews.net/2026/11/smoking-behind-the-supermarket-with-you-volume-8-review/
+### Sword of the Demon Hunter Review
+Sat, 28 Nov 2026 10:00:17 +0000 — https://animeuknews.net/2026/11/sword-of-the-demon-hunter-review/
 
-Something has definitely changed in the relationship between fellow after-work smokers, salaryman Sasaki and supermarket cashier Miss Tayama...
+Broken oaths. Demons. Cursed Prophecies. A tragic hero on an endless quest.
 
