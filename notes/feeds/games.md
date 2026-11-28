@@ -1,8 +1,18 @@
-# Games — harvested 2026-11-28T13:36:32.579Z
+# Games — harvested 2026-11-28T21:20:12.895Z
 
 ## Eurogamer
 
-### It looks like GTA 6's Jason and Mandy might have had a history after all
+### No Man's Sky's QSSR upgrade on PS5 is "night and day", says Hello Games developer
+Sat, 28 Nov 2026 18:02:30 +0000 — https://www.eurogamer.net/no-mans-sky-qssr-ps5-upscaling-hello-games
+
+Hello Games has confirmed that its procedurally generated space sim, No Man's Sky , is getting a major visual upgrade on PS5 as it swaps its existing upscaling for Sony's new Quick Spectral Super Resolution (QSSR) tech. Read more
+
+### Call of Duty movie will "probably" feature Captain Price
+Sat, 28 Nov 2026 16:33:40 +0000 — https://www.eurogamer.net/call-of-duty-movie-captain-price-peter-berg
+
+Captain Price will "probably" pop up in the upcoming Call of Duty film. Read more
+
+### An easy-to-miss GTA 6 scene sheds new light on Mandy and Jason
 Sat, 28 Nov 2026 13:05:00 +0000 — https://www.eurogamer.net/gta-6-jason-mandy-history-lucia-meditation-dialogue
 
 Warning: spoilers for GTA 6 follow. Read more
@@ -52,16 +62,6 @@ Fri, 27 Nov 2026 16:46:00 +0000 — https://www.eurogamer.net/gta-outside-usa-un
 
 Would Rockstar really set a future Grand Theft Auto game outside of the United States? The concept's been mooted recently, particularly in reporting on a recent Rockstar interview with The Guardian , where co-studio head Rob Nelson quipped: "Never say never." But speaking to Eurogamer in another interview since then, I would say it's unlikely. Read more
 
-### Hollow Knight: Silksong's first big expansion, Sea of Sorrow, comes out in two weeks - and seems to include a fishing minigame
-Fri, 27 Nov 2026 15:16:10 +0000 — https://www.eurogamer.net/hollow-knight-silksongs-first-big-expansion-sea-of-sorrows-comes-out-in-two-weeks-and-seems-to-include-a-fishing-minigame
-
-Hollow Knight: Silksong developer Team Cherry debuted a special 'Cherry Time Special Presentation' today (27th November), with the aim of bringing more information to light about the game's first big DLC offering, Sea of Sorrows, but also provide a nice little springboard for some other indie titles. Read more
-
-### If you're not using Auto Drive and Cinematic Camera in GTA 6, you're missing out on some of the best experiences in the game
-Fri, 27 Nov 2026 14:43:00 +0000 — https://www.eurogamer.net/gta-6-cinematic-camera-hidden-gem
-
-Spoilers for Chapter 1-3 of GTA 6 follow. Read more
-
 ## GamesIndustry.biz
 
 ### One week on, here's the impact GTA 6's launch had on the industry so far
@@ -94,26 +94,16 @@ Fri, 27 Nov 2026 09:24:20 +0000 — https://www.gamesindustry.biz/modern-warfare
 
 While October saw only a few new releases, the launch of Call of Duty: Modern Warfare 4 significantly increased revenue for game launcher Call of Duty HQ, moving it to first place on Newzoo's PC charts and second on console within a week. Read more
 
-### "This was unlike anything else we've ever seen before" - but GTA 6's success is limited by the console install base, and its future rests on PC
-Thu, 26 Nov 2026 16:53:20 +0000 — https://www.gamesindustry.biz/this-was-unlike-anything-else-weve-ever-seen-before-but-gta-6s-success-is-limited-by-the-console-install-base-and-its-future-rests-on-pc
-
-That GTA 6 was going to be a hit was never in doubt, and the glowing reviews that arrived as the copies finally unlocked on the 18th ensured it. The scale of its success still managed to surprise, though: 32.5 million copies and revenue of $3.79b on the first day , surpassing all expectations. Analysts talking to GamesIndustry.biz have commended the game's unprecedented attach rate, but say that with the console install base limited, the currently-unconfirmed PC release is the chief scale opportunity. Read more
-
-### Staff at Grand Theft Auto maker Rockstar vote against union recognition deal
-Thu, 26 Nov 2026 16:46:30 +0000 — https://www.gamesindustry.biz/staff-at-grand-theft-auto-maker-rockstar-vote-against-union-recognition-deal
-
-Workers at Grand Theft Auto maker Rockstar Games have voted against a union recognition deal. Read more
-
-### Nearly 500 new members joined Women in Games Ambassador Programme over the past year
-Thu, 26 Nov 2026 14:59:10 +0000 — https://www.gamesindustry.biz/nearly-500-new-members-joined-women-in-games-ambassador-programme-over-the-past-year
-
-Almost 500 people from 71 countries joined the Women in Games Individual Ambassador Programme over the past year, with 14 countries represented for the first time since its founding in 2016. Read more
-
 ## VG247
 
 _Nothing in the last 48 hours._
 
 ## Push Square
+
+### Poll: Are You Happy with Your PS Plus Essential Games for December 2026?
+Sat, 28 Nov 2026 16:00:00 GMT — https://www.pushsquare.com/features/poll-are-you-happy-with-your-ps-plus-essential-games-for-december-2026
+
+Plus or minus? Well, here we are. This is the final PS Plus Essential poll of 2026, and I'm left wondering where the last 12 months have gone! Looking back on PS Plus' offerings over the course of the year, it's been a fairly strong period for the subscription service. Most of these polls have been somewhat positive — although there have also been a few months where the negativity's really ramped up. Read the full article on pushsquare.com
 
 ### Guide: These 25+ PS5 & PS Plus Games Are Coming Out Next Week (30th-6th December)
 Sat, 28 Nov 2026 12:00:00 GMT — https://www.pushsquare.com/guides/these-25plus-ps5-and-ps-plus-games-are-coming-out-next-week-30th-6th-december
@@ -170,16 +160,31 @@ Fri, 27 Nov 2026 13:45:00 GMT — https://www.pushsquare.com/news/2026/11/life-h
 
 Worked on game for almost a decade. Manni L. Perez – the actress who plays Lucia in GTA 6 – has thanked fans for their support in her first message since the game’s release last week. The star – who’s rapidly approaching one million subscribers on Instagram – revealed that bringing the protagonist to life took almost a decade of work, and that it’s been a “whirlwind” since the title’s release on 19th November. Read the full article on pushsquare.com
 
-### GTA 6 s Car Physics Were Tuned by a Gran Turismo Pro
-Fri, 27 Nov 2026 01:00:00 GMT — https://www.pushsquare.com/news/2026/11/gta-6s-car-physics-were-tuned-by-a-gran-turismo-pro
-
-From GT to GTA. Rockstar hired a former Gran Turismo pro to help master the car handling in GTA 6 . Lewis Bentley, a 2018 GT World Series Finalist , says he spent the last three-and-a-half years with the studio’s physics team, working on how the cars feel to drive. Read the full article on pushsquare.com
-
 ## Game Developer
 
 _Nothing in the last 48 hours._
 
 ## VGC
+
+### GTA 6 The Cartel Heist walkthrough: How to get the Perfect Heist ending and save Nicole
+Sat, 28 Nov 2026 19:20:51 +0000 — https://www.videogameschronicle.com/guide/gta-6-the-cartel-heist-walkthrough-save-nicole-perfect-ending/
+
+How to get the Perfect Heist ending and save Nicole in The Cartel Heist… Source
+
+### All Paranormal and Creepy missions in GTA 6
+Sat, 28 Nov 2026 16:10:06 +0000 — https://www.videogameschronicle.com/guide/all-paranormal-and-creepy-missions-in-gta-6/
+
+All of GTA 6's weird and creepy missions… Source
+
+### GTA 6: All Peewees Billboard locations, rewards
+Sat, 28 Nov 2026 15:42:21 +0000 — https://www.videogameschronicle.com/guide/gta-6-peewees-billboard-locations-rewards/
+
+How to find every Peewees Billboard location and get all possible rewards in Grand Theft Auto 6… Source
+
+### GTA 6 Brainwashing questline walkthrough: How to get a permanent Focus boost
+Sat, 28 Nov 2026 15:38:38 +0000 — https://www.videogameschronicle.com/guide/gta-6-brainwashing-questline-walkthrough-how-to-get-a-permanent-focus-boost/
+
+How to start the brainwashing Easter egg in GTA 6… Source
 
 ### GTA 6: All Unique Snapmatic Animal locations for Bret
 Fri, 27 Nov 2026 20:05:07 +0000 — https://www.videogameschronicle.com/guide/gta-6-all-unique-snapmatic-animal-locations-bret/
@@ -211,79 +216,104 @@ Fri, 27 Nov 2026 14:15:44 +0000 — https://www.videogameschronicle.com/blog/pod
 
 Plus: Rez turns 25 and Sonic music is back up for debate… Source
 
-### GTA 6 Hell Mission Guide: How to get a permanent health boost
-Fri, 27 Nov 2026 14:07:57 +0000 — https://www.videogameschronicle.com/guide/gta-6-hell-mission-guide-how-to-get-a-permanent-health-boost/
-
-Go to hell and get this health upgrade in GTA 6… Source
-
-### GTA 6 President s Bunker questline walkthrough: All Locations, Codes, Puzzles and Rewards
-Fri, 27 Nov 2026 13:50:40 +0000 — https://www.videogameschronicle.com/guide/gta-6-presidents-bunker-questline-walkthrough-all-locations-codes-puzzles-and-rewards/
-
-How to complete the President's Bunker mission in GTA 6… Source
-
-### The Simpsons Hit Run remake may have been cancelled as developer seemingly hints they were working on it
-Fri, 27 Nov 2026 12:53:49 +0000 — https://www.videogameschronicle.com/news/the-simpsons-hit-run-remake-may-have-been-cancelled-as-developer-drops-hints-they-were-working-on-it/
-
-Speculation surrounding a remake has been rife since Matt Groening suggested it was coming… Source
-
-### Story of Seasons and Rune Factory developer Marvelous is offering early retirement as it tries to cut 65 jobs
-Fri, 27 Nov 2026 11:59:25 +0000 — https://www.videogameschronicle.com/news/story-of-seasons-and-rune-factory-developer-marvelous-is-offering-early-retirement-as-it-tries-to-cut-65-jobs/
-
-The company wants to outsource more of its work… Source
-
 ## Polygon
 
-### 007 First Light's Brilliant Tutorial Is a Game Direction Miracle
-Sat, 28 Nov 2026 13:00:18 GMT — https://www.polygon.com/007-first-lights-tutorial-interview-io-interactive/
+### Fortnite Pirate Shop Token Gets Highest Odds Yet Ahead of End of Chapter Live Event
+Sat, 28 Nov 2026 20:00:17 GMT — https://www.polygon.com/fortnite-pirate-shop-token-odd-boost-out-of-time-event/
 
-How did James Bond become James Bond? Through a 1980s movie montage, of course! Come on. Everyone knows that one.
+Fortnite 's mini-season comes to an end next Saturday with the Out of Time live event. This will be one for the ( Fortnite ) history books. The Mega Chest that's been taking up a big chunk of the map for weeks now will finally open. Even more exciting than that will be the revelation of the mystery artist behind the Captain X mask. This will all take place during a one-time musical event, the perfect way to transition to Chapter 8.
 
-### Stephen King's Near-Perfect 2-Part Thriller Is Officially Being Removed From Netflix
-Sat, 28 Nov 2026 12:00:18 GMT — https://www.polygon.com/castle-rock-leaving-netflix/
+### 2026's Best Silksong Replacement Is Officially A Hit On Steam
+Sat, 28 Nov 2026 19:12:42 GMT — https://www.polygon.com/well-dweller-silksong-replacement/
 
-Widow’s Bay was one of the most discussed shows of the year. Set on a small island, the series is a mix of seemingly opposing genres, following Mayor Tom Loftis (Matthew Rhys) as he tries to reshape the cursed town of Widow’s Bay into a worthwhile vacation spot. Throughout its episodes, the series straddles the line between comedy and horror, pairing hilarious workplace banter with a horrifying cursed party. It’s a show that owes equally to Parks and Rec and the mythos of Stephen King .
+After a long, long wait, Hollow Knight: Silksong finally launched a year ago, and we're already getting DLC soon with December's Sea of Sorrows expansion . But you shouldn't let your anticipation overlook one of the best Metroidvanias of 2026: Well Dweller , from developer Kyle Thompson. Following its September release, Well Dweller is currently sitting at 98% "overwhelmingly positive" reviews on Steam based on more than 2,000 reviews.
 
-### 12 Years Later, Hbo's Near-Perfect Vampire Series Still Has an Unwatchable Ending
-Sat, 28 Nov 2026 11:00:17 GMT — https://www.polygon.com/true-blood-series-finale-look-back/
+### Opinion: 'Godzilla Minus Zero' Features the Wrong Godzilla Monster
+Sat, 28 Nov 2026 19:00:17 GMT — https://www.polygon.com/godzilla-minus-zero-ghidorah-wrong-monster-biollante-opinion/
 
-My passion for HBO’s True Blood eventually led me to visit an alleged vampire’s grave in real life. I started watching the summer before my senior year of college in 2010, and by the time I visited Mercy Brown’s grave in Exeter, Rhode Island, I was into vampires enough to get college credit for it.
+Life is all about the choices you make. On Nov. 19, I chose to go to the cinema to watch Godzilla: Minus Zero instead of playing GTA 6 . I regret it. I expected a sequel to Takashi Yamazaki’s somber, tragic reflection on loss, trauma, and violence in Godzilla: Minus One . Instead, I got the next entry in the Monsterverse franchise.
 
-### Alan Ritchson's Reacher Officially Hits Major Milestone Ahead of Season 5
-Sat, 28 Nov 2026 10:30:18 GMT — https://www.polygon.com/alan-ritchson-reacher-prime-streaming-milestone/
+### Every Eevee Evolution, Ranked From Worst To Best
+Sat, 28 Nov 2026 18:48:26 GMT — https://www.polygon.com/best-eevee-evolutions-ranked/
 
-Alan Ritchson has had a busy year. Between seasons of Prime Video's Reacher , he's taken starring roles in numerous film and TV projects , including Netflix's sci-fi thriller War Machine and the action comedy Runner. But of course, his best-known role is the wandering renegade Jack Reacher, and the role has earned him praise from Amazon and MGM Studios' top executives . In a 2024 interview, Jennifer Salke, head of Amazon and MGM Studios, told The Hollywood Reporter , “ We’ll have Alan as long as he will play Jack Reacher. No end in sight for that, hopefully that’s for a very, very, very long time.”
+Eevee, the adorable Normal-type Pokémon first introduced in Pokémon Red and Blue , has become something of an unofficial second mascot for the franchise, thanks to its supreme cuteness and near-ubiquity throughout the mainline games. Beyond that, Eevee's ability to evolve into a whopping eight distinct forms (or Eeveelutions, as they're affectionately known), each with a different typing, makes it something of a blank canvas for exploring different battle styles and strategies.
 
-### 30 Years Later, Star Trek's Greatest 'Next Generation' Movie Is Officially Free to Stream
-Sat, 28 Nov 2026 10:00:17 GMT — https://www.polygon.com/star-trek-first-contact-best-next-generation-movie/
+### 10 Games With Permadeath That Are 10/10 Masterpieces
+Sat, 28 Nov 2026 18:31:46 GMT — https://www.polygon.com/best-games-with-permadeath/
 
-Turning a successful television series into a movie isn't as easy as just giving the cast a bigger budget and adding in more explosions. What works on the small screen doesn't always translate to theaters, especially when filmmakers lose sight of what made audiences fall in love with the characters in the first place. Fortunately, Star Trek : First Contact understood that bigger could be better, provided the spectacle didn't come at the expense of the characters.
+There’s something reassuring about knowing you can pick up some extra lives in a video game, ever since the days of Super Mario Bros. and Pac-Man . When your character dies, the action resumes right where you left off — or pretty close to it. You don’t lose much progress. Things can continue largely as they were.
 
-### 8 Sci-Fi Books That Get Even Better the Second Time You Read Them
-Sat, 28 Nov 2026 09:00:18 GMT — https://www.polygon.com/sci-fi-books-better-second-time/
+### Shrek 5 Teaser Officially Reveals New Look, and Fans Are Divided
+Sat, 28 Nov 2026 18:10:07 GMT — https://www.polygon.com/shrek-5-teaser-animation-fans-divided/
 
-Science fiction is a genre built on far-out ideas, strange new worlds, and scientific possibilities that can fundamentally change how we understand our own. Some of the most unforgettable sci-fi novels offer just as much intrigue on a second reading as they do on the first. Whether it's a carefully constructed mystery, an intricate timeline, or a seemingly insignificant detail that takes on entirely new meaning once you know the ending, such books reward readers willing to go back for another speculative look.
+Shrek 5 was announced in the summer of 2024 and initially scheduled to release in July 2026. After a couple of delays, DreamWorks settled on a summer 2027 launch for Shrek 5 . With only a few months to go until its release, fans are eager to learn more about how life has been treating the inhabitants of the swamp.
 
-### 7 Funniest 'Far Side' Comics About Food
-Sat, 28 Nov 2026 05:00:18 GMT — https://www.polygon.com/7-funniest-far-side-comics-about-food/
+### Fire Emblem: Fortune’s Weave’s Fan-Favorite Hero Is Definitely a Secret Vampire
+Sat, 28 Nov 2026 18:01:18 GMT — https://www.polygon.com/fire-emblem-fortunes-weave-dietrich-vampire/
 
-Anything can be the star of a Far Side comic . While most of them featured stupid humans or talking animals as their main characters, the surrealist streak in cartoonist Gary Larson sometimes gave life to inanimate objects as well. For example, there’s a strip where a jogger tells a living pair of scissors that they can no longer run together. And if scissors can be alive in The Far Side comics, just about anything can, including food.
+Ever since the release of Fire Emblem: Fortune’s Weave back in September, fans of the series have been arguing about which of the Four Flame Lords they like best. For my money, it’s Dietrich. That’s mostly because his route features the best supporting cast (i.e. Fabio and Esmeralda) and includes the most lore that connects to Three Houses . I also prefer Dietrich because I’m 100% convinced that he is a vampire, even if Fortune’s Weave never comes out and says so explicitly. In honor of Polygon’s annual Fangsgiving extravaganza, here are five reasons why Dietrich is totally a vampire.
 
-### 8 Classic PlayStation Games That Are Barely Playable Today
-Sat, 28 Nov 2026 03:31:15 GMT — https://www.polygon.com/classic-playstation-games-unplayable-today/
+### Persona Studio Director Wants Younger Developers To Help Shape Persona 6
+Sat, 28 Nov 2026 17:21:43 GMT — https://www.polygon.com/persona-6-next-generation-of-devs/
 
-If you’ve ever watched someone play an old PlayStation game and wondered why their character keeps spinning around in circles, congratulations, you’ve already met tank controls. If you’re unfamiliar, here’s your quick introduction: With tank controls, pressing up moves your character forward in whatever direction they’re facing, and pressing left or right only rotates them, so with the stick alone, you can’t sidestep or turn on a dime. That’s manageable in a hallway. It’s much less so when you’re sneaking past a guard, lining up a shot, or timing a leap across a pit, which is why the same scheme caused trouble in just about every genre during the PS1 era. These eight classic games are the hardest to go back to, whether the culprit is tank controls or something else entirely.
+P-Studio chief director Kazuhisa Wada shared his hopes for the future of the Persona series, including Persona 6 , in a new interview with IGN. After reflecting on his own journey as a developer, Wada voiced his openness to letting Atlus and P-Studio's next generation of developers influence the direction of Persona 6 and the future of the popular RPG franchise.
 
-### Every Free Game This Week on Steam, Epic, and Xbox (Nov. 27-Dec. 3)
-Sat, 28 Nov 2026 03:14:12 GMT — https://www.polygon.com/free-games-right-now-steam-epic-ps-plus-nov-27-dec-3/
+### 58-Years Later, 'Blade Runner' Finally Adapts Philip K. Dick’s Weirdest Idea From the Book
+Sat, 28 Nov 2026 17:01:18 GMT — https://www.polygon.com/blade-runner-2099-showrunner-interview/
 
-Every week, there are limited-time offers that allow players to enjoy games for free, whether as temporary or permanent additions to their digital libraries. Here's everything that frugal and curious gaming fans can enjoy between Nov. 27 and Dec. 3, so they can make the most of their week without spending a dime.
+More than half a century later, that detail finally made it to the screen in Prime Video’s Blade Runner 2099 . Hints of Mercerism pop up early on signs and billboards in showrunner Silka Luisa's sequel series. But episode six fully delves into the concept as Cora (Hunter Schafer), a human fugitive pretending to be a Replicant Blade Runner, returns to the abandoned Mercerite monastery where she grew up in search of a memory hidden by her mother Helena (Sheila Atim). There she encounters a Mercerite looking to spread the faith by restarting the broadcast of Mercer’s ordeal.
 
-### 63 Years Later, CBS's Legendary 70-Episode Series Still Has the Only Vampire Worth Watching
-Sat, 28 Nov 2026 02:00:17 GMT — https://www.polygon.com/the-only-vampire-i-care-about-is-grandpa-munster/
+### GTA 6's Long Development Cycle Even Made Rockstar Question If It Would Ever Launch
+Sat, 28 Nov 2026 16:40:06 GMT — https://www.polygon.com/gta-6-rockstar-questioning-launch/
 
-It’s Fangsgiving here at Polygon, our Thanksgiving celebration of stories about fanged creatures of all types and especially vampires . I didn't want to be left out, but, to be honest, I always thought vampires were kind of dumb. They're a horror movie staple, but they’re rarely all that scary. There’s usually a romantic element to their stories that I also find tiresome . Perhaps I’ve just never seen the right vampire movies, but overall I find vampires to be pretty lame.
+While Grand Theft Auto 6 is real, out now, and breaking all sorts of records with how well it's selling , it felt like the game might never be released at some points during its lengthy 13-year development. In a recent interview, Rockstar co-studio head Rob Nelson revealed that even those within Rockstar sometimes felt that way about GTA 6 .
 
 ## PC Gamer
+
+### Rockstar knows GTA 6 players might 'reject' the morality system, but believes it 'changes what GTA can be'
+Sat, 28 Nov 2026 20:46:21 +0000 — https://www.pcgamer.com/games/grand-theft-auto/rockstar-knows-gta-6-players-might-reject-the-morality-system-but-believes-it-changes-what-gta-can-be/
+
+Even I was surprised Grand Theft Auto 6 had a whole morality system tied to how many casualties I racked up during a job. I thought GTA was about embracing the total lack of consequences for your actions—other than all those fat stacks of cash, of course. GTA 6's criminal profile has proven to be divisive among players who came into it with similar assumptions. While I can understand the irony in being dinged for accidentally killing a bystander while fleeing from gangs who have probably done far worse, I ended up liking it as a subtle way to humanize Jason and Lucia. They both aren't in it for greed or bloodlust; they need money to get out of a mess, not to build a criminal empire. Rockstar North co-studio head Rob Nelson was nervous about how players would respond to it, he told Video Games Chronicle in a recent interview. When GTA YouTube creator TGG clocked it in an early preview, Nelson said he assured them that "it doesn't change everything, it changes what GTA can be." Nelson believes it "opens a new range of choices and decisions for the player to make," and hopes it "changes the way players who want to engage with it play the game." He describes it as an additive system that he expects some players to "reject". I'd be lying if I said I didn't keep that little devil emoji in mind as I played. In a mission where I was unloading bullets into pursuers from the passenger seat, a stray shot caught a police officer and it felt like narrowly missing a Silent Assassin rating 
+
+### GTA 6 money glitch earns you $1M in 5 minutes, but it's so easy it'll probably be fixed soon
+Sat, 28 Nov 2026 18:29:10 +0000 — https://www.pcgamer.com/games/grand-theft-auto/new-gta-6-money-glitch-stash-bag-dupe/
+
+Grand Theft Auto 6 money glitches were inevitable, but until now the supposed "glitches" weren't really glitches at all. The most popular methods involve looting a location and forcing the loot to respawn, which is less of a glitch and more of a quirk of how the game works. The new GTA 6 money glitch is clearly not how the game should work. Reddit user MichaelOrSum was the first person I saw who found a way to make up to $1M in a few minutes. There's no swapping characters or forcing loot to respawn required here: You just need access to one of GTA 6's fence locations if you're in chapter 1 or 2 (there's a way around it in chapter 3). Most people recommend finding a winched vehicle and stealing an ATM to pull this glitch off, but you can also just visit the location of the old GTA 6 infinite money glitch . The goal is to get your hands on a stash bag with some kind of stolen goods in it. The next part will sound fake, but, trust me, it works. I gave it a shot myself and walked away with $30,000 in under a minute. Here are the exact steps for the new GTA 6 money glitch: Pick up a stash bag, preferably one with high-value stolen goods, like marked bills Move your character away any nearby cars and crouch Open your weapon wheel, swap over to items, and drop your stash bag Without moving, rotate your camera until you can pick your stash bag back up Repeat this until the money value stops increasing, which will depend on what's in your stash bag Sell the stash bag at a fence or st
+
+### Every GTA game that never came to PC, ranked
+Sat, 28 Nov 2026 18:00:00 +0000 — https://www.pcgamer.com/games/grand-theft-auto/every-gta-game-that-never-came-to-pc-ranked/
+
+Shockingly for a series that just released its ‘sixth’ entry, there are seven Grand Theft Auto games that never made it to PC. Seven! And what’s even more incredible is that all seven of them are stone-cold classics, apart from about six of them. Essentially if it came to a handheld/is the biggest game release of the decade, then Rockstar hasn’t brought it to PC. I’ve ranked all the games we so unjustly missed out on. The good, the bad, and the Toni-Cipriani’s-face-levels-of-ugly. Who’s Toni, you ask, and is he really so hideous? Read on and find out! 7. Grand Theft Auto – Game Boy Color (1999) (Image credit: Rockstar) Well, top marks for trying. Unfortunately the city is more lifeless than the set of 28 Years Later. If you somehow manage to find anyone to commit a crime against and then walk anywhere with a wanted rating, you’re instantly arrested with seemingly no way of fighting back or escaping. Driving is borderline tolerable, until you inevitably get stuck on any of the scenery. Still, some of the music goes entertainingly hard. The song the cab drivers are listening to is so intense that Travis Bickle would be recommending a therapist. Anyway, this is awful. Why no PC port? This disaster has been so rightly lost to time that I didn’t even know it existed when I pitched this list feature. 6. Grand Theft Auto 2 – Game Boy Color (2000) (Image credit: Rockstar) Last year’s game except now with a populated city. Horrible driving controls are far more forgivable now that I f
+
+### This RTX 5070 gaming laptop just dropped in price again for Cyber Monday – Ryzen 7, 1 TB SSD, and 16 GB of DDR5
+Sat, 28 Nov 2026 17:37:00 +0000 — https://www.pcgamer.com/hardware/gaming-laptops/forget-the-turkey-the-best-thing-on-your-plate-this-thanksgiving-is-this-rtx-5070-laptop-for-just-usd1-299/
+
+Gaming A16 | RTX 5070 (85W) | 16 GB DDR5: was $1599.99 now $1234.99 Gigabyte's Gaming A16 laptop with the RTX 5070 and 16GB DDR5 RAM is one of the cheapest that comes equipped with that particular GPU. At 1200p, even the 85W RTX 5070 gets plenty of room to stretch its legs, and 1TB of storage is pretty sweet - it lets you go nuts during quite a few Steam sales. Key specs: RTX 5070 (85 W) | Ryzen 7 260 | 16-inch | 1200p | 165 Hz | 16 GB DDR5 | 1 TB SSD Price check: Walmart $1,549.99 (Core Ultra 9 185H) | Amazon $1,448 (Core i7-13620H) View Deal We covered this gaming laptop deal over Black Friday, but we're checking over past deals to see what's live and we spotted it's even cheaper for Cyber Monday. Love that for us. This Gigabyte Gaming A16 laptop at Best Buy is down to $1,235 , and when I saw those specs with that price tag, I felt a (brief, fleeting, but much-needed) sense of relief. Now there is a decent laptop at a reasonable price. So they do exist. We're curating all the Cyber Monday gaming laptop deals right here Gigabyte's Gaming A16 has a bunch of things worth mentioning, but the best part is certainly the Nvidia RTX 5070 GPU. That's a midrange GPU at what is now an almost budget-level price, so it's genuinely a good deal. The caveat here is that it's the 85 W version, so it's not the most powerful iteration of the RTX 5070 you'll ever get to see, but at this price? I'll take it. Apart from the RTX 5070, which, with the help of DLSS 5, should be able to carry most g
+
+### Do you think 3-4 hour long MMO dungeons should make a comeback?
+Sat, 28 Nov 2026 17:00:00 +0000 — https://www.pcgamer.com/games/mmo/do-you-think-3-4-hour-long-mmo-dungeons-should-make-a-comeback/
+
+Terminally Online (Image credit: Future) This is Terminally Online : PC Gamer's very own MMO column. Every other week, I'll be sharing my thoughts on the genre, interviewing fellow MMO-heads like me, taking a deep-dive into mechanics we've all taken for granted, and, occasionally, bringing in guest writers to talk about their MMO of choice. Dungeons in MMOs have gone through quite an evolution—in ye olden days of Everquest (and WoW Classic, more on that in a second) they were multi-hour sprawling crawls that were sometimes even designed to be done in multiple play sessions. Nowadays, if you have a dungeon that takes more than 30 minutes, folks start getting the itch—and honestly, it's fair enough. Not everyone has the kind of free time for MMOs anymore , and the daunting prospect of pushing in half a 9-5 workday just to get a max-level dungeon run cleaned up is not appealing to anyone with other responsibilities in their lives. However, as someone who recently did an all-bosses (plus the Jailbreak escort) Blackrock Depths run, which took four goddamn hours of my actual life, I'm not sure on which side of the fence I sit anymore. Ask me a couple of months ago, and I'd say that maybe an hour is pushing it. But I cannot help the fact that I had an absolutely wonderful time with my fellow dungeon-divers—strangers, all, and yet I felt a certain camaraderie with them, even for the hunter who kept hanging way too far back in the Lycean and pulling extra groups. I am not a tank, and 
+
+### GTA 6 has successfully done what only one other game has ever managed: a good nightclub
+Sat, 28 Nov 2026 16:00:00 +0000 — https://www.pcgamer.com/games/grand-theft-auto/gta-6-has-successfully-done-what-only-one-other-game-has-ever-managed-a-good-nightclub/
+
+When Hitman 3 first launched in 2021, it was the first time since Absolution that I'd felt a strong urge to step into the shoes of Agent 47. The reason: its Berlin level. Set in the grimy, sweaty Club Hölle, it was the first time I'd ever seen a videogame get a nightclub right. The density of people on the dancefloor, the slight griminess that coated the whole place. The lights, the music. I didn't think another game would out-do it anytime soon. And then Grand Theft Auto 6 happened. (Image credit: Rockstar Games) There's an awful lot to be impressed with in Rockstar's newest blockbuster—and I should hope so, considering how much money and time went into making the damn thing—but nothing has stood out to me more than Leonida's nightlife. Hitman 3 did it excellently in isolation, but GTA 6 has managed to incorporate an immersive, lively club scene right into the open world. And after spending far too much time in Vice City's Big Three—that's NINE1NINE, Jack of Hearts, and The Vault—I'm floored not only by how good a job Rockstar did of making them feel like a club you would end up inside in real life, but how distinct they all are from one another. (Image credit: Rockstar Games) You've got your overpriced luxury half-strip-club, half-regular-club with NINE1NINE (inspired by Miami's own E11EVEN), where a beer costs 15 goddamn bucks even after you already fork out the $150 cover charge to get in. There's the sticky, dollar bill-laden floors of Jack of Hearts where MCs belt out o
+
+### Queen's Domain review: The finest metroidvania ever made
+Sat, 28 Nov 2026 15:00:00 +0000 — https://www.pcgamer.com/games/rpg/queens-domain-review/
+
+Metroidvania is an annoying genre name, but it's useful. A Metroid-type game, with a little 'vania for the fellas: Platform around an open-ended, vertically-oriented world. When you hit a wall, go somewhere else until you unlock a movement-centric powerup to open new pathways. They call 'em "search-action" games in Japan, and that's a way better name. They're mostly 2D. Metroid Prime did it 3D-style and it's an all-time classic. Dark Souls 1 had the dense, vertical, interconnected world, but not the movement stuff, so let's say it doesn't count as a genre-mate. Queen's Domain is the best game of this style I have ever played, 2D or 3D. Hollow Knight, Symphony of the Night, Metroid Prime⁠—I love 'em, but there's a new queen of the genre. After around 50 hours, four endings, all 52 achievements, and a lot of collectible hunting, I remain in awe of this game. It's mysterious, prickly, strange, and wonderful. It has writing and story⁠—and what's there is good⁠—but it is a peak "show, don't tell" sort of game. Its more obscure endings demand completion of exacting, Nintendo 64-style collectathons, but almost one in 10 players on Steam have gone to the effort⁠—just over 10% for ending number three, approaching 8% for ending four at the time of writing. That's nuts when you consider the amount of people who buy a game on Steam, noodle around for half an hour, and decide it's not for them or that they'll come back later. But this game has inspired that level of obsession from its pla
+
+### The Imagine Dragons capture-the-flag game, Last Flag, is one of the most innovative shooters of 2026 and deserved better
+Sat, 28 Nov 2026 15:00:00 +0000 — https://www.pcgamer.com/games/third-person-shooter/the-imagine-dragons-capture-the-flag-game-last-flag-is-one-of-the-most-innovative-shooters-of-2026-and-deserved-better/
+
+Weird Weekend Weird Weekend is our regular Saturday column where we celebrate PC gaming oddities: peculiar games, strange bits of trivia, forgotten history. Pop back every weekend to find out what Jeremy, Josh, Rick and Ted have become obsessed with this time, whether it's the canon height of Thief's Garrett or that time someone in the Vatican pirated Football Manager . It's been a tough old year for competitive multiplayer shooters. We've seen Highguard fail, Marathon struggle, 1047 Games flail futilely around with Splitgate: Arena Reloaded and Empulse. Even Arc Raiders has bitten the bullet and admitted that its players simply do not want to shoot one another . In fact, were it not for Wardogs bucking this grim trend, you could build a strong case to say that 2026 is the year competitive multiplayer shooting died. Among the pile of casualties awaiting revival from a medic is Last Flag , the competitive, capture-the-flag shooter developed by Night Street Games, a studio founded by Imagine Dragons' lead singer Dan Reynolds, and his brother and band manager Mac Reynolds. Released back in April, Last Flag ran into the cold shoulder of the market almost immediately, and within two months of launch, Night Street ceased development and laid off half its staff . (Image credit: Night Street Games) Rather than pull Last Flag offline, however, Night Street decided to put the game's future in the hands of players by adding the ability to host custom lobbies alongside the already-existi
+
+### Team Ninja producer says the Nioh studio uses AI 'to streamline certain workflows', but insists 'deciding how to craft the game and what makes it enjoyable must be done by humans'
+Sat, 28 Nov 2026 14:07:37 +0000 — https://www.pcgamer.com/gaming-industry/game-development/team-ninja-producer-says-the-nioh-studio-uses-ai-to-streamline-certain-workflows-but-insists-deciding-how-to-craft-the-game-and-what-makes-it-enjoyable-must-be-done-by-humans/
+
+Team Ninja producer Kohei Shibata has revealed that the studio behind Nioh and Wo Long: Fallen Dynasty uses AI in its development processes. But he stressed that games should still ultimately be crafted by humans. Speaking to INVEN Global at South Korea's CGON 2026 (via Eurogamer ), Shibata said that the studio uses "AI in QA and various verification tasks to streamline certain workflows." Shibata argued that if AI can "shorten task times" then developers can focus their efforts on "elevating the game's overall quality," although he caveated that "since it's still a new technology, we are continuously evaluating the most appropriate ways to implement it." One thing Shibata emphasises, however, is that the quality of a game still rests upon human-centred design. "What matters fundamentally is that a game becomes fun when crafted by human hands. Repetitive, simple tasks that anyone must perform can be streamlined by technology. But ultimately, deciding how to craft the game and what makes it enjoyable must be done by humans." He also pointed out that "using AI itself should never become the goal. I believe the principle that humans must think for themselves and finish the game will remain unchanged in the future." It's frustrating that Shibata doesn't go into detail about what he means by "AI" here. The term is now applied to an extremely broad range of technologies alongside large-scale LLMs, and this reveal doesn't necessarily mean Team Ninja is getting ChatGPT to do its QA f
 
 ### A purported remake of The Simpsons: Hit & Run may have been scrapped, after a developer says their project was part of 'a gaggle of cancellations'
 Sat, 28 Nov 2026 12:24:39 +0000 — https://www.pcgamer.com/gaming-industry/a-purported-remake-of-the-simpsons-hit-and-run-may-have-been-scrapped-after-a-developer-says-their-project-was-part-of-a-gaggle-of-cancellations/
@@ -300,51 +330,6 @@ Sat, 28 Nov 2026 10:10:17 +0000 — https://www.pcgamer.com/hardware/gaming-mice
 
 It's all about Cyber Monday now in deals-land. Black Friday is receding in the rearview mirror now, and we're heading on through the weekend with the promise of fresh Cyber Monday gaming mouse deals on the horizon. We've already had some excellent discounts on our favorite rodents, but there's a chance at least one retailer has been holding back something special for this coming week's fresh sales. So, keep them peepers peeled, I know we will. 👉 All our favorite Cyber Monday PC gaming deals 👈 We're PC gamers, so the best gaming mice are our bread and butter. We spend a lot of time through the year testing the latest mice and the latest tech, so check out our guide to get an idea of what might be the right one for you. In the meantime, though, there are lots of tempting options below. Where to find the best Cyber Monday gaming mice deals Amazon: All the gaming mice you could ever want Walmart: Speedy gaming mice, superb savings Best Buy: Big name meeces with big value discounts Newegg: Big savings on big brand gaming mice Cyber Monday gaming mouse deals DeathAdder Essential | Wired: was $29.99 now $14.99 Yes, it's only rated to 6,400 DPI, and yes, it's a little light on features. But the fact you can get one of Razer's much loved DeathAdder mice for around the cost of takeout for one is undoubtedly impressive. For this kind of cash, if you've been making do with a no-name budget wonder that's in need of retirement, it's a bit of a no-brainer. Key specs: Wired | 6,400 DPI | 5
 
-### The better version of the wireless headset I love is $40 off right now
-Sat, 28 Nov 2026 00:01:20 +0000 — https://www.pcgamer.com/hardware/the-better-version-of-the-wireless-headset-i-love-is-usd40-off-right-now/
-
-Inzone H9 Wireless Gaming Headset: was $178.99 now $138.99 This is the first generation of this headset, hence the better price. A lightweight, super comfortable, wireless, and reliable headset. Great audio for both gaming and media, and impressive built-in noise cancelling. My only gripe is the non-detachable microphone. Sony Inzone H9 price check: Best Buy $138 View Deal The Inzone H9 headset isn't a flashy or particularly popular headset, but it really should be in conversation among the best wireless options. This is a great pair of headphones on discount for Black Friday—a $40 cut at $138. I had never heard Inzone when I picked up a pair of H6's (the lesser model to the H9) at Best Buy a year ago. It's a newish brand within Sony for gaming peripherals marketed toward both console and PC. I was just desperate for a headset that wouldn't fall apart and the price was right, so I gave them a shot. I was quickly impressed. We're curating all the Black Friday PC gaming deals right here The audio quality was seriously good for the price, and they were also the most comfortable headset I've ever owned for two reasons: They're very light for a wireless headset and they don't squeeze my large head. The H9 set above is better than the H6 in basically every way—better battery life (32 hours), noise cancelling, support for both 2.4 Ghz and Bluetooth connections—and during Black Friday it's only $20 more. So as much as I love my budget-friendly pair, there's little reason not to upgra
-
-### The canonical USB microphone is still great, and now a total steal for $70
-Fri, 27 Nov 2026 23:00:01 +0000 — https://www.pcgamer.com/hardware/the-canonical-usb-microphone-is-still-great-and-now-a-total-steal-for-usd70/
-
-Blue Yeti USB Microphone: was $99.99 now $69.99 I've used a Blue Yeti for nearly a decade and it would happily serve for a decade more. A classic design, good hardware controls, and zero fuss. It's not for true audiophiles, but its quality and affordability are still hard to match all these years later. Key specs: USB A | Four pickup patterns | Hardware gain control Blue Yeti price check: Best Buy $69.99 | Walmart $69.99 View Deal The Blue Yeti might be the most popular USB microphone ever made, and you know what, it earned it. At its usual price, this is a great USB microphone. At $69.99 (its lowest price ever), it's simply one of the best bangs for your buck in this category. The original Blue Yeti released in 2009, and in 17 years it has barely changed. I've had mine for a decade, and as I look around, I'm realizing it is the longest-lasting gadget on my desk. That's because it just works: I plug in, adjust the gain, and my voice comes through clear. These days there are more advanced microphones than the Yeti, like its official sequel the Yeti 2, and certainly mics that are just as competitively priced. Those are good too, and I encourage you to check out cheaper options (like the $26 Amazon Basics mic that we surprisingly love ) before making any decisions. We're curating all the Black Friday PC gaming deals right here But with the Yeti, you absolutely get what it says on the tin. I also think it's still an attractive mic, but it is quite large, so make sure it'll fit on
-
-### All I want for Christmas is plastic crap based on Armored Core
-Fri, 27 Nov 2026 22:24:20 +0000 — https://www.pcgamer.com/games/action/all-i-want-for-christmas-is-plastic-crap-based-on-armored-core/
-
-I'm a great lover of action figures, miniatures, model kits, basically anything made out of plastic that's based on the cool videogames I like. When thinking of things that we might recommend people purchase on this Blackest of Fridays, my eyes alighted on the Bandai Namco 30 Minutes Missions Steel Haze Rusty who lives on my desk. He is one of my truest friends. I know a lot of enthusiasts recommend HobbyLink Japan, but I've had better experiences with the USA Gundam Store . They're offering site-wide deals, but I have yet to be indoctrinated as a Gundam Guy—my mecha gateway drug has been Armored Core, so that is what I can recommend. What I already have and recommend Schneider Nachtreiher/30E "Steel Haze" Model Kit: was $40.99 now $30.99 V4 Rusty's iconic Nachtreiher mech, "Steel Haze." He comes with a Sampu SMG, Ransetsu burst rifle, Vvc-703PM plasma missile launcher, and, of course, the iconic Vvc-7HLS Darth Maul-ass double-bladed laser slicer. He is the finest buddy you could ask for, and I eagerly await an official kit for his upgraded mech, Steel Haze Ortus. Price check: Amazon $32.50 View Deal What I'm tempted to get Balam Industries BD-011 Melander "Liger Tail" Model Kit: was $57.99 now $39.99 G1 Michigan is undoubtedly one of the most swagged-out pilots in Armored Core 6, even if my boy Rusty was able to take him and like, 50 other guys no sweat. Liger Tail's quad base design is visually striking, while its heavy duty weaponry like the Songbird double mortar and HU-B
-
-### Skate is dropping seasons and season passes in favor of 'regular, agile content updates'
-Fri, 27 Nov 2026 22:13:12 +0000 — https://www.pcgamer.com/games/sports/skate-is-dropping-seasons-and-season-passes-in-favor-of-regular-agile-content-updates/
-
-A little over a year after EA launched Skate into early access—where it remains—developer Full Circle is removing the seasonal structure that has underpinned the game so far, saying that doing so will give the team "the freedom to launch features earlier in their lifecycle." Skate got off to a bit of a rough start when it went live in September 2025, and while it's turned around the initially iffy response from players, it hasn't gone entirely smoothly since then. An initial promise that no new maps would be locked behind paywalls was chucked out the window in February, and Full Circle laid off employees that same month, saying that cutting headcounts means it can "better support Skate's long-term future and focus the team on the things that matter most to you." The end of Skate's seasonal structure is less overtly not good than those moves, but it is a sign that things aren't going quite as Full Circle had envisioned, and the message that it's still "committed to keep driving Skate forward" has a certain 'despite everything' tone that doesn't strike me as the sort of thing you say when when all cylinders are firing. "The game is still a work in progress, and we're using this valuable time to experiment, iterate, and figure out what works best for the long-term health of the game—especially when it comes to social features and progression," the studio wrote. "Ultimately, we want to build Skate in a way that lets us roll out fresh content much faster, even if it's not totally 
-
-### I went completely cordless and for $185 you can get better prices on better products than I did with these Black Friday PC peripheral deals
-Fri, 27 Nov 2026 20:57:32 +0000 — https://www.pcgamer.com/hardware/i-went-completely-cordless-and-for-usd185-you-can-get-better-prices-on-better-products-than-i-did-with-these-black-friday-pc-peripheral-deals/
-
-I made the commitment this year: no cords on my desk. I already had a wireless mouse and keyboard so I got myself a controller charging stand (no more USB-C running to the top of my PC) and finally made the switch to wireless earbuds (no more 3.5mm cord to my speakers). I feel free at last! The only clutter left on my desk is... all my other clutter (not pictured). But no cords! You can make the same commitment to a mostly clean desktop during Black Friday with some of the best deals on our highest rated wireless kit. I'll tell you what I've got in my real desk setup pictured above but I'm recommending some better products and better deals for you. I went back through my old order details and found out I spent a total of $354.93 on this setup (not including the Xbox controller itself) but you can get something similar for way less. What I have: Nuphy Halo 96 You should get: one of these Keychron keyboards I got myself a Nuphy wireless mechanical board a couple years ago because I wanted to dip my toes into hot-swappable switches and custom keycaps. I love it, but that's a bigger project than just getting yourself a decent wireless keyboard. To get the cordless life yourself, look instead to one of these Keychron wireless boards that our PCG hardware experts rate highly. K2 75% | Wireless: was $79.99 now $51.99 This is our favorite budget option on our list of the best wireless gaming keyboards . The Keychron K2 offers swathes of features that are more likely found on pricier 
-
-### After falling in love with PS5 haptic feedback in GTA 6, I'm eyeing these Black Friday deals on DualSense controllers
-Fri, 27 Nov 2026 19:40:21 +0000 — https://www.pcgamer.com/hardware/controllers/after-falling-in-love-with-ps5-haptic-feedback-in-gta-6-im-eyeing-these-black-friday-deals-on-dualsense-controllers/
-
-DualSense Wireless Controller: was $74.99 now $54.00 Sony's standard DualSense controllers—the mainstay for controller for the PS5—don't have the hall effect sticks and triggers we might hope for, let alone TMR tech. But they do have Sony's proprietary adaptive trigger tech, which provide some delightful tactility in games that support it. Key specs: Wireless and Wired | Adaptive triggers | Symmetrical Price check: Amazon $54.00 | Newegg $54.99 View Deal I spent years using a DualShock 4 for my controller-based PC gaming, back when it was more likely that you'd have to rely on community-made input mappers that would inevitably decide to arm wrestle with Steam Input for controller dominance. It eventually got to be enough of a headache that I bit the bullet, switching over to Xbox controllers and 8bitdo alternatives. I've been borrowing a friend's PS5 for the launch of GTA 6, and after getting reacquainted with PlayStation controller hardware, I've been realizing how much I've been missing by not giving the DualSense its fair shake. Like our Morgan Park, I've been enamored with GTA 6's use of haptic feedback . I'm an adaptive trigger convert now, and thanks to Black Friday deals, I can grab a DualSense for $54 at Walmart and revel in the dynamic trigger technology I've been sorely missing. Check out the best Black Friday controller deals or follow us on WhatsApp It's time to go back to the old me. But like, a little newer. The newer old me. Do you know what I'm saying? While i
-
-### Good coffee is one of our last comforts in a cruel universe, which is why I'm tempted by this Black Friday coffee grinder deal
-Fri, 27 Nov 2026 18:23:33 +0000 — https://www.pcgamer.com/hardware/good-coffee-is-one-of-our-last-comforts-in-a-cruel-universe-which-is-why-im-tempted-by-this-black-friday-coffee-grinder-deal/
-
-Timemore's reengineered S5 Pro flagship manual grinder promises an ideal brew through the power of unprecedented burr geometry. It's got a high capacity for a hand grinder, precision external grind adjustment, and a widened crank knob for easier grinding. Key specs: 30g capacity | 48mm burrs | 15 micron adjustment steps Chestnut S5 Pro price check: Timemore $179.00 View Deal I'll be real with you: There are some days where my morning cup of coffee is the only thing maintaining my tenuous mental wellbeing. Sure, the caffeine offers some chemical assistance for weathering our era's daily whirlwind of psychic damage, but it's more about the ritual: The best way to start the day is by doing something nice for yourself, and there are few things nicer than a good cup of coffee. It makes games better, too. I wrote it on a videogame website and that means it's real. I'm a pourover man myself, but whether you're using a drip machine, moka pot, or French press, nothing will improve the quality of your at-home coffeemaking like grinding your own coffee beans with a respectable grinder like the Timemore Chestnut S5 Pro , currently on sale at 20% off for $143 on Amazon. We're curating all the Black Friday PC gaming deals right here There are two reasons why a good grinder makes for great coffee: First, coffee starts losing the volatile compounds that contribute to its flavor as soon as it's ground, so grinding your beans just before brewing ensures as many of those compounds are contribut
-
-### Silksong is getting a free expansion in 2 weeks
-Fri, 27 Nov 2026 16:31:53 +0000 — https://www.pcgamer.com/games/action/silksong-is-getting-a-free-expansion-its-first-content-update-since-launch-in-2-weeks/
-
-In a "Cherry Time!" presentation , Hollow Knight developer Team Cherry has just revealed a first look at its much-anticipated first content update to Hollow Knight: Silksong. The nautical-themed Sea of Sorrow will come as a free update on December 11. Team Cherry said that Sea of Sorrow will contain multiple new areas, power-ups, and bosses, while I clocked at least three new friendly NPCs in the trailer: A townsperson, a new shopkeeper, and a ferryman. Area-wise, I made out three distinct tilesets in the trailer: A rain-blasted fishing town on the water, a harrowing climb with an electrical storm element, and a green space reminiscent of the early game Bell Bottom. At least the first of these areas appears to be built on cut content for Silksong: "Pharloom Bay" is well-documented on the Hollow Knight wiki , and would have been located on the east side of the map, near the thematically-similar Greymoor. Some elements in the trailer correspond to ones documented by the wiki, like an underwater submersible vehicle, or a scientific lab in the electrical storm area. Which all sounds rad to me, particularly the submersible. Among the all-timer videogame level concepts, "underwater techbase" is one of my very favorites, and Team Cherry seem to be approaching these concepts with a Lovecrafty, Innsmouth flair that reminds me of the Fishing Village zone from Bloodborne. Silksong is already a massive game, and I'm curious as to how Sea of Sorrow will fit both the map, and the game's ov
-
-### Make the PC gamer in your life very happy with the best Black Friday gift ideas under $50
-Fri, 27 Nov 2026 14:21:18 +0000 — https://www.pcgamer.com/hardware/make-the-pc-gamer-in-your-life-very-happy-with-the-best-black-friday-gift-ideas-under-usd50/
-
-As a wise jingle once sang, holidays are coming, holidays are coming, holidays are coming. Yes, gifting season is just around the corner and Black Friday is a great time to grab some great Christmas gifting ideas for your loved ones. We're curating all the Black Friday PC gaming deals right here PC gaming is an expensive hobby, there's no getting away from it. But, while full systems, and graphics cards, and memory, and storage, are prohibitively expensive right now, there are some genuine bargains to be had from peripherals and other 'hobby adjacent' goodies, such as board games , videogame vinyl , and card games . Below is a curated list of our favorite Black Friday deals that come in under the $50/£50 price point. Just keep hitting the 'Load more' button to, well, you get the idea... Save $60.99 HyperX Cloud III | Wired We really like the Cloud III for its excellent comfort, bass response, and connectivity options—but at the time of our review, it was a bit too pricey at $100. With this discount, though, it's definitely worth considering. Key specs: 53 mm drivers | 10-21,000 Hz | Closed-back | Wired Price check: Amazon $67.11 | Best Buy $57.99 READ MORE $ 39 $99.99 Walmart deal recommended by: James Bentley • Hardware writer • 1 day ago VIEW DEAL Save $57 Razer Kiyo V2 X Disappointing at full price, but a steal at less than half price, you will struggle to find a solid 1440p webcam capable of 60 fps right now, and you will struggle even more to find a good one for less tha
-
 ## GameSpot
 
 ### Xbox Game Pass Kicks Off December With Horror, Cozy Adventures, And More
@@ -352,12 +337,22 @@ Fri, 27 Nov 2026 10:58:44 +0000 — https://www.gamespot.com/articles/xbox-game-
 
 One last month of 2026 brings two more waves of Xbox Game Pass titles to close out the year. Subscribers can once again look forward to some new arrivals in the Xbox Game Pass library, ranging from gruesome co-op action to wholesome adventures featuring helpful mice on a mission. These announcements typically come in two waves, with a sneak peek split between them, so while this list isn’t complete yet, we do know what you can expect in the first half of December. As usual, we’ll update this page once Xbox reveals the full lineup for this first batch. For now, you can look forward to an eclectic mix of games, starting with The Outlast Trials . Released in 2024, it’s a co-op survival-horror game that throws a team of up to four players into a gauntlet of deadly trials, where evasion is key to victory. You can also play it solo, and if the onslaught of festive season cheerfulness is getting to you, then this will be a nice–but brutal–change of pace. https://www.youtube.com/watch?v=hCgiwsIUI4g If you’d prefer to focus on the coziness of the season, then Hela: Of Mice and Magic looks like a fun time. Set in a magical forest inspired by Scandinavian lands, the game follows a group of mice on a journey to help people, at the behest of an old witch who can’t make the trip herself. This is also a day-one release for Xbox Game Pass, and it’ll be joined by World of Tanks Blitz on the same day. On December 3, Freestyle Football 2 launches, bringing fast-paced, 5v5 multiplayer street soc
 
-### Rockstar Games Has A GTA 6 Hit On Its Hands, But Its Union Vote Is A Loss
-Thu, 26 Nov 2026 17:05:21 +0000 — https://www.gamespot.com/articles/rockstar-games-has-a-gta-6-hit-on-its-hands-but-its-union-vote-is-a-loss/
-
-Roughly 75% of Rockstar Games staff in the UK have voted against a formal recognition agreement with the Independent Workers' Union of Great Britain (IWGB). The news came in the wake of GTA 6 's record-breaking launch , and had the IWGB been recognized, Rockstar Games management would have been legally obligated to negotiate collective bargaining terms with the union on topics such as pay, hours, and conditions. Voting took place across two weeks, and turnout was massive, with over 93% of UK staff casting their ballot (roughly 1,544 employees). The IWGB said it was undeterred by the result and would continue working to build support among Rockstar employees. "While the result means Rockstar will not be formally required to hold regular meetings with union representatives under a recognition agreement, it does not prevent workers from continuing to organize and push for workplace improvements through the IWGB, joining the union or exercising their individual trade union rights and protections," the union said in a statement. https://www.youtube.com/watch?v=GVyCl_Euhmo The vote also comes hot on the heels of the IWGB taking Rockstar to an employment tribunal, alleging unlawful dismissal and union busting after it fired over 30 employees last year for gross misconduct over alleged leaks of confidential information. Closing submissions were wrapped up shortly before the vote results came out, and a ruling is still pending. While game dev unionizing has gained significant momentum
-
 ## Rock Paper Shotgun
+
+### "EA's always wanted everything to be a live service": BioWare vet Mark Darrah on EA treating the Mass Effect dev as "just an afterthought"
+Sat, 28 Nov 2026 18:53:00 +0000 — https://www.rockpapershotgun.com/eas-always-wanted-everything-to-be-a-live-service-bioware-vet-mark-darrah-on-ea-treating-the-mass-effect-dev-as-just-an-afterthought
+
+BioWare are obviously predominantly known and loved for their single-player RPG output, given that that's where their origins lie and they found their greatest strengths amongst the likes of Mass Effect and Dragon Age . Of course, they've also worked on some big series like Star Wars, and it's for that reason, and the fact they were specifically working on a Star Wars MMO, that BioWare vet Mark Darrah thinks EA decided to acquire the studio. Read more
+
+### Warframe is ready to welcome you to its second solar system, as its big free Tau update gets an early December release date
+Sat, 28 Nov 2026 17:47:50 +0000 — https://www.rockpapershotgun.com/warframe-is-ready-to-welcome-you-to-its-second-solar-system-as-its-big-free-tau-update-gets-an-early-december-release-date
+
+Warframe continues to be a game that whenever I hear it's getting a new anything I just think, "wow, that thing's still going!" Not in a "why would anyone play this" kind of way, in a just simply being pleased to see an occasionally striking game retain and even successfully grow an audience in this age where everything else is dying a horrific death way. And today I am once again thinking, "wow, that thing's still going," as a release date has been confirmed for Tau, a massive, free new update that brings a second solar system to the sci-fi shooter . Read more
+
+### The Botanist and the Translator is a planet-wide plant mystery puzzle game published by Team Cherry and made by Hollow Knight: Silksong's own Hornet
+Sat, 28 Nov 2026 16:52:10 +0000 — https://www.rockpapershotgun.com/the-botanist-and-the-translator-is-a-planet-wide-plant-mystery-puzzle-game-published-by-team-cherry-and-made-by-hollow-knight-silksongs-own-hornet
+
+It's been a little over a year since Hollow Knight: Silksong launched after an eon of comments on Nintendo Directs asking "SILKSONG???", and now yesterday brought us the news that its first expansion, Sea of Sorrow, is due out next month . And it's free? Well ain't that lovely! Truth be told, however, I was actually a little more interested in everything that preceded the Sea of Sorrow trailer in yesterday's Cherry Time presentation. Namely, The Botanist and the Translator, a ridiculously delightful looking, hand-drawn game about solving a plant related mystery across an alien planet that is being developed by Makoto Koji, the voice actor behind Silksong's Hornet. Read more
 
 ### What are we all playing this weekend?
 Sat, 28 Nov 2026 10:00:00 +0000 — https://www.rockpapershotgun.com/what-are-we-all-playing-this-weekend-410
@@ -403,19 +398,4 @@ How dare you accuse me of being a friendless loser! I have loads of friends! The
 Fri, 27 Nov 2026 11:27:40 +0000 — https://www.rockpapershotgun.com/does-changing-where-games-run-cross-a-legal-line-microsoft-owned-github-ask-in-now-deleted-post-celebrating-gta-6s-effect-on-pc-port-focused-ps5-emulator
 
 'Yay, GTA 6 is out on consoles and lots of people are playing it' is a fairly harmless thing to say. Unless you're, I dunno, a development platform mentioning that in a post celebrating the recent success of a PS5 emulator used for making unofficial PC ports of console games. You know, the sorts of unofficial PC ports vibecoders and proper coders having been scrambling to make of GTA 6 since its Xbox executable was allegedly leaked . The sorts of unofficial PC ports publishers like Rockstar tend to quickly move to have taken down . Read more
-
-### Dark fantasy and sudoku fuse together in unholy matrimony in Dungoku, a dungeon crawling twist on the classic puzzle game
-Thu, 26 Nov 2026 22:50:40 +0000 — https://www.rockpapershotgun.com/dark-fantasy-and-sudoku-fuse-together-in-unholy-matrimony-in-dungoku-a-dungeon-crawling-twist-on-the-classic-puzzle-game
-
-Maths is not my strong suit, I make no secret of this, so when I come face to face with something like sudoku I will admit to recoiling in fear at having to confront this issue. Numbers don't make sense to me at the best of times, and now I have to figure out the specific placements of them whereby each number can only be used once per section, and each column and row have to all contain numbers one through nine? Terrifying! No, thanks, I'd much rather do the exact same thing but with, I don't know, skeletons and ghouls and the like. Which, conveniently, is more or less what Dungoku offers, a genre mashup of dungeon crawling and sudoku with a retro dark fantasy vibe. Read more
-
-### Your mothership is a giant pinball machine and your ball is its defence system in Appulse, a top-down roguelite shooter that's out now
-Thu, 26 Nov 2026 21:31:10 +0000 — https://www.rockpapershotgun.com/your-mothership-is-a-giant-pinball-machine-and-your-ball-is-its-defence-system-in-appulse-a-top-down-roguelite-shooter-thats-out-now
-
-Pinball remains such an intoxicating game because it's one where you have to constantly be on your toes. As the tiny metal sphere bats about the place, it's down to you to hit it at just the right time so as to keep racking up points upon points. It's a game of skill as much as it is luck. It is also incredibly silly, which is why I'm so tickled by Appulse, a sci-fi pinball roguelite top-down shooter that launched today wherein your ball is actually the main defence system on your spaceship. Read more
-
-### HARK THE GHOUL is a Victorian gothic dungeon crawler RPG that features a trench-coat-wearing rat man who wants to sell you rats a la counterfeit watches
-Thu, 26 Nov 2026 18:53:30 +0000 — https://www.rockpapershotgun.com/hark-the-ghoul-is-a-victorian-gothic-dungeon-crawler-rpg-that-features-a-trench-coat-wearing-rat-man-who-wants-to-sell-you-rats-a-la-counterfeit-watches
-
-I'm a simple person. I see an anthropomorphic rat man who opens up his trench coat that is filled with regular rats in the same manner as one would with counterfeit watches in a trailer for a video game, I add it to my wishlist. There really isn't much I need in life, but that certainly fulfills those needs. And it's exactly what HARK THE GHOUL is offering, an action-adventure, dungeon crawler RPG set in a weird and nasty Victorian gothic city with an emphasis on free exploration. Read more
 

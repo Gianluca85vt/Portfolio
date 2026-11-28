@@ -1,6 +1,36 @@
-# Manga — harvested 2026-11-28T13:36:32.579Z
+# Manga — harvested 2026-11-28T21:20:12.895Z
 
 ## Anime News Network
+
+### Fuyu Yukimiya Launches Girl Meets Cakeboy Manga
+Sat, 28 Nov 2026 12:30:00 -0500 — https://www.animenewsnetwork.com/news/2026-11-28/fuyu-yukimiya-launches-girl-meets-cakeboy-manga/.243920
+
+Series from <cite>Sakura's Dedication</cite> manga creator debuts on December 24
+
+### Samurai Ballerina -L'étoile de Paris en fleur- Anime Movie Review
+Sat, 28 Nov 2026 12:00:00 -0500 — https://www.animenewsnetwork.com/review/samurai-ballerina-letoile-de-paris-en-fleur/anime-movie/.243707
+
+It’s essentially “cultural cross-pollination – the anime,” which doesn’t sound initially exciting, but it’s very entertaining!
+
+### Sty's The Sorcery Emperor's Aide Breaks the Second Catastrophe Novels Get Manga Adaptation
+Sat, 28 Nov 2026 11:30:00 -0500 — https://www.animenewsnetwork.com/news/2026-11-28/sty-the-sorcery-emperor-aide-breaks-the-second-catastrophe-novels-get-manga-adaptation/.244083
+
+Raku Okuda launched manga adaptation on Thursday
+
+### Natsune Inui Joins Cast of #I'm Looking For a Zombie Anime
+Sat, 28 Nov 2026 10:00:00 -0500 — https://www.animenewsnetwork.com/news/2026-11-28/natsune-inui-joins-cast-of-im-looking-for-a-zombie-anime/.244269
+
+Inui joins cast as non-aggressive zombie Zomko
+
+### Texas' Anime Frontier to Screen World Premiere of Maiden Blood Anime
+Sat, 28 Nov 2026 09:30:00 -0500 — https://www.animenewsnetwork.com/news/2026-11-28/texas-anime-frontier-to-screen-world-premiere-of-maiden-blood-anime/.244258
+
+Director Seiji Kishi, producer Toshiya Kitabayashi attend screening as guests on December 5 in Fort Worth, Texas
+
+### The Apothecary Diaries Season 3 ‒ Episode 57
+Sat, 28 Nov 2026 09:30:00 -0500 — https://www.animenewsnetwork.com/review/the-apothecary-diaries-season-3/episode-57/.244278
+
+The episode title this week doesn't lie – problems are most definitely accumulating.
 
 ### Naver Webtoon's Cuts Make App Wins Google Play's Best App of the Year Award for 2026 in S. Korea
 Sat, 28 Nov 2026 08:30:00 -0500 — https://www.animenewsnetwork.com/news/2026-11-28/naver-webtoon-cuts-make-app-wins-google-play-best-app-of-the-year-award-for-2026-in-s-korea/.244076
@@ -31,36 +61,6 @@ Shōya Chiba, Chō, Yumi Uchiyama, Junichi Suwabe, more join cast for Takashi Ka
 Sat, 28 Nov 2026 05:04:43 -0500 — https://www.animenewsnetwork.com/news/2026-11-28/living-it-up-in-another-world-until-i-get-bored-anime-announces-ending-song-january-debut/.244273
 
 Sumina Maruyama creates song as her 1st anime tie-in
-
-### Medaka Kuroiwa is Impervious to My Charms Season 2 Reveals Song Artists, January 5 Debut in Video
-Sat, 28 Nov 2026 04:48:56 -0500 — https://www.animenewsnetwork.com/news/2026-11-28/medaka-kuroiwa-is-impervious-to-my-charms-season-2-reveals-song-artists-january-5-debut-in-video/.244272
-
-Virtual YouTuber duo HIMEHINA, Straight Angeli idols perform opening, ending songs
-
-### Gundam Seed Freedom Zero Anime's Trailer Unveils Theme Songs
-Sat, 28 Nov 2026 04:28:57 -0500 — https://www.animenewsnetwork.com/news/2026-11-28/gundam-seed-freedom-zero-anime-trailer-unveils-theme-songs/.244270
-
-Takanori Nishikawa with t.komuro, See-Saw perform opening, ending songs
-
-### The Eminence in Shadow: Lost Echoes Film Reveals Trailer, Visual, May 2027 Debut, New Cast Member
-Sat, 28 Nov 2026 04:00:00 -0500 — https://www.animenewsnetwork.com/news/2026-11-28/the-eminence-in-shadow-lost-echoes-film-reveals-trailer-visual-may-2027-debut-new-cast-member/.244265
-
-HIDIVE distributes film in N. America in 2027
-
-### 'Noa Is My Senior, and My Friend' TV Anime Reveals Teaser Video
-Sat, 28 Nov 2026 04:00:00 -0500 — https://www.animenewsnetwork.com/news/2026-11-28/noa-is-my-senior-and-my-friend-tv-anime-reveals-teaser-video/.244268
-
-Anime based on Enma Akiyama's manga premieres in 2027
-
-### Webtoon-Based Live-Action Series Portraits of Delusion Sets January 6 Premiere on Disney+
-Sat, 28 Nov 2026 02:30:00 -0500 — https://www.animenewsnetwork.com/news/2026-11-28/webtoon-based-live-action-series-portraits-of-delusion-sets-january-6-premiere-on-disney/.244246
-
-Series set in 1930s colonial Korea follows artist fleeing authorities who takes commission to paint portrait of owner of mysterious hotel
-
-### New Live-Action Hana-Kimi Series Unveils More Cast, New Trailer
-Fri, 27 Nov 2026 19:18:43 -0500 — https://www.animenewsnetwork.com/news/2026-11-27/new-live-action-hana-kimi-series-unveils-more-cast-new-trailer/.244263
-
-Kei Hosogai, Miu Arai, Ryōko Yūi, Yūto Adachi join series debuting next Saturday
 
 ## Crunchyroll News
 
@@ -93,12 +93,12 @@ Fri, 27 Nov 2026 12:30:00 GMT — https://animecorner.me/fall-2026-anime-ranking
 
 Even the Student Council Has Its Holes! takes its third win in Fall 2026 Week 8, followed by STEEL BALL RUN and Firefly Wedding.
 
-### Killer Shark in Another World Anime Adaptation Announced
-Thu, 26 Nov 2026 15:33:37 GMT — https://animecorner.me/killer-shark-in-another-world-anime-adaptation-announced/
-
-An anime adaptation of Killer Shark in Another World manga by Kuboken has been&hellip;
-
 ## MyAnimeList News
+
+### Free Fire Daybreak Unveils Main Cast, Third Promo
+Sat, 28 Nov 2026 07:11:00 -0800 — https://myanimelist.net/news/74992690?_location=rss
+
+The Free Fire World Series Global Finals 2026 event revealed the main cast and a third promotional video for the television anime Free Fire Daybreak on Saturday. The anime series will premiere in April 2027. Voice actors Kana Ichinose (Sousou no Frieren) and Seiichirou Yamashita (Kage no Jitsuryokusha ni Naritakute!) are starring as Kelly and Hayato, respectively. Ken Takahashi is directing the anime at Studio CANDY BOX, with Hotaru Asafuji (Azur Lane: Bisoku Zenshin! Ni!!) handling the series...
 
 ### Singer LiSA and Voice Actor Tatsuhisa Suzuki Announce Divorce
 Sat, 28 Nov 2026 03:34:09 -0800 — https://myanimelist.net/news/74991913?_location=rss
@@ -139,16 +139,6 @@ The official website for the television anime adaptation of Dr.Poro and Nabana N
 Thu, 26 Nov 2026 20:40:50 -0800 — https://myanimelist.net/news/74986874?_location=rss
 
 Animation studio ame pippin revealed additional staff members and still images (pictured) for the anime movie adaptation of Banana Yoshimoto s Hinagiku no Jinsei (Daisy s Life) novel on Friday. The anime, previously scheduled for 2026, is now planned for a 2027 opening. Staff Character Design: Izumi Murakami (All You Need Is Kill) Art Director: Tomotaka Kubo (Promare) Visual Development: Batiste Perron (Yoru wa Mijikashi Arukeyo Otome director of photography) In-Between Animation Dire...
-
-### Giant Ojousama Reveals Additional Cast, Character Promo
-Thu, 26 Nov 2026 09:17:50 -0800 — https://myanimelist.net/news/74984947?_location=rss
-
-The official X (formerly Twitter) account for the television anime adaptation of Q Nikumura s Giant Ojousama manga revealed additional cast and three character promotional videos on Friday. The anime is scheduled to premiere in January 2027. Cast Madoka Itou: Risa Imayanagi (Nokemono-tachi no Yoru) Stella: Rina Kawaguchi (Needy Girl Overdose) Gimlet: Ryoutarou Okiayu (Kanan-sama wa Akumade Choroi) Hiroshi Ikehata (Witch Watch) is directing at Tatsunoko Production. Yuu Satou (Haite Kudasai,...
-
-### Manga Isekai Kuimetsu no Same Receives TV Anime Adaptation
-Thu, 26 Nov 2026 07:39:48 -0800 — https://myanimelist.net/news/74984559?_location=rss
-
-Production company Kadokawa opened an official website for a television anime adaptation of Kuboken s Isekai Kuimetsu no Same (Killer Shark in Another World) on Thursday, revealing the main staff, a teaser visual (pictured), and teaser promotional video. Staff Director: Shigeru Fukase (Shin Shinka no Mi: Shiranai Uchi ni Kachigumi Jinsei) Series Composition, Script: Shigeru Murakoshi (Ballpark de Tsukamaete!) Character Design: Sou Ikuyama (Watashi wo Tabetai, Hitodenashi) Shark Design: Iroh...
 
 ## Otaku USA
 
