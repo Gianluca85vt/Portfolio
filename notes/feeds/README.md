@@ -1,4 +1,4 @@
-# Source feeds — harvested 2026-11-29T13:46:32.631Z
+# Source feeds — harvested 2026-11-29T22:53:16.259Z
 
 Fetched by GitHub Actions, which is not behind the writer's egress proxy.
 One file per category. Each item is what the publisher syndicates in its
@@ -13,8 +13,8 @@ own feed: headline, link, date, and their summary.
 
 Already aired, so a round-up rather than a preview:
 
-- Eurogamer — Marvel's Iron Man might be planning to rear its head at The Game Awards, if EA Motive's updated website is any indication
 - Push Square — Iron Man PS5 Dev s Website Updated Before The Game Awards
+- Polygon — Meet the Game Awards Prediction Site That's More Accurate Than Kalshi and Polymarket
 
 > **A dated showcase gets two articles, not one.** A preview before it
 > airs, carrying the stream link and the start time in Italian time, and a
@@ -24,10 +24,10 @@ Already aired, so a round-up rather than a preview:
 
 ## Editorial mix — what the archive owes
 
-**Write Film & TV next.** 7 articles have gone out since the last one.
+Both quotas are being met. Write whatever the day deserves.
 
-- **Film & TV** — owed now. 7 articles since the last one; quota is one in 8, never worse than one in 10. 32 in the archive of 322.
-- **Manga and anime** — on track. 1 article since the last one; quota is one in 6. 26 in the archive of 322.
+- **Manga and anime** — on track. 3 articles since the last one; quota is one in 6. 26 in the archive of 324.
+- **Film & TV** — on track. 0 articles since the last one; quota is one in 8, never worse than one in 10. 33 in the archive of 324.
 
 The run is what counts, not the percentage: a burst last month does not
 excuse thirty in a row without one. If a category is owed and the feeds
@@ -36,13 +36,13 @@ silently skipping it.
 
 ## Feeds
 
-- [Film & TV](film-tv.md) **owed** — 56 items
-- [Games](games.md) — 71 items
-- [Tech](tech.md) — 59 items
-- [3D](3d.md) — 15 items
+- [Games](games.md) — 56 items
+- [Tech](tech.md) — 64 items
+- [3D](3d.md) — 10 items
 - [AI](ai.md) — 0 items
-- [Manga](manga.md) — 28 items
+- [Manga](manga.md) — 29 items
+- [Film & TV](film-tv.md) — 55 items
 
-Total: 229 items.
+Total: 214 items.
 
 Feeds that did not answer: VentureBeat AI (HTTP 429).

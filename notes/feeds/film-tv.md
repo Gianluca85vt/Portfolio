@@ -1,58 +1,78 @@
-# Film & TV — harvested 2026-11-29T13:46:32.631Z
+# Film & TV — harvested 2026-11-29T22:53:16.259Z
 
 ## Variety
 
-### India s IFFI and WAVES Film Bazaar Takeaways: Ashutosh Gowariker s First Edition, Myth-Powered Winners and a 20-Year-Old Market in a New Home
-Sun, 29 Nov 2026 11:21:21 +0000 — https://variety.com/2026/film/markets-festivals/iffi-waves-film-bazaar-takeaways-gowariker-ramayana-kantara-1236960340/
+### Judi Dench Says She Felt a ‘Huge Responsibility’ as the First Female M in the James Bond Franchise: ‘I Put Myself Under a Lot of Pressure’
+Sun, 29 Nov 2026 22:05:44 +0000 — https://variety.com/2026/film/news/judi-dench-female-m-james-bond-franchise-1236960506/
 
-The 57th International Film Festival of India (IFFI) closed in Goa on Nov. 28, four days after its market, WAVES Film Bazaar, wrapped its 20th edition. Ashutosh Gowariker, the Lagaan director, ran the festival for the first time, and the market moved to a new home. The festival screened 159 international films from 86 countries [ ]
+Judi Dench is getting candid about her experience being the very first female M, James Bond’s M15 boss, in the storied film franchise’s history. Dench played the commanding officer in eight Bond films, beginning with 1995’s “GoldenEye” and ending in 2012’s “Skyfall,” where her character was killed off; Dench made a small cameo (posthumous for [ ]
 
-### Jumbo Studio Founder Angga Dwimas Sasongko Warns of Very Bad Signal as Indonesian Film Stocks Trail 38% Market Slide: There Is No Silver Bullet
-Sun, 29 Nov 2026 10:18:38 +0000 — https://variety.com/2026/film/markets-festivals/jumbo-studio-angga-dwimas-sasongko-warns-indonesian-film-slump-1236960337/
+### Roger Waters Goes Even More Scorched-Earth on David Gilmour: He Finds It Hard to Write His Own F ing Name and Every 6-Year-Old Learns the Not That Hard Solo From Comfortably Numb
+Sun, 29 Nov 2026 21:30:49 +0000 — https://variety.com/2026/music/news/roger-waters-david-gilmouir-scorched-earth-interview-sphere-1236960448/
 
-Indonesia s film industry is flashing warning signs, according to Angga Dwimas Sasongko, founder of Visinema, the studio behind 10 million-admission animated hit Jumbo. With the Jakarta Composite Index, the country s main stock index, down 38% year-to-date, most listed film companies have fallen even further, and the theatrical market is in decline. Speaking at the JAFF [ ]
+Roger Waters used a fresh interview with The Times of London to lay into former bandmate David Gilmour, arguably even more harshly than he has in the past which is saying something. Let s just say that the temperature for any Pink Floyd reunion ever taking place has now plummeted to approximately -1,000 degrees Celsius. Among [ ]
 
-### Fund Indonesian Films as Portfolios, Not One by One, Former Trade Minister Tom Lembong Tells JAFF Market
-Sun, 29 Nov 2026 10:01:19 +0000 — https://variety.com/2026/film/markets-festivals/fund-indonesian-films-portfolios-tom-lembong-jaff-market-1236960329/
+### Princess Kate s Documentary Heal Gives Unprecedented Insight Into Her Cancer Journey: I Was In and Out of Consciousness, It Was a Really Dark Time
+Sun, 29 Nov 2026 21:21:43 +0000 — https://variety.com/2026/tv/global/princess-kate-cancer-documentary-in-out-consciousness-1236960350/
 
-Indonesian films should be financed as portfolios rather than one project at a time, former trade minister Tom Lembong told a JAFF Market panel on what it takes to draw investment into the country s film industry. The session, titled Beyond the Budget: What Makes a Film Investable, was moderated by Dipa Andika, chief commercial officer [ ]
+Of all the senior royals, Catherine, Princess of Wales is hands down the most camera-shy. By contrast, her father-in-law, King Charles, and husband, Prince William are increasingly comfortable with mass media to promote their causes. Charles is releasing a Netflix documentary next month about his charity The King’s Trust while William was a guest on [ ]
 
-### Yosep Anggi Noen s Tiket Satu Arah, Anggita Puri s Satu per Satu Are First Films for Indonesia s Sinerona
-Sun, 29 Nov 2026 09:01:03 +0000 — https://variety.com/2026/film/markets-festivals/yosep-anggi-noen-tiket-satu-arah-sinerona-slate-1236960325/
+### Luke Wilson Says Sarah Jessica Parker ‘Helped Put The Family Stone Sequel Together, Teases November 2027 Release Date: ‘It’s Been Really Fun’
+Sun, 29 Nov 2026 20:54:55 +0000 — https://variety.com/2026/film/news/luke-wilson-family-stone-sequel-november-2027-release-1236960462/
 
-Yosep Anggi Noen s Tiket Satu Arah, about people who move to Jakarta to make a living, and Anggita Puri s Satu per Satu, about a teenage girl s recovery from trauma, are the first two projects for Sinerona, a new Indonesian consortium that backs new production houses. Both were presented at JAFF Market in Yogyakarta, where Sinerona [ ]
+Luke Wilson is opening up about what it’s been like filming “The Families Stone,” which reunited returning “Family Stone” cast members including Rachel McAdams, Sarah Jessica Parker, Claire Danes and more for the first time in the 20 years since the Christmas classic hit theaters in 2005. “I feel like I’ve just kind of been [ ]
 
-### Indonesian Film Pernikahan Berdarah, Faded to Red, Gets Second Life as Qodrat Director Charles Gozali Calls Out Archive Neglect at JAFF Market
-Sun, 29 Nov 2026 08:55:17 +0000 — https://variety.com/2026/film/markets-festivals/indonesian-film-faded-red-second-life-bali-restoration-lab-1236960327/
+### Leonardo DiCaprio Declined to Appear in ‘The Further Mis-Adventures of Cliff Booth’ Because of the ‘Padding’ He’d Need to Look ‘Chubby,’ Says David Fincher
+Sun, 29 Nov 2026 20:25:09 +0000 — https://variety.com/2026/film/news/leonardo-dicaprio-cliff-booth-prosethetics-david-fincher-1236960440/
 
-A German restoration specialist based in Bali is trying to coax the original colors back into the only remaining copy of Pernikahan Berdarah, a 1987 Indonesian film whose image has decayed to a single shade of red. For Qodrat director Charles Gozali, the job is personal: the film comes from Garuda Film, the company led [ ]
+Leonardo DiCaprio, who originated the character of Rick Dalton in Quentin Tarantino’s “Once Upon a Time in Hollywood,” declined to reprise the role in David Fincher’s sequel, “The Further Mis-Adventures of Cliff Booth,” because of the prosthetics that would be required to make him appear “chubby,” Fincher recently revealed. Speaking with GQ, the director said [ ]
 
-### Reza Rahadian s Gambar Gerak Unveils His Sophomore Directorial Feature Casparina, Jangan Lupa Maghrib and Prison Island Doc (EXCLUSIVE)
-Sun, 29 Nov 2026 08:40:00 +0000 — https://variety.com/2026/film/markets-festivals/reza-rahadian-casparina-prison-island-doc-jaff-market-1236960311/
+### ‘Rocky Horror Show’ Star Kevin McHale Slams ‘Outrage Spiral’ From MAGA ‘Losers’ After Thanksgiving Parade Performance
+Sun, 29 Nov 2026 19:06:07 +0000 — https://variety.com/2026/legit/news/rocky-horror-kevin-mchale-slams-maga-thanksgiving-parade-1236960425/
 
-Indonesian actor-turned-director Reza Rahadian s production company Gambar Gerak unveiled four projects, including his sophomore feature Casparina, at JAFF Market 2026 in Yogyakarta. Rahadian and producer Arya Ibrahim founded the company in 2020. Its first feature, Rahadian s directorial debut Pangku (On Your Lap), won four awards at the 2025 Busan International Film Festival: the KB Vision [ ]
+“The Rocky Horror Show” star Kevin McHale is responding to critics of the Broadway show’s performance during Macy’s Thanksgiving Day Parade on Saturday. McHale, who currently stars as Brad, and Margaret Cho, who stars as the Narrator, were among the cast performing during the parade’s 10-minute Broadway medley, which brought together performers from productions including [ ]
 
-### Agak Laen, Ada Apa Dengan Cinta? Producers Launch Indonesian Consortium Sinerona to Back New Production Houses at JAFF Market
-Sun, 29 Nov 2026 07:57:56 +0000 — https://variety.com/2026/film/markets-festivals/agak-laen-producers-launch-indonesian-consortium-sinerona-1236960322/
+### Andy Garcia ‘Manifested’ His Role in ‘The Godfather Part III’ and Wanted Leonardo DiCaprio to Play a Young Sonny Corleone in ‘Part IV’
+Sun, 29 Nov 2026 19:01:09 +0000 — https://variety.com/2026/film/global/andy-garcia-the-godfather-leonardo-dicaprio-diamond-1236960384/
 
-Five Indonesian companies, among them Agak Laen producer Imajinari and Mira Lesmana s Miles Films, have formed Sinerona, a consortium that will help new production houses fund, market and release their films in a crowded local theatrical market. The group was unveiled at JAFF Market in Yogyakarta by Ernest Prakasa of Imajinari, who moderated the session, [ ]
+Andy Garcia manifested his breakout role in “The Godfather Part III.” “I was just beginning to study acting when I saw ‘The Godfather’ and it changed my life. For some reason, I always thought I was going to be a part of this movie. I don’t know why. When I moved to L.A., they announced [ ]
 
-### Franco-Ivorian Post-Production Outfit Cinekita Inks Deal With Ivory Coast Government to Support Local Cinema
-Sun, 29 Nov 2026 07:52:18 +0000 — https://variety.com/2026/film/global/cinekita-ivory-coast-post-production-deal-sica-1236960138/
+### Hunger Games Box Office: Sunrise on the Reaping Hits $419 Million Globally, Eclipsing Ballad of Songbirds and Snakes Entire Run After Just 10 Days
+Sun, 29 Nov 2026 18:56:18 +0000 — https://variety.com/2026/film/box-office/hunger-games-box-office-sunrise-on-the-reaping-beats-ballad-of-songbirds-and-snakes-1236960397/
 
-Long before attending Ivory Coast’s International Salon for Audiovisual Content of Abidjan (SICA) as the head of international post-production outfit Cinekita, Madéka Kouadio-Timmerman spent two years performing as a singer at the market’s venue, the Hôtel Ivoire. Thirty years after founding Cinekita in France, the Ivorian entrepreneur returned to the hotel for the fourth edition [ ]
+Haymitch lands on top. After less than two weeks of release, The Hunger Games: Sunrise on the Reaping has surpassed the entire box office run of its franchise predecessor, 2023 s The Hunger Games: The Ballad of Songbirds and Snakes. Over the weekend, Sunrise on the Reaping has climbed to $419.18 million globally, including $231.6 million [ ]
 
-### ‘Aníkúlápó’ Filmmaker Kunle Afolayan on Preserving African Cinema’s Past and Building Its Future
-Sun, 29 Nov 2026 07:45:57 +0000 — https://variety.com/2026/film/global/kunle-afolayan-african-cinema-museum-itan-sica-1236960110/
+### How SICA Helped Turn Ivorian Literary Classic Ebinto Into a Homegrown Film Success Story
+Sun, 29 Nov 2026 18:18:33 +0000 — https://variety.com/2026/film/global/ebinto-ivory-coast-sica-african-film-distribution-success-1236960398/
 
-Nigerian filmmaker Kunle Afolayan’s vision for the future of African cinema is rooted in a steadfast determination to preserve its past. “We’re so rich in culture, but all over the world, there is no place where you can go to see, study or experience the history of African cinema,” Afolayan tells Variety at the fourth [ ]
+Ivory Coast’s International Salon for Audiovisual Content of Abidjan (SICA), helped bring to life “Ebinto,” one of the country’s latest homegrown film success stories. The fiction feature has drawn audiences across West Africa and sold out six screenings at Paris’ Grand Rex cinema. Directed by Luc Gnepa, the film is an adaptation of Amadou Koné’s [ ]
 
-### Bali Studio That Rebuilt Postwar Malaya for Netflix s The Ghost and the Gun Sets Sights on International Shoots
-Sun, 29 Nov 2026 07:16:52 +0000 — https://variety.com/2026/film/markets-festivals/bali-studio-ghost-and-the-gun-international-shoots-1236960294/
+### Denis Villeneuve Says ‘Dune 3’ Is Such a ‘Free Adaptation’ of the Book It ‘Would Have Been Dishonest to Call It Dune Messiah’: ‘When You Adapt, You Kill’
+Sun, 29 Nov 2026 18:07:25 +0000 — https://variety.com/2026/film/news/denis-villeneuve-dune-3-book-adaptation-1236960403/
 
-A beachfront studio in Bali that built 14 sets to pass for 1948 Malaya now has its soundstage fully up and running, and the Danish entrepreneur behind it wants the island taken seriously as a base for international film and series production. Viking Sunset Studios, founded by Bo H. Holmgreen, is where The Ghost and [ ]
+“Dune: Part Three” director Denis Villeneuve isn’t concerned about how fans will react to the “free adaptation” that his forthcoming film is. Speaking with Time Magazine, Villeneuve explained how he modified Frank Herbert’s “complex, paranoid” novel, “Dune Messiah,” for the screen and the choices he had to make in the process. “The book is a [ ]
 
 ## The Hollywood Reporter
+
+### The Rookie Star Eric Winter Calls Out Disrespectful Fans Who Blur the Lines Between Show and Real Life
+Sun, 29 Nov 2026 21:26:10 +0000 — https://www.hollywoodreporter.com/tv/tv-news/the-rookie-eric-winter-slams-fans-blur-the-lines-real-life-1236764601/
+
+"It’s so disrespectful to my children, to my wife, to me, that I constantly have to see comments and posts that I make where people think the characters on 'The Rookie' are real," he said of his and Melissa O'Neil's characters, Tim Bradford and Lucy Chen.
+
+### Rob Lowe Claims Hotel New Hampshire Director Encouraged Cast to Have Sex With Each Other
+Sun, 29 Nov 2026 19:32:40 +0000 — https://www.hollywoodreporter.com/movies/movie-news/rob-lowe-hotel-new-hampshire-director-encouraged-cast-sex-1236764577/
+
+Lowe starred in director Tony Richardson's 1984 film with Nastassja Kinski and Jodie Foster.
+
+### Celebs React to 5.0-Magnitude Earthquake in L.A.: Frightening and Horrible
+Sun, 29 Nov 2026 18:15:08 +0000 — https://www.hollywoodreporter.com/news/local-news/celebs-react-los-angeles-5-magnitude-earthquake-1236764541/
+
+Dozens of aftershocks followed the initial tremor Saturday morning, according to the USGS.
+
+### Hunger Games: Sunrise on the Reaping Flies to $83M Thanksgiving Weekend as Hexed Quieted
+Sun, 29 Nov 2026 16:53:07 +0000 — https://www.hollywoodreporter.com/movies/movie-news/hunger-games-sunrise-reaping-thanksgiving-box-office-hexed-1236764376/
+
+Lionsgate's latest offering in its dystopian franchise adds $54.5 million internationally for the five-day holiday frame, outpacing 'Focker-in-Law' and Disney's pricey 'Hexed.'
 
 ### John Stamos Pays Tribute to Mike Love: A Privilege to Have Loved Someone Enough to Hurt This Much
 Sun, 29 Nov 2026 05:34:59 +0000 — https://www.hollywoodreporter.com/music/music-news/john-stamos-mike-love-dead-tribute-1236764503/
@@ -84,27 +104,57 @@ Sat, 28 Nov 2026 20:58:46 +0000 — https://www.hollywoodreporter.com/tv/tv-news
 
 The 100th annual parade took place Saturday after a two-day delay, also featuring new balloons and Broadway performances.
 
-### Gordon Ramsay-Backed HexClad Cookware Hosts Biggest Sale of the Year for Black Friday
-Sat, 28 Nov 2026 19:45:08 +0000 — https://www.hollywoodreporter.com/lifestyle/shopping/hexclad-black-friday-sale-2026-discount-gordon-ramsay-pans-1236764385/
-
-The innovative hybrid cookware brand — co-owned by the celebrity chef — gets a rare price drop of over 50 percent.
-
-### Anime Legend Masaaki Yuasa Talks Time-Bending Take on Banana Yoshimoto Novel in ‘Daisy’s Life’ (Exclusive)
-Sat, 28 Nov 2026 18:56:05 +0000 — https://www.hollywoodreporter.com/movies/movie-features/anime-legend-masaaki-yuasa-1236764367/
-
-The visionary Japanese animator sat down with The Hollywood Reporter to discuss his long-awaited return to filmmaking with a spring 2027 release tentatively set for the first feature from his new studio, ame pippin.
-
-### Hunger Games: Sunrise on the Reaping Carts Away $22.5M at Black Friday Box Office as Hexed Fizzles
-Sat, 28 Nov 2026 18:38:08 +0000 — https://www.hollywoodreporter.com/movies/movie-news/hunger-games-sunrise-reaping-thanksgiving-box-office-hexed-1236764376/
-
-Lionsgate's latest offering in its dystopian franchise eyes $83.5 million for the five-day Thanksgiving frame, outpacing 'Focker-in-Law' and Disney's pricey original animated feature 'Hexed.'
-
-### The Ultimate Hollywood Holiday Gift Guide
-Sat, 28 Nov 2026 16:00:00 +0000 — https://www.hollywoodreporter.com/lifestyle/shopping/ultimate-hollywood-holiday-gift-guide-1236763187/
-
-From Conan O’Brien’s app blocker to a Dior cardholder worthy of Patrick Bateman, each gift on these pages puts the tinsel in Tinseltown.
-
 ## Deadline
+
+### David Fincher Explains Why Leonardo DiCaprio Turned Down Cliff Booth Return As Chubby Rick Dalton: I Think I m Gonna Sit This One Out
+Sun, 29 Nov 2026 21:16:20 +0000 — https://deadline.com/2026/11/david-fincher-why-leonardo-dicaprio-turned-down-cliff-booth-1237234962/
+
+As Brad Pitt s stuntman gets the leading man treatment in The Further Mis-Adventures of Cliff Booth, his ride-or-die Rick Dalton chose to sit out the sequel. Director David Fincher explained that he wanted Leonardo DiCaprio to reprise his movie star role from 2019 s Once Upon a Time In Hollywood, but the Oscar-winning actor wasn t up [ ]
+
+### The Rookie s Eric Winter Asks Fans Not To Blur The Lines With His Melissa O Neil s Onscreen Relationship: It s So Disrespectful
+Sun, 29 Nov 2026 20:50:52 +0000 — https://deadline.com/2026/11/the-rookie-eric-winter-asks-fans-not-blur-lines-onscreen-relationship-1237234957/
+
+As The Rookie heads into its ninth season, Eric Winter is setting some boundaries for fans of his onscreen relationship with Melissa O Neil. On Saturday, the actor who plays Officer Tim Bradford on ABC procedural asked viewers not to blur the lines between the character s relationship with Officer Lucy Chen (O Neil) and his real-life marriage [ ]
+
+### ‘All Of A Sudden’ Arrives, ‘Elsinore’ Expands In Dense Indie Weekend Ahead Of Gotham Awards Specialty Box Office
+Sun, 29 Nov 2026 20:30:00 +0000 — https://deadline.com/2026/11/indie-film-box-office-all-of-a-sudden-elsinore-1237234934/
+
+Buzzy indies with super reviews and strong word of mouth layered up Thanksgiving weekend. New releases (All Of A Sudden) joined holdovers ramping up (Club Kid, Elsinore) and others winding down (Wicker, The Last Living Pickpocket In New York, La Bola Negra) in a dynamic specialty box office and with the Gotham Film Awards, the [ ]
+
+### It Gets Worse Star Leo Reich Was Worried Andrew Scott Would File Restraining Order After He Pitched Raunchy Scene: He Was So Game
+Sun, 29 Nov 2026 19:30:28 +0000 — https://deadline.com/2026/11/it-gets-worse-leo-reich-worried-andrew-scott-restraining-order-1237234912/
+
+After his steamy It Gets Worse scene with Andrew Scott recently went viral, Leo Reich revealed there was more raunch left on the cutting room floor. The creator and star of the A24 series, which is now available to stream on Paramount+, admitted he thought the 3x Golden Globe nominee would file a restraining order [ ]
+
+### Huw Edwards Doc: Disgraced News Anchor Says He Didn t Report Underage Images To Police Because They Can t Be Trusted He Will Repay Salary To BBC Once Broadcaster Stops Airbrushing Him From History
+Sun, 29 Nov 2026 19:00:00 +0000 — https://deadline.com/2026/11/huw-edwards-doc-report-underage-images-police-bbc-airbrush-1237234281/
+
+Huw Edwards has claimed he didn t report the underimage images he was sent to the police because the institution can t be trusted. That is one of several shocking remarks to come from his tell-all Channel 4 doc, with the disgraced news anchor handed an hour-long platform to discuss the allegations that were published in The [ ]
+
+### Sunrise On The Reaping Glows $420M WW Cume; Focker In-Law $61M WW Start, Hexed Loses Powers With $57M WW Global Box Office
+Sun, 29 Nov 2026 18:32:09 +0000 — https://deadline.com/2026/11/box-office-global-hunger-games-focker-in-law-hexed-1237234899/
+
+Unlike the U.S., it wasn t a holiday overseas, which means it was a regular weekend, so moviegoing wasn t juiced a la Christmas. Lionsgate s The Hunger Games: Sunrise on the Reaping reigned supreme with a $138M global second weekend, meaning $83.5M from the North American 5-day and another $54.5M from 84 territories. The pic s second weekend [ ]
+
+### Rocky Horror s Kevin McHale Revels In MAGA s Faux Outrage Spiral Over Macy s Thanksgiving Parade Performance: Losers
+Sun, 29 Nov 2026 17:13:29 +0000 — https://deadline.com/2026/11/rocky-horror-kevin-mchale-maga-faux-outrage-macys-parade-1237234872/
+
+During their Macy s Thanksgiving Day Parade performance, the cast of Broadway s The Rocky Horror Show did what the musical has done best for more than 50 years scandalize audiences. Kevin McHale, who stars as Brad in the current run of the show, poked fun at the salacious right-wing headlines and MAGA s faux outrage spiral over [ ]
+
+### Mike Love Tributes: John Stamos Remembers Late Beach Boys Founding Member With Self-Drawn Portrait: I ll Cry Myself To Sleep
+Sun, 29 Nov 2026 16:27:52 +0000 — https://deadline.com/2026/11/mike-love-tributes-john-stamos-beach-boys-founding-member-1237234865/
+
+As the Beach Boys mourn the loss of Mike Love, John Stamos paid tribute to the founding member. The 3x Emmy nominee, who began performing with the band in 1985, remembered Love s joy that he brought and shared a portrait he drew of the baritone crooner, who died at age 86 on Friday. Tonight, I ll [ ]
+
+### Sunrise On The Reaping Heats Up $83M+ 5-Day; Hexed Cursed With $32M As Thanksgiving Stretch Box Office Sees $220M+ Update
+Sun, 29 Nov 2026 16:00:00 +0000 — https://deadline.com/2026/11/box-office-hunger-games-hexed-focker-in-law-thanksgiving-1237233281/
+
+SUNDAY AM WRITETHRU after Saturday post: The Thanksgiving five-day stretch for all movies is coming in at an estimated $221M+ per sources, which on the bright side is the third best post Covid, however, it s way behind 2024 s all-time high of $424.9M (-48%) and even last year s fifth best ever ($290.3M, -24%). Thank God for [ ]
+
+### ‘Them That’s Not’ Filmmaker Mekhai Lee Unravels The Importance Of Self-Love Empowerment in Oscar-Qualfying Short Film
+Sun, 29 Nov 2026 15:15:00 +0000 — https://deadline.com/2026/11/them-thats-not-short-film-interview-mekhai-lee-1237233952/
+
+In a world full of noise and obstacles that can make you doubt yourself, learning to love yourself can come from the quietest places, if only you listen for them. After her grandmother’s passing, Drea (Angel Theory), a deaf young adult who aspires to be a poet, is surrounded by close and extended family. Yet, [ ]
 
 ### Mike Love Dies: Beach Boys Co-Founder Who Sang Wrote Era-Defining Hits Was 85
 Sun, 29 Nov 2026 04:19:08 +0000 — https://deadline.com/2026/11/mike-love-dead-beach-boys-1237234796/
@@ -116,181 +166,128 @@ Sun, 29 Nov 2026 00:01:07 +0000 — https://deadline.com/2026/11/heated-rivalry-
 
 As fans await the next chapter in Shane and Ilya s love story, Heated Rivalry has provided a few laughs to hold them over. Marking the first anniversary of the Crave show s premiere, the streamer graced fans with a Season 1 blooper reel on Saturday, featuring some silly outtakes from filming the Jacob Tierney gay hockey [ ]
 
-### Danny Trejo Claims He Tried To Get Out Of Daily Wire s Pro-ICE Movie: They d Sue The Hell Out Of Me
-Sat, 28 Nov 2026 23:41:16 +0000 — https://deadline.com/2026/11/danny-trejo-tried-get-out-daily-wire-pro-ice-movie-1237234761/
-
-With Pawn Shop officially in the can, Danny Trejo has shed some light on his involvement in the controversial film. The Mexican-American actor explained that despite being under contract, he attempted to get out of starring in the pro-ICE movie from Ben Shapiro s Daily Wire, which recently faced protests from Montana locals amid filming. You [ ]
-
-### David Fincher Reveals The Further Mis-Adventures of Cliff Booth Could Be His Last Movie
-Sat, 28 Nov 2026 23:18:29 +0000 — https://deadline.com/2026/11/david-fincher-cliff-booth-could-be-last-movie-1237234748/
-
-As Quentin Tarantino continues putting off directing his final movie, his collaborator David Fincher might have already reached that milestone. The Further Mis-Adventures of Cliff Booth director recently revealed that the Tarantino-penned sequel to Once Upon a Time in Hollywood (2019), which is now playing in theaters ahead of its Dec. 23 Netflix premiere, might [ ]
-
-### Romeo Beckham Compares Film Debut In Gay Tennis Romance To Call Me by Your Name : The Classic
-Sat, 28 Nov 2026 21:53:31 +0000 — https://deadline.com/2026/11/romeo-beckham-compares-film-debut-call-me-by-your-name-1237234744/
-
-As Romeo Beckham Makes his acting debut in Forty Love, he likens the gay tennis romance to a modern classic. The multi-hyphenate, whose parents are David and Victoria Beckham, explained that the Pierre-Ange Carlotti film, now playing in France via StudioCanal, is visually a bit similar to Luca Guadagnino s Call Me by Your Name (2017). [ ]
-
-### Ms. Rachel Is Not Sorry For Saying F*ck : Stop Killing Kids
-Sat, 28 Nov 2026 21:14:13 +0000 — https://deadline.com/2026/11/ms-rachel-not-sorry-saying-fck-stop-killing-kids-1237234735/
-
-When it comes to children s lives and the Free Palestine movement, Ms. Rachel has made it clear that she s not effing around. After dropping the F-bomb and revealing she s started swearing on a recent episode of the Hasan Minhaj Doesn t Know podcast, Ms. Rachel (Rachel Accurso) doubled down amid online outrage over the famed children s [ ]
-
-### Nathan Fillion Shares Firefly Animated Reboot Update: Still Moving Forward
-Sat, 28 Nov 2026 20:32:57 +0000 — https://deadline.com/2026/11/nathan-fillion-firefly-animated-reboot-update-1237234731/
-
-As Captain Malcolm Reynolds prepares to get the animated treatment, Nathan Fillion is having to color outside the lines to reprise his breakout character. The Emmy nominee recently shared some wonderful news on the animated Firefly reboot, which he noted is moving forward not in the way I thought it would after Deadline exclusively announced [ ]
-
-### Los Angeles Shaken With Second Earthquake Of The Day Numerous Aftershocks
-Sat, 28 Nov 2026 17:45:05 +0000 — https://deadline.com/2026/11/earthquake-los-angeles-1237234661/
-
-UPDATED at 11:45am: Amid a series of aftershocks following this morning s 5.0 magnitude earthquake, LA was hit with another earthquake of a magnitude 4.6 at 11:41am, about four miles west-southwest of Manhattan Beach. ORIGINAL: A strong earthquake has struck the Los Angeles area. The quake occurred at 9:30 a.m. PT with the epicenter four miles [ ]
-
-### Sunrise On The Reaping Warming Up $83M+ 5-Day As Thanksgiving Stretch Box Office Sees $220M+ Update
-Sat, 28 Nov 2026 16:58:00 +0000 — https://deadline.com/2026/11/box-office-hunger-games-hexed-focker-in-law-thanksgiving-1237233281/
-
-SATURDAY AM: The Thanksgiving five-day stretch for all movies is coming in at an estimated at $220M+ per sources, which isn t the worst we ve seen post Covid; higher than 2021, 2022 and 2023, but certainly far off as we always expected from 2024 s all-time high of $424.9M (-48%) and even last year s fifth best ever [ ]
-
-### Broadway Gets Speed-Dating-Style Tribute At Macy s Thanksgiving Day Parade
-Sat, 28 Nov 2026 15:07:05 +0000 — https://deadline.com/2026/11/macys-thanksgiving-parade-broadway-medley-1237234533/
-
-The Macy s Thanksgiving Day Parade s All-Star Broadway Thanksgiving Day Celebration went off without a hitch, even if it seemed more like a Broadway-themed speed-dating exercise. Nine musical productions a mix of long-running shows and newcomers were each given about a minute to show their stuff and pitch a nationwide audience on buying a [ ]
-
-### Macy s Thanksgiving Day Parade Kicks Off, Making History On A Dry And Breezy Saturday
-Sat, 28 Nov 2026 13:51:21 +0000 — https://deadline.com/2026/11/macys-thanksgiving-day-parade-2026-saturday-1237234526/
-
-With New York City temperatures in the mid-40s with some light breezes and no rain, the postponed Macy’s Thanksgiving Day Parade got underway this morning at 8:30 a.m. ET, making history as the first such parade to make its way through Manhattan in the event s 100 year history. Two of this year s hosts, NBC s Savannah [ ]
-
-### Channel 4 Defends Huw Edwards Doc After Government Criticism: There Is Clear Public Interest In Confronting Him With Questions
-Sat, 28 Nov 2026 10:07:17 +0000 — https://deadline.com/2026/11/channel-4-responds-huw-edwards-doc-government-criticism-1237234520/
-
-Channel 4 has been forced to defend its Huw Edwards doc three days before it premieres, with the network s news chief saying the film has clear public interest. Channel 4 unveiled Huw Edwards Guilty last week and it will air Tuesday night. It has already been met with a barrage of criticism including from [ ]
-
 ## befores & afters
 
-### Meet Godzilla and King Ghidorah in the new magazine
-Fri, 27 Nov 2026 21:25:09 +0000 — https://beforesandafters.com/2026/11/28/meet-godzilla-and-king-ghidorah-in-the-new-magazine/
-
-Issue #71 of befores & afters magazine covers the visual effects of Godzilla Minus Zero. DIGITAL MAGAZINE members can download the issue right now from the shop post . Following the devastating events of Godzilla Minus One , Japan is slowly attempting to rebuild its shattered society, with the country now in 1949 and two years having passed since Godzilla s previous attack. Former kamikaze pilot Kōichi Shikishima, his partner Noriko and their adopted daughter Akiko are among those trying to piece together a new life, but the fragile recovery is soon threatened by another catastrophic monster attack. This time, for Godzilla Minus Zero , the danger is even greater, as Godzilla faces off against the legendary three-headed monster King Ghidorah, plunging Japan into another desperate struggle for survival. Returning writer, director and visual effects supervisor Takashi Yamazaki once again leads the filmmaking team, following the extraordinary success of Godzilla Minus One, which earned the Academy Award for Best Visual Effects at the 96th Oscars. Visual effects were once again central to bringing Godzilla Minus Zero to the screen, with Yamazaki and the team at Shirogumi returning to deliver an even more ambitious kaiju spectacle. The new film required the creation of extensive digital environments, large-scale destruction and intricately realized monster action, with the added challenge of delivering the spectacle on an even bigger canvas as the first Japanese production filmed f
+_Nothing in the last 48 hours._
 
 ## IndieWire
 
-### Odyssey Cinematographer Hoyte van Hoytema Was More Interested in the Intimate Than the Epic
-Fri, 27 Nov 2026 20:30:00 +0000 — https://www.indiewire.com/features/craft/odyssey-cinematography-hoyte-van-hoytema-1235230743/
+### For Comedian Demi Adejuyigbe, Making Silly Videos Has Made Way for Getting Serious About Movies
+Sun, 29 Nov 2026 17:00:00 +0000 — https://www.indiewire.com/features/interviews/indiewire-honors-host-demi-adejuyigbe-interview-1235229729/
 
-In spite of the film's IMAX cameras and massive scale, the director of photography says that what always interested him and Christopher Nolan was the humanity at the core of their spectacular adventure.
+IndieWire Honors: The comedian known for his special "Demi Adejuyigbe Is Going to Do One (1) Backflip" talks his upcoming hosting gig, his "Kung Fu Hustle" Criterion essay, and one day becoming a filmmaker.
 
-### Forget Photorealism: How Wildwood Made Its Handmade Digital Artistry Visible
-Fri, 27 Nov 2026 16:00:00 +0000 — https://www.indiewire.com/features/animation/weta-fx-visual-effects-supervisors-stop-motion-wildwood-1235230742/
+### Box Office: Hexed Bombs with $32 Million, Continuing Disney s Original Animation Struggles
+Sun, 29 Nov 2026 16:18:36 +0000 — https://www.indiewire.com/news/box-office/hexed-flops-disney-original-animation-struggles-1235231372/
 
-WETA VFX Supervisors Dan Macarin and Sabine Laimer tell IndieWire how they matched the tones and textures of Laika's stop-motion film.
+The Mouse House has suffered a string of flops like "Wish" and "Elio" as it has searched for a new franchise.
 
-### Cliff Booth Brings Back a Fan-Favorite Once Upon a Time in Hollywood Face
-Fri, 27 Nov 2026 14:00:00 +0000 — https://www.indiewire.com/features/interviews/cliff-booth-star-nicholas-hammond-returning-tarantino-1235230960/
+### Cliff Booth Opens with $4.16 Million in IMAX Limited Release. Why Did Netflix Leave Money on the Table?
+Sun, 29 Nov 2026 16:01:53 +0000 — https://www.indiewire.com/news/box-office/cliff-booth-box-office-imax-release-did-netflix-mess-up-1235231368/
 
-Veteran actor Nicholas Hammond, who played Sam Wanamaker in "Once Upon a Time in Hollywood," talks about reprising his role in one of the sequel's Easter eggs and looks back on a career that includes "The Sound of Music" and a stint as television's first Spider-Man.
+The streamer is reporting box office and giving movies longer theatrical windows. That's a good thing. But why not go all in?
 
 ## The Wrap
 
-### Mike Love Remembered: John Stamos and More Pay Tribute to Late Beach Boys Co-Founder
+### The 3 Best Movies to Watch on Paramount+ This Week
+Sun, 29 Nov 2026 22:30:20 +0000 — https://www.thewrap.com/creative-content/movies/best-movies-paramount-plus-this-week-nov-30-6/
+
+Okay, so dishes from leftovers probably need doing, decorations may need switching what should we watch this week while doing those things? Well, you could just procrastinate on both and have a proper movie night instead. But, even if you re multitasking, we have some decent ideas for this week. Yes, there s a Christmas movie in there, but if you re not in the mood for it, that s perfectly fine too, we ve made sure to have some variety. Here are the three best movies to stream on Paramount+ this week. Columbia Pictures Men in Black II Spider-Man: Brand New Day is headed back to theaters with at least one cut scene added back in, bringing Rosario Dawson s Night Nurse back into the MCU. And hey, remember that time she was also in Men in Black II? Sure, it s a stretch of a connection, but it is one that this writer s brain made, which sparked a memory of how odd this sequel is. In it, Agent J (Will Smith) is tasked with bring the retired and neuralized Agent K (Tommy Lee Jones) back into the fray when his memories turn out to be the key to solving a case. As it happens, Rosario Dawson is also the key, given her parentage. Men in Black II is arguably the most forgettable of that trilogy (no, we aren t counting the Chris Hemsworth/Tessa Thompson sequel) and that might be exactly why you should watch it this week. Refresh your memory! Office Christmas Party Listen, now that we re past Thanksgiving, most of my recommendation lists will be sure to include an obligatory Christmas entr
+
+### Rob Lowe Says The Hotel New Hampshire Director Encouraged Cast to Have Sex With Each Other
+Sun, 29 Nov 2026 22:19:11 +0000 — https://www.thewrap.com/creative-content/movies/rob-lowe-hotel-new-hampshire-director-encouraged-cast-sex/
+
+Rob Lowe revealed an unusually permissive atmosphere on the set of the 1984 film The Hotel New Hampshire, claiming director Tony Richardson encouraged cast members to pursue off-screen sexual relationships that mirrored their characters lives. The actor revisited the experience in his new Netflix documentary , Rob Lowe: The Outsider, while looking back on his time making the adaptation of John Irving s novel alongside Nastassja Kinski, Jodie Foster and Beau Bridges. Lowe was 19 when production brought the cast to Montreal. He remembered the opportunity as a significant step in his career, moving away from the teeny-bopper fare, particularly given he d be working with Richardson, who was an Academy Award-nominated filmmaker. But it was the director’s approach to getting onscreen chemistry and realism that really left an impression on Lowe. You don’t understand, Tony Richardson was actively promoting us all to have sex with each other, Lowe said in the documentary. The director would be like, You guys should really think about getting it on, because that’s what your characters are doing. You ll find something.' It was a different world, the actor added. Lowe also discussed his attraction to Kinski, who played Susie the Bear in the film and was his on-screen love interest. He recalled being struck by the actress when he arrived on set, noting that she was featured on the cover of Time magazine during production. She’s my love interest on the movie, and I’m, like, pinching myself
+
+### Elon Musk Slams Washington Post Over Report Alleging Iran Used Starlink Against US Forces
+Sun, 29 Nov 2026 20:34:22 +0000 — https://www.thewrap.com/media-platforms/politics/elon-musk-washington-post-starlink-iran-report/
+
+Elon Musk publicly escalated his dispute with The Washington Post on Sunday after SpaceX accused the newspaper of publishing a false account of how Iran allegedly used the company s Starlink satellite internet service during the war against US forces. SpaceX, which Musk founded and leads, called the newspaper s report patently false in a statement posted to it account on X . The company said it had found no evidence, either through its own internal review or information from the Pentagon, that Iranian forces had used Starlink. Because it never happened, the company added, accusing the Post of ignoring warnings that its reporting was inaccurate. SpaceX said it had informed the newspaper weeks before publication that the story was false and called on its reporters, editors and publishers to retract the article and apologize to the company and the American public. This “story” is patently false. The same week Iran threatens Starlink, having previously declared SpaceX and Starlink as military targets, the Washington Post publishes this grossly inaccurate story. To be clear, we have no evidence either internally or from the Pentagon that… https://t.co/7c2ZDLEv3Q &mdash; SpaceX (@SpaceX) November 29, 2026 Meanwhile, Musk separately took aim at the newspaper, dismissing its reporting in a post on X . “Washington Post should get a fiction award,” he wrote, bringing him directly into the public fight over the Post s reporting. Washington Post should get a fiction award https://t.co/6H
+
+### Everything New on Netflix in December 2026
+Sun, 29 Nov 2026 19:00:00 +0000 — https://www.thewrap.com/creative-content/what-to-watch/new-on-netflix-december-2026/
+
+December is shaping up to be a packed month of streaming premieres for Netflix . The streamer will kick off its busy final month of 2026 early with the premiere of its new, limited series adaptation of Pride Prejudice starring Jack Lowden and Emma Corrin. The latest adaptation of Jane Austen s enduring 1813 novel is set to debut Thursday, Dec. 3 on the streaming platform. A week later, Netflix is slated to unveil its new, star-studded true crime series The Murder of JonBenét Ramsey on Thursday, Dec. 10. Two weeks after that, the streamer is slated to say goodbye to one of its most popular original shows, with the sixth and final season of Emily in Paris premiering on Christmas Eve, Thursday, Dec. 24. December will also feature two streaming premieres for some of Netflix s biggest films of the year. On Dec. 23, the streamer s David Fincher-directed, Quentin Tarantino-penned Once Upon a Time in Hollywood sequel, The Further Mis-Adventures of Cliff Booth, is scheduled to make its streaming debut on the platform. The Incredibles director Brad Bird s new animated sci-fi noir, Ray Gunn, is set to make its streaming debut as well this month on Dec. 18. Below, you can find the full list of everything new on Netflix in December. December 1 A Knight’s Tale (2001) an open field (2026) Awake (2007) Big Fish (2003) Burlesque (2010) Collect & Praise Season 1 Coyote Ugly (2000) Edward Scissorhands (1990) Honey Trap Season 1 Miraculous World: London, At the Edge of Time (2024) Miraculous Wor
+
+### David Fincher Says Cliff Booth Could Be His Last Movie After 44 Years Behind the Camera
+Sun, 29 Nov 2026 18:51:53 +0000 — https://www.thewrap.com/creative-content/movies/david-fincher-cliff-booth-last-movie/
+
+David Fincher is contemplating whether his latest collaboration with Brad Pitt might also be his final feature film. The filmmaker suggested as much during an appearance on The Ringer s The Big Picture podcast, released Wednesday, while discussing his experience directing The Further Mis-Adventures of Cliff Booth, the Quentin Tarantino-written follow-up to Once Upon a Time in Hollywood. In all seriousness, I could see this being my last movie, Fincher said. Not because I hated it or not because people didn’t get it, but, you know, I’m 64. And I’ve been directing since I was 20. While his dissatisfaction wasn t with this latest project, Fincher spoke to how his relationship with filmmaking has evolved after more than four decades behind the camera. I don’t have as much patience as I once had, and my priorities have expanded, if not changed, he explained. The director went on to talk about the way Hollywood approaches movie production, arguing that the industry s increasingly industrialized processes have come at the expense of filmmaking itself. I feel like, a 100 years into making cinema, there has to be a reckoning, and people have to begin to understand that the greatest disservice that’s ever been done to cinema is the idea of trying to industrialize the process, he said. Storytelling is an intimate thing. The director also expressed a desire to scale back the demands of production, saying he no longer wanted to work more than 10 hours a day. The Further Mis-Adventures of 
+
+### Everything New on HBO Max in December 2026
+Sun, 29 Nov 2026 18:00:00 +0000 — https://www.thewrap.com/creative-content/what-to-watch/new-on-hbo-max-december-2026/
+
+HBO Max s slate of December arrivals is headlined by the long-awaited premiere of Harry Potter and the Philosopher s Stone. HBO s new adaptation of author J.K. Rowling s original fantasy novels is set to make its debut on Christmas Day, Friday, Dec. 25. Featuring a new cast of both established and up-and-coming British stars, the series promises to offer viewers a new and more expansive live-action spin on the Boy Who Lived s journey through the Wizarding World. Elsewhere, HBO Max has a pair of 2026 films coming to its platform later this month, including director Gregg Araki s acclaimed sex comedy I Want Your Sex. After hitting theaters in late July, the film is scheduled to arrive on HBO Max on Dec. 4. Meanwhile, director Adam Wingard s action thriller Onslaught is slated to follow its September theatrical run by arriving on HBO Max on Dec. 22. Below, you can find the full list of everything new on HBO Max in December. December 1 90 Day Diaries: Sleigh the Holidays Season 1 (TLC) A Star Is Born (1954) A Star Is Born (1976) A Star Is Born (2018) A Star is Born: Extended (2018) Bad Times at the El Royale The Band Wagon BlacKkKlansman Broadway Melody of 1940 Caged Creed Creed II Creed III Dancing Lady Dinner at Eight Dirty Harry Dr. Jekyll and Mr. Hyde (1941) Free Willy Friendly Persuasion George Washington Slept Here The Golden Compass (2007) The Goonies Horrible Bosses (2011) Horrible Bosses: Totally Inappropriate Edition (2011) The Iron Giant The Long, Long Trailer Mamma Mi
+
+### The 3 Best Movies to Watch on Netflix This Week
+Sun, 29 Nov 2026 18:00:00 +0000 — https://www.thewrap.com/creative-content/what-to-watch/best-movies-on-netflix-this-week-nov-27-29/
+
+Thanksgiving weekend is here, which means many Americans are going to have more free time on their hands over the coming days than usual. Those who go to Netflix to watch a movie this weekend, though, may find themselves overwhelmed by the streamer s wide array of choices. It is with that dilemma in mind that we ve brought you this list. Right now, Netflix s best offerings include a 2023 blockbuster that offers as purely fun a time as just about any other film you will currently find on the streaming platform, as well as a 2006 psychological thriller that now ranks as one of director Christopher Nolan s most beloved films. Here are the best movies on Netflix you can stream this week. Dungeons & Dragons: Honor Among Thieves (Paramount Pictures) Dungeons & Dragons: Honor Among Thieves (2023) Dungeons & Dragons: Honor Among Thieves is not just one of the best and most underrated blockbusters of the last five years, but it is also one deserving of a sequel that it may, unfortunately, never get. Written and directed by Game Night filmmakers Jonathan Goldstein and John Francis Daley, this big-screen take on the tabletop role-playing game of the same name is Monty Python meets Lord of the Rings meets Ocean s Eleven. That is to say that it is a fantasy heist comedy overflowing with charm, wit and imagination. Starring Chris Pine and Michelle Rodriguez as the bard and barbarian leaders of an unlikely undercover crew, the film follows its misfit heroes as they attempt to get revenge on
+
+### Everything New on Prime Video in December 2026
+Sun, 29 Nov 2026 16:31:34 +0000 — https://www.thewrap.com/creative-content/what-to-watch/everything-new-on-prime-video-december-2026/
+
+Welcome to December (almost) folks, you are so close to having made it through 2026. As always, a new month brings a new set of options to the streaming catalogues, and Prime Video is no different. Come December 1, a whole bunch of movies and shows hit the streamer, with a few new releases coming later in the month. On December 2, you ll be able to see Arnold Schwarzenegger return to his Jingle All the Way Christmas roots, starring in a new Christmas movie alongside Alan Ritchson. Here s everything new to Prime Video in December. December 1 12 Angry Men (1957) A Bridge Too Far (1977) All The Queen s Men S4 (2024) Artemis Fowl (2020) Ben-Hur (2016) Bill & Ted Face the Music (2020) Bill & Ted s Bogus Journey (1991) Bill & Ted s Excellent Adventure (1989) Bloodsport (1988) Blown Away (1994) Bull Durham (1988) Bullet Train (2022) Cyrano (2022) Dog Man (2025) Double Impact (1991) Double Trouble (2026) Flag Day (2021) Four Weddings and a Funeral (1994) Hackers (1995) Heartbreakers (2001) Hollywood Stargirl (2022) How It Ends (2021) Invasion of the Body Snatchers (1978) Mad Max (1980) Marvel Rising: Secret Warriors (2018) Masters of the Universe (1987) Midnight Cowboy (1969) Mississippi Burning (1989) Out of Time (2003) Paths of Glory (1957) Platoon (1986) Red River (1948) Respect (2021) Rob Roy (1995) Spider-Man: Across The Spider-Verse (2023) Stargate (1994) Stargate Origins: Catherine (2018) The Apartment (1960) The Big Country (1958) The Birdcage (1996) The Boss Baby (2017) The 
+
+### Hunger Games Reaches $419 Million Worldwide as Hexed Limps to $57 Million Opening at Thanksgiving Box Office
+Sun, 29 Nov 2026 16:17:52 +0000 — https://www.thewrap.com/creative-content/movies/hunger-games-hexed-thanksgiving-box-office/
+
+Lionsgate s The Hunger Games: Sunrise on the Reaping maintained its strong momentum from its opening weekend through Thanksgiving, leading the holiday period with an $83.5 million 5-day total as its running totals now stand at $231 million domestic and $419 million worldwide. Both totals already pass the $166 million domestic and $363 million global totals of the previous Hunger Games prequel, The Ballad of Songbirds and Snakes, and put Sunrise on the Reaping on good course to become just the seventh Lionsgate release to cross $600 million worldwide. The other titles are the four original Hunger Games films, the Twilight finale Breaking Dawn Part 2, and most recently, Michael, which had its overseas release handled by Universal and became the first $1 billion biopic in box office history. The Thanksgiving news was far worse for Disney s Hexed, which has become the latest original animated misfire at the box office with a $32 million 5-day domestic launch and a $57 million worldwide opening against a budget of at least $200 million. That is barely better than the $31.6 million domestic/$49 million opening of Disney s last original Thanksgiving release, Wish, in 2023. While Hexed has largely positive audience reception with an A- on CinemaScore and an 89% Rotten Tomatoes audience score, Wish didn t get far with similar scores, grossing just $254.9 million worldwide against a similar budget to Hexed. And earlier this year, DreamWorks Forgotten Island and Laika s Wildwood both gr
+
+### Mike Love Remembered: John Stamos, Trump and More Pay Tribute to Late Beach Boys Co-Founder
 Sun, 29 Nov 2026 08:41:10 +0000 — https://www.thewrap.com/creative-content/music/mike-love-dead-john-stamos-more-pay-tribute/
 
-John Stamos, Carnie Wilson and more paid tribute to late Beach Boys co-founder Mike Love following his passing at the age of 85 on Saturday. Love’s representative confirmed the Beach Boys frontman’s death in a statement to media on Saturday, writing, “With great respect, I share that Mike Love died this evening, surrounded by family.” “An American cultural icon, he will be remembered for his singular talent and inspiration to generations of musicians,” she continued. “We celebrate his remarkable contribution to American music and the joy he felt performing for his beloved fans.” No cause of death was shared at the time. Following this news, Stamos took to social media to lead the tributes to his longtime friend and frequent collaborator. “Tonight, I’ll cry myself to sleep. I can’t remember the last time I did that,” the “Full House” alum wrote on Instagram. “I’ve spent so much of my life celebrating the joy that he brought.” He added: “Now I’m realizing that the deeper the joy, the deeper the sorrow. It’s been a privilege to have loved someone enough to hurt this much.” Stamos has a long history with the Beach Boys, having played alongside Love for over four decades. The music icon even officiated Stamos’ wedding to wife Caitlin McHugh in 2018, prompting Stamos to write, “Mike didn’t just give me a place in his band. He gave me a place in his life.” The actor wasn’t alone in paying tribute to Love, as Carnie Wilson, the daughter of the late Brian Wilson, also penned a tribute
-
-### Danny Trejo Says He Tried to Leave Daily Wire’s Pro-ICE Movie But Was Threatened With a Lawsuit
-Sun, 29 Nov 2026 01:55:48 +0000 — https://www.thewrap.com/creative-content/movies/danny-trejo-pawn-shop-daily-wire-lawsuit-threat/
-
-Danny Trejo has faced a lot of backlash for agreeing to star in the controversial Pawn Shop, however he claims he had little choice but to finish making the film. In a new interview with TMZ published Saturday, the actor said he attempted to withdraw from the Daily Wire-backed production but was warned that doing so could result in legal action. “I tried, and they said no, they’d sue the hell out of me,” Trejo claimed when asked whether he had considered leaving the project. He added that he found another way to push back against the production’s expectations, saying, “I just didn’t say what they wanted me to say. You know, I just changed the lyrics a little.” EXCLUSIVE: Danny Trejo says he tried to back out of a movie about ICE and immigration enforcement but his plans were derailed when he was threatened with a lawsuit. pic.twitter.com/suFdiSJlt0 &mdash; TMZ (@TMZ) November 28, 2026 Trejo s comments offer a new explanation for his involvement in the film, which sparked criticism after his casting became public in October. Produced by Ben Shapiro’s Daily Wire and Bonfire Legend, Pawn Shop follows an ICE officer who takes refuge in a Minneapolis pawn shop amid unrest surrounding immigration enforcement. Harvey Keitel and Henry Thomas also star in the project, which is directed by Michael Polish. The controversy prompted Trejo to publicly distance himself from the film s political position. In an October statement , he emphasized his support for immigrant communities and rejec
-
-### Pedro Pascal Cries While Says He has Nothing But Compassion for Mother Who Died by Suicide
-Sun, 29 Nov 2026 00:24:58 +0000 — https://www.thewrap.com/media-platforms/journalism/pedro-pascal-mother-suicide-mental-health-the-interview/
-
-Pedro Pascal opened up about his mother’s death by suicide and his own struggles with mental health during an emotional conversation with The New York Times Lulu Garcia-Navarro while promoting his latest film, Behemoth!, written and directed by Tony Gilroy . The actor said he understood the pain his mother experienced and ultimately sought help for himself. In the latest episode of the Times The Interview podcast, published Saturday, the 51-year-old actor got vulnerable about his mother, Verónica Pascal Ureta, who died in 2000 when he was 24. He described her life as marked by significant upheaval, including becoming a political refugee, raising two children in a new country and eventually returning to Chile. Pascal said his mother met his father when she was 15 and had two children by the time she was 22. He was careful not to disclose too much about the family circumstances surrounding her life, noting that he wanted to protect relatives who were still alive. I think her heart was broken and she didn t make it, he said. And it’s sort of like surviving — it s like some people don’t survive these injuries. The actor shared becoming increasingly concerned about his mother in the years before her death. At the time, he was living in the United States while she was in Chile, and he was still struggling to find consistent work as an actor. He said he was desperately trying to book a television series that could provide enough money to bring her to live with him. There were years 
-
-### Jacob Soboroff Is Live on MS NOW as Earthquake Shakes Studio
-Sat, 28 Nov 2026 21:58:49 +0000 — https://www.thewrap.com/media-platforms/journalism/jacob-soboroff-ms-now-live-earthquake/
-
-Jacob Soboroff got an unexpected reminder of life in California on Saturday morning when an earthquake struck while he was live on the air for MS NOW. The journalist was in the middle of an interview during his weekend program, “Connect with Jacob Soboroff,” when the studio began shaking at approximately 9:30 a.m. (PST). As an earthquake alert sounded in the background, Soboroff paused the conversation and informed his guest, Norm, that the broadcast would take a brief commercial break. “Hey Norm, stay with us. We’ll take a quick commercial break here in Los Angeles,” Soboroff said. “As happens sometimes in LA, we’re having a little bit of an earthquake. We’ll be right back, everybody.” The program returned from the break with Soboroff reassuring viewers that the MS NOW team was safe. He also acknowledged the visible shaking, explaining that viewers may have noticed the camera moving during the broadcast. “Everything’s all good out here in Southern California,” he said, adding that initial emergency alerts had placed the earthquake off the coast near Manhattan Beach and estimated its magnitude at approximately 5.1. Though he noted, Oftentimes that stuff gets revised here as we get the data and we look through it. Soboroff then took to X to share his reaction the unexpected interruption, writing, My first on-air earthquake! Well that was a treat. Many X users in the replies praised the anchor for how calmly he handled the situation. my first on-air earthquake! well that was a 
-
-### The 3 Best Movies to Watch on Prime Video This Week
-Sat, 28 Nov 2026 21:00:00 +0000 — https://www.thewrap.com/creative-content/movies/the-3-best-movies-to-watch-on-prime-video-this-week/
-
-Thanksgiving has come and gone, but the food hangover might be sticking around a bit, yes? Well, allow us to offer you some movie recommendations while you lounge it off. This week, Prime Video has some solid seasonal offerings, as well as a movie that s long been absent from stores, let alone streaming. So, we ve gathered them up for you on this recommendations list. Here are the three best movies to steam on Prime Video this week. The Family Stone Thanksgiving has passed and that means we are very firmly into Christmas movie territory now. As such, I think it s time to break out The Family Stone. Timing this one just right is tough, since it s truly a proper Christmas movie. But I m putting it up high in the season, simply because of how sad it is. It follows the Stone family as they come together for Christmas, but it will devastatingly be the last Christmas for the family matriarch. That s brutal as is, but when you remember that said matriarch is played by Diane Keaton, The Family Stone becomes an even more emotional watch. So, if you watch it early in the season, you still get in the festive spirit, but you can process the emotions before the actual holiday itself hits, and be jolly for the rest of it. (This is a lot of strategy when, really, it s just a good movie whenever). And, lest we forget, a sequel is on the way. Dogma (Miramax) Dogma Dogma has been on quite the journey . Last year, it saw a resurgence thanks to a theatrical run and a PVOD release, which allowed 
-
-### Donald Trump Jr. Slams Netflix Over ‘The Hunting Wives’ Thanksgiving Day Promo
-Sat, 28 Nov 2026 20:28:40 +0000 — https://www.thewrap.com/creative-content/tv-shows/donald-trump-jr-slams-netflix-hunting-wives-thanksgiving-promo/
-
-Donald Trump Jr. took aim at Netflix after the streamer used a same-sex kissing scene from The Hunting Wives to promote the show s second season on Thanksgiving. The streamer shared a clip Thursday featuring Brittany Snow and Malin Åkerman, who play Sophie O’Neil and Margo Banks, kissing in bed. The post was captioned This Thanksgiving plate. Trump Jr. responded to the post on X, writing, “What is wrong with you??? It’s Thanksgiving.” What is wrong with you??? It’s Thanksgiving. &mdash; Donald Trump Jr. (@DonaldJTrumpJr) November 26, 2026 Netflix didn t appear interested in toning down its promotional approach following Trump Jr. s reaction. The streamer shared another clip from the series later that day, this time featuring Dermot Mulroney and Evan Jonigkeit as their characters discussed their wives relationship. Netflix captioned the second post, “Happy Thanksgiving?” The posts coincided with the Thanksgiving Day release of all eight episodes of “The Hunting Wives” Season 2. The series, based on May Cobb’s 2021 novel, followed Sophie as she relocated from Boston to a wealthy East Texas community, where she became involved with Margo and her tight-knit circle of friends. Trump Jr. s criticism drew a range of responses on X. Some users questioned why he was spending the holiday monitoring Netflix s social media, while others shared their love for the show. The rollout was in keeping with the show s embrace of its pretty provocative subject matter. “The Hunting Wives” became a
-
-### New ‘Shrek 5’ Teaser Brings Back Even More Familiar Faces
-Sat, 28 Nov 2026 19:05:01 +0000 — https://www.thewrap.com/creative-content/movies/shrek-5-teaser-dragon-big-bad-wolf-three-little-pigs/
-
-The official Shrek account on X is giving fans another look at the world of Far Far Away, sharing a new teaser for the franchise s fifth installment that features the return of several familiar characters. The latest Shrek 5 teaser released Saturday, shows Shrek welcoming his family home as they climb out of their onion-shaped carriage. Fiona and their three children, Felicia, Fergus and Farkle, make their way out along with other characters like the Three Little Pigs and the Big Bad Wolf before Dragon, Donkey s fire-breathing wife, squeezes through the carriage door, revealing her return to the beloved series. A fan-favorite character, Dragon first appeared in 2001 s original Shrek, where she served as the guardian of Princess Fiona s castle before eventually falling in love with Donkey (Eddie Murphy). The pair went on to start a family, welcoming a group of hybrid offspring known as Dronkeys in Shrek 2. The upcoming sequel brings back several familiar voices, including Mike Myers as Shrek, Murphy as Donkey and Cameron Diaz as Fiona. New additions to the franchise include Zendaya as Shrek and Fiona s daughter Felicia, with Marcello Hernández and Skyler Gisondo voicing their sons, Fergus and Farkle, respectively. The last mainline entry, 2010 s Shrek Forever After, grossed more than $752 million worldwide at the box office, including approximately $238 million domestically. The four main Shrek films have collectively grossed more than $2.9 billion worldwide The upcoming fifth
-
-### The 3 Best Movies to Watch on HBO Max This Week
-Sat, 28 Nov 2026 19:00:00 +0000 — https://www.thewrap.com/creative-content/what-to-watch/3-best-movies-hbo-max-this-week-11-27-26/
-
-The holiday season is in full swing, giving you plenty of time to stream this week. On HBO Max , you can find one of the year s best movies, plus an exceptional sci-fi blockbuster and one of the strongest screenplays of the 2020s. Here are the three best movies to watch on HBO Max this week. Sandra Huller in Anatomy of a Fall (Neon) Anatomy of a Fall 2026 has been a huge year for many actors, with Sandra Hüller chief among them (prominently featured in Digger, Fatherland, Project Hail Mary and Rose, with an Avengers: Doomsday cameo to boot). Hüller s star rose in the U.S. in 2023 when she had another phenomenal year, giving a pair of masterful performances in Anatomy of a Fall and The Zone of Interest. The former is a perfect watch for this time of year, an icy (literally and figuratively) courtroom drama with one of the decade s tightest screenplays. Warner Bros. Dune We re just days away from hearing what the first audiences think about Dune: Part Three, the conclusion to Denis Villeneuve s adaptation of Frank Herbert s first two novels in the sci-fi franchise. Though Villeneuve s first Dune film is overshadowed by its admittedly superior sequel, there s still plenty to love there on its own. Dune is an incredible blockbuster that beautifully conveys all of the weight and horror of Paul Atreides terrible purpose, showing how the death of a decent man can push his son to become one of the universe s greatest evils. It s a foreboding feature, one that mixes coming-of-age trop
-
-### The 3 Best Movies to Watch on Hulu This Week
-Sat, 28 Nov 2026 19:00:00 +0000 — https://www.thewrap.com/creative-content/what-to-watch/best-movies-on-hulu-this-week-november-23-29/
-
-The best movies to check out this holiday week run the full spectrum – massive franchise, rom-com and a horror movie to battle the wholesome Thanksgiving energy. Thanksgiving week is a time for family and, more importantly, towering plates of food. There is very little to do as the food coma hits other than sit in front of the TV with a good movie. Maybe you need to dive into The Hunger Games franchise with the latest film shattering box office records, or perhaps you should go with one of the best rom-coms of the 2020s. These are the Hulu movies to check out this week. Josh Hutcherson and Jennifer Lawrence in The Hunger Games: Catching Fire (Murray Close/Getty Images) The Hunger Games A brand new “Hunger Games” movie is lighting up the box office, and the entire franchise is topping the charts on Hulu as people just can t get enough of Panem. Whether it’s Katniss’ original story and her rebellion against President Snow and the Capitol or it’s the series’ first prequel, which tracks Snow’s time before he became the fascist leader we know and hate. The movies all have a high hit record, so going back to the five films that are already out there is well worth it. (Hulu) Palm Springs Palm Springs flew a bit under the radar when it dropped right at the start of the COVID pandemic, but it still stands as one of the funniest comedies of the 2020s. Andy Samberg and Cristin Milioti star in this Groundhog Day-like scenario that finds them living the same day – a wedding in Palm Spring
-
-### Magnitude 5.0 Earthquake Strikes Off Los Angeles Area
-Sat, 28 Nov 2026 18:26:01 +0000 — https://www.thewrap.com/culture-lifestyle/culture/los-angeles-earthquake-manhattan-beach-southern-california/
-
-A preliminary-magnitude 4.7 earthquake struck off the coast of Manhattan Beach on Saturday morning, rattling communities across Southern California and prompting the Los Angeles Fire Department to begin an assessment of the city. The earthquake hit at approximately 9:30 a.m. local time on Nov. 28, according to the U.S. Geological Survey. Its epicenter was located roughly 3.5 miles west of Manhattan Beach. There were no immediate reports of injuries or significant damage following the tremor, according to initial reports. The Los Angeles Fire Department activated its earthquake response protocol following the shaking. Personnel from all 106 neighborhood fire stations began surveying their respective districts by land, air and sea, with a focus on critical infrastructure and areas of concern throughout the city. The USGS initially reported a magnitude of 5.0 before subsequent reporting listed the quake at 4.7. The agency s early-warning system also detected the earthquake, giving some residents a few seconds of notice before the shaking began, telling them to drop and cover. According to KTLA , the earthquake was followed by three aftershocks. A 3.0-magnitude earthquake struck about 4.3 miles west-southwest of Hermosa Beach at 9:34 a.m., followed seconds later by a 2.5-magnitude earthquake about 6.2 miles west-southwest of Manhattan Beach. A third aftershock, measuring magnitude 3.5, struck about 3.1 miles southwest of Manhattan Beach at 10:01 a.m. Update: The earthquake was su
+John Stamos, Carnie Wilson and more paid tribute to late Beach Boys co-founder Mike Love following his passing at the age of 85 on Saturday. Love’s publicist Katie Altman confirmed the Beach Boys frontman’s death in a statement to media on Saturday, writing, “With great respect, I share that Mike Love died this evening, surrounded by family.” “An American cultural icon, he will be remembered for his singular talent and inspiration to generations of musicians,” she continued. “We celebrate his remarkable contribution to American music and the joy he felt performing for his beloved fans.” NBC Los Angeles reported that paramedics and sheriff s responded to a medical emergency at his home in Malibu at around 5 p.m. According to his publicist, Love died of a cardiac arrest. Following this news, Stamos took to social media to lead the tributes to his longtime friend and frequent collaborator. “Tonight, I’ll cry myself to sleep. I can’t remember the last time I did that,” the “Full House” alum wrote on Instagram. “I’ve spent so much of my life celebrating the joy that he brought.” He added: “Now I’m realizing that the deeper the joy, the deeper the sorrow. It’s been a privilege to have loved someone enough to hurt this much.” Stamos has a long history with the Beach Boys, having played alongside Love for over four decades. The music icon even officiated Stamos’ wedding to wife Caitlin McHugh in 2018, prompting Stamos to write, “Mike didn’t just give me a place in his band. He gave m
 
 ## Collider
 
-### HBO Max Officially Removes Sam Raimi’s Genre-Defining Horror Sequel in 2 Days
-Sun, 29 Nov 2026 13:45:12 GMT — https://collider.com/sam-raimi-bruce-campbell-evil-dead-2-leaving-hbo-max-november-2026/
+### The Most Perfect Movie of Every Genre in the 1990s
+Sun, 29 Nov 2026 22:53:12 GMT — https://collider.com/most-perfect-movies-1990s-every-genre/
 
-The sheer amount of abuse Bruce Campbell endures in Evil Dead 2 is enough to make you wonder what he did to piss off Sam Raimi . At one point, Campbell is throwing himself around the kitchen of the cabin as Ash tries to get his possessed hand under control, only for the hand to continue tormenting him after he cuts it off. Watching Campbell essentially perform an entire slapstick routine by himself is one of the great joys of revisiting Raimi’s 1987 horror sequel.
+Every decade, every genre delivers a remarkable number of masterpieces; and the 1990s were certainly no exception. From the boom of independent American cinema, to the further expansion of blockbuster filmmaking, to the many diverse voices that grew in popularity around the world, this was a landmark decade for cinema full of phenomenal standout movies .
 
-### CBS’ Answer to ‘Reacher’ Makes an Old-School Crime TV Formula Feel New Again
-Sun, 29 Nov 2026 13:30:12 GMT — https://collider.com/cbs-answer-to-reacher-makes-an-old-school-crime-tv-formula-feel-new-again/
+### 10 Highly Anticipated Remakes, Reboots, and Adaptations Coming in 2027
+Sun, 29 Nov 2026 22:33:12 GMT — https://collider.com/remakes-reboots-adaptations-2027/
 
-It's clear that the role of Tracker 's "rewardist" Colter Shaw was just the kind of part that Justin Hartley was born to play. With exciting action moments that pull from his time on Smallville and meaty character drama that echoes his work on This Is Us , there are a lot of reasons to believe that Tracker is, in many ways, the culmination of Hartley's career thus far. The actor has masterfully adapted the Jeffrey Deaver character to the screen and given him new life on network television.
+The 21st century in cinema has become one that is filled to the brim with adaptations, reboots, and remakes. Established franchises are the real money-makers in cinema, and that has made them the most-produced kind of film every year. Whether they're bringing a book, comic, or video game's story to life, studios always have something from a popular intellectual property on the way.
 
-### 8 Years Later, Tom Hardy’s Sci-Fi Franchise Starter Is Officially Free to Stream
-Sun, 29 Nov 2026 13:30:12 GMT — https://collider.com/venom-tom-hardy-streaming-free-tubi-december-2026/
+### Ridley Scott’s $200M Biblical Epic Is Officially Streaming for Free
+Sun, 29 Nov 2026 22:30:12 GMT — https://collider.com/ridley-scott-exodus-gods-and-kings-streaming-free-tubi-december-2026/
 
-With the second season of MobLand done and dusted, Tom Hardy has been confirmed to return for a third go-around . His involvement was up in the air for a while, with reports of him being removed from the show beginning to circulate ahead of the second season's premiere. The reports were eventually shut down with the announcement that Hardy would, in fact, return as the mob enforcer Harry Da Souza in the hit series, executive produced by Guy Ritchie . It's the most high-profile project on Hardy's plate, now that he doesn't have a major franchise to his name. That said, his fans can revisit his most successful film as a leading man when it lands on free streaming soon.
+The 2010s were particularly rough for creative duos. It was during the tail end of the decade that the Coen Brothers last directed a movie together. The decade also saw filmmaker duos such as Chad Stahelski and David Leitch , the Wachowskis , and the Farrellys go their separate ways. The 2010s began on an unfortunate note, with Ridley Scott and Russell Crowe 's final film together, Robin Hood . The two had worked on a diverse slate of films over the course of the preceding decade, beginning with Gladiator , and were set to collaborate again. In 2014, however, the two faced off at the box office with dueling biblical epics, both of which are headed to free streaming.
 
-### 6 Fantasy Books That Tried to Be The Lord of the Rings
-Sun, 29 Nov 2026 13:18:12 GMT — https://collider.com/fantasy-books-tried-to-be-the-lord-of-the-rings/
+### Tom Cruise’s Best Action Movie Since Top Gun Officially Sets 2028 Sequel
+Sun, 29 Nov 2026 22:15:12 GMT — https://collider.com/tom-cruise-days-of-thunder-sequel-2028-release-window/
 
-The first time I tried to read The Fellowship of the Ring , I gave up somewhere around the hobbits’ long walk out of the Shire. Since there were too many songs, maps, and far too many pages about pipe-weed. A year later, I tried again, and this time something clicked. By the time the Fellowship entered the dark mines of Moria , I was completely hooked, and I stayed up way past bedtime to finish it.
+Tom Cruise is one of the biggest movie stars on the planet, but earlier this year, it was proven that his name alone isn’t enough to turn a movie into a box office success. Cruise teamed up with director Alejandro G. Iñárrittu for the wacky drama/comedy film, Digger , which reportedly cost around $125 million to make. This left the film with an estimated break-even point of around $250 million, possibly closer to $300 million, but it eked out only $51 million during its global run, making it one of the biggest box office bombs of all time. What made this particularly surprising is that Cruise had come off a string of box office success stories, first with Top Gun: Maverick and later with Mission: Impossible movies such as Dead Reckoning and The Final Reckoning .
 
-### Before ‘Dune: Part Three,’ Timothée Chalamet’s Crime Romance Is Officially Being Removed From Streaming
-Sun, 29 Nov 2026 13:00:12 GMT — https://collider.com/timothee-chalamet-hot-summer-nights-leaving-plex-december-2026/
+### Steve Carell’s Most Unhinged ‘Office’ Line Is Still the Greatest in TV History
+Sun, 29 Nov 2026 22:14:12 GMT — https://collider.com/the-office-greatest-line-steve-carell/
 
-Timothée Chalamet might only be 30 years old, but he's already been nominated for four Academy Awards. The first came for 2018's Call Me By Your Name , directed by Luca Guadagnino . For the next seven years, Chalamet would continue to hone his craft before stunning audiences as the iconic Bob Dylan in the biopic A Complete Unknown . Earlier this year, Chalamet came closer than ever to winning the Best Actor prize, entering the 98th ceremony as the slight favorite for his titular performance in Marty Supreme .
+Steve Carell was already a known name in 2005 thanks mostly to his run as a correspondent on The Daily Show , but his career shot into the stratosphere when he was cast as Michael Scott in NBC's American reboot of The Office . Whereas Ricky Gervais ' portrayal as the boss on the British version of The Office was a little more mean-spirited, Carell's take as the leader at Dunder Mifflin Scranton was of a well-meaning and kind man who thought he truly was the world's best boss, even though he was absolutely clueless and overwhelmed most of the time.
 
-### 'Jurassic Park' Meets 'Lost' in Netflix's 3-Part Sci-Fi Series Made for Your Next Binge
-Sun, 29 Nov 2026 12:57:12 GMT — https://collider.com/la-brea-netflix-sci-fi-series-jurassic-park-meet-lost/
+### Hulu’s Ruthless 5-Part Thriller Series Broke the TV Formula
+Sun, 29 Nov 2026 21:46:12 GMT — https://collider.com/damages-fx-hulu-tv-series/
 
-When Lost premiered on ABC back in 2004, the sci-fi drama quickly became one of the most memorable television shows. With a unique premise, twisty plot points, and fascinating characters, Lost consistently makes critics' lists of the greatest TV ever made . Whether you caught the inventive series when it originally aired, or have fallen in love during a more recent binge-watch, Lost seems likely to continue to stand the test of time. If you're looking for another sci-fi drama to dive into, with the addition of some Jurassic Park -like prehistoric animals, there's one three-season show that will certainly fit the bill .
+Legal dramas have existed on television for nearly as long as the medium has been around, but the genre reached new levels of popularity in the ‘90s thanks to the success of series like Boston Legal and The Practice . Although the conventions of a courtroom setup make perfect sense for dramatically satisfying television, it was rare for a show to have the time to depict the nuances of an intensive legal case, as most procedurals picked up with a new investigation with each episode. The underrated thriller Damages changed the formula for courtroom dramas , as it took an entire season to flesh out all the efforts of both the prosecution and the defense of a specific case. Although the show’s excellent writing put it in a class outside of its own, it was a terrific leading performance by Rose Byrne that gave Damages such momentum and emotional integrity.
 
-### The 10 Best Dystopian Movies of All Time, Officially Ranked
-Sun, 29 Nov 2026 12:49:12 GMT — https://collider.com/best-dystopian-movies-ranked/
+### Prime Video’s Rom-Com Hit Officially Delivers a Cozy Holiday Gift to Fans
+Sun, 29 Nov 2026 21:45:12 GMT — https://collider.com/red-white-royal-blue-new-book-release-next-week/
 
-They say to live in the present, so why do we always look ahead to a doom-and-gloom future? Blame the movies ! Through the power of dystopian films , we can explore real-world anxieties like authoritarian control, technology, or social divides from a safe distance while offering catharsis and clear stakes. Unlike messy real-world problems, dystopian stories often boil struggles down to clear systems and bold pushback against control . They serve as escapism with a pulse that can temporarily shift focus away from everyday stress.
+It's been seven years since Casey McQuiston published her romance novel, Red, White & Royal Blue , which follows the U.S. President's son as he falls in love with the Prince of England. A film adaptation of the novel was released on Prime Video in 2023 and was met with high praise from audiences and critics alike. Now, this love story continues, with a sequel set to arrive just in time for Christmas.
 
-### Keanu Reeves’ Original ‘John Wick’ Movie Is Officially Streaming for Free
-Sun, 29 Nov 2026 12:45:12 GMT — https://collider.com/keanu-reeves-john-wick-streaming-free-tubi-december-2026/
+### ‘I Saw the TV Glow’ Director Officially Hits Major Milestone With New Release
+Sun, 29 Nov 2026 21:31:12 GMT — https://collider.com/jane-schoenbrun-public-access-afterworld-new-york-times-bestseller/
 
-Robert Pattinson is certainly attracting a lot of attention for having landed the coveted role of James Bond a few years after being cast as Batman . Franchise-driven stardom like this hasn't been seen since the 1980s, when Harrison Ford was simultaneously headlining the Star Wars and Indiana Jones series, before signing on to play Jack Ryan in two blockbuster films. However, let's not forget the contributions of Keanu Reeves , who has been the face of not one, not two, but three franchises that have left an indelible mark on their respective genres. Now, the newest of these franchises is headed to a free streaming platform for fans to revisit.
+Anyone who walked out of I Saw the TV Glow wishing they could watch an actual episode of The Pink Opaque should probably be keeping up with Jane Schoenbrun ’s literary career. The filmmaker has spent the better part of the decade exploring our sometimes uncomfortable relationships with the fictional worlds we grew up with. Now, Schoenbrun has created an entire television mythology that spans nearly four decades of American history .
 
-### Taylor Sheridan’s ‘Landman’ Officially Delivers ‘Yellowstone’ Crossover Before Season 3
-Sun, 29 Nov 2026 12:31:12 GMT — https://collider.com/taylor-sheridan-landman-filming-season-3-bosque-ranch-yellowstone/
+### The 10 Best Authors of All Time, Ranked
+Sun, 29 Nov 2026 21:11:12 GMT — https://collider.com/best-authors-all-time-ranked/
 
-2026 has been another big year for Taylor Sheridan , who continues to expand the Yellowstone universe with new spin-offs. Sheridan began his Yellowstone expansion a few years ago by turning the clock backwards with shows such as 1883 and 1923 , but after fans had enough of the prequels, he turned to new shows such as Marshals and Dutton Ranch to continue the story of the Duttons.
+Writing about writers is hard. This is going to be a mess. It’s one thing to try to rank any number of books against one another, but at least a book is always a book. A bibliography (an author’s overall body of work) is another thing entirely, and more questions are raised when it comes time to compare a bunch of them. You can take into account factors like consistency, quantity, distinctiveness, innovation, and influence, but are they enough factors to consider?
 
-### 7 Must-Watch Shows Coming to Netflix in December
-Sun, 29 Nov 2026 12:09:12 GMT — https://collider.com/netflix-shows-december-2026/
+### 10 Years Later, Mel Gibson’s WWII Masterpiece Is Officially a Streaming Smash
+Sun, 29 Nov 2026 21:00:12 GMT — https://collider.com/mel-gibson-hacksaw-ridge-peacock-streaming-hit-november-2026/
 
-You hear that? That's the sound of Mariah Carey unfrosting for the Christmas season . And as the iconic singer would say: it's time! December is bringing the usual chilly weather and holiday cheer , along with a pretty varied lineup on Netflix that has something for just about every kind of viewer.
+It had been ten years since Mel Gibson last directed a movie when he returned behind the camera in 2016, and having already won an Oscar for Braveheart , Gibson found himself back in contention for Best Director thanks to his World War II drama starring Andrew Garfield . It was a particularly good year for Garfield, who had also worked with Martin Scorsese on Silence , although it was his work with Gibson that earned him his first Oscar nomination. We're now ten years on from the release of both movies, and it's the former that audiences seem to be revisiting in particularly large numbers.
 

@@ -1,6 +1,21 @@
-# Manga — harvested 2026-11-29T13:46:32.631Z
+# Manga — harvested 2026-11-29T22:53:16.259Z
 
 ## Anime News Network
+
+### From Far Away ‒ Episodes 8-9
+Sun, 29 Nov 2026 13:31:15 -0500 — https://www.animenewsnetwork.com/review/from-far-away/episodes-8-9/.244302
+
+And so the series' worst kept secret is at last fully in the open.
+
+### Village in the Shade Game Review
+Sun, 29 Nov 2026 12:00:00 -0500 — https://www.animenewsnetwork.com/review/game/village-in-the-shade/.243770
+
+<i>Village in the Shade</i> combines a cozy tale of life in the countryside with something else entirely.
+
+### Japan's Video Game Rankings, November 16-22
+Sun, 29 Nov 2026 11:15:00 -0500 — https://www.animenewsnetwork.com/news/2026-11-29/japan-video-game-rankings-november-16-22/.244293
+
+<cite>Grand Theft Auto VI</cite> debuts at #1 with 200,759 copies sold
 
 ### Umineko - When They Cry Visual Novel Gets New Anime
 Sun, 29 Nov 2026 07:09:49 -0500 — https://www.animenewsnetwork.com/news/2026-11-29/umineko-when-they-cry-visual-novel-gets-new-anime/.244297
@@ -47,21 +62,6 @@ Sat, 28 Nov 2026 12:00:00 -0500 — https://www.animenewsnetwork.com/review/samu
 
 It’s essentially “cultural cross-pollination – the anime,” which doesn’t sound initially exciting, but it’s very entertaining!
 
-### Sty's The Sorcery Emperor's Aide Breaks the Second Catastrophe Novels Get Manga Adaptation
-Sat, 28 Nov 2026 11:30:00 -0500 — https://www.animenewsnetwork.com/news/2026-11-28/sty-the-sorcery-emperor-aide-breaks-the-second-catastrophe-novels-get-manga-adaptation/.244083
-
-Raku Okuda launched manga adaptation on Thursday
-
-### Natsune Inui Joins Cast of #I'm Looking For a Zombie Anime
-Sat, 28 Nov 2026 10:00:00 -0500 — https://www.animenewsnetwork.com/news/2026-11-28/natsune-inui-joins-cast-of-im-looking-for-a-zombie-anime/.244269
-
-Inui joins cast as non-aggressive zombie Zomko
-
-### Texas' Anime Frontier to Screen World Premiere of Maiden Blood Anime
-Sat, 28 Nov 2026 09:30:00 -0500 — https://www.animenewsnetwork.com/news/2026-11-28/texas-anime-frontier-to-screen-world-premiere-of-maiden-blood-anime/.244258
-
-Director Seiji Kishi, producer Toshiya Kitabayashi attend screening as guests on December 5 in Fort Worth, Texas
-
 ## Crunchyroll News
 
 _Nothing in the last 48 hours._
@@ -95,12 +95,17 @@ The Eminence in Shadow: Lost Echoes reveals new main visual and trailer, HIDIVE 
 
 ## MyAnimeList News
 
-### Umineko no Naku Koro ni Gets New Anime
+### Kono Light Novel ga Sugoi! 2027 Rankings Revealed
+Sun, 29 Nov 2026 06:55:44 -0800 — https://myanimelist.net/news/74996933?_location=rss
+
+The Kono Light Novel ga Sugoi! (This Light Novel is Amazing!) guidebook has revealed its annual light novel rankings for 2027. This list includes the ten most popular series and illustrators as polled by readers between September 2025 and October 2026. Light Novels &ensp;1. Make Heroine ga Oosugiru! &ensp;2. Asobi no Kankei &ensp;3. Omae dake wa Erabanai &ensp;4. Fushi Tantei Reidou Momiji &ensp;5. Shuu ni Ichido Classmate wo Kau Hanashi: Futari no Jikan, Iiwake no 5000-en &ensp;6. Ouja no Banku...
+
+### Visual Novel Umineko no Naku Koro ni Gets New Anime
 Sun, 29 Nov 2026 04:23:15 -0800 — https://myanimelist.net/news/74996463?_location=rss
 
 The 07th Expansion official fan meeting, Birthday of the Golden Witch event announced a new anime for Ryukishi07 s Umineko no Naku Koro ni (Umineko: When They Cry) visual novel on Sunday, revealing an announcement promotional video. Produced by Studio Deen, the 26-episode television anime aired in Summer 2009. DVD and Blu-ray specials featuring parody dubbing by the original cast were released from October 2009 to October 2010. NIS America licensed the television anime in July 2012 and rel...
 
-### Boukyaku Battery (TV) 2nd Season Reveals Additional Cast, New Staff, Teaser Promo for Spring 2027
+### Boukyaku Battery 2nd Season Reveals Additional Cast, New Staff, Teaser Promo for Spring 2027
 Sun, 29 Nov 2026 03:33:48 -0800 — https://myanimelist.net/news/74996342?_location=rss
 
 The Boukyaku Battery special event "Boukyaku Festa 2026" Night Game revealed additional cast, new staff, and a teaser promotional video for the second season on Sunday. The anime series adapting Eco Mikawa s baseball manga will premiere on TV Tokyo in April 2027. Cast Shouta Hidaka: Yoshitsugu Matsuoka (Sword Art Online) Ataru Hinomoto: Junya Enoki (Jujutsu Kaisen) Tsuda: Reiji Kawashima (Yozakura-san Chi no Daisakusen) Daiki Nishihara (Boukyaku Battery (TV) animation director) is...
@@ -108,12 +113,12 @@ The Boukyaku Battery special event "Boukyaku Festa 2026" Night Game revealed add
 ### Dengeki Daisy Reveals Additional Cast, Theme Songs, Second Promo
 Sun, 29 Nov 2026 01:56:10 -0800 — https://myanimelist.net/news/74996152?_location=rss
 
-The stage event for the television anime adaptation of Kyousuke Motomi s Dengeki Daisy manga at the Kitakyushu Pop Culture Festival 2026 Day 2 revealed additional cast, the theme songs, a second promotional video on Sunday. The anime series will run for two consecutive cours beginning on January 9 at 11:30 p.m. on Tokyo MX, Tochigi TV, Gunma TV, and other stations. Cast Kazumasa Andou: Rikiya Koyama (Fate/Zero) Rena Ichinose: Sally Amaki (Needy Girl Overdose) Kiyoshi Hasegawa: Hiiro Ishiba...
+The stage event for the television anime adaptation of Kyousuke Motomi s Dengeki Daisy manga at the Kitakyushu Pop Culture Festival 2026 Day 2 revealed additional cast, the theme songs, and a second promotional video on Sunday. The anime series will run for two consecutive cours beginning on January 9 at 11:30 p.m. on Tokyo MX, Tochigi TV, Gunma TV, and other stations. Cast Kazumasa Andou: Rikiya Koyama (Fate/Zero) Rena Ichinose: Sally Amaki (Needy Girl Overdose) Kiyoshi Hasegawa: Hiiro Is...
 
 ### Yozakura-san Chi no Daisakusen 2nd Season Part 2 Reveals Supporting Cast Pair, Character Promo
 Sun, 29 Nov 2026 01:30:48 -0800 — https://myanimelist.net/news/74996119?_location=rss
 
-The official website of the Yozakura-san Chi no Daisakusen (Mission: Yozakura Family) television anime revealed a supporting cast pair, and character promo for the season two part two on Sunday. The second part premiered on October 11 at 5.00 p.m. on MBS/TBS Network, followed by BS Nippon Television and AT-X on October 21. Crystal Noda and Macho Aoki are joining the cast for the Spy Bodybuilding World Championship. Takahiro Nakatsugawa (Ragna Crimson animation director) returns to direct the sec...
+The official website of the Yozakura-san Chi no Daisakusen (Mission: Yozakura Family) television anime revealed a supporting cast pair, a key visual (pictured), and character promo for the season two part two on Sunday. The second part premiered on October 11 at 5.00 p.m. on MBS/TBS Network, followed by BS Nippon Television and AT-X on October 21. Crystal Noda and Macho Aoki are joining the cast for the Spy Bodybuilding World Championship. Takahiro Nakatsugawa (Ragna Crimson animation director)...
 
 ### Free Fire Daybreak Unveils Main Cast, Third Promo
 Sat, 28 Nov 2026 07:11:00 -0800 — https://myanimelist.net/news/74992690?_location=rss

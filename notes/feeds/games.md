@@ -1,6 +1,26 @@
-# Games — harvested 2026-11-29T13:46:32.631Z
+# Games — harvested 2026-11-29T22:53:16.259Z
 
 ## Eurogamer
+
+### Supermassive hasn't given up on horror, as job listing reveals unannounced "psychological horror adventure"
+Sun, 29 Nov 2026 16:44:40 +0000 — https://www.eurogamer.net/supermassive-games-unannounced-psychological-horror-job-listing
+
+A new job listing suggests Supermassive Games has another psychological horror adventure in the works. Read more
+
+### RuneScape developer Jagex confirms data breach, urges players to change their passwords ASAP
+Sun, 29 Nov 2026 16:17:10 +0000 — https://www.eurogamer.net/runescape-developer-jagex-confirms-data-breach-urges-players-to-change-their-passwords-asap
+
+RuneScape developer Jagex has confirmed a data breach that exposed players' email addresses and may also have exposed hashed passwords and authenticator information, and is advising everyone to change their login details. Read more
+
+### Ubisoft has buried $500,000 of treasure in the Caribbean for a real-life Assassin's Creed Black Flag Resynced hunt
+Sun, 29 Nov 2026 15:51:50 +0000 — https://www.eurogamer.net/assassins-creed-black-flag-resynced-treasure-hunt-500000
+
+Ubisoft has buried a real treasure chest worth $500,000 somewhere in the Caribbean, and Assassin's Creed fans are being challenged to find it. Read more
+
+### Leaked footage reportedly shows Orca, EA's cancelled open-world Star Wars game
+Sun, 29 Nov 2026 15:32:00 +0000 — https://www.eurogamer.net/star-wars-orca-leaked-footage-ea-cancelled-ragtag
+
+Footage that appears to show Orca, a cancelled open-world Star Wars game from EA, has surfaced online. Read more
 
 ### Grand Theft Auto 6 is what happens when fidelity becomes game design
 Sun, 29 Nov 2026 13:05:50 +0000 — https://www.eurogamer.net/gta-6-fidelity-design-beauty
@@ -42,48 +62,20 @@ Sat, 28 Nov 2026 08:00:00 +0000 — https://www.eurogamer.net/what-weve-been-pla
 
 It's nearly December. In fact, it will be next week. How do you feel about that? I'm undecided and I also have cold feet. But enough of that, welcome back to our regular feature where we say a bit about the games we've been playing this week! This week, Bertie has been enjoying Leonida but also rural England in the 17th century; Connor has been being a total scumbag and has also found himself coincidentally imprisoned; Matt keeps having revelations and can't stop discovering new things; and Dom's getting dirty looks. Again. Read more
 
-### Marvel's Iron Man might be planning to rear its head at The Game Awards, if EA Motive's updated website is any indication
-Fri, 27 Nov 2026 20:27:30 +0000 — https://www.eurogamer.net/iron-man-game-awards-ea-motive
-
-EA Motive's Iron Man game has been quietly cooking away for a few years now, but don't worry. The wait to finally, officially see the superhero romp in action might be over soon, at least if the developer's updated website - two weeks before The Game Awards, no less - is any indication. Read more
-
-### Digital Extremes says Warframe's imminent Tau update is practically big enough to be a sequel as it reveals new details, including dog walking
-Fri, 27 Nov 2026 20:00:00 +0000 — https://www.eurogamer.net/warframe-tau-dev-stream-december-9th
-
-Warframe 's latest devstream has just gone live, revealing more about the new Tau solar system players will be able to explore as part of December's "massive" new update, which arrives on 9th December. Additions include a two-hour long quest, new explorable areas, and even chill nighttime dog walking. Read more
-
-### After drawing ire for selling new Mass Effect merch following BioWare closure, EA is now flogging new Dragon Age tat too
-Fri, 27 Nov 2026 19:20:40 +0000 — https://www.eurogamer.net/dragon-age-mass-effect-bioware-closure-ea-new-merchandise
-
-Seemingly unperturbed by the criticism it faced after selling new Mass Effect merchandise following the shock closure of developer BioWare, EA is now flogging new merchandise for the studio's other big series, Dragon Age. Read more
-
-### Yooka-Laylee studio explains upcoming Definitive Edition's absence on Xbox to 'frustrated' fans
-Fri, 27 Nov 2026 19:08:10 +0000 — https://www.eurogamer.net/yooka-laylee-skipping-xbox-costs
-
-Yooka-Laylee and the Impossible Lair : Definitive Edition is notably skipping Xbox Series X/S consoles, and the studio blames "technical challenges and costs." Read more
-
 ## GamesIndustry.biz
 
-### One week on, here's the impact GTA 6's launch had on the industry so far
-Fri, 27 Nov 2026 16:38:10 +0000 — https://www.gamesindustry.biz/one-week-on-heres-the-impact-gta-6s-launch-had-on-the-industry-so-far
-
-GTA 6 has been on sale for a week, and remained the dominant game and talking point across the games industry &ndash; supported, admittedly, by a quiet news week in America due to the Thanksgiving holiday. Beyond its record-breaking day-one revenue haul , it's now possible to start judging its impact on the wider industry, and consider if the anticipation &ndash; and in some cases, anxiety &ndash; was justified. Read more
-
-### GTA 6's pirate PC ports: new tools, old problem | Opinion
-Fri, 27 Nov 2026 14:43:20 +0000 — https://www.gamesindustry.biz/gta-6s-pirate-pc-ports-new-tools-old-problem-opinion
-
-I'm sorry in advance. I know we'd all far prefer to be spending our time running around the sun-soaked dystopia of Vice City this week rather than spending it reading yet another column about the game, but we need to talk about GTA 6 again. Specifically, we need to talk about the side story that's spun off from the game's launch &ndash; namely the scramble to get it running on PC, before Rockstar itself has so much as officially announced a PC version. It's a story that's getting an outsized amount of attention precisely because GTA 6 is involved, but the consequences of what's playing out will reach far beyond Rockstar or Take-Two. Read more
-
-### Story of Seasons studio Marvelous offering voluntary resignations to reduce headcount by 65 roles
-Fri, 27 Nov 2026 14:39:00 +0000 — https://www.gamesindustry.biz/story-of-seasons-studio-marvelous-offering-voluntary-resignations-to-reduce-headcount-by-65-roles
-
-Story of Seasons developer Marvelous is offering voluntary resignations to reduce its workforce by 65 positions. Read more
+_Nothing in the last 48 hours._
 
 ## VG247
 
 _Nothing in the last 48 hours._
 
 ## Push Square
+
+### Poll: 10 Years Later, Does Final Fantasy 15 Still Split Opinion?
+Sun, 29 Nov 2026 18:00:00 GMT — https://www.pushsquare.com/features/poll-10-years-later-does-final-fantasy-15-still-split-opinion
+
+Noct like this. 10 years ago today, on the 29th November 2016, Final Fantasy 15 finally released on the PS4. The long-awaited RPG had gone through a hellish development cycle, with Square Enix veterans like Tetsuya Nomura reshaping the game several times over the course of a full decade. Read the full article on pushsquare.com
 
 ### Iron Man PS5 Dev s Website Updated Before The Game Awards
 Sun, 29 Nov 2026 01:15:00 GMT — https://www.pushsquare.com/news/2026/11/iron-man-ps5-devs-website-updated-before-the-game-awards
@@ -125,26 +117,6 @@ Sat, 28 Nov 2026 00:00:00 GMT — https://www.pushsquare.com/news/2026/11/site-n
 
 Plus, support us with 10% off our site subscription. 'Tis the season for Black Friday deals and we've got a couple of our own to offer to you. We hope that you are already aware that Push Square relies on advertising revenue to continue to operate. However, a few years ago, we introduced an alternative way to support us, in the form of a subscription fee which will allow you to view our content without any ads. Read the full article on pushsquare.com
 
-### The Much-Rumoured Simpsons Hit & Run Remake May Have Been Cancelled
-Fri, 27 Nov 2026 17:30:00 GMT — https://www.pushsquare.com/news/2026/11/the-much-rumoured-simpsons-hit-and-run-remake-may-have-been-cancelled
-
-D'oh... After a lot of fan requests for a remake of The Simpsons: Hit & Run , there were many clues suggesting the project was finally up and running — but now, things don't look so certain. As reported by VGC, Darren Evenson — who was a senior game designer at New Radical Games, the team thought to be producing the Hit & Run revival — has posted on LinkedIn about projects being cancelled at the studio. Read the full article on pushsquare.com
-
-### Poll: What Review Score Would You Give GTA 6?
-Fri, 27 Nov 2026 17:00:00 GMT — https://www.pushsquare.com/features/poll-what-review-score-would-you-give-gta-6
-
-Criminally overrated? It's been a full week since GTA 6 released, if you can believe it. After years and years and years of waiting for it to finally arrive, I hope that you've been enjoying your life in Leonida. I say that because it's quite obviously time to rate the game for yourself. Read the full article on pushsquare.com
-
-### Hollow Knight: Silksong s Sea of Sorrow DLC Launches Next Month, and It s Free
-Fri, 27 Nov 2026 16:30:00 GMT — https://www.pushsquare.com/news/2026/11/hollow-knight-silksongs-sea-of-sorrow-dlc-launches-next-month-and-its-free
-
-Gone fishin'. Developer Team Cherry has announced the release date and pricing for Sea of Sorrow , the DLC for Hollow Knight: Silksong , and it's great news on both accounts. As revealed in its recent Cherry Time presentation , Sea of Sorrow will make its launch on 11th December, 2026, and even better, it will be free for all players. Read the full article on pushsquare.com
-
-### Review: Zero Parades: Director s Cut (PS5) - A Riveting Spy Thriller That Still Lacks Disco Elysium s Bite
-Fri, 27 Nov 2026 16:00:00 GMT — https://www.pushsquare.com/reviews/ps5/zero-parades-directors-cut
-
-The devil is in the details. I’m on sub-level three of a long-abandoned rocket silo, reading heavily redacted files by flashlight. Most of the screen is black, save for a little pang of light from my torch, and my heart beats rapidly as I comb through reams of text on the right of the screen. It’s not flashy nor is it a massive spectacle, and it’s taken me hours to get to this point. However, it may be one of the most engrossing gaming moments I’ve had on PS5 this year. Read the full article on pushsquare.com
-
 ## Game Developer
 
 _Nothing in the last 48 hours._
@@ -181,79 +153,84 @@ Sat, 28 Nov 2026 15:38:38 +0000 — https://www.videogameschronicle.com/guide/gt
 
 How to start the brainwashing Easter egg in GTA 6… Source
 
-### GTA 6: All Unique Snapmatic Animal locations for Bret
-Fri, 27 Nov 2026 20:05:07 +0000 — https://www.videogameschronicle.com/guide/gta-6-all-unique-snapmatic-animal-locations-bret/
-
-Every Snapmatic Unique Animal location that Bret asks you to hunt in Grand Theft Auto 6… Source
-
-### Grand Theft Auto 6 complete walkthrough hub
-Fri, 27 Nov 2026 20:00:06 +0000 — https://www.videogameschronicle.com/guide/grand-theft-auto-6-complete-walkthrough-hub/
-
-Everything you need to know to complete GTA 6… Source
-
-### GTA 6: Full Find Cars for Wyman mission walkthrough
-Fri, 27 Nov 2026 19:45:19 +0000 — https://www.videogameschronicle.com/guide/gta-6-find-cars-wyman-mission-walkthrough/
-
-All classic car locations for Wyman in Grand Theft Auto 6… Source
-
-### Fanatical is celebrating Black Friday with 20 flash deals for one day only, offering up to 96% off
-Fri, 27 Nov 2026 16:19:45 +0000 — https://www.videogameschronicle.com/news/fanatical-is-celebrating-black-friday-with-20-flash-deals-for-one-day-only-offering-up-to-96-off/
-
-Hefty discounts on games like Starfield, Spider-Man, Indiana Jones and Stellar Blade… Source
-
 ## Polygon
 
-### 5 Switch 2 Games Releasing in December 2026 You Cannot Miss
-Sun, 29 Nov 2026 13:00:18 GMT — https://www.polygon.com/new-nintendo-switch-2-games-december-2026/
+### 7 Must-Play BioWare Games for People With Real-Life Schedules
+Sun, 29 Nov 2026 22:00:18 GMT — https://www.polygon.com/bioware-games-real-life-schedules/
 
-December is usually wind-down time in the video game release calendar, with all the big holiday titles out there. But it's always worth combing through the schedules to see if the year has a last surprise in store. Last year, Nintendo served up a late treat in the form of Metroid Prime 4: Beyond .
+BioWare has a reputation for space operas and fantasy sagas that can swallow an entire season of your life. Which is incredible — if you have time for an epic experience. If you’re hunting for a game you can reasonably finish with a real-life schedule or perhaps even over a long weekend, BioWare’s back catalog might not immediately come to mind.
 
-### One of Critical Role's Best Characters Was Inspired by the Show's Wildest Christmas Episode
-Sun, 29 Nov 2026 12:00:18 GMT — https://www.polygon.com/critical-role-chetney-origins-christmas-special-travis-willingham/
+### One of the Greatest Historical Epics Ever Made Is Leaving Netflix
+Sun, 29 Nov 2026 21:00:17 GMT — https://www.polygon.com/gladiator-ridley-scott-leaving-netflix/
 
-If you ask a Critter which character they think is a Critical Role co-founder’s favorite, you’re likely to get several different answers. We know the Critical Role cast has its own favorites , too: Ashley Johnson loves her time as Fearne in Campaign 3, and Laura Bailey says she’d love to play Jester Lavorre from Campaign 2 forever.
+When Christopher Nolan was developing the look for his take on the Joker, he was influenced by the paintings of Francis Bacon . As Nolan once explained in an interview, “Heath [Ledger] and John Caglione, his makeup artist, and myself were trying to figure out a way to take the clown makeup, but make it more threatening somehow, more real-world, and texture it, really. I wound up taking a book of Bacon’s paintings and showing them a lot of the different distortions of the way that the paint would run together, and the colors would mix.”
 
-### Brennan Lee Mulligan's Mom Wrote Some Truly Depraved Vampire Comics in the 1990s
-Sun, 29 Nov 2026 11:00:18 GMT — https://www.polygon.com/elaine-lee-dc-vertigo-vamps/
+### Immortal Universe Is Made for Vampire: The Masquerade Players who Live for Drama
+Sun, 29 Nov 2026 19:00:18 GMT — https://www.polygon.com/interview-with-the-vampire-ttrpg-interview/
 
-In 2022, Lee's son Brennan Lee Mulligan adapted Starstruck ’s setting to Dungeons & Dragons for a season of his live-play show Dimension 20 . Over the course of watching that show, I got curious enough to go back and read some of the original Starstruck . (Imagine a slightly hornier, significantly more surreal version of Iain Banks’ Culture novels, and you’re close to the mark.)
+White Wolf’s tabletop role-playing game Vampire: The Masquerade and its sequel Vampire: The Requiem let players take on the role of creatures of the night with a wide variety of supernatural powers they can use to charm, dominate, or kill their enemies. But while some players love showing off their abilities in mass combats at live-action role-playing events, Renegade Game Studios producer Rachel J. Wilkinson believed that “if you pulled out your character sheet, you had already lost.”
 
-### Quentin Tarantino and George Clooney’s Action Thriller Masterpiece Is Free on Streaming
-Sun, 29 Nov 2026 10:00:17 GMT — https://www.polygon.com/from-dusk-till-dawn-streaming-free-tubi-november-2026/
+### All map fragment locations in the Fortnite Chapter 7 mini season
+Sun, 29 Nov 2026 17:34:48 GMT — https://www.polygon.com/fortnite-chapter-7-mini-season-c7ms-map-fragment-locations/
 
-Vampire movies have taken just about every approach imaginable to bringing undying bloodsuckers to the big screen. We've seen gothic romances, blood-soaked horror stories, supernatural thrillers, and even the occasional comedy that treats the whole business of drinking human blood as an amusing inconvenience. Every so often, filmmakers find new ways to reinvent the genre by blending vampire mythology with unexpected storytelling styles or specific cultural backdrops, as seen in films like Stephen Norrington's Blade and Ryan Coogler’s Sinners . But one of the sharpest genre mashups of the '90s is undoubtedly Robert Rodriguez's From Dusk Till Dawn , a gritty crime thriller that slowly devolves into full-blown vampire carnage.
+Fortnite 's Chapter 7 mini season , "Treasure Hunters," has added a new collectible to find throughout the season: map fragments . These map fragments will be added periodically during the season, and you'll get a special reward for finding them all.
 
-### 37 Years Later, the Best ‘Calvin and Hobbes’ Quote About Friendship Is Still a Heartwarming Classic
-Sun, 29 Nov 2026 09:00:17 GMT — https://www.polygon.com/calvin-and-hobbes-best-quote-about-friendship/
+### Disney's Hexed Couldn't Eliminate Hunger Games At The Thanksgiving Box Office
+Sun, 29 Nov 2026 17:18:26 GMT — https://www.polygon.com/hexed-opening-weekend-box-office/
 
-I’ve been reading Calvin and Hobbes since I was a little kid. I have the complete collected books and still read through them on a regular basis, yet every once in a while, I stumble upon a comic strip that I’d forgotten about and I get to experience it for what feels like the first time all over again. That happened recently with this touching Sunday strip from Oct. 3, 1993.
+While a brand new animated Disney movie hit theaters in time for Thanksgiving, its opening weekend box office performance is pretty disappointing. Hexed is estimated to have only grossed $32 million across this holiday weekend, falling behind The Hunger Games: Sunrise on the Reaping and even Focker In-Law .
 
-### Anya Taylor-Joy's Dark Fantasy Masterpiece Is Officially Being Removed From Netflix
-Sun, 29 Nov 2026 08:00:17 GMT — https://www.polygon.com/anya-taylor-joy-fantasy-epic-the-northman/
+### 10 Years Ago, Final Fantasy Proved All the Haters Wrong in One Unexpected Way
+Sun, 29 Nov 2026 17:00:19 GMT — https://www.polygon.com/final-fantasy-15-10th-anniversary/
 
-If there’s one thing we can say for certain, it’s that Anya Taylor-Joy has incredible range as an actor. She enthralled audiences worldwide as chess prodigy Beth Harmon in Netflix’s 2020 miniseries The Queen’s Gambit , then brought families together as the kickass Princess Peach in Nintendo and Illumination’s The Super Mario Bros. Movie and The Super Mario Galaxy Movie .
+For better and worse, the team behind the Final Fantasy series has never been afraid to take risks. Back in 2016, Square Enix had wide-ranging plans for a Final Fantasy 15 multimedia universe , which included a feature film, an animated series, several rounds of DLC, multiple mobile games, a dedicated multiplayer expansion, and even a PSVR fishing spinoff. Each of those endeavors was met with varying degrees of skepticism from longtime fans. But ahead of launch, there was one thing about FF15 pretty much everyone could agree to dislike. There were no girls allowed on this adventure: the playable characters are a tight-knit group of four men. Despite all the early grumbling, this bold storytelling choice actually turned out to be the best thing about the game.
 
-### 8 Perfect Thriller Books That Hook You in the First 10 Pages
-Sun, 29 Nov 2026 05:00:18 GMT — https://www.polygon.com/perfect-thriller-books-that-hook-you-in-the-first-10-pages/
+### Meet the Game Awards Prediction Site That's More Accurate Than Kalshi and Polymarket
+Sun, 29 Nov 2026 16:00:18 GMT — https://www.polygon.com/goty-game-awards-predictions-stageselect-kalshi-polymarket/
 
-The best kinds of thriller books waste little time dropping you into the thick of their burgeoning mysteries. Whether it's a missing child, a mysterious murder, a cold case with renewed insight, or a bizarre situation that defies logical explanation, such stories grab you through a combination of compelling characters and mounting intrigue . Before you know it, you’re 50 pages deep and have completely forgotten all of your other responsibilities.
+StageSelect is a video game award predictions site in the style of the movie-focused Gold Derby or Award Expert. The site was launched earlier this year as a personal project by Bluesky user CyanLimes, and at the moment it's pretty simple, with a small but growing community of somewhere between 200 and 300 accounts, CyanLimes told me over direct message.
 
-### Alan Ritchson Officially Replaces Jason Momoa in New Sci-Fi Action Movie
-Sun, 29 Nov 2026 02:45:17 GMT — https://www.polygon.com/alan-ritchson-helldivers-movie-sony/
+### RuneScape Hack Potentially Exposes Millions Of Player Account Emails
+Sun, 29 Nov 2026 15:22:15 GMT — https://www.polygon.com/runescape-hack-exposes/
 
-Reacher star Alan Ritchson has carved out a niche as Hollywood's most lovable big guy, starring in one of Prime Video's biggest streaming hits and unapologetic action fare like The Ministry of Ungentlemanly Warfare , Motor City , and Runner .
+RuneScape has been hacked, so Jagex is asking players to change their passwords and look out for phishing emails. It's also teasing some sort of "Make Good" for the players impacted by it.
 
-### David Fincher's Misunderstood Cult Classic Thriller Is Officially Free on Streaming
-Sun, 29 Nov 2026 02:00:17 GMT — https://www.polygon.com/fight-club-free-to-stream/
+### I’ve Never Liked GTA Games. GTA 6 Changed My Mind
+Sun, 29 Nov 2026 15:00:17 GMT — https://www.polygon.com/patch-notes-gta-6-convert/
 
-If you look at the box office numbers for 1999, Star Wars: Episode I - The Phantom Menace was the biggest movie of the year, followed by The Sixth Sense , Austin Powers: The Spy Who Shagged Me , and Toy Story 2 . After that, the fifth-highest grossing movie of that year was The Matrix , which was known to be a revolutionary film pretty much the moment it was released.
+Patch Notes is a weekly newsletter bringing you the best of Polygon, sent on Fridays and published on the site on Sundays. You can subscribe here .
 
-### Netflix's Next Big Video Game Adaptation Officially Brings a 30-Year-Old Supernatural Series to Life
-Sun, 29 Nov 2026 01:33:17 GMT — https://www.polygon.com/netflix-persona-tv-show-live-action/
+### GTA 6 Caused An Underrated Carly Rae Jepsen Song To Blow Up On The Charts
+Sun, 29 Nov 2026 14:53:25 GMT — https://www.polygon.com/gta-6-carly-rae-jepsen-song-popularity/
 
-Netflix is developing a live-action TV series based on Atlus' Persona role-playing game franchise. The series is being developed by production company Story Kitchen , which produces the Sonic the Hedgehog film franchise for Sega, and 21 Laps, the production company founded by Shawn Levy ( Deadpool & Wolverine , Free Guy ), who produced Stranger Things .
+Many of the musical artists on the Grand Theft Auto 6 soundtrack are seeing a boost on the charts after being featured in the game. In particular, a Carly Rae Jepsen song that never really caught on in 2015 blew up on the UK charts after playing during a key moment in GTA 6 .
 
 ## PC Gamer
+
+### GTA 6 FOMO has given Red Dead Redemption 2 its highest Steam concurrent player count ever
+Sun, 29 Nov 2026 19:46:57 +0000 — https://www.pcgamer.com/games/grand-theft-auto/gta-6-fomo-has-given-red-dead-redemption-2-its-highest-steam-concurrent-player-count-ever/
+
+PC gamers are on day 10 of no Grand Theft Auto 6. The FOMO is real, and there's no sign of a legitimate PC version coming anytime soon. So, naturally, the console-less among us have reached for the next best thing: Ye Olde GTA, AKA Red Dead Redemption 2. Over on Steam, the RDR 2 numbers have been steadily climbing since GTA 6's release. Earlier today, the concurrent player count hit an all-time peak with 105,000 players. Part of that was juiced by a 75% discount as part of Steam's Black Friday sale , but SteamDB shows the player counts rising as soon as GTA 6 dropped. January 2025 was the last time RDR 2's concurrent player count peaked, reaching around 100,000 players. Since then, it's hovered around 40,000 to 60,000 players. I think it's safe to say the recent spike has to be fueled by Rockstar's frustrating decision to hold off on a PC version of GTA 6 until a later date. The worst part is we don't have any clue when GTA 6 will eventually come to PC . Our best–and most optimistic—guess is next year, but Rockstar hasn't even confirmed it's coming to PC at all . Meanwhile, groups of vibe-coders are racing to see how fast AI agents can duct tape together something resembling a PC port. I've seen some of the footage going around, and, although it looks playable , it certainly doesn't look enjoyable , with inconsistent fps and glitches galore. I'm not betting on Claude to deliver anything as good as Rockstar's team of actual programmers. That leaves us with good ol' Arthur Morg
+
+### Queen's Domain's one-of-a-kind soundtrack came from a first-time composer
+Sun, 29 Nov 2026 17:54:50 +0000 — https://www.pcgamer.com/games/rpg/queens-domains-one-of-a-kind-soundtrack-came-from-a-first-time-composer/
+
+Critical Hit (Image credit: Future) Welcome to Critical Hit , where I (or someone else on the PC Gamer team) celebrate and lament all things videogame music, audio design, and the ways our favourite games make our ears tingle. Associate editor Ted Litchfield here filling in for Mollie on her Critical Hit column. I'm here to talk your ear off about Queen's Domain's kickass music and the rookie composer who made it happen. Queen's Domain has been a dark horse game of the year candidate for me: I had a feeling I would like this Metroid Prime-style fantasy adventure, but I didn't realize how much before I really started digging into it. The game's unique soundtrack is a big part of that: Noclip 's Jeremy Jayne described it as "world music," and that really nails part of its percussive, ineffable, nostalgic vibe. But there's also a healthy dose of Y2K PlayStation atmosphere and straight-up rockin' out. The music is eclectic, distinctive, and impressively cohesive across all 61 tracks. So I'm still quietly shaken that this is co-developer Eric Berger's first time composing music. "I learned how to make music so that we can make games," Berger told me in a recent interview. "There's this thing where there's a ton of composers you can hire, and they're pretty cheap for indie games, but a lot of times I don't feel like their soundtracks match the feel of the games. "[I decided] I'll see if I can do it, and then all of it can be more expressive and work together. And even if I'm not th
+
+### Prokop Jirsa, lead designer on Kingdom Come: Deliverance 2, talks us through the games on his PC and reveals the MMO that had a surprising influence on Warhorse's RPG: 'I really hate filler content with a passion'.
+Sun, 29 Nov 2026 17:00:00 +0000 — https://www.pcgamer.com/gaming-industry/prokop-jirsa-lead-designer-on-kingdom-come-deliverance-2-talks-us-through-the-games-on-his-pc-and-reveals-the-mmo-that-had-a-surprising-influence-on-warhorses-rpg-i-really-hate-filler-content-with-a-passion/
+
+Disk Cleanup (Image credit: Future) Welcome to Disk Cleanup , our regular weekend feature delving into the PCs of PC gaming luminaries. Come back every weekend to read a new interview, digging into the important questions, like "How tidy is your desktop?" and "What game will you never uninstall?" Prokop Jirsa grew up playing games like Dune 2 and Warcraft on the family PC, benefitting from his father's position as a researcher in the Czech Republic. "We had access to a PC earlier than most of my peers at school," he says. "I was really just amazed by the technology, by this new thing that felt so cool, so great." Jirsa joined Warhorse Studios in 2014, working as a writer and designer on Kingdom Come: Deliverance. He was promoted to lead designer on the sequel, released in 2025, which was lauded for its rich systems and intricate quest design . Jirsa is now serving as Creative Director on the third entry in the series, which Warhorse is developing alongside a Lord of the Rings game. Jirsa took a break from moulding medieval worlds to show me around the duelling square of his Steam Library. We talked about Remedy games, the dungeon crawler that may have inspired Avatar, and the MMO that had a surprising influence on KCD's quest design. What game are you currently playing? (Image credit: Remedy Entertainment) I just finished Control Resonant , and yesterday I started Valor Mortis. I really liked the first Control . I love the feeling of how they present the narrative to you, so 
+
+### WoW: Forever's 1-60 journey is wonderful, but it'll need to get its endgame itemisation right to be completely whole
+Sun, 29 Nov 2026 16:00:00 +0000 — https://www.pcgamer.com/games/world-of-warcraft/wow-forevers-1-60-journey-is-wonderful-but-itll-need-to-get-its-endgame-itemisation-right-to-be-completely-whole/
+
+I've hit level 60 (and started on an alt) In WoW: Forever, I'm saving for my epic mount, but things up here at the top are sort of business-as-usual. Which is no complaint, don't get me wrong; the new raids won't come out for a couple more weeks, which means that everything that exists in Forever is simply a hold-over from Classic. I've done Stratholme, I've done BRD, I've been chipping away at my Onyxia attunement. All of this stuff is a first-time novelty for me, so I have actually been having a riot, but there is this big, dangling, unanswered tension: Is all that biome-specific gear actually gonna work? For those not in the know, the way Forever seeks to conquer "best in slot" items (BiS) is by relying heavily on the new biome/creature type gear. Essentially, you'll get super powerful items that can be equipped to deal with specific threats—the thinking being that, eventually, you might have to make some tough choices for specific bosses. The idea doesn't seem to be making this stuff mandatory, but rather, heftily incentivising and rewarding players for acting like a Witcher or a Monster Hunter protagonist, coming prepped to every encounter with the right tools prepared to slay a monster. You'll still be able to perform well in raids with non-specific, good items, but if you want to be cutting edge, you'll need to mix and match. The theory, then, is for Forever—which will be staying at level 60, well, forever —for any item level bumps that do happen to be fairly marginal.
+
+### John Romero is thrilled by what id Software is currently doing with Doom, but he'd like to see Quake get some love too: 'That's a really good IP. You don't want to throw it away.'
+Sun, 29 Nov 2026 13:43:47 +0000 — https://www.pcgamer.com/games/fps/john-romero-is-thrilled-by-what-id-software-is-currently-doing-with-doom-but-hed-like-to-see-quake-get-some-love-too-thats-a-really-good-ip-you-dont-want-to-throw-it-away/
+
+It's been a long time since Doom was last in John Romero's hands, though that hasn't stopped the legendary shooter's co-creator from making several excellent additions to the 1993 original. But according to Romero himself, he's more than happy with the way the studio he co-founded has carried the series forward in games like Doom Eternal and Doom: The Dark Ages . He does have one question for the Microsoft-owned developer, however—when is Quake going to get its dues? Speaking on the FRVR podcast, Romero was asked for his views on Doom's more recent entries and id Software's modern approach to designing first-person shooters. "I love that the team loves Doom so much," he explained. "Hugo Martin is an incredible designer. He knows how to get the team rallied. He knows how to teach the team. He knows how to get them to capture the essence of what they're trying to create." Romero says that he particularly appreciates how id tries to capture the elusive essence of Doom with each new game, an approach that leads to surprisingly different variations on the same theme. "Having a goal of trying to capture that feeling is always so good to hold onto, to make sure that your game is going to be different and true to the franchise as well." In short, Romero thinks that id Software is making "really good decisions right now." That said, he would like to see the studio's modern take on Quake too. "I think that Quake is a series that needs attention as well," he told FRVR. "That's a really 
 
 ### Subnautica 2's first major update surfaces next week, bringing a hulking mech suit and a new region that's home to the survival sim's scariest creature
 Sun, 29 Nov 2026 12:40:06 +0000 — https://www.pcgamer.com/games/survival-crafting/subnautica-2s-first-major-update-surfaces-next-week-bringing-a-hulking-mech-suit-and-a-new-region-thats-home-to-the-survival-sims-scariest-creature/
@@ -263,7 +240,7 @@ After its massive launch and all the legal hubbub that occurred before it, thing
 ### Grand Theft Auto 6 took so long to make partly because of all the different ways Jason and Lucia can hold stuff: 'It was a massive pain'
 Sun, 29 Nov 2026 10:49:23 +0000 — https://www.pcgamer.com/games/grand-theft-auto/grand-theft-auto-6-took-so-long-to-make-partly-because-of-all-the-different-ways-jason-and-lucia-can-hold-stuff-it-was-a-massive-pain/
 
-One of the things that has most impressed me about Grand Theft Auto 6 is how darn tactile the whole game is. You're constantly picking stuff up, fiddling with your phone, putting objects in your car, taking them out of your car. What's more, all these interactions are animated with remarkable nuance. More than once I've found myself gazing in awe at Jason's fingers while he eats an apple. Hence, it's not a massive surprise to hear that such digital details are a major factor in why Grand Theft Auto 6 took so long to make. Indeed, it's a subject that Rockstar's animation director Mike Jones has addressed on more than one occasion. Speaking with GamesRadar prior to GTA 6's launch, Jones said that representing the many ways Jason and Lucia can interact with the world took countless hours to implement. "We put huge effort into the details, which means teams caring about something as mundane as how the players might use a door when carrying drinks. Lucia may turn her back to open a door with her hip whilst her hands are occupied. That took months of development, but it matters." But Jones recently returned to the subject on Bluesky , prompted by a post from fellow game designer Sam Barlow, creator of immortality. Barlow remarked upon how characters can carry more than one bag as they explore Leonida, which led Jones to respond. FYI we made three versions for all item interactions; one if both hands are free, one if just your right hand is free and again for the left. It was a mass
+One of the things that has most impressed me about Grand Theft Auto 6 is how darn tactile the whole game is. You're constantly picking stuff up, fiddling with your phone, putting objects in your car, taking them out of your car. What's more, all these interactions are animated with remarkable nuance. More than once I've found myself gazing in awe at Jason's fingers while he eats an apple. Hence, it's not a massive surprise to hear that such digital details are a major factor in why Grand Theft Auto 6 took so long to make. Indeed, it's a subject that Rockstar's animation director Mike Jones has addressed on more than one occasion. Speaking with GamesRadar prior to GTA 6's launch, Jones said that representing the many ways Jason and Lucia can interact with the world took countless hours to implement. "We put huge effort into the details, which means teams caring about something as mundane as how the players might use a door when carrying drinks. Lucia may turn her back to open a door with her hip whilst her hands are occupied. That took months of development, but it matters." But Jones recently returned to the subject on Bluesky , prompted by a post from fellow game designer Sam Barlow, creator of Immortality. Barlow remarked upon how characters can carry more than one bag as they explore Leonida, which led Jones to respond. FYI we made three versions for all item interactions; one if both hands are free, one if just your right hand is free and again for the left. It was a mass
 
 ### Leaked footage shows an early look at EA's canceled Star Wars game codenamed Orca, which would have reused assets from the previous Star Wars game EA canceled, but was canned in favor of a different Star Wars game, which was then also canceled
 Sun, 29 Nov 2026 03:38:38 +0000 — https://www.pcgamer.com/games/action/leaked-footage-shows-an-early-look-at-eas-canceled-star-wars-game-codenamed-orca-which-would-have-reused-assets-from-the-previous-star-wars-game-ea-canceled-but-was-canned-in-favor-of-a-different-star-wars-game-which-was-then-also-canceled/
@@ -290,31 +267,6 @@ Sat, 28 Nov 2026 18:00:00 +0000 — https://www.pcgamer.com/games/grand-theft-au
 
 Shockingly for a series that just released its ‘sixth’ entry, there are seven Grand Theft Auto games that never made it to PC. Seven! And what’s even more incredible is that all seven of them are stone-cold classics, apart from about six of them. Essentially if it came to a handheld/is the biggest game release of the decade, then Rockstar hasn’t brought it to PC. I’ve ranked all the games we so unjustly missed out on. The good, the bad, and the Toni-Cipriani’s-face-levels-of-ugly. Who’s Toni, you ask, and is he really so hideous? Read on and find out! 7. Grand Theft Auto – Game Boy Color (1999) (Image credit: Rockstar) Well, top marks for trying. Unfortunately the city is more lifeless than the set of 28 Years Later. If you somehow manage to find anyone to commit a crime against and then walk anywhere with a wanted rating, you’re instantly arrested with seemingly no way of fighting back or escaping. Driving is borderline tolerable, until you inevitably get stuck on any of the scenery. Still, some of the music goes entertainingly hard. The song the cab drivers are listening to is so intense that Travis Bickle would be recommending a therapist. Anyway, this is awful. Why no PC port? This disaster has been so rightly lost to time that I didn’t even know it existed when I pitched this list feature. 6. Grand Theft Auto 2 – Game Boy Color (2000) (Image credit: Rockstar) Last year’s game except now with a populated city. Horrible driving controls are far more forgivable now that I f
 
-### This RTX 5070 gaming laptop just dropped in price again for Cyber Monday – Ryzen 7, 1 TB SSD, and 16 GB of DDR5
-Sat, 28 Nov 2026 17:37:00 +0000 — https://www.pcgamer.com/hardware/gaming-laptops/forget-the-turkey-the-best-thing-on-your-plate-this-thanksgiving-is-this-rtx-5070-laptop-for-just-usd1-299/
-
-Gaming A16 | RTX 5070 (85W) | 16 GB DDR5: was $1599.99 now $1234.99 Gigabyte's Gaming A16 laptop with the RTX 5070 and 16GB DDR5 RAM is one of the cheapest that comes equipped with that particular GPU. At 1200p, even the 85W RTX 5070 gets plenty of room to stretch its legs, and 1TB of storage is pretty sweet - it lets you go nuts during quite a few Steam sales. Key specs: RTX 5070 (85 W) | Ryzen 7 260 | 16-inch | 1200p | 165 Hz | 16 GB DDR5 | 1 TB SSD Price check: Walmart $1,549.99 (Core Ultra 9 185H) | Amazon $1,448 (Core i7-13620H) View Deal We covered this gaming laptop deal over Black Friday, but we're checking over past deals to see what's live and we spotted it's even cheaper for Cyber Monday. Love that for us. This Gigabyte Gaming A16 laptop at Best Buy is down to $1,235 , and when I saw those specs with that price tag, I felt a (brief, fleeting, but much-needed) sense of relief. Now there is a decent laptop at a reasonable price. So they do exist. We're curating all the Cyber Monday gaming laptop deals right here Gigabyte's Gaming A16 has a bunch of things worth mentioning, but the best part is certainly the Nvidia RTX 5070 GPU. That's a midrange GPU at what is now an almost budget-level price, so it's genuinely a good deal. The caveat here is that it's the 85 W version, so it's not the most powerful iteration of the RTX 5070 you'll ever get to see, but at this price? I'll take it. Apart from the RTX 5070, which, with the help of DLSS 5, should be able to carry most g
-
-### Do you think 3-4 hour long MMO dungeons should make a comeback?
-Sat, 28 Nov 2026 17:00:00 +0000 — https://www.pcgamer.com/games/mmo/do-you-think-3-4-hour-long-mmo-dungeons-should-make-a-comeback/
-
-Terminally Online (Image credit: Future) This is Terminally Online : PC Gamer's very own MMO column. Every other week, I'll be sharing my thoughts on the genre, interviewing fellow MMO-heads like me, taking a deep-dive into mechanics we've all taken for granted, and, occasionally, bringing in guest writers to talk about their MMO of choice. Dungeons in MMOs have gone through quite an evolution—in ye olden days of Everquest (and WoW Classic, more on that in a second) they were multi-hour sprawling crawls that were sometimes even designed to be done in multiple play sessions. Nowadays, if you have a dungeon that takes more than 30 minutes, folks start getting the itch—and honestly, it's fair enough. Not everyone has the kind of free time for MMOs anymore , and the daunting prospect of pushing in half a 9-5 workday just to get a max-level dungeon run cleaned up is not appealing to anyone with other responsibilities in their lives. However, as someone who recently did an all-bosses (plus the Jailbreak escort) Blackrock Depths run, which took four goddamn hours of my actual life, I'm not sure on which side of the fence I sit anymore. Ask me a couple of months ago, and I'd say that maybe an hour is pushing it. But I cannot help the fact that I had an absolutely wonderful time with my fellow dungeon-divers—strangers, all, and yet I felt a certain camaraderie with them, even for the hunter who kept hanging way too far back in the Lycean and pulling extra groups. I am not a tank, and 
-
-### GTA 6 has successfully done what only one other game has ever managed: a good nightclub
-Sat, 28 Nov 2026 16:00:00 +0000 — https://www.pcgamer.com/games/grand-theft-auto/gta-6-has-successfully-done-what-only-one-other-game-has-ever-managed-a-good-nightclub/
-
-When Hitman 3 first launched in 2021, it was the first time since Absolution that I'd felt a strong urge to step into the shoes of Agent 47. The reason: its Berlin level. Set in the grimy, sweaty Club Hölle, it was the first time I'd ever seen a videogame get a nightclub right. The density of people on the dancefloor, the slight griminess that coated the whole place. The lights, the music. I didn't think another game would out-do it anytime soon. And then Grand Theft Auto 6 happened. (Image credit: Rockstar Games) There's an awful lot to be impressed with in Rockstar's newest blockbuster—and I should hope so, considering how much money and time went into making the damn thing—but nothing has stood out to me more than Leonida's nightlife. Hitman 3 did it excellently in isolation, but GTA 6 has managed to incorporate an immersive, lively club scene right into the open world. And after spending far too much time in Vice City's Big Three—that's NINE1NINE, Jack of Hearts, and The Vault—I'm floored not only by how good a job Rockstar did of making them feel like a club you would end up inside in real life, but how distinct they all are from one another. (Image credit: Rockstar Games) You've got your overpriced luxury half-strip-club, half-regular-club with NINE1NINE (inspired by Miami's own E11EVEN), where a beer costs 15 goddamn bucks even after you already fork out the $150 cover charge to get in. There's the sticky, dollar bill-laden floors of Jack of Hearts where MCs belt out o
-
-### Queen's Domain review: The finest metroidvania ever made
-Sat, 28 Nov 2026 15:00:00 +0000 — https://www.pcgamer.com/games/rpg/queens-domain-review/
-
-Metroidvania is an annoying genre name, but it's useful. A Metroid-type game, with a little 'vania for the fellas: Platform around an open-ended, vertically-oriented world. When you hit a wall, go somewhere else until you unlock a movement-centric powerup to open new pathways. They call 'em "search-action" games in Japan, and that's a way better name. They're mostly 2D. Metroid Prime did it 3D-style and it's an all-time classic. Dark Souls 1 had the dense, vertical, interconnected world, but not the movement stuff, so let's say it doesn't count as a genre-mate. Queen's Domain is the best game of this style I have ever played, 2D or 3D. Hollow Knight, Symphony of the Night, Metroid Prime⁠—I love 'em, but there's a new queen of the genre. After around 50 hours, four endings, all 52 achievements, and a lot of collectible hunting, I remain in awe of this game. It's mysterious, prickly, strange, and wonderful. It has writing and story⁠—and what's there is good⁠—but it is a peak "show, don't tell" sort of game. Its more obscure endings demand completion of exacting, Nintendo 64-style collectathons, but almost one in 10 players on Steam have gone to the effort⁠—just over 10% for ending number three, approaching 8% for ending four at the time of writing. That's nuts when you consider the amount of people who buy a game on Steam, noodle around for half an hour, and decide it's not for them or that they'll come back later. But this game has inspired that level of obsession from its pla
-
-### The Imagine Dragons capture-the-flag game, Last Flag, is one of the most innovative shooters of 2026 and deserved better
-Sat, 28 Nov 2026 15:00:00 +0000 — https://www.pcgamer.com/games/third-person-shooter/the-imagine-dragons-capture-the-flag-game-last-flag-is-one-of-the-most-innovative-shooters-of-2026-and-deserved-better/
-
-Weird Weekend Weird Weekend is our regular Saturday column where we celebrate PC gaming oddities: peculiar games, strange bits of trivia, forgotten history. Pop back every weekend to find out what Jeremy, Josh, Rick and Ted have become obsessed with this time, whether it's the canon height of Thief's Garrett or that time someone in the Vatican pirated Football Manager . It's been a tough old year for competitive multiplayer shooters. We've seen Highguard fail, Marathon struggle, 1047 Games flail futilely around with Splitgate: Arena Reloaded and Empulse. Even Arc Raiders has bitten the bullet and admitted that its players simply do not want to shoot one another . In fact, were it not for Wardogs bucking this grim trend, you could build a strong case to say that 2026 is the year competitive multiplayer shooting died. Among the pile of casualties awaiting revival from a medic is Last Flag , the competitive, capture-the-flag shooter developed by Night Street Games, a studio founded by Imagine Dragons' lead singer Dan Reynolds, and his brother and band manager Mac Reynolds. Released back in April, Last Flag ran into the cold shoulder of the market almost immediately, and within two months of launch, Night Street ceased development and laid off half its staff . (Image credit: Night Street Games) Rather than pull Last Flag offline, however, Night Street decided to put the game's future in the hands of players by adding the ability to host custom lobbies alongside the already-existi
-
 ## GameSpot
 
 _Nothing in the last 48 hours._
@@ -326,7 +278,7 @@ Sun, 29 Nov 2026 11:00:00 +0000 — https://www.rockpapershotgun.com/the-sunday-
 
 Sundays are quiet days spent running a jewellery shop. You keep the glass cases dust-free. You exchange pleasant glances with the security guard and imagine what it might be like to snuggle up next to him at night. You help an old geezer who's renewing his vows pick out a ring that says 'yes, I'm suitably sorry for drunkenly leering at that waitress'. Life is goo-HANDS UP AND GET ON THE FLOOR. A young couple with guns are screaming in your face. They've both got very trendy hairdos and are dressed up like tourists who really idolise Don Johnson. You fear this day might not be so quiet after all. Read more
 
-### Subnautica 2 will be getting its first big update next week, introducing a leviathan that's too big for comfort, an amphibious mech suit and more
+### Subnautica 2 will be getting its first big update next week, with a Leviathan overhaul, an amphibious mech suit and more
 Sat, 28 Nov 2026 22:52:00 +0000 — https://www.rockpapershotgun.com/subnautica-2-will-be-getting-its-first-big-update-next-week-introducing-a-leviathan-thats-too-big-for-comfort-an-amphibious-mech-suit-and-more
 
 Another Subnautica 2 update is on the way! You've likely seen bits and pieces of it teased here and there, notably the new mech suit that's a revamp of the first game's prawn suit, but a new trailer and showcase has shown off the update in a bit more detail, even giving it a name and release date. Read more
@@ -355,29 +307,4 @@ It's been a little over a year since Hollow Knight: Silksong launched after an e
 Sat, 28 Nov 2026 10:00:00 +0000 — https://www.rockpapershotgun.com/what-are-we-all-playing-this-weekend-410
 
 RPS' regular ritual of sharing the games we&rsquo;re playing this weekend has taken a slightly unsettling turn, now that this year&rsquo;s Advent Calendar Guessing Game is up and running and victory-hungry game taste estimators &ndash; you know who you are! &ndash; have begun combing them for hints at our Gee-Oh-Tee-Why picks. It feels like we&rsquo;re being watched . Which, if you&rsquo;re wondering how that differs from our usual state of being read , is colder, and a little bit chalkier. Still, maybe I can throw some of 'em off. Gosh, wasn&rsquo;t I Am Jesus Christ a banger? April&rsquo;s best, by far. They gone? Okay, here&rsquo;s what we&rsquo;re actually playing. Read more
-
-### The PC specs for Mass Effect-like RPG Exodus are basically bearable for a blockbuster space opera in 2026
-Fri, 27 Nov 2026 17:30:00 +0000 — https://www.rockpapershotgun.com/the-pc-specs-for-mass-effect-like-rpg-exodus-are-basically-bearable-for-a-blockbuster-space-opera-in-2026
-
-Between Matthew McConaughey , the flesh cathedrals , the space bears , FemJun and the tragedy of Biggs "The Bolt" Keil , the pre-release reveals for Mass Effect -like space RPG Exodus have been a real emotional rollercoaster. It's almost disappointing to learn that the recommended PC system specs are just sort of&hellip; fine. Broadly within expectations, by 2026 standards, anyway. Read more
-
-### Rumoured Simpsons: Hit & Run remake could be dead in the water, as New Radical Games devs suggest their unannounced game's been cancelled
-Fri, 27 Nov 2026 17:00:00 +0000 — https://www.rockpapershotgun.com/rumoured-simpsons-hit-run-remake-could-be-dead-in-the-water-as-new-radical-games-devs-suggest-their-unannounced-games-been-cancelled
-
-Earlier this year, New Radical Games rocked up on the scene . A successor to Simpsons: Hit & Run and Prototype studio Radical Entertainment, with original Radical co-founder Ian Wilkinson as CEO, New Radical looked to be trying to trade on some of that pedigree. So, naturally, when Simpsons creator Matt Groening seemed to indicate during a panel that Hit & Run could be making some sort of return, remake speculation began churning. Sadly, whatever New Radical were working on, it looks like that game's been cancelled. Read more
-
-### Warhammer 40,000: Dawn of War 4 gets a model painter demo, so you can make a mess of your Orks, Necrons, Space Marines and AdMech before they even hit the battlefield
-Fri, 27 Nov 2026 16:31:00 +0000 — https://www.rockpapershotgun.com/warhammer-40000-dawn-of-war-4-gets-a-model-painter-demo-so-you-can-make-a-mess-of-your-orks-necrons-space-marines-and-admech-before-they-even-hit-the-battlefield
-
-In the grim darkness of the week before the release of Warhammer 40,000: Dawn of War 4 , developers King Art and publishers Deep Silver have released a demo model painter. It's your chance to pre-emptively run a brush over units from the new strategy game's four major factions &ndash; Orks, Adeptus Mechanicus, Necrons and Space Marines. The Imperial Guard are in the game too, but mostly as a tutorial army. What a slap in the face for the Imperium's vanilla humans. Deep Silver are calling it "the most powerful Painter in Dawn of War history", which doesn't seem all that dashing a boast given that Dawn of War 3 came out almost 10 years ago and today's PCs have a fair bit more RAM in them. You can opt for Basic Painter mode in order to quickly knock together livery for entire armies, or fire up the Advanced Painter and get stuck into the weeds of individual armour and body parts, with a choice of materials, patterns, decals and weathering. Here be trailer. Read more
-
-### Go fishing and fire Hornet out of a cannon in Silksong's December-bound Sea of Sorrow expansion, which Team Cherry say is "unlike anything we’ve done before"
-Fri, 27 Nov 2026 15:58:10 +0000 — https://www.rockpapershotgun.com/go-fishing-and-fire-hornet-out-of-a-cannon-in-silksongs-december-bound-sea-of-sorrow-expansion-which-team-cherry-say-is-unlike-anything-weve-done-before
-
-Honest to goodness news for Hollow Knight: Silksong expansion Sea of Sorrow ? That I didn&rsquo;t invent in a dream ? Scarcely believable, yet entirely true. The watery DLC is releasing on December 11th 2026, a scant two weeks from now, and as with original Hollow Knight 's expansions it&rsquo;ll be free to those who own the base game. There&rsquo;s also a new trailer, showing some of the gunpowder-jumping and fishy boss-battling Hornet will get up to while exploring those sorrowful seas. Read more
-
-### Keep the lighthouse on and the villagers obedient in Glagstone, an eerie island city-builder with Macintosh-style graphics
-Fri, 27 Nov 2026 15:22:50 +0000 — https://www.rockpapershotgun.com/keep-the-lighthouse-on-and-the-villagers-obedient-in-glagstone-an-eerie-island-city-builder-with-macintosh-style-graphics
-
-Glagstone's "1-bit" aesthetic is a homage to Macintosh games of the late 1980s, cut with elements of art deco, Expressionism and film noir, but it looks like that mainly because it began life on lo-fi indie handheld Playdate . In transplanting this eerie, story-driven city-builder to Steam, developers Valerii Krasnoselskii and Evgenii Kirichenko have fleshed out the tasty throwback art and shored up connections between the game's management and story layers, while leaving the crux of the experience untouched: you are the newly appointed governor of a remote northern island, contested by rival nations. You have come here to harvest the island's rich mineral resources, and now, the island is trying to drive you nuts. Read more
 
