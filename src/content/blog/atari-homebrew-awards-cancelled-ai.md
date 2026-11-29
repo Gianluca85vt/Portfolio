@@ -18,7 +18,6 @@ artistView:
     - "Judging call: refusing to run the show beats running it on an honour system the host says entrants already declined to answer."
   misses:
     - "Verification: every option on the table — bans, disclosure, detection — assumes you can tell from the artefact, and a finished ROM carries no record of how it was written."
-draft: true
 ---
 
 *Only Tom's Hardware has the cancellation so far, reporting a post by ZeroPage
