@@ -1,58 +1,83 @@
-# Film & TV — harvested 2026-11-28T21:20:12.895Z
+# Film & TV — harvested 2026-11-29T13:46:32.631Z
 
 ## Variety
 
-### Marrakech Awards: Cameroonian Drama House of the Wind Takes the Festival s Top Prize, Winning the Etoile d Or
-Sat, 28 Nov 2026 20:45:04 +0000 — https://variety.com/2026/film/global/marrakech-awards-house-of-the-wind-top-prize-1236959988/
+### India s IFFI and WAVES Film Bazaar Takeaways: Ashutosh Gowariker s First Edition, Myth-Powered Winners and a 20-Year-Old Market in a New Home
+Sun, 29 Nov 2026 11:21:21 +0000 — https://variety.com/2026/film/markets-festivals/iffi-waves-film-bazaar-takeaways-gowariker-ramayana-kantara-1236960340/
 
-Auguste Bernard Kouemo Yanghu’s “House of the Wind,” a moving portrait of aging, solitude and solidarity across generations, won the top prize Saturday at the Marrakech Film Festival, winning the Étoile d’Or in a record-breaking year for the Moroccan fest. The Cameroonian director’s first feature premiered in the Horizons section of the Venice Film Festival, [ ]
+The 57th International Film Festival of India (IFFI) closed in Goa on Nov. 28, four days after its market, WAVES Film Bazaar, wrapped its 20th edition. Ashutosh Gowariker, the Lagaan director, ran the festival for the first time, and the market moved to a new home. The festival screened 159 international films from 86 countries [ ]
 
-### Kelly Osbourne Reflects on Body-Shaming After Father Ozzy’s Death: ‘I’ve Never Been Treated So Cruelly in My Life’
-Sat, 28 Nov 2026 20:34:52 +0000 — https://variety.com/2026/music/news/kelly-osbourne-weight-loss-ozzy-osbourne-death-1236960075/
+### Jumbo Studio Founder Angga Dwimas Sasongko Warns of Very Bad Signal as Indonesian Film Stocks Trail 38% Market Slide: There Is No Silver Bullet
+Sun, 29 Nov 2026 10:18:38 +0000 — https://variety.com/2026/film/markets-festivals/jumbo-studio-angga-dwimas-sasongko-warns-indonesian-film-slump-1236960337/
 
-Kelly Osbourne spoke candidly about her struggles with her weight following the death of her father, Ozzy, and the “fucking cruel” body-shaming that ensued in the months following in a new interview with The Telegraph, published Saturday. “My life [recently] has been so low. I mean, grief took me to a place that even drugs [ ]
+Indonesia s film industry is flashing warning signs, according to Angga Dwimas Sasongko, founder of Visinema, the studio behind 10 million-admission animated hit Jumbo. With the Jakarta Composite Index, the country s main stock index, down 38% year-to-date, most listed film companies have fallen even further, and the theatrical market is in decline. Speaking at the JAFF [ ]
 
-### Marrakech Film Festival’s Melita Toscan du Plantier on Defying Geopolitical Turmoil and Embracing a New Generation of Filmmakers and Audiences
-Sat, 28 Nov 2026 19:49:29 +0000 — https://variety.com/2026/film/global/marrakech-film-festivals-melita-toscan-du-plantier-1236960048/
+### Fund Indonesian Films as Portfolios, Not One by One, Former Trade Minister Tom Lembong Tells JAFF Market
+Sun, 29 Nov 2026 10:01:19 +0000 — https://variety.com/2026/film/markets-festivals/fund-indonesian-films-portfolios-tom-lembong-jaff-market-1236960329/
 
-While geopolitical tensions have rattled the film festival circuit in the Middle East, prompting the cancellation of Saudi Arabia’s Red Sea Film Festival, Marrakech has managed to bring together a dazzling constellation of international talent, including Luca Guadagnino, John Turturro, James Gray, Jeff Goldblum, Tilda Swinton, Monica Bellucci and Arthur Harari, alongside Oscar hopefuls and [ ]
+Indonesian films should be financed as portfolios rather than one project at a time, former trade minister Tom Lembong told a JAFF Market panel on what it takes to draw investment into the country s film industry. The session, titled Beyond the Budget: What Makes a Film Investable, was moderated by Dipa Andika, chief commercial officer [ ]
 
-### Rob Lowe Claims ‘The Hotel New Hampshire’ Director Tony Richardson Encouraged the Cast to ‘Have Sex With Each Other’: ‘It Was a Different World’
-Sat, 28 Nov 2026 19:44:28 +0000 — https://variety.com/2026/film/news/rob-lowe-hotel-new-hampshire-cast-sex-1236960054/
+### Yosep Anggi Noen s Tiket Satu Arah, Anggita Puri s Satu per Satu Are First Films for Indonesia s Sinerona
+Sun, 29 Nov 2026 09:01:03 +0000 — https://variety.com/2026/film/markets-festivals/yosep-anggi-noen-tiket-satu-arah-sinerona-slate-1236960325/
 
-Rob Lowe recently revealed he and his “Hotel New Hampshire” co-stars, which included Nastassja Kinski, Jodie Foster and others, were encouraged to have sex with one another by director Tony Richardson. Lowe made the claim in his recently released Netflix documentary, “The Outsider. Lowe was cast in the 1984 film after breaking out in Francis [ ]
+Yosep Anggi Noen s Tiket Satu Arah, about people who move to Jakarta to make a living, and Anggita Puri s Satu per Satu, about a teenage girl s recovery from trauma, are the first two projects for Sinerona, a new Indonesian consortium that backs new production houses. Both were presented at JAFF Market in Yogyakarta, where Sinerona [ ]
 
-### ‘Cliff Booth’ Costume Designer Trish Summerville on Lauren Hutton Inspiring Elizabeth Debicki’s 70s Look, and Why She Needed 68 Duplicates for One Brad Pitt Shirt
-Sat, 28 Nov 2026 17:58:00 +0000 — https://variety.com/2026/artisans/features/cliff-booth-costumes-elizabeth-debicki-brad-pitt-1236958542/
+### Indonesian Film Pernikahan Berdarah, Faded to Red, Gets Second Life as Qodrat Director Charles Gozali Calls Out Archive Neglect at JAFF Market
+Sun, 29 Nov 2026 08:55:17 +0000 — https://variety.com/2026/film/markets-festivals/indonesian-film-faded-red-second-life-bali-restoration-lab-1236960327/
 
-SPOILER ALERT: This story discusses mild plot points for “The Further Mis-Adventures of Cliff Booth,” out now in theaters. David Fincher, Brad Pitt and Quentin Tarantino’s long-awaited “Once Upon a Time in Hollywood” sequel movie, “The Further Mis-Adventures of Cliff Booth,” has arrived in theaters. Pitt returns as Cliff Booth, whose stuntman days are long [ ]
+A German restoration specialist based in Bali is trying to coax the original colors back into the only remaining copy of Pernikahan Berdarah, a 1987 Indonesian film whose image has decayed to a single shade of red. For Qodrat director Charles Gozali, the job is personal: the film comes from Garuda Film, the company led [ ]
 
-### Strong Earthquake Rattles Los Angeles Area
-Sat, 28 Nov 2026 17:55:43 +0000 — https://variety.com/2026/tv/news/earthquake-rattles-los-angeles-area-1236960033/
+### Reza Rahadian s Gambar Gerak Unveils His Sophomore Directorial Feature Casparina, Jangan Lupa Maghrib and Prison Island Doc (EXCLUSIVE)
+Sun, 29 Nov 2026 08:40:00 +0000 — https://variety.com/2026/film/markets-festivals/reza-rahadian-casparina-prison-island-doc-jaff-market-1236960311/
 
-A strong earthquake woke up Los Angeles-area residents on a sleepy holiday weekend Saturday when many families were likely busy watching the delayed Macy s Thanksgiving Day Parade or college football (or both). The quake hit at 9:30 a.m. PT and had its epicenter about 6 miles west of Manhattan Beach. The U.S. Geological Survey estimated [ ]
+Indonesian actor-turned-director Reza Rahadian s production company Gambar Gerak unveiled four projects, including his sophomore feature Casparina, at JAFF Market 2026 in Yogyakarta. Rahadian and producer Arya Ibrahim founded the company in 2020. Its first feature, Rahadian s directorial debut Pangku (On Your Lap), won four awards at the 2025 Busan International Film Festival: the KB Vision [ ]
 
-### Box Office: ‘Hunger Games: Sunrise on the Reaping’ Continues Its Rule With $22.5 Million as ‘Focker-In-Law’ Makes $10.5 Million on Friday
-Sat, 28 Nov 2026 17:35:56 +0000 — https://variety.com/2026/film/box-office/box-office-hunger-games-sunrise-on-the-reaping-focker-in-law-1236960026/
+### Agak Laen, Ada Apa Dengan Cinta? Producers Launch Indonesian Consortium Sinerona to Back New Production Houses at JAFF Market
+Sun, 29 Nov 2026 07:57:56 +0000 — https://variety.com/2026/film/markets-festivals/agak-laen-producers-launch-indonesian-consortium-sinerona-1236960322/
 
-“The Hunger Games” may have first hit theaters 14 years ago, but moviegoers are proving they still can’t get enough of the dystopian franchise as “Sunrise on the Reaping,” the latest entry, continues to rule the box office. “Sunrise on the Reaping” took the No. 1 spot on Friday, generating $22.5 million from 4,018 North [ ]
+Five Indonesian companies, among them Agak Laen producer Imajinari and Mira Lesmana s Miles Films, have formed Sinerona, a consortium that will help new production houses fund, market and release their films in a crowded local theatrical market. The group was unveiled at JAFF Market in Yogyakarta by Ernest Prakasa of Imajinari, who moderated the session, [ ]
 
-### ‘His Weakest Creatures’ Director on Offering Hope to Egyptians With His Feel-Good Crime Comedy, Starring Ahmed Helmy and Hend Sabry
-Sat, 28 Nov 2026 16:24:42 +0000 — https://variety.com/2026/film/global/his-weakest-creatures-crime-comedy-ahmed-helmy-hend-sabry-1236959991/
+### Franco-Ivorian Post-Production Outfit Cinekita Inks Deal With Ivory Coast Government to Support Local Cinema
+Sun, 29 Nov 2026 07:52:18 +0000 — https://variety.com/2026/film/global/cinekita-ivory-coast-post-production-deal-sica-1236960138/
 
-Egyptian filmmaker Omar Hilal (“Voy! Voy! Voy!”) unites two of the Arab film world’s most bankable stars in his latest feature, “His Weakest Creatures,” a dark comedic thriller that premiered with a gala screening Friday at the Marrakech Film Festival. Starring Egyptian comedian and actor Ahmed Helmy (“Wahed Tany”) and Tunisian screen icon Hend Sabry [ ]
+Long before attending Ivory Coast’s International Salon for Audiovisual Content of Abidjan (SICA) as the head of international post-production outfit Cinekita, Madéka Kouadio-Timmerman spent two years performing as a singer at the market’s venue, the Hôtel Ivoire. Thirty years after founding Cinekita in France, the Ivorian entrepreneur returned to the hotel for the fourth edition [ ]
 
-### Clarissa Directing Duo on How Sophie Okonedo and Star-Studded Ensemble Brought Neon s Lagos-Set Mrs. Dalloway Adaptation to Life
-Sat, 28 Nov 2026 16:24:01 +0000 — https://variety.com/2026/film/global/clarissa-sophie-okonedo-neon-lagos-mrs-dalloway-1236959943/
+### ‘Aníkúlápó’ Filmmaker Kunle Afolayan on Preserving African Cinema’s Past and Building Its Future
+Sun, 29 Nov 2026 07:45:57 +0000 — https://variety.com/2026/film/global/kunle-afolayan-african-cinema-museum-itan-sica-1236960110/
 
-It s been a whirlwind year for Chuko and Arie Esiri, the breakout Nigerian directing duo whose star-studded, Lagos-set “Mrs. Dalloway” reinterpretation “Clarissa” wowed audiences at this year’s Cannes Film Festival. After premiering in the Directors Fortnight section of the prestigious French fest, the film set off on a lengthy festival run that s included stops at [ ]
+Nigerian filmmaker Kunle Afolayan’s vision for the future of African cinema is rooted in a steadfast determination to preserve its past. “We’re so rich in culture, but all over the world, there is no place where you can go to see, study or experience the history of African cinema,” Afolayan tells Variety at the fourth [ ]
 
-### Jogja-Netpac Asian Film Festival Opens With Lawrence Fajardo s Silenced Nights and a Call to Face Reality
-Sat, 28 Nov 2026 16:16:24 +0000 — https://variety.com/2026/film/festivals/jogja-netpac-festival-opens-lawrence-fajardo-silenced-nights-1236960014/
+### Bali Studio That Rebuilt Postwar Malaya for Netflix s The Ghost and the Gun Sets Sights on International Shoots
+Sun, 29 Nov 2026 07:16:52 +0000 — https://variety.com/2026/film/markets-festivals/bali-studio-ghost-and-the-gun-international-shoots-1236960294/
 
-The 21st Jogja-Netpac Asian Film Festival (JAFF) kicked off Nov. 28 at the Empire XXI cinema in Yogyakarta, Indonesia, with Filipino director Lawrence Fajardo s thriller Silenced Nights as its opening film. The evening s gentle drizzle stopped shortly after the ceremony began. Festival founder Garin Nugroho introduced this edition s theme, Influx, which casts filmmakers in the [ ]
+A beachfront studio in Bali that built 14 sets to pass for 1948 Malaya now has its soundstage fully up and running, and the Danish entrepreneur behind it wants the island taken seriously as a base for international film and series production. Viking Sunset Studios, founded by Bo H. Holmgreen, is where The Ghost and [ ]
 
 ## The Hollywood Reporter
+
+### John Stamos Pays Tribute to Mike Love: A Privilege to Have Loved Someone Enough to Hurt This Much
+Sun, 29 Nov 2026 05:34:59 +0000 — https://www.hollywoodreporter.com/music/music-news/john-stamos-mike-love-dead-tribute-1236764503/
+
+The Beach Boys co-founder died Saturday.
+
+### Mike Love, Beach Boys Co-Founder, Dies at 85
+Sun, 29 Nov 2026 04:12:22 +0000 — https://www.hollywoodreporter.com/music/music-news/mike-love-dead-beach-boys-co-founder-85-1236764493/
+
+The singer, songwriter and Rock Roll Hall of Famer died Saturday after looking rather frail onstage last month.
+
+### David Fincher Says The Further Mis-Adventures of Cliff Booth Could Be His Last Movie
+Sun, 29 Nov 2026 00:59:52 +0000 — https://www.hollywoodreporter.com/movies/movie-news/david-fincher-further-mis-adventures-cliff-booth-last-movie-1236764447/
+
+"I don’t have as much patience as I once had, and my priorities have expanded, if not changed," the Oscar nominee said.
+
+### Danny Trejo Says He Tried to Depart Daily Wire s Pro-ICE Movie, But They Said No, They’d Sue the Hell Out of Me
+Sat, 28 Nov 2026 23:53:30 +0000 — https://www.hollywoodreporter.com/movies/movie-news/danny-trejo-daily-wire-pro-ice-movie-sue-hell-out-of-me-1236764440/
+
+"I just didn’t say what they wanted me to say. You know, I just changed the lyrics a little," the actor told TMZ on Saturday.
+
+### 40 True-Crime Series to Binge Right Now
+Sat, 28 Nov 2026 22:55:44 +0000 — https://www.hollywoodreporter.com/lists/best-true-crime-shows-stream/
+
+From 'Monster: The Lizzie Borden Story' to 'The Twisted Tale of Amanda Knox' and much more, here are some of the most popular true-crime shows of the last few years.
 
 ### Macy’s Thanksgiving Day Parade 2026 Returns After Historic Weather Delay: Dolly Parton Tribute, Paddington Bear and More Highlights
 Sat, 28 Nov 2026 20:58:46 +0000 — https://www.hollywoodreporter.com/tv/tv-news/macys-thanksgiving-day-parade-2026-returns-highlights-1236764378/
@@ -79,32 +104,32 @@ Sat, 28 Nov 2026 16:00:00 +0000 — https://www.hollywoodreporter.com/lifestyle/
 
 From Conan O’Brien’s app blocker to a Dior cardholder worthy of Patrick Bateman, each gift on these pages puts the tinsel in Tinseltown.
 
-### Jermaine Haley, WWE Wrestler Known as Bronson Reed, Dies at 38
-Sat, 28 Nov 2026 05:41:38 +0000 — https://www.hollywoodreporter.com/news/general-news/jermaine-haley-dead-wwe-wrestler-bronson-reed-1236764314/
-
-Haley died Friday following medical complications, the WWE announced.
-
-### T-Mobile Offering Free iPhone 18 Pro, iPad and Apple Watch Bundle for Black Friday
-Sat, 28 Nov 2026 04:18:54 +0000 — https://www.hollywoodreporter.com/lifestyle/shopping/black-friday-cell-phone-deals-t-mobile-2026-free-iphone-18-1236764297/
-
-The three-piece bundle is one of T-Mobile's many Cyber Week offerings across Apple, Samsung and more.
-
-### Strong I Play Rocky, How to Rob a Bank KO and More: Amazon MGM Distribution Head on 2026 Highs and Lows
-Sat, 28 Nov 2026 02:49:07 +0000 — https://www.hollywoodreporter.com/movies/movie-features/amazon-mgm-theatrical-i-play-rocky-rob-a-bank-bond-madden-1236764040/
-
-Kevin Wilson tells The Hollywood Reporter about the 'Rocky' origin story's "great start," 'How to Rob a Bank' underperforming ("Still trying to figure it out") and the 'Ali G' strategy: "That theatrical hurdle is just tough."
-
-### When and Where to Stream the 100th Macy s Thanksgiving Day Parade After Its Historic Delay
-Sat, 28 Nov 2026 02:30:07 +0000 — https://www.hollywoodreporter.com/tv/tv-news/watch-macys-thanksgiving-day-parade-2026-free-saturday-time-1236764275/
-
-For the first time since its inaugural 1924 march, the annual event was postponed due to weather.
-
-### Luxury Beauty Advent Calendar (Worth $350) Drops Below $60 for Macy s Black Friday Sale
-Fri, 27 Nov 2026 23:53:02 +0000 — https://www.hollywoodreporter.com/lifestyle/shopping/macys-beauty-advent-calendar-black-friday-sale-2026-promo-1236764260/
-
-Bobbi Brown, Caudalie, Tarte, Dolce Gabbana and Benefit are just a handful of luxury labels included in the 25-day holiday countdown.
-
 ## Deadline
+
+### Mike Love Dies: Beach Boys Co-Founder Who Sang Wrote Era-Defining Hits Was 85
+Sun, 29 Nov 2026 04:19:08 +0000 — https://deadline.com/2026/11/mike-love-dead-beach-boys-1237234796/
+
+Mike Love, the singer and songwriter who co-founded, along with his cousins the Wilson brothers and their friend Al Jardine, California s seminal, era-defining pop-rock band The Beach Boys, died November 27. He was 85. His rep Katie Altman confirmed the news. “With great respect, I share that Mike Love died this evening, surrounded by family,” [ ]
+
+### Heated Rivalry Gets Season 1 Blooper Reel On Show s First Anniversary
+Sun, 29 Nov 2026 00:01:07 +0000 — https://deadline.com/2026/11/heated-rivalry-season-1-blooper-reel-1237234781/
+
+As fans await the next chapter in Shane and Ilya s love story, Heated Rivalry has provided a few laughs to hold them over. Marking the first anniversary of the Crave show s premiere, the streamer graced fans with a Season 1 blooper reel on Saturday, featuring some silly outtakes from filming the Jacob Tierney gay hockey [ ]
+
+### Danny Trejo Claims He Tried To Get Out Of Daily Wire s Pro-ICE Movie: They d Sue The Hell Out Of Me
+Sat, 28 Nov 2026 23:41:16 +0000 — https://deadline.com/2026/11/danny-trejo-tried-get-out-daily-wire-pro-ice-movie-1237234761/
+
+With Pawn Shop officially in the can, Danny Trejo has shed some light on his involvement in the controversial film. The Mexican-American actor explained that despite being under contract, he attempted to get out of starring in the pro-ICE movie from Ben Shapiro s Daily Wire, which recently faced protests from Montana locals amid filming. You [ ]
+
+### David Fincher Reveals The Further Mis-Adventures of Cliff Booth Could Be His Last Movie
+Sat, 28 Nov 2026 23:18:29 +0000 — https://deadline.com/2026/11/david-fincher-cliff-booth-could-be-last-movie-1237234748/
+
+As Quentin Tarantino continues putting off directing his final movie, his collaborator David Fincher might have already reached that milestone. The Further Mis-Adventures of Cliff Booth director recently revealed that the Tarantino-penned sequel to Once Upon a Time in Hollywood (2019), which is now playing in theaters ahead of its Dec. 23 Netflix premiere, might [ ]
+
+### Romeo Beckham Compares Film Debut In Gay Tennis Romance To Call Me by Your Name : The Classic
+Sat, 28 Nov 2026 21:53:31 +0000 — https://deadline.com/2026/11/romeo-beckham-compares-film-debut-call-me-by-your-name-1237234744/
+
+As Romeo Beckham Makes his acting debut in Forty Love, he likens the gay tennis romance to a modern classic. The multi-hyphenate, whose parents are David and Victoria Beckham, explained that the Pierre-Ange Carlotti film, now playing in France via StudioCanal, is visually a bit similar to Luca Guadagnino s Call Me by Your Name (2017). [ ]
 
 ### Ms. Rachel Is Not Sorry For Saying F*ck : Stop Killing Kids
 Sat, 28 Nov 2026 21:14:13 +0000 — https://deadline.com/2026/11/ms-rachel-not-sorry-saying-fck-stop-killing-kids-1237234735/
@@ -116,7 +141,7 @@ Sat, 28 Nov 2026 20:32:57 +0000 — https://deadline.com/2026/11/nathan-fillion-
 
 As Captain Malcolm Reynolds prepares to get the animated treatment, Nathan Fillion is having to color outside the lines to reprise his breakout character. The Emmy nominee recently shared some wonderful news on the animated Firefly reboot, which he noted is moving forward not in the way I thought it would after Deadline exclusively announced [ ]
 
-### Los Angeles Shaken With Second Earthquake Of The Day
+### Los Angeles Shaken With Second Earthquake Of The Day Numerous Aftershocks
 Sat, 28 Nov 2026 17:45:05 +0000 — https://deadline.com/2026/11/earthquake-los-angeles-1237234661/
 
 UPDATED at 11:45am: Amid a series of aftershocks following this morning s 5.0 magnitude earthquake, LA was hit with another earthquake of a magnitude 4.6 at 11:41am, about four miles west-southwest of Manhattan Beach. ORIGINAL: A strong earthquake has struck the Los Angeles area. The quake occurred at 9:30 a.m. PT with the epicenter four miles [ ]
@@ -140,31 +165,6 @@ With New York City temperatures in the mid-40s with some light breezes and no ra
 Sat, 28 Nov 2026 10:07:17 +0000 — https://deadline.com/2026/11/channel-4-responds-huw-edwards-doc-government-criticism-1237234520/
 
 Channel 4 has been forced to defend its Huw Edwards doc three days before it premieres, with the network s news chief saying the film has clear public interest. Channel 4 unveiled Huw Edwards Guilty last week and it will air Tuesday night. It has already been met with a barrage of criticism including from [ ]
-
-### BET Announces New Chaka Khan Humanitarian Prize At Friday s Soul Train Awards
-Sat, 28 Nov 2026 03:43:24 +0000 — https://deadline.com/2026/11/bet-announces-new-chaka-khan-humanitarian-award-1237234511/
-
-BET on Friday announced the creation of the Chaka Khan Humanitarian Award to recognize musicians and cultural figures who have made outstanding contributions to humanitarianism, community service and social justice. The award will be presented annually beginning in 2027 at the Soul Train Awards. The new honor was revealed at Friday s Soul Train Awards on [ ]
-
-### Bob Greenblatt Opines Why Viewers Aren t Sampling New Shows Today: It s Easier To Just Escape To Seinfeld or Downton Abbey
-Sat, 28 Nov 2026 03:18:47 +0000 — https://deadline.com/2026/11/bob-greenblatt-talks-challenge-launching-new-shows-today-1237234508/
-
-Veteran TV producer Bob Greenblatt understands why streaming old shows like Cheers or Mad Men is a far more appealing alternative to viewers these days than trying to vibe with a new series. In an interview with the New York Times, Greenblatt admitted that it s easier to be a producer on an old hit that s [ ]
-
-### Jermaine Haley Dies; WWE Star Known To Fans As Bronson Reed was 38
-Sat, 28 Nov 2026 02:03:40 +0000 — https://deadline.com/2026/11/jermaine-haley-dies-wwe-bronson-reed-was-38-1237234503/
-
-The World Wrestling Federation announced the passing of Jermaine Haley, aka Bronson Reed. The 38-year-old died Nov. 26 of medical complications. Jermaine was a larger-than-life figure in WWE, the organization posted via Instagram. More importantly, he was a phenomenal person, a devoted family man, and a beloved colleague. Our t thoughts and deepest condolences are [ ]
-
-### NBC Pulls Ad That Criticizes U.S. Israel Policy Aired During SNL Thanksgiving Special
-Sat, 28 Nov 2026 01:02:47 +0000 — https://deadline.com/2026/11/nbc-pulls-ad-israel-gaza-1237234472/
-
-NBC has pulled from its air a controversial ad that is critical of the United States policy of sending financial aid to Israel. The ad ran Wednesday night during the network s Saturday Night Live Thanksgiving special. Titled Every Three Seconds, the half-minute spot shows a young girl working to save $400 to buy a coveted [ ]
-
-### Donald Trump Jr. s Outrage Gifts Netflix s Hunting Wives Some Priceless Streisand Effect PR
-Fri, 27 Nov 2026 23:46:48 +0000 — https://deadline.com/2026/11/trump-jr-hunting-wives-kiss-1237234421/
-
-Christmas came on Thanksgiving for Netflix s The Hunting Wives, thanks to a fatuous Donald Trump Jr. Never slow to put his silver foot in his big mouth, the oldest and most ambitious son of El Presidente got very hot under the digital collar early on Turkey Day over a passionate promo for the soapy and [ ]
 
 ## befores & afters
 
@@ -191,6 +191,26 @@ Fri, 27 Nov 2026 14:00:00 +0000 — https://www.indiewire.com/features/interview
 Veteran actor Nicholas Hammond, who played Sam Wanamaker in "Once Upon a Time in Hollywood," talks about reprising his role in one of the sequel's Easter eggs and looks back on a career that includes "The Sound of Music" and a stint as television's first Spider-Man.
 
 ## The Wrap
+
+### Mike Love Remembered: John Stamos and More Pay Tribute to Late Beach Boys Co-Founder
+Sun, 29 Nov 2026 08:41:10 +0000 — https://www.thewrap.com/creative-content/music/mike-love-dead-john-stamos-more-pay-tribute/
+
+John Stamos, Carnie Wilson and more paid tribute to late Beach Boys co-founder Mike Love following his passing at the age of 85 on Saturday. Love’s representative confirmed the Beach Boys frontman’s death in a statement to media on Saturday, writing, “With great respect, I share that Mike Love died this evening, surrounded by family.” “An American cultural icon, he will be remembered for his singular talent and inspiration to generations of musicians,” she continued. “We celebrate his remarkable contribution to American music and the joy he felt performing for his beloved fans.” No cause of death was shared at the time. Following this news, Stamos took to social media to lead the tributes to his longtime friend and frequent collaborator. “Tonight, I’ll cry myself to sleep. I can’t remember the last time I did that,” the “Full House” alum wrote on Instagram. “I’ve spent so much of my life celebrating the joy that he brought.” He added: “Now I’m realizing that the deeper the joy, the deeper the sorrow. It’s been a privilege to have loved someone enough to hurt this much.” Stamos has a long history with the Beach Boys, having played alongside Love for over four decades. The music icon even officiated Stamos’ wedding to wife Caitlin McHugh in 2018, prompting Stamos to write, “Mike didn’t just give me a place in his band. He gave me a place in his life.” The actor wasn’t alone in paying tribute to Love, as Carnie Wilson, the daughter of the late Brian Wilson, also penned a tribute
+
+### Danny Trejo Says He Tried to Leave Daily Wire’s Pro-ICE Movie But Was Threatened With a Lawsuit
+Sun, 29 Nov 2026 01:55:48 +0000 — https://www.thewrap.com/creative-content/movies/danny-trejo-pawn-shop-daily-wire-lawsuit-threat/
+
+Danny Trejo has faced a lot of backlash for agreeing to star in the controversial Pawn Shop, however he claims he had little choice but to finish making the film. In a new interview with TMZ published Saturday, the actor said he attempted to withdraw from the Daily Wire-backed production but was warned that doing so could result in legal action. “I tried, and they said no, they’d sue the hell out of me,” Trejo claimed when asked whether he had considered leaving the project. He added that he found another way to push back against the production’s expectations, saying, “I just didn’t say what they wanted me to say. You know, I just changed the lyrics a little.” EXCLUSIVE: Danny Trejo says he tried to back out of a movie about ICE and immigration enforcement but his plans were derailed when he was threatened with a lawsuit. pic.twitter.com/suFdiSJlt0 &mdash; TMZ (@TMZ) November 28, 2026 Trejo s comments offer a new explanation for his involvement in the film, which sparked criticism after his casting became public in October. Produced by Ben Shapiro’s Daily Wire and Bonfire Legend, Pawn Shop follows an ICE officer who takes refuge in a Minneapolis pawn shop amid unrest surrounding immigration enforcement. Harvey Keitel and Henry Thomas also star in the project, which is directed by Michael Polish. The controversy prompted Trejo to publicly distance himself from the film s political position. In an October statement , he emphasized his support for immigrant communities and rejec
+
+### Pedro Pascal Cries While Says He has Nothing But Compassion for Mother Who Died by Suicide
+Sun, 29 Nov 2026 00:24:58 +0000 — https://www.thewrap.com/media-platforms/journalism/pedro-pascal-mother-suicide-mental-health-the-interview/
+
+Pedro Pascal opened up about his mother’s death by suicide and his own struggles with mental health during an emotional conversation with The New York Times Lulu Garcia-Navarro while promoting his latest film, Behemoth!, written and directed by Tony Gilroy . The actor said he understood the pain his mother experienced and ultimately sought help for himself. In the latest episode of the Times The Interview podcast, published Saturday, the 51-year-old actor got vulnerable about his mother, Verónica Pascal Ureta, who died in 2000 when he was 24. He described her life as marked by significant upheaval, including becoming a political refugee, raising two children in a new country and eventually returning to Chile. Pascal said his mother met his father when she was 15 and had two children by the time she was 22. He was careful not to disclose too much about the family circumstances surrounding her life, noting that he wanted to protect relatives who were still alive. I think her heart was broken and she didn t make it, he said. And it’s sort of like surviving — it s like some people don’t survive these injuries. The actor shared becoming increasingly concerned about his mother in the years before her death. At the time, he was living in the United States while she was in Chile, and he was still struggling to find consistent work as an actor. He said he was desperately trying to book a television series that could provide enough money to bring her to live with him. There were years 
+
+### Jacob Soboroff Is Live on MS NOW as Earthquake Shakes Studio
+Sat, 28 Nov 2026 21:58:49 +0000 — https://www.thewrap.com/media-platforms/journalism/jacob-soboroff-ms-now-live-earthquake/
+
+Jacob Soboroff got an unexpected reminder of life in California on Saturday morning when an earthquake struck while he was live on the air for MS NOW. The journalist was in the middle of an interview during his weekend program, “Connect with Jacob Soboroff,” when the studio began shaking at approximately 9:30 a.m. (PST). As an earthquake alert sounded in the background, Soboroff paused the conversation and informed his guest, Norm, that the broadcast would take a brief commercial break. “Hey Norm, stay with us. We’ll take a quick commercial break here in Los Angeles,” Soboroff said. “As happens sometimes in LA, we’re having a little bit of an earthquake. We’ll be right back, everybody.” The program returned from the break with Soboroff reassuring viewers that the MS NOW team was safe. He also acknowledged the visible shaking, explaining that viewers may have noticed the camera moving during the broadcast. “Everything’s all good out here in Southern California,” he said, adding that initial emergency alerts had placed the earthquake off the coast near Manhattan Beach and estimated its magnitude at approximately 5.1. Though he noted, Oftentimes that stuff gets revised here as we get the data and we look through it. Soboroff then took to X to share his reaction the unexpected interruption, writing, My first on-air earthquake! Well that was a treat. Many X users in the replies praised the anchor for how calmly he handled the situation. my first on-air earthquake! well that was a 
 
 ### The 3 Best Movies to Watch on Prime Video This Week
 Sat, 28 Nov 2026 21:00:00 +0000 — https://www.thewrap.com/creative-content/movies/the-3-best-movies-to-watch-on-prime-video-this-week/
@@ -222,75 +242,55 @@ Sat, 28 Nov 2026 18:26:01 +0000 — https://www.thewrap.com/culture-lifestyle/cu
 
 A preliminary-magnitude 4.7 earthquake struck off the coast of Manhattan Beach on Saturday morning, rattling communities across Southern California and prompting the Los Angeles Fire Department to begin an assessment of the city. The earthquake hit at approximately 9:30 a.m. local time on Nov. 28, according to the U.S. Geological Survey. Its epicenter was located roughly 3.5 miles west of Manhattan Beach. There were no immediate reports of injuries or significant damage following the tremor, according to initial reports. The Los Angeles Fire Department activated its earthquake response protocol following the shaking. Personnel from all 106 neighborhood fire stations began surveying their respective districts by land, air and sea, with a focus on critical infrastructure and areas of concern throughout the city. The USGS initially reported a magnitude of 5.0 before subsequent reporting listed the quake at 4.7. The agency s early-warning system also detected the earthquake, giving some residents a few seconds of notice before the shaking began, telling them to drop and cover. According to KTLA , the earthquake was followed by three aftershocks. A 3.0-magnitude earthquake struck about 4.3 miles west-southwest of Hermosa Beach at 9:34 a.m., followed seconds later by a 2.5-magnitude earthquake about 6.2 miles west-southwest of Manhattan Beach. A third aftershock, measuring magnitude 3.5, struck about 3.1 miles southwest of Manhattan Beach at 10:01 a.m. Update: The earthquake was su
 
-### Hunger Games Crosses $200 Million in U.S. as Hexed Struggles at Thanksgiving Box Office
-Sat, 28 Nov 2026 17:40:33 +0000 — https://www.thewrap.com/culture-lifestyle/culture/hunger-games-crosses-200-million-in-u-s-as-hexed-struggles-at-thanksgiving-box-office/
-
-Lionsgate s The Hunger Games: Sunrise on the Reaping will cross $200 million domestically on its second Saturday after making $22.5 million on Black Friday, leading the Thanksgiving box office period with an estimated $83.5 million 5-day total. With an estimated overall holiday weekend total of $224 million, Thanksgiving 2026 is a good bit below the $290 million 5-day total recorded last year with Disney s Zootopia 2 and Universal s Wicked: For Good leading the box office. But with the huge holiday windfall to come in the month ahead, it s perfectly fine for this Thanksgiving season to be a decent performer rather than an exceptional one. And for Hunger Games: Sunrise on the Reaping which is estimated to reach $231 million through Sunday, this theatrical run has already passed the $166 million domestic run of the franchise s 2023 prequel The Ballad of Songbirds and Snakes. Even if Sunrise takes a steep third weekend drop, this is already a big win for Lionsgate that cements its return as a box office force after the success of previous hits like The Housemaid and Michael and which should continue in 2027 with titles like The Resurrection of the Christ and The Housemaid s Secret. On the flip side, there is Disney s Hexed, the latest original animated film for the studio, which is doing only slightly better than its last original offering, Wish, with an estimated $34 million 5-day opening. By comparison, Wish opened to $31.6 million over five days on Thanksgiving 2023. While al
-
-### Pride and Prejudice Star Reveals Gorgeous Personal Message From Ex Mr. Darcys
-Sat, 28 Nov 2026 05:29:40 +0000 — https://www.thewrap.com/creative-content/tv-shows/pride-and-prejudice-jack-lowden-message-from-colin-firth-matthew-macfadyen/
-
-Jack Lowden knows it ll take a lot to fill Mr. Darcy s (wet) shoes , but he has the support of two previous Pride and Prejudice stars. The Scottish actor, best known for his role on Slow Horses, will play the iconic Jane Austen character in Netflix s new adaptation , streaming Dec. 3. During a press tour for the upcoming series, Lowden revealed that he received words of support from two former and iconic Mr. Darcys: Colin Firth and Matthew Macfadyen. View this post on Instagram A post shared by Stylist Magazine (@stylistmagazine) I got a joint email from Colin and Matthew titled The audacity, sir,' Lowden recalled to Stylist magazine. They wished me all the best. They said welcome to the club, he added. It was a really gorgeous email to get when they found out I was going to play him. You gotta frame that or something, that s so cool, chimed in his costar Emma Corrin, who plays Elizabeth Bennet. I m going to print it out, Lowden replied. It s a cool club. Firth played Mr. Darcy in the 1995 BBC series, not to be confused with Mark Darcy, the character he played in four Bridget Jones movies spanning 2001 through 2025. Macfadyen brought a brooding Mr. Darcy to the big screen adaptation of Pride & Prejudice in 2005, opposite Keira Knightley. There have been numerous adaptations of Jane Austen s 1813 novel including a Bollywood version called Bride and Prejudice, as well as a horror satire called Pride and Prejudice and Zombies. Netflix s Pride and Prejudice, written by Dolly Alde
-
-### Bronson Reed, WWE Star, Dead at 38
-Sat, 28 Nov 2026 04:42:23 +0000 — https://www.thewrap.com/culture-lifestyle/culture/bronson-reed-dead-wwe-star-38/
-
-Bronson Reed, World Wrestling Entertainment (WWE) star, has died at 38. Reed s real name was Jermaine Haley. WWE announced his death on Friday, Nov. 27 from medical complications. The organization did not elaborate further. Jermaine was a larger-than-life figure in WWE, but more importantly, a devoted family man, and a beloved colleague, WWE said in a statement posted online. WWE is devastated to announce that Jermaine Haley, known to WWE fans as Bronson Reed, passed away earlier today. Our thoughts and deepest condolences are with Jermaine’s family, friends and fans. pic.twitter.com/5ttxdSi3kb &mdash; WWE (@WWE) November 28, 2026 Our thoughts and deepest condolences are with Jermaine s entire family, including his pregnant wife, Paige, their daughter, as well as his friends, co-workers and fans, the statement continued. Bronson wrestled on the independent circuit in his native Australia before being signed by WWE in 2019, per Yahoo! Sports . He was associated with The Vision wrestling stable that includes Logan Paul. His last event was the WWE Crown Jewel in Riyadh, Saudi Arabia early this month. Reed wasn t part of the Crown Jewel card but interfered in a match. He was tossed out of the ring by wrestler Oba Femi and onto a table. Reed reportedly sustained multiple broken and a lacerated kidney which left him hospitalized in Saudi Arabia, according to Sports Illustrated . The wrestling community was stunned by Reed s death, and many took to social media to mourn him. I’m at 
-
-### BET Announces Chaka Khan Humanitarian Award at the 2026 Soul Train Awards
-Sat, 28 Nov 2026 04:00:08 +0000 — https://www.thewrap.com/creative-content/music/chaka-khan-humanitarian-award-announced-at-2026-soul-train-awards/
-
-BET announced on Friday that it has established the Chaka Khan Humanitarian Award, a new annual honor which will recognize musicians and cultural figures who have made outstanding contributions to humanitarianism, community service and social justice. The announcement was made at the 2026 Soul Train Awards. The first award will be bestowed at next year s 2027 Soul Train Awards. The award will honor individuals demonstrating a longstanding commitment to creating meaningful change, particularly through efforts supporting children’s welfare, women’s empowerment and marginalized communities, per the press release. It is named in recognition of Khan’s enduring dedication to advocacy and service, the honor celebrates artists whose impact extends beyond music and entertainment to improve the lives of others. My music has given me a voice, but love has given me purpose,” the 11-time Grammy winner said at the awards show. This award isn’t about me; it’s about all of us who believe in lifting others, holding each other up, and building a world where compassion lives. I’m grateful to everyone who walks that path and future generations to carry this forward. Khan, affectionately known as the Queen of Funk, founded the Chaka Khan Foundation in 1999. Initially focused on autism awareness and providing resources to underserved communities, the foundation later expanded its mission to support at-risk women and children, while continuing to champion inclusive support and vocational developmen
-
 ## Collider
 
-### 10 Most Perfect Sitcoms of the Last 40 Years, Ranked
-Sat, 28 Nov 2026 21:19:12 GMT — https://collider.com/most-perfect-sitcoms-last-40-years-ranked/
+### HBO Max Officially Removes Sam Raimi’s Genre-Defining Horror Sequel in 2 Days
+Sun, 29 Nov 2026 13:45:12 GMT — https://collider.com/sam-raimi-bruce-campbell-evil-dead-2-leaving-hbo-max-november-2026/
 
-As television continues to evolve, one thing is the same: sitcoms continue to bring us together for a good laugh. Television would not be what it is without sitcoms . They're the lifeblood of the whole thing, the crucial piece that amplified our love for watching the small screen. Comedy series have been around since the early days of broadcasting, when iconic groundbreakers like I Love Lucy , The Honeymooners , and Mary Kay and Johnny formed the building blocks of the current state of this powerhouse genre.
+The sheer amount of abuse Bruce Campbell endures in Evil Dead 2 is enough to make you wonder what he did to piss off Sam Raimi . At one point, Campbell is throwing himself around the kitchen of the cabin as Ash tries to get his possessed hand under control, only for the hand to continue tormenting him after he cuts it off. Watching Campbell essentially perform an entire slapstick routine by himself is one of the great joys of revisiting Raimi’s 1987 horror sequel.
 
-### HBO's Gripping 5-Episode Drama Takes Less Than 6 Hours to Binge
-Sat, 28 Nov 2026 21:06:12 GMT — https://collider.com/hbo-scenes-from-a-marriage-five-episode-drama-binge/
+### CBS’ Answer to ‘Reacher’ Makes an Old-School Crime TV Formula Feel New Again
+Sun, 29 Nov 2026 13:30:12 GMT — https://collider.com/cbs-answer-to-reacher-makes-an-old-school-crime-tv-formula-feel-new-again/
 
-There are many reasons to watch HBO 's Scenes from a Marriage , but it's also a chance to see Oscar Isaac and Jessica Chastain argue — and it's one you'll want to see. The two actors generated plenty of attention ahead of the 2021 miniseries' premiere, thanks in part to a viral Venice Film Festival red-carpet moment that made their chemistry impossible to ignore. What people didn't know then was how amazing a show it would be with those two.
+It's clear that the role of Tracker 's "rewardist" Colter Shaw was just the kind of part that Justin Hartley was born to play. With exciting action moments that pull from his time on Smallville and meaty character drama that echoes his work on This Is Us , there are a lot of reasons to believe that Tracker is, in many ways, the culmination of Hartley's career thus far. The actor has masterfully adapted the Jeffrey Deaver character to the screen and given him new life on network television.
 
-### The 10 Best Pixar Movie Opening Scenes, Ranked
-Sat, 28 Nov 2026 21:04:12 GMT — https://collider.com/best-pixar-movie-opening-scenes-ranked/
+### 8 Years Later, Tom Hardy’s Sci-Fi Franchise Starter Is Officially Free to Stream
+Sun, 29 Nov 2026 13:30:12 GMT — https://collider.com/venom-tom-hardy-streaming-free-tubi-december-2026/
 
-Pixar started in 1979 as part of Lucasfilm's Computer Division, before becoming an independent company in 1986 when Steve Jobs bought a controlling stake. In the early '90s, they saw the idea of producing history's first-ever feature-length CG-animated film as a great way of addressing financial struggles, with Toy Story entering production in 1993.
+With the second season of MobLand done and dusted, Tom Hardy has been confirmed to return for a third go-around . His involvement was up in the air for a while, with reports of him being removed from the show beginning to circulate ahead of the second season's premiere. The reports were eventually shut down with the announcement that Hardy would, in fact, return as the mob enforcer Harry Da Souza in the hit series, executive produced by Guy Ritchie . It's the most high-profile project on Hardy's plate, now that he doesn't have a major franchise to his name. That said, his fans can revisit his most successful film as a leading man when it lands on free streaming soon.
 
-### Martin McDonagh’s New Dark Comedy Officially Removed From 1,000 Theaters
-Sat, 28 Nov 2026 21:00:12 GMT — https://collider.com/sam-rockwell-john-malkovich-wild-horse-nine-box-office-removed-from-1000-theaters/
+### 6 Fantasy Books That Tried to Be The Lord of the Rings
+Sun, 29 Nov 2026 13:18:12 GMT — https://collider.com/fantasy-books-tried-to-be-the-lord-of-the-rings/
 
-Quentin Tarantino isn't the only acclaimed writer-director with a new movie in theaters right now; his newest release, The Further Mis-Adventures of Cliff Booth , is vying for the attention of moviegoers as Martin McDonagh 's latest approaches its fourth week in theaters . While Tarantino serves purely as a writer on Cliff Booth , which has been directed by David Fincher , McDonagh's new movie continues his unblemished streak as a filmmaker . The movie recently surpassed the worldwide box-office total of his debut feature , as it surrendered a large chunk of its theaters to newer releases.
+The first time I tried to read The Fellowship of the Ring , I gave up somewhere around the hobbits’ long walk out of the Shire. Since there were too many songs, maps, and far too many pages about pipe-weed. A year later, I tried again, and this time something clicked. By the time the Fellowship entered the dark mines of Moria , I was completely hooked, and I stayed up way past bedtime to finish it.
 
-### 10 Modern Thriller Movies That Are 10/10 Masterpieces
-Sat, 28 Nov 2026 20:49:12 GMT — https://collider.com/modern-thrillers-perfect-masterpieces/
+### Before ‘Dune: Part Three,’ Timothée Chalamet’s Crime Romance Is Officially Being Removed From Streaming
+Sun, 29 Nov 2026 13:00:12 GMT — https://collider.com/timothee-chalamet-hot-summer-nights-leaving-plex-december-2026/
 
-The thriller is a genre of filmmaking that has found consistent success and praise ever since the very early days of movie making, with many of the most celebrated and defining filmmakers of each generation contributing to this legendary genre of thrills, tension, and high stakes. From massively celebrated blockbusters to near-perfect critical darlings, the exceptionalism of the thriller genre and its ability to tap into raw and uncomfortable subject matter has made it a defining force of film as an artform.
+Timothée Chalamet might only be 30 years old, but he's already been nominated for four Academy Awards. The first came for 2018's Call Me By Your Name , directed by Luca Guadagnino . For the next seven years, Chalamet would continue to hone his craft before stunning audiences as the iconic Bob Dylan in the biopic A Complete Unknown . Earlier this year, Chalamet came closer than ever to winning the Best Actor prize, entering the 98th ceremony as the slight favorite for his titular performance in Marty Supreme .
 
-### ‘Emily in Paris’ Season 6 Officially Premieres Next Month
-Sat, 28 Nov 2026 20:31:12 GMT — https://collider.com/emily-in-paris-season-6-premiere-date-december-2026/
+### 'Jurassic Park' Meets 'Lost' in Netflix's 3-Part Sci-Fi Series Made for Your Next Binge
+Sun, 29 Nov 2026 12:57:12 GMT — https://collider.com/la-brea-netflix-sci-fi-series-jurassic-park-meet-lost/
 
-One of Netflix's long-running series, Emily in Paris , is about to end. This show debuted in 2020, and while it received mixed reactions from audiences, it has generated millions of views, leading to its continued renewal. This December, the final boarding call begins as fans are flown for one last adventure across Europe.
+When Lost premiered on ABC back in 2004, the sci-fi drama quickly became one of the most memorable television shows. With a unique premise, twisty plot points, and fascinating characters, Lost consistently makes critics' lists of the greatest TV ever made . Whether you caught the inventive series when it originally aired, or have fallen in love during a more recent binge-watch, Lost seems likely to continue to stand the test of time. If you're looking for another sci-fi drama to dive into, with the addition of some Jurassic Park -like prehistoric animals, there's one three-season show that will certainly fit the bill .
 
-### 5 Games That Rival 'GTA 6'
-Sat, 28 Nov 2026 20:18:12 GMT — https://collider.com/game-masterpieces-rival-grand-theft-auto-vi/
+### The 10 Best Dystopian Movies of All Time, Officially Ranked
+Sun, 29 Nov 2026 12:49:12 GMT — https://collider.com/best-dystopian-movies-ranked/
 
-Gamers are some of the most patient people in the world, which may sound absurd at first, but they waited 13 years for the newest release in their favorite video game franchise. After over a decade and millions of memes, Grand Theft Auto VI is officially out, and it was well worth the hype, earning a 99 on Metacritic, which is tied for the highest-scoring video game of all time alongside The Legend of Zelda: Ocarina of Time . Naturally, some gamers are upset, claiming it isn’t the same style they wanted it in or complaining about some glitches. But overall, it is safe to say that GTA 6 is the largest monocultural event in gaming history , making well over a billion dollars already .
+They say to live in the present, so why do we always look ahead to a doom-and-gloom future? Blame the movies ! Through the power of dystopian films , we can explore real-world anxieties like authoritarian control, technology, or social divides from a safe distance while offering catharsis and clear stakes. Unlike messy real-world problems, dystopian stories often boil struggles down to clear systems and bold pushback against control . They serve as escapism with a pulse that can temporarily shift focus away from everyday stress.
 
-### Clint Eastwood’s Revenge Western Officially Lands on Prime Video
-Sat, 28 Nov 2026 20:01:12 GMT — https://collider.com/clint-eastwood-hang-em-high-prime-video-streaming-december-2026/
+### Keanu Reeves’ Original ‘John Wick’ Movie Is Officially Streaming for Free
+Sun, 29 Nov 2026 12:45:12 GMT — https://collider.com/keanu-reeves-john-wick-streaming-free-tubi-december-2026/
 
-Winter is fast approaching, as is the holiday season. It's the perfect time to cozy up with a classic Western. Prime Video has you covered, because one of the most pivotal movies in Clint Eastwood 's career is headed to streaming next month. And it isn't just a historical curiosity: it's a rip-roaring saga of revenge.
+Robert Pattinson is certainly attracting a lot of attention for having landed the coveted role of James Bond a few years after being cast as Batman . Franchise-driven stardom like this hasn't been seen since the 1980s, when Harrison Ford was simultaneously headlining the Star Wars and Indiana Jones series, before signing on to play Jack Ryan in two blockbuster films. However, let's not forget the contributions of Keanu Reeves , who has been the face of not one, not two, but three franchises that have left an indelible mark on their respective genres. Now, the newest of these franchises is headed to a free streaming platform for fans to revisit.
 
-### Mark Wahlberg’s ‘Reacher’-Style Detective Franchise Officially Gets a New Release
-Sat, 28 Nov 2026 19:30:12 GMT — https://collider.com/mark-wahlberg-spenser-confidential-robert-b-parker-framed-release/
+### Taylor Sheridan’s ‘Landman’ Officially Delivers ‘Yellowstone’ Crossover Before Season 3
+Sun, 29 Nov 2026 12:31:12 GMT — https://collider.com/taylor-sheridan-landman-filming-season-3-bosque-ranch-yellowstone/
 
-Given how frequently Mark Wahlberg and director Peter Berg had worked together by 2020, there was something quite appealing about the prospect of the pair making a crime thriller set in Wahlberg's hometown of Boston. Their previous collaborations, including Lone Survivor and Patriots Day , had been based on real events, but this time around, they were taking on a character that readers of crime fiction had been familiar with since the 1970s. That movie didn't exactly endear itself to critics, although plenty of people watched it on Netflix , and while we're still waiting to see whether Wahlberg will get another outing, the character himself has been considerably busier.
+2026 has been another big year for Taylor Sheridan , who continues to expand the Yellowstone universe with new spin-offs. Sheridan began his Yellowstone expansion a few years ago by turning the clock backwards with shows such as 1883 and 1923 , but after fans had enough of the prequels, he turned to new shows such as Marshals and Dutton Ranch to continue the story of the Duttons.
 
-### Netflix's 12-Part Horror Rom-Com Is Too Good To Miss for 'Ghosts' Fans
-Sat, 28 Nov 2026 19:27:12 GMT — https://collider.com/spooky-in-love-netflix-horror-romantic-comedy/
+### 7 Must-Watch Shows Coming to Netflix in December
+Sun, 29 Nov 2026 12:09:12 GMT — https://collider.com/netflix-shows-december-2026/
 
-Over the last five years, CBS' Ghosts has bloomed into quite an impressive story success. The sitcom's ongoing popularity continues to be a welcome surprise, even though a single episode can sufficiently articulate the reason it has accumulated a loyal audience . Ghosts ' sly, gently unassuming charm emerges from the awkwardly heartfelt cohabitation shenanigans that result when two living leads and a circus' worth of zany, deceased characters congregate in the same location.
+You hear that? That's the sound of Mariah Carey unfrosting for the Christmas season . And as the iconic singer would say: it's time! December is bringing the usual chilly weather and holiday cheer , along with a pretty varied lineup on Netflix that has something for just about every kind of viewer.
 

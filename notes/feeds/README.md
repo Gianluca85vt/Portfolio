@@ -1,4 +1,4 @@
-# Source feeds — harvested 2026-11-28T21:20:12.895Z
+# Source feeds — harvested 2026-11-29T13:46:32.631Z
 
 Fetched by GitHub Actions, which is not behind the writer's egress proxy.
 One file per category. Each item is what the publisher syndicates in its
@@ -14,6 +14,7 @@ own feed: headline, link, date, and their summary.
 Already aired, so a round-up rather than a preview:
 
 - Eurogamer — Marvel's Iron Man might be planning to rear its head at The Game Awards, if EA Motive's updated website is any indication
+- Push Square — Iron Man PS5 Dev s Website Updated Before The Game Awards
 
 > **A dated showcase gets two articles, not one.** A preview before it
 > airs, carrying the stream link and the start time in Italian time, and a
@@ -36,12 +37,12 @@ silently skipping it.
 ## Feeds
 
 - [Film & TV](film-tv.md) **owed** — 56 items
-- [Games](games.md) — 75 items
-- [Tech](tech.md) — 67 items
-- [3D](3d.md) — 23 items
-- [AI](ai.md) — 1 items
-- [Manga](manga.md) — 27 items
+- [Games](games.md) — 71 items
+- [Tech](tech.md) — 59 items
+- [3D](3d.md) — 15 items
+- [AI](ai.md) — 0 items
+- [Manga](manga.md) — 28 items
 
-Total: 249 items.
+Total: 229 items.
 
 Feeds that did not answer: VentureBeat AI (HTTP 429).

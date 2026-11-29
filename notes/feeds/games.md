@@ -1,6 +1,16 @@
-# Games — harvested 2026-11-28T21:20:12.895Z
+# Games — harvested 2026-11-29T13:46:32.631Z
 
 ## Eurogamer
+
+### Grand Theft Auto 6 is what happens when fidelity becomes game design
+Sun, 29 Nov 2026 13:05:50 +0000 — https://www.eurogamer.net/gta-6-fidelity-design-beauty
+
+I'll be honest: I am a bit of a fidelity hater. Or at least I've come to hate how much people have seemed to care about it. Too often, I thought, the word "beautiful" had been conflated with "high fidelity" in how we spoke about video games. Games were &ndash; still are &ndash; called beautiful because they have elaborate particle physics and rounded edges, denser-than-average tree foliage or especially crystalline water. But I always thought that kind of missed the point. Beauty isn't just about appearance but about meaning , about something going on beneath the surface, however pretty that surface is, which makes that surface matter. It's context that gives things their beauty. Read more
+
+### YouTuber sued by MindsEye developer Build a Rocket Boy says he'll likely lose his home even if he wins
+Sun, 29 Nov 2026 11:43:10 +0000 — https://www.eurogamer.net/cyberboi-build-a-rocket-boy-mindseye-lawsuit-home
+
+A YouTuber being sued by MindsEye developer Build a Rocket Boy (BARB) says he is likely to lose his home, even if he wins the case. Read more
 
 ### No Man's Sky's QSSR upgrade on PS5 is "night and day", says Hello Games developer
 Sat, 28 Nov 2026 18:02:30 +0000 — https://www.eurogamer.net/no-mans-sky-qssr-ps5-upscaling-hello-games
@@ -52,16 +62,6 @@ Fri, 27 Nov 2026 19:08:10 +0000 — https://www.eurogamer.net/yooka-laylee-skipp
 
 Yooka-Laylee and the Impossible Lair : Definitive Edition is notably skipping Xbox Series X/S consoles, and the studio blames "technical challenges and costs." Read more
 
-### Rumoured The Simpsons: Hit & Run remake may be in trouble after one developer says their "mind-blowingly awesome" project is cancelled
-Fri, 27 Nov 2026 18:08:20 +0000 — https://www.eurogamer.net/simpsons-hit-and-run-remake-rumored-cancelled
-
-A rumored remake of The Simpsons: Hit & Run (the internet's most-wanted video game revival) may be in trouble. Read more
-
-### Don't expect a GTA set outside the USA anytime soon, as Rockstar has "not had a lot of conversations over doing it anywhere else"
-Fri, 27 Nov 2026 16:46:00 +0000 — https://www.eurogamer.net/gta-outside-usa-unlikely-rockstar-not-had-conversations-over-anywhere-else
-
-Would Rockstar really set a future Grand Theft Auto game outside of the United States? The concept's been mooted recently, particularly in reporting on a recent Rockstar interview with The Guardian , where co-studio head Rob Nelson quipped: "Never say never." But speaking to Eurogamer in another interview since then, I would say it's unlikely. Read more
-
 ## GamesIndustry.biz
 
 ### One week on, here's the impact GTA 6's launch had on the industry so far
@@ -79,26 +79,21 @@ Fri, 27 Nov 2026 14:39:00 +0000 — https://www.gamesindustry.biz/story-of-seaso
 
 Story of Seasons developer Marvelous is offering voluntary resignations to reduce its workforce by 65 positions. Read more
 
-### Indie puzzle adventure Rhell beats GTA 6 to win Best Game Made in The North at the Game Republic Awards
-Fri, 27 Nov 2026 12:55:20 +0000 — https://www.gamesindustry.biz/indie-puzzle-adventure-rhell-beats-gta-6-to-win-best-game-made-in-the-north-at-the-game-republic-awards
-
-At the Game Republic Awards in Wakefield last night, the indie puzzle adventure Rhell: Warped Worlds and Troubled Times beat off competition from the likes of Grand Theft Auto 6, Lego Batman: Legacy of the Dark Knight, and Wardogs to take home the prize for Best Game Made in The North. Read more
-
-### Mastered receives funding to support training for games studios in West of England
-Fri, 27 Nov 2026 10:59:20 +0000 — https://www.gamesindustry.biz/mastered-receives-funding-to-support-training-for-games-studios-in-west-of-england
-
-Training firm Mastered has secured a Skills Bootcamps contract for studios in the West of England, covering 90% of funding for upskilling staff. Read more
-
-### Modern Warfare 4 launch boosts Call of Duty HQ to top of Newzoo's PC revenue charts
-Fri, 27 Nov 2026 09:24:20 +0000 — https://www.gamesindustry.biz/modern-warfare-4-launch-boosts-call-of-duty-hq-to-top-of-newzoos-pc-charts
-
-While October saw only a few new releases, the launch of Call of Duty: Modern Warfare 4 significantly increased revenue for game launcher Call of Duty HQ, moving it to first place on Newzoo's PC charts and second on console within a week. Read more
-
 ## VG247
 
 _Nothing in the last 48 hours._
 
 ## Push Square
+
+### Iron Man PS5 Dev s Website Updated Before The Game Awards
+Sun, 29 Nov 2026 01:15:00 GMT — https://www.pushsquare.com/news/2026/11/iron-man-ps5-devs-website-updated-before-the-game-awards
+
+Suited and booted? Eagle-eyed fans have noticed a new website for Marvel’s Iron Man dev Motive, suggesting updates about the game may be imminent. You may recall an internal trailer leaked earlier this year , which was confirmed by the studio. “See you when we’re ready,” it said at the time. Read the full article on pushsquare.com
+
+### GTA 6 Fans Fear Drone Racing May Stand Between Them and the Game s Platinum Trophy
+Sun, 29 Nov 2026 01:00:00 GMT — https://www.pushsquare.com/news/2026/11/gta-6-fans-fear-drone-racing-may-stand-between-them-and-the-games-platinum-trophy
+
+Drone on. GTA 6’s Platinum Trophy will require real dedication, as you’ll need to do and see virtually everything in the game to unlock it. While Rockstar doesn’t demand 100% to achieve, well, 100% completion , you’re going to need to commit 100s of hours to unlock almost all the content in the game. Read the full article on pushsquare.com
 
 ### Poll: Are You Happy with Your PS Plus Essential Games for December 2026?
 Sat, 28 Nov 2026 16:00:00 GMT — https://www.pushsquare.com/features/poll-are-you-happy-with-your-ps-plus-essential-games-for-december-2026
@@ -150,21 +145,21 @@ Fri, 27 Nov 2026 16:00:00 GMT — https://www.pushsquare.com/reviews/ps5/zero-pa
 
 The devil is in the details. I’m on sub-level three of a long-abandoned rocket silo, reading heavily redacted files by flashlight. Most of the screen is black, save for a little pang of light from my torch, and my heart beats rapidly as I comb through reams of text on the right of the screen. It’s not flashy nor is it a massive spectacle, and it’s taken me hours to get to this point. However, it may be one of the most engrossing gaming moments I’ve had on PS5 this year. Read the full article on pushsquare.com
 
-### Guide: All PS Plus Games Available Now
-Fri, 27 Nov 2026 14:30:00 GMT — https://www.pushsquare.com/guides/all-ps-plus-games-available-now
-
-Every PS Plus game, updated in one place. We’re tracking every PS Plus game available now, so you always know exactly what’s included in your tier of Sony’s subscription service. This page lists all current PS Plus Essential , PS Plus Extra , and PS Plus Premium games across PS5 and PS4 , alongside upcoming additions and confirmed expiry dates – so you never miss out. Read the full article on pushsquare.com
-
-### Life Has Been a Whirlwind : GTA 6 s Lucia Actress Says Thank You to Fans
-Fri, 27 Nov 2026 13:45:00 GMT — https://www.pushsquare.com/news/2026/11/life-has-been-a-whirlwind-gta-6s-lucia-actress-says-thank-you-to-fans
-
-Worked on game for almost a decade. Manni L. Perez – the actress who plays Lucia in GTA 6 – has thanked fans for their support in her first message since the game’s release last week. The star – who’s rapidly approaching one million subscribers on Instagram – revealed that bringing the protagonist to life took almost a decade of work, and that it’s been a “whirlwind” since the title’s release on 19th November. Read the full article on pushsquare.com
-
 ## Game Developer
 
 _Nothing in the last 48 hours._
 
 ## VGC
+
+### GTA 6 Another Life walkthrough
+Sat, 28 Nov 2026 23:14:55 +0000 — https://www.videogameschronicle.com/guide/gta-6-another-life-walkthrough/
+
+Here’s how to complete Another Life in GTA 6. In this GTA 6 Another Life walkthrough, we’ll explain how to unlock the mission, complete every objective and claim the rewards. If you’re looking for even more GTA 6 guides, check out our GTA 6 walkthrough hub. Guides: If you're playing Grand Theft Auto 6, make sure to check out our complete walkthrough hub, featuring beginner tips… Source
+
+### GTA 6 Ocean Beach walkthrough
+Sat, 28 Nov 2026 23:14:52 +0000 — https://www.videogameschronicle.com/guide/gta-6-ocean-beach-walkthrough/
+
+How to complete Ocean Beach in GTA 6… Source
 
 ### GTA 6 The Cartel Heist walkthrough: How to get the Perfect Heist ending and save Nicole
 Sat, 28 Nov 2026 19:20:51 +0000 — https://www.videogameschronicle.com/guide/gta-6-the-cartel-heist-walkthrough-save-nicole-perfect-ending/
@@ -206,69 +201,79 @@ Fri, 27 Nov 2026 16:19:45 +0000 — https://www.videogameschronicle.com/news/fan
 
 Hefty discounts on games like Starfield, Spider-Man, Indiana Jones and Stellar Blade… Source
 
-### Hollow Knight: Silksong s first expansion, Sea of Sorrow, is officially out next month
-Fri, 27 Nov 2026 16:07:26 +0000 — https://www.videogameschronicle.com/news/hollow-knight-silksongs-first-expansion-sea-of-sorrow-is-officially-out-next-month/
-
-Sea of Sorrow will add new areas and bosses to Silksong… Source
-
-### Podcast: GTA 6 smashed records, but will other games benefit?
-Fri, 27 Nov 2026 14:15:44 +0000 — https://www.videogameschronicle.com/blog/podcast/podcast-gta-6-smashed-records-but-will-other-games-benefit/
-
-Plus: Rez turns 25 and Sonic music is back up for debate… Source
-
 ## Polygon
 
-### Fortnite Pirate Shop Token Gets Highest Odds Yet Ahead of End of Chapter Live Event
-Sat, 28 Nov 2026 20:00:17 GMT — https://www.polygon.com/fortnite-pirate-shop-token-odd-boost-out-of-time-event/
+### 5 Switch 2 Games Releasing in December 2026 You Cannot Miss
+Sun, 29 Nov 2026 13:00:18 GMT — https://www.polygon.com/new-nintendo-switch-2-games-december-2026/
 
-Fortnite 's mini-season comes to an end next Saturday with the Out of Time live event. This will be one for the ( Fortnite ) history books. The Mega Chest that's been taking up a big chunk of the map for weeks now will finally open. Even more exciting than that will be the revelation of the mystery artist behind the Captain X mask. This will all take place during a one-time musical event, the perfect way to transition to Chapter 8.
+December is usually wind-down time in the video game release calendar, with all the big holiday titles out there. But it's always worth combing through the schedules to see if the year has a last surprise in store. Last year, Nintendo served up a late treat in the form of Metroid Prime 4: Beyond .
 
-### 2026's Best Silksong Replacement Is Officially A Hit On Steam
-Sat, 28 Nov 2026 19:12:42 GMT — https://www.polygon.com/well-dweller-silksong-replacement/
+### One of Critical Role's Best Characters Was Inspired by the Show's Wildest Christmas Episode
+Sun, 29 Nov 2026 12:00:18 GMT — https://www.polygon.com/critical-role-chetney-origins-christmas-special-travis-willingham/
 
-After a long, long wait, Hollow Knight: Silksong finally launched a year ago, and we're already getting DLC soon with December's Sea of Sorrows expansion . But you shouldn't let your anticipation overlook one of the best Metroidvanias of 2026: Well Dweller , from developer Kyle Thompson. Following its September release, Well Dweller is currently sitting at 98% "overwhelmingly positive" reviews on Steam based on more than 2,000 reviews.
+If you ask a Critter which character they think is a Critical Role co-founder’s favorite, you’re likely to get several different answers. We know the Critical Role cast has its own favorites , too: Ashley Johnson loves her time as Fearne in Campaign 3, and Laura Bailey says she’d love to play Jester Lavorre from Campaign 2 forever.
 
-### Opinion: 'Godzilla Minus Zero' Features the Wrong Godzilla Monster
-Sat, 28 Nov 2026 19:00:17 GMT — https://www.polygon.com/godzilla-minus-zero-ghidorah-wrong-monster-biollante-opinion/
+### Brennan Lee Mulligan's Mom Wrote Some Truly Depraved Vampire Comics in the 1990s
+Sun, 29 Nov 2026 11:00:18 GMT — https://www.polygon.com/elaine-lee-dc-vertigo-vamps/
 
-Life is all about the choices you make. On Nov. 19, I chose to go to the cinema to watch Godzilla: Minus Zero instead of playing GTA 6 . I regret it. I expected a sequel to Takashi Yamazaki’s somber, tragic reflection on loss, trauma, and violence in Godzilla: Minus One . Instead, I got the next entry in the Monsterverse franchise.
+In 2022, Lee's son Brennan Lee Mulligan adapted Starstruck ’s setting to Dungeons & Dragons for a season of his live-play show Dimension 20 . Over the course of watching that show, I got curious enough to go back and read some of the original Starstruck . (Imagine a slightly hornier, significantly more surreal version of Iain Banks’ Culture novels, and you’re close to the mark.)
 
-### Every Eevee Evolution, Ranked From Worst To Best
-Sat, 28 Nov 2026 18:48:26 GMT — https://www.polygon.com/best-eevee-evolutions-ranked/
+### Quentin Tarantino and George Clooney’s Action Thriller Masterpiece Is Free on Streaming
+Sun, 29 Nov 2026 10:00:17 GMT — https://www.polygon.com/from-dusk-till-dawn-streaming-free-tubi-november-2026/
 
-Eevee, the adorable Normal-type Pokémon first introduced in Pokémon Red and Blue , has become something of an unofficial second mascot for the franchise, thanks to its supreme cuteness and near-ubiquity throughout the mainline games. Beyond that, Eevee's ability to evolve into a whopping eight distinct forms (or Eeveelutions, as they're affectionately known), each with a different typing, makes it something of a blank canvas for exploring different battle styles and strategies.
+Vampire movies have taken just about every approach imaginable to bringing undying bloodsuckers to the big screen. We've seen gothic romances, blood-soaked horror stories, supernatural thrillers, and even the occasional comedy that treats the whole business of drinking human blood as an amusing inconvenience. Every so often, filmmakers find new ways to reinvent the genre by blending vampire mythology with unexpected storytelling styles or specific cultural backdrops, as seen in films like Stephen Norrington's Blade and Ryan Coogler’s Sinners . But one of the sharpest genre mashups of the '90s is undoubtedly Robert Rodriguez's From Dusk Till Dawn , a gritty crime thriller that slowly devolves into full-blown vampire carnage.
 
-### 10 Games With Permadeath That Are 10/10 Masterpieces
-Sat, 28 Nov 2026 18:31:46 GMT — https://www.polygon.com/best-games-with-permadeath/
+### 37 Years Later, the Best ‘Calvin and Hobbes’ Quote About Friendship Is Still a Heartwarming Classic
+Sun, 29 Nov 2026 09:00:17 GMT — https://www.polygon.com/calvin-and-hobbes-best-quote-about-friendship/
 
-There’s something reassuring about knowing you can pick up some extra lives in a video game, ever since the days of Super Mario Bros. and Pac-Man . When your character dies, the action resumes right where you left off — or pretty close to it. You don’t lose much progress. Things can continue largely as they were.
+I’ve been reading Calvin and Hobbes since I was a little kid. I have the complete collected books and still read through them on a regular basis, yet every once in a while, I stumble upon a comic strip that I’d forgotten about and I get to experience it for what feels like the first time all over again. That happened recently with this touching Sunday strip from Oct. 3, 1993.
 
-### Shrek 5 Teaser Officially Reveals New Look, and Fans Are Divided
-Sat, 28 Nov 2026 18:10:07 GMT — https://www.polygon.com/shrek-5-teaser-animation-fans-divided/
+### Anya Taylor-Joy's Dark Fantasy Masterpiece Is Officially Being Removed From Netflix
+Sun, 29 Nov 2026 08:00:17 GMT — https://www.polygon.com/anya-taylor-joy-fantasy-epic-the-northman/
 
-Shrek 5 was announced in the summer of 2024 and initially scheduled to release in July 2026. After a couple of delays, DreamWorks settled on a summer 2027 launch for Shrek 5 . With only a few months to go until its release, fans are eager to learn more about how life has been treating the inhabitants of the swamp.
+If there’s one thing we can say for certain, it’s that Anya Taylor-Joy has incredible range as an actor. She enthralled audiences worldwide as chess prodigy Beth Harmon in Netflix’s 2020 miniseries The Queen’s Gambit , then brought families together as the kickass Princess Peach in Nintendo and Illumination’s The Super Mario Bros. Movie and The Super Mario Galaxy Movie .
 
-### Fire Emblem: Fortune’s Weave’s Fan-Favorite Hero Is Definitely a Secret Vampire
-Sat, 28 Nov 2026 18:01:18 GMT — https://www.polygon.com/fire-emblem-fortunes-weave-dietrich-vampire/
+### 8 Perfect Thriller Books That Hook You in the First 10 Pages
+Sun, 29 Nov 2026 05:00:18 GMT — https://www.polygon.com/perfect-thriller-books-that-hook-you-in-the-first-10-pages/
 
-Ever since the release of Fire Emblem: Fortune’s Weave back in September, fans of the series have been arguing about which of the Four Flame Lords they like best. For my money, it’s Dietrich. That’s mostly because his route features the best supporting cast (i.e. Fabio and Esmeralda) and includes the most lore that connects to Three Houses . I also prefer Dietrich because I’m 100% convinced that he is a vampire, even if Fortune’s Weave never comes out and says so explicitly. In honor of Polygon’s annual Fangsgiving extravaganza, here are five reasons why Dietrich is totally a vampire.
+The best kinds of thriller books waste little time dropping you into the thick of their burgeoning mysteries. Whether it's a missing child, a mysterious murder, a cold case with renewed insight, or a bizarre situation that defies logical explanation, such stories grab you through a combination of compelling characters and mounting intrigue . Before you know it, you’re 50 pages deep and have completely forgotten all of your other responsibilities.
 
-### Persona Studio Director Wants Younger Developers To Help Shape Persona 6
-Sat, 28 Nov 2026 17:21:43 GMT — https://www.polygon.com/persona-6-next-generation-of-devs/
+### Alan Ritchson Officially Replaces Jason Momoa in New Sci-Fi Action Movie
+Sun, 29 Nov 2026 02:45:17 GMT — https://www.polygon.com/alan-ritchson-helldivers-movie-sony/
 
-P-Studio chief director Kazuhisa Wada shared his hopes for the future of the Persona series, including Persona 6 , in a new interview with IGN. After reflecting on his own journey as a developer, Wada voiced his openness to letting Atlus and P-Studio's next generation of developers influence the direction of Persona 6 and the future of the popular RPG franchise.
+Reacher star Alan Ritchson has carved out a niche as Hollywood's most lovable big guy, starring in one of Prime Video's biggest streaming hits and unapologetic action fare like The Ministry of Ungentlemanly Warfare , Motor City , and Runner .
 
-### 58-Years Later, 'Blade Runner' Finally Adapts Philip K. Dick’s Weirdest Idea From the Book
-Sat, 28 Nov 2026 17:01:18 GMT — https://www.polygon.com/blade-runner-2099-showrunner-interview/
+### David Fincher's Misunderstood Cult Classic Thriller Is Officially Free on Streaming
+Sun, 29 Nov 2026 02:00:17 GMT — https://www.polygon.com/fight-club-free-to-stream/
 
-More than half a century later, that detail finally made it to the screen in Prime Video’s Blade Runner 2099 . Hints of Mercerism pop up early on signs and billboards in showrunner Silka Luisa's sequel series. But episode six fully delves into the concept as Cora (Hunter Schafer), a human fugitive pretending to be a Replicant Blade Runner, returns to the abandoned Mercerite monastery where she grew up in search of a memory hidden by her mother Helena (Sheila Atim). There she encounters a Mercerite looking to spread the faith by restarting the broadcast of Mercer’s ordeal.
+If you look at the box office numbers for 1999, Star Wars: Episode I - The Phantom Menace was the biggest movie of the year, followed by The Sixth Sense , Austin Powers: The Spy Who Shagged Me , and Toy Story 2 . After that, the fifth-highest grossing movie of that year was The Matrix , which was known to be a revolutionary film pretty much the moment it was released.
 
-### GTA 6's Long Development Cycle Even Made Rockstar Question If It Would Ever Launch
-Sat, 28 Nov 2026 16:40:06 GMT — https://www.polygon.com/gta-6-rockstar-questioning-launch/
+### Netflix's Next Big Video Game Adaptation Officially Brings a 30-Year-Old Supernatural Series to Life
+Sun, 29 Nov 2026 01:33:17 GMT — https://www.polygon.com/netflix-persona-tv-show-live-action/
 
-While Grand Theft Auto 6 is real, out now, and breaking all sorts of records with how well it's selling , it felt like the game might never be released at some points during its lengthy 13-year development. In a recent interview, Rockstar co-studio head Rob Nelson revealed that even those within Rockstar sometimes felt that way about GTA 6 .
+Netflix is developing a live-action TV series based on Atlus' Persona role-playing game franchise. The series is being developed by production company Story Kitchen , which produces the Sonic the Hedgehog film franchise for Sega, and 21 Laps, the production company founded by Shawn Levy ( Deadpool & Wolverine , Free Guy ), who produced Stranger Things .
 
 ## PC Gamer
+
+### Subnautica 2's first major update surfaces next week, bringing a hulking mech suit and a new region that's home to the survival sim's scariest creature
+Sun, 29 Nov 2026 12:40:06 +0000 — https://www.pcgamer.com/games/survival-crafting/subnautica-2s-first-major-update-surfaces-next-week-bringing-a-hulking-mech-suit-and-a-new-region-thats-home-to-the-survival-sims-scariest-creature/
+
+After its massive launch and all the legal hubbub that occurred before it, things have been relatively quiet on the Subnautica 2 front over the last few months. But that's about to change. Developer Unknown Worlds will release the next major update for the subaquatic survival sim later this week, bringing several massive new features to the game's oceanic moon. Named 'Tar Trek' , the expansion-sized update introduces a whole new region for players to explore called the Tar Delta—a rocky, purply-dark biome populated by bioluminescent jellies. According to creative director Anthony Gallegos, the Tar Delta represents Unknown Worlds' attempt to make the sequel scarier, though this wasn't necessarily the original plan. "I wouldn't say that was our intention when we set out with it, but it kind of has that by virtue of being darker than any of the other regions and by being, as we've said, the home of the Collector Leviathan." The Collector Leviathan is the massive, kraken-like creature that is currently Subnautica 2's biggest threat. While it already appears in several existing locations, Gallegos says that, in the Tar Delta, "everything about the region orients around the Collector Leviathan." He notes that Unknown Worlds has made "changes" to the Collector, while the narrative elements in the region will give players a chance to learn more about it, possibly even altering your view on it into "something that you can be a little sympathetic for." Alongside the added region comes 
+
+### Grand Theft Auto 6 took so long to make partly because of all the different ways Jason and Lucia can hold stuff: 'It was a massive pain'
+Sun, 29 Nov 2026 10:49:23 +0000 — https://www.pcgamer.com/games/grand-theft-auto/grand-theft-auto-6-took-so-long-to-make-partly-because-of-all-the-different-ways-jason-and-lucia-can-hold-stuff-it-was-a-massive-pain/
+
+One of the things that has most impressed me about Grand Theft Auto 6 is how darn tactile the whole game is. You're constantly picking stuff up, fiddling with your phone, putting objects in your car, taking them out of your car. What's more, all these interactions are animated with remarkable nuance. More than once I've found myself gazing in awe at Jason's fingers while he eats an apple. Hence, it's not a massive surprise to hear that such digital details are a major factor in why Grand Theft Auto 6 took so long to make. Indeed, it's a subject that Rockstar's animation director Mike Jones has addressed on more than one occasion. Speaking with GamesRadar prior to GTA 6's launch, Jones said that representing the many ways Jason and Lucia can interact with the world took countless hours to implement. "We put huge effort into the details, which means teams caring about something as mundane as how the players might use a door when carrying drinks. Lucia may turn her back to open a door with her hip whilst her hands are occupied. That took months of development, but it matters." But Jones recently returned to the subject on Bluesky , prompted by a post from fellow game designer Sam Barlow, creator of immortality. Barlow remarked upon how characters can carry more than one bag as they explore Leonida, which led Jones to respond. FYI we made three versions for all item interactions; one if both hands are free, one if just your right hand is free and again for the left. It was a mass
+
+### Leaked footage shows an early look at EA's canceled Star Wars game codenamed Orca, which would have reused assets from the previous Star Wars game EA canceled, but was canned in favor of a different Star Wars game, which was then also canceled
+Sun, 29 Nov 2026 03:38:38 +0000 — https://www.pcgamer.com/games/action/leaked-footage-shows-an-early-look-at-eas-canceled-star-wars-game-codenamed-orca-which-would-have-reused-assets-from-the-previous-star-wars-game-ea-canceled-but-was-canned-in-favor-of-a-different-star-wars-game-which-was-then-also-canceled/
+
+Over on the Gaming Leaks and Rumours subreddit there's a three-minute gameplay concept clip for Star Wars: Orca. This was the game EA Vancouver was working on, reusing assets from the previously canceled Star Wars game codenamed Ragtag that was developed by Visceral under Amy Hennig's direction. When Ragtag was binned for being too linear, EA Vancouver was given the task of making an open world Star Wars game recycling Ragtag's bones. There's none of that in this clip, which shows gray-and-white character models engaged in third-person cover shooting and melee while talking a lot. The protagonist is a typical Star Wars scoundrel—they've even put him in a Han Solo smuggler vest—with a fair bit of Nathan Drake to him and expertise in pocket sand. If you told me this was a leak from Project Ragtag I'd have believed you. Orca was canceled when someone at EA decided, rather than spending all that time making a big open-world game, they should instead crank something out smaller and faster to have it ready for the late 2020 release of the PlayStation 5 and Xbox Series X and S. Orca ended up in the trash compactor and EA Vancouver pivoted to a Star Wars Battlefront spin-off codenamed Viking. When that missed a deadline and started to look like it wouldn't be ready to launch alongside the shiny new consoles after all, it too was canceled. That amount of wasted effort makes me despair for the ability of big publishers to ever get anything done. I feel for anyone who spent years of the
+
+### No, you won't be able to kill the alien in Alien Isolation 2: 'You can't escape, you can't kill it'
+Sun, 29 Nov 2026 01:22:19 +0000 — https://www.pcgamer.com/games/horror/no-you-wont-be-able-to-kill-the-alien-in-alien-isolation-2-you-cant-escape-you-cant-kill-it/
+
+There are obviously a lot of games influenced by the movie Aliens. It's a core part of shooter DNA, and it'd be hard to imagine Doom or Half-Life or Halo without it. Alien Isolation took its identity from the first movie instead, and was more powerful for it. There are plenty of games that let you kill aliens, but here was one where even the flamethrower was just a deterrent. While Alien Isolation 2 is making some changes, one thing remaining the same is that it's the kind of "stalker" horror game where not even a molotov cocktail delivered right to the noggin will kill the xenomorph. "He's very smart and adaptive," art director Ana Sopikova said in a recent interview with IGN. "There is no escape, you can't kill it." Which is exactly how it should be. Pyramid Head, Mr. X, Alma from FEAR—so many of the most memorable scares in horror games come when you can't fight back, and knowing there won't be a cathartic boss fight in act three after you unlock the pulse rifle makes Alien Isolation even scarier. Another thing Alien Isolation really nailed was claustrophobic horror. On the micro scale it was about crawling through vents, hiding in lockers, and jamming yourself under desks, but on the macro scale the knowledge you couldn't leave Sevastopol, that you were trapped in this labyrinth while being hunted by its Minotaur, was just as effective in setting the tone. But Alien Isolation 2 is going outside, adding exteriors that replace the sense of claustrophobia with agoraphobia. T
 
 ### Rockstar knows GTA 6 players might 'reject' the morality system, but believes it 'changes what GTA can be'
 Sat, 28 Nov 2026 20:46:21 +0000 — https://www.pcgamer.com/games/grand-theft-auto/rockstar-knows-gta-6-players-might-reject-the-morality-system-but-believes-it-changes-what-gta-can-be/
@@ -310,34 +315,26 @@ Sat, 28 Nov 2026 15:00:00 +0000 — https://www.pcgamer.com/games/third-person-s
 
 Weird Weekend Weird Weekend is our regular Saturday column where we celebrate PC gaming oddities: peculiar games, strange bits of trivia, forgotten history. Pop back every weekend to find out what Jeremy, Josh, Rick and Ted have become obsessed with this time, whether it's the canon height of Thief's Garrett or that time someone in the Vatican pirated Football Manager . It's been a tough old year for competitive multiplayer shooters. We've seen Highguard fail, Marathon struggle, 1047 Games flail futilely around with Splitgate: Arena Reloaded and Empulse. Even Arc Raiders has bitten the bullet and admitted that its players simply do not want to shoot one another . In fact, were it not for Wardogs bucking this grim trend, you could build a strong case to say that 2026 is the year competitive multiplayer shooting died. Among the pile of casualties awaiting revival from a medic is Last Flag , the competitive, capture-the-flag shooter developed by Night Street Games, a studio founded by Imagine Dragons' lead singer Dan Reynolds, and his brother and band manager Mac Reynolds. Released back in April, Last Flag ran into the cold shoulder of the market almost immediately, and within two months of launch, Night Street ceased development and laid off half its staff . (Image credit: Night Street Games) Rather than pull Last Flag offline, however, Night Street decided to put the game's future in the hands of players by adding the ability to host custom lobbies alongside the already-existi
 
-### Team Ninja producer says the Nioh studio uses AI 'to streamline certain workflows', but insists 'deciding how to craft the game and what makes it enjoyable must be done by humans'
-Sat, 28 Nov 2026 14:07:37 +0000 — https://www.pcgamer.com/gaming-industry/game-development/team-ninja-producer-says-the-nioh-studio-uses-ai-to-streamline-certain-workflows-but-insists-deciding-how-to-craft-the-game-and-what-makes-it-enjoyable-must-be-done-by-humans/
-
-Team Ninja producer Kohei Shibata has revealed that the studio behind Nioh and Wo Long: Fallen Dynasty uses AI in its development processes. But he stressed that games should still ultimately be crafted by humans. Speaking to INVEN Global at South Korea's CGON 2026 (via Eurogamer ), Shibata said that the studio uses "AI in QA and various verification tasks to streamline certain workflows." Shibata argued that if AI can "shorten task times" then developers can focus their efforts on "elevating the game's overall quality," although he caveated that "since it's still a new technology, we are continuously evaluating the most appropriate ways to implement it." One thing Shibata emphasises, however, is that the quality of a game still rests upon human-centred design. "What matters fundamentally is that a game becomes fun when crafted by human hands. Repetitive, simple tasks that anyone must perform can be streamlined by technology. But ultimately, deciding how to craft the game and what makes it enjoyable must be done by humans." He also pointed out that "using AI itself should never become the goal. I believe the principle that humans must think for themselves and finish the game will remain unchanged in the future." It's frustrating that Shibata doesn't go into detail about what he means by "AI" here. The term is now applied to an extremely broad range of technologies alongside large-scale LLMs, and this reveal doesn't necessarily mean Team Ninja is getting ChatGPT to do its QA f
-
-### A purported remake of The Simpsons: Hit & Run may have been scrapped, after a developer says their project was part of 'a gaggle of cancellations'
-Sat, 28 Nov 2026 12:24:39 +0000 — https://www.pcgamer.com/gaming-industry/a-purported-remake-of-the-simpsons-hit-and-run-may-have-been-scrapped-after-a-developer-says-their-project-was-part-of-a-gaggle-of-cancellations/
-
-Earlier this year, rumours began to circulate that a remake of The Simpsons: Hit & Run was in the works, rumours which were lent further credence after Simpsons creator Matt Groening implied that a return of the PS2-era GTA clone was on the cards. Now though, it appears that this ephemeral project may have been scrapped as part of a larger swath of cancellations. On LinkedIn (via Eurogamer ) game designer Darren Evenson announced that he had been let go from New Radical Games, a studio formed from the ashes of Radical Entertainment , which developed The Simpsons: Hit & Run as well as the open-world superhero game Prototype. New Radical was rumoured to be working on a redux of Hit & Run, but it seems that, if that was indeed the case, it no longer is. "It seems that not even a fantastic project with an incredible team is immune from the current state of the industry right now, as what we were working on at New Radical Games (although mind blowingly awesome) was part of a whole gaggle of cancellations. A gaggle I say!" Evenson wrote. He then added: "Oh you silly suits with spreadsheets… will you EVER learn? If you don't make the game, you can't make the money…and if you don't make the money then you don't get the power…and… well, there's more to that quote, but I digress." As for why this post may refer to The Simpsons: Hit & Run, alongside New Radical's historical connection to the tie-in, Evenson's post contains several phrases that echo lines spoken in the TV Show. For examp
-
-### The cancelled Doom 4 was 'actually a fun game', according to a former id Software developer, but it had one big problem
-Sat, 28 Nov 2026 10:52:25 +0000 — https://www.pcgamer.com/games/fps/the-cancelled-doom-4-was-actually-a-fun-game-according-to-a-former-id-software-developer-but-it-had-one-big-problem/
-
-Before id Software created its excellent 2016 reboot of Doom , the studio was working on a more direct follow-up to its earlier demon-blasters. Doom 4 was in production between 2008 and 2011, and much like Doom 3 , followed popular trends of first-person shooters at the time. But after multiple false-starts, id Software went back to the drawing board, resulting in the glory-killing FPS that has defined the series' direction ever since. But according to one former id Software developer, Doom 4 was by no means a terrible game, and possibly should have even been released in some form. It just had one big problem—it wasn't Doom. Speaking to FRVR , former id Software principal programmer Dustin Land said that he thought Doom 4 showed a lot of promise. "I never thought there was anything wrong with that game", he explained. Unlike the 2016 reboot, Doom 4 aimed to be more of a narrative and spectacle-driven experience, channeling the approach of concurrent shooters like Call of Duty . "Playing Call of Duty but you're shooting demons is actually a fun game," Land continued. "The problem is always that it's not Doom. And so the question is always 'What's Doom'?" Yet while Doom 4 may not have been a fit for the series, Land believes that Doom 4 could have stood up on its own merits. "I thought it could've just been a new IP. It could've been sold under some other brand." Obviously, this didn't happen. After three years of trying, Doom 4 was canned, and afterward id Software spent a goo
-
-### Cyber Monday gaming mouse deals 2026
-Sat, 28 Nov 2026 10:10:17 +0000 — https://www.pcgamer.com/hardware/gaming-mice/cyber-monday-gaming-mouse-deals/
-
-It's all about Cyber Monday now in deals-land. Black Friday is receding in the rearview mirror now, and we're heading on through the weekend with the promise of fresh Cyber Monday gaming mouse deals on the horizon. We've already had some excellent discounts on our favorite rodents, but there's a chance at least one retailer has been holding back something special for this coming week's fresh sales. So, keep them peepers peeled, I know we will. 👉 All our favorite Cyber Monday PC gaming deals 👈 We're PC gamers, so the best gaming mice are our bread and butter. We spend a lot of time through the year testing the latest mice and the latest tech, so check out our guide to get an idea of what might be the right one for you. In the meantime, though, there are lots of tempting options below. Where to find the best Cyber Monday gaming mice deals Amazon: All the gaming mice you could ever want Walmart: Speedy gaming mice, superb savings Best Buy: Big name meeces with big value discounts Newegg: Big savings on big brand gaming mice Cyber Monday gaming mouse deals DeathAdder Essential | Wired: was $29.99 now $14.99 Yes, it's only rated to 6,400 DPI, and yes, it's a little light on features. But the fact you can get one of Razer's much loved DeathAdder mice for around the cost of takeout for one is undoubtedly impressive. For this kind of cash, if you've been making do with a no-name budget wonder that's in need of retirement, it's a bit of a no-brainer. Key specs: Wired | 6,400 DPI | 5
-
 ## GameSpot
 
-### Xbox Game Pass Kicks Off December With Horror, Cozy Adventures, And More
-Fri, 27 Nov 2026 10:58:44 +0000 — https://www.gamespot.com/articles/xbox-game-pass-kicks-off-december-with-horror-cozy-adventures-and-more/
-
-One last month of 2026 brings two more waves of Xbox Game Pass titles to close out the year. Subscribers can once again look forward to some new arrivals in the Xbox Game Pass library, ranging from gruesome co-op action to wholesome adventures featuring helpful mice on a mission. These announcements typically come in two waves, with a sneak peek split between them, so while this list isn’t complete yet, we do know what you can expect in the first half of December. As usual, we’ll update this page once Xbox reveals the full lineup for this first batch. For now, you can look forward to an eclectic mix of games, starting with The Outlast Trials . Released in 2024, it’s a co-op survival-horror game that throws a team of up to four players into a gauntlet of deadly trials, where evasion is key to victory. You can also play it solo, and if the onslaught of festive season cheerfulness is getting to you, then this will be a nice–but brutal–change of pace. https://www.youtube.com/watch?v=hCgiwsIUI4g If you’d prefer to focus on the coziness of the season, then Hela: Of Mice and Magic looks like a fun time. Set in a magical forest inspired by Scandinavian lands, the game follows a group of mice on a journey to help people, at the behest of an old witch who can’t make the trip herself. This is also a day-one release for Xbox Game Pass, and it’ll be joined by World of Tanks Blitz on the same day. On December 3, Freestyle Football 2 launches, bringing fast-paced, 5v5 multiplayer street soc
+_Nothing in the last 48 hours._
 
 ## Rock Paper Shotgun
+
+### The Sunday Papers
+Sun, 29 Nov 2026 11:00:00 +0000 — https://www.rockpapershotgun.com/the-sunday-papers-838
+
+Sundays are quiet days spent running a jewellery shop. You keep the glass cases dust-free. You exchange pleasant glances with the security guard and imagine what it might be like to snuggle up next to him at night. You help an old geezer who's renewing his vows pick out a ring that says 'yes, I'm suitably sorry for drunkenly leering at that waitress'. Life is goo-HANDS UP AND GET ON THE FLOOR. A young couple with guns are screaming in your face. They've both got very trendy hairdos and are dressed up like tourists who really idolise Don Johnson. You fear this day might not be so quiet after all. Read more
+
+### Subnautica 2 will be getting its first big update next week, introducing a leviathan that's too big for comfort, an amphibious mech suit and more
+Sat, 28 Nov 2026 22:52:00 +0000 — https://www.rockpapershotgun.com/subnautica-2-will-be-getting-its-first-big-update-next-week-introducing-a-leviathan-thats-too-big-for-comfort-an-amphibious-mech-suit-and-more
+
+Another Subnautica 2 update is on the way! You've likely seen bits and pieces of it teased here and there, notably the new mech suit that's a revamp of the first game's prawn suit, but a new trailer and showcase has shown off the update in a bit more detail, even giving it a name and release date. Read more
+
+### While you wait for the next Deltarune chapter, check out Of The World, an otherworldly and dreamy Zelda-ish romp from lead Undertale artist Temmie Chang
+Sat, 28 Nov 2026 21:26:40 +0000 — https://www.rockpapershotgun.com/while-you-wait-for-the-next-deltarune-chapter-check-out-of-the-world-an-otherworldly-and-dreamy-zelda-ish-romp-from-lead-undertale-artist-temmie-chang
+
+A certain Toby Fox is obviously a bit of a trickster in many ways, at least certainly when it comes to how he dishes out the story for Deltarune to his own devs . But while he's obviously instrumental in both Undertale and Deltarune , without an artist to back him up, well, there'd be no such game. Many of you deeply embedded in those games' respective fandoms will likely already be very familiar with their lead artist, Temmie Chang, but for those who aren't, her work outside of them is worth checking out too. In particular, her own game that just released called Of The World (which, yes, Fox is involved in too). Read more
 
 ### "EA's always wanted everything to be a live service": BioWare vet Mark Darrah on EA treating the Mass Effect dev as "just an afterthought"
 Sat, 28 Nov 2026 18:53:00 +0000 — https://www.rockpapershotgun.com/eas-always-wanted-everything-to-be-a-live-service-bioware-vet-mark-darrah-on-ea-treating-the-mass-effect-dev-as-just-an-afterthought
@@ -383,19 +380,4 @@ Honest to goodness news for Hollow Knight: Silksong expansion Sea of Sorrow ? Th
 Fri, 27 Nov 2026 15:22:50 +0000 — https://www.rockpapershotgun.com/keep-the-lighthouse-on-and-the-villagers-obedient-in-glagstone-an-eerie-island-city-builder-with-macintosh-style-graphics
 
 Glagstone's "1-bit" aesthetic is a homage to Macintosh games of the late 1980s, cut with elements of art deco, Expressionism and film noir, but it looks like that mainly because it began life on lo-fi indie handheld Playdate . In transplanting this eerie, story-driven city-builder to Steam, developers Valerii Krasnoselskii and Evgenii Kirichenko have fleshed out the tasty throwback art and shored up connections between the game's management and story layers, while leaving the crux of the experience untouched: you are the newly appointed governor of a remote northern island, contested by rival nations. You have come here to harvest the island's rich mineral resources, and now, the island is trying to drive you nuts. Read more
-
-### "A new era" for Vermintide 2 modding dawneth, as Fatshark release powerful new tools for custom levels, models and animations
-Fri, 27 Nov 2026 12:52:30 +0000 — https://www.rockpapershotgun.com/a-new-era-for-vermintide-2-modding-dawneth-as-fatshark-release-powerful-new-tools-for-custom-levels-models-and-animations
-
-Pick up your feet, mayflies! Fatshark's co-op rat-whacker Warhammer: Vermintide 2 is getting some new mod tools. It already has a public SDK and modding framework, you say? Ah, but the new mod tools are better. They are a public-facing incarnation of the very same digital spellcraft Fatshark use to create the official levels and characters. Read more
-
-### Drone Pilots have come to Cyber Knights: Flashpoint, the stealth tactics game's "most complex" class yet, alongside a pet system and the promise of "assassin cats"
-Fri, 27 Nov 2026 12:00:00 +0000 — https://www.rockpapershotgun.com/drone-pilots-have-come-to-cyber-knights-flashpoint-the-stealth-tactics-games-most-complex-class-yet-alongside-a-pet-system-and-the-promise-of-assassin-cats
-
-How dare you accuse me of being a friendless loser! I have loads of friends! Their names are R2-D2 and Clippy and Arnold and Rosie the Maid. They all live in my rucksack, ready and waiting should I need somebody to dupe a security guard or fill the air around me with explosive chaff. All except Clippy, that is. He's too chonky to stuff in a bag, which can make for tricky mission extractions, but he compensates for that with his generous selection of *voice drops six octaves* FULLY LOADED AUTOCANNONS. With friends like these, who needs human allies? It's time to play stealth tactics sim Cyber Knights: Flashpoint the way it was meant to be played: skulking in a hole while buzzing, clanking mechabastards cleanse the map of any and all defenders. Don't spare the lead, Rosie. You were not built to understand mercy. Read more
-
-### "Does changing where games run cross a legal line?" Microsoft-owned Github ask in now-deleted post celebrating GTA 6's effect on PC port-focused PS5 emulator
-Fri, 27 Nov 2026 11:27:40 +0000 — https://www.rockpapershotgun.com/does-changing-where-games-run-cross-a-legal-line-microsoft-owned-github-ask-in-now-deleted-post-celebrating-gta-6s-effect-on-pc-port-focused-ps5-emulator
-
-'Yay, GTA 6 is out on consoles and lots of people are playing it' is a fairly harmless thing to say. Unless you're, I dunno, a development platform mentioning that in a post celebrating the recent success of a PS5 emulator used for making unofficial PC ports of console games. You know, the sorts of unofficial PC ports vibecoders and proper coders having been scrambling to make of GTA 6 since its Xbox executable was allegedly leaked . The sorts of unofficial PC ports publishers like Rockstar tend to quickly move to have taken down . Read more
 

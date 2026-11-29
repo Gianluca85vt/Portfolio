@@ -1,6 +1,41 @@
-# Manga — harvested 2026-11-28T21:20:12.895Z
+# Manga — harvested 2026-11-29T13:46:32.631Z
 
 ## Anime News Network
+
+### Umineko - When They Cry Visual Novel Gets New Anime
+Sun, 29 Nov 2026 07:09:49 -0500 — https://www.animenewsnetwork.com/news/2026-11-29/umineko-when-they-cry-visual-novel-gets-new-anime/.244297
+
+Announced at franchise's event with teaser on Sunday
+
+### Oblivion Battery 2nd Season Anime Debuts in April 2027; More Cast, Teaser Video Revealed
+Sun, 29 Nov 2026 05:30:00 -0500 — https://www.animenewsnetwork.com/news/2026-11-29/oblivion-battery-2nd-season-anime-debuts-in-april-2027-more-cast-teaser-video-revealed/.244289
+
+Yoshitsugu Matsuoka, Junya Enoki, Reiji Kawashima join cast
+
+### Dengeki Daisy Anime's 2nd Trailer Unveils 4 New Cast, Theme Songs, January 9 Debut
+Sun, 29 Nov 2026 04:20:00 -0500 — https://www.animenewsnetwork.com/news/2026-11-29/dengeki-daisy-anime-2nd-trailer-unveils-4-new-cast-theme-songs-january-9-debut/.244290
+
+Rikiya Koyama, Sally Amaki, Hiiro Ishibashi, Anna Nagase join anime's cast
+
+### Shirokuro's Mobgao Reijō Manga Gets TV 'Light Anime' Starting on January 7
+Sat, 28 Nov 2026 23:04:51 -0500 — https://www.animenewsnetwork.com/news/2026-11-28/shirokuro-mobgao-reijo-manga-gets-tv-light-anime-starting-on-january-7/.244281
+
+Ayaka Ōhashi stars in series about high schooler with unremarkable face reincarnated as villainess in otome game
+
+### Pokémon Wind/Wave Starter Plushes Land Next Saturday
+Sat, 28 Nov 2026 23:00:00 -0500 — https://www.animenewsnetwork.com/interest/2026-11-28/pokemon-wind-wave-starter-plushes-land-next-saturday/.244260
+
+Which will be your starter for the next generation?
+
+### Free Fire: Daybreak TV Anime Confirms April 2027 Debut in 2nd Trailer
+Sat, 28 Nov 2026 21:56:33 -0500 — https://www.animenewsnetwork.com/news/2026-11-28/free-fire-daybreak-tv-anime-confirms-april-2027-debut-in-2nd-trailer/.244283
+
+Ken Takahashi directs anime at Candy Box based on battle royale shooting game
+
+### The Eminence in Shadow: Phantom Echoes Game to Launch on May 13
+Sat, 28 Nov 2026 19:45:45 -0500 — https://www.animenewsnetwork.com/news/2026-11-28/the-eminence-in-shadow-phantom-echoes-game-to-launch-on-may-13/.244274
+
+Game to run on PS5, Switch 2, PC
 
 ### Fuyu Yukimiya Launches Girl Meets Cakeboy Manga
 Sat, 28 Nov 2026 12:30:00 -0500 — https://www.animenewsnetwork.com/news/2026-11-28/fuyu-yukimiya-launches-girl-meets-cakeboy-manga/.243920
@@ -27,46 +62,16 @@ Sat, 28 Nov 2026 09:30:00 -0500 — https://www.animenewsnetwork.com/news/2026-1
 
 Director Seiji Kishi, producer Toshiya Kitabayashi attend screening as guests on December 5 in Fort Worth, Texas
 
-### The Apothecary Diaries Season 3 ‒ Episode 57
-Sat, 28 Nov 2026 09:30:00 -0500 — https://www.animenewsnetwork.com/review/the-apothecary-diaries-season-3/episode-57/.244278
-
-The episode title this week doesn't lie – problems are most definitely accumulating.
-
-### Naver Webtoon's Cuts Make App Wins Google Play's Best App of the Year Award for 2026 in S. Korea
-Sat, 28 Nov 2026 08:30:00 -0500 — https://www.animenewsnetwork.com/news/2026-11-28/naver-webtoon-cuts-make-app-wins-google-play-best-app-of-the-year-award-for-2026-in-s-korea/.244076
-
-Cuts Make allows users to create short-form animated videos using officially licensed webtoon IP
-
-### Singer LiSA, Voice Actor Tatsuhisa Suzuki Announce Divorce
-Sat, 28 Nov 2026 07:45:11 -0500 — https://www.animenewsnetwork.com/interest/2026-11-28/singer-lisa-voice-actor-tatsuhisa-suzuki-announce-divorce/.244275
-
-2 entertainers made the announcement separately
-
-### Temppal: Overgeared PC, Mobile Game Debuts in Korea, Taiwan, Hong Kong, Macau
-Sat, 28 Nov 2026 07:30:00 -0500 — https://www.animenewsnetwork.com/news/2026-11-28/temppal-overgeared-pc-mobile-game-debuts-in-korea-taiwan-hong-kong-macau/.244240
-
-Game is based on <cite>Overgeared</cite> web novel, webtoon that have 1.3+ billion combined views on Kakao Page in South Korea
-
-### Korea's EBS TV Network to Premiere 5 Generative AI-Assisted Animated Series in December
-Sat, 28 Nov 2026 06:30:00 -0500 — https://www.animenewsnetwork.com/news/2026-11-28/korea-ebs-tv-network-to-premiere-5-generative-ai-assisted-animated-series-in-december/.244244
-
-Series were selected through broadcaster's 2026 Generative AI Animation Series Co-Production Project
-
-### Wit Studio's Original TV Anime LONA Reveals 7 More Cast Members, Confirms April 2027 Debut
-Sat, 28 Nov 2026 05:30:00 -0500 — https://www.animenewsnetwork.com/news/2026-11-28/wit-studio-original-tv-anime-lona-reveals-7-more-cast-members-confirms-april-2027-debut/.244266
-
-Shōya Chiba, Chō, Yumi Uchiyama, Junichi Suwabe, more join cast for Takashi Katagiri's original anime
-
-### Living It Up in Another World Until I Get Bored Anime Announces Ending Song, January Debut
-Sat, 28 Nov 2026 05:04:43 -0500 — https://www.animenewsnetwork.com/news/2026-11-28/living-it-up-in-another-world-until-i-get-bored-anime-announces-ending-song-january-debut/.244273
-
-Sumina Maruyama creates song as her 1st anime tie-in
-
 ## Crunchyroll News
 
 _Nothing in the last 48 hours._
 
 ## Anime Corner
+
+### Dengeki Daisy Anime Reveals New Trailer, Theme Songs, Additional Cast
+Sun, 29 Nov 2026 09:48:24 GMT — https://animecorner.me/dengeki-daisy-anime-reveals-new-trailer-theme-songs-additional-cast/
+
+Dengeki Daisy anime revealed a new trailer, the opening and ending theme song artists&hellip;
 
 ### Medaka Kuroiwa Is Impervious to My Charms Season 2 Unveils New Visual, Trailer, Theme Song Artists
 Sat, 28 Nov 2026 11:56:32 GMT — https://animecorner.me/medaka-kuroiwa-is-impervious-to-my-charms-season-2-unveils-new-visual-trailer-theme-song-artists/
@@ -88,12 +93,27 @@ Sat, 28 Nov 2026 09:00:00 GMT — https://animecorner.me/the-eminence-in-shadow-
 
 The Eminence in Shadow: Lost Echoes reveals new main visual and trailer, HIDIVE confirms it will distribute the anime film internationally in 2027.
 
-### Fall 2026 Anime Rankings – Week 8
-Fri, 27 Nov 2026 12:30:00 GMT — https://animecorner.me/fall-2026-anime-rankings-week-8/
-
-Even the Student Council Has Its Holes! takes its third win in Fall 2026 Week 8, followed by STEEL BALL RUN and Firefly Wedding.
-
 ## MyAnimeList News
+
+### Umineko no Naku Koro ni Gets New Anime
+Sun, 29 Nov 2026 04:23:15 -0800 — https://myanimelist.net/news/74996463?_location=rss
+
+The 07th Expansion official fan meeting, Birthday of the Golden Witch event announced a new anime for Ryukishi07 s Umineko no Naku Koro ni (Umineko: When They Cry) visual novel on Sunday, revealing an announcement promotional video. Produced by Studio Deen, the 26-episode television anime aired in Summer 2009. DVD and Blu-ray specials featuring parody dubbing by the original cast were released from October 2009 to October 2010. NIS America licensed the television anime in July 2012 and rel...
+
+### Boukyaku Battery (TV) 2nd Season Reveals Additional Cast, New Staff, Teaser Promo for Spring 2027
+Sun, 29 Nov 2026 03:33:48 -0800 — https://myanimelist.net/news/74996342?_location=rss
+
+The Boukyaku Battery special event "Boukyaku Festa 2026" Night Game revealed additional cast, new staff, and a teaser promotional video for the second season on Sunday. The anime series adapting Eco Mikawa s baseball manga will premiere on TV Tokyo in April 2027. Cast Shouta Hidaka: Yoshitsugu Matsuoka (Sword Art Online) Ataru Hinomoto: Junya Enoki (Jujutsu Kaisen) Tsuda: Reiji Kawashima (Yozakura-san Chi no Daisakusen) Daiki Nishihara (Boukyaku Battery (TV) animation director) is...
+
+### Dengeki Daisy Reveals Additional Cast, Theme Songs, Second Promo
+Sun, 29 Nov 2026 01:56:10 -0800 — https://myanimelist.net/news/74996152?_location=rss
+
+The stage event for the television anime adaptation of Kyousuke Motomi s Dengeki Daisy manga at the Kitakyushu Pop Culture Festival 2026 Day 2 revealed additional cast, the theme songs, a second promotional video on Sunday. The anime series will run for two consecutive cours beginning on January 9 at 11:30 p.m. on Tokyo MX, Tochigi TV, Gunma TV, and other stations. Cast Kazumasa Andou: Rikiya Koyama (Fate/Zero) Rena Ichinose: Sally Amaki (Needy Girl Overdose) Kiyoshi Hasegawa: Hiiro Ishiba...
+
+### Yozakura-san Chi no Daisakusen 2nd Season Part 2 Reveals Supporting Cast Pair, Character Promo
+Sun, 29 Nov 2026 01:30:48 -0800 — https://myanimelist.net/news/74996119?_location=rss
+
+The official website of the Yozakura-san Chi no Daisakusen (Mission: Yozakura Family) television anime revealed a supporting cast pair, and character promo for the season two part two on Sunday. The second part premiered on October 11 at 5.00 p.m. on MBS/TBS Network, followed by BS Nippon Television and AT-X on October 21. Crystal Noda and Macho Aoki are joining the cast for the Spy Bodybuilding World Championship. Takahiro Nakatsugawa (Ragna Crimson animation director) returns to direct the sec...
 
 ### Free Fire Daybreak Unveils Main Cast, Third Promo
 Sat, 28 Nov 2026 07:11:00 -0800 — https://myanimelist.net/news/74992690?_location=rss
@@ -120,31 +140,16 @@ Sat, 28 Nov 2026 01:05:16 -0800 — https://myanimelist.net/news/74991633?_locat
 
 The Shadow s Gathering 4th Anniversary special livestream event revealed additional cast, staff, a key visual (pictured), and the main trailer for the Kage no Jitsuryokusha ni Naritakute! Movie: Zankyou-hen (The Eminence in Shadow: Lost Echoes) sequel film on Saturday. The movie adapting Daisuke Aizawa s comedy fantasy light novel is scheduled to open in Japanese theaters in May 2027. Cast Cid Kagenou: Seiichirou Yamashita (Horimiya) Beta: Inori Minase (Re:Zero kara Hajimeru Isekai Sei...
 
-### Kaze wo Tsugumono Reveals Additional Staff, Second Promo
-Fri, 27 Nov 2026 03:24:16 -0800 — https://myanimelist.net/news/74987772?_location=rss
-
-The official website of the Kaze wo Tsugumono (Inherit the Winds) original television anime revealed additional staff and the second promotional video on Friday. The anime series is scheduled to premiere on January 10 at 11:30 p.m. on the Agaru Anime programming block on CBC and TBS 28 affiliated stations. Staff: Script: Yutaka Narui Art Director: Yuriko Sera Color Design: Youta Imai (Akujiki Reijou to Kyouketsu Koushaku color setting) Director of Photography: Takahiro Miyata (Shoumetsu To...
-
-### Neko to Ryuu 2nd Season Reveals Additional Cast, Opening Theme, First Promo, Winter 2027 Premiere
-Fri, 27 Nov 2026 01:30:55 -0800 — https://myanimelist.net/news/74987570?_location=rss
-
-The official website for the Neko to Ryuu (The Cat and the Dragon) television anime revealed additional cast, opening theme song, and the first promotional video for the Season 2 on Friday. The second season adapting Amara s fantasy light novel will premiere on Tokyo MX, BS NTV, AT-X, and Yomiuri TV in January 2027. Cast Kururuka: Emiri Iwai (Ghost Concert: Missing Songs) Crow: Satoshi Hino (Champignon no Majo) Yajurou: Katsuyuki Konishi (Kusuriya no Hitorigoto) Boy: Megumi Han (Tefuda ga O...
-
-### Additional Cast for Shuiro no Kamen Announced
-Thu, 26 Nov 2026 21:54:55 -0800 — https://myanimelist.net/news/74987017?_location=rss
-
-The official website for the television anime adaptation of Dr.Poro and Nabana Naba s Shuiro no Kamen (The Vermilion Mask) manga announced five additional cast members on Friday. The anime series began airing on October 10 at 5:30 p.m. on Yomiuri TV and Nippon TV, with the second part will air in April 2027. Cast Kaku: Kazuyuki Okitsu (The Fable) Suzume: Yuu Hayashi (Tokyo Revengers) Biran: Katsuyuki Konishi (Kimetsu no Yaiba) Liberal: Yukana (Code Geass: Hangyaku no Lelouch) Zeguma: Tomok...
-
-### Hinagiku no Jinsei Announces Additional Staff, 2027 Delay
-Thu, 26 Nov 2026 20:40:50 -0800 — https://myanimelist.net/news/74986874?_location=rss
-
-Animation studio ame pippin revealed additional staff members and still images (pictured) for the anime movie adaptation of Banana Yoshimoto s Hinagiku no Jinsei (Daisy s Life) novel on Friday. The anime, previously scheduled for 2026, is now planned for a 2027 opening. Staff Character Design: Izumi Murakami (All You Need Is Kill) Art Director: Tomotaka Kubo (Promare) Visual Development: Batiste Perron (Yoru wa Mijikashi Arukeyo Otome director of photography) In-Between Animation Dire...
-
 ## Otaku USA
 
 _Nothing in the last 48 hours._
 
 ## Anime UK News
+
+### Black Jack: Deluxe Edition Volume 1 Review
+Sun, 29 Nov 2026 10:00:36 +0000 — https://animeuknews.net/2026/11/black-jack-deluxe-edition-volume-1-review/
+
+This first collection looks at the troubled origins of Osamu Tezuka's scarred wonder doctor.
 
 ### Sword of the Demon Hunter Review
 Sat, 28 Nov 2026 10:00:17 +0000 — https://animeuknews.net/2026/11/sword-of-the-demon-hunter-review/
