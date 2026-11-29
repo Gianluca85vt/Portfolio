@@ -39,7 +39,6 @@ artistView:
   misses:
     - "Temporal consistency: faces that change mid-scene and fine lines that garble are frame-to-frame drift, the failure mode generative tools still have and the one a traditional comp does not."
     - "Physics: the trailer shot being singled out reportedly has the cart sitting in front of the horse drawing it, and an error like that survives to release only if nobody in the chain was asked to look at the plate as a plate."
-draft: true
 ---
 
 David Fincher's sequel to *Once Upon a Time... in Hollywood* opened in IMAX
