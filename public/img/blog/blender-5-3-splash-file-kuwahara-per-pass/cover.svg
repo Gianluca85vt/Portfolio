@@ -1,0 +1,24 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1200 900" width="1200" height="900">
+  <defs>
+    <linearGradient id="bg" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0%" stop-color="#18011F"/>
+      <stop offset="100%" stop-color="#BE4C00"/>
+    </linearGradient>
+  </defs>
+  <rect width="1200" height="900" fill="url(#bg)"/>
+  <text x="80" y="130" fill="#FFD79A" font-family="Helvetica, Arial, sans-serif" font-size="32" letter-spacing="6">BLENDER 5.3 SPLASH FILE</text>
+  <text x="80" y="300" fill="#FFFFFF" font-family="Helvetica, Arial, sans-serif" font-size="152" font-weight="bold">One Kuwahara</text>
+  <text x="80" y="400" fill="#FFFFFF" font-family="Helvetica, Arial, sans-serif" font-size="100" font-weight="bold">per pass</text>
+  <g font-family="Helvetica, Arial, sans-serif" font-size="30" fill="#FFD79A">
+    <text x="80" y="492">final frame — silhouettes smear</text>
+    <text x="80" y="537">per pass — brushwork, edges hold</text>
+    <text x="80" y="582">321.4 MB, CC-BY, from OVERGROWN</text>
+  </g>
+  <g opacity="0.92">
+    <rect x="770" y="250" width="110" height="110" fill="#BE4C00"/>
+    <rect x="890" y="250" width="110" height="110" fill="#7621B0"/>
+    <rect x="770" y="370" width="110" height="110" fill="#FFD79A"/>
+    <rect x="890" y="370" width="110" height="110" fill="#18011F"/>
+  </g>
+  <text x="80" y="660" fill="#FFFFFF" opacity="0.55" font-family="Helvetica, Arial, sans-serif" font-size="26">Blender Studio published the scene, not just the picture</text>
+</svg>
