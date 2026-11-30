@@ -1,9 +1,0 @@
-{
-  "slug": "blender-5-3-splash-file-kuwahara-per-pass",
-  "urls": [
-    "https://projects.blender.org/blender/blender/raw/tag/v5.3.0/release/datafiles/splash.png",
-    "https://projects.blender.org/blender/blender/media/tag/v5.3.0/release/datafiles/splash.png"
-  ],
-  "credit": "Blender Studio, OVERGROWN splash artwork shipped in the Blender 5.3 source tree (CC-BY)",
-  "comparison": false
-}
