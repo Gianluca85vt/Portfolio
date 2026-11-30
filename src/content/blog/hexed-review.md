@@ -42,7 +42,6 @@ artistView:
   misses:
     - "World design: reviewers describe Hexe as underexplored, which is the usual fate of a setting that gets a full design bible and a short itinerary."
     - "Sequence design: a palette and a motif this strong want set pieces built around them, and the scores suggest the running time went on a chosen-one plot instead."
-draft: true
 ---
 
 Walt Disney Animation Studios opened an original film in US cinemas on
