@@ -1,55 +1,55 @@
 {
-  "updated": "2026-11-23",
+  "updated": "2026-11-30",
   "search": {
-    "from": "2026-10-24",
-    "to": "2026-11-20",
-    "impressions": 17121,
-    "clicks": 160,
-    "position": 8.2,
+    "from": "2026-10-31",
+    "to": "2026-11-27",
+    "impressions": 15746,
+    "clicks": 154,
+    "position": 8.4,
     "queries": [
       "blender vs websocket",
+      "phasmophobia unity 6",
+      "dlss 5 price",
       "immersion blender for photographers",
-      "unreal engine 6",
-      "paintbridge krita",
       "duke nukem 3d dlss 5",
       "blender 5.3 dispersion",
       "blender painterly shadows",
-      "downtown generator blender",
-      "unity 50k",
+      "paintbridge krita",
       "3ds max vibe coded",
-      "dlss 5 pass count",
-      "is tripo's p2.0 model worth it for quad character retopology?",
-      "dlss 5 price",
-      "substance painter cage",
-      "alien isolation 2 unreal engine 5",
+      "downtown generator blender",
       "blender krita bridge",
-      "rizomuv mcp",
-      "blender 3ds max interface",
-      "blender krita link",
-      "blender krita texture paint",
-      "blender spectral rendering",
+      "is tripo's p2.0 model worth it for quad character retopology?",
+      "dlss 5 pass count",
+      "alien isolation 2 unreal engine 5",
       "dlss 5 cost",
-      "fsr 4.1 xbox series x",
-      "is fsr 4 ai",
+      "phasmo unity 6",
+      "blender 3ds max interface",
+      "blender for photographers 2024",
+      "blender krita link",
+      "blender krita plugin",
+      "blender spectral rendering",
       "mari 8",
-      "true depth blender addon",
-      "tyflow vehicle",
-      "unity bought synty",
-      "unity fellowship",
-      "wildwood frames per second"
+      "metro 2039 path tracing",
+      "phasmophobia unreal engine 6",
+      "procedural city generator blender",
+      "how many frames per second is wildwood",
+      "how long was wildwood in production",
+      "is the painted soul ai",
+      "pawbay review",
+      "clayface makeup"
     ],
     "countries": [
       {
         "name": "United States",
-        "share": 27
-      },
-      {
-        "name": "United Kingdom",
-        "share": 10
+        "share": 25
       },
       {
         "name": "Germany",
-        "share": 7
+        "share": 9
+      },
+      {
+        "name": "United Kingdom",
+        "share": 8
       },
       {
         "name": "Canada",
@@ -66,13 +66,13 @@
     ]
   },
   "archive": {
-    "articles": 318,
-    "craft": 123,
-    "reviews": 49
+    "articles": 325,
+    "craft": 127,
+    "reviews": 51
   },
   "newsletter": {
     "subscribers": 3,
     "openRate": 0
   },
-  "bluesky": 50
+  "bluesky": 54
 }
