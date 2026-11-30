@@ -43,6 +43,11 @@ this on 30 November 2026; Sony's own listing said "in the next few weeks".
 
 ## What Sony built, and what it did not get
 
+<figure>
+  <img src="/img/blog/no-mans-sky-qssr-frame-time-cost/shot-02.jpg" loading="lazy" width="1440" height="810" alt="" />
+  <figcaption>Hello Games, via the official No Man's Sky Steam page</figcaption>
+</figure>
+
 QSSR arrived at the start of October 2026 for the standard PS5, first in Marvel's
 Wolverine and Ghost of Yotei. It is the smaller sibling of PSSR, the upscaler
 that shipped with the PS5 Pro.
