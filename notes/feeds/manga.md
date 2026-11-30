@@ -1,66 +1,66 @@
-# Manga — harvested 2026-11-29T22:53:16.259Z
+# Manga — harvested 2026-11-30T16:11:36.674Z
 
 ## Anime News Network
 
-### From Far Away ‒ Episodes 8-9
-Sun, 29 Nov 2026 13:31:15 -0500 — https://www.animenewsnetwork.com/review/from-far-away/episodes-8-9/.244302
+### STEEL BALL RUN JoJo's Bizarre Adventure ‒ Episode 11
+Mon, 30 Nov 2026 10:30:00 -0500 — https://www.animenewsnetwork.com/review/steel-ball-run-jojo-bizarre-adventure/episode-11/.244284
 
-And so the series' worst kept secret is at last fully in the open.
+The Scary Monsters arc is arguably the highlight of the <i>Steel Ball Run</i> manga’s early storylines, and I’m so happy that the anime got it right!
 
-### Village in the Shade Game Review
-Sun, 29 Nov 2026 12:00:00 -0500 — https://www.animenewsnetwork.com/review/game/village-in-the-shade/.243770
+### Titan Manga Licenses A Nobody's Way Up to an Exploration Hero Manga
+Mon, 30 Nov 2026 10:15:00 -0500 — https://www.animenewsnetwork.com/news/2026-11-30/titan-manga-licenses-a-nobody-way-up-to-an-exploration-hero-manga/.244277
 
-<i>Village in the Shade</i> combines a cozy tale of life in the countryside with something else entirely.
+Terio Teri's manga adaptation of Kaito's light novel series will release in English on June 1
 
-### Japan's Video Game Rankings, November 16-22
-Sun, 29 Nov 2026 11:15:00 -0500 — https://www.animenewsnetwork.com/news/2026-11-29/japan-video-game-rankings-november-16-22/.244293
+### Dragon Quest Monsters: The Withered World Game Review
+Mon, 30 Nov 2026 10:00:00 -0500 — https://www.animenewsnetwork.com/review/game/nintendo-switch-nintendo-switch-2-playstation-5-microsoft-windows-xbox-series-x-and-series-s/dragon-/.244324
 
-<cite>Grand Theft Auto VI</cite> debuts at #1 with 200,759 copies sold
+The monsters are terrific, the leads likable, and the world charming.
 
-### Umineko - When They Cry Visual Novel Gets New Anime
-Sun, 29 Nov 2026 07:09:49 -0500 — https://www.animenewsnetwork.com/news/2026-11-29/umineko-when-they-cry-visual-novel-gets-new-anime/.244297
+### Magic Knight Rayearth ‒ Episode 8
+Mon, 30 Nov 2026 09:30:00 -0500 — https://www.animenewsnetwork.com/review/magic-knight-rayearth/episode-8/.244282
 
-Announced at franchise's event with teaser on Sunday
+Congrats to Rafaga and CLAMP for predicting <i>Black Clover</i> and <i>Mashle</i>.
 
-### Oblivion Battery 2nd Season Anime Debuts in April 2027; More Cast, Teaser Video Revealed
-Sun, 29 Nov 2026 05:30:00 -0500 — https://www.animenewsnetwork.com/news/2026-11-29/oblivion-battery-2nd-season-anime-debuts-in-april-2027-more-cast-teaser-video-revealed/.244289
+### Wandance Manga Goes on Hiatus
+Mon, 30 Nov 2026 09:15:00 -0500 — https://www.animenewsnetwork.com/news/2026-11-30/wandance-manga-goes-on-hiatus/.244296
 
-Yoshitsugu Matsuoka, Junya Enoki, Reiji Kawashima join cast
+Manga's live-action film adaptation opened in Japan on Friday
 
-### Dengeki Daisy Anime's 2nd Trailer Unveils 4 New Cast, Theme Songs, January 9 Debut
-Sun, 29 Nov 2026 04:20:00 -0500 — https://www.animenewsnetwork.com/news/2026-11-29/dengeki-daisy-anime-2nd-trailer-unveils-4-new-cast-theme-songs-january-9-debut/.244290
+### This Week in Mobile Games - I Can't Provide A Translation For That, Dave
+Mon, 30 Nov 2026 09:00:00 -0500 — https://www.animenewsnetwork.com/this-week-in-mobile-games/2026-11-30/.244112
 
-Rikiya Koyama, Sally Amaki, Hiiro Ishibashi, Anna Nagase join anime's cast
+Players of the new <i>Muv-Luv</i> game <i>Girls Garden</i> got an unpleasant surprise on certain platforms this week, plus the return of LADS' catboys!
 
-### Shirokuro's Mobgao Reijō Manga Gets TV 'Light Anime' Starting on January 7
-Sat, 28 Nov 2026 23:04:51 -0500 — https://www.animenewsnetwork.com/news/2026-11-28/shirokuro-mobgao-reijo-manga-gets-tv-light-anime-starting-on-january-7/.244281
+### Romelia War Chronicle ‒ Episode 9
+Mon, 30 Nov 2026 08:30:00 -0500 — https://www.animenewsnetwork.com/review/romelia-war-chronicle/episode-9/.244280
 
-Ayaka Ōhashi stars in series about high schooler with unremarkable face reincarnated as villainess in otome game
+Here we have an episode with absolutely no action or high-flying adventure whatsoever, and yet it is still the most powerful and tragic story that <i>Romelia War Chronicle</i> has yet delivered.
 
-### Pokémon Wind/Wave Starter Plushes Land Next Saturday
-Sat, 28 Nov 2026 23:00:00 -0500 — https://www.animenewsnetwork.com/interest/2026-11-28/pokemon-wind-wave-starter-plushes-land-next-saturday/.244260
+### Kono Light Novel ga Sugoi! Book Reveals 2027 Series Rankings
+Mon, 30 Nov 2026 08:15:00 -0500 — https://www.animenewsnetwork.com/news/2026-11-30/kono-light-novel-ga-sugoi-book-reveals-2027-series-rankings/.244279
 
-Which will be your starter for the next generation?
+<cite>Too Many Losing Heroines!</cite> illustrator Imigimuru ranks #1 illustrator from #2 last year
 
-### Free Fire: Daybreak TV Anime Confirms April 2027 Debut in 2nd Trailer
-Sat, 28 Nov 2026 21:56:33 -0500 — https://www.animenewsnetwork.com/news/2026-11-28/free-fire-daybreak-tv-anime-confirms-april-2027-debut-in-2nd-trailer/.244283
+### 5th Gegege no Kitarō TV Anime Gets New Sequel Short Next Fall
+Mon, 30 Nov 2026 07:39:49 -0500 — https://www.animenewsnetwork.com/news/2026-11-30/5th-gegege-no-kitaro-tv-anime-gets-new-sequel-short-next-fall/.244334
 
-Ken Takahashi directs anime at Candy Box based on battle royale shooting game
+"10st tale" marks TV anime's 20th anniversary with returning lead voice, lead staff
 
-### The Eminence in Shadow: Phantom Echoes Game to Launch on May 13
-Sat, 28 Nov 2026 19:45:45 -0500 — https://www.animenewsnetwork.com/news/2026-11-28/the-eminence-in-shadow-phantom-echoes-game-to-launch-on-may-13/.244274
+### Reincarnated as a Sword Season 2 ‒ Episode 9
+Mon, 30 Nov 2026 07:34:55 -0500 — https://www.animenewsnetwork.com/review/reincarnated-as-a-sword-season-2/episode-9/.244267
 
-Game to run on PS5, Switch 2, PC
+Fran's clashing of swords with Valuza sells the closeness of encounters like this, with attention to detail in their parries, plus showing how others in the battle complicate matters.
 
-### Fuyu Yukimiya Launches Girl Meets Cakeboy Manga
-Sat, 28 Nov 2026 12:30:00 -0500 — https://www.animenewsnetwork.com/news/2026-11-28/fuyu-yukimiya-launches-girl-meets-cakeboy-manga/.243920
+### Netflix to Stream 4 Evangelion Anime Films Worldwide From December 18
+Mon, 30 Nov 2026 07:32:25 -0500 — https://www.animenewsnetwork.com/news/2026-11-30/netflix-to-stream-4-evangelion-anime-films-worldwide-from-december-18/.244331
 
-Series from <cite>Sakura's Dedication</cite> manga creator debuts on December 24
+Netflix to stream <cite>Evangelion: 1.11 You Are (Not) Alone, Evangelion: 2.22 You Can (Not) Advance, Evangelion: 3.33 You Can (Not) Redo, Evangelion: 3.0+1.01: Thrice Upon A Time</cite>
 
-### Samurai Ballerina -L'étoile de Paris en fleur- Anime Movie Review
-Sat, 28 Nov 2026 12:00:00 -0500 — https://www.animenewsnetwork.com/review/samurai-ballerina-letoile-de-paris-en-fleur/anime-movie/.243707
+### Seasons of Books and Keys Game Releases on January 28
+Mon, 30 Nov 2026 07:15:00 -0500 — https://www.animenewsnetwork.com/news/2026-11-30/seasons-of-books-and-keys-game-releases-on-january-28/.244330
 
-It’s essentially “cultural cross-pollination – the anime,” which doesn’t sound initially exciting, but it’s very entertaining!
+'Drama-like adventure' game launches for Switch, PC via Steam
 
 ## Crunchyroll News
 
@@ -68,32 +68,27 @@ _Nothing in the last 48 hours._
 
 ## Anime Corner
 
+### "The Level of Enthusiasm Is Just Crazy": Kagurabachi Anime Shares Production Details at AFA Singapore, Bangkok World Tour Stop Announced
+Mon, 30 Nov 2026 03:39:34 GMT — https://animecorner.me/the-level-of-enthusiasm-is-just-crazy-kagurabachi-anime-shares-production-details-at-afa-singapore-bangkok-world-tour-stop-announced/
+
+The upcoming KAGURABACHI anime held a special panel and advance screening at Anime Festival&hellip;
+
 ### Dengeki Daisy Anime Reveals New Trailer, Theme Songs, Additional Cast
 Sun, 29 Nov 2026 09:48:24 GMT — https://animecorner.me/dengeki-daisy-anime-reveals-new-trailer-theme-songs-additional-cast/
 
 Dengeki Daisy anime revealed a new trailer, the opening and ending theme song artists&hellip;
 
-### Medaka Kuroiwa Is Impervious to My Charms Season 2 Unveils New Visual, Trailer, Theme Song Artists
-Sat, 28 Nov 2026 11:56:32 GMT — https://animecorner.me/medaka-kuroiwa-is-impervious-to-my-charms-season-2-unveils-new-visual-trailer-theme-song-artists/
-
-Medaka Kuroiwa Is Impervious to My Charms Season 2 unveiled a new visual and&hellip;
-
-### Noa Is My Senior and My Friend Anime Unveils Teaser Trailer
-Sat, 28 Nov 2026 11:44:13 GMT — https://animecorner.me/noa-is-my-senior-and-my-friend-anime-unveils-teaser-trailer/
-
-Noa Is My Senior and My Friend anime unveiled a teaser trailer on Saturday.&hellip;
-
-### LiSA and Tatsuhisa Suzuki Announce Divorce
-Sat, 28 Nov 2026 10:47:48 GMT — https://animecorner.me/lisa-and-tatsuhisa-suzuki-announce-divorce/
-
-Japanese singer and artist LiSA and voice actor Tatsuhisa Suzuki released a statement on&hellip;
-
-### The Eminence in Shadow: Lost Echoes Reveals Main Visual and Trailer, HIDIVE Confirms 2027 Release and Ongoing Production
-Sat, 28 Nov 2026 09:00:00 GMT — https://animecorner.me/the-eminence-in-shadow-lost-echoes-reveals-main-visual-and-trailer-hidive-confirms-2027-release-and-ongoing-production/
-
-The Eminence in Shadow: Lost Echoes reveals new main visual and trailer, HIDIVE confirms it will distribute the anime film internationally in 2027.
-
 ## MyAnimeList News
+
+### Manga 30-sai made Doutei dato Mahoutsukai ni Nareru Rashii Concludes with 17th Volume
+Mon, 30 Nov 2026 05:27:32 -0800 — https://myanimelist.net/news/75001506?_location=rss
+
+The official X account for author Yuu Toyota announced on Monday that the 30-sai made Doutei dato Mahoutsukai ni Nareru Rashii (Cherry Magic! Thirty Years of Virginity Can Make You a Wizard?!) manga will end with its 17th volume, scheduled to be released on April 22, 2027. The final volume will feature additional pages, with all pages newly drawn. Toyota expressed her gratitude to readers who have supported the series over the years and revealed that she is planning various things for the final...
+
+### Bai Ri Cheng Wang Reveals Japanese Dub Cast, Main Staff, Teaser Promo for Winter 2027
+Mon, 30 Nov 2026 03:27:56 -0800 — https://myanimelist.net/news/75001330?_location=rss
+
+Television broadcast company Fuji TV opened an official website for the Chinese original web anime titled Bai Ri Cheng Wang (Crowned in a Hundred Days) on Monday, revealing the Japanese dub cast, main staff, a key visual (pictured), and teaser promotional video. The anime series will premiere under the Japanese title Ore ga 100-nichi de Ou ni Naru on BS Fuji at 12:30 a.m. on January 13, 2027. Cast Xiaoming: Kouhei Amasaki (Tokidoki Bosotto Russia-go de Dereru Tonari no Alya-san) Lie: Hiro Shimon...
 
 ### Kono Light Novel ga Sugoi! 2027 Rankings Revealed
 Sun, 29 Nov 2026 06:55:44 -0800 — https://myanimelist.net/news/74996933?_location=rss
@@ -120,44 +115,19 @@ Sun, 29 Nov 2026 01:30:48 -0800 — https://myanimelist.net/news/74996119?_locat
 
 The official website of the Yozakura-san Chi no Daisakusen (Mission: Yozakura Family) television anime revealed a supporting cast pair, a key visual (pictured), and character promo for the season two part two on Sunday. The second part premiered on October 11 at 5.00 p.m. on MBS/TBS Network, followed by BS Nippon Television and AT-X on October 21. Crystal Noda and Macho Aoki are joining the cast for the Spy Bodybuilding World Championship. Takahiro Nakatsugawa (Ragna Crimson animation director)...
 
-### Free Fire Daybreak Unveils Main Cast, Third Promo
-Sat, 28 Nov 2026 07:11:00 -0800 — https://myanimelist.net/news/74992690?_location=rss
-
-The Free Fire World Series Global Finals 2026 event revealed the main cast and a third promotional video for the television anime Free Fire Daybreak on Saturday. The anime series will premiere in April 2027. Voice actors Kana Ichinose (Sousou no Frieren) and Seiichirou Yamashita (Kage no Jitsuryokusha ni Naritakute!) are starring as Kelly and Hayato, respectively. Ken Takahashi is directing the anime at Studio CANDY BOX, with Hotaru Asafuji (Azur Lane: Bisoku Zenshin! Ni!!) handling the series...
-
-### Singer LiSA and Voice Actor Tatsuhisa Suzuki Announce Divorce
-Sat, 28 Nov 2026 03:34:09 -0800 — https://myanimelist.net/news/74991913?_location=rss
-
-Singer LiSA and voice actor Tatsuhisa Suzuki announced on Saturday that they have divorced after nearly seven years of marriage. The announcements were made through separate statements on their respective official websites. In her statement, LiSA wrote, "After repeated discussions based on mutual respect and consideration, this is the conclusion we reached together." She also expressed her gratitude to Suzuki, saying, "I am sincerely grateful for all the efforts he has made for o...
-
-### LONA Announces Additional Cast
-Sat, 28 Nov 2026 02:57:48 -0800 — https://myanimelist.net/news/74991843?_location=rss
-
-The official website for the LONA (Laboratory of Optics and Neural Analysis) original television anime announced additional cast on Saturday. The sci-fi original anime is scheduled to premiere in April 2027 on 28 MBS and TBS-affiliated stations in the Super Animeism TURBO programming block. Cast Yamabuki: Hirofumi Nojima (Hidarikiki no Eren) Raimu: Shouya Chiba (Kill Ao) Negishi: Cho (Trigun Stargaze) Ginnezu: Junichi Suwabe (Black Torch) Benifuji: Asaki Yuikawa (Eris no Seihai) Kujirai: Hiroki...
-
-### Kidou Senshi Gundam SEED Freedom Zero Reveals Production Staff, Theme Song, Main Trailer
-Sat, 28 Nov 2026 02:02:20 -0800 — https://myanimelist.net/news/74991767?_location=rss
-
-The official website for the Kidou Senshi Gundam SEED Freedom Zero (Mobile Suit Gundam SEED Freedom Zero) revealed production staff, theme songs, a main visual (pictured), and the main promotional video on Saturday. The prequel anime movie to Kidou Senshi Gundam SEED Freedom (Mobile Suit Gundam SEED Freedom) is scheduled to premiere in Japanese theaters on January 15, 2027. Staff Director: Mitsuo Fukuda (Kidou Senshi Gundam SEED Freedom) Screenplay: Mitsuo Fukuda, Chiaki Morosawa (Kidou Senshi G...
-
-### Kage no Jitsuryokusha ni Naritakute! Movie: Zankyou-hen Reveals Additional Cast, Staff, Main Trailer, May 2027 Premiere
-Sat, 28 Nov 2026 01:05:16 -0800 — https://myanimelist.net/news/74991633?_location=rss
-
-The Shadow s Gathering 4th Anniversary special livestream event revealed additional cast, staff, a key visual (pictured), and the main trailer for the Kage no Jitsuryokusha ni Naritakute! Movie: Zankyou-hen (The Eminence in Shadow: Lost Echoes) sequel film on Saturday. The movie adapting Daisuke Aizawa s comedy fantasy light novel is scheduled to open in Japanese theaters in May 2027. Cast Cid Kagenou: Seiichirou Yamashita (Horimiya) Beta: Inori Minase (Re:Zero kara Hajimeru Isekai Sei...
-
 ## Otaku USA
 
 _Nothing in the last 48 hours._
 
 ## Anime UK News
 
+### Stalker Stalks Stalker Volume 1 Review
+Mon, 30 Nov 2026 10:00:00 +0000 — https://animeuknews.net/2026/11/stalker-stalks-stalker-volume-1-review/
+
+Hachimori’s stalking Mitsunaga, Mitsunaga’s got a crush on Taté but Taté’s stalking Hachimori. How will it all work out? A sparkling new comedy BL manga about university days…
+
 ### Black Jack: Deluxe Edition Volume 1 Review
 Sun, 29 Nov 2026 10:00:36 +0000 — https://animeuknews.net/2026/11/black-jack-deluxe-edition-volume-1-review/
 
 This first collection looks at the troubled origins of Osamu Tezuka's scarred wonder doctor.
-
-### Sword of the Demon Hunter Review
-Sat, 28 Nov 2026 10:00:17 +0000 — https://animeuknews.net/2026/11/sword-of-the-demon-hunter-review/
-
-Broken oaths. Demons. Cursed Prophecies. A tragic hero on an endless quest.
 
