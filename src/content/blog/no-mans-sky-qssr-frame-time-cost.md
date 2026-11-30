@@ -21,7 +21,6 @@ artistView:
   misses:
     - "Performance: around 4.4ms at 4K output, per Digital Foundry's Wolverine testing, is a quarter of a 60fps frame spent on pixels that were never rendered."
     - "Consistency: Ghost of Yotei's performance mode reportedly came out almost level with its stock FSR 3 path, so a studio cannot promise the upgrade in advance of testing it."
-draft: true
 ---
 
 Upscaling is never free, and on a base PS5 you can now see the invoice. Digital
