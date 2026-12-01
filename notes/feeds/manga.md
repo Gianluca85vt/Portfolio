@@ -1,66 +1,66 @@
-# Manga — harvested 2026-11-30T16:11:36.674Z
+# Manga — harvested 2026-12-01T07:16:56.870Z
 
 ## Anime News Network
 
-### STEEL BALL RUN JoJo's Bizarre Adventure ‒ Episode 11
-Mon, 30 Nov 2026 10:30:00 -0500 — https://www.animenewsnetwork.com/review/steel-ball-run-jojo-bizarre-adventure/episode-11/.244284
+### Sonic Racing: Crossworlds Game Parodies Grand Theft Auto VI Box Art
+Mon, 30 Nov 2026 23:59:00 -0500 — https://www.animenewsnetwork.com/interest/2026-11-30/sonic-racing-crossworlds-game-parodies-grand-theft-auto-vi-box-art/.244310
 
-The Scary Monsters arc is arguably the highlight of the <i>Steel Ball Run</i> manga’s early storylines, and I’m so happy that the anime got it right!
+Grand Theft Chaos Emerald
 
-### Titan Manga Licenses A Nobody's Way Up to an Exploration Hero Manga
-Mon, 30 Nov 2026 10:15:00 -0500 — https://www.animenewsnetwork.com/news/2026-11-30/titan-manga-licenses-a-nobody-way-up-to-an-exploration-hero-manga/.244277
+### Neko Neko Sangokushi Manga by Meow Meow Japanese History's Kenji Sonishi Gets TV Anime
+Mon, 30 Nov 2026 23:41:16 -0500 — https://www.animenewsnetwork.com/news/2026-11-30/neko-neko-sangokushi-manga-by-meow-meow-japanese-history-kenji-sonishi-gets-tv-anime/.244350
 
-Terio Teri's manga adaptation of Kaito's light novel series will release in English on June 1
+Anime with cats as characters of <cite>Romance of the Three Kingdoms</cite> debuts on January 18
 
-### Dragon Quest Monsters: The Withered World Game Review
-Mon, 30 Nov 2026 10:00:00 -0500 — https://www.animenewsnetwork.com/review/game/nintendo-switch-nintendo-switch-2-playstation-5-microsoft-windows-xbox-series-x-and-series-s/dragon-/.244324
+### Crunchyroll's Anime Nights Screens The Guy She Was Interested In Wasn't a Guy at All, More on December 14
+Mon, 30 Nov 2026 21:56:55 -0500 — https://www.animenewsnetwork.com/news/2026-11-30/crunchyroll-anime-nights-screens-the-guy-she-was-interested-in-wasnt-a-guy-at-all-more-on-december-/.244341
 
-The monsters are terrific, the leads likable, and the world charming.
+<cite>MASHLE: MAGIC AND MUSCLES</cite>, <cite>Sekiro: No Defeat</cite>, <cite>The World's Finest Assassin</cite>, more to also screen at event
 
-### Magic Knight Rayearth ‒ Episode 8
-Mon, 30 Nov 2026 09:30:00 -0500 — https://www.animenewsnetwork.com/review/magic-knight-rayearth/episode-8/.244282
+### Supernatural Comedy Boys-Love Manga My Noisy Roommate Gets Live-Action Series
+Mon, 30 Nov 2026 21:33:29 -0500 — https://www.animenewsnetwork.com/news/2026-11-30/supernatural-comedy-boys-love-manga-my-noisy-roommate-gets-live-action-series/.244346
 
-Congrats to Rafaga and CLAMP for predicting <i>Black Clover</i> and <i>Mashle</i>.
+Series based on Kaho Ozaki's manga debuts in January 2027
 
-### Wandance Manga Goes on Hiatus
-Mon, 30 Nov 2026 09:15:00 -0500 — https://www.animenewsnetwork.com/news/2026-11-30/wandance-manga-goes-on-hiatus/.244296
+### Live-Action Mashle: Magic and Muscles Film's Teaser Unveils More Cast
+Mon, 30 Nov 2026 19:31:34 -0500 — https://www.animenewsnetwork.com/news/2026-11-30/live-action-mashle-magic-and-muscles-film-teaser-unveils-more-cast/.244342
 
-Manga's live-action film adaptation opened in Japan on Friday
+Mamoru Miyano, 16 others join cast of March 19 film
 
-### This Week in Mobile Games - I Can't Provide A Translation For That, Dave
-Mon, 30 Nov 2026 09:00:00 -0500 — https://www.animenewsnetwork.com/this-week-in-mobile-games/2026-11-30/.244112
+### Hello, I Am a Witch and My Crush Wants Me to Make a Love Potion! ‒ Episodes 8-9
+Mon, 30 Nov 2026 17:30:00 -0500 — https://www.animenewsnetwork.com/review/hello-i-am-a-witch-and-my-crush-wants-me-to-make-a-love-potion/episodes-8-9/.244337
 
-Players of the new <i>Muv-Luv</i> game <i>Girls Garden</i> got an unpleasant surprise on certain platforms this week, plus the return of LADS' catboys!
+I'm not sure if there's anything sadder this season than Billaura riding off to be married with the bottle of love potion in her hand.
 
-### Romelia War Chronicle ‒ Episode 9
-Mon, 30 Nov 2026 08:30:00 -0500 — https://www.animenewsnetwork.com/review/romelia-war-chronicle/episode-9/.244280
+### Blue Box Season 2 ‒ Episode 8
+Mon, 30 Nov 2026 16:30:00 -0500 — https://www.animenewsnetwork.com/review/blue-box-season-2/episode-8/.244309
 
-Here we have an episode with absolutely no action or high-flying adventure whatsoever, and yet it is still the most powerful and tragic story that <i>Romelia War Chronicle</i> has yet delivered.
+At its best, this show has always been able to evoke the rosy, magic-hour glow of unbridled and youthful romance. This episode is nothing if not <i>Blue Box</i> at its absolute best.
 
-### Kono Light Novel ga Sugoi! Book Reveals 2027 Series Rankings
-Mon, 30 Nov 2026 08:15:00 -0500 — https://www.animenewsnetwork.com/news/2026-11-30/kono-light-novel-ga-sugoi-book-reveals-2027-series-rankings/.244279
+### Ranma ½ Season 3 ‒ Episode 9
+Mon, 30 Nov 2026 15:30:00 -0500 — https://www.animenewsnetwork.com/review/ranma-season-3/episode-9/.244308
 
-<cite>Too Many Losing Heroines!</cite> illustrator Imigimuru ranks #1 illustrator from #2 last year
+Any normal girl would likely be killed by Ryoga’s rough-housing.
 
-### 5th Gegege no Kitarō TV Anime Gets New Sequel Short Next Fall
-Mon, 30 Nov 2026 07:39:49 -0500 — https://www.animenewsnetwork.com/news/2026-11-30/5th-gegege-no-kitaro-tv-anime-gets-new-sequel-short-next-fall/.244334
+### Firefly Wedding ‒ Episode 8
+Mon, 30 Nov 2026 14:30:00 -0500 — https://www.animenewsnetwork.com/review/firefly-wedding/episode-8/.244304
 
-"10st tale" marks TV anime's 20th anniversary with returning lead voice, lead staff
+Shinpei has no intention of letting the two get off the island.
 
-### Reincarnated as a Sword Season 2 ‒ Episode 9
-Mon, 30 Nov 2026 07:34:55 -0500 — https://www.animenewsnetwork.com/review/reincarnated-as-a-sword-season-2/episode-9/.244267
+### FX Fighter Kurumi-chan ‒ Episode 9
+Mon, 30 Nov 2026 13:30:00 -0500 — https://www.animenewsnetwork.com/review/fx-fighter-kurumi-chan/episode-9/.244292
 
-Fran's clashing of swords with Valuza sells the closeness of encounters like this, with attention to detail in their parries, plus showing how others in the battle complicate matters.
+Someone has to lose so the winners can look more impressive, and as someone who specifically isn't the main character, Mebuki is the perfect choice. She's the goddamn Krillin of the foreign exchange fighting show.
 
-### Netflix to Stream 4 Evangelion Anime Films Worldwide From December 18
-Mon, 30 Nov 2026 07:32:25 -0500 — https://www.animenewsnetwork.com/news/2026-11-30/netflix-to-stream-4-evangelion-anime-films-worldwide-from-december-18/.244331
+### The Ramparts of Ice Season 2 ‒ Episode 23
+Mon, 30 Nov 2026 12:30:00 -0500 — https://www.animenewsnetwork.com/review/the-ramparts-of-ice-season-2/episode-23/.244291
 
-Netflix to stream <cite>Evangelion: 1.11 You Are (Not) Alone, Evangelion: 2.22 You Can (Not) Advance, Evangelion: 3.33 You Can (Not) Redo, Evangelion: 3.0+1.01: Thrice Upon A Time</cite>
+I'm worried that this show doesn't have its priorities straight.
 
-### Seasons of Books and Keys Game Releases on January 28
-Mon, 30 Nov 2026 07:15:00 -0500 — https://www.animenewsnetwork.com/news/2026-11-30/seasons-of-books-and-keys-game-releases-on-january-28/.244330
+### Cross Infinite World Licenses 'I Sell One-Night Dreams, So Why Does the Hero Want Forever?' 3 More Light Novels
+Mon, 30 Nov 2026 12:15:00 -0500 — https://www.animenewsnetwork.com/news/2026-11-30/cross-infinite-world-licenses-i-sell-one-night-dreams-so-why-does-the-hero-want-forever-3-more-/.244332
 
-'Drama-like adventure' game launches for Switch, PC via Steam
+<cite>The Twilight Witch and the Daybreak Knight, We'll Make Her King!, The Banished Saint and the Cursed Wolf's Foodie Frontier Life</cite> also licensed
 
 ## Crunchyroll News
 
@@ -80,6 +80,11 @@ Dengeki Daisy anime revealed a new trailer, the opening and ending theme song ar
 
 ## MyAnimeList News
 
+### Gegege no Kitarou 5th Season Gets Sequel Short in Fall 2027
+Mon, 30 Nov 2026 08:37:14 -0800 — https://myanimelist.net/news/75002000?_location=rss
+
+Toei Animation announced during the GeGeGe Ki 2026 event on Monday that a new sequel short anime to Season 5, titled Kaette Kita GeGeGe no Kitarou: Hyakuichi Monogatari (GeGeGe no Kitaro Returns: The 101st Episode) is in production. The event also revealed the returning lead cast, production staff, a teaser visual (pictured above), and a teaser promotional video. The short anime, based on Shigeru Mizuki s horror comedy manga, will depict events following the 100th episode of the fifth seas...
+
 ### Manga 30-sai made Doutei dato Mahoutsukai ni Nareru Rashii Concludes with 17th Volume
 Mon, 30 Nov 2026 05:27:32 -0800 — https://myanimelist.net/news/75001506?_location=rss
 
@@ -88,7 +93,7 @@ The official X account for author Yuu Toyota announced on Monday that the 30-sai
 ### Bai Ri Cheng Wang Reveals Japanese Dub Cast, Main Staff, Teaser Promo for Winter 2027
 Mon, 30 Nov 2026 03:27:56 -0800 — https://myanimelist.net/news/75001330?_location=rss
 
-Television broadcast company Fuji TV opened an official website for the Chinese original web anime titled Bai Ri Cheng Wang (Crowned in a Hundred Days) on Monday, revealing the Japanese dub cast, main staff, a key visual (pictured), and teaser promotional video. The anime series will premiere under the Japanese title Ore ga 100-nichi de Ou ni Naru on BS Fuji at 12:30 a.m. on January 13, 2027. Cast Xiaoming: Kouhei Amasaki (Tokidoki Bosotto Russia-go de Dereru Tonari no Alya-san) Lie: Hiro Shimon...
+Television broadcast company Fuji TV opened an official website for the Chinese original web anime titled Bai Ri Cheng Wang (Crowned in a Hundred Days) on Monday, revealing the Japanese dub cast, main staff, a key visual (pictured), and teaser promotional video. The anime series will premiere under the Japanese title Ore ga 100-nichi de Ou ni Naru on January 7 at 1:15 a.m. on Fuji TV s B8station, followed by BS Fuji on January 13. Cast Xiaoming: Kouhei Amasaki (Tokidoki Bosotto Russia-go de...
 
 ### Kono Light Novel ga Sugoi! 2027 Rankings Revealed
 Sun, 29 Nov 2026 06:55:44 -0800 — https://myanimelist.net/news/74996933?_location=rss
