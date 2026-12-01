@@ -1,0 +1,6 @@
+MetaHuman for Blender, via the project's own documentation
+
+- /img/blog/metahuman-blender-riglogic-face-rig/shot-01.jpg
+- /img/blog/metahuman-blender-riglogic-face-rig/shot-02.jpg
+- /img/blog/metahuman-blender-riglogic-face-rig/shot-03.jpg
+- /img/blog/metahuman-blender-riglogic-face-rig/shot-04.jpg

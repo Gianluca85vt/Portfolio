@@ -39,6 +39,11 @@ GitHub, under an MIT licence, in a repository called
 
 ## What was actually locked
 
+<figure>
+  <img src="/img/blog/metahuman-blender-riglogic-face-rig/shot-02.jpg" loading="lazy" width="1440" height="810" alt="" />
+  <figcaption>MetaHuman for Blender, via the project's own documentation</figcaption>
+</figure>
+
 A MetaHuman face is two things. There is a DNA file, which holds the
 calibration for that specific head — the joint positions, the blendshape
 targets, the per-character deltas that make this face this face. And there is
