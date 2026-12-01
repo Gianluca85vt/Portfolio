@@ -18,7 +18,6 @@ artistView:
     - "Schedule: twenty finished minutes have been touring conventions since July 2026 for an April 2027 broadcast, which is a production carrying slack. Slack is what keeps drawings on model in episode nine."
   misses:
     - "Evidence: the same twenty minutes is all anyone outside the studio has seen in five months, so nothing about whether the show sustains that density past episode one can be judged from here."
-draft: true
 ---
 
 Tetsuya Takeuchi built his reputation on people putting on coats.
