@@ -43,7 +43,6 @@ artistView:
   misses:
     - "Level design: reviewers describe maps without meaningful environmental interaction, so late fights collapse into one mass. Cover, chokepoints and destructible scenery are what break a blob apart, and their absence shows."
     - "Performance: published figures range from rock solid to sub-30fps at 4K with DLSS on. Upscaling cannot help a frame bound on unit simulation and draw submission, which is where a big RTS battle lives."
-draft: true
 ---
 
 Ten published verdicts, a 3.3-point spread, and the thing reviewers cannot
