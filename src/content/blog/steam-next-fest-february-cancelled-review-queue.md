@@ -19,7 +19,6 @@ artistView:
   misses:
     - "Discovery: the top-50 list is ordered by unique players, which measures what got clicked, not what was good. Valve is reworking merchandising around a signal that already favours whatever sat highest on the opening page."
     - "Planning: eight weeks' notice lands on teams whose build schedule, trailer and contractor invoices were dated to a fest that no longer exists, and no replacement event was offered."
-draft: true
 ---
 
 A queue is a production constraint before it is a policy problem, and I read
