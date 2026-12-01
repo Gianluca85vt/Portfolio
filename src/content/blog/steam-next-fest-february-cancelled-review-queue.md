@@ -43,6 +43,11 @@ it carries.
 
 ## What Valve said, and what the coverage said
 
+<figure>
+  <img src="/img/blog/steam-next-fest-february-cancelled-review-queue/shot-02.jpg" loading="lazy" width="1440" height="810" alt="" />
+  <figcaption>Funcore Games / 2P Games, via the official Steam page for Worst Class Ever</figcaption>
+</figure>
+
 The wire framing is that Next Fest drowned in AI slop. The October fest, which
 ran 19 to 26 October 2026, carried more than 8,000 demos, and plenty of people
 who tried to shop it came away describing a storefront they could not navigate.
