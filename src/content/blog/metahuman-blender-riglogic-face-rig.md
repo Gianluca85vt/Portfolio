@@ -20,7 +20,6 @@ artistView:
     - "Round trip: the handoff is a DNA file, an FBX and an import script, so the character is reassembled rather than linked. A change upstream in Creator means doing the assembly again."
     - "Grooms: hair authored in Blender for Unreal's strand renderer gets previewed in Cycles, so the artist is judging a look the target engine will not reproduce."
     - "Maturity: the newer of the two add-ons went up with a single commit and almost no community around it, which is thin ground for a character you have to deliver."
-draft: true
 ---
 
 Import a MetaHuman head into Blender the obvious way and you get a corpse. The
