@@ -1,0 +1,12 @@
+{
+  "slug": "metahuman-blender-riglogic-face-rig",
+  "urls": [
+    "https://raw.githubusercontent.com/kvriel/MetaHumanForBlender/main/docs/images/face_board.jpg",
+    "https://raw.githubusercontent.com/kvriel/MetaHumanForBlender/main/docs/images/body_rig.jpg",
+    "https://raw.githubusercontent.com/kvriel/MetaHumanForBlender/main/docs/images/wrinkle_maps.jpg",
+    "https://raw.githubusercontent.com/kvriel/MetaHumanForBlender/main/docs/images/howto/assembler.jpg",
+    "https://raw.githubusercontent.com/kvriel/MetaHumanForBlender/main/docs/images/howto/groom.jpg"
+  ],
+  "credit": "MetaHuman for Blender, via the project's own documentation",
+  "comparison": false
+}
