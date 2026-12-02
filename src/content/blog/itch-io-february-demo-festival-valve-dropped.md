@@ -17,7 +17,6 @@ artistView:
   misses:
     - "Discovery: a homepage takeover says what the platform is promoting this week, and nothing on itch mails the person who clicked follow in February when the game finally ships in October."
     - "Measurement: a download count tells a team how many people started the build and nothing about where they put it down, which is the number a demo is built to produce."
-draft: true
 ---
 
 A demo is not the game with the last two thirds deleted. It is a separate build
