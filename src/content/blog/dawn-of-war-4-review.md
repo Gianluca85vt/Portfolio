@@ -49,7 +49,6 @@ artistView:
   misses:
     - "Animation: multiple reviewers flag model bugs and animation glitches at launch, the usual tell that the rig and state-machine pass got squeezed at the end of a delayed schedule."
     - "Performance: of every aspect players scored on launch week, this is the lowest, on a game already pushed back once explicitly for optimisation."
-draft: true
 ---
 
 Relic Entertainment built the first three of these. Not this one.
