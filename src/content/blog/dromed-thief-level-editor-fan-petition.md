@@ -16,7 +16,6 @@ artistView:
     - "Level design: Thief's spaces read as acoustic volumes before they read as geometry, and that only happens when the tool makes a designer think about sound while the walls are going up."
   misses:
     - "Pipeline: the editor build on the Thief II retail discs was already out of date when it shipped, so maintenance landed on volunteers who had no access to the source."
-draft: true
 ---
 
 Game Developer's Classic Tools Retrospective got to DromEd yesterday, 1 December
