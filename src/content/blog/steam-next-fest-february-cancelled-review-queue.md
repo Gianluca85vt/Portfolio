@@ -21,6 +21,8 @@ artistView:
     - "Planning: eight weeks' notice lands on teams whose build schedule, trailer and contractor invoices were dated to a fest that no longer exists, and no replacement event was offered."
 ---
 
+**Update, 2 December:** the line below about no replacement event is out of date. itch.io has announced a festival for unreleased games and demos in late February, with submissions closing on 15 February — [what it picks up, and what stays on Steam](/blog/itch-io-february-demo-festival-valve-dropped).
+
 A queue is a production constraint before it is a policy problem, and I read
 Valve's note on Monday the way I read any pipeline that has stopped keeping its
 own promises. February's Steam Next Fest is off. It had been on the calendar for
