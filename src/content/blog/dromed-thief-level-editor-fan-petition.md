@@ -33,6 +33,11 @@ editor. That is a strange afterlife.
 
 ## The editor ran the game
 
+<figure>
+  <img src="/img/blog/dromed-thief-level-editor-fan-petition/shot-02.jpg" loading="lazy" width="1440" height="810" alt="" />
+  <figcaption>Thief Gold, Looking Glass Studios, via the official Steam page</figcaption>
+</figure>
+
 DromEd sits on the Dark Engine rather than beside it. That sounds like an
 implementation note and it is the whole reason the Thief levels feel the way
 they do.
