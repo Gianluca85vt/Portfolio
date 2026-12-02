@@ -1,4 +1,4 @@
-# Source feeds — harvested 2026-12-01T07:16:56.870Z
+# Source feeds — harvested 2026-12-02T04:59:24.139Z
 
 Fetched by GitHub Actions, which is not behind the writer's egress proxy.
 One file per category. Each item is what the publisher syndicates in its
@@ -13,7 +13,7 @@ own feed: headline, link, date, and their summary.
 
 Already aired, so a round-up rather than a preview:
 
-- Push Square — Here Are the 28 Games That ll Lose to a Gacha Game in The Game Awards Player s Voice
+- 80.lv — The Game Awards Invites Players To Choose Their Game Of The Year
 
 > **A dated showcase gets two articles, not one.** A preview before it
 > airs, carrying the stream link and the start time in Italian time, and a
@@ -23,10 +23,10 @@ Already aired, so a round-up rather than a preview:
 
 ## Editorial mix — what the archive owes
 
-**Write Manga and anime next.** 5 articles have gone out since the last one.
+Both quotas are being met. Write whatever the day deserves.
 
-- **Manga and anime** — BROKEN. 5 articles since the last one; quota is one in 6. 26 in the archive of 326.
-- **Film & TV** — on track. 1 article since the last one; quota is one in 8, never worse than one in 10. 34 in the archive of 326.
+- **Film & TV** — on track. 5 articles since the last one; quota is one in 8, never worse than one in 10. 34 in the archive of 330.
+- **Manga and anime** — on track. 2 articles since the last one; quota is one in 6. 27 in the archive of 330.
 
 The run is what counts, not the percentage: a burst last month does not
 excuse thirty in a row without one. If a category is owed and the feeds
@@ -35,13 +35,13 @@ silently skipping it.
 
 ## Feeds
 
-- [Manga](manga.md) **owed** — 24 items
-- [Games](games.md) — 83 items
+- [Games](games.md) — 99 items
 - [Tech](tech.md) — 82 items
-- [3D](3d.md) — 21 items
-- [AI](ai.md) — 8 items
-- [Film & TV](film-tv.md) — 64 items
+- [3D](3d.md) — 20 items
+- [AI](ai.md) — 10 items
+- [Manga](manga.md) — 32 items
+- [Film & TV](film-tv.md) — 67 items
 
-Total: 282 items.
+Total: 310 items.
 
 Feeds that did not answer: VentureBeat AI (HTTP 429).

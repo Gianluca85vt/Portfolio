@@ -1,29 +1,27 @@
-# AI — harvested 2026-12-01T07:16:56.870Z
+# AI — harvested 2026-12-02T04:59:24.139Z
 
 ## OpenAI
+
+### OpenAI and AWS expand partnership at re:Invent
+Tue, 01 Dec 2026 16:30:00 GMT — https://openai.com/index/openai-aws-reinvent-2026
+
+OpenAI and AWS are expanding their partnership to help enterprises strengthen cyber defenses and bring AI into production.
 
 ### Netomi unlocks the agentic web for the enterprise
 Mon, 30 Nov 2026 08:00:00 GMT — https://openai.com/business/customer-stories/netomi-2026
 
 Netomi’s Agentic Digital Experience Studio uses OpenAI’s frontier intelligence to shape a brand’s digital world as each customer explores it.
 
-### People must remain in control of the future
-Mon, 30 Nov 2026 00:00:00 GMT — https://openai.com/index/people-must-remain-in-control-of-the-future
-
-OpenAI proposes a starting point for shared AI safety standards to help ensure people remain in control as AI becomes more capable.
-
-### Smart Biz iT builds a cyber coach for small businesses with dots
-Mon, 30 Nov 2026 00:00:00 GMT — https://openai.com/business/customer-stories/smart-biz-it-dots
-
-Founder Shawn Thornton’s dot coordinates tasks and follow-ups and catches issues, helping his small team serve clients while developing SecuriNav.
-
 ## Hugging Face
+
+### Introducing DR Tulu 2: An open deep research agent trained in diverse simulated environments
+Tue, 01 Dec 2026 15:56:55 GMT — https://huggingface.co/blog/allenai/dr-tulu2
+
+### Harness Engineering Through Configuration: What VAKRA Taught CUGA
+Tue, 01 Dec 2026 15:50:26 GMT — https://huggingface.co/blog/ibm-research/cuga-lessons-from-vakra
 
 ### State of Open Source on Hugging Face: Fall 2026
 Mon, 30 Nov 2026 22:15:02 GMT — https://huggingface.co/blog/huggingface/state-of-os-hf-fall-2026
-
-### Introducing Olmicro: Small, efficient hybrid models built in the open
-Mon, 30 Nov 2026 16:17:39 GMT — https://huggingface.co/blog/allenai/olmicro
 
 ### Granite Docling V2: Compact Vision-Language Models for End-to-End Document Conversion
 Mon, 30 Nov 2026 15:10:01 GMT — https://huggingface.co/blog/ibm-granite/granite-docling-v2-compact-vision-language-models
@@ -36,7 +34,13 @@ Mon, 30 Nov 2026 11:16:32 GMT — https://huggingface.co/blog/Arm/edge-ai-in-won
 
 ## Google DeepMind
 
-_Nothing in the last 48 hours._
+### CellGemma: Predicting cell responses to help accelerate cancer research
+Tue, 01 Dec 2026 17:01:46 +0000 — https://deepmind.google/blog/cellgemma-predicting-cell-responses-to-help-accelerate-cancer-research/
+
+### Accurate scientific data curation and citation verification with Google Antigravity
+Tue, 01 Dec 2026 16:58:29 +0000 — https://deepmind.google/blog/scientific-data-curation-citation-verification-with-google-antigravity/
+
+New Scientific Literature customizations to turn papers into datasets and verified manuscripts.
 
 ## VentureBeat AI
 
