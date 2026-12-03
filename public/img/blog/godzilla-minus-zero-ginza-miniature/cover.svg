@@ -1,0 +1,17 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1200 900" width="1200" height="900" role="img" aria-label="Ginza, built small — Godzilla Minus Zero photographed miniature sets to build its digital street">
+  <defs>
+    <linearGradient id="bg" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0" stop-color="#18011F"/>
+      <stop offset="1" stop-color="#5B3FBF"/>
+    </linearGradient>
+  </defs>
+  <rect width="1200" height="900" fill="url(#bg)"/>
+  <g font-family="Helvetica, Arial, sans-serif">
+    <text x="80" y="128" fill="#CDBCFF" font-size="30" letter-spacing="7">FILM &amp; TV</text>
+    <text x="80" y="268" fill="#FFFFFF" font-size="104" font-weight="700">Ginza, built</text>
+    <text x="80" y="376" fill="#FFFFFF" font-size="104" font-weight="700">small</text>
+    <text x="80" y="452" fill="#E3D8FF" font-size="34">Godzilla Minus Zero photographed miniature</text>
+    <text x="80" y="498" fill="#E3D8FF" font-size="34">sets to build its digital street</text>
+    <rect x="80" y="560" width="190" height="4" fill="#CDBCFF"/>
+  </g>
+</svg>
