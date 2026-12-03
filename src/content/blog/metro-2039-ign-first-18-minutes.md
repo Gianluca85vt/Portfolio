@@ -3,7 +3,7 @@ title: "Metro 2039 gameplay: one level, 3-4 hours"
 date: 2026-12-03
 category: Games
 excerpt: IGN's 18 minutes is a slice of one level that runs three to four hours. For a series built on tunnels, that length changes what the renderer owes.
-cover: /img/blog/metro-2039-ign-first-18-minutes/cover.svg
+cover: /img/blog/metro-2039-ign-first-18-minutes/shot-01.jpg
 sources:
   - outlet: 80 Level
     url: https://80.lv/articles/18-minutes-of-exclusive-metro-2039-gameplay-revealed/
@@ -37,6 +37,11 @@ video, which is a limit worth stating up front. What follows is about what those
 numbers imply for the people building the thing.
 
 ## Three hours is a different renderer
+
+<figure>
+  <img src="/img/blog/metro-2039-ign-first-18-minutes/shot-02.jpg" loading="lazy" width="1440" height="810" alt="" />
+  <figcaption>4A Games and Deep Silver, via the official Steam page</figcaption>
+</figure>
 
 Metro made its name underground, and the tunnels were never only a mood
 decision. A corridor is a gift to whoever has to make the frame: a doorway is a
