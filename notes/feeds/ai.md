@@ -1,36 +1,63 @@
-# AI — harvested 2026-12-02T04:59:24.139Z
+# AI — harvested 2026-12-03T09:25:55.283Z
 
 ## OpenAI
+
+### The demand for frontier intelligence
+Wed, 02 Dec 2026 20:00:00 GMT — https://openai.com/index/the-demand-for-frontier-intelligence
+
+OpenAI Economic Research examines how business use of frontier reasoning models is growing and how usage varies across roles and capabilities.
+
+### How Leave a Nest’s CIO caught an outdated slide with his dot
+Wed, 02 Dec 2026 20:00:00 GMT — https://openai.com/business/customer-stories/leave-a-nest
+
+The day before a seminar, George Yoshida’s dot spotted an outdated slide. The CIO of Leave a Nest shares how his dot also helps him handle IT requests in Slack.
+
+### OpenAI and Salesforce expand partnership to bring Salesforce workflows to ChatGPT and dots
+Wed, 02 Dec 2026 01:05:00 GMT — https://openai.com/index/expanding-our-salesforce-partnership
+
+OpenAI and Salesforce expand their partnership to bring sales, marketing, and revenue operations workflows to ChatGPT and dots through the updated plugin.
+
+### Joint statement on transition to post-quantum cryptography
+Wed, 02 Dec 2026 08:00:00 GMT — https://openai.com/index/joint-statement-post-quantum-cryptography
+
+Amazon, Anthropic, Apple, Cloudflare, Google, Microsoft, OpenAI, and Oracle back the U.S. call for faster adoption of NIST’s post-quantum cryptography standards.
+
+### How GoDaddy brings OpenAI Daybreak into everyday security work
+Wed, 02 Dec 2026 00:00:00 GMT — https://openai.com/business/customer-stories/godaddy
+
+GoDaddy uses OpenAI Daybreak to accelerate code review and vulnerability triage, strengthen red teaming, and integrate security testing into product development.
+
+### Momentic builds software tests that adapt as products change
+Wed, 02 Dec 2026 00:00:00 GMT — https://openai.com/business/customer-stories/momentic
+
+Using GPT-6.2 Sol and GPT-6 Luna, Momentic’s agents test workflows, bug-bash apps, diagnose failures, and more, freeing engineers to build.
+
+### Bringing dots to more people in ChatGPT
+Wed, 02 Dec 2026 00:00:00 GMT — https://openai.com/index/bringing-dots-to-more-people-in-chatgpt
+
+Dots are now available with ChatGPT Plus worldwide. Get a proactive assistant that handles everyday tasks, works across your apps, and helps at home and at work.
 
 ### OpenAI and AWS expand partnership at re:Invent
 Tue, 01 Dec 2026 16:30:00 GMT — https://openai.com/index/openai-aws-reinvent-2026
 
 OpenAI and AWS are expanding their partnership to help enterprises strengthen cyber defenses and bring AI into production.
 
-### Netomi unlocks the agentic web for the enterprise
-Mon, 30 Nov 2026 08:00:00 GMT — https://openai.com/business/customer-stories/netomi-2026
-
-Netomi’s Agentic Digital Experience Studio uses OpenAI’s frontier intelligence to shape a brand’s digital world as each customer explores it.
-
 ## Hugging Face
 
-### Introducing DR Tulu 2: An open deep research agent trained in diverse simulated environments
-Tue, 01 Dec 2026 15:56:55 GMT — https://huggingface.co/blog/allenai/dr-tulu2
+### VisionPsy2: Pushing the Sub-1B Frontier for On-Device VLMs
+Thu, 03 Dec 2026 05:01:31 GMT — https://huggingface.co/blog/qvac/visionpsy2-blog
+
+### Introducing MolmoWeb 2: Advancing open visual web agents with reinforcement learning
+Wed, 02 Dec 2026 15:59:23 GMT — https://huggingface.co/blog/allenai/molmoweb2
+
+### EVA-Bench Goes Multilingual: What English Scores Don't Tell You
+Wed, 02 Dec 2026 15:06:47 GMT — https://huggingface.co/blog/ServiceNow-AI/eva-bench-goes-multilingual
+
+### Voice Code Bench joins the Open ASR Leaderboard
+Wed, 02 Dec 2026 00:00:00 GMT — https://huggingface.co/blog/voice-code-bench
 
 ### Harness Engineering Through Configuration: What VAKRA Taught CUGA
 Tue, 01 Dec 2026 15:50:26 GMT — https://huggingface.co/blog/ibm-research/cuga-lessons-from-vakra
-
-### State of Open Source on Hugging Face: Fall 2026
-Mon, 30 Nov 2026 22:15:02 GMT — https://huggingface.co/blog/huggingface/state-of-os-hf-fall-2026
-
-### Granite Docling V2: Compact Vision-Language Models for End-to-End Document Conversion
-Mon, 30 Nov 2026 15:10:01 GMT — https://huggingface.co/blog/ibm-granite/granite-docling-v2-compact-vision-language-models
-
-### AutoFA: Towards Targeted AI Improvement
-Mon, 30 Nov 2026 13:56:10 GMT — https://huggingface.co/blog/nvidia/autofa
-
-### Edge AI in wonderland
-Mon, 30 Nov 2026 11:16:32 GMT — https://huggingface.co/blog/Arm/edge-ai-in-wonderland
 
 ## Google DeepMind
 
