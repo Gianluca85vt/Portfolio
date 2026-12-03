@@ -43,7 +43,6 @@ artistView:
   misses:
     - "Environment: reviewers describe few towns and long stretches of empty field, which is the shape of a world built to connect encounters rather than to be looked at."
     - "Readability in motion: footage shows auto-battle resolving fights faster than the animations can be appreciated, so a lot of per-creature attack work goes past at speed."
-draft: true
 ---
 
 MonsterVine filed a 10. RPGFan called it "an unbelievably dull experience from
