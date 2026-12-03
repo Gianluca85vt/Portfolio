@@ -20,7 +20,6 @@ artistView:
   misses:
     - "Lighting: whatever hit the model is baked into the pixels, so a projected miniature fights the sequence's key light the moment the sun moves — the same problem the Digger splats raised."
     - "FX: Ginza gets taken apart, and a photographed surface stops helping the frame it has to break in. Destruction needs geometry, which means the street exists twice and somebody is matching one to the other."
-draft: true
 ---
 
 A rooftop in Tokyo with part of the Ginza clock tower standing on it at full size. Somewhere else on the same production, the same street built small enough to walk around.
