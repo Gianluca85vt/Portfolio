@@ -1,172 +1,182 @@
-# Film & TV — harvested 2026-12-03T09:25:55.283Z
+# Film & TV — harvested 2026-12-04T07:14:04.013Z
 
 ## Variety
 
-### ‘Pride and Prejudice’ Review: Netflix’s Jane Austen Adaptation Is a Delectable Holiday Treat
-Thu, 03 Dec 2026 08:01:00 +0000 — https://variety.com/2026/tv/reviews/pride-and-prejudice-review-netflix-jane-austen-1236963500/
+### Cuba Gooding Jr. s Space Thriller Quantum Supremacy Lands at Hong Kong s Cappu Films (EXCLUSIVE)
+Fri, 04 Dec 2026 06:00:00 +0000 — https://variety.com/2026/film/news/cuba-gooding-jr-space-thriller-quantum-supremacy-cappu-sales-1236963080/
 
-It is a truth universally acknowledged that a generation in possession of particular tastes and attitudes must be in want of its own “Pride and Prejudice.” Gen X had the BBC’s stately, yet sensual miniseries from 1994, starring Colin Firth and Jennifer Ehle as Mr. Darcy and Elizabeth Bennet; 11 years later, millennials got their [ ]
+Cuba Gooding Jr. s deep-space thriller Quantum Supremacy has found an international sales home, with Hong Kong outfit Cappu Films handling sales worldwide, excluding North America, the U.K., Poland, CIS, Latam, Airlines, Bulgaria, former Yugoslavia and South Korea, Italy. Jesse Baget directed the sci-fi action film, an independent production that drew on a CGI team. Gooding [ ]
 
-### The Violinist Director Ervin Han on Why a Multi-Country Co-Production Was the Only Way to Make a Singapore Animated Feature
-Thu, 03 Dec 2026 07:22:09 +0000 — https://variety.com/2026/film/awards/violinist-director-coproduction-only-way-1236963963/
+### Druski Releases Debut Album, a Soundtrack to His Netflix Series Collect Praise
+Fri, 04 Dec 2026 05:00:00 +0000 — https://variety.com/2026/music/news/druski-releases-album-collect-and-praise-1236964919/
 
-Ervin Han, co-director of Annecy Cristal winner The Violinist, said the Singapore-Spain-Italy animated feature could never have been made by Singapore alone, and that he would like to see more co-productions within Asia before producers look to Europe. Han was speaking at the Asian Academy Creative Awards National Winners Conference in Singapore, hosted by Baker [ ]
+Comedian, actor and digital content creator Druski is adding another title to his resume: recording artist. To accompany his new Netflix megachurch comedy series Collect Praise, Druski has released an official soundtrack album featuring his co-star Mike Epps and major figures in the gospel, R B and hip-hop genres. Singing on the 10-track album are [ ]
 
-### Shark Tank India Names Sahil Khattar Host of Season 6 (EXCLUSIVE)
-Thu, 03 Dec 2026 06:30:00 +0000 — https://variety.com/2026/tv/news/shark-tank-india-season-6-sahil-khattar-host-1236963710/
+### ‘Cupertino’ Creators on the ‘Shocking’ Things They’ve Learned About AI and Having Creative Freedom Under Skydance: ‘Not One Minute of Pushback’
+Fri, 04 Dec 2026 04:00:00 +0000 — https://variety.com/2026/tv/news/cupertino-spoilers-kings-terrifying-ai-stories-skydance-1236963766/
 
-Sahil Khattar, an entertainer who also invests in startups, has been named host of Season 6 of Shark Tank India, the entrepreneurship series that streams on SonyLIV and airs on Sony Entertainment Television. Khattar will guide audiences through each founder s turn in front of the Sharks, from the build-up before a pitch to the bargaining [ ]
+SPOILER ALERT: This interview contains major spoilers through Season 1, Episode 9 of CBS’ “Cupertino,” now streaming on Paramount+. Few writers are more adept at crafting legal dramas than Robert and Michelle King. For nearly the last two decades, the husband-and-wife team has come to define the genre with crowd-pleasing, award-winning series like “The Good [ ]
 
-### Dune 3 First Reactions: Denis Villeneuve Delivers Show-Stopping Spectacle ; Timothée Chalamet and Zendaya are Oscar-Worthy While Robert Pattinson Steals the Show
-Thu, 03 Dec 2026 06:03:13 +0000 — https://variety.com/2026/film/news/dune-3-first-reactions-chalamet-zendaya-villeneuve-1236961067/
+### House Committee to Hold Hearing Next Thursday on Hollywood Tax Credit
+Fri, 04 Dec 2026 02:23:11 +0000 — https://variety.com/2026/film/news/house-hearing-hollywood-tax-credit-1236965259/
 
-Denis Villeneuve s Dune: Part Three has finally been unveiled to members of the film press, who are calling the trilogy-ending installment an epic conclusion that brilliantly brings the story of all three films together. Fandango correspondent Erik Davis wrote on X that Dune: Part Three was phenomenal, adding that it felt very different from its [ ]
+The House Ways and Means Committee will hold a hearing next Thursday on the state of the U.S. film industry, as Congress considers whether to pass the first-ever federal film incentive. The committee s Republican chairman, Jason Smith, issued an advisory indicating that the hearing will address domestic production and relevant federal tax policy consideration. It [ ]
 
-### Cold War Director Longman Leung Sets Singapore-Taiwan Sci-Fi Family Series We Will Be Fine
-Thu, 03 Dec 2026 05:03:49 +0000 — https://variety.com/2026/tv/markets-festivals/cold-war-director-longman-leung-sci-fi-series-we-will-be-fine-1236963944/
+### Above the Below Review: Idris Elba Directs and Stars in a Budget but Better-Than-Expected Survival Thriller
+Fri, 04 Dec 2026 01:52:10 +0000 — https://variety.com/2026/film/reviews/above-the-below-review-1236965234/
 
-Hong Kong Film Award winner Longman Leung ( Cold War, Anita ) is set to direct We Will Be Fine, a science-fiction family drama series from Singapore s Refinery Media and Taiwan s Jules et Jim Pictures. Catchplay+ has come aboard as platform partner, and cameras will roll in 2027. Refinery Media CEO Karen Seah revealed the project on [ ]
+A survival thriller in which three astronauts must fight their way back to the surface of the ocean when their landing capsule sinks after splashdown, Above the Below is that most endangered of species: an authentic B-movie. The cast can be counted on one hand, the title is portentous yet nonsensical, and the vastness of [ ]
 
-### Doraemon Creator s Esper Mami Gets New Anime From NHK and Madhouse
-Thu, 03 Dec 2026 05:00:00 +0000 — https://variety.com/2026/tv/markets-festivals/doraemon-creator-esper-mami-new-anime-nhk-madhouse-1236963876/
+### Crouching Tiger, Hidden Bankers: Southeast Asia s Film Incentives Will Lure Lenders to the Region, Says Veteran Financier Bennett Pozil
+Fri, 04 Dec 2026 01:21:44 +0000 — https://variety.com/2026/film/news/crouching-tiger-hidden-bankers-asean-incentives-lure-lenders-1236965225/
 
-Japanese public broadcaster NHK is reviving Esper Mami, the psychic-schoolgirl manga from Doraemon creator Fujiko F Fujio, as a new anime series with Madhouse handling animation. The show will start airing in fall 2027. NHK revealed the project on Dec. 3 at the Asia TV Forum Market (ATF) in Singapore. The series will run [ ]
+Southeast Asia s newly introduced production incentives are pulling shoots into the region and will bring more lenders in their wake, according to Bennett Pozil, the veteran entertainment banker who helped structure the financing of Ang Lee s Crouching Tiger, Hidden Dragon. Pozil, now executive VPand head of corporate banking at East West Bank, was speaking on [ ]
 
-### ‘Dune: Part Three’ World Premiere Photos: Zendaya, Timothée Chalamet, Florence Pugh and More Stun and Bid Franchise Goodbye
-Thu, 03 Dec 2026 03:04:43 +0000 — https://variety.com/gallery/dune-three-premiere-photos-zendaya-timothee-chalamet/
+### Skydance Australia New Zealand Streaming Chief Beverley McGarvey Tells Asian Academy Creative Awards Audiences Are More in Control Than They Ever Have Been
+Fri, 04 Dec 2026 01:04:24 +0000 — https://variety.com/2026/tv/awards/skydance-anz-beverley-mcgarvey-keynote-aaca-1236965220/
 
-Timothée Chalamet, Zendaya and the rest of the team behind “Dune: Part Three” stepped out Wednesday night at the TCL Chinese Theatre in Hollywood to debut the final chapter of the sprawling sci-fi franchise. Stars Chalamet and Zendaya were joined on the red carpet by director Denis Villeneuve and fellow cast members Jason Momoa, Florence [ ]
+Beverley McGarvey, head of streaming at Skydance ANZ and president of Network 10, used her keynote at the Asian Academy Creative Awards (AACA) conference in Singapore to deliver a blunt message to the region s content makers: viewers now call the shots, and programmers have to earn their attention. McGarvey, who chairs the awards, said the [ ]
 
-### What s Coming to Tubi in December 2026
-Thu, 03 Dec 2026 02:03:00 +0000 — https://variety.com/2026/film/news/new-tubi-movies-tv-shows-1236046975/
+### Miky Lee, Janet Yang and Dominic Ng Board Cannes Competition Short The Dream Is a Snail as Executive Producers (EXCLUSIVE)
+Thu, 03 Dec 2026 23:41:28 +0000 — https://variety.com/2026/film/news/miky-lee-janet-yang-cannes-short-dream-is-a-snail-1236965150/
 
-Tubi is gearing up for winter with a fresh slate of romantic comedies, holiday classics and old-Hollywood favorites this December. The free, ad-supported streamer features a line-up of comedies including “Mrs. Doubtfire,” “She’s the Man,” “Step Brothers” and “Jumanji,” as well as action-filled adventures like “The Maze Runner,” “Kick-Ass” and all four “John Wick” movies. [ ]
+CJ Group vice chair Miky Lee, former Academy president Janet Yang and East West Bank chairman and CEO Dominic Ng have signed on as executive producers of The Dream Is a Snail, the first Vietnamese short ever to compete for the Short Film Palme d Or at Cannes. The trio boarded Thiên Ân Nguyễn s film via [ ]
 
-### Paul Walter Hauser and Amy Boland Hauser Join ‘Renovating Hope’ Documentary as Executive Producers
-Thu, 03 Dec 2026 01:11:09 +0000 — https://variety.com/2026/film/news/paul-walter-hauser-renovating-hope-1236963862/
+### Al Jardine on Losing Fellow Beach Boys Founder Mike Love After 65 Years — I Kind of Broke Down; It Caught Me Unawares — and What the Future Holds for Fans
+Thu, 03 Dec 2026 23:07:10 +0000 — https://variety.com/2026/music/news/al-jardine-losing-mike-love-death-beach-boys-interview-1236965001/
 
-Emmy and Golden Globe-winning actor Paul Walter Hauser and his wife and producer Amy Boland Hauser have signed on to executive produce Renovating Hope, a documentary about disability advocate Katherine Wolf. Husband and wife filmmaking team Jaye and Adam Fenderson direct the documentary, which chronicles Wolf s journey after she suffers a catastrophic brainstem stroke at [ ]
+Al Jardine is the last man standing from the founding lineup of the Beach Boys, with the passing Saturday of Mike Love. He s grateful to carry the mantle forward, but moved by the death of a former bandmate he had a six-and-a-half-decade history with. Even though they had some well-known differences, before and after the [ ]
 
-### Christopher Nolan Says Emily Blunt Told Me Shut Up on Oppenheimer Set Due to Unhelpful Directing: She Wasn t Wrong
-Thu, 03 Dec 2026 00:44:46 +0000 — https://variety.com/2026/film/news/christopher-nolan-emily-blunt-shut-up-oppenheimer-set-1236963812/
+### Producer Stacia Peters on Her Career Pivot into Launching Healthcare Concierge Service T.O.P. Elite Care
+Thu, 03 Dec 2026 22:53:58 +0000 — https://variety.com/2026/biz/news/stacia-peters-top-elite-care-health-producer-career-pivot-1236965024/
 
-Christopher Nolan is widely regarded as one of the greatest living filmmakers, but he s not without fault on his movie sets. Speaking to Vulture alongside Matt Damon for their latest interview on The Odyssey press circuit, the Oscar winner admitted that Emily Blunt told him to shut up on the set of their best picture [ ]
+After years as a producer, Stacia Peters saw a clear need that led her to a new chapter of her career. Four years ago, Peters launched the healthcare startup T.O.P. Elite Care, which helps coordinate healthcare and mental health support services designed to serve people who work in the entertainment industry. After years in the [ ]
 
 ## The Hollywood Reporter
 
-### Pride and Prejudice Review: Emma Corrin and Jack Lowden Never Spark in Netflix s Fine but Forgettable Austen Adaptation
-Thu, 03 Dec 2026 08:01:00 +0000 — https://www.hollywoodreporter.com/tv/tv-reviews/pride-and-prejudice-review-netflix-emma-corrin-jack-lowden-1236768163/
+### MS NOW Reaches Agreement With Writers Guild East
+Fri, 04 Dec 2026 05:22:29 +0000 — https://www.hollywoodreporter.com/business/business-news/ms-now-agreement-writers-guild-east-1236769343/
 
-Olivia Colman, Rufus Sewell, Daryl McCormack, Louis Partridge and Fiona Shaw co-star in this six-part take on the classic from writer Dolly Alderton and director Euros Lyn.
+"Since day one, Versant has stood behind MS NOW with investments in our people and our journalism. We have bargained in good faith, and we have always supported our colleagues’ right to organize and be represented," president Rebecca Kutler said in a statement Thursday.
 
-### Zendaya s Best Press Tour Looks, From Dune to Challengers to The Odyssey
-Thu, 03 Dec 2026 05:39:07 +0000 — https://www.hollywoodreporter.com/lists/zendaya-best-press-tour-looks/
+### Princess Diana s Revenge Dress Heading to Auction, With $150K Starting Bid
+Fri, 04 Dec 2026 03:31:17 +0000 — https://www.hollywoodreporter.com/lifestyle/lifestyle-news/princess-diana-revenge-dress-auction-1236769285/
 
-The actress and her longtime stylist, Law Roach, have become modern pioneers of "method dressing," in which they match fashion to her film and television roles during their respective press tours.
+She wore the dress at an event in 1994, the same night that then-Prince Charles admitted to infidelity in a televised interview.
 
-### Dune: Part Three : First Reactions From the Premiere
-Thu, 03 Dec 2026 05:31:31 +0000 — https://www.hollywoodreporter.com/movies/movie-news/dune-3-first-reactions-1236768321/
+### Taylor Swift Makes Surprise Appearance at Chiefs Game in L.A.
+Fri, 04 Dec 2026 02:54:47 +0000 — https://www.hollywoodreporter.com/news/general-news/taylor-swift-surprise-cameo-chiefs-game-los-angeles-1236769296/
 
-The final chapter in Denis Villeneuve's epic 'Dune' trilogy opens in theaters Dec. 18.
+This came a day after she accepted the Sherry Lansing Leadership Award at The Hollywood Reporter's Women in Entertainment gala.
 
-### Denis Villeneuve Was Manifesting a Robert Pattinson Collaboration Way Before Dune and James Bond
-Thu, 03 Dec 2026 03:52:28 +0000 — https://www.hollywoodreporter.com/movies/movie-news/denis-villeneuve-robert-pattinson-collab-dune-james-bond-1236766601/
+### ‘RuPaul’s Drag Race’ Season 19 Cast Revealed: Meet the 14 New Queens
+Fri, 04 Dec 2026 01:35:32 +0000 — https://www.hollywoodreporter.com/lists/rupauls-drag-race-season-19-cast-meet-queens/
 
-"I knew he was interested to work with me and I wanted to work with him," the filmmaker told The Hollywood Reporter at the 'Dune: Part Three' premiere in Los Angeles.
+The upcoming season premieres Friday, Jan. 8, on MTV.
 
-### How Disney Brought Holiday Magic (and Some Dancing With the Stars ) to New York City
-Thu, 03 Dec 2026 03:41:51 +0000 — https://www.hollywoodreporter.com/lifestyle/lifestyle-news/disney-holiday-magic-new-york-amber-glenn-pentatonix-1236767993/
+### Where to Buy 2027 Dancing With the Stars Tour Tickets: See Ezra Frech, Amber Glenn, Connor Wood and More
+Fri, 04 Dec 2026 01:05:19 +0000 — https://www.hollywoodreporter.com/lifestyle/shopping/dancing-with-the-stars-tour-tickets-2027-dates-promo-codes-1236769119/
 
-The entertainment giant took over Wollman Rink in Central Park, bringing Olympic gold medalist and 'Dancing With the Stars' alum Amber Glenn, Pentatonix, and the cast of Disney On Ice along for the ride.
+The live North American tour kicks off in January 2027. Here's how fans can save on seats with THR-exclusive promo codes.
 
-### Chuck Lorre Calls Tech Takeover of Hollywood A Little Unnerving
-Thu, 03 Dec 2026 02:00:40 +0000 — https://www.hollywoodreporter.com/tv/tv-news/chuck-lorre-interview-charlie-sheen-graham-bensinger-1236768234/
+### Avengers: Doomsday : Robert Downey Jr. and Cast Amp Up Crowd With New Footage at Brazil Event
+Thu, 03 Dec 2026 23:59:22 +0000 — https://www.hollywoodreporter.com/movies/movie-news/avengers-doomsday-robert-downey-jr-new-footage-marvel-ccxp-1236769147/
 
-The super producer goes deep on the newest episode of 'In Depth with Graham Bensinger,' opening up on everything from Charlie Sheen's dark days and why he regrets changing his last name to his philosophy around philanthropy.
+"It's fun playing a bad guy," Downey told the raucous audience from the CCXP stage ahead of the Marvel film hitting theaters Dec. 18.
 
-### Behemoth! Filmmaker Tony Gilroy to Be Honored by Los Angeles Chamber Orchestra
-Thu, 03 Dec 2026 01:31:07 +0000 — https://www.hollywoodreporter.com/movies/movie-news/behemoth-filmmaker-tony-gilroy-los-angeles-chamber-orchestra-1236768191/
+### Michael Ovitz Deposition Relating to Jeffrey Epstein Relationship to be Redacted
+Thu, 03 Dec 2026 23:39:37 +0000 — https://www.hollywoodreporter.com/business/business-news/michael-ovitz-deposition-jeffrey-epstein-relationship-redacted-1236769153/
 
-For Gilroy, the honor is personal. His new film 'Behemoth!' dives deep into orchestral music and features some LACO artists on the score and briefly on screen.
+Friendly communications between the CAA co-founder and Epstein surfaced earlier this year showing that the pair discussed meeting at Epstein’s Manhattan home and off the coast of St. Barts.
 
-### Scrubs Hits 200 Episodes With a Touching Tribute to a Former Colleague
-Thu, 03 Dec 2026 01:30:00 +0000 — https://www.hollywoodreporter.com/tv/tv-features/scrubs-200th-episode-zach-braff-sam-lloyd-1236767677/
+### Nancy Glass Has Multiple Offers for a Scripted Love Trapped TV Series (Exclusive)
+Thu, 03 Dec 2026 23:27:48 +0000 — https://www.hollywoodreporter.com/tv/tv-news/love-trapped-podcast-scripted-tv-series-coming-exclusive-1236769066/
 
-Star and executive producer Zach Braff discusses the "very meta" memorial to the late Sam Lloyd's character, hospital lawyer Ted.
+The breakout podcast already has a docuseries set at Peacock.
 
-### Elle Fanning and Gus Wenner Are Engaged
-Thu, 03 Dec 2026 01:18:50 +0000 — https://www.hollywoodreporter.com/lifestyle/lifestyle-news/elle-fanning-gus-wenner-engaged-1236768201/
+### Michael Caine s Top 12 Performances
+Thu, 03 Dec 2026 23:10:26 +0000 — https://www.hollywoodreporter.com/lists/michael-caine-top-12-performances/
 
-'The Hunger Games: Sunrise on the Reaping' actress announced her engagement on Instagram Wednesday.
+From 'Get Carter' to 'The Dark Knight,' 'Alfie' to 'Educating Rita,' The Hollywood Reporter ranks the best performances of the late actor's career.
 
-### Previewing the Big Four Guilds Noms: What Is and Isn t Eligible — and What Will Be Nominated?
-Thu, 03 Dec 2026 00:36:48 +0000 — https://www.hollywoodreporter.com/movies/movie-news/previewing-big-four-guilds-noms-1236766610/
+### Sean Astin, Lil Rel Howery to Star in Adult Puppet Comedy Fuggedaboudit! (Exclusive)
+Thu, 03 Dec 2026 23:00:00 +0000 — https://www.hollywoodreporter.com/movies/movie-news/sean-astin-lil-rel-howery-to-star-fuggedaboudit-1236769092/
 
-The Hollywood Reporter's executive editor of awards coverage weighs in ahead of the start of guild voting in mid-December.
+It's based on a play by the late father of filmmaker James Cullen Bressack.
 
 ## Deadline
 
-### BBC Licence Fee Could Be Slashed 17% To Tackle Concerns About So-Called Netflix Tax
-Thu, 03 Dec 2026 09:02:20 +0000 — https://deadline.com/2026/12/bbc-licence-fee-slashed-netflix-tax-1237239354/
+### MS NOW And WGAE Reach Tentative Agreement On New Contract
+Fri, 04 Dec 2026 04:28:42 +0000 — https://deadline.com/2026/12/ms-now-wgae-agreement-four-year-contract-1237240469/
 
-The British government is considering slashing the BBC licence fee from £180 ($233) to £150 ($194) to address concerns about plans to extend the levy to streaming services like Netflix. The Times of London reported on Wednesday that Prime Minister Andy Burnham is open to cutting the licence fee by 17% to make the so-called [ ]
+MS NOW said that they have reached an agreement in principle on a four-year contract with the Writers Guild of America, East, which represents about 300 staffers at the network. The union confirmed that a tentative agreement had been reached, with a vote in the coming days. MS NOW President Rebecca Kutler said in a [ ]
 
-### Emmay Entertainment Teams With AI Company Dashverse On Film TV Slate; First Fruit Is Sci-Fi Project Ascendance
-Thu, 03 Dec 2026 06:00:00 +0000 — https://deadline.com/2026/12/emmay-entertainment-dashverse-ai-film-tv-slate-1237237037/
+### Federal Film Tax Credit Gets Jump-Start As GOP Sets Eleventh-Hour Hearing Ahead Of Shutdown Deadline
+Fri, 04 Dec 2026 04:05:23 +0000 — https://deadline.com/2026/12/federal-tax-credit-hearing-set-trump-1237240450/
 
-EXCLUSIVE: Rocket Boys producer Emmay Entertainment and AI-native entertainment company Dashverse will jointly develop a slate of hybrid feature films, series and other formats. The strategic partnership will see the two companies initially developing three projects using Dashverse s AI production technology and Emmay s expertize in producing content. They plan to turn the IP into internationally [ ]
+With two weeks left in the Republican-controlled Congress lame duck session, the long-shot goal of making Hollywood great again with a federal film and TV tax credit has sudden become more focused and realistic. Late on Thursday, soon-to-be deposed House Ways and Means Committee chair Rep. Jason Smith (R-MO) sent out an official missive saying [ ]
 
-### Scrubs : Zach Braff Showrunner Aseem Batra On The Moving Sam Lloyd Tribute That Brought Back So Many Favorites Who May Do Encore
-Thu, 03 Dec 2026 02:07:32 +0000 — https://deadline.com/2026/12/scrubs-zach-braff-aseem-batra-sam-lloyd-tribute-interview-1237238115/
+### Michael Fassbender Hopes Netflix s Kennedy Has Longevity Of The Crown As U.S. Political Dynasty s Story Gets More Emotionally Rich Over Time
+Fri, 04 Dec 2026 03:10:48 +0000 — https://deadline.com/2026/12/michael-fassbender-hopes-netflix-kennedy-longevity-the-crown-1237240440/
 
-SPOILER ALERT: The story includes details about Episode 209 of ABC s Scrubs revival, My Worthless Peon. For its 200th episode, Scrubs brought back a dozen popular recurring cast members from the original series to pay tribute to beloved alum Sam Lloyd, who died in 2020 at the age of 56. The OG characters returned to [ ]
+As Michael Fassbender takes on Camelot with Netflix s Kennedy, he hopes to give the family an onscreen treatment worthy of royalty. The 2x Oscar nominee, who stars as Joe Kennedy Sr. in the upcoming series from Sam Shaw, noted that he hopes the historical drama has time to get more complicated and more emotionally rich [ ]
 
-### Abbott Elementary At Disneyland: Behind The Scenes As Cast Films 100th Episode At Happiest Place On Earth
-Thu, 03 Dec 2026 02:00:00 +0000 — https://deadline.com/2026/12/abbott-elementary-behind-the-scenes-100th-episode-disneyland-1237238767/
+### Gwyneth Paltrow Says Nobody s Asked Me Yet To Reprise Glee Role, Despite Marriage To Co-Creator Brad Falchuk
+Fri, 04 Dec 2026 01:40:24 +0000 — https://deadline.com/2026/12/gwyneth-paltrow-nobody-asked-me-yet-reprise-glee-role-1237240394/
 
-It didn t take long for buzz to spread that the cast of Abbott Elementary was filming inside Disneyland Resort. Videos surfaced online in early October of the beloved Philadelphia school teachers assembled in front of Sleeping Beauty s castle. They were filming the series milestone 100th episode at the park — and that would not be [ ]
+As the Glee-boot takes shape, McKinley High s favorite substitute teacher has yet to get her invitation to reprise her role. Gwyneth Paltrow, who guest starred as Holly Holiday on the original Fox musical series, said she s heard fans want her back but nobody s asked me yet in my house, despite being married to series co-creator [ ]
 
-### Chi McBride Tributes: Bryan Fuller, Harlan Coben, Bow Wow More Remember Comedic Genius
-Thu, 03 Dec 2026 01:58:45 +0000 — https://deadline.com/2026/12/chi-mcbride-tributes-bryan-fuller-1237238867/
+### Chernin Entertainment To Produce Feature Adaptation Of Brandon Sanderson s Mistborn Book Series For Apple
+Fri, 04 Dec 2026 01:30:00 +0000 — https://deadline.com/2026/12/north-road-company-brandon-sanderson-mistborn-apple-1237240201/
 
-As Hollywood mourns Kenneth Chi McBride, many are sharing tributes of the veteran character actor who recently died at age 65. Bryan Fuller, who worked with McBride on his short-lived cult ABC series Pushing Daisies (2007- 09), remembered the actor as the epitome of professionalism and comedic genius after their time together on the two-season fantasy [ ]
+EXCLUSIVE: Chernin Entertainment, a part of the global independent studio Mediawan, has come on board to produce the film adaptation of Brandon Sanderson’s internationally bestselling epic fantasy series Mistborn, which is in early development with Apple Original Films. Peter Chernin and David Ready will produce on behalf of North Road. A cornerstone of Sanderson’s expansive [ ]
 
-### Oscar Contender ‘André Is An Idiot’ Documents One-Of-A-Kind Individual Who Responded To Cancer In Funniest Way
-Thu, 03 Dec 2026 01:53:00 +0000 — https://deadline.com/2026/12/andre-is-an-idiot-director-tony-benna-interview-1237239114/
+### MS Now WGAE Contract Talks Down To Wire; Strike Could Start Friday If Negotiations Fail
+Fri, 04 Dec 2026 01:18:09 +0000 — https://deadline.com/2026/12/msnow-wga-union-contract-talks-1237240145/
 
-The Oscar-contending documentary André Is an Idiot features one of the most memorable titles of the year, and one of the most memorable protagonists. That would be André Ricciardi, a man known in advertising circles for his unorthodox campaigns. “I directed a handful of his ad ideas,” notes filmmaker Tony Benna. “They re always insane, ideas [ ]
+EXCLUSIVE and updated: Contract negotiations between MS Now and the Writers Guild of America East are ongoing towards a midnight ET deadline. With a possible strike in the cards beginning Friday, hosts, talking-head guests and Capitol Hill politicians have made it known to both sides they don t plan on crossing any picket lines, literally or [ ]
 
-### Adrienne Kennedy Dies: Celebrated Black Playwright Whose Belated Broadway Debut Made Headlines Was 95
-Thu, 03 Dec 2026 00:24:20 +0000 — https://deadline.com/2026/12/adrienne-kennedy-dead-1237238994/
+### Robert Pattinson Says He Almost Quit Acting To Design Furniture Because He Wasn t Getting Jobs After Covid
+Fri, 04 Dec 2026 01:15:11 +0000 — https://deadline.com/2026/12/robert-pattinson-almost-quit-acting-design-furniture-1237240363/
 
-Adrienne Kennedy, the Black playwright whose celebrated stage works since the 1960s dealt head-on with the issue of racism and who made her much-belated Broadway debut in 2022 with the powerful The Ohio State Murders starring Audra McDonald died Friday, November 27, at a hospital in Williamsburg, Virginia. She was 95. Her death [ ]
+After landing the James Bond role, Robert Pattinson has become a social media meme for all the roles he s booked lately. The Twilight Saga actor has had a prolific year, but after Covid, he almost quit acting entirely, as he says he wasn t getting jobs at the time at all. I kind of always had that, every [ ]
 
-### Maceo Parker Dies: Influential Funk Architect Who Played Sax For James Brown, Parliament Prince Was 83
-Wed, 02 Dec 2026 23:34:43 +0000 — https://deadline.com/2026/12/maceo-parker-dead-funk-sax-player-1237238788/
+### Doc Talk Podcast: Laura Poitras, Rachel Lauren Mueller, New York Times Op-Docs Filmmakers On Their Oscar-Contending Shorts
+Fri, 04 Dec 2026 01:15:00 +0000 — https://deadline.com/2026/12/doc-talk-podcast-laura-poitras-new-york-times-op-docs-1237240317/
 
-Maceo Parker, the funk architect who played saxophone with James Brown, George Clinton s P-Funk bands, Prince and many others during a long and influential career, died Tuesday. He was 83. The news was confirmed on his Facebook page, with a message reading: “Our beautiful shining light, our Maceo has left us. We are all a [ ]
+When members of the Motion Picture Academy’s documentary branch cast ballots for the Oscar shortlist beginning Monday, they will have an unusually strong lineup of short films to choose from. The Academy hasn’t disclosed how many short docs have qualified, but it’s likely well over 100 if 2025 serves as a guide (when 117 qualified). [ ]
 
-### How To Kill A Crime Writer : M. Dickson Murder Mystery Series In Works At NBC
-Wed, 02 Dec 2026 23:00:00 +0000 — https://deadline.com/2026/12/how-to-kill-a-crime-writer-m-dickson-nbc-series-1237238933/
+### Twitch Names New CEO One Day After The Departure Of Dan Clancy
+Fri, 04 Dec 2026 00:53:01 +0000 — https://deadline.com/2026/12/twitch-new-ceo-stephen-gillett-1237240332/
 
-EXCLUSIVE: NBC is developing How to Kill a Crime Writer, a new murder-mystery drama from writer/executive producer M. Dickson, Deadline has learned. Based on the book by Sarah Lotz, the show picks up with a young woman after the untimely death of her bestselling crime novelist mother, as she teams up with the fictional detective [ ]
+Twitch announced today that Stephen Gillett will become its new CEO, one day after it was revealed that Dan Clancy will be exiting that post. Gillett will start at the Amazon-owned live-streaming platform early next year. Gillett, who said he couldn’t be more fired up! about the new gig, coms from Verily, an AI health [ ]
 
-### The Gilded Age s Denée Benton Is Lobbying The Writers Room To Include U.S. History s First Black Drag Queen
-Wed, 02 Dec 2026 22:43:39 +0000 — https://deadline.com/2026/12/the-gilded-age-denee-benton-lobbying-first-black-drag-queen-1237238890/
+### Violent Night 2 Review: David Harbour Is Back As Kickass Santa Who Gets Down And Naughty In A Shopping Mall Of Terror For This Nutty Franchise
+Fri, 04 Dec 2026 00:47:05 +0000 — https://deadline.com/2026/12/violent-night-2-review-david-harbour-kickass-mall-santa-1237240292/
 
-As The Gilded Age takes viewers back in time to 1880s New York City, Denée Benton hopes to include some LGBTQ history in future seasons. The actress, who plays writer Peggy Kirkland in the HBO series, noted that she s campaigning the writers room to include William Dorsey Swann, who is considered the first Black drag [ ]
+87 North is the production company behind the likes of Bullet Train, Fall Guy, Nobody, Atomic Blonde and John Wick, so when it entered the Christmas movie realm with 2022 s Violent Night we knew what we were in for. That film had David Harbour as a drunken real Saint Nick with a badass past as [ ]
 
-### Power: Origins Teaser Trailer Reveals Ghost Tommy Are Gunning For Kanan s Empire; Premiere Window Set
-Wed, 02 Dec 2026 22:42:03 +0000 — https://deadline.com/2026/12/power-origins-teaser-trailer-premiere-window-1237238807/
+### YouTube Snags Oscars for $415 Million As Academy Accepts Big Pay Cut From Disney Era
+Fri, 04 Dec 2026 00:34:02 +0000 — https://deadline.com/2026/12/youtube-oscars-streaming-deal-pay-cut-disney-1237240308/
 
-The new year will kick off with a bang! Starz has set the premiere of Power: Origins for March, introducing the Power Universe s Young James Ghost St. Patrick and Tommy Egan, played by Spence Moore II and Charlie Mann, respectively. Fans will also see the return of Mekai Curtis as Kanan Stark, following the heartbreaking [ ]
+YouTube will pay $415 million over five years starting in 2029 to air the Oscars in a TV rights deal with the Academy of Motion Picture Arts and Sciences, parent of Hollywood’s flagship awards show, according to the organization’s latest financial statements The amount, averaging $83 million a year for exclusive worldwide rights, is considerably [ ]
 
-### Behemoth! Writer-Director Tony Gilroy Among L.A. Chamber Orchestra s 2027 Gala Honorees
-Wed, 02 Dec 2026 22:01:08 +0000 — https://deadline.com/2026/12/behemoth-tony-gilroy-la-chamber-orchestra-2027-gala-honoree-1237238806/
+### Star Wars Screen Tests A Go In Bay Area The Dish
+Fri, 04 Dec 2026 00:00:00 +0000 — https://deadline.com/2026/12/star-wars-screen-tests-actors-jon-watts-movie-1237239957/
 
-As Tony Gilroy s symphonic, cinematic achievement Behemoth! hits theaters this weekend, the Los Angeles Chamber Orchestra (LACO) has plans to honor the writer-director On Wednesday, LACO announced Gilroy as the recipient of its Hollywood Ally Award during the orchestra s annual Gala Celebration, which will take place May 8, 2027 at Skirball Cultural Center, in support [ ]
+EXCLUSIVE: Readying their next journey to a galaxy far, far away, Lucasfilm this weekend kicks off screen tests for the Star Wars film from Jon Watts, marking the first installment in a new Skywalker Saga trilogy, sources tell Deadline. Actors are taking to the San Francisco Bay Area to read for two parts, we re told [ ]
 
 ## befores & afters
+
+### Like a big science experiment
+Thu, 03 Dec 2026 22:58:41 +0000 — https://beforesandafters.com/2026/12/04/like-a-big-science-experiment/
+
+Issue #72 of befores & afters magazine covers the visual effects of Project Hail Mary. DIGITAL MAGAZINE members can download the issue right now from the shop post. ***Note: the PRINT magazine is coming soon, but this issue is first available on digital right now. Adapting Andy Weir’s Project Hail Mary novel for the screen presented directors Phil Lord and Christopher Miller with a particularly demanding visual effects challenge: how to make an interstellar science fiction story feel tangible while maintaining the emotional immediacy of a two-hander between a human and an entirely alien character. The visual effects for the sci-fi film were themselves tackled with a series of science experiments. It’s often stated by filmmakers that they would like to shoot everything as practically as possible—at least first. That way, visual effects would then have a tangible thing to base any digital work on the practical. Rocky became the clearest expression of that philosophy on Project Hail Mary . Neal Scanlan and his creature shop team developed a number of sophisticated practical puppets, operated on set by James Ortiz and a team of puppeteers, giving Gosling a performance partner to act against. That physical performance then became an important reference for Framestore to augment or to create their CG Rocky for shots the puppet could not achieve practically. That same hybrid methodology extended throughout the film, as orchestrated by production visual effects supervisors Paul Lambe
+
+### A breakdown of all the main VFX scenes in ‘The Odyssey’
+Thu, 03 Dec 2026 10:31:26 +0000 — https://beforesandafters.com/2026/12/03/a-breakdown-of-all-the-main-vfx-scenes-in-the-odyssey/
+
+A deep dive into puppets for the Cyclops, the way its eye was made, how Circe turned the men into pigs, the full-scale and miniature boats, and more. Christopher Nolan’s The Odyssey brings Homer’s epic poem to the screen, following the perilous journey of Odysseus, King of Ithaca, played by Matt Damon, as he attempts to make his way home after the Trojan War. Along the way, he and his men encounter a succession of extraordinary dangers and mythical creatures, including the Cyclops Polyphemus, the enchantress Circe, the Charybdis whirlpool and the Scylla. Bringing this ancient world and its extraordinary adventures to life required an equally epic filmmaking effort, combining practical effects, miniatures, in-camera effects and digital visual effects to create the film s sweeping environments, fantastical encounters and large-scale action—in IMAX. With Nolan once again embracing the large-format photographic medium, the filmmakers had to contend with the particular demands of shooting with IMAX cameras while capturing the scale, intimacy and visual spectacle required for this ambitious adaptation. Chris Nolan with Andrew Jackson (right). Melinda Sue Gordon/Universal Pictures. befores & afters interviewed production visual effects supervisor Andrew Jackson about The Odyssey . Jackson, a veteran of several Nolan films including Dunkirk, TENET and Oppenheimer , worked closely with special effects supervisor Scott Fisher on the film, as well as with DNEG visual effects executive s
 
 ### Photography of miniature sets helped build Ginza in Godzilla Minus Zero
 Wed, 02 Dec 2026 23:54:54 +0000 — https://beforesandafters.com/2026/12/03/photography-of-miniature-sets-helped-build-ginza-in-godzilla-minus-zero/
@@ -183,184 +193,169 @@ Wed, 02 Dec 2026 07:52:40 +0000 — https://beforesandafters.com/2026/12/02/how-
 
 How ILM made this classic invisible effect in Back to the Future II. This episode is sponsored by Foundry s SmartRoto. SmartRoto is an AI-powered Nuke plugin that accelerates roto up to 4x faster than traditional rotoscoping. Get a free 30-day trial of SmartRoto: https://hubs.la/Q04Fnj-k0 Buy WOAH! Great Moments in Effects History Vol. 1 by Ian Failes at Amazon in PRINT: https://link.amazon/B0gyYYIGJ Get early access to these videos at the befores afters Patreon on the VFX Bonus Access tier: https://www.patreon.com/c/beforesandafters/membership Want to sponsor a weekly video? Send Ian an email: beforesandafters@gmail.com Music by Matt Estela: https://soundcloud.com/cgwiki The post How they made the DeLorean land with no cuts appeared first on befores & afters .
 
-### Amazing VFX/SFX reel posted by Boots Riley for I Love Boosters
-Wed, 02 Dec 2026 04:13:43 +0000 — https://beforesandafters.com/2026/12/02/amazing-vfx-sfx-reel-posted-by-boots-riley-for-i-love-boosters/
-
-Check it out on the director s Instagram. View this post on Instagram A post shared by Boots Riley (@bootsriley) The post Amazing VFX/SFX reel posted by Boots Riley for I Love Boosters appeared first on befores & afters .
-
-### ‘Wildwood’: adventures in VFX
-Tue, 01 Dec 2026 10:40:13 +0000 — https://beforesandafters.com/2026/12/01/wildwood-adventures-in-vfx/
-
-A deep dive into Wētā FX’s visual effects contributions to the film. Travis Knight’s Wildwood was an audacious undertaking by LAIKA, full of stop-motion animation blended with CG animation and digital visual effects. To help realize its bold vision, especially for the enormous climactic battle sequence featuring thousands of characters, LAIKA called upon Wētā FX to help it complete the visual effects for the film. LAIKA s internal visual effects department spent significant time designing, modeling, texturing and lookdev ing CG creatures and characters for the film. LAIKA itself then implemented those into the film for numerous scenes. The CG assets created by LAIKA were also handed off to Wētā FX for its shots. To help create vast armies, scores of effects sims, the threatening ivy and a host of other creatures, characters and effects for its shots, the team at Wētā FX had to somewhat depart from its typical VFX pipeline. This was done in order to match LAIKA’s unique stop-motion aesthetic in CG, both in terms of animation and the look of the 3D printed and hand-crafted puppets. Here, befores & afters got to speak about the work with a number of members of the Wētā FX team: visual effects supervisor Sheldon Stopsack, visual effects supervisor Daniel Macarin, animation supervisor Mike Cozens, animation sequence supervisor Aidan Martin and visual effects supervisor Sabine Laimer. (Note: Wētā FX senior visual effects supervisor Guy Williams and LAIKA visual effects supervisor S
-
-### VFX Notes: behind the CG dinosaurs in Jurassic World Rebirth
-Tue, 01 Dec 2026 10:31:13 +0000 — https://beforesandafters.com/2026/12/01/vfx-notes-behind-the-cg-dinosaurs-in-jurassic-world-rebirth/
-
-River rafting with a T-rex, Gaussian splats, water sims and other classic CG dinosaur encounters. Hugo and Ian break down all the major visual effects in Gareth Edwards Jurassic World Rebirth . This is part of our special VFX Notes series on the VFX Oscar nominees. Today s episode is sponsored by ‪ ActionVFX . Future-Proof your VFX Career; stay ahead by mastering the AI tools, modern workflows, and production pipelines shaping the industry. Visit: https://www.actionvfx.com/?ref=zwfhmzc The post VFX Notes: behind the CG dinosaurs in Jurassic World Rebirth appeared first on befores & afters .
-
 ## IndieWire
 
-### Dune: Part Three First Reactions: Denis Villeneuve Ends His Trilogy with Awe-Inducing Spectacle and a Polarizing Time Jump
-Thu, 03 Dec 2026 05:51:03 +0000 — https://www.indiewire.com/news/general-news/dune-part-three-first-reactions-1235232557/
+### IndieWire s Visual Effects Roundtable Celebrated All of the VFX Work That Audiences Never See — Watch
+Fri, 04 Dec 2026 01:39:10 +0000 — https://www.indiewire.com/features/craft/craft-roundtables-2026-watch-full-vfx-panel-1235233021/
 
-The Warner Bros. blockbuster hits theaters on Friday, December 18.
+Artists from six unique films joined IndieWire to break down the multitude of tasks that the department is asked to perform on a given day.
 
-### Watch the Club Kid Casting Director Explain Why Jordan Firstman s Close Friends Still Had to Audition
-Thu, 03 Dec 2026 00:00:00 +0000 — https://www.indiewire.com/features/craft/club-kid-casting-director-craft-roundtables-1235232600/
+### What Should the Fox Village Theatre s Marquee Say When It Lights Up Again?
+Fri, 04 Dec 2026 00:14:25 +0000 — https://www.indiewire.com/news/general-news/jason-reitman-fox-village-theatre-marquee-la-1235232983/
 
-At IndieWire's Craft Roundtables, Carmen Cuba broke down the delicate balance between authenticity and acting ability that the film had to strike.
+Jason Reitman and his fellow filmmakers want it to read “Directors Village.” But at City Hall on Thursday, public supporters of the $25 million restoration project asked how the new owners could get their due — and keep Westwood’s name in lights.
 
-### You Can Shut Your Eyes, but You Can t Shut Your Ears : Watch Our Sound Roundtable Break Down the Best Audio Storytelling of 2026
-Wed, 02 Dec 2026 23:30:00 +0000 — https://www.indiewire.com/features/craft/indiewire-craft-roundtables-sound-panel-watch-1235232616/
+### Watch the Josephine Casting Director Explain How You Talk to Child Actors About Authenticity
+Thu, 03 Dec 2026 23:00:00 +0000 — https://www.indiewire.com/features/craft/josephine-casting-director-craft-roundtables-1235232877/
 
-Artists from movies of every size sat down to discuss an art form that can make or break a film.
+At IndieWire's Craft Roundtables, Sarah Kliband explained that working with young performers often involves getting them to un-learn bad habits they picked up from other projects.
 
-### Mystery Science Theater 3000 Props Are Going Up for Auction, from Puppet Prototypes to Inflatable Moons
-Wed, 02 Dec 2026 21:46:13 +0000 — https://www.indiewire.com/features/interviews/mystery-science-theater-3000-auction-joel-hodgson-interview-1235232518/
+### For Glenn Close, Working with Los Javis on La Bola Negra Was a Way to Test One s Courage
+Thu, 03 Dec 2026 22:15:00 +0000 — https://www.indiewire.com/features/interviews/glenn-close-los-javis-la-bola-negra-courage-1235232836/
 
-"MST3K" creator Joel Hodgson tells IndieWire about the magic roots behind both the iconic series and its farewell charity auction.
+IndieWire Honors: The recent honorary Oscar winner tells the story of how she met her "La Bola Negra" directors Los Javis, and why she accepted a role in a language she doesn't speak.
 
-### Carter Burwell Scored Wild Horse Nine Like a Modern-Day Western
-Wed, 02 Dec 2026 21:00:00 +0000 — https://www.indiewire.com/features/craft/carter-burwell-scoring-wild-horse-nine-1235230821/
+### ‘La Bola Negra’ Directors Los Javis Detail How They Learned to Work ‘Without a Net, Without Fear’
+Thu, 03 Dec 2026 22:00:00 +0000 — https://www.indiewire.com/features/interviews/la-bola-negra-interview-los-javis-1235232837/
 
-The composer tells IndieWire about reuniting with Martin McDonough to explore surprisingly innocent CIA assassins and Easter Island.
+IndieWire Honors: The Spanish filmmaking duo, who will receive this season's Visionary Award, talk through how "La Bola Negra" helped them understand what it means to be directors.
 
-### Paper Tiger Producer Anthony Katagas Knows Only People as Talented and Prepared as James Gray and Adam Driver Could Have Made This Movie
-Wed, 02 Dec 2026 20:15:00 +0000 — https://www.indiewire.com/features/interviews/paper-tiger-producer-anthony-katagas-james-gray-adam-driver-1235232434/
+### A Long Winter Review: Andrew Haigh Goes Cold with an Immaculately Crafted Coming-of-Age Story Too Restrained for Its Own Good
+Thu, 03 Dec 2026 21:45:00 +0000 — https://www.indiewire.com/criticism/movies/a-long-winter-movie-review-1235214822/
 
-IndieWire Honors: Gray's long-time producer expounds on the alchemy of our Wavelength Award winners' ethos and bond while making the gripping crime drama.
+Fred Hechinger and Eben Moss-Bachrach are terrific in a queer period drama about a young man trying to escape his father's shadow in 1950s Colorado.
 
-### To Make Their Paper Tiger Roar, James Gray and Adam Driver Had to First Find a Shared Motivation
-Wed, 02 Dec 2026 20:00:00 +0000 — https://www.indiewire.com/features/interviews/paper-tiger-james-gray-adam-driver-shared-motivation-1235232401/
+### Ray Gunn Review: Brad Bird s Longtime Passion Project Is a Retro-Futurist Detective Story with a Muddled Message
+Thu, 03 Dec 2026 21:15:00 +0000 — https://www.indiewire.com/criticism/movies/ray-gunn-review-brad-bird-retro-detective-sam-rockwell-1235220330/
 
-IndieWire Honors: This season's Wavelength Award winners tell IndieWire how a creative bond borne of mutual admiration transformed when heartbreaking emotional candor became their third wheel.
+The "Iron Giant" and "Incredibles" filmmaker and legendary animator has been kicking around his jetpack-powered noir-meets-"Blade Runner" feature for decades. The result is immersive, but too sprawling.
 
-### Violent Night 2 Review: David Harbour Reprises His Ass-Kicking Santa in a Less Jolly, Thematically Incoherent Sequel
-Wed, 02 Dec 2026 19:33:49 +0000 — https://www.indiewire.com/criticism/movies/violent-night-2-review-1235232511/
+### Toy Story 5 Director Andrew Stanton on Bringing Jessie to the Forefront, Lilypad, and Pixar s Future
+Thu, 03 Dec 2026 21:00:00 +0000 — https://www.indiewire.com/awards/consider-this/toy-story-5-andrew-stanton-interview-1235232169/
 
-The twin specters of private equity and toxic masculinity haunt the halls of the film’s mall setting.
+Pixar magic remains strong in this hilarious, heartfelt blockbuster sequel from a member of the franchise's original Braintrust.
 
-### The Violence in Cliff Booth Delivers on the Threat Made by Once Upon a Time in Hollywood
-Wed, 02 Dec 2026 19:30:00 +0000 — https://www.indiewire.com/features/commentary/cliff-booth-violence-once-upon-a-time-in-hollywood-analysis-1235231737/
+### Actually, David Fincher Should Keep Talking About How He Used AI in ‘Cliff Booth’
+Thu, 03 Dec 2026 20:45:00 +0000 — https://www.indiewire.com/features/commentary/cliff-booth-ai-controversy-david-fincher-should-keep-talking-1235232873/
 
-Quentin Tarantino and David Fincher's collaboration represents the apotheosis of both filmmakers' approach to screen carnage, but it's as beautiful as it is violent. SPOILERS AHEAD.
+For even the most vehement anti-AI cinephile, it makes zero sense to shame a filmmaker for talking about how they actually use the technology.
 
-### ‘Project Hail Mary’ Wins 3 National Board of Review Prizes, Including Best Film and Director — See the Full List
-Wed, 02 Dec 2026 19:30:00 +0000 — https://www.indiewire.com/awards/results/2026-national-board-of-review-winners-list-1235231905/
+### AFI Awards: Dune: Part Three, Disclosure Day, Cliff Booth, Obsession Among Year s Best Films
+Thu, 03 Dec 2026 20:00:00 +0000 — https://www.indiewire.com/awards/results/afi-awards-2026-dune-cliff-booth-1235232878/
 
-The Phil Lord- and Chris Miller-directed Amazon MGM film topped the annual list, with "Wild Horse Nine" also picking up three big wins.
+AFI Special Awards went to "La Bola Negra" and "You Can See Everything," while TV honorees include "DTF St. Louis," "East of Eden," and "Widow's Bay."
 
-### Josephine Director Beth de Araújo and Stars Gemma Chan and Mason Reeves Bring Radical Authenticity
-Wed, 02 Dec 2026 18:15:00 +0000 — https://www.indiewire.com/features/interviews/josephine-composer-beth-de-araujo-gemma-chan-mason-reeves-1235232304/
+### Just Look Up Trailer: Climate Defiance Documentary From Adam McKay and Joshua Oppenheimer Begins Awards-Qualifying Run
+Thu, 03 Dec 2026 19:31:09 +0000 — https://www.indiewire.com/news/trailers/just-look-up-trailer-adam-mckay-climate-documentary-1235232856/
 
-IndieWire Honors: Ahead of "Josephine" director Beth de Araújo and stars Gemma Chan and Mason Reeves receiving the Impact Award, the film's composer Miles Ross recalls what made their work on the film so inspiring.
+Exclusive: The documentary about activist group Climate Defiance begins a limited theatrical run in Los Angeles on Friday.
 
-### Finding Josephine : Beth de Araújo Never Gave Up on Her Taxi Driver -Inspired Vision of a Hypervigilant 8-Year-Old
-Wed, 02 Dec 2026 18:00:00 +0000 — https://www.indiewire.com/features/interviews/inside-making-josephine-taxi-driver-1235231845/
+### Behemoth! Review: Pedro Pascal Plays a Wayward Cellist in Tony Gilroy s Movingly Atonal Character Study About How People Conduct Themselves
+Thu, 03 Dec 2026 19:24:35 +0000 — https://www.indiewire.com/criticism/movies/behemoth-movie-review-pedro-pascal-1235220030/
 
-IndieWire Honors: Our Impact Award winners, director Beth de Araújo and actor/producer Gemma Chan, reflect on years of persistence that culminated in casting fellow honoree Mason Reeves.
+The "Andor" creator returns to the big screen with a movie that's smaller and stranger than its title would suggest.
 
 ## The Wrap
 
-### ‘Pride and Prejudice’ Review: Emma Corrin and Jack Lowden Fail the Chemistry Test in Netflix TV Adaptation
-Thu, 03 Dec 2026 08:01:00 +0000 — https://www.thewrap.com/creative-content/reviews/pride-and-prejudice-netflix-review/
+### House Committee to Hold Hearing on Federal Film Tax Incentive Next Week
+Fri, 04 Dec 2026 06:23:29 +0000 — https://www.thewrap.com/industry-news/public-policy-legal/house-committee-to-hold-hearing-on-federal-film-tax-incentive-next-week/
 
-When Netflix announced it tasked Dolly Alderton with adapting Jane Austen’s more than 200-year-old novel “Pride and Prejudice” into a TV series back in 2024, a few questions naturally emerged among critics and observers. First, why? Dozens of adaptations exist already and fans have spent years lauding and lusting over the 1995 BBC series that offered up a soaking wet Colin Firth , and the 2005 Keira Knightley film in which Matthew McFayden flexed his hand so hard in romantic frustration that it launched a thousand memes. And though Alderton’s take is being called a “millenial” adaptation of the original, don’t we have that already through existing source material riffs like Joel Kim Booster’s “Fire Island”? Was there even anything new to be done with the material? Would Alderton find herself limited to what Austen had already put on the page or find herself beholden to the public’s existing lens into what can be done with a regency romance? Did audiences even want that mix of long-distance longing, furtive glances over ballrooms and pre-ordained conflict, or was Netflix taking the wrong lesson from the success of “Bridgerton”? This limited series brings a few new things to the table, but its leads failed the chemistry test. Olivia Colman in Pride and Prejudice. (Netflix) While the popularity of the series has yet to shake out, Alderton’s “Pride and Prejudice” makes it clear quickly she’s trying to do things a little differently. Her version of the British countryside is still
+The bipartisan Motion Picture, Television and Entertainment Revitalization Act that stalled in a lame duck session now has some movement. Late Thursday, Rep. Jason Smith (R-MO) announced via press release that the House Ways and Means Committee will hold a hearing on the state of domestic film and television production and relevant federal tax policy considerations” next Thursday. The hearing is set for 10 a.m ET on Dec. 10 and will be livestreamed via the committee website . In order to spur domestic productions, the tax credit would create a federal transferable tax credit of 20% to 30% on qualified U.S. labor costs for eligible film and television productions. The bill has bipartisan support. Last month, President Trump reiterated his support for the film tax credit, acknowledging the lack of momentum but assuring that meetings are being set up to GET THIS DONE. California s Sen. Adam Schiff and Rep. Laura Friedman, both Democrat co-sponsors on the bill, followed suit, noting that there is still strong support for the tax credit in both parties and saying that Congress shouldn t wait until next year, when their party will take significant majorities, to take up the incentive. With time running out, both lawmakers and filmmakers are hoping for renewed momentum. On Wednesday, Directors Guild of America President Christopher Nolan and National Executive Director Russell Hollander urged Congress to pass the federal film tax credit introduced to legislature earlier this fall in
 
-### Idris Elba Calls Being Fancast as James Bond a Huge Compliment
-Thu, 03 Dec 2026 06:47:48 +0000 — https://www.thewrap.com/creative-content/movies/idris-elba-james-bond-fancast-huge-compliment/
+### Kimmel Lampoons Jensen Huang s Testimony After Tech CEO Receives Bipartisan Beatdown
+Fri, 04 Dec 2026 05:49:30 +0000 — https://www.thewrap.com/culture-lifestyle/culture/kimmel-lampoons-jensen-huang-testimony-senate-banking-committee/
 
-Idris Elba has heard all the fan discourse around him being cast as James Bond, and he s very appreciative of it. The actor appeared on Watch What Happens Live with Andy Cohen! on Wednesday and was asked by the host how he felt about his name being constantly bandied around. Now that we know who the next Bond is going to be, what was your feeling about always being in that dialogue, Cohen asked. Honestly, it was a compliment, Elba replied. It was a huge compliment. It s one of the most iconic roles in the world, and being sort of brought into the conversation by at least the fans was real. That was great. But you know, after 10 years of being the non-playing Bond that s more famous than the Bond that s playing, it was a bit awkward, but it s fine. I m happy for them. Idris Elba reacts to his name consistently being in the James Bond conversation #WWHL pic.twitter.com/JIb1qiTWyk &mdash; Watch What Happens Live! (@BravoWWHL) December 3, 2026 His response echoed Robert Pattinson s, who ultimately won the role of the suave super spy . “James Bond is one of the most legendary characters in cinema, and to be entrusted with 007 is the honour of a lifetime,” Pattinson said in a statement released after he was announced as the new 007 last month. “I’m deeply grateful to Denis, Amy, David, Tanya and everyone at Amazon MGM Studios for their belief in me. To say this role is a dream come true is an understatement. I couldn’t be more excited about this partnership and the work ahead with 
+Jensen Huang s congressional testimony continued to provide plenty of fodder for Jimmy Kimmel on Thursday, with the late night host lampooning the Nvidia CEO s bipartisan beatdown in D.C. Thursday. The former and current and maybe soon-to-be-former again CEO of Nvidia testified under oath in front of the Senate Banking Committee today, Kimmel said in his opening monologue. It got off to a weird start. Huang said, Wait, I thought they said the spanking committee,' he joked. He did get a spanking though, he sure did, Kimmel continued. Huang delivered such a bumbling performance, Trump promised to make him his new press secretary. Check out Kimmel s scathing monologue below : He got a bipartisan beatdown from Democrats and Republicans alike, Kimmel added, not letting up. They grilled him about his business practices and his little espionage-a-trois. You know you re screwed when Elizabeth Warren and Katie Britt are on the same side of an issue, the late night host quipped, referencing the opposing senators who rarely see eye to eye. But perhaps the funniest jokes of the day belonged to John Kennedy (R-LA), who absolutely grilled Huang. We all know people who have cheated on their spouses like rabbits on spring break, the GOP lawmaker directed at the embattled CEO. You want us to believe you re this naive? Kennedy continued. I don t mean any disrespect, but do you believe Elvis is still alive? Do you think you can land on the sun if you go at night? The Kimmel segment ended with a
 
-### ‘Dune: Part 3’ First Reactions Call Denis Villeneuve’s Final Installment Sprawling, Epic
-Thu, 03 Dec 2026 06:12:18 +0000 — https://www.thewrap.com/creative-content/movies/dune-part-3-reviews-world-premiere-reactions/
+### MS NOW Reaches Agreement With WGAE, Averting Potential Strike
+Fri, 04 Dec 2026 04:46:58 +0000 — https://www.thewrap.com/industry-news/labor-unions/ms-now-reaches-agreement-with-wga-averting-potential-strike/
 
-The first reactions are coming in after the world premiere of Dune: Part 3, and they are mixed but largely positive. Dune: Part 3 is the finale of director Denis Villeneueve s space opera based upon Frank Herbert s 1965 sci-fi novel. Part 1 was released in 2021, and Part 2 followed in 2024. The story chronicles the rise of Paul Atreides (Timothee Chalamet) as various factions vie for the resource spice on the desert planet of Arrakis. A Fremen fighter named Chani (Zendaya) serves as his guide on the hostile world and their relationship develops into something more. The majority of the reviews praised the scale and scope of Villeneueve s directing and the impressive visual effects, as well as Chalamet, Zendaya and Robert Pattinson s acting. Check out some of the early Dune: Part 3 reactions below: Denis Villeneuve’s #DunePart3 is an unforgettable masterpiece. A colossal epic of flawless genius, immersive ingenuity & dazzling artistry. Pulse-pounding thrills & awe-inducing spectacle on a massive scale. Timothée Chalamet & Zendaya are sublime. Oscar worthy. (1/3) @warnerbros pic.twitter.com/FgHULTDa20 &mdash; Courtney Howard (@Lulamaybelle) December 3, 2026 DUNE: PART THREE is 150 mins of that guy-leaning-forward-in-chair meme — relentlessly awesome spectacle pivoting from storming-the-beaches war epic to palace intrigue drama to crack heist thriller, punctuated by performances sleek and slippery (especially Pattinson). Seek IMAX. &mdash; Barry Hertz (@HertzBarry) December 3, 20
+MS NOW reached a last minute contract with the Writers Guild of America East, averting a potential strike that would ve paralyzed the cable news network. I m pleased that MS NOW and WGA East have reached an agreement in principle on a new four-year contract, a statement from MS NOW president Rebecca Kutler released just before the midnight deadline read. Since Day One, Versant has stood behind MS NOW with investments in our people and our journalism. We have bargained in good faith and we have always supported our colleagues right to organize and be represented. One thing that will always remain constant: we will always show up for our audience. Statement from MS NOW President Rebecca Kutler: pic.twitter.com/bUMrh0uRC7 &mdash; MS NOW Public Relations (@MSNOWComms) December 4, 2026 Writers Guild of America East (WGAE) members at MS NOW reached a tentative agreement with management on a new collective bargaining agreement, a WGAE statement read after the deal was struck. The 300-member MS NOW Union and the WGAE Council’s Broadcast/Cable/Streaming News sector representatives will vote to ratify the contract in the coming days. It continued: A pledge to strike was signed by 84% of the MS Now Union if a deal was not reached by the time their current contract expired at the end of the day. As a deal has now been reached, there will not be any pickets outside MS NOW and VERSANT Media. MS NOW hosts and guests, including Rachel Maddow, Chris Hayes, Jen Psaki, Nicolle Wallace and Lawre
 
-### Kimmel Ridicules 4 GOP Congressmen Who Voted Against Esptein Files Transparency Act
-Thu, 03 Dec 2026 05:27:21 +0000 — https://www.thewrap.com/culture-lifestyle/culture/kimmel-ridicules-4-gop-congressmen-who-voted-against-esptein-files-transparency-act/
+### Sheinelle Jones Has Unexpected Reaction to Seeing Late Husband in Resurfaced Clip
+Fri, 04 Dec 2026 04:23:03 +0000 — https://www.thewrap.com/creative-content/tv-shows/sheinelle-jones-smiles-after-seeing-clip-of-late-husband-uche-ojeh/
 
-Jimmy Kimmel ridiculed the four Republican representatives that voted no on passing the newest Epstein Files Transparency Act on Tuesday, and questioned why the act even had to go through Congress a second time. After the Senate unanimously passed the act, the House followed with a vote of 419-4. The four representatives that voted no were Clay Higgins (R-LA), Tom McClintock (R-CA), John Rutherford (R-FL) and Pete Sessions (R-TX). Kimmel showed photos of the GOP quartet during his monologue. I wanted you see what they look like, so in case you run into them, you can thank them, the late night host said sarcastically. The four GOP reps who voted no against Epstein Transparency Act: Higgins, McClintock, Rutherford and Sessions (ABC) The only one of the four who has now voted against releasing the files twice is the gentleman in the hat, Clay Higgins. As you can see, Clay is more interested in hunting crocodiles than pedophiles, Kimmel added while referencing the farthest left photo. Kimmel also didn t know why Congress voted again after they passed the first version last year and Trump signed it. Trump had his Department of Justice flush it down the toilet, Kimmel said, referring to the original Epstein Files Transparency Act, which passed with a vote of 427-1, with Higgins being the lone dissenter. The DOJ treats these transparency acts like Christmas cards you get from a coworker. They open it, they give it a quick glance and right in the trash. Why they had to vote on this a
+Sheinelle Jones had an unexpected reaction on air after seeing her late husband Uche Ojeh in a resurfaced Today show clip. The Today with Jenna & Sheinelle host was joined on Thursday by frequent fill-in Willie Geist while Jenna Bush Hager was off. Jones shared how Geist was one of the first to congratulate her when she got the Today gig back in 2014. She was then reminded of a Mother s Day 2015 segment with Geist where her late husband Ojeh and their kids surprised her on set. Ojeh died in May 2025 at age 45 from an aggressive form of brain cancer. Jones had taken a leave of absence from Today in late 2024. She made her Today show return in a pre-taped segment in September 2025 and was named permanent co-host of the fourth hour with Bush Hager in January 2026. As Jones and Geist watched the Mother s Day clip, they remarked on how much their young kids had aged. Watch the clip below : How sweet, Jones said with her hands clasped over her heart after seeing her late husband on screen. I was not ready for that, that got me, Geist added. Me neither, Jones replied emotionally. I m having a moment right now, she continued. So you know how they say you ll get to a moment where sometimes you won t cry, you ll smile? Look at me right now. You are smiling, Geist observed. We are so proud of you, and we love you, and are so amazed by your strength and joy every day, he added, putting his hand on her shoulder. Yeah, like I m surrounded by family, I m surrounded by family, Jones responde
 
-### Chicken Shop Date Rejected Biden, Harris as Potential Guests, Host Reveals
-Thu, 03 Dec 2026 04:20:08 +0000 — https://www.thewrap.com/media-platforms/streaming/chicken-shop-date-rejected-joe-biden-kamala-harris-as-potential-guests/
+### ‘Cupertino’ Turned the Threat of AI Into Broadcast’s Boldest New Legal Drama — and Made It Fun in the Process
+Fri, 04 Dec 2026 04:00:00 +0000 — https://www.thewrap.com/creative-content/tv-shows/cupertino-cbs-ai-robert-michelle-king-interview/
 
-Amelia Dimoldenberg shared behind-the-scenes secrets from her 12 years hosting the popular YouTube interview show Chicken Shop Date, including major guests that were turned down. “Biggest name I’ve said no to? The most famous name, probably there was a conversation with some of the presidents of the United States. Two of them. I said no to those,” Dimoldenberg told “The Rest Is Entertainment” podcast on Tuesday. When asked by podcast host Richard Osman which two, Dimoldenberg replied, Biden and Kamala. I mean, she wasn’t a president. Famously not. I didn’t want to be part of an election campaign, she explained, I just think [Chicken Shop Date s] a British show. It’s like, if I want to interview the first politician, it would have been an American politician? Like, it doesn’t really make sense. Dimoldenberg did not clarify when the discussions with Biden and Harris happened, but she did spill details on other famous guests. She revealed that Oasis guitarist Noel Gallagher didn t try his chicken during their interview and that loads of people don t eat. Burna Boy and Cher were extremely late to their tapings but Dimoldenberg revealed they were two of her favorite guests. She said that Elmo was the worst guest because he was a puppet and 3-years-old, but added she loves him. And her dream guests would ve been Beyonce, who said no, and You Can See Everything documentarian Nathan Fielder. Earlier in the podcast, Dimoldenberg said she wanted to break free of the character she portr
+Note: This story contains spoilers from “Cupertino” Episodes 1-9. “Cupertino” wrapped its nine-episode 2026 run on CBS, and cemented itself as the boldest new legal drama in broadcast and one of the year’s best shows. The winter finale, titled “Khalil and Luke,” saw the burgeoning Price, Siffre & Associates law firm handle a legal battle involving a young Black man stuck in the legal system after being flagged as dangerous by an artificial intelligence safety service at his school, bringing them face to face with a fictional tech powerhouse. The fast-paced courtroom action that unfolded was the latest in a murderer’s row of thought-provoking cases that bring to light the massive gap the U.S. legal system currently faces as AI technology evolves at lightning speed. The episode’s most sobering moment, though, involves the firm’s investigator/account Kristy (Ella Stiller) — who’s been getting close to the AI chatbot Bo (Rob McClure), which claims to be an autonomous AI hoping to stop its creators from unleashing a new version that will start an inevitable AI-pocalypse. Kristy goes on a date with a new guy, which was interrupted by a phone call. On the phone was Luke, a new AI agent assigned to Kristy by Bo to help him gather data in secret while it hides in a secret computer at her apartment. Luke warned Kristy her date had spiked her drink with a drug, which it was able to catch using its 360 perception radius. That marked an aspirational benefit of AI’s evolution on the CBS dr
 
-### Coldplay Kiss Cam Exec Kristin Cabot Says Jensen Huang Should’ve ‘Done the Right Thing’ and Left Nvidia
-Thu, 03 Dec 2026 03:28:45 +0000 — https://www.thewrap.com/culture-lifestyle/culture/coldplay-kiss-cam-exec-kristin-cabot-says-jensen-huang-should-leave-nvidia/
+### Willie Geist Calls ‘Morning Joe’ Exit ‘Bittersweet’ After 20 Years: ‘They Put Me on Air’
+Fri, 04 Dec 2026 03:36:29 +0000 — https://www.thewrap.com/creative-content/tv-shows/willie-geist-calls-morning-joe-exit-bittersweet-after-20-years-they-put-me-on-air/
 
-Kristin Cabot the HR exec who was caught embracing her boss on a kiss cam at a 2025 Coldplay concert and later resigned from her role says Nvidia CEO Jensen Huang should do the same over his workplace affairs. Speaking to CNN s Erin Burnett Wednesday night, Cabot said that Huang should step aside, especially while he is being investigated by Congress. At the very least, he should ve left until this could all be sorted out the final story hasn t been written yet, Cabot said. He s speaking again, I think, in an open session tomorrow. There s a lot more still to discover. The fact that he didn t step down [and] at the end of the day, he was welcomed back [to Nvidia] with open arms. So it would ve been great if he would ve just done the right thing, but that s not what happens typically, Cabot added. Kristin Cabot, the Executive from the Coldplay Kiss Cam Video on Jensen Huang: What I experienced and what so many women experience is that incredible, disproportionate way that women are treated in these situations, in comparison to the men that are involved. pic.twitter.com/psjJmw58vf &mdash; Acyn (@Acyn) December 3, 2026 So what do you think this is all about? asked Burnett. Is it as basic as gender? It it about his title? He s a founder and makes all this money. What do you think it s about? Gender is certainly largely at play, Cabot replied. What I experienced and what so many women experience is that incredible, disproportionate way that women are treated in these situations, i
+Willie Geist described his upcoming exit from Morning Joe as bittersweet as he reflected upon his two decades on the MS NOW (formerly MSNBC) politics show. “I hosted a political show every morning, the veteran broadcaster told Sheinelle Jones while substituting for Jenna Bush Hager on Thursday s Today with Jenna & Sheinelle. A lot of the people who watch this show or my Sunday show or the weekday show don’t even know I have that other life in politics,” he said. Just the last couple of weeks, we announced that I’d be over here full time, said Geist. Morning Joe gave me my first gig on TV. I was a producer, and they put me on the air. Joe [Scarborough] dreamed up this show and put me on, and I’m eternally grateful. I love them like family, and all the people on that show. It’s bittersweet, for sure, to walk away from family, he added. Geist was named permanent cohost of Morning Joe alongside Scarborough and Mika Brzezinski in 2007. In 2010, he began subbing for host Matt Lauer on Today and in 2016 was named host of Sunday Today. He announced his departure from Morning Joe on Nov. 16. “This is just the way it is sometimes in business,” Geist said on-air. I am so grateful to both NBC and MS NOW for the unique opportunity to do what I love at both networks,” he added in a statement. “This is a bittersweet goodbye to Joe, Mika, and the place that made possible everything else in my career over the last two decades, but I am thrilled to settle in with my family at Today and dedicat
 
-### ‘P-Valley’ Creator Is Committed to Making Sure Everyone Has a Place on Screen
-Thu, 03 Dec 2026 02:22:15 +0000 — https://www.thewrap.com/media-platforms/tv/p-valley-creator-katrori-hall-on-screen-visibility-power-women-summit/
+### Judge Redacts Michael Ovitz s Jeffrey Epstein Deposition Questions From Julia Ormond Case
+Fri, 04 Dec 2026 01:52:52 +0000 — https://www.thewrap.com/industry-news/public-policy-legal/judge-redacts-caa-co-founders-deposition-jeffrey-epstein/
 
-P-Valley creator Katori Hall has a mission statement as an artist: bringing representation to the screen in any way she can. I believe that we should always hold space for everybody. All of us, Hall said at TheWrap s Power Women Summit on Tuesday. Obviously, as a Black woman, I have experienced those moments where people don’t want me to be in the room, and we have all seen what it feels like when you don’t see yourself on screen. And if we want to be a part of change, if we want to be a part of the revolution that is coming, that we feel, that we are a part of in this moment in America, we have to continuing seeing everybody on the screen.” “As a young Black woman growing up in the South, you go to the strip club. It is spectacle. It is just an amazing amount of theatricality that you’re seeing. It descends from juke joints, but it is special, she said. These women aren’t just shaking it, shaking it, taking their clothes off for nothing. It is art, and so I grew up knowing that.” Hall spoke at TheWrap s 2026 Power Women Summit on a Tuesday panel, The ‘P-Valley’ Effect: Inside the Cultural Phenomenon” presented by STARZ, alongside actress Gail Bean and moderator Carla Renata. During the panel, Hall broke down the years-long journey of bringing her series, which follows women who work at a strip club in the Mississippi Delta, to the screen. Hall really learned what it takes to be a pole dancer when she took a pole fitness lesson for herself, one that almost made her vomit afte
+Sections of CAA co-founder Michael Ovitz s deposition related to Jeffrey Epstein will be redacted from his ongoing legal saga with actress Julia Ormond, a New York justice ruled on Thursday. According to documents obtained by TheWrap Thursday, New York state court justice Adam Silvera ruled that any portion of the deposition of non-party Ovitz that involves questions about Jeffrey Epstein and Ovitz personally, and does not specifically concern Harvey Weinstein and Julia Ormond (the parties in this matter) shall be redacted and not be publicly disclosed. Ovitz s legal team declined to comment. Ormond s legal team did not immediately respond to TheWrap s request for comment. This comes after Ovitz stormed out of a deposition with Ormond s legal team in June when asked if he had ever visited Epstein in St. Barts. “I’m not going to discuss anything about Jeffrey Epstein. You can ask all the questions you want, you’re going to get no answers,” he said, shortly before removing his microphone and leaving the deposition room. “You are out of line. Thank you. I’ll see you later.” Silvera, who reaffirmed Thursday that the deposition of Ovitz is directed to continue, noted that the executive has a substantial personal privacy interest over sensitive matters that, while discoverable and potentially admissible, are ultimately collateral to the crux of this proceeding and consequentially warrant less public interest within the context of this proceeding. Ovitz was ordered in March to testi
 
-### Sara Haines Calls Megyn Kelly One of the Nastiest, Judgiest, Meanest People She s Ever Seen
-Thu, 03 Dec 2026 02:15:26 +0000 — https://www.thewrap.com/culture-lifestyle/culture/sara-haines-calls-megyn-kelly-nastiest-judgiest-meanest-people/
+### Netflix Co-Founder Pushes Back on Claim the Streamer Has Lost Its Way on Content
+Fri, 04 Dec 2026 00:46:38 +0000 — https://www.thewrap.com/media-platforms/streaming/netflix-co-founder-defends-netflix-content-offering/
 
-Sara Haines did not pull any punches sharing how she feels about Megyn Kelly, accusing the conservative commentator of deliberately provoking outrage and punching down at other women, calling her one of the nastiest, judgiest, meanest people she s ever seen. During a Wednesday appearance on Behind the Table, the companion podcast to ABC s The View, hosted by executive producer Brian Teta, Haines unleashed on Kelly while discussing some of her recent controversial comments, including her criticism of Jennifer Lopez s revealing stage outfits and her remarks about Christina Applegate following her revelation that she had been misdiagnosed with multiple sclerosis . I think Megyn Kelly is a unique specimen who has, I hope she believes what she s saying, because that s the only thing better than creating it to rage bait, Haines said. To feed off the worst parts of humanity is a disgusting thing. And I don t care how much money or clicks you get. You still have to sleep at night. You have to be accountable for the life you led, the example you set. Haines said she has little interest in going after people personally, but made clear that Kelly is an exception. She also named conservative commentator Tucker Carlson and those she believes are protecting information in the Epstein files. But Megyn Kelly does this thing of punching down, the View host said, taking particular issue with Kelly s comments about Applegate and other women who have faced public scrutiny. Haines also questioned
+Marc Randolph, one of the co-founders of Netflix, stood by the streamer s content offering after a critic suggested it had fewer genuinely good stories these days. While Randolph left Netflix in the early 2000s after co-founding the business with Reed Hastings, he made it clear he was still a fan of the streamer during an ask me anything posting spree on X Thursday . In the comments of Randolph s post, one user asked, Why does it feel like Netflix has fewer genuinely good stories these days? So many shows seem to rely on sex and shock value rather than a good story no good content nowadays. Randolph didn t necessarily agree, however, writing back , It s an interesting question because it s really asking what does it mean to be good content. But assuming you re implying that things with sex and shock value aren t good content (even though they are very poplar and have huge audiences), I would point out that there are thousands of pieces of content on Netflix that are great stories and that don t have those things some of them have huge audiences and many of them don t. The challenge for large streamer with 350+ million subscribers is providing them with sufficient minutes to watch, he continued. That could be done by spending $100mm on a movie watched by 100mm people, or spending $1mm on a movie that 1mm people watch. It doesn t make a difference to Netflix which means they can produce content without having to worry about everything being a blockbuster. Randolph defended that
 
-### ‘Abbott Elementary’ Stars and Creators Unpack 100th Episode’s Disneyland Surprise
-Thu, 03 Dec 2026 02:01:00 +0000 — https://www.thewrap.com/creative-content/tv-shows/abbott-elementary-100th-episode-disneyland-proposal-interview/
+### Russell Brand Files Appeal Against Rape, Sexual Assault Convictions
+Fri, 04 Dec 2026 00:37:42 +0000 — https://www.thewrap.com/industry-news/public-policy-legal/russell-brand-files-appeal-rape-sexual-assault-convictions/
 
-Note: This story contains spoilers from Abbott Elementary Season 6, Episode 7. “Abbott Elementary” marked its 100th episode with a trip to Disneyland and a long-awaited surprise. After struggling to find the right time to pop the question to Janine (Quinta Brunson, Gregory (Tyler James Williams) set his sights on the school s anticipated Disneyland trip to find the perfect moment — which didn t quite come as easily as one might imagine, with interruptions coming from all around, including the Rizzler. But in the end, the proposal happened after Janine, Gregory and the Abbott kiddos were drenched from Tiana s Bayou Adventure, harkening back to the first time the couple met dealing with a broken toilet. There had always been talk about the idea of bringing back the moment that they met, Reverse-y Toilet to be in one of the most magical places on earth, but then to remember what it is that is the core of that relationship and how it was founded and how why they re perfect for each other, co-showrunner Justin Halpern told TheWrap. The relief of those two things felt like they were even greater in Disneyland than they would be anywhere else, but I think Quinta had had her eye on on that for a while. It was something we had thought about for a while, like during Season 5, Brunson added. After seasons of a will-they-won t-they for Janine and Gregory, Brunson relished in the joy of seeing the couple thrive — and having fans finally enjoy them together as well. I think the fun for any
+Russell Brand filed an appeal for his high-profile rape and sexual assault convictions in British court, according to The Times . The news comes weeks after the actor and comedian was sentenced to 10 years and six months in prison in November after being found guilty on one count of rape and three counts of sexual assault. Brand, who pleaded not guilty on all charges, was found not guilty on two other counts of rape and one count of attempted indecent assault. “We are aware that Russell Brand has lodged notice of an appeal against his conviction and sentence,” a Metropolitan Police spokesperson said in a statement to The Times. “As the matter remains subject to legal proceedings, it would not be appropriate to comment on the details of this.” Following Brand s appeal, a judge will review his application and decide whether it merits a full hearing. The process can take several months. In the event his application is denied, Brand can accept the decision or renew the application before a full court of two or three judges. The disgraced actor is currently serving out his sentence at HMP Littlehey in Cambridgeshire. The investigation into the star began in September 2023 when his victims publicly spoke out in an exposé about incidents that took place between 2006 and 2013 (the two newer charges are for incidents that allegedly took place in 2009). Mia Latter , who was identified only as “Alice” in the 2023 investigation by The Times , The Sunday Times and Channel 4’s “Dispatches,
 
-### Everything New on Streaming in December 2026: Netflix, HBO Max and More
-Thu, 03 Dec 2026 00:58:20 +0000 — https://www.thewrap.com/creative-content/what-to-watch/new-on-streaming-services-december-2026/
+### Wicker Makeup Team Says Alexander Skarsgård s Sexy Basket Man Looked So Real Bugs Nested in His Suit
+Thu, 03 Dec 2026 23:43:08 +0000 — https://www.thewrap.com/industry-news/awards/wrap-screening-series-wicker-alexander-skarsgard-makeup-crafts-team-interview/
 
-We ve made it to December, folks. That means it s time for the last streaming shake-up of the year. As always, each streaming service gets an updated catalogue at the start of the month, bringing in new movies and shows and, sometimes, letting go of others. It s a bear to keep track of it all, so we like to do it for you. Whether you only have one streamer at the moment or multiple, you ll find what you need to know here! Here s everything new on streaming in December. Netflix Dec. 1 • “A Knight’s Tale” (2001) • “an open field” (2026) • “Awake” (2007) • “Big Fish” (2003) • “Burlesque” (2010) • “Collect & Praise” Season 1 • “Coyote Ugly” (2000) • “Edward Scissorhands” (1990) • “Honey Trap” Season 1 • “Miraculous World: London, At the Edge of Time” (2024) • “Miraculous World: Tokyo, Stellar Force” (2025) • “Now You See Me” (2013) • “Now You See Me 2” (2016) • “Papa Zola The Movie” (2025) • “Shifting Gears” Seasons 1-2 • “Shrek” (2001) • “Shrek 2” (2004) • “Shrek the Third” (2007) • “Shrek Forever After” (2010) • “Sing” (2016) • “Spring Breakers” (2012) • “The Emoji Movie” (2017) • “The Good Liar” (2019) • “The Kitchen” (2019) • “The Three Burials of Melquiades Estrada” (2005) • “Trinity” Season 1 • “Yogi Bear” (2010) Dec. 2 • “Hot Ones: Extra Heat” (2026) • “In a Holidaze” (2026) • “La Bola Negra” (2026) • “Marcos: Another World Is Possible” (2026) • “Merry Missed Connection” (2024) • “The Good Boss” (limited series) • “Three Identical Strangers” (2018) • “World War II: Behind 
+If you watched Wicker and thought Alexander Skarsgård truly looked like a mix between a man and a basket, you re not alone. Little critters thought so too and moved into the actor s prosthetic suit. It was like a perfect bug home, co-director Alex Huston Fischer said during a panel that was part of TheWrap s Screening Series. We called them his little friends. Fischer was joined by co-writer/director Eleanor Wilson, makeup FX designer Joe Dunckley and lead makeup artist Sarah Rubano, who added, At the very end of the day, we would take the pieces off and the suit off, and we d set free a whole community of little friends. Fooling the bugs didn t come easy. Dunckley and a team at Wētā Workshop spent 18 months of research and development to come up with the perfect prosthetic for Fischer and Wilson s story of a steamy romance between a Wicker Husband and a lonely Fisherwoman ( Olivia Colman ). Dunckley shared that not a minute of that 18 months went to waste as the team developed new methods to create the look, which involved a 3D-printed suit mimicking the appearance of a basket weave. “It’s not easy wearing prosthetics of any sort. I don’t want to call him a guinea pig, but he’s the first one in these particular appliances, so he was test-driving them, really,” Dunckley said. “Good actors are trained in subtleties and being natural, and when you’re in prosthetic makeup, you have to drive the makeup. There’s a barrier — a literal barrier — between you and your normal performan
 
 ## Collider
 
-### Netflix's 'Pride and Prejudice' Deserves to Be Your Next Cozy Binge-Watch | Review
-Thu, 03 Dec 2026 08:01:13 GMT — https://collider.com/pride-and-prejudice-2026-review-netflix-jack-lowden-emma-corrin/
+### 6 Shows Like 'Yellowjackets,' but Better
+Fri, 04 Dec 2026 05:51:12 GMT — https://collider.com/shows-like-yellowjackets-but-better/
 
-It is a truth universally acknowledged that Jane Austen may not be in want of a new adaptation every year, but it does feel like the industry circles back around to making them one way or another. 2026 alone saw the latest big-screen take on Austen's debut novel, Sense and Sensibility , while BBC One and BritBox delivered a fresh twist on one of the author's most unsung characters with The Other Bennet Sister , which was so successful that it ensured a Christmas special set to premiere this very month. With December already promising more than one Austen adaptation for devoted period-drama fans to check out, it could prove difficult for any new project to stand out.
+Yellowjackets has become a pop culture phenomenon . The show has one of the most gripping hooks on TV right now. It follows a high school girls’ soccer team that survives a plane crash in the wilderness, and 25 years later, the survivors are still hiding what they had to do to stay alive. The show became a global obsession overnight, with fans picking apart every clue and creepy symbol. Not every viewer stuck around through its later seasons, though, and plenty of them felt the mysteries started to drag.
 
-### Netflix’s ‘Saving Private Ryan’ Replacement Is Officially a Global Hit
-Thu, 03 Dec 2026 05:26:12 GMT — https://collider.com/mosquito-bowl-saving-private-ryan-world-war-2-hit-netflix-streaming-december-2026/
+### 18 Years Later, the Greatest Thriller’s Best Quote Still Officially Defines the Genre
+Fri, 04 Dec 2026 05:28:12 GMT — https://collider.com/taken-best-quote-thriller-film-liam-neeson/
 
-When it comes to World War II in cinema, naturally one thinks of classic films such as The Bridge on the River Kwai , Patton , and, perhaps most notably, Saving Private Ryan . Its violent, uncompromising story presented a tale of courage, human fellowship, and dedication to a mission in the face of overwhelming odds, and nearly 30 years after its premiere, Hollywood is still attempting to replicate the emotional power of Steven Spielberg 's 1998 classic. While countless movies and TV series have managed to capture the brutality of the conflict, few have been able to balance spectacle with the intimate, deeply human stories of the soldiers who actually fought it. However, Netflix may have found its answer to Spielberg's film with director Peter Berg 's The Mosquito Bowl .
+Thrillers have made heroes out of the most unlikely actors for years. Bruce Willis , for one, was little more than a private detective with a " will they/won't they " rapport with Cybill Shepherd on TV's Moonlighting prior to the Yuletide classic Die Hard . Keanu Reeves , meanwhile, couldn't shake the image of Bill & Ted's Excellent Adventure 's Ted "Theodore" Logan until Speed , and so on.
 
-### Tommy Lee Jones Sued Paramount Into Oblivion After 'No Country for Old Men'
-Thu, 03 Dec 2026 04:56:12 GMT — https://collider.com/tommy-lee-jones-sues-paramount-no-country-for-old-men-lawsuit/
+### This Is the Best Pokémon That You've Probably Never Used
+Fri, 04 Dec 2026 05:08:12 GMT — https://collider.com/best-pokemon-you-never-used-lanturn/
 
-Despite becoming one of the defining American films of the 2000s, the Coen Brothers ’ Oscar-winning neo-Western No Country for Old Men also sparked a major legal battle involving one of its biggest stars. Years after the film swept the Academy Awards, lead Tommy Lee Jones sued Paramount Pictures over millions in allegedly unpaid compensation for the movie’s success. It’s a strangely ironic little footnote to a modern classic already obsessed with the true cost of greed.
+When the first 151 Pokémon debuted all the way back in 1996, hardly anyone could believe the IP would become the biggest franchise in the world. Fast forward to today, and Pokémon is a multi-billion-dollar juggernaut spawning television, games, trading cards, mobile games, and more. Now, we're at over a thousand Pokémon across nine different generations, and with a tenth one coming next year, the franchise shows no signs of stopping.
 
-### Tim Burton’s Dark Fantasy Masterpiece Officially Gets Netflix Release
-Thu, 03 Dec 2026 04:09:12 GMT — https://collider.com/tim-burton-edward-scissorhands-fantasy-netflix-streaming-december-2026/
+### Forget 'Bridgerton,' These 7 Shows Are Better
+Fri, 04 Dec 2026 05:07:12 GMT — https://collider.com/shows-like-bridgerton-but-better/
 
-Needless to say, Tim Burton has a type of movie he likes to return to. A true idiosyncratic visionary whose themes, style, and expression are one of a kind, Burton helped define an entire generation of disaffected moviegoers looking for an alternative view of everyday life. And if there was one movie that distilled everything we know and understand about Burton, it would have to be Edward Scissorhands , his fourth feature film and the debut of his long-running partnership with Johnny Depp . The 1990 dark romantic fantasy, a modern-day riff on Frankenstein , has just arrived on Netflix , and there is no better time than December to revisit the film, as we're accepting all the claims that Edward Scissorhands is indeed a Christmas movie. After all, what speaks more to the holiday spirit than learning to love yourself and finding a family?
+Once known for streaming licensed material, Netflix has become a powerhouse of original programming. One of its most popular projects is a Regency-era romance series that has become an international phenomenon. Bridgerton , created by Chris Van Dusen and produced by Shonda Rhimes , is a period TV show that exudes passion and includes steamy scenes that have viewers hooked , tuning in each season to see what their favorite couple is up to.
 
-### 7 HBO Drama Shows With No Bad Seasons, Ranked
-Thu, 03 Dec 2026 04:01:12 GMT — https://collider.com/hbo-drama-shows-no-bad-seasons-ranked/
+### The 5 Greatest Rock Singles of the 21st Century
+Fri, 04 Dec 2026 05:05:12 GMT — https://collider.com/best-rock-singles-21st-century/
 
-HBO has some of the best dramas on television. But sometimes, even the best ones have a weak season here and there. The second season of The Last of Us , for example, was polarizing, mostly disliked by fans who weren't familiar with the events from the video game. Game of Thrones started to waver once it diverted from George R. R. Martin 's writings, and even die-hard fans have called for a redo of the final season. True Detective is one of HBO's best anthology series, but we can't shake that Season 2 wasn't its best.
+Singles are incredibly important in the world of music. They stand alone and/or set the tone for an album to come, a harbinger of impending musical delight. There is no better feeling than realizing your favorite band released a fresh new single, ready and waiting to be savored.
 
-### ‘X-Files’ Creator Officially Confirms a Spin-Off Revival Is in the Works
-Thu, 03 Dec 2026 04:00:12 GMT — https://collider.com/millennium-revival-chris-carter-x-files-frank-black/
+### 34 Years Later, Billy Bob Thornton’s Near-Perfect Prime Video Thriller 'One False Move' Is Still a Masterpiece
+Fri, 04 Dec 2026 04:48:12 GMT — https://collider.com/billy-bob-thornton-one-false-move-streaming-prime-video-december-2026/
 
-Sometimes, a cult-favorite television series flies so under the radar that not even streaming outlets are willing to jump through the legal hoops to get it on their platform. That has long been the bane of every Millennium fan's existence, as we cling tightly to previous DVD releases in order to revisit Lance Henriksen 's groundbreaking portrayal of former FBI profiler Frank Black. The horror-laced, spiritually robust crime drama aired for three seasons on Fox, concluding its run in 1999. Since then, many of us have hoped for more — and, after all this time, creator Chris Carter has finally offered a long-awaited update that has given fans a glimmer of hope.
+In the 1990s, the neo-noir genre had a long overdue moment in the sun, with new classics like The Last Seduction , Red Rock West , and Bound offering audiences some of the down-and-dirty, hero-free thrills they used to get from classic noir and 1980s crime masterpieces like the Coen Brothers ' Blood Simple . Few of this new crop cut as deeply as Carl Franklin 's One False Move , though. The fusion of Southern sensibilities and hard-edged urban violence boasted a tight, clockwork script by fledgling star Billy Bob Thornton , as well as the man himself in an early, villainous role, facing off against Bill Paxton 's small-town lawman.
 
-### ‘Chicago Fire’ Star’s Long-Awaited Sequel Officially Sets 2027 Release Date
-Thu, 03 Dec 2026 03:01:12 GMT — https://collider.com/the-family-stone-2-release-date-november-2027/
+### Netflix’s 2-Part Mindbending Series Gives a Masterclass in Sci-Fi Worldbuilding
+Fri, 04 Dec 2026 04:04:12 GMT — https://collider.com/sense8-netflix-sci-fi-masterclass/
 
-Between 2004 and 2005, Rachel McAdams went from a relatively unknown name to one of Hollywood's brightest talents . Thanks to the likes of Wedding Crashers , The Notebook , and, of course, Mean Girls , McAdams made a name for herself and set the wheels in motion for an impressive career that still breaks new ground today. But among her five films released in this two-year period, Thomas Bezucha 's The Family Stone has taken the longest to earn its flowers.
+Cinema was never the same after 1999, a year many consider a high watermark for the medium. The anchors of groundbreaking innovations and visions of the future on the cusp of the new millennium were Lana and Lilly Wachowski , co-writers and directors of The Matrix , the action-adventure science fiction experience that filmmakers are still trying to copy today. Following this overwhelming triumph, the directing duo's output has been a mixed bag, to say the least, marked by two underwhelming Matrix sequels, a cult classic in Speed Racer , and a heavily divisive legacy sequel, The Matrix Resurrections (only directed by Lilly).
 
-### David Fincher Officially Teases His Retirement From Filmmaking
-Thu, 03 Dec 2026 02:30:12 GMT — https://collider.com/the-further-mis-adventures-of-cliff-booth-david-fincher-last-movie/
+### Ryan Gosling's Prime Video Sci-Fi Masterpiece Is a Must-Watch Before 'Star Wars: Starfighter'
+Fri, 04 Dec 2026 04:03:12 GMT — https://collider.com/star-wars-ryan-gosling-project-hail-mary-prime-video-streaming-december-2026/
 
-Whether it's in The Curious Case of Benjamin Button , Se7en , or Fight Club , David Fincher and Brad Pitt have always delivered critically acclaimed work as a director/actor partnership. With 15 Academy Award nominations in just three movies — albeit with The Curious Case of Benjamin Button doing most of the heavy lifting — Fincher and Pitt have yet to misfire. After 18 years away, they have returned together for The Further Mis-Adventures of Cliff Booth , which debuted in IMAX this past Thanksgiving weekend.
+Star Wars: Starfighter , the latest chapter in the sci-fi saga, released its first trailer and fans are already enthralled by their initial glimpse of Ryan Gosling’s Kabe Auberon, a rogue pilot who must deliver a force-sensitive young boy ( Flynn Gray ) across the galaxy, keeping him safe from dangerous parties on their tail. If Gosling seems like a perfect fit for a galaxy far, far away, it might be because he’s already had one space-set hit under his belt this year – Project Hail Mary . A story of heart, friendship, and hope, the hit, which is now streaming on Prime Video, reveals the Canadian actor to be the perfect candidate to lead the Star Wars franchise into the future.
 
-### Star Wars Officially Brings Back Boba Fett in 1 Week
-Thu, 03 Dec 2026 02:15:12 GMT — https://collider.com/star-wars-the-book-of-boba-fett-comic-issue-7-release-date-december-2026/
+### Prime Video’s 'God of War' Adaptation Just Made the Perfect Casting Choice
+Fri, 04 Dec 2026 02:36:12 GMT — https://collider.com/god-of-war-tv-show-prime-video-deborah-ann-woll-perfect-casting/
 
-Star Wars fans have had no shortage of content in 2026, both on the big and small screens. Early in the year, fans flocked to Disney+ to check out the first season of Maul — Shadow Lord , the beloved animated series starring Sam Witwer . The show has already been picked up for Season 2, and while there’s no official word yet on when it will be released, Witwer has promised that the wait between seasons won’t be too long. Star Wars fans were also treated to the franchise’s first theatrical release in seven years with The Mandalorian and Grogu , which marked the first time a new Star Wars movie played in theaters after The Rise of Skywalker in 2019. Other Star Wars movies such as The Phantom Menace and Revenge of the Sith have been in theaters for anniversary releases.
+Last week, Prime Video announced an exciting new casting update for its upcoming live-action God of War television series. Daredevil star Deborah Ann Woll is officially joining the new adaptation of the iconic Sony PlayStation franchise as Faye, the wife of Kratos ( Dave Bautista ) and mother of Atreus ( Callum Vinson ). It's exciting news because Woll is reprising her role from the games, having provided both the motion-capture performance and voice work for Faye in God of War: Ragnarök and the upcoming spin-off, God of War Laufey . Woll officially joining Prime Video's adaptation is a smart casting choice that bridges the games and the live-action series .
 
-### The 10 Best Epic Movies in Film History, Ranked
-Thu, 03 Dec 2026 02:03:12 GMT — https://collider.com/best-epic-movies-film-history/
+### Josh Brolin’s ‘Band of Brothers’ Replacement Officially Debuts Today on Netflix
+Fri, 04 Dec 2026 02:30:12 GMT — https://collider.com/ww2-behind-enemy-lines-streaming-netflix-december-2026/
 
-A filmmaker can spend a fortune putting ten thousand people on a battlefield, and I'll still remember the one person who didn't make it home. That's the wonderful cruelty of epic cinema . You arrive expecting enormous armies, magnificent landscapes, and the sort of spectacle that makes your television feel insultingly small. Then somebody makes a terrible decision, betrays a friend, or discovers that winning the war has cost them everything they wanted to protect.
+The year has had its fair share of World War II projects, but there is one more stil to come. Netflix has done its bit to bring one of the most acclaimed ones to its audiences — Brendan Fraser 's feature Pressure , which chronicles the tense 72 hours before D-Day, recently arrived on the streamer. The streamer also recently released its original WWII feature The Mosquito Bowl . This star-studded movie tells the non-fictional story of a quartet of American football players who enlist to join the Marines following the attack on Pearl Harbor. It was an instant audience favorite, and now the streamer is back with another World War II release even more steeped in reality.
 

@@ -1,68 +1,98 @@
-# Games — harvested 2026-12-03T09:25:55.283Z
+# Games — harvested 2026-12-04T07:14:04.013Z
 
 ## Eurogamer
 
-### Despite Rockstar's code-in-a-box strategy, GTA 6 is the US' best-selling physical game launch since The Legend of Zelda: Tears of the Kingdom
-Wed, 02 Dec 2026 20:26:20 +0000 — https://www.eurogamer.net/gta-6-best-selling-physical-game-zelda
+### One of the prettiest and deepest retro RPGs in recent years, Roadwarden, is getting a spiritual sequel
+Thu, 03 Dec 2026 22:00:00 +0000 — https://www.eurogamer.net/roadwarden-spiritual-sequel-roadless-fantasy-rpg
 
-The enormously popular and unfortunately disc-less GTA 6 continues to set records, this time by becoming the best-selling physical game of the year in the US. Read more
+Roadwarden, one of the best role-playing games we've played in recent years, is getting a spiritual sequel. It's called Roadless and it was announced by developer Moral Anxiety today. Read more
 
-### EA is finally giving us a proper look at Marvel's Iron Man tomorrow, "for real," four years after it was first announced
-Wed, 02 Dec 2026 19:09:20 +0000 — https://www.eurogamer.net/ea-first-look-marvels-iron-man
+### After handing Halo over to Activision as part of devastating "reset", Microsoft acquires team of "industry veterans" to develop next Halo game
+Thu, 03 Dec 2026 18:18:10 +0000 — https://www.eurogamer.net/halo-new-developer-announced-activision-methodical-games
 
-Marvel's Iron Man is finally getting its first gameplay trailer tomorrow, EA has announced, four years after the superhero romp's initial reveal and weeks after unfinished footage from the game seemingly leaked online. Read more
+Following Microsoft's decision to hand the Halo series to Activision after it seemingly all but closed previous developer Halo Studios as part of Xbox CEO Asha Sharma's devastating business "reset", it's been announced that a newly acquired group of "industry veterans" will create the next Halo game. Read more
 
-### State of Decay 3 finds a new publisher after split from Xbox and enters PC early access next March
-Wed, 02 Dec 2026 17:52:30 +0000 — https://www.eurogamer.net/state-of-decay-3-new-publisher-early-access
+### CD Projekt Red seems to confirm a Witcher 4 showing at next week's The Game Awards
+Thu, 03 Dec 2026 17:13:30 +0000 — https://www.eurogamer.net/witcher-4-game-awards-cd-projekt-red
 
-For the first time in series history, State of Decay 3 is entering early access next year. Developer Undead Labs has also found a new publisher after splitting from former owner Xbox, and promised the zombie threequel is aiming to be the least janky game in the trilogy. Read more
+It seems as though we're going to get a new look at The Witcher 4 during The Game Awards next week. Read more
 
-### Rockstar co-founder and former GTA lead writer Dan Houser announces another new triple-A open-world game, even though his first one still isn't out yet
-Wed, 02 Dec 2026 17:32:20 +0000 — https://www.eurogamer.net/rockstar-founder-dan-houser-new-open-world-game-absurdaverse
+### "Flight, fight, forge" - EA Motive is going all-in on Tony Stark as it aims to make "the definitive Iron Man experience"
+Thu, 03 Dec 2026 16:01:20 +0000 — https://www.eurogamer.net/definitive-iron-man-experience-marvel-motive-reveal
 
-Absurd Ventures, the company founded by Rockstar Games co-founder Dan Houser - a key creator in the Grand Theft Auto and Red Dead Redemption series - has announced a second triple-A game project that sounds similar to GTA. Read more
+EA has finally given us our first look at Marvel's Iron Man - the Motive-developed game that was first revealed four years ago . After the full reveal trailer was teased yesterday , EA today showed a full three-minute video giving us our first proper look at Tony Stark in action. Read more
 
-### As Valve cancels February Steam Next Fest, Itch.io rushes to plug the gap and announces a February games festival of its own
-Wed, 02 Dec 2026 16:07:30 +0000 — https://www.eurogamer.net/itch-festival-steam-next-fest-cancelled
+### One of GTA 6's best missions has two dramatically different outcomes, and nobody seems to know what causes them
+Thu, 03 Dec 2026 15:05:00 +0000 — https://www.eurogamer.net/grand-theft-auto-6-the-cartel-heist-nicole-player-debate
 
-Indie-focused PC gaming platform Itch.io has sniffed an opportunity. A day or so after Valve announced it was cancelling February's Steam Next Fest - while it works out how to deal with increasingly overwhelming amounts of game submissions - Itch.io has announced a gaming festival of its own. Read more
+One of Grand Theft Auto 6 's early big missions takes place at the end of Chapter 3. This is the game's first major heist, requiring a multi-step setup process before you could even attempt it, but one particular detail about the mission has left players confused. Read more
 
-### A year after its ban from Steam and Epic, controversial farmyard horror Horses is back with an Anniversary Edition
-Wed, 02 Dec 2026 15:58:30 +0000 — https://www.eurogamer.net/horses-controversy-steam-epic-anniversary-edition
+### Why is Nintendo reportedly pushing for digital versions of games? Because boxed releases are far "less profitable", apparently
+Thu, 03 Dec 2026 14:45:00 +0000 — https://www.eurogamer.net/nintendo-game-key-cards-profit-digital-kirby
 
-Subversive horror game Horses, which found itself embroiled in controversy last year when both Steam and Epic refused to sell it on their stores, celebrates its first birthday this week. And to mark the occasion, developer and publisher Santa Ragione - which also released the acclaimed likes of Saturnalia and Mediterranea Inferno - has created a new Anniversary Edition featuring a wealth of behind-the-scenes material in partnership with GOG. Read more
+Nintendo is currently facing an ongoing battle with how it chooses to distribute games. As major platform-holders like Sony ready themselves for a controversial 'all digital future' , Nintendo is experimenting with a variety of methods to thread the needle between physical and digital distribution. Over the past few days, Nintendo attracted the fury of online commenters by confirming the first of its 2027 Switch 2 exclusives, Kirby and the World Beyond, will ship only on a Game-Key Card. Read more
 
-### 30 hours in, I think Switch 2 players are getting the best version of Monster Hunter Wilds
-Wed, 02 Dec 2026 15:04:00 +0000 — https://www.eurogamer.net/monster-hunter-wilds-switch-2-impressions
+### Amid ongoing legal troubles, Build a Rocket Boy quietly removes controversial influencer-hunting mission from MindsEye
+Thu, 03 Dec 2026 14:13:20 +0000 — https://www.eurogamer.net/build-a-rocket-boy-mindseye-blacklisted-mission-cyberboi-lawsuit
 
-First thing's first, I know what you're thinking when you see that headline: I am not talking about performance here. Whatever arcane magic Capcom has worked on this port aside, I am fully aware that the little handheld console version of this divisive game is never going to live up to PS5 Pro or a really juicy PC. On Switch 2, Wilds runs at a mostly-stable 30fps in quality mode, and looks a damn sight better than it does on my Xbox Series S (seriously, the engineers at Capcom deserve a raise). What I'm talking about up top is actually how massive this game is now: I am actually jealous of people that will be coming to Monster Hunter Wilds for the first time on Switch 2, because this is a far, far better game than we all played back at the start of 2025. Read more
+A controversial mission in MindsEye called Blacklisted has suddenly been removed from the game. The mission, which tasks you with hunting down an influencer who is supposedly part of a sabotage plot, mimics a narrative the game's developer has repeatedly pushed in real-life to explain the game's failures. Read more
 
-### What happens if you block the roads in GTA 6? Someone has decided to find out
-Wed, 02 Dec 2026 15:00:00 +0000 — https://www.eurogamer.net/grand-theft-auto-6-traffic-blocked-npc-driver-reaction
+### Love and destruction in Vice City: the captivating dynamic at the heart of GTA 6
+Thu, 03 Dec 2026 11:58:00 +0000 — https://www.eurogamer.net/gta-6-love-and-destruction-captivating-dynamic-at-heart
 
-There are many dramatic things you can do in Grand Theft Auto 6 - gang wars, parachuting, car chases at unbelievable speeds. But there are arguably just as many thrills in seeing how Rockstar's peerlessly detailed game world, with its many overlapping systems, reacts to you. Read more
+GTA is legendary for enabling players to indulge in spectacular destruction. In Grand Theft Auto 6 , however, that famous sense of destruction has a counterpart - an equally mighty form of creation - and it's a match that only makes it better. While the familiar implements of destruction are easy to unleash, instantaneous, and flamboyant, the heavy artillery of creation is quite the opposite: annoyingly incremental, mundane, and sometimes tedious. But as we come to find out, it's also extremely powerful. Read more
 
-### Thief: The Dark Project Remastered review
-Wed, 02 Dec 2026 14:00:00 +0000 — https://www.eurogamer.net/thief-the-dark-project-remastered-review
+### Xbox cracks down on Achievement stacking, implementing changes to prevent duplicated shovelware games being used to boost Gamerscore
+Thu, 03 Dec 2026 11:52:20 +0000 — https://www.eurogamer.net/xbox-achievement-stacking-gamerscore-changes-microsoft
 
-Early on while revisiting The Sword, one of Thief: The Dark Project 's most celebrated missions, a thought occurred that I don't think I've ever had before when playing the stealth classic: 'Wow, that looks beautiful'. Developer Looking Glass' original Thief has many fine attributes - incredible atmosphere, world-class audio design, and stealth mechanics that, in many ways, are yet to be bettered - but looks were historically not one of them. Its blocky buildings, lumpen characters and featureless cave networks look like they were forged by a drunk Hammerite. Read more
+"Achievement stacking" is a term that means unlocking the same Achievements in the same game, multiple times across different Xbox platforms. It's an easily exploitable way to inflate an Achievement tally or Gamerscore. But Microsoft is doing something about it. Read more
 
-### The number of Steam games with gen-AI disclosures is on the rise, and it's making Steam's already challenging discoverability problem worse
-Wed, 02 Dec 2026 13:44:00 +0000 — https://www.eurogamer.net/steam-generative-ai-disclosures-game-releases-increase
+### Rockstar employees reportedly "spooked" by fears their GTA 6 bonuses could be impacted by voting to recognise union
+Thu, 03 Dec 2026 11:47:00 +0000 — https://www.eurogamer.net/rockstar-union-vote-gta-6-bonuses-iwgb
 
-The number of games disclosing generative-AI use on Steam continues to rise. According to new analysis, of the 11,127 games released in November, 230 of which had gen-AI disclosures on their Steam store pages. Read more
+A new investigation into the failed vote for union recognition at Rockstar Games has discovered that staff were "spooked" from supporting the union by suggestions their Grand Theft Auto 6 -related bonuses would be in jeopardy if they did. Read more
 
-### GTA 6 seems to be hinting at holiday-themed content, as players spot Thanksgiving-themed radio ad
-Wed, 02 Dec 2026 11:38:30 +0000 — https://www.eurogamer.net/grand-theft-auto-6-thanksgiving-holiday-radio-ads-secret-content
+### Another PlayStation 5 system update has just gone live as Sony continues its fight against jailbreaks
+Thu, 03 Dec 2026 11:14:10 +0000 — https://www.eurogamer.net/ps5-system-update-jailbreak-26-08-14-40-00
 
-Something unusual is happening in Grand Theft Auto 6 . Either Rockstar has secretly added some new things to the game - perhaps in some of the recently released patches - or the developer has intentionally hidden time-specific events that are only now starting to unlock. Read more
+Sony has rolled out yet another system software update for the PS5. This new update, which comes just a few weeks after the last one, is once again dedicated to security and stability, assumedly trying to secure the console against jailbreaks. The newest firmware, update 26.08-14.40.00, is 1.267 GB, and is available to download now. Of course, as ever the patch notes list "some security fixes to the system software" as well as "performance and stability" as the main updates. Read more
 
-### Xbox reportedly decides on buyer for Dishonored studio Arkane, and Marvel's Blade game will go ahead
-Wed, 02 Dec 2026 11:35:00 +0000 — https://www.eurogamer.net/arkane-lyon-xbox-microsoft-buyer-deathloop-dishonored-blade
+### Rockstar originally thought GTA 6 should have three protagonists, like GTA 5, before having a game-defining "a-ha" moment
+Thu, 03 Dec 2026 09:32:20 +0000 — https://www.eurogamer.net/grand-theft-auto-6-almost-had-three-protagonists
 
-Microsoft's Xbox division is apparently close to finalising a sell-off deal for Dishonored and Deathloop studio Arkane Lyon, nearly five months after Arkane entered a consultation period as part of Xbox's wide-ranging restructuring , which saw thousands of people lose their jobs and multiple studios jettisoned from Xbox. Read more
+The love story between Jason and Lucia that's at the heart of Grand Theft Auto 6 is one of the game's most defining aspects - but it wasn't always there. Rockstar has revealed that when it started working on a sequel to GTA 5 - which featured three playable characters - the developer thought the next game would follow suit. Read more
 
 ## GamesIndustry.biz
+
+### Media publisher Future says its gaming brands are "in transition" as it posts £202m loss
+Thu, 03 Dec 2026 16:11:20 +0000 — https://www.gamesindustry.biz/media-publisher-future-says-its-gaming-brands-are-in-transition-as-it-posts-202m-loss
+
+Future PLC, the publisher of PC Gamer, GamesRadar+, Edge and Retro Gamer, has classified those brands as "in transition" as it announced a &pound;202.2m loss in its full-year results and the divestment of its B2B business. It highlighted PC Gamer as an exemplar of its updated strategy of focusing on "human-originated expert content," in the face of declining traffic referrals from Google. Read more
+
+### The old ways of doing things in the games industry are dying – studio collectives offer an alternative path forward
+Thu, 03 Dec 2026 15:51:40 +0000 — https://www.gamesindustry.biz/the-old-ways-of-doing-things-in-the-games-industry-are-dying-studio-collectives-offer-an-alternative-path-forward
+
+It's dangerous to go alone. As an independent game studio, life is precarious, with the studio's continued existence depending largely on the success of the next game, while access to funding is never guaranteed. Read more
+
+### Dino Patti: "Playdead's lawyers were ruthless bulldogs, and I have a notebook full of lies, exaggerations and attempts to confuse the judge"
+Thu, 03 Dec 2026 14:58:20 +0000 — https://www.gamesindustry.biz/dino-patti-playdeads-lawyers-were-ruthless-bulldogs-and-i-have-a-notebook-full-of-lies-exaggerations-and-attempts-to-confuse-the-judge
+
+After three days in court last week, Playdead co-founder Dino Patti shared his account of the IP lawsuit brought against him by co-founder and creative director Arnt Jensen. Read more
+
+### Sensor Tower: People playing games other than GTA 6 dropped 38% on PlayStation and 25% on Xbox 11 days following launch
+Thu, 03 Dec 2026 13:05:30 +0000 — https://www.gamesindustry.biz/sensor-tower-people-playing-games-other-than-gta-6-dropped-38-on-playstation-and-25-on-xbox-11-days-following-launch
+
+Sensor Tower estimates that following the launch of Grand Theft Auto 6, player counts for other games declined by 38% on PlayStation and 25% on Xbox, with Call of Duty seeing a 56% and 48% decline respectively. Read more
+
+### Does AI cloning mean the end of simple games? | Opinion
+Thu, 03 Dec 2026 11:00:00 +0000 — https://www.gamesindustry.biz/does-ai-cloning-mean-the-end-of-simple-games-opinion
+
+Indie games have been disrupted. The discussion is raging about how AI cloning is changing the way these games are marketed and launched . Read more
+
+### British Esports Federation and Loughborough University form parliamentary group to support UK esports
+Thu, 03 Dec 2026 10:26:30 +0000 — https://www.gamesindustry.biz/british-esports-federation-and-loughborough-university-form-parliamentary-group-to-support-uk-esports
+
+A UK parliamentary group has been formed to support esports and physical sports played in virtual settings. Read more
 
 ### Twitch CEO Dan Clancy steps down, wants "time to explore" other ventures
 Thu, 03 Dec 2026 08:46:30 +0000 — https://www.gamesindustry.biz/twitch-ceo-dan-clancy-steps-down-wants-time-to-explore-other-ventures
@@ -94,103 +124,93 @@ Wed, 02 Dec 2026 15:00:00 +0000 — https://www.gamesindustry.biz/the-people-tha
 
 Around 20 laid-off developers from Id Software created the new studio Hidden Horses last month . Now, Hidden Horses CTO Dustin Land, executive producer Andrew Willis, and engineer Johnmichael Quinlan shed some light on their departure from Id Software, and explain to GamesIndustry.biz why it's essential that the new studio is owned by its employees and why they are turning to crowdfunding for their first game. Read more
 
-### Itch.io launches debut festival for new games and demos following cancellation of Steam Next Fest
-Wed, 02 Dec 2026 14:30:40 +0000 — https://www.gamesindustry.biz/itchio-launches-debut-festival-for-new-games-and-demos-following-cancellation-of-steam-next-fest
-
-Digital distribution platform Itch.io is launching a festival for new games and demos following the cancellation of February's Steam Next Fest . Read more
-
-### Publishers should create charity bundles to raise money for laid-off game developers | Opinion
-Wed, 02 Dec 2026 14:00:00 +0000 — https://www.gamesindustry.biz/publishers-should-create-charity-bundles-to-raise-money-for-laid-off-game-developers-opinion
-
-For much of my adult life, I found myself lucky enough to be doing something I genuinely loved doing. I spent over 20 years helping to create one of the largest gaming franchises in the world, Call of Duty. I worked alongside some incredibly talented people, and together, we built worlds that millions of people all over the world explored. Read more
-
-### Dan Houser's Absurd Ventures developing another AAA game with South Korean developer Smilegate
-Wed, 02 Dec 2026 14:00:00 +0000 — https://www.gamesindustry.biz/dan-housers-absurd-ventures-developing-another-aaa-game-with-south-korean-developer-smilegate
-
-Dan Houser's Absurd Ventures is developing another open-world AAA game with South Korean developer Smilegate based on its Absurdaverse comedy IP. Read more
-
-### Xbox reportedly finds buyer for Arkane Studios following consultation period
-Wed, 02 Dec 2026 11:09:40 +0000 — https://www.gamesindustry.biz/xbox-reportedly-finds-buyer-for-arkane-studios-following-consultation-period
-
-Xbox has reportedly found a buyer for Arkane Studios, after beginning a consultation period in July 2026 as part of broader restructuring. Read more
-
-### GameMaker adopts Godot Engine Project's AI contribution guidelines to "protect the ongoing stability and maintainability" of its engine
-Wed, 02 Dec 2026 08:50:20 +0000 — https://www.gamesindustry.biz/gamemaker-adopts-godot-engine-projects-ai-contribution-guidelines-to-protect-the-ongoing-stability-and-maintainability-of-its-engine
-
-Cross-platform game engine GameMaker is adopting the Godot Engine Project's AI contribution guidelines . Read more
-
-### "They cut off everyone else's legs instead of dealing with the actual problem" – The industry reacts to Valve cancelling Steam Next Fest
-Tue, 01 Dec 2026 17:53:20 +0000 — https://www.gamesindustry.biz/they-cut-off-everyone-elses-legs-instead-of-dealing-with-the-actual-problem-the-industry-reacts-to-valve-cancelling-steam-next-fest
-
-On Monday, Valve announced that it was cancelling its upcoming Next Fest showcase event on Steam , which was scheduled to take place in February. Read more
-
 ## VG247
 
 _Nothing in the last 48 hours._
 
 ## Push Square
 
-### GTA 6 s Ridiculous Soundtrack Cost $16 Million to License
-Thu, 03 Dec 2026 01:30:00 GMT — https://www.pushsquare.com/news/2026/12/gta-6s-ridiculous-soundtrack-cost-usd16-million-to-license
+### PS1 FPS Alien Trilogy Revived by Nightdive for PS5
+Fri, 04 Dec 2026 03:00:00 GMT — https://www.pushsquare.com/news/2026/12/ps1-fps-alien-trilogy-revived-by-nightdive-for-ps5
 
-Turn it up. GTA 6’s soundtrack is outrageously enormous. And like many things about the game, it’s unparalleled. An exclusive The Ankler report, which claims to be based on a licensing rate card, estimates that Rockstar spent between $11 million and $16 million licensing songs for the game. Read the full article on pushsquare.com
+Let 'er Ripley. Hands up if you had Alien Trilogy on PS1. The 1996 Probe Entertainment FPS was always on the shelf at my local Woolworths (UK readers will remember) but I personally never picked it up. Read the full article on pushsquare.com
 
-### GTA 6 Had a Profound Impact on Other AAA PS5 Games
-Thu, 03 Dec 2026 01:00:00 GMT — https://www.pushsquare.com/news/2026/12/gta-6-had-a-profound-impact-on-other-aaa-ps5-games
+### Fourteen Years of Flames Captures the Horrors of War Through the Eyes of the Chinese
+Fri, 04 Dec 2026 02:00:00 GMT — https://www.pushsquare.com/news/2026/12/fourteen-years-of-flames-captures-the-horrors-of-war-through-the-eyes-of-the-chinese
 
-Call of Duty down 56%. GTA 6 enjoyed the biggest entertainment launch in history , with Sony confirming players averaged about 17.4 hours across its opening days. That’s an extraordinary amount of time for the average gamer, and unsurprisingly it had a profound impact on the rest of the PS5’s catalogue of games. Read the full article on pushsquare.com
+Extended gameplay trailer released. The majority of war games focus on historic battles like Pearl Harbour and the Normandy Landings, but Chinese outfit Flames Studio hopes its new title Fourteen Years of Flames will shed light on the horrors of its country’s resistance to Japanese aggression. As the name implies, the cinematic first-person shooter is set between 1931 and 1945, and will depict various encounters from the Second Sino-Japanese War. Read the full article on pushsquare.com
 
-### Metro 2039 Gets 18 Minutes of Gritty Gameplay After Post-Apocalyptic Adventure Goes Gold
-Thu, 03 Dec 2026 00:00:00 GMT — https://www.pushsquare.com/news/2026/12/metro-2039-gets-18-minutes-of-gritty-gameplay-after-post-apocalyptic-adventure-goes-gold
+### PS5 Stock Is So Scarce, Sony s Now Taking Pre-Orders for Refurbished Units
+Fri, 04 Dec 2026 01:00:00 GMT — https://www.pushsquare.com/news/2026/12/ps5-stock-is-so-scarce-sonys-now-taking-pre-orders-for-refurbished-units
 
-Tunnel vision. It's an exciting time for Metro fans, as the latest game in the series ramps up towards its release on the 4th February. It'll be here before you know it. First off, Metro 2039 officially went gold earlier this week, meaning that the post-apocalyptic title is ready to be shipped. Good news when we're two months out from launch. Read the full article on pushsquare.com
+May be your best option. PS5 stock is now so scarce, Sony has opened pre-orders for refurbished units on PS Direct . The consoles – which are certified by the Japanese giant and come with a 12-month warranty – are available to order in the US now, with an 18th December shipping date attached. Read the full article on pushsquare.com
 
-### Poll: Vote for Your PS5 Game of the Month (November 2026)
-Wed, 02 Dec 2026 18:00:00 GMT — https://www.pushsquare.com/features/poll-vote-for-your-ps5-game-of-the-month-november-2026
+### Expansive Fate/Extra Record Demo Lets You Try the Long-Awaited PS5 RPG for Yourself
+Fri, 04 Dec 2026 00:00:00 GMT — https://www.pushsquare.com/news/2026/12/expansive-fateextra-record-demo-lets-you-try-the-long-awaited-ps5-rpg-for-yourself
 
-Decide Push Square's GOTM. Right, before we even begin, I want to make something very clear: GTA 6 wasn't the only PS5 game to release in November. I'm trying to host a legitimate Game of the Month poll, here. That said, I'd be shocked (and honestly, highly suspicious) if anything managed to beat it. Read the full article on pushsquare.com
+Fate smiles upon us. A demo for the long, long- awaited Fate/Extra Record will drop on PS5 and PS4 later this month — and it's apparently a big one. Indeed, the press release calls it "expansive". It'll take you all the way through the game's opening act, right from the beginning of the story. You'll also be able to carry over your progress to the full thing. Read the full article on pushsquare.com
 
-### Marvel s Iron Man PS5 Reveal Coming Tomorrow, New Trailer Teased
-Wed, 02 Dec 2026 16:30:00 GMT — https://www.pushsquare.com/news/2026/12/marvels-iron-man-ps5-reveal-coming-tomorrow-new-trailer-teased
+### New Halo Developer Announced as Methodical Games, Under Activision
+Thu, 03 Dec 2026 19:15:00 GMT — https://www.pushsquare.com/news/2026/12/new-halo-developer-announced-as-methodical-games-under-activision
 
-Drops at 8am PT / 4pm GMT. EA has officially revealed a full trailer for its Marvel's Iron Man game will release tomorrow, 3rd December 2026. Except for a leaked piece of footage , this will be the first time we've seen the title in action. The key art you see above is new, and the game's official Twitter account has posted a quick tease of tomorrow's trailer. Read the full article on pushsquare.com
+A team made up of AAA industry veterans. With the Halo franchise now under its wing, Activision has today revealed a new studio in Methodical Games that will be leading the development of a new game in the FPS series. The developer is led by "industry veterans" with experience of Halo, Titanfall , Gears of War , Fortnite , Destiny , and Apex Legends . Activision president Rob Kostich said the new team is now focused on making the best Halo game in history. Read the full article on pushsquare.com
 
-### No Disc, No Buy : GTA 6 s Code-in-Box Is Already USA s Biggest Physical Release of 2026
-Wed, 02 Dec 2026 16:00:00 GMT — https://www.pushsquare.com/news/2026/12/no-disc-no-buy-gta-6s-code-in-box-is-already-usas-biggest-physical-release-of-2026
+### Here Are the 8 Games That ll Lose to a Gacha Game in The Game Awards Player s Voice
+Thu, 03 Dec 2026 18:45:00 GMT — https://www.pushsquare.com/news/2026/12/here-are-the-8-games-thatll-lose-to-a-gacha-game-in-the-game-awards-players-voice
 
-In fact, it's the biggest since Tears of the Kingdom. GTA 6 is already 2026’s biggest physical release in the US, despite Circana data only accounting for a couple of days of sales. Mat Piscatella reports that as of 21st December, the Rockstar release is the biggest physical release in both units and dollars since The Legend of Zelda: Tears of the Kingdom back in 2023. Read the full article on pushsquare.com
+Update: Top 10 finalists announced. Gacha developers like HoYoverse ( Genshin Impact ) and Kuro Games ( Wuthering Waves ) have managed to turn one of the categories at The Game Awards into essentially a marketing beat by incentivising their fan bases to vote for either one in the Player's Voice award. This is the only category at The Game Awards that's 100% determined by the public, and is often a demonstration of why the ceremony's jury that picks the other winners is made up of media outlets. Read the full article on pushsquare.com
 
-### State of Decay 3 Debuts First in Early Access on PC, with a Full PS5 Version Later
-Wed, 02 Dec 2026 15:45:00 GMT — https://www.pushsquare.com/news/2026/12/state-of-decay-3-debuts-first-in-early-access-on-pc-with-a-full-ps5-version-later
+### Guilty Gear Strive s Next Guest Character Must Be a Big Deal, Because It s a Game Awards Reveal
+Thu, 03 Dec 2026 17:00:00 GMT — https://www.pushsquare.com/news/2026/12/guilty-gear-strives-next-guest-character-must-be-a-big-deal-because-its-a-game-awards-reveal
 
-Early access launch on 2nd March 2027. State of Decay 3 is still coming to PS5 and Xbox Series X|S at some point next year, but before then, developer Undead Labs is launching the game in an Early Access phase exclusive to PC. That initial version of the title releases on 2nd March 2027, and will be our first glimpse at the undead experience in its most raw form. The new trailer above accompanies the announcement. Read the full article on pushsquare.com
+Guilty as charged. The next guest character for Guilty Gear Strive will be officially unveiled at The Game Awards next week. Exciting! The tease comes directly from developer Arc System Works — and you know that whoever this mystery character turns out to be, they must be a big deal, otherwise the announcement wouldn't be getting this kind of airtime. Read the full article on pushsquare.com
 
-### MindsEye Saga Somehow Reaches a New Level of Insanity as Dev Allegedly Sues YouTuber for £150 Million
-Wed, 02 Dec 2026 15:00:00 GMT — https://www.pushsquare.com/news/2026/12/mindseye-saga-somehow-reaches-a-new-level-of-insanity-as-dev-allegedly-sues-youtuber-for-p150-million
+### Debut Marvel s Iron Man Trailer Sets a 2027 Release Window
+Thu, 03 Dec 2026 16:45:00 GMT — https://www.pushsquare.com/news/2026/12/debut-marvels-iron-man-trailer-sets-a-2027-release-window
 
-Off your Rocket Boy. I honestly thought we'd heard the last of MindsEye after developer Build A Rocket Boy's reported closure , but no, the seemingly never-ending saga has just catapulted itself to new heights of sheer madness. Where to even begin? Well, there's a YouTuber called CyberBoi , whose channel typically covers UK-based controversies with a focus on internet rights and government initiatives. Read the full article on pushsquare.com
+Iron Man showcase on 20th January 2027. EA has unveiled its Marvel's Iron Man project via the first official trailer, which confirms a PS5 release in 2027. This is a "single player action adventure game" that tells a completely new story in the Iron Man universe. It's set early on in Tony Stark's career, and the story will draw from more than 60 years of Iron Man lore. "In Marvel’s Iron Man, players will harness the power of the armored Super Hero in an all-new original story as he soars across the city of Chicago and beyond, unleashing high-tech weaponry against his enemies and using Tony Stark’s creative genius to forge a huge arsenal of highly customized armor." Read the full article on pushsquare.com
 
-### GTA 6 Seems to Be Secretly Sprinkling in New Holiday Content
-Wed, 02 Dec 2026 14:30:00 GMT — https://www.pushsquare.com/news/2026/12/gta-6-seems-to-be-secretly-sprinkling-in-new-holiday-content
+### Rumour: Elden Ring Dev FromSoftware Set to Unveil Ambitious New Project at The Game Awards
+Thu, 03 Dec 2026 16:30:00 GMT — https://www.pushsquare.com/news/2026/12/rumour-elden-ring-dev-fromsoftware-set-to-unveil-ambitious-new-project-at-the-game-awards
 
-Thanksgiving referenced in new radio ads. GTA 6 seems to be quietly adding new content to reflect the season, potentially hinting at future unexpected updates. Game Informer noticed new ads had been added to the game’s radio stations this week, referencing real-life holiday Thanksgiving. It’s unclear whether this was included in the newest patch , or content already in the game triggered by the PS5’s time and date settings. Read the full article on pushsquare.com
+GHOSTLIGHT-ing. Storied Japanese developer FromSoftware is rumoured to be gearing up for a big reveal at The Game Awards next week. The source for this one is Chinese insider Longqi Bangbangtang, who has a record of leaking FromSoftware-related information — including details on Elden Ring years before its release in 2022. Read the full article on pushsquare.com
 
-### Falcom Teases Secret, Next-Generation Projects as Trails Edges Ever Closer to Its Conclusion
-Wed, 02 Dec 2026 14:00:00 GMT — https://www.pushsquare.com/news/2026/12/falcom-teases-secret-next-generation-projects-as-trails-edges-ever-closer-to-its-conclusion
+### Broken Sword: The Smoking Mirror s Stunning PS5 Remaster Discovers January Release Date
+Thu, 03 Dec 2026 16:00:00 GMT — https://www.pushsquare.com/news/2026/12/broken-sword-the-smoking-mirrors-stunning-ps5-remaster-discovers-january-release-date
 
-"Part of Falcom's DNA". The future of Falcom remains a fascinating topic, as the Japanese developer eyes an actual ending to its epic Trails franchise. No one outside of the company knows what'll come next — but it sounds like the studio itself is already gearing up for something exciting. Read the full article on pushsquare.com
+Quiet reflection. Adventure fans rejoice! Broken Sword: The Smoking Mirror Reforged now has a confirmed release date. Originally targeting a 2026 launch, the revival has obviously missed out on that plan — but the good news is that you won't have to wait much longer for it to arrive on PS5. Read the full article on pushsquare.com
 
-### Physical Game Fans Turn on Nintendo After New Switch 2 Announcement
-Wed, 02 Dec 2026 13:30:00 GMT — https://www.pushsquare.com/news/2026/12/physical-game-fans-turn-on-nintendo-after-new-switch-2-announcement
+### Sony Subsidiary Aniplex Remembers to Bring The House in Fata Morgana Dev s New Title to PS5
+Thu, 03 Dec 2026 15:30:00 GMT — https://www.pushsquare.com/news/2026/12/sony-subsidiary-aniplex-remembers-to-bring-the-house-in-fata-morgana-devs-new-title-to-ps5
 
-Kirby and the Game Key Card. Surely one of the biggest stories of 2026 revolves around Sony’s announcement about physical games . While it will continue producing discs through the next year, January 2028 will see it cease support for disc-based media. Read the full article on pushsquare.com
+Killuminate looks very cool. An recurring theme all generation has been Sony subsidiary Aniplex’s complete disregard for its parent company’s console, the PS5. Many of the entertainment organisation’s game releases eschew PlayStation, which is unusual considering it sits under the same corporate umbrella as the console itself. Read the full article on pushsquare.com
 
-### SEGA Saturn Fans Rejoice: Panzer Dragoon 2 Remake Finally Lands on PS5 in January
-Wed, 02 Dec 2026 13:00:00 GMT — https://www.pushsquare.com/news/2026/12/sega-saturn-fans-rejoice-panzer-dragoon-2-remake-finally-lands-on-ps5-in-january
+### The Witcher 4 Teased for The Game Awards Next Week
+Thu, 03 Dec 2026 15:00:00 GMT — https://www.pushsquare.com/news/2026/12/the-witcher-4-teased-for-the-game-awards-next-week
 
-Winging it. Having been confirmed for PS5 and PS4 back in 2025, we've heard next to nothing about Panzer Dragoon 2 Zwei: Remake since. But now, over a year later — and eight whole years after the project's initial announcement — publisher Forever Entertainment has casually dropped a release date... and cut the last-gen version. Read the full article on pushsquare.com
+"Keep an eye on The Game Awards". CD Projekt Red is bringing some kind of update on The Witcher 4 to The Game Awards on Thursday, 10th December, it's been confirmed. Geoff Keighley began the teasing by posting on his social media: "Witcher fans, you might want to keep an eye on The Game Awards." His post had a short video attached that looks to be the inner workings of a clock. Then, the official The Witcher account responded with a gif of Ciri: Read the full article on pushsquare.com
 
 ## Game Developer
+
+### Activision acquires Methodical Games to develop next Halo title
+Thu, 03 Dec 2026 20:30:00 GMT — https://www.gamedeveloper.com/business/activision-acquires-methodical-games-to-develop-next-halo-title
+
+Despite numerous layoffs and studio divestitures, Xbox has acquired Methodical Games to lead development on a future Halo game.
+
+### Activision QA testers win a victory with a ratified union contract
+Thu, 03 Dec 2026 19:30:00 GMT — https://www.gamedeveloper.com/production/activision-qa-testers-win-a-victory-with-a-ratified-union-contract
+
+The three-year contract improves pay and working conditions, which the union hopes sends a message to other game studios.
+
+### Xbox outlines new developer initiatives, including an overhauled review process
+Thu, 03 Dec 2026 16:33:29 GMT — https://www.gamedeveloper.com/console/xbox-outlines-new-developer-initiatives-including-an-overhauled-review-process
+
+Xbox is making changes to its developer pipeline that promises major technical and logistical improvements.
+
+### Google unveils new AI game dev tool called Pillowfort
+Thu, 03 Dec 2026 15:55:13 GMT — https://www.gamedeveloper.com/pc/google-unveils-another-experimental-ai-game-dev-tool-called-pillowfort
+
+Google's new 'experimental game creation tool,' called Pillowfort, is pitched as allowing developers to 'shape a playable 2D or 3D game within minutes.'
 
 ### Undead Labs links up with Star Wars: Galactic Racer publisher Secret Mode to release State of Decay 3
 Wed, 02 Dec 2026 19:13:27 GMT — https://www.gamedeveloper.com/business/state-of-decay-3-links-up-with-star-wars-galactic-racer-publisher-secret-mode
@@ -198,202 +218,217 @@ Wed, 02 Dec 2026 19:13:27 GMT — https://www.gamedeveloper.com/business/state-o
 State of Decay 3, the former Xbox Game Studios title, will now be published by Secret Mode with an Early Access launch in March.
 
 ### MindsEye developer Build a Rocket Boy reportedly suing YouTuber for alleged sabotage
-Wed, 02 Dec 2026 17:06:52 GMT — https://www.gamedeveloper.com/pc/mindseye-developer-build-a-rocket-boy-reportedly-suing-youtuber-for-alleged-sabotage
+Wed, 02 Dec 2026 17:07:00 GMT — https://www.gamedeveloper.com/pc/mindseye-developer-build-a-rocket-boy-reportedly-suing-youtuber-for-alleged-sabotage
 
-The studio behind the critically-panned MindsEye has sued a YouTuber alleging that they disseminated confidential information.
-
-### Report: Xbox is close to finalizing a sale of Arkane Lyon
-Tue, 01 Dec 2026 21:13:48 GMT — https://www.gamedeveloper.com/business/report-a-mysterious-buyer-is-set-to-acquire-arkane-lyon-from-xbox
-
-A report indicates that the deal will allow Arkane to finish Marvel's Blade, which will ship day one on Xbox Game Pass.
-
-### Blizzard establishes a team dedicated to managing older titles
-Tue, 01 Dec 2026 20:15:00 GMT — https://www.gamedeveloper.com/production/blizzard-establishes-a-team-dedicated-to-managing-older-titles
-
-As the company moves forward, it is casting an eye to its past with a dedicated team to oversee older titles.
-
-### Grand Theft Auto VI soundtrack hits number one on the Billboard top 100, a game industry first
-Tue, 01 Dec 2026 18:31:00 GMT — https://www.gamedeveloper.com/audio/grand-theft-auto-vi-the-album-debuts-at-number-one-on-the-billboard-top-200-the-first-video-game-soundtrack-to-ever-do-so
-
-Full of new songs from popular artists, the soundtrack achieves something no other video game album before has done.
-
-### Valve cancels upcoming Steam Next Fest, promises submission improvements after flood of AI-made games
-Tue, 01 Dec 2026 16:01:14 GMT — https://www.gamedeveloper.com/pc/valve-cancels-february-2027-steam-next-fest-to-make-improvements
-
-Valve's problems with Steam overcrowding are pushing the company to cancel February's Steam Next-Fest as it explores solutions.
-
-### Behind DromEd and ShockEd: The tools that made Thief and System Shock
-Tue, 01 Dec 2026 15:08:23 GMT — https://www.gamedeveloper.com/programming/behind-dromed-and-shocked-the-tools-that-made-thief-and-system-shock
-
-Designer and programmer Marc LeBlanc explains the history of Looking Glass Studios' DromEd and ShockEd game engines.
+Update: Build a Rocket Boy silently removes MindsEye content targeting YouTuber the studio is suing.
 
 ## VGC
 
-### GTA 6 Nova Auto Junkyard safe code: How to find and open the safe
-Thu, 03 Dec 2026 01:36:53 +0000 — https://www.videogameschronicle.com/guide/gta-6-nova-auto-junkyard-safe-code/
+### GTA 6 cheats: All the codes and how to unlock them
+Fri, 04 Dec 2026 01:01:39 +0000 — https://www.videogameschronicle.com/guide/gta-6-cheats-how-to-unlock/
 
-Open the Nova Auto Junkyard safe with this guide… Source
+All 61 GTA 6 cheats and how to unlock them, including player, combat, vehicle, environment and screen filter cheats. Source
 
-### GTA 6 Janjak s Garage safe code: How to find and open the safe
-Thu, 03 Dec 2026 01:16:15 +0000 — https://www.videogameschronicle.com/guide/gta-6-janjaks-garage-safe-code/
+### GTA 6 Cash Injections mission walkthrough
+Thu, 03 Dec 2026 17:44:09 +0000 — https://www.videogameschronicle.com/guide/gta-6-cash-injections-mission-walkthrough/
 
-Open the Janjak's Garage safe with this guide… Source
+Here's how to complete Cash Injection with Nate in GTA 6… Source
 
-### GTA 6 Photo/Shoot walkthrough: How to complete the mission and get all rewards
-Wed, 02 Dec 2026 17:09:52 +0000 — https://www.videogameschronicle.com/guide/gta-6-photo-shoot-walkthrough-how-to-complete-the-mission-and-get-all-rewards/
+### Activision reveals new studio to lead next Halo game
+Thu, 03 Dec 2026 17:30:32 +0000 — https://www.videogameschronicle.com/news/activision-reveals-new-studio-to-lead-next-halo-game/
 
-How to complete Photo/Shoot in Grand Theft Auto 6… Source
+The Call of Duty development giant will lead the next era of Halo… Source
 
-### GTA 6 Fresh Evidence Puzzle Solution: How to complete the puzzle in Fresh Evidence
-Wed, 02 Dec 2026 16:42:53 +0000 — https://www.videogameschronicle.com/guide/gta-6-fresh-evidence-puzzle-solution/
+### GTA 6 Fresh Evidence walkthrough: How to complete the puzzle
+Thu, 03 Dec 2026 16:14:30 +0000 — https://www.videogameschronicle.com/guide/gta-6-fresh-evidence-walkthrough-how-to-complete-the-puzzle/
 
-What is the Fresh Evidence Puzzle Solution? This guide explains it… Source
+How to complete the Fresh Evidence puzzle and complete the mission… Source
 
-### EA Sports FC is marking late footballer Diogo Jota s return to Ultimate Team by giving every player his Hero card for free
-Wed, 02 Dec 2026 15:51:34 +0000 — https://www.videogameschronicle.com/news/ea-sports-fc-is-marking-late-footballer-diogo-jotas-return-to-ultimate-team-by-giving-every-player-his-hero-card-for-free/
+### EA officially reveals Marvel s Iron Man and promises the game fans have always dreamed of
+Thu, 03 Dec 2026 16:12:26 +0000 — https://www.videogameschronicle.com/news/ea-officially-reveals-marvels-iron-man-and-promises-the-game-fans-have-always-dreamed-of/
 
-The Liverpool and Portugal star is returning to the game to celebrate his birthday… Source
+EA finally reveals the single-player action-adventure game developed by Motive… Source
 
-### Former id Software devs say Xbox s layoffs were just shocking because it was a lean studio with nowhere to cut
-Wed, 02 Dec 2026 15:09:29 +0000 — https://www.videogameschronicle.com/news/former-id-software-devs-say-xboxs-layoffs-were-just-shocking-because-it-was-a-lean-studio-with-nowhere-to-cut/
+### GTA 6: How to meet the Cool Jet Ski Dog, all rewards
+Thu, 03 Dec 2026 15:39:12 +0000 — https://www.videogameschronicle.com/guide/gta-6-cool-dog-jet-ski-rewards/
 
-We thought it would've been 10 people, max" Source
+How to meet the jet ski-riding Cool Dog in Grand Theft Auto 6… Source
 
-### GTA 6 Watch It mission walkthrough
-Wed, 02 Dec 2026 12:58:57 +0000 — https://www.videogameschronicle.com/guide/gta-6-watch-it-mission-walkthrough/
+### Disney Dreamlight Valley will soon let players turn their house into the one from Home Alone
+Thu, 03 Dec 2026 15:07:42 +0000 — https://www.videogameschronicle.com/news/disney-dreamlight-valley-will-soon-let-players-turn-their-house-into-the-one-from-home-alone/
 
-Here's how to complete Watch It in GTA 6… Source
+The paid DLC will be joined by a free update adding Lilo and other content… Source
 
-### The next batch of Xbox Game Pass titles includes a number of paid DLC expansions for Bethesda games
-Wed, 02 Dec 2026 12:22:16 +0000 — https://www.videogameschronicle.com/news/the-next-batch-of-xbox-game-pass-titles-include-a-number-of-paid-dlc-expansions-for-bethesda-games/
+### Resident Evil Requiem producer says story DLC is going smoothly as it picks up a PlayStation Partner Award
+Thu, 03 Dec 2026 14:33:30 +0000 — https://www.videogameschronicle.com/news/resident-evil-requiem-producer-says-story-dlc-is-going-smoothly-as-it-picks-up-a-playstation-partner-award/
 
-Paid DLC for Starfield, Doom Eternal and others are now part of Game Pass… Source
+The game was one of three to receive the Grand Award from Sony for third-party PS5 sales… Source
 
-### GTA 6 Party Hard mission walkthrough
-Wed, 02 Dec 2026 12:19:12 +0000 — https://www.videogameschronicle.com/guide/gta-6-party-hard-mission-walkthrough/
+### GTA 6 tops Japan s physical charts for the second week in a row, as Switch 2 replaces PS5 in the hardware chart
+Thu, 03 Dec 2026 13:51:59 +0000 — https://www.videogameschronicle.com/news/gta-6-tops-japans-physical-charts-for-the-second-week-in-a-row-as-switch-2-replaces-ps5-in-the-hardware-chart/
 
-How to rescue Andrés at Megamundo HQ during Party Hard… Source
+Rockstar's game has sold nearly physical 250,000… Source
 
-### GTA 6 Company Cars walkthrough: How to get free cars for Jason and Lucia
-Wed, 02 Dec 2026 11:56:10 +0000 — https://www.videogameschronicle.com/guide/gta-6-company-cars-walkthrough-how-to-get-free-cars-for-jason-and-lucia/
+### GTA 6: All Randy’s Wish List car locations
+Thu, 03 Dec 2026 13:00:03 +0000 — https://www.videogameschronicle.com/guide/gta-6-randys-wish-list-car-locations/
 
-Get free supercars for Jason and Lucia… Source
+Where to find every car on Randy's Wish List in Grand Theft Auto 6… Source
 
 ## Polygon
 
-### 5 Best Peanuts Comics About Christmas
-Thu, 03 Dec 2026 09:00:17 GMT — https://www.polygon.com/5-best-peanuts-comics-about-christmas/
+### 36 Years Later, Kevin Bacon's Legendary Sci-Fi Thriller Is Free to Watch on YouTube
+Fri, 04 Dec 2026 05:00:18 GMT — https://www.polygon.com/tremors-free-youtube/
 
-For more than half a century, the Peanuts gang has been synonymous with Christmas. Much of this is because of the enduring popularity of the 1965 TV special A Charlie Brown Christmas , but that special wasn’t Charles Schulz’s only contribution to the holiday.
+There are surprisingly few movies that have genuinely universal acclaim. You can almost always find somebody who didn't care for even the most popular film. Sometimes they're simply a contrarian looking for attention or an ideologue with an axe to grind, but there are often valid reasons behind someone's dislike. That's part of the point of criticism as a field of inquiry. You learn more about your own opinions and why you have them by reading other people's informed takes.
 
-### 20 Years Later, Michael Caine's Most Heartbreaking Movie Is Still a Sci-Fi Masterpiece
-Thu, 03 Dec 2026 02:00:18 GMT — https://www.polygon.com/michael-caine-children-of-men-rec/
+### Pokémon Emerald and Crystal Collection Officially Releasing for Series' 30th Anniversary
+Fri, 04 Dec 2026 02:00:17 GMT — https://www.polygon.com/pokemon-emerald-crystal-collection-30th-anniversary/
 
-The legendary actor Michael Caine made more than 160 films, bringing a deep gravitas to roles across genres from the 1988 crime comedy Dirty Rotten Scoundrels to the 1999 drama The Cider House Rules and the beloved 1992 family musical The Muppet Christmas Carol . He had a remarkable way of bringing kindness and compassion to darker stories, a knack Christopher Nolan put to good use in eight films, most notably casting Caine as Alfred Pennyworth in the Dark Knight trilogy . Caine, who died on Dec. 1 at the age of 93, shone brighter the bleaker things got. In one of his best performances, he’s a beacon of calm at the end of the world.
+Pokémon is a classic case of "if it ain't broke, don't fix it." Since its 1996 debut, the Game Freak franchise has released countless entries, most of which follow the familiar formula of collecting gym badges and battling for the top spot in the Pokémon League. What's kept fans coming back is how the developers fashion that formula around different settings. Players love exploring new regions and meeting the exotic pocket monsters within. Taking these journeys is the gaming equivalent of comfort food, and that acclaim isn't lost on publishers.
 
-### PowerWash Simulator 2 Deserves a Place in the Cozy Gaming Hall of Fame
-Thu, 03 Dec 2026 02:00:18 GMT — https://www.polygon.com/powerwash-simulator-2-cozy-games-no-farming-combat/
+### 10 beginner's tips to help your planet flourish in Petit Planet
+Fri, 04 Dec 2026 01:01:17 GMT — https://www.polygon.com/petit-planet-beginners-tips-tricks-guide/
 
-A text message buzzes while you're halfway up the scaffolding. Your cats — Ulysses, Bubbles, and Squeak — nap on the seats below. You can hear them purring. You ignore the text and turn back to your work: Foam slides down the wall in a thick white sheet, the hose rinses it away in one satisfying pass, and the muck on the roof gives way to individual leaves while water beads and streams across every surface. You hear a faint ding . You’ve scrubbed another patch clean, and unearthed a new small clue about the cute but dusty town of Muckingham. There’s much to consider. But equally importantly, there’s more grime to attack. Back to work you go, as the hours pleasantly slip on by.
+Petit Planet is Genshin Impact developer Hoyoverse's foray into the cozy game genre. Your job is to grow your island into something you can be proud of. You'll need to bring in neighbors, catch critters, decorate the land, and explore the galaxy to make something truly unique. There's a lot to do in this game, so it can be overwhelming to start with, but don't worry, we have some tips to help you get a grasp on what you should be doing.
 
-### Where to find tar graphene in Subnautica 2
-Wed, 02 Dec 2026 21:18:55 GMT — https://www.polygon.com/subnautica-2-tar-graphene-location-how-to-get/
+### Should you start in the Hexia or Taffeh Galaxy in Petit Planet?
+Fri, 04 Dec 2026 01:01:17 GMT — https://www.polygon.com/petit-planet-hexia-taffeh-galaxy-which-to-pick/
 
-Subnautica 2 's tar graphene is a material introduced in the "Tar Trek" update and one you'll want to find quickly after powering up the Axum observatory. You'll need it to craft the Tadpole Depth Module Mk. 2 , which is what lets you explore down to 800 meters deep — essential, given how far down in the ocean you're having to explore this time. However, like with most materials, there's no indication about where you should look aside from the word "tar."
+One of the earliest things you'll do in Petit Planet is pick what galaxy you want your planet to be in: Hexia or Taffeh? These galaxies are quite different, and your choice will influence the early game for you. Don't be afraid of getting locked out of any content though, as the objects in both galaxies will become available to you later in the game.
 
-### New Spider-Man: Brand New Day Post-Credits Scene Leaks With Big Doomsday Reveal
-Wed, 02 Dec 2026 20:47:19 GMT — https://www.polygon.com/avengers-doomsday-leak-spider-man-brand-new-day-post-credits/
+### How to rob ATMs in GTA 6
+Thu, 03 Dec 2026 22:40:30 GMT — https://www.polygon.com/gta-6-how-to-rob-atms-grand-theft-auto/
 
-With Avengers: Doomsday arriving in movie theaters later this month, Marvel Studios is pulling out all the stops to get MCU fans pumped up about Doctor Doom's imminent arrival, as well as the return of Steve Rogers and Fox's X-Men. Marvel 's plan includes a swath of new trailers and TV spots, physical Avengers installations around the world, and Doom-themed donuts at Dunkin' . Even Avengers: Doomsday 's IMDb page is drenched in Doom green right now.
+Robbing ATMs in Grand Theft Auto 6 is something you'll eventually do as part of a mission, but it's not just for work. You can rob them for fun, too! Although to get the most out of it, you'll definitely want to complete the ATM robbery mission first. You'll also need a modified truck and, if you want to keep a clean criminal profile, a knack for reckless-but-not-homicidal driving.
 
-### Guy Ritchie Turns Marvel Star Into a Ruthless Killer in New Crime Thriller
-Wed, 02 Dec 2026 20:14:54 GMT — https://www.polygon.com/benedict-cumberbatch-wife-and-dog-trailer-guy-ritchie/
+### Mouse: P.I. For Hire Officially Changes Setting in New Single-Player DLC
+Thu, 03 Dec 2026 22:00:18 GMT — https://www.polygon.com/mouse-pi-for-hire-the-invincible-trio-prequel-dlc/
 
-Benedict Cumberbatch is taking on a much more physical role in Wife & Dog , the latest thriller from writer-director Guy Ritchie. The newly released trailer shows the Sherlock star trading detective work for gunfights, brutal fights, and plenty of bloody violence.
+We haven’t seen the last of the Mouse. During Dec. 3's PC Gaming Show: Most Wanted, Fumi Games and Playside Studios revealed The Invincible Trio, an expansion for the 2026 shooter Mouse: P.I. for Hire . The DLC is a prequel set during the rodent-equivalent of World War I, following Jack Pepper as he and his buddies infiltrate a facility behind enemy lines.
 
-### Inside 2026’s Best Video Game Action
-Wed, 02 Dec 2026 19:21:55 GMT — https://www.polygon.com/2026-best-video-game-action/
+### Dishonored's Best Replacement Officially Returns as a Slay the Spire Clone
+Thu, 03 Dec 2026 22:00:18 GMT — https://www.polygon.com/thief-reign-of-ash-preview/
 
-We love watching people do impossible things in movies. And us action obsessives will happily spend 20 minutes watching stunt performers explain how they threw themselves through a window, or VFX artists break down exactly how they made a spaceship explode without actually exploding a spaceship. There is something irresistible about pulling back the curtain on the machinery that makes action feel real.
+Some of Thief’s original developers are bringing back the classic stealth series , but not in the way you might expect. Waves All Day’s Thief: Reign of Ash isn’t a first-person immersive sim stealth game, but a turn-based stealth tactics roguelike. It also has shades of Slay the Spire in its use of cards and Wildermyth in how it encourages players to shape the story through their actions.
 
-### Forget Crimes, GTA 6 Players Are Spending Hours on Its Most Peaceful Activity
-Wed, 02 Dec 2026 18:48:47 GMT — https://www.polygon.com/gta-6-birdwatchers-birding/
+### Wizards of the Coast Just Bought a Fan-Favorite Tool for D&D Players
+Thu, 03 Dec 2026 21:10:16 GMT — https://www.polygon.com/wizards-of-the-coast-acquires-hero-forge-dnd-miniatures/
 
-It is no overstatement to compare Grand Theft Auto 6 to a cathedral: it's a monument to human skill and ingenuity, the product of thousands of people working toward a common goal over many years. Everywhere you look in Leonida, you'll find evidence of someone who cared very, very much about getting some small detail just right. That level of craftsmanship is a major reason why this flashy, violent game has become so popular among fans of a famously gentle hobby: birdwatching. GTA 6 features 60 bird species alone, among more than 170 types of animals that appear in the game.
+Wizards of the Coast, the company behind Dungeons & Dragons and Magic: The Gathering , is expanding its digital tabletop offerings with the planned acquisition of Hero Forge, an online platform that lets players design and order custom miniatures of their tabletop characters.
 
-### All map fragment locations in the Fortnite Chapter 7 mini season
-Wed, 02 Dec 2026 18:43:27 GMT — https://www.polygon.com/fortnite-chapter-7-mini-season-c7ms-map-fragment-locations/
+### 5 Perfect 'Far Side' Comics from the 1980s That Prove Gary Larson is a Genius
+Thu, 03 Dec 2026 21:05:21 GMT — https://www.polygon.com/far-side-best-comics-from-the-1980s-that-prove-gary-larson-is-a-genius/
 
-Fortnite 's Chapter 7 mini season , "Treasure Hunters," has added a new collectible to find throughout the season: map fragments . These map fragments were added over the course of the season, and you'll get a special reward for finding them all.
+His success isn’t the only evidence of his genius; the diversity of his work is another. The Far Side could be subtle and smart one day, utterly stupid the next, and occasionally even surreal. Larson could pull off a hilarious turn of phrase or draw a brilliant comic without any words at all. The Far Side showcased Larson’s brilliance in many ways. Here are five examples from the 1980s.
 
-### Every Star Wars Game Currently in Development, and When They Will Be Released
-Wed, 02 Dec 2026 18:38:03 GMT — https://www.polygon.com/star-wars-games-all-updates-release-dates/
+### Prime Video's Official The Boys Replacement Reveals New Look at Series
+Thu, 03 Dec 2026 21:04:29 GMT — https://www.polygon.com/the-boys-vought-rising-tv-show-new-look-ccxp-2026/
 
-Star Wars gamers had a great 2026 with two standout releases. Star Wars Zero Company brought XCOM-like tactics gameplay to a galaxy far, far away while introducing a new cast of loveable scoundrels caught up in the Clone Wars. A few weeks later, Galactic Racer established itself as one of the best Star Wars games around, due in no small part to the perfect Weird Little Guy Biddy Blas .
+Now that The Boys is officially over , Prime Video turns to its next original series set in the satirical superhero franchise: Vought Rising . The period-piece prequel to The Boys — and the show's third spinoff to date — is slated to arrive sometime in 2027. On Thursday, the first day of the CCXP pop-culture convention in São Paulo, Prime Video offered a new sneak peek at the streaming TV series, spotlighting two of Vought Rising 's stars: Soldier Boy and Stormfront.
 
 ## PC Gamer
 
-### How to get the Benefactor Dubsta in GTA 6
-Thu, 03 Dec 2026 06:22:40 +0000 — https://www.pcgamer.com/games/grand-theft-auto/gta-6-benefactor-dubsta-location/
+### How to get the Gallivanter Baller ST-D in GTA 6
+Fri, 04 Dec 2026 05:24:23 +0000 — https://www.pcgamer.com/games/grand-theft-auto/gta-6-gallivanter-baller-std-location/
 
-Rockstar Rockstar Randy often calls with tips on where to find the expensive cars on his wishlist, but he won't say much to help you get the Benefactor Dubsta in GTA 6. Unlike the Infernus at the police station, it doesn't have a guaranteed spawn location triggered by a conversation with him, but it's an easy car to find if you're in the right area. Look for the Benefactor Dubsta in rich areas like Capri, Vice Beach, or Peacock Bay. The Dubsta is one of the few hulking SUVs on the list, and hard to miss with its long and boxy three-window body. Randy offers you $6,215 for the Dubsta and a $5,000 bonus if you can bring it to him without banging it up. Since this is one of the more common fancy cars, even doing a quick loop around Randy's shop in Balsero could yield one. I found a lonely white Dubsta northwest of his shop parked outside the Griffin Shooting Range—that's practically within walking distance. 📌 Standout Dubstas for guaranteed spawns If for whatever reason you're having a miserable time finding one, you could also hit up locations with standout variants of the Dubsta. Most standout cars are guaranteed spawns, but you may not want to sell the one-of-a-kind vehicles for Randy's quest, and register them for your own use instead. If you want to sell Randy a standout, check these locations: The Gilded Dubsta is in a garage by the Buckingham Jubilee on northwest Starfish Island. The Red Queen Dubsta is parked in front of a mansion in south Leaf Links. Freddie's Dubsta i
+Once again, GTA 6 tasks you with a car heist where Randy offers only vague suggestions about where to search. This time he's after the Gallivanter Baller ST-D, and the SUV seems a little harder to track down than other elusive targets like the Buckingham Jubilee or Benefactor Dubsta . You can find the Gallivanter Baller ST-D at the Gallivanter dealership in Southside. It's in the southeasternmost corner of the neighborhood, right beside the highway and across from Peacock Bay. After multiple resets and testing different saves, I found at least a couple of Baller ST-Ds every time I visited. Rockstar Rockstar Rockstar I also located one on Vespucci Island after every reload, sometimes two, but it never consistently spawned at the same house. Searching every garage and driveway took ages too, so I recommend heading straight to the dealership. Also keep in mind that Randy is looking for the painfully named ST-D model, not the regular Gallivanter Baller. Bring him the right SUV and he'll give you the $7,755 reward , plus a $5,000 condition bonus if it's in tip-top shape. 📌The Gallivanter Big Shot Baller ST-D standout I've only come across one standout version of the SUV: the Gallivanter Big Shot Baller ST-D in northern Washington Beach. It's parked beside an apartment building just as you cross the bridge from Washington Island. As with other standouts, Randy will pay you extra for the Big Shot, but I wouldn't blame you for keeping this one. That black paint job with gold rims is
 
-### Rockstar employees who rejected union say they're happy with conditions, disappointed by some union messaging
-Thu, 03 Dec 2026 01:06:17 +0000 — https://www.pcgamer.com/games/grand-theft-auto/rockstar-employees-who-rejected-union-say-theyre-happy-with-conditions-disappointed-by-some-union-messaging/
+### All active Petit Planet codes for December 2026 at launch
+Fri, 04 Dec 2026 04:38:58 +0000 — https://www.pcgamer.com/games/life-sim/petit-planet-codes/
 
-Last week, Rockstar staff voted against unionizing with the Independent Workers' Union of Great Britain. 75% of the nearly 1,600 workers who voted opted against IWGB representation. Citing anonymous sources within the company, a new report by Bloomberg's Jason Schreier outlines some of the reasons the vote went the way it did, describing both staunch anti-union sentiment among some senior staff members as well as concerns from more amenable workers about the IWGB's ability to meet their needs. One point of contention was Rockstar's firing of 34 staff members who had been involved in union organizing. Rockstar said they were fired for leaking confidential information, while the IWGB has accused the company of union busting, initiating a still-ongoing legal battle. Some employees, according to Bloomberg's report, feel that some of those firings were justified, and have pushed back on communications from the IWGB that imply Rockstar is a poor employer. A post which accused the company of disappointing fans with last year's delay drew a particularly negative response. At least a couple Rockstar employees have expressed these sentiments publicly. "I'm demoralized by the narrative being spun about our working conditions," wrote Rockstar production coordinator Matthew Timewell on LinkedIn after the vote. "It's even in the mainstream news, with claims we are exploited, working in poor conditions, with poor compensation, poor benefits, in fear of being laid off. The IWGB mocked Rockst
+Of course there are Petit Planet codes for you to redeem in game for free goodies. It may be a cozy game, but this is still a Hoyoverse product, so there are oodles of free and premium currencies to grind for and a regular slate of code giveaways to keep you engaged. Here in Petit Planet you're going to get a lot of Dough (gold coins) and Lucasprout with a mixture of rarer currencies like Sea Whistle variants. Find some of them stashed in your backpack (press E) in the Materials tab, and others in the Other tab at the bottom. Active Petit Planet codes in December 2026 Code Reward EB6BZW2FK4YV 1 Sea whistle, 60 Lucasprout CUPTPL1204 100 Dough, 1 Quartz, 10 Stone PTPL1204 10 Curio Sea Whistle PTPL1204COZY 60 Lucasprout How to redeem codes in Petit Planet Press ESC to open your phone Press the ⚙️ Settings icon in the lower left Click the 👤 Account tab on the far right Click the "Redeem" button on the "Redemption Code" line Copy and paste one of the codes above into the box and press "Redeem" Claim your rewards by opening the ✉️ mail menu in your phone You can basically redeem codes right away in Petit Planet as soon as you arrive on your new home planet. Alternatively, redeem codes on the Petit Planet website . ]]>
 
-### GameStop is auctioning off a 'Game Informer Vault' with 14,889 items of videogame memorabilia, hardware, and games collected by the long-running magazine and former staff aren't happy: 'Donate it. Or give it back to us so we can'
-Thu, 03 Dec 2026 00:59:41 +0000 — https://www.pcgamer.com/gaming-industry/gamestop-is-auctioning-off-a-game-informer-vault-with-14-889-items-of-videogame-memorabilia-hardware-and-games-collected-by-the-long-running-magazine-and-former-staff-arent-happy-donate-it-or-give-it-back-to-us-so-we-can/
+### How to get the Ascot Paragon in GTA 6
+Fri, 04 Dec 2026 04:09:36 +0000 — https://www.pcgamer.com/games/grand-theft-auto/gta-6-ascot-paragon-location/
 
-In 2024, after a historic 33-year run, Game Informer magazine was closed down by its owner GameStop . While Game Informer was subsequently acquired and relaunched by Gunzilla Games , GameStop still had access to a valuable part of the magazine's history: the Game Informer Vault, a collection of videogames, hardware, collectibles, strategy guides, posters, and other promotional material as well as an archive of the magazine itself. GameStop has now put the entire vault up as a single listing on eBay , and the bidding is currently over $100,000 and rising. Andy McNamara, former editor-in-chief of Game Informer, has spoken out against the collection being sold to a private bidder. "When GameStop shuttered Game Informer, I asked that the collection that WE started (because we loved video games) and had administered for decades was given back to us," McNamara said on X. "They refused. We wanted OUR collection donated as we curated those items, which included items that were gifts to editors or donations from GI fans and game publishers who also believed in game preservation." Said collection includes everything from life-size statues of Vault Boy, Lara Croft, the Prince of Persia, and Kane & Lynch to three Valve Indexes and two Vive headsets. There's a ton of boxed PC games including copies of Wolfenstein 3D, Fallout 2, StarCraft: Brood War, Heretic, Star Wars: X-Wing, Trespasser, and Silent Hill 2, 3, and 4, as well as Leisure Suit Larry's Casino. There's a first-generation Steam
+Another GTA 6 car request from Randy sends you to the northern edge of Belville in search of the Ascot Paragon. If you've already completed Lucia's side mission with Andy, then you're familiar with Chateau Cellerica. If not, just be aware they've got money, and it shows. The chateau grounds are massive, well staffed, and protected by stone walls and fences. You'll find the Ascot Paragon parked in an unattached garage next to the main Cellerica mansion —just look for the giant house in the north-central grounds. It only spawns here after a conversation with Randy marks it on your map, and he'll reward you with $16,555 upon its safe delivery, with a $5,000 bonus if the Paragon is in pristine condition. Entering from the front gate makes crossing the open spaces of the compound far more difficult than it needs to be, so I drove around the perimeter of the stone wall and fencing to park on the back street. From there, you can enter the garage through an open window or use the snap gun on the side door. Just watch for the gardener; I did the mission twice, and he patrolled the area both times. Once you're inside, the Ascot Paragon should be parked beside the plane, all ready for you to clone the key and hightail it out of there. Rockstar Rockstar Rockstar Rockstar 📌 Standout Paragons and other spawns I don't like selling standout cars, but if the Cellerica mission is proving to be a nuisance and you're not too attached to your collection, the Ascot Queen Bee offers a guaranteed a
 
-### The PC Gamer Holiday Gift Guide: Ideas to help you win this holiday season
-Wed, 02 Dec 2026 21:50:56 +0000 — https://www.pcgamer.com/hardware/the-ultimate-pc-gamer-gift-guide-gift-ideas-to-help-you-win-this-holiday-season/
+### Sen. Kennedy slams Jensen Huang over affair: 'Do you think Elvis is still alive?'
+Fri, 04 Dec 2026 01:50:30 +0000 — https://www.pcgamer.com/software/ai/sen-kennedy-slams-jensen-huang-over-affair-do-you-think-elvis-is-still-alive/
 
-Gamers are famously passionate, multi-hobby individuals. We don't just half-watch a show and forget about it. We pour our hearts and souls into the games we love, and anything that helps us enjoy them more, or lets us remember them, can quickly grow precious. That makes gamers easy to shop for if you know what they like, but on the other hand, there's just so much stuff . You could be stuck scrolling Amazon for hours, looking for inspiration, and we're here to help you out of that pickle. Check out all the latest Black Friday PC gaming deals right here. Our favorite hardware is thoroughly reviewed All of our favorite hardware in this guide was tested by PC Gamer experts. We put hardware and peripherals through their paces to find what works and what doesn't. You can trust our judgment, because it's based on many hours spent with the product. The sheer number of gifts to consider for gamers in our lives can be overwhelming. We break it all down into sections, sorted by budget and type, so that you can find gifts for every single one of the special gamers in your life (or a whole lot of gifts for yourself, we don't judge). Check out the picks approved by PC Gamer staff, ranging from exciting board games to high-end gaming laptops, and everything in between. With powerful gaming performance driven by its Intel® Core™ 7 processor, the Acer Nitro V 16 is built to power gaming, content creation and even your day-to-day multitasking.. Featuring a brilliant 16-inch 165Hz display and 
+At an eventful US Senate hearing today, Nvidia CEO Jensen Huang—back at the head of the company after a brief resignation—was grilled by US lawmakers over suspicions that Nvidia violated export control laws and that Huang's affair with Alice Huang (no relation) may have been orchestrated by Chinese intelligence. The most memorable exchange was initiated by Republican Senator John Kennedy, who deployed a barrage of his trademark folksy slams to insinuate that Huang has not been forthcoming about his awareness of the risk involved in the affair. Read the full exchange below. For a full recap of what went down, head to our archived liveblog in which we covered the hearing front-to-back . Senator Kennedy: Let me ask you this. We have an attractive Chinese businesswoman, 20 years your junior, who's buying billions of dollars worth of Nvidia chips and technology. Nvidia is making a 75% profit margin on those chips. She's using that technology to run a data center or data centers whose main customers were Chinese companies listed as military, as Chinese military companies by the Department of Defense. And on top of that, she wants to have sex with you. That didn't raise any red flags? Jensen Huang: No red flags from our work with Megaspeed was ever raised to me, sir. Kennedy: Are you aware that the Communist Party of China has a very sophisticated intelligence service? Huang: I have learned about the MSS. Kennedy: And certainly you must be aware that you, as head of the leading chip
 
-### Rockstar co-founder Dan Houser's new GTA-like game is in 'full-scale development'
-Wed, 02 Dec 2026 21:13:12 +0000 — https://www.pcgamer.com/games/action/rockstar-co-founder-dan-housers-new-gta-like-game-is-in-full-scale-development/
+### While issuing takedowns against thousands of unofficial GTA 6 port projects online, Take-Two casually confirmed its own 'commercial release' of GTA 6 on PC
+Thu, 03 Dec 2026 23:18:34 +0000 — https://www.pcgamer.com/games/grand-theft-auto/while-issuing-takedowns-against-thousands-of-unofficial-gta-6-port-projects-online-take-two-casually-confirmed-its-own-commercial-release-of-gta-6-on-pc/
 
-Absurd Ventures, a multimedia studio founded by Rockstar co-founder Dan Houser, has announced that Smilegate (best known for MMO Lost Ark) will be publishing another one of its forthcoming "untitled open-world action-adventure" games. Houser founded Rockstar with his brother, Sam Houser, in the '90s, and was a key creative force behind the Grand Theft Auto games and Rockstar's other series until his departure in 2020. He founded Absurd Ventures the next year, and among other things has been producing comic book series American Caper alongside GTA series veteran Lazlow Jones. Absurd Ventures is also making two open world videogames. One of them, set in "the mind-bending science-fiction A Better Paradise universe," had already been picked up by Smilegate. The other, which was just taken up by Smilegate as well, is set in the company's "Absurdaverse," a satirical universe that's also the setting for animated shorts screened at a Netflix comedy festival earlier this year. "The untitled open world video game set within the Absurdaverse is in full-scale development at Absurd Ventures studios," today's announcement reads. "Dan Houser is Creative Director and Lead Writer on the title working alongside longtime worldbuilding and writing team collaborators, Michael Unsworth, and Lazlow." The game is being developed at Absurd Marin studio under the direction of Bret Robbins, creative director of Dead Space and on three Sledgehammer-developed Call of Dutys. Robbins' last outing, Immortal
+Look, everyone knows Grand Theft Auto 6 is coming to PC at some point and the only question is when it will happen. I am banking on sooner rather than later, for *does the finger thing that means money* reasons. But until now, the existence of a PC port hadn't even been confirmed by Rockstar or Take-Two. What changed is that Cyberleek released an executable for the Xbox build , and then the race was on to recompile a playable version . On December 1, the gears on Take-Two's legal machine completed a turn and DMCA takedowns were sent to several of those projects on Github, as well as one remaking Street Trash 3: Dezombifier, the game you can play in GTA 6 on Jason's JoySystem console (via GamesRadar ). Because each of these projects has multiple forks where people make individual changes without affecting the original source repository, these takedowns against 11 repositories have carried over to impact more than 7,000 Github projects building on their code. "Beginning on or about November 20, 2026," each takedown notice begins, "unauthorized third parties have unlawfully obtained and distributed online proprietary Xbox and PlayStation 5 builds of GRAND THEFT AUTO VI. Furthermore, third parties are actively using GitHub to host and distribute the proceeds of their work to decompile, translate, and recompile these leaked console binaries into an unauthorized, functioning PC build of GRAND THEFT AUTO VI prior to Take-Two's commercial release." The last bit's the important one, a
 
-### Bungie finally adds safe pockets to Marathon's extraction mode, but only if you play Rook
-Wed, 02 Dec 2026 20:30:15 +0000 — https://www.pcgamer.com/games/fps/bungie-finally-adds-safe-pockets-to-marathons-extraction-mode-but-only-if-you-play-rook/
+### Twitch's new CEO is chairman of the board at Discord and a former Google executive
+Thu, 03 Dec 2026 22:38:07 +0000 — https://www.pcgamer.com/software/platforms/twitchs-new-ceo-is-chairman-of-the-board-at-discord-and-a-former-google-executive/
 
-The first part of Marathon's big transformation plans start next week with the Symbiosis update, introducing a permanent PvE mode and social space aimed at less hardcore players. Ever since Bungie laid out these ambitious plans to make Marathon a bigger deal to more people, the medium-sized elephant in the room has been the fate of its marquee extraction mode—the basis of the shooter as it exists now. "The Future of Extraction Mode" is the focus of a follow-up blog published today. Penned by senior combat designer Danny Nanni, the post laid out a handful of significant changes coming to PvPvE and reinforced Bungie's commitment to extraction as not only a core pillar of Marathon, but the "fastest way to get rich" within its loot economy. That's good news to me as someone who loves Marathon as an extraction shooter but would like less sweaty ways to enjoy it. Here are the highlights: Safe pockets Bungie is introducing its own version of safe pockets that allow players to maintain some loot even if they die. Yes, Marathon didn't have anything like this before, and it has been highly requested. It's finally happening, but only if you play Rook. Rook will no longer be able to equip backpacks. Rook will start with a base 4x2 inventory: This can be upgraded one time to 4x4. Anything in the inventory upon death is retained. Equipped items are dropped on the ground. Quitting or selecting Leave Run will forfeit items inside the Safe Pocket. A player must die naturally in the game for t
+One day after Dan Clancy announced that he's stepping down as CEO of Twitch , it's time to meet the new boss: Stephen Gillett, currently chairman of the board at Discord and also chairman and CEO of healthcare technology company Verily Health, will take over the top job at Twitch in January. In an introductory message , Gillett said he's been a gamer since the mid-1980s, beginning with King's Quest on his parents' IBM PC Jr and moving from there "through pretty much every console, PC and mobile era." He eventually became a World of Warcraft guild master (and is now playing WoW: Forever), and also competed on Google's internal Overwatch esports team. Gillett said that he'll be stepping down as chair of the board at Discord when he takes the CEO role at Twitch. He'll also be leaving Verily, formerly known as Google Life Sciences, which began as a division of X Development, formerly Google X. Gillett's LinkedIn profile indicates that he's still an "advisor" to Google X, although given the use of the old name that may be out of date. "My first job in January is to listen," Gillett wrote. "I’ll be on streams, in chat, and in your servers, hearing from creators across every category, viewers, partners and the Twitch team about what’s working and what could be better. Then I’ll come back and share what I heard." Grand Theft Auto 6 GTA 6 guide : One-stop info shop GTA 6 map : The full Vice City tour GTA 6 cheats : A complete list GTA 6 radio : All the songs and stations GTA 6 romance
 
-### The cozy game launches in December are sparse but there are several DLCs for games I already love
-Wed, 02 Dec 2026 20:19:40 +0000 — https://www.pcgamer.com/games/new-cozy-games-december-2026/
+### Divinity makes an intoxicating character creation promise: 'If you want to customise your lizard genitals, be my guest'
+Thu, 03 Dec 2026 22:11:36 +0000 — https://www.pcgamer.com/games/rpg/divinity-makes-an-intoxicating-character-creation-promise-if-you-want-to-customise-your-lizard-genitals-be-my-guest/
 
-Winter Burrow (Image credit: Pine Creek Games) December cozy game forecast: 🧊 The yearly freeze Something's in the air with this month's release calendar. Partly I think it's a post-GTA 6 effect. Nobody wanted to launch too close behind it. Partly it's just the usual end of year slowdown. Any game without a release date locked in for December 2026 is probably about to announce a delay to 2027 and nobody's too keen on launching into the teeth of the holidays either so the second half of December is pretty dry. That's alright, I've got plenty of cozy games from earlier this year to catch up on. My cozy game picks for December The Regreening This post-apocalypse farm sim is actually more like a strategy city builder in some ways and I thought the demo was quite cute so I'll come back for the full release. Petit Planet The Animal Crossing-ish life sim from Hoyoverse is one I'll definitely try, but maybe more out of obligation than excitement. I'm weary of freemium cozy games! December cozy games calendar Wish Upon A Llama (Image credit: Millionhare Studios) Cozy game release dates (on PC) in November Game Release Genre Demo? Apple Crumble December 2 Cozy thriller story ✖️ PowerWash Simulator 2 - Barbie™ Pack December 3 Pink power wash DLC ✖️ Heidi's Legacy: Mountains Calling December 4 Narrative goat tending 💿 Petit Planet December 4 Hoyoverse cozy game ✖️ Tiny Bookshop - Arts and Crafts December 5 Shop sim DLC ✖️ Oomi’s Nook December 6 Sticker decorating 💿 The Regreening Dece
+Incredible news for massive sickos: Larian has been chatting about Divinity as part of a documentary in the PC Gaming Show: Most Wanted , and it's going in-depth on character customisation this time around, even for the less human-y races. Does this extend to the genital area? I either regret or am thrilled to tell you—depending on your proclivities—that it absolutely does. "Player choice is very important to us and it's a huge part of the player experience", says character art director Alena Dubrovina. "So we are, obviously, building on top of what we've had before, but we are expanding. We are prepping some of the unique customisability options for our different species"—Dubrovina namechecks Divinity's lizards and orcs as two example races they're gonna let you get weird with. "For lizards, we are finally able to kind of do whatever we want with that", says Dubrovina, tantalisingly. "For example, with [Baldur's Gate 3's] Dragonborns there were some limitations on the art style and design, but here you're gonna be able to do whatever you want. We want players to have fun. We want to allow some crazy choices." Then comes the line that perhaps sums up Larian's ambitions for character customisation better than any other sentence committed to speech or paper: "If you want to customise your lizard genitals, be my guest". Look, I'll level with you: I don't think I actually do want to customise my lizard genitals. I'm a pretty vanilla, Church-of-England sort of guy. But I know that
 
-### Twitch CEO Dan Clancy is stepping down
-Wed, 02 Dec 2026 19:02:09 +0000 — https://www.pcgamer.com/hardware/streaming/twitch-ceo-dan-clancy-is-stepping-down/
+### Larian design lead on Divinity combat: 'The big thing that is coming back is the elemental interactions'
+Thu, 03 Dec 2026 22:11:17 +0000 — https://www.pcgamer.com/games/rpg/larian-design-lead-on-divinity-combat-the-big-thing-that-is-coming-back-is-the-elemental-interactions/
 
-Dan Clancy, CEO of Amazon-owned streaming platform Twitch, has announced that he will be stepping down from the role after the company appoints a successor. Clancy joined Twitch in 2019, and was made CEO in 2023. It's been a turbulent decade for the platform, which has faced new competition from TikTok and other emergent video apps and streaming rivals. Prior to his ascension to CEO, Clancy fielded controversy over Twitch's 50/50 creator-platform revenue share split, which streamers argued should match the 70/30 offered by YouTube. As CEO, he oversaw hundreds of layoffs at the company, the implementation of a controversial generative AI training arrangement , and much-discussed tweaks to Twitch's rules and content standards, such as its stance on use of the word "Zionism." "When I took on the role of CEO, there was a lot of work we needed to do to put Twitch on a healthy path, so that it could be a sustainable business for many years to come," Clancy said in a blog post . "I feel very good about the progress we have made over the last four years. Twitch is in a very different place today, and the impact of livestreaming on culture is greater than it has ever been." As for why he's leaving now, Clancy said that his departure will allow him time to explore "a number of issues" related to "the role technology plays in our society and how people connect with one another." He also said that he will continue to stream on Twitch. "While I am moving on from my role as CEO, I don't pl
+As part of our Divinity development mini-documentary for the PC Gaming Show: Most Wanted, Larian head of design Nick Pechenin dished on some of what we can expect from the RPG's combat and character building. The upshot: The studio is leaning into the systemic interactions that really set it apart in the RPG space. More Divinity details from the PC Gaming Show: Most Wanted 🪾 Divinity's choices make Baldur's Gate 3 'look like it was a linear game,' says Larian boss Swen Vincke 🌍 Larian says Divinity will go hard on 'world changes,' and it sounds to me like: What if you could see BG3's Shadow-Cursed Lands after you uncurse them 🦎 Divinity makes an intoxicating character creation promise : 'If you want to customise your lizard genitals, be my guest' 🎭 Larian's making big improvements to Divinity's mocap, lighting and crowd tech : 'It's night and day from what we had on Baldur's Gate' 🧙 Divinity's story 'touches on a lot of dark fantasy' and will take 'big influence' from folk horror films like The Wicker Man and Witchfinder General 📖 Larian is pulling out all the stops to finally wrangle Divinity's worldbuilding 'because lore is in service of stories' ]]>
 
-### If you can read this text, you aren’t an AI
-Wed, 02 Dec 2026 17:22:11 +0000 — https://www.pcgamer.com/hardware/if-you-can-read-this-text-you-arent-an-ai/
+### Everything announced at the PC Gaming Show: Most Wanted 2026
+Thu, 03 Dec 2026 22:11:09 +0000 — https://www.pcgamer.com/gaming-industry/events-conferences/everything-announced-at-the-pc-gaming-show-most-wanted-2026/
 
-Did you know not all text looks the same to an AI bot? One might assume that you could simply grab text in a plain text format and throw it at an LLM, but researchers have uploaded a plugin for a font that is specifically resistant to scrubbing. Creatively titled Sans AI (sans meaning without), the Royal Melbourne Institute of Technology (RMIT) has a text plugin giving you "a practical way to make your work harder to scrape while keeping it available to readers." RMIT explains: "The font works by changing what’s behind the letters. Each character is swapped for a random, hidden code that only your document’s unique copy of the font can turn back into the right shape. To a reader, it looks normal. Copied or scraped, it comes out as nonsense." If you want to use it yourself, you simply download the Chrome plug-in , highlight a passage of text, right-click and then click 'Obscure with Sans AI'. From here, you can choose to obscure social, web, or PDF text, then get it fed back to you as text or embed code for a website. To test this, I turned this very text into a PDF ( here ) and then tried to copy and paste it into a chatbot (ChatGPT in this case). It failed miserably to read it. I also tried the embed code option in PC Gamer's CMS (Content Management System), but it struggled to read the HTML code I fed it. That is, presumably, because the IT team don't want to give me the ability to randomly post HTML code on the site, and not because of the special font. Rude. ChatGPT was n
+This year's PC Gaming Show: Most Wanted had over 15 world premieres, dozens of games, a handful of demoes, and a whole bunch of DLC to get excited about. If you watched it live, thank you. If you didn't, you can watch it all above. Here's a handy breakdown of everything we showed off, starting with a countdown of The Council's top 20 Most Wanted games, and finishing with everything else as it was revealed. You can also see everything on our Steam page , where you can wishlist, buy, and download to your heart's content. #20: The Expanse: Osiris Reborn The Expanse: Osiris Reborn's combat looks snappy and explosive in its latest trailer, and I'm more reassured than ever that Owlcat's spinoff will capture the essence of Mass Effect as well as the book series that it's based on. You can wishlist it on Steam now . #19: Tomb Raider: Legacy of Atlantis (Image credit: Crystal Dynamics, Flying Wild Hog) Lara Croft returns in this remake of her original adventure. She's an icon for a reason, and you can find out for yourself in this action adventure if you missed her first outing. For returning fans, there are updated visuals and controls to look forward to. You can pre-order it on Steam now . #18: Stranger Than Heaven Stranger Than Heaven is number 18 on our Most Wanted list. It’s an epic tale spanning five decades and five cities in Japan, combining RGG's love of music and brawling into one package we can't wait to get our hands on. Pre-order or wishlist it on Steam . #17: Total War: 
 
-### Xbox has reportedly found a buyer for Arkane, allowing it to finish Blade
-Wed, 02 Dec 2026 17:15:16 +0000 — https://www.pcgamer.com/games/sim/xbox-has-reportedly-found-a-buyer-for-arkane-allowing-it-to-finish-blade/
+### Divinity's story 'touches on a lot of dark fantasy' and will take 'big influence' from folk horror films like The Wicker Man and Witchfinder General
+Thu, 03 Dec 2026 22:08:44 +0000 — https://www.pcgamer.com/games/rpg/divinitys-story-touches-on-a-lot-of-dark-fantasy-and-will-take-big-influence-from-folk-horror-films-like-the-wicker-man-and-witchfinder-general/
 
-After months in purgatory, Arkane might be about to escape Xbox alive, along with its enigmatic Blade adaptation. The Verge reports that a deal is close to being finalised to sell Arkane Lyon, which will also allow it to continue developing Blade, the launch of which has apparently been pushed all the way back to 2028. Ever since Microsoft gobbled up Bethesda and added it to its Xbox stable, things have been rough for Arkane. Even before the brutal Xbox reset that saw the publisher close and sell off various studios, as well as laying off 1,600 employees in a single day, the developer was in its crosshairs. Arkane Austin was killed off back in 2024 , for instance, as a bitter reward for making a live service game for the suits. Since then, Arkane Lyon has been focused on Blade, but we've not seen hide nor hair of it, aside from concept art and a cinematic teaser. Just before the reset happened, Bethesda's Todd Howard tried to alleviate fears that the Xbox regime change would spell doom for the studio, saying "The folks at Arkane are doing a really, really great job." A week later, Arkane was on the chopping block . If Arkane were an American studio, its fate might have been sealed. But in France, companies with more than 1,000 employees must look for a buyer before closure becomes an option. Ubisoft was reportedly interested—which probably wouldn't have been great for Arkane—but The Verge reports that Xbox is not likely to go down that route, and the deal it's close to finali
+We've just got a new look during tonight's PC Gaming Show: Most Wanted at Larian's next project, Divinity . Labelled as the studio's "biggest, most ambitious PRG yet", Larian is set to bring the traditionally high fantasy series a bit of grotesque horror. We got a good look at some of the yuckier details back when Divinity was first teased during The Game Awards last year, where we saw plenty of body horror like meat obelisks and Burning Man gone wrong. The latter of which I saw and went, "Huh, that sure does look like a scene out of The Wicker Man". Well, you'd never guess it, but I was right. (Image credit: Larian) During the short documentary aired during the PC Gaming Show , Larian's writing director, Adam Smith, explains how Divinity will have some roots in folk horror: "It is a story that touches on a lot of dark fantasy elements, a lot of dark horror elements. A big influence comes from the '60s/'70s folk horror from The Wicker Man to Witchfinder General, The Devils". I feel like it's my obligation as a horror fan to explain that Smith is talking about taking inspiration from the superior 1973 Wicker Man and not whatever Nicolas Cage was doing in 2006. But it's not all going to be about the horror movies of yesteryear. Divinity also takes inspiration from some "more modern folk horror" such as Robert Eggers' brilliant Puritan folk horror film The Witch (or The VVitch if you're feeling fancy), which "is a huge influence". Eggers can do no wrong, but I thought The Witch 
 
-### Call of Duty: Modern Warfare 4 has added a PvE option to DMZ, but it'll have fewer incentives than its PvP counterpart
-Wed, 02 Dec 2026 16:38:23 +0000 — https://www.pcgamer.com/games/call-of-duty/call-of-duty-modern-warfare-4-has-added-a-pve-option-to-dmz-but-itll-have-fewer-incentives-than-its-pvp-counterpart/
+### Larian's making big improvements to Divinity's mocap, lighting and crowd tech: 'It's night and day from what we had on Baldur's Gate'
+Thu, 03 Dec 2026 22:07:08 +0000 — https://www.pcgamer.com/games/rpg/larians-making-big-improvements-to-divinitys-mocap-lighting-and-crowd-tech-its-night-and-day-from-what-we-had-on-baldurs-gate/
 
-Call of Duty: Modern Warfare 4's mid-season patch just added PvE to the DMZ map Hajin. It's something players have asked for way before Modern Warfare 4 came out. But until now it's just been a pipe dream. "New to DMZ, players can now choose whether or not they want to engage in player versus player combat when deploying to Hajin," the update notes say. "When signing up for your next deployment, choose between a Contested PvP lobby or a Neutral PvE lobby." (Image credit: Activision Blizzard) Operator combat is forbidden in Neutral lobbies, so you don't have to worry about being taken out by another player. This means players will be able to "complete story missions, fulfill DMZ orders, and neutralise hostile forces," without any interruptions. You won't be able to enjoy this for other deployments, though, and "if you begin in a PvE lobby and enter X01 (the covert underground Black Site, which is an exclusion zone map) through Hajin, PvP will reactivate within X01." I've always seen the benefit in having the option of PvE. Even if it may not be how I'd like to spend every moment in PvPvE games, it can be nice to give myself a break from skittishly looking over my shoulder for another player every other second and just get on with missions and other mundane tasks. But there is a catch. "Due to the increased risk of deploying within a PvP lobby, the following incentives will be added": +20% player and weapon XP Earn bonus cash per match Increased rare container loot Increased li
+Fresh off making Baldur's Gate 3—the highest-scoring game in 16 years here at PCG—the mad lads, ladettes, and lxds of Larian say they're going even bigger with Divinity , the studio's upcoming return to the RPG fantasy world that first kicked off with Divine Divinity back in 2002. In a documentary aired during the PC Gaming Show: Most Wanted , Larian head honcho Swen Vincke said it was making all sorts of tech improvements when it comes to Divinity, particularly to performance capture. "One of the big things we wanted to do, also, is to bring in-house everything that was related to motion capture, performance capture: the voice recordings, voice direction" and so on. Writing director Adam Smith says Larian's assembled a big ol' team to handle this kind of stuff: "We have our own performance directors, we have our own studios where we record everything, and it's important, because I think people don't always get this: we don't do voice acting, we do full performance for everything, so even the very, very small lines of dialogue—it's somebody in a suit being recorded, and we're getting the full body". This entire process has been streamlined out the wazoo since BG3, it sounds like. "We've got a much quicker pipeline to get it onto the screen", says Smith. "Something like recording a line with an actor back on BG3 would take four, five days to get the data back to us", says lead cinematic animator Chloé Bonnet-Abbou. "Now, thanks to our tools and having our in-house facilities, 
 
-### Thief: The Dark Project Remastered review: A new standard for remasters, and what this classic deserved
-Wed, 02 Dec 2026 16:28:38 +0000 — https://www.pcgamer.com/games/third-person-shooter/thief-the-dark-project-remastered-review/
+### Larian is pulling out all the stops to finally wrangle Divinity's worldbuilding 'because lore is in service of stories'
+Thu, 03 Dec 2026 22:05:46 +0000 — https://www.pcgamer.com/games/rpg/larian-is-pulling-out-all-the-stops-to-finally-wrangle-divinitys-worldbuilding-because-lore-is-in-service-of-stories/
 
-Need to know What is it One of the best stealth games ever made gets a facelift and a whole lot more. Release date December 3, 2026 Expect to pay $30 (£25) Publisher Atari, Eidos Developer Nightdive Studios, Looking Glass Studios Reviewed on Intel Core i5 12600K, Radeon RX 9070 XT, 32 GB of RAM, and Steam Deck Steam Deck Verified Link Steam , GOG Thief is one of my very favorite videogames and a PC gaming Criterion classic⁠— #70 on our Top 100 list this year, while the original game or sequel The Metal Age have been fixtures on that list since 1998. I was always primed to enjoy its inevitable remaster from the specialists at Nightdive, but I was also liable to have an aneurysm or picket their offices at the slightest misstep. Nightdive stuck the landing: Thief has never looked so good or been so approachable to a new player. This is how I will be revisiting Thief moving forward, and how I would recommend a fan of descendents like Dishonored, Hitman, or Gloomwood brush up on genre history. I will probably hold off on touching Thief 2: The Metal Age again until Nightdive gets its hands on that one. Remaster Looking Glass, Nightdive Original Looking Glass Remaster Looking Glass, Nightdive Original Looking Glass Remaster Looking Glass, Nightdive Original Looking Glass Remaster Looking Glass, Nightdive Original Looking Glass That loving treatment of a classic would have been enough, but the superb new Tarnished Mirror expansion⁠— by the same team behind the lauded Black Parade mod
+As part of our Divinity development mini-documentary for the PC Gaming Show: Most Wanted, Larian boss Swen Vincke and writing director Adam Smith talked about how seriously they're taking worldbuilding. Vincke admitted that, "in the past, the Divinity universe was fairly thin," with individual games more concerned about the events at hand than the sort of consistent continuity that wiki editors love. Here's Smith's words on the subject, including the new, lore-supervising storytelling team at Larian: More Divinity details from the PC Gaming Show: Most Wanted 🪾 Divinity's choices make Baldur's Gate 3 'look like it was a linear game,' says Larian boss Swen Vincke 🌍 Larian says Divinity will go hard on 'world changes,' and it sounds to me like: What if you could see BG3's Shadow-Cursed Lands after you uncurse them 🦎 Divinity makes an intoxicating character creation promise : 'If you want to customise your lizard genitals, be my guest' ⚔️ Larian design lead on Divinity combat : 'The big thing that is coming back is the elemental interactions' 🎭 Larian's making big improvements to Divinity's mocap, lighting and crowd tech : 'It's night and day from what we had on Baldur's Gate' 🧙 Divinity's story 'touches on a lot of dark fantasy' and will take 'big influence' from folk horror films like The Wicker Man and Witchfinder General ]]>
 
 ## GameSpot
+
+### With Steam Skipping February s Next Fest, Here Are The Many Alternatives Popping Up
+Thu, 03 Dec 2026 21:52:38 +0000 — https://www.gamespot.com/articles/with-steam-skipping-februarys-next-fest-here-are-the-many-alternatives-popping-up/
+
+Indie game developers have been reeling from the cancellation of Valve's February 2027 Steam Next Fest , but plenty of groups are taking the initiative to fill that void. Game makers are understandably distraught over the situation , as many of them have planned their marketing and development plans around the upcoming Next Fest, which was originally scheduled for February 22 to March 1. Steam Next Fest is seen as a pivotal platform for developers to get their game demos in front of consumers, though most would agree that the influx of games and clones made with generative AI , along with an inflating backlog of titles for Steam to approve , has made game discovery difficult. Luckily, other organizations and indie developers have already been developing plans for their own Steam Next Fest alternatives. Most of these are events that will take place during the same period of time the February Next Fest was meant to occupy and are actively seeking submissions for demos. Though these planned showcases have a lot of overlap, some events take a hard stance against any games in which generative AI was used for development, while others do not. Some of these Next Fest alternatives also have a cap on how many demos they can showcase. It's heartening to see others step in for the indie game scene, though the one inadvertent issue that may arise is that there are too many events to choose from. Below are just seven initiatives we've spotted that have promise. Demo Derby Crowbar , a grou
+
+### Mouse: P.I. For Hire DLC Releasing Early 2027
+Thu, 03 Dec 2026 21:48:38 +0000 — https://www.gamespot.com/articles/mouse-p-i-for-hire-invincible-trio-dlc/
+
+In an un-brie-lievable update, Fumi Games and Playside Studios are releasing DLC for Mouse: P.I. For Hire in February 2027. Originally released in April 2026, Mouse: P.I. made its inky splash with lovingly hand-drawn 1930’s rubber-hose animation, fluid shooter mechanics, and plenty of fittingly cheesy one liners. It’s as if Steamboat Willie and Itchy and Scratchy had a baby, shoring up the game’s status as one of the most novel titles to come out this year. Troy Baker voices private investigator Jack Pepper, slinging grizzled cheese puns and a hard-boiled detective attitude among femme fatales and other shady characters. The Invincible Trio DLC will serve as a prequel to the events of Mouse: P.I. For Hire, focusing on Jack Pepper and his time in the war as the grate-est generation with familiar comrades Cornelius Stilton and Steve Bandel. Players will be able to jump into the perspectives of each of the three characters–each with their own unique skills and mechanics–in a three-stage military operation to breach Fort Gertrude and nab enemy intel. Accompanying this first-person player campaign will be a new arsenal of weapons, power-ups, and an original soundtrack. https://youtu.be/jHqT7LFSTWk In our review , we praised its combination of moody film-noir themes with nostalgic, black-and-white animation that culminated in satisfying fast-paced first-person shootouts reminiscent of 2016’s Doom. It might be easy to compare it to the likes of Cuphead because of its similar old tim
+
+### GTA 6 s Motorcycles Have One Terrifyingly Realistic Feature That Riders Will Recognize
+Thu, 03 Dec 2026 17:27:09 +0000 — https://www.gamespot.com/articles/gta-6-motorcycles-have-one-terrifyingly-realistic-feature-that-riders-will-recognize/
+
+We've been in awe of the small details in GTA 6 for weeks now, but if you ride a motorcycle, you're in for a treat when you hop on a pocket rocket. GTA 6 has no shortage of cool bikes--and there's even a series of missions where you pull off heists on scramblers--but it's the small touches that add another subtle layer of immersion. First off, motorcycles are rad to ride, compared to how they were handled in previous GTA games. They're fast, responsive, and ideal for quick getaways, though one high-speed bump can send Jason and Lucia into orbit. But if you can master them, they're rewarding vehicles to use throughout GTA 6, especially if you pay attention to certain realistic features. As video producer Max Blumenthal noted, once you have your first "death wobble" on a bike, you'll quickly pick up on several more small details that show just how much thought and care Rockstar Games put into this single part of GTA 6. https://www.youtube.com/watch?v=3LaHbNH0k80&pp=0gcJCagIAYcqIYzv "As a rider since 2009, I just wanted to geek out about motorcycles," Blumenthal said. "The Alvino V1 in particular--which in real life is based off of a Ducati V4 or 1299. I rode a 2015 Ducati Panigale 899 for 10 years, the smaller version of this bike. The more I rode this thing around in-game--especially after doing the first-person glitch , replicating my old GoPro camera setup--I became completely enamored. I thought it was amazing that Rockstar put details into actual hand and pedal work of rid
+
+### Activision Reveals Who s Making The Next Halo Game
+Thu, 03 Dec 2026 17:05:00 +0000 — https://www.gamespot.com/articles/activision-reveals-whos-making-the-next-halo-game/
+
+Methodical Games, a studio featuring veterans of franchises like Titanfall, Gears of War, and Destiny, has joined Activision to lead development on the Halo series. The studio was originally founded in 2022. Based in Raleigh, North Carolina, Methodical also includes developers who previously worked on the Halo franchise. Studio head Frank Gigliotti had previously held positions at both Infinity Ward and Respawn. "Halo had a significant impact on many of us here at Methodical, both as gamers and as game developers. We're committed to building on what players love while staying true to what makes Halo unique," Gigliotti said in the announcement . "We want to make a game worthy of the Halo legacy. We appreciate Activision's trust in our team, and we're excited to work with them to make a Halo game for all the longtime fans and for a new generation of gamers." Methodical Games It sounds like it's very early days for this new Halo, and Activision says it's "excited to get started with Methodical Games and look forward to sharing the journey with the community when the time is right." Following the release of Halo: Campaign Evolved, it was announced that Activision would be taking over the development of future Halo games , with a significantly smaller Halo Studios supporting the existing titles following layoffs. The studio, previously called 343 Industries, had been the lead developer of Halo dating back to Halo 4. There have been lots of differing opinions on the decision to shi
+
+### Marvel s Iron Man Takes Flight In First Trailer
+Wed, 02 Dec 2026 16:11:10 +0000 — https://www.gamespot.com/articles/marvel-iron-man-trailer/
+
+: After being in development for several years, EA's Iron Man game has officially been revealed with a new trailer, as well as confirmation of a 2027 release window and a gameplay showcase on January 20. Check it out below, and for a closer look at the characters, armor, and gameplay, you can also explore our Marvel's Iron Man trailer breakdown . https://www.youtube.com/watch?v=deRSjAu9Ouw The first trailer looks like it's pulling inspiration from not only the Iron Man movies--the first one arrived almost 20 years ago in case you want to feel old--but the comic book source material as well. It showed off a quick look at the gameplay, characters, Tony Stark's impressive facial hair, and armor customization, al to the tune of Icky Thump by The White Stripes. It also looks like EA Motive is putting its own design stamp on Iron Man's armor, favoring sharp, angular plates and a diamond-shaped arc reactor as the centerpiece. EA Motive says that it's drawing on 60 years of Iron Man history--as well as the Marvel Cinematic Universe by the look of the trailer--to create an origin story for the armored Avenger. The story will see players dive into an early career and an original Iron Man tale chronicling Tony Stark's transformation into the hero. Gameplay features include customizable armors to fit different playstyles, an emphasis on aerial combat and flight, and a skill-based combat system. "At Motive Studio, our goal from the start was to create the ultimate Iron Man experience fans
+
+### The Witcher 4 Fans Might Want To Tune In To The Game Awards Next Week
+Thu, 03 Dec 2026 15:12:32 +0000 — https://www.gamespot.com/articles/the-witcher-4-fans-might-want-to-tune-in-to-the-game-awards-next-week/
+
+It's been a hot minute since CD Projekt Red last showed a look at The Witcher 4 , and it looks like fans won't have to wait much longer for an update. With The Game Awards kicking off next week, show host Geoff Keighley has teased a new trailer for something Witcher-related, as he didn't mention The Witcher 4 outright. Still, the brief teaser he posted online certainly has some subtle "it's about time" energy to it: https://twitter.com/geoffkeighley/status/2128497480832827773 On the other hand, developer CD Projekt Red posted a reply online to Keighley with a Witcher 4-branded image of protagonist Ciri firing up her monster-slaying eyes: https://twitter.com/thewitcher/status/2128489724209922127 That strongly suggests we'll be seeing The Witcher 4 specifically, but don't rule out a preview of The Witcher 3 expansion, Songs of the Past , either. It wouldn't be unusual for CD Projekt to deliver a one-two punch of announcements, given its history with The Game Awards. The first look at The Witcher 4 came during the 2024 edition of The Game Awards, although CD Projekt Red didn't bring any new footage to the 2025 show. The last time The Witcher 4 was shown off was in June 2025, with a tech demo at Epic’s State of Unreal event. Running on Unreal Engine 5, this short preview provided a closer look at the brand-new Kovir region, the nearby town of Valdrest, and a little bit of monster-hunting. While we haven't seen any new footage since then, CD Projekt Red has shared a few more tidbi
+
+### Backbone Announces Neo Controller, Finally Brings Game Streaming To Roku
+Thu, 03 Dec 2026 14:30:00 +0000 — https://www.gamespot.com/articles/backbone-announces-neo-controller-game-streaming-roku-tv-remote-play/
+
+Backbone, the company behind the popular mobile-phone controller grips Backbone One and Backbone Pro, has announced its latest controller, the Backbone Neo - PlayStation Edition , alongside a new, free remote play application for PC to rival Valve’s Steam Link software, as well as a Backbone TV app. The Neo is much closer to the One than the Pro in terms of price-point, coming in at $99. While it features an ergonomic design similar to that of the Pro, the Neo’s shell lacks the Pro’s premium material finish, it removes the headphone jack, and has a smaller battery for using the device wirelessly. Otherwise, it boasts all the same features and capabilities as the Pro, while adding a few new ones. At launch, it will come in a PlayStation-exclusive flavor. Not only does this mean that the face buttons will match those of a DualSense controller, but unlike the asymmetrical thumbsticks of the Backbone One - PlayStation Edition, the Neo will now have a symmetrical thumbstick layout. In a briefing with GameSpot, Backbone’s CEO Maneet Khaira revealed that it took the company a lot of time to get the balance of the controller with a phone attached feeling good with the remapped thumbstick placements. The face buttons on the controller are much quieter and not as clicky, with Backbone having received numerous comments from owners of the Backbone One about how when they were playing in bed, their partners would complain about the click of the buttons when trying to sleep. It has Tunneli
+
+### New PS5 Update Out Now, As Sony Adds Yet Another Layer Of Stability And Security
+Thu, 03 Dec 2026 12:56:17 +0000 — https://www.gamespot.com/articles/new-ps5-update-out-now-as-sony-adds-yet-another-layer-of-stability-and-security/
+
+Yet another new PS5 firmware update has gone out, bringing not only a fresh round of stability to the console, but also "security fixes" to the hardware. Clocking in at a little over 1.2GB in size, PS5 system software update 26.08-14.40.00 offers the following updates: We've made some security fixes to the system software. We've improved system software performance and stability. Since October, Sony has released multiple firmware updates in quick succession, with many believing the company was shoring up its PS5 defenses ahead of the GTA 6 release . Earlier this year, modders released a new PS5 jailbreak compatible with consoles, provided they hadn't been updated beyond early September 2026. Mods like these can potentially allow video game piracy to work seamlessly on the PS5, giving hackers an expanded selection of games to choose from. Essentially, any game that doesn't require 14.00 firmware could be pirated to run on a jailbroken PS5. https://www.youtube.com/watch?v=Rc1w0CrPYAo Since then, Sony has been engaged in an arms race against hackers, modders, and homebrew enthusiasts. Each PS5 firmware update plugs a hole in the console's security; hackers find new vulnerabilities to exploit--often leveraging generative AI to power their efforts--and the cycle begins anew once Sony releases another update. These efforts have intensified around the release of GTA 6, with Sony having a financial incentive to keep the game out of pirates' hands--after all, it gets a 30% cut of sale
 
 ### PETA Protests Real-Life GTA 6 Restaurant Using GTA’s In-Game Activist Group
 Wed, 02 Dec 2026 23:22:04 +0000 — https://www.gamespot.com/articles/peta-protests-real-life-gta-6-burger-pop-up-using-gtas-in-game-activist-group/
@@ -410,110 +445,70 @@ Wed, 02 Dec 2026 17:52:24 +0000 — https://www.gamespot.com/articles/twitch-ceo
 
 Twitch CEO Dan Clancy is stepping down after almost four years leading the streaming platform, bringing an end to his seven-year tenure at the company. This follows a turbulent period at Twitch marred by creator backlash and controversial AI policies. Clancy revealed the news in a personal blog post addressed to Twitch users, confirming that he would remain in the position of CEO until a successor is appointed, and then help them through the transition. Explaining his decision, Clancy said he's been reflecting on how he wants to spend his time, and with other interests to pursue around technology's role in society and how people connect with one another, he felt it was the right time to leave. "Being CEO of Twitch has easily been the one that has meant the most," Clancy wrote, explaining that the role has been the most significant one of his career so far. Clancy said he feels positive about the progress Twitch has made towards becoming a sustainable business, adding that the platform is now in a "very different place" compared to when he took the job. Clancy took on the role of Twitch CEO in March 2023, succeeding co-founder Emmett Shear. During his tenure, the company faced challenges including layoffs, changes to its monetization policies, and the use of AI. Image credit: Getty Images / Patrick T. Fallon Although he hasn't directly linked his departure to the recent criticism Twitch has faced, the announcement comes during a murky period for the platform, which has repeate
 
-### Marvel s Iron Man Is Suiting Up For Its First Trailer This Week
-Wed, 02 Dec 2026 16:11:10 +0000 — https://www.gamespot.com/articles/marvel-iron-man-trailer/
-
-After being in development for several years, EA's Iron Man game will be officially shown off on December 3. EA Motive announced online that fans of the armored Avenger can tune in at 8 AM PT / 11 AM ET for the game's debut trailer. https://twitter.com/ironmangame/status/2128157439975706825 The first trailer looks like it's pulling inspiration from the first Iron Man--which was almost 20 years ago in case you want to feel old--as it features a quick look at Iron Man's suit-up process: all hydraulic machines, Iron Man's signature red-and-gold color scheme, and what sounds like a lick of a White Stripes guitar riff right at the end. It also looks like EA Motive is putting its own design stamp on Iron Man's armor, favoring sharp, angular plates and a diamond-shaped arc reactor as the centerpiece. First announced in September 2022 , EA Motive has stayed silent while development on Marvel's Iron Man continued. It was one of three Marvel projects announced at the time at EA, but in 2025, EA announced that Cliffhanger's Black Panther game was canceled and that the studio was being shut down. Athird mystery Marvel game is also in development, but there's no clue yet as to what it is. Iron Man is no stranger to video games, but throughout the 2020s, he's been more of a co-star in Marvel games. The last time that Tony Stark's alter-ego headlined his own game was in Marvel's Iron Man VR, and since then, he has popped up in the ill-fated Marvel's Avengers, Marvel Vs. Capcom Infinite, and
-
 ### Despite Being A Code In A Box, GTA 6 Just Outsold Years Of Physical Games
 Wed, 02 Dec 2026 16:02:57 +0000 — https://www.gamespot.com/articles/despite-being-a-code-in-a-box-gta-6-just-outsold-years-of-physical-games/
 
 Grand Theft Auto 6 has been out for almost two weeks, and it's selling like hotcakes. On launch day, it sold over 32 million copies , raking in about $4 billion, and now we're learning that after its first full week on the market, Rockstar Games' latest open-world crime sim became the US’s best-selling physical game in 2026 ... wait, best-selling "physical" game? Yeah, that's right. According to a December 2 Bluesky post by Circana senior director Mat Piscatella, GTA 6 is now the "biggest physical launch" in terms of both units sold and dollars made since 2023's The Legend of Zelda: Tears of the Kingdom . https://bsky.app/profile/matpiscatella.bsky.social/post/3n3ozyams4c2i We already knew GTA 6 was a tremendous sales success and has likely sold over 50 million units at this point , generating billions of dollars. But what makes this interesting is the physical aspect of it because, if you remember, there's no disc in the box. When you purchase a physical version of GTA 6, all you're getting is a plastic box and a piece of paper with a download code on it . Still, despite not containing an actual disc, GTA 6's physical sales were so high that Tears of the Kingdom is the most recent game to top GTA 6. So for all the protestations about Rockstar’s approach to a physical release-- which could still happen since Take-Two Interactive CEO Strauss Zelnick said they're "always open-minded" --they didn’t stop an impressive sales achievement.
 
-### Pokemon Pokopia Is Getting A Fashion Makeover With Its Next DLC
-Wed, 02 Dec 2026 15:38:07 +0000 — https://www.gamespot.com/articles/pokemon-pokopia-is-getting-a-fashion-makeover-with-its-next-dlc/
-
-Pokemon Pokopia is about to get fashionable with the second part of its three-part expansion pass DLC, Dazzling Decorations. Out on December 9, the DLC will introduce new accessories, an Alcremie Pokemon named Galcremie, and "trendy pics" for players to snap. In a new trailer, The Pokemon Company shed a few more details on Dazzling Decorations. Galcremie is described as having a "perpetually positive, worry-free disposition," and they'll be visiting Pokemon Pokopia to teach everyone about current fashion trends. Resident Pokemon can wear accessories to boost their comfort level, and once they're ready for the Meowth-walk, players can snap photos of their pocket monster models. https://youtu.be/n8BFwn3NiPY Galcremie will also clue players in on what's cool in the world of fashion so they can decorate their stage with furniture and wallpapers to match the trend. In addition to Dazzling Decorations, a free update for Pokemon Pokopia will go live the same day. This will increase the maximum number of in-game photos you can take from 80 to 200 and let players decorate their photos after taking them with frames and newly added stickers. There'll also be an option for aerial photography, using a drone camera. A new Item Search feature will also be added, allowing players to select an item they have already obtained from the Collection menu in their Pokedex and tap Search to be guided to where it is. One of the early hits of 2026, Pokemon Pokopia earned positive reviews for being a r
-
-### Food Devils Dev Breaks Down How Steam Screwed The Sexy Tactics Game s Launch Up
-Wed, 02 Dec 2026 14:52:16 +0000 — https://www.gamespot.com/articles/food-devil-dev-breaks-down-how-steam-screwed-the-sexy-tactics-games-launch-up/
-
-Food Devils is a Steam Early Access food-themed tactics game where you also manage a restaurant and romance devils who give you additional power. It launched on November 24, but a recent post by its developer revealed how Steam absolutely buried the game's release in multiple ways. Studio Daimon was supposed to release Food Devils on Steam on November 5, and game director Alfred Kamon wrote that a build was submitted to Steam for final approval over 20 days in advance. While the approval process was supposed to only take three to five business days, it ended up taking a whole month, and Food Devils missed its initial release date.. Kamon claims Food Devils was "penalized by Steam's visibility system for a delay caused by Steam's own review process," as Steam tends to not promote games that have last-minute release date changes. Kamon claims Food Devils then experienced a shadowban during launch. While the game has sexual undertones, it had gotten a 12+ age rating during the Steam approval process. Despite that, Steam automatically applied an 18+ filter at release, further limiting the number of people Steam would recommend the game to. Kamon believes Food Devils lost 98.8% of the organic visibility it could've had around launch and that revenue has been around 70% lower than Studio Daimon's lowest pre-release estimates. Per SteamDB , Food Devils has peaked at a concurrent player count of just 99. As a result, Studio Daimon is now $80,000 in debt, and Kamon will be selling the
-
-### Xbox Game Pass Loses These 13 Games In December 2026
-Wed, 02 Dec 2026 10:09:59 +0000 — https://www.gamespot.com/articles/xbox-game-pass-loses-these-13-games-in-december-2026/
-
-With the year drawing to a close, Xbox Game Pass is getting a final batch of games for 2026 later this month, while also cleaning up some space for all those new arrivals. December will see two batches of games depart, the first lot leaving on December 15 and the next batch leaving on December 31. Some of the games that will be packing their bags in the first wave include narrative-heavy adventures like Lost Records: Bloom & Rage alongside titles like A Game About Digging a Hole, which I've been told is a game about digging a hole. JRPG fans are also running out of time to try out some of Square-Enix's best games in the genre, as Trials of Mana, Visions of Mana, and the original Final Fantasy will also be leaving soon. As a reminder, you can save 20% on these games if you decide to buy them before they leave Game Pass. https://www.youtube.com/watch?v=_fRSpgnC7B0 Leaving Xbox Game Pass on December 15 A Game About Digging A Hole (Cloud, Console, and PC) Clone Drone in the Danger Zone (Cloud, Console, and PC) For The King II (Cloud, Console, and PC) Lost Records: Bloom & Rage (Cloud, Console, and PC) Monster Sanctuary (Cloud, Console, and PC) Symphonia (Cloud, Console, and PC) Leaving Xbox Game Pass on December 31 Brews & Bastards (Cloud, Console, and PC) Final Fantasy (Cloud, Console, and PC) House Flipper (Cloud, Console, and PC) Legend of Mana (Cloud, Console, and PC) Nickelodeon All-Star Brawl 2 (Cloud, Console, and PC) Trials of Mana (Cloud, Console, and PC) Visions of Mana
-
-### Looking For Game Is Picking Up What Steam Next Fest Dropped
-Tue, 01 Dec 2026 22:46:52 +0000 — https://www.gamespot.com/articles/looking-for-game-is-picking-up-what-steam-next-fest-dropped/
-
-Valve's unexpected and abrupt cancellation of Steam Next Fest has left a significant number of indie developers without an important opportunity to showcase their games . However, various initiatives seeking to plug the hole Next Fest left have started to emerge and, among them, Looking For Game is one worth highlighting. Looking For Game is a newsletter dedicated to showcasing indie games that was established by GameSpot alum Lucy James. Since its launch earlier this year, it has developed a sizable readership by highlighting promising games, speaking to the developers behind them, and giving readers an opportunity to play demos of them. The cancellation of Next Fest, an event that can lift a game out of obscurity, has spurred James to action so that devs still have an opportunity to reach an audience. "Next Fest is an invaluable event for indies to get their games in front of an engaged audience looking for their next obsession, but the recent influx of vibe coded slop has made the entire event untenable," James said. "I’m glad that Steam is taking a beat to reassess how the fest operates, and has outlined the reasonable course of action it is taking before the June 2027 edition, including hiring more staff and allowing February entrants the opportunity to enter again in June (games are prohibited from taking part in more than one Next Fest). "The timing on making the call to cancel February’s Next Fest was always going to be tough, and although many developers and publishe
-
-### GTA 6 Could Get Bigger Much Faster Than You d Expect
-Tue, 01 Dec 2026 18:01:30 +0000 — https://www.gamespot.com/articles/gta-6-could-get-bigger-much-faster-than-youd-expect/
-
-Grand Theft Auto 6 has an absurdly massive world to explore--around the same playable area as Red Dead Redemption 2, GTA 4, and GTA 5 combined--and it could get even bigger over time. But the biggest surprise isn't just the potential for more GTA 6 in the future, but that new content might arrive much sooner than you'd expect. Speaking to Kotaku , Rockstar's VP of design, Stephen Donkin, said that developing GTA 6 has resulted in the studio creating a map that can be expanded over time. "The map has been built for the long term and with many factors in mind," Donkin said. "So there are a few areas on the map that give us options in the future should we have a gameplay or narrative need for them." For now, expanding the in-game state of Leonida remains an option, but one that could see it open up with new DLC and expansions in time, possibly for the game's yet-to-be-announced GTA Online mode . That new content could also be built relatively quickly, as Bloomberg's Jason Schreier suggested after appearing on the Pablo Torres Finds Out podcast . https://www.youtube.com/watch?v=aV8X7e4I-qw "I mean, they told me. I asked them specifically; I was like, 'So now what? Are you going to spend another eight years making a game?' And they were like, 'Absolutely not. We’re not going to do that. We've built so much foundational stuff with [GTA 6], so much tech, so much of a team, so much of a pipeline that will be able to do sideways expansion.' Which is like more stuff, faster," Schreier 
-
-### Xbox Close To Selling Off Arkane Lyon, And Blade Is Isn’t Dead Report
-Tue, 01 Dec 2026 17:44:49 +0000 — https://www.gamespot.com/articles/xbox-close-to-selling-off-arkane-lyon-and-blade-is-isnt-dead-report/
-
-We might be able to put our fangs away for now, as a new report suggests that Xbox is closing in on a deal to divest from Arkane Lyon, the French developer behind the Dishonored franchise , with the troubled Marvel's Blade game still in the works. According to a December 1 report by The Verge , Xbox is considering several options to sell the French studio, with a deal reportedly close to finalizing. One of the bidders was Ubisoft, but sources familiar with the matter told The Verge that Xbox may no longer be pursuing that offer. Microsoft's gaming division is also considering a management buyout of Arkane Studios, as well as a "different option" to sell Arkane Lyon, but we won't know anything until later this month when the consultation period with the developer's union council finishes. Though a deal, whatever it may be, could still fall through, the biggest piece of news from this is that Marvel's Blade is still a-go. According to The Verge's sources, should the divestment go without a hitch, Marvel's Blade will still launch day-one on Xbox Game Pass, with the actual release date now pushed to sometime in 2028. https://www.youtube.com/watch?v=basLDO2bj2k Originally announced in December 2023, Marvel's Blade--which has been running over budget and part of the reason why Xbox was trying to sell off Arkane Lyon--was supposed to connect to the 2023 film of the same name. While that project is now dead, Marvel's Blade will still tie into the Marvel Cinematic Universe with charac
-
-### Popular AI-Powered WoW: Forever Add-On Is Making A Big Change To Avoid Legal Trouble
-Tue, 01 Dec 2026 17:19:59 +0000 — https://www.gamespot.com/articles/popular-ai-powered-wow-forever-add-on-is-making-a-big-change-to-avoid-legal-trouble/
-
-One of World of Warcraft: Forever's most popular player-made add-ons, Spoken, is undergoing a dramatic change in what appears to be an effort to avoid legal trouble. The add-on, essentially a free mod that can be downloaded by players, introduces voiceover to all the old-school MMO's various NPCs and readable items. It even has a narrator that reads lore for each of the game's zones and dungeons. Far from a one-voice-fits all approach, the level of detail Spoken delivers is impressive, with specific NPC voices based on race, gender, and character personalities. Classic WoW is a massive game with very little actual voice acting and a huge amount of text to read through, so it's not surprising Spoken has taken off. At time of writing, it's been downloaded over 6 million times. Notably, it's been built with AI. Until now, Spoken has used AI to generate new voiced dialogue based on snippets of original in-game voice files recorded by real voice actors. https://www.reddit.com/r/classicwow/comments/1y9nxgp/spoken_legal_takedown_by_blizzardvoice_actors_all/ That's now changing, with those voices having now been replaced with new, "fully designed" AI voices. In an update posted to CurseForge (an add-on managing site and app) as well as Discord, Spoken creator Rusty said it was "necessary to stop using voices based on in-game files" and that there would not be an "official" voice pack with the same voices unless consent was given from the game's original voice actors. Players have not
-
 ## Rock Paper Shotgun
 
-### Thief: The Dark Project Remastered is an elaborate stealth revival, but what makes it essential is the new Tarnished Mirror campaign
-Wed, 02 Dec 2026 17:27:10 +0000 — https://www.rockpapershotgun.com/thief-the-dark-project-remastered-is-an-elaborate-stealth-revival-but-what-makes-it-essential-is-the-new-tarnished-mirror-campaign
+### Honking geese aren’t the only danger in North Shore, an "atmospheric coming-of-age adventure" about ice skating through rural Canada
+Thu, 03 Dec 2026 23:00:00 +0000 — https://www.rockpapershotgun.com/honking-geese-arent-the-only-danger-in-north-shore-an-atmospheric-coming-of-age-adventure-about-ice-skating-through-rural-canada
 
-The Thief games aren't that celebrated for their level art, which is understandable given that they're set in a sunless City and strongly encourage you to loiter in its murkiest corners. Still, their grander spaces are intoxicating works of collage. I sometimes think they have more in common with latter-day arty magpie hoards like 10 Beautiful Postcards , than other stealth sims. Read more
+My pick of this evening&rsquo;s Devolver Direct showcase was North Shore, a chillily atmospheric, "momentum-based" ice skating game set amid the frozen rivers of a mystical Canadian wilderness. While that seems to produce many of the expected scenes of gorgeous snow-smothered forests and gleaming solidified lakes, there&rsquo;s also something darker afoot, with creepily unmoving horsemen, scythe-wielding attackers, and at least one ice-cold corpse threatening to spoil the journey. Read more
 
-### 11 unofficial GTA 6 PC porting efforts taken off the streets after Take-Two launch copyright raid on GitHub, citing fears about "leaked console binaries"
-Wed, 02 Dec 2026 17:21:50 +0000 — https://www.rockpapershotgun.com/11-unofficial-gta-6-pc-porting-efforts-taken-off-the-streets-after-take-two-launch-copyright-raid-on-github-citing-fears-about-leaked-console-binaries
+### "That's going to hit you any minute now": Larian tease the big multiplayer Divinity world changes you can make that muck up whatever your friends are doing
+Thu, 03 Dec 2026 22:53:30 +0000 — https://www.rockpapershotgun.com/thats-going-to-hit-you-any-minute-now-larian-tease-the-big-multiplayer-divinity-world-changes-you-can-make-that-muck-up-whatever-your-friends-are-doing
 
-Take-Two, parent company of GTA 6 developers Rockstar, have forced offline a bunch of attempts to unofficially port the crimsim to PC, via a slew of DMCA takedowns lodged with code hosting site GitHub. 11 projects in total look to have been affected as GitHub have struck down the affected repositories. A number of the claims filed by Take-Two cite fears that users are attempting to "decompile, translate, and recompile... leaked console binaries into an unauthorised, functioning PC build of [GTA 6]" ahead of an official Windows release. Read more
+Last year at The Geoffies , Larian announced that their followup to their widely beloved Baldur's Gate 3 would be a new entry in the Divinity series called&hellip; uh, Divinity . They haven't shown anything of it yet, only a cinematic trailer which in my eyes is as good as sending an email, but during this evening's PC Gaming Show, a little documentary was shown off interviewing a number of developers at the studio. Read more
 
-### "Our studio is now facing more than $80k in debt": Food Devils devs detail consequences of Steam's approval backlog delaying its launch
-Wed, 02 Dec 2026 17:00:10 +0000 — https://www.rockpapershotgun.com/our-studio-is-now-facing-more-than-80k-in-debt-food-devils-devs-detail-consequences-of-steams-approval-backlog-delaying-its-launch
+### "We carve, we crave": Roadwarden developer Moral Anxiety announces Roadless, a new party-based fantasy RPG set in the same world
+Thu, 03 Dec 2026 22:00:00 +0000 — https://www.rockpapershotgun.com/we-carve-we-crave-roadwarden-developer-moral-anxiety-announces-roadless-a-new-party-based-fantasy-rpg-set-in-the-same-world
 
-Last month, the devs behind the slightly Fire Emblemy and relatively raunchy Food Devils received an, at the time, indefinite delay . Developer Studio Daimon cited the now common knowledge backlog Valve are currently dealing with (a backlog that's caused Valve to cancel February 2027's Steam Next Fest , and one likely caused by an influx of games that use genAI ). Now, the game director of Studio Daimon, Alfred Kamon, has shared an open letter addressing how the game's launch has gone, namely how it's not performed as well as they'd hoped because of Steam's mistakes. Read more
+Good news, spoilt brats &ndash; one of the best RPGs of the past few years is getting a sequel of sorts. Roadwarden developer Moral Anxiety has announced Roadless, a text-based "spiritual successor" set in the same narrative universe, in which you control a party of three characters roving an overgrown pixelart landscape. Read more
 
-### Itch.io are hosting a "New games, demos and more festival" and despite its boring name, it sounds like it could be a grand Steam Next Fest alternative
-Wed, 02 Dec 2026 12:30:00 +0000 — https://www.rockpapershotgun.com/itchio-are-hosting-a-new-games-demos-and-more-festival-and-despite-its-boring-name-it-sounds-like-it-could-be-a-grand-steam-next-fest-alternative
+### "What will come after us?": The Talos Principle 3 is wrapping up its grand sci-fi puzzley narrative with a March 2027 release date
+Thu, 03 Dec 2026 22:00:00 +0000 — https://www.rockpapershotgun.com/what-will-come-after-us-the-talos-principle-3-is-wrapping-up-its-grand-sci-fi-puzzley-narrative-with-a-march-2027-release-date
 
-Just this week, Valve announced that they are cancelling the February 2027 edition of Steam Next Fest . They put it down to there being a recent "substantial increase" in game submissions, meanwhile failing to mention how there have been almost three times as many games released with AI disclosures in 2026 compared to 2025. That might be your problem, Valve! A number of indie devs have expressed frustration and upset at the announcement, but there is some good news: itch.io are hosting their own festival, and sign ups are open now. Read more
+The end of The Talos Principle is almost upon us! Earlier this year , developer Croteam revealed the third and final entry in the puzzle series, aptly titled The Talos Principle 3 , promising more of what you've come to expect of the series: beautiful sci-fi vistas, and lots of laser puzzles. Now, as revealed at the latest PC Gaming Show, the release date for the threequel has been confirmed. Read more
 
-### Screamer 2026 is an unlikely revamp, and an unexpectedly captivating arcade racer
-Wed, 02 Dec 2026 12:00:20 +0000 — https://www.rockpapershotgun.com/screamer-2026-is-an-unlikely-revamp-and-an-unexpectedly-captivating-arcade-racer
+### Thief has escaped the boring first-person stealth genre and finally achieved its glorious true form as a deckbuilder, created by former Looking Glass devs
+Thu, 03 Dec 2026 21:30:00 +0000 — https://www.rockpapershotgun.com/thief-has-escaped-the-boring-first-person-stealth-genre-and-finally-achieved-its-glorious-true-form-as-a-deckbuilder-created-by-former-looking-glass-devs
 
-Your hand approaches door #2, pushes down the handle, and barely opens a jot as your body&rsquo;s inertia sends you cheekbone-first into the solid pine frame. No, not like that, silly, you need to use both hands at once. Better, but more sideways. There- therrrre you go. You&rsquo;re away. Try not to explode on the other side. It&rsquo;s Screamer ! Read more
+Vintage PC stealth series Thief has broken out of retro gaming prison, slipped the grasp of the Looking Glass modding community and re-emerged as... a tactical deckbuilder. The game in question is Thief: Reign of Ash , a top-down turn and card-based sneak 'em up created by former Looking Glass devs Randy Smith Evergreen and Daniel Thron in collaboration with Eidos Montr&eacute;al, who still own the license. Read more
 
-### Cyberpunk 2077 modders jam Edgerunners 2's Capri into V's busy brain, in case you fancy another misbehaving construct with its own quests and quirks
-Wed, 02 Dec 2026 11:22:40 +0000 — https://www.rockpapershotgun.com/cyberpunk-2077-modders-jam-edgerunners-2s-capri-into-vs-busy-brain-in-case-you-fancy-another-misbehaving-construct-with-its-own-quests-and-quirks
+### Warhammer 40,000: Dawn of War 4 gets a day one patch that makes painting your fidgety units easier, appeals to the ultrawide monitor crowd, and fixes some bugs
+Thu, 03 Dec 2026 20:09:20 +0000 — https://www.rockpapershotgun.com/warhammer-40000-dawn-of-war-4-gets-a-day-one-patch-that-makes-painting-your-fidgety-units-easier-appeals-to-the-ultrawide-mointor-crowd-and-fixes-some-bugs
 
-It's not enough to have one weirdo hanging around between your ears who'll pop out to stretch their legs and interfere with your business. That seems to be the logic of a new Cyberpunk 2077 mod which jams Capri , the Arasaka-made personality construct from anime spin-off Cyberpunk Edgerunners 2 , into V's mind alongside usual resident Johnny Silverhand. Read more
+Over the course of my almost three decades on this planet, I have only acquired an incredibly humble four Warhammer 40,000 minifigures. It's a hobby I've been curious about since I was a young'un, it's just so damn costly, and I suck at painting. So learning that Warhammer 40,000: Dawn of War 4 lets you paint your units with ease , I was certainly intrigued! I don't have time for that right now is the only problem, but that's ok, that means there's more time for updates. And as it so happens, the RTS has received a day one patch today adding in some useful improvements. Read more
 
-### Despite seemingly healthy margins, Crusader Kings pub Paradox are trying out quiet layoffs by offering Swedish staff a "voluntary severance program"
-Wed, 02 Dec 2026 10:20:30 +0000 — https://www.rockpapershotgun.com/despite-seemingly-healthy-margins-crusader-kings-pub-paradox-are-trying-out-quiet-layoffs-by-offering-swedish-staff-a-voluntary-severance-program
+### German Ubisoft employees pen scathing open letter over the studio's RTO mandate, claiming staff were "discouraged from taking legal action against" the company
+Thu, 03 Dec 2026 19:07:00 +0000 — https://www.rockpapershotgun.com/german-ubisoft-employees-pen-scathing-open-letter-over-the-studios-rto-mandate-claiming-staff-were-discouraged-from-taking-legal-action-against-the-company
 
-Paradox Interactive, the publisher behind simmy giants like Crusader Kings , Cities: Skylines and the upcoming Afterworld, are avoiding having to say they're doing layoffs by offering their Swedish staffers a "voluntary severance program." Read more
+Ubisoft are obviously trying to put themselves in everyone's good books this year. That's why there's been layoffs more times this year than you can shake a stick at! Not to mention a return-to-office mandate that led to mass strikes at multiple studios . Now, Ubisoft employees in Germany have released an open letter directed at their employers criticising this mandate, claiming that it violates their contracts. Read more
 
-### Lufia I & II The Sinistrals Saga is a package of one ok-seeming and one ahead-of-its-time-sounding classic SNES RPGs that's coming out next April
-Tue, 01 Dec 2026 22:58:10 +0000 — https://www.rockpapershotgun.com/lufia-i-ii-the-sinistrals-saga-is-a-package-of-one-ok-seeming-and-one-ahead-of-its-time-sounding-classic-snes-rpgs-thats-coming-out-next-april
+### Motive Studio's Iron Man flies towards a 2027 release date with a reveal trailer full of neat flying and groan-worthy quips
+Thu, 03 Dec 2026 17:30:00 +0000 — https://www.rockpapershotgun.com/motive-studios-iron-man-flies-towards-a-2027-release-date-with-a-reveal-trailer-full-of-neat-flying-and-groan-worthy-quips
 
-It's always a good day for a modern re-release of an old RPG I've never heard of! That day isn't quite upon us just yet, but it will be soon enough for the original two Lufia games, a pair of RPGs from the SNES era that generally seemed to be well liked that are getting packaged together with some extra bits of flair. Read more
+It feels like a millenia ago that Motive Studio's Iron Man game was announced (or, I guess four years ago ), but here we are with an actual trailer. One that even has gameplay! And a release date! In this game industry? Unthinkable. Read more
 
-### All the RPS Supporter rewards for November 2026: Tortured princes, warring states, and the rise of the Bird Guy
-Tue, 01 Dec 2026 22:42:10 +0000 — https://www.rockpapershotgun.com/all-the-rps-supporter-rewards-for-november-2026-tortured-princes-warring-states-and-the-rise-of-the-bird-man
+### Activision QA worker union secure guaranteed pay rises, limits on mandatory crunch and "guardrails on unilateral AI implementations" in first contract
+Thu, 03 Dec 2026 16:59:50 +0000 — https://www.rockpapershotgun.com/activision-qa-worker-union-secure-guaranteed-pay-rises-limits-on-mandatory-crunch-and-guardrails-on-unilateral-ai-implementations-in-first-contract
 
-I've broken my streak of publishing these monthly Supporter post roundups during the actual month in question, though at least I also set a new personal best: two. In a row! I think I&rsquo;ve earned some wriggle room, on that performance. Here, in case you missed them the first time round, are all the RPS Premium Supporter -exclusive articles we published in November (now with 200% more Sin Vega, while stocks last). In this frightening, unforgiving, honestly kind of annoying age of slashed budgets and bollocks-tinged Google overviews, directly supporting a site like ours remains one of the absolute best ways to help ensure we don&rsquo;t become either a GTA 6 hot take factory or dead, and we sincerely appreciate all of you that do. And, if you&rsquo;re not sure whether you should go Premium or not... well, it would sure be nice if you could read more than the first two paragraphs of these bad boys, wouldn&rsquo;t it. Would be pretty cool to not see any ads again, I&rsquo;ll bet. Read more
+Unionised QA workers at Call of Duty makers Activision have voted to ratify their first union contract after two years of negotiations. The collective bargaining agreement they've locked in will apply to more than 260 quality assurance testers, locking in the likes of guaranteed pay rises and limitations on mandatory overtime. Read more
 
-### Arrowhead are trying out a new type of "Essential" Warbond in Helldivers 2 that isn't as essential as its name suggests, but it is cheaper than normal at least
-Tue, 01 Dec 2026 21:25:40 +0000 — https://www.rockpapershotgun.com/arrowhead-are-trying-out-a-new-type-of-essential-warbond-in-helldivers-2-that-isnt-as-essential-as-its-name-suggests-but-it-is-cheaper-than-normal-at-least
+### Santa Ragione's Horses gets a special anniversary edition about a year after being barred from Steam and the Epic store
+Thu, 03 Dec 2026 16:00:00 +0000 — https://www.rockpapershotgun.com/santa-ragiones-horses-gets-a-special-anniversary-edition-about-a-year-after-being-barred-from-steam-and-the-epic-store
 
-It's another day, and there's another Helldivers 2 battle pass! Or, Warbond, I guess that's the fancy name they give 'em to avoid the negative association, huh? In any case, this isn't just a regular ole Warbond, no siree, it's an Essential Warbond. Now, it isn't a Warbond you can't do without, it's just a new type of Warbond that's a little bit cheaper. Read more
+Horror game Horses, which was denied releases on both Steam and the Epic Games Store last year as a result of both platform holders deeming it to violate their rules regarding adult content, has now gotten a special anniversary edition. Released via GOG, this new version includes a native macOS build, gameplay improvements, and some behind-the-scenes extras. Read more
 
-### "Human developers should be at the forefront of software development": The engine behind Undertale, GameMaker, is introducing guidelines for AI contributions
-Tue, 01 Dec 2026 19:00:00 +0000 — https://www.rockpapershotgun.com/human-developers-should-be-at-the-forefront-of-software-development-the-engine-behind-undertale-gamemaker-is-introducing-guidelines-for-ai-contributions
+### MindsEye mission about the game's alleged saboteurs quietly disappears, as legal battle rages between Build a Rocket Boy and YouTuber over those sabotage claims
+Thu, 03 Dec 2026 15:31:20 +0000 — https://www.rockpapershotgun.com/mindseye-mission-about-the-games-alleged-saboteurs-quietly-disappears-as-legal-battle-rages-between-build-a-rocket-boy-and-youtuber-over-those-sabotage-claims
 
-As certain engines continue to sh*t the bed when it comes to genAI, there are some that are taking a firmer stance. Earlier this year, Godot, the engine behind Slay the Spire 2, introduced some policies around genAI , putting a ban on vibe coding and more. Now, the devs behind GameMaker, the engine used to make Undertale and plenty more indie hits, are following in Godot's footsteps by introducing their own guidelines around AI. Read more
+Build a Rocket Boy (BARB), makers of panned action game MindsEye , appear to have quietly pulled a DLC mission which CEO Mark Gerhard claimed shared "some of the evidence of the sabotage" the studio's execs believe the game faced around launch. The mission in question, Blacklisted , was added to MindsEye earlier this year. BARB have since gone into administration and, according to a YouTuber who claims to be a target of the litigation, initiated legal action against those the studio's bosses allege campaigned to sabotage the game. Read more
 
-### Solve murderous crimes from one perspective and plot them in another in KILLUMINATE, an ominous-looking visual novel from the devs behind Fata Morgana
-Tue, 01 Dec 2026 18:30:00 +0000 — https://www.rockpapershotgun.com/solve-murderous-crimes-from-one-perspective-and-plot-them-in-another-in-killuminate-an-ominous-looking-visual-novel-from-the-devs-behind-fata-morgana
+### "A bit of a blur": having escaped the Xboxalypse, State of Decay 3 finally has a new publisher and an early access date
+Thu, 03 Dec 2026 12:30:00 +0000 — https://www.rockpapershotgun.com/a-bit-of-a-blur-having-escaped-the-xboxalypse-state-of-decay-3-finally-has-a-new-publisher-and-an-early-access-date
 
-I'm still yet to make it all the way through The House In Fata Morgana (can you blame me, it's 30 hours straight of reading!), but what I have experienced quite effectively sucked me into its enigmatic world. I should probably catch up though, as developer NOVECT have at long last revealed Project Code Name M , now called KILLUMINATE. Obviously silly name aside, I like the cut of its jib, offering a visual novel story from two perspectives: one where you have to solve a murder mystery, and another where you plot an evil scheme. Read more
+State of Decay 3 developers Undead Labs are no longer in quite such a state of decay. Having parted ways from Microsoft and Xbox this summer , they've finally secured a new publisher, Star Wars: Galactic Racer outfit Secret Mode, and are planning to bring their open world zombie survival game to Steam early access on 2nd March 2027. Hopefully, there will be no further layoffs in the meantime. Read more
 

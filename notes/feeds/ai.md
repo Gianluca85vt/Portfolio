@@ -1,6 +1,21 @@
-# AI — harvested 2026-12-03T09:25:55.283Z
+# AI — harvested 2026-12-04T07:14:04.013Z
 
 ## OpenAI
+
+### How we measure alignment
+Thu, 03 Dec 2026 12:00:00 GMT — https://openai.com/index/how-we-measure-alignment
+
+We measure alignment through static evals, monitoring during training and deployment, and adversarial auditing. We explain what each approach can reveal and where it falls short.
+
+### Intuit and OpenAI build NightFalcon to secure complex workflows
+Thu, 03 Dec 2026 14:00:00 GMT — https://openai.com/business/customer-stories/intuit
+
+NightFalcon combines Intuit’s business context with OpenAI’s cyber capabilities to automate investigations and guide remediation.
+
+### Pillsbury is rethinking access to its collective legal knowledge
+Thu, 03 Dec 2026 08:00:00 GMT — https://openai.com/business/customer-stories/pillsbury
+
+Chief AI Officer Oz Benamram explains how AI could help lawyers draw on the firm’s prior work while keeping legal judgment in their hands.
 
 ### The demand for frontier intelligence
 Wed, 02 Dec 2026 20:00:00 GMT — https://openai.com/index/the-demand-for-frontier-intelligence
@@ -12,62 +27,28 @@ Wed, 02 Dec 2026 20:00:00 GMT — https://openai.com/business/customer-stories/l
 
 The day before a seminar, George Yoshida’s dot spotted an outdated slide. The CIO of Leave a Nest shares how his dot also helps him handle IT requests in Slack.
 
-### OpenAI and Salesforce expand partnership to bring Salesforce workflows to ChatGPT and dots
-Wed, 02 Dec 2026 01:05:00 GMT — https://openai.com/index/expanding-our-salesforce-partnership
-
-OpenAI and Salesforce expand their partnership to bring sales, marketing, and revenue operations workflows to ChatGPT and dots through the updated plugin.
-
 ### Joint statement on transition to post-quantum cryptography
 Wed, 02 Dec 2026 08:00:00 GMT — https://openai.com/index/joint-statement-post-quantum-cryptography
 
 Amazon, Anthropic, Apple, Cloudflare, Google, Microsoft, OpenAI, and Oracle back the U.S. call for faster adoption of NIST’s post-quantum cryptography standards.
 
-### How GoDaddy brings OpenAI Daybreak into everyday security work
-Wed, 02 Dec 2026 00:00:00 GMT — https://openai.com/business/customer-stories/godaddy
-
-GoDaddy uses OpenAI Daybreak to accelerate code review and vulnerability triage, strengthen red teaming, and integrate security testing into product development.
-
-### Momentic builds software tests that adapt as products change
-Wed, 02 Dec 2026 00:00:00 GMT — https://openai.com/business/customer-stories/momentic
-
-Using GPT-6.2 Sol and GPT-6 Luna, Momentic’s agents test workflows, bug-bash apps, diagnose failures, and more, freeing engineers to build.
-
-### Bringing dots to more people in ChatGPT
-Wed, 02 Dec 2026 00:00:00 GMT — https://openai.com/index/bringing-dots-to-more-people-in-chatgpt
-
-Dots are now available with ChatGPT Plus worldwide. Get a proactive assistant that handles everyday tasks, works across your apps, and helps at home and at work.
-
-### OpenAI and AWS expand partnership at re:Invent
-Tue, 01 Dec 2026 16:30:00 GMT — https://openai.com/index/openai-aws-reinvent-2026
-
-OpenAI and AWS are expanding their partnership to help enterprises strengthen cyber defenses and bring AI into production.
-
 ## Hugging Face
+
+### Welcome Qwen 4: Cutting-edge intelligence on-device
+Fri, 04 Dec 2026 00:00:00 GMT — https://huggingface.co/blog/qwen4
+
+### Molmo 3: Bringing 3D understanding and grounding to an open vision-language model
+Thu, 03 Dec 2026 15:55:32 GMT — https://huggingface.co/blog/allenai/molmo3
 
 ### VisionPsy2: Pushing the Sub-1B Frontier for On-Device VLMs
 Thu, 03 Dec 2026 05:01:31 GMT — https://huggingface.co/blog/qvac/visionpsy2-blog
 
-### Introducing MolmoWeb 2: Advancing open visual web agents with reinforcement learning
-Wed, 02 Dec 2026 15:59:23 GMT — https://huggingface.co/blog/allenai/molmoweb2
-
 ### EVA-Bench Goes Multilingual: What English Scores Don't Tell You
 Wed, 02 Dec 2026 15:06:47 GMT — https://huggingface.co/blog/ServiceNow-AI/eva-bench-goes-multilingual
 
-### Voice Code Bench joins the Open ASR Leaderboard
-Wed, 02 Dec 2026 00:00:00 GMT — https://huggingface.co/blog/voice-code-bench
-
-### Harness Engineering Through Configuration: What VAKRA Taught CUGA
-Tue, 01 Dec 2026 15:50:26 GMT — https://huggingface.co/blog/ibm-research/cuga-lessons-from-vakra
-
 ## Google DeepMind
 
-### CellGemma: Predicting cell responses to help accelerate cancer research
-Tue, 01 Dec 2026 17:01:46 +0000 — https://deepmind.google/blog/cellgemma-predicting-cell-responses-to-help-accelerate-cancer-research/
-
-### Accurate scientific data curation and citation verification with Google Antigravity
-Tue, 01 Dec 2026 16:58:29 +0000 — https://deepmind.google/blog/scientific-data-curation-citation-verification-with-google-antigravity/
-
-New Scientific Literature customizations to turn papers into datasets and verified manuscripts.
+_Nothing in the last 48 hours._
 
 ## VentureBeat AI
 
