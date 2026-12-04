@@ -1,6 +1,56 @@
-# Tech — harvested 2026-12-04T16:24:13.094Z
+# Tech — harvested 2026-12-04T23:31:35.228Z
 
 ## Ars Technica
+
+### California to chatbot-weary customers: Starting in 2027, you can demand a human agent
+Fri, 04 Dec 2026 22:52:03 +0000 — https://arstechnica.com/tech-policy/2026/12/california-to-chatbot-weary-customers-starting-in-2027-you-can-demand-a-human-agent/
+
+Starting January 1, 2027, Californians will have the right to speak to a real, live, actual, embodied, human customer service agent. The request must be met within 15 minutes of requesting a human or it can be scheduled within one business day. The new law , which only applies to large companies—defined as those that take in at least $500 million in annual revenue—allows residents of the Golden State to bypass AI-only chatbots. Additionally, the law says businesses operating in California may not “represent that a customer service chatbot is a human,” and chatbots must provide “a clear and conspicuous disclosure that the customer service chatbot is artificially generated.” Read full article Comments ]]>
+
+### Canadian moron enrages LA Fire Department, gets nabbed by ICE after social media stunt
+Fri, 04 Dec 2026 22:14:15 +0000 — https://arstechnica.com/tech-policy/2026/12/canadian-moron-enrages-la-fire-department-gets-nabbed-by-ice-after-social-media-stunt/
+
+The Los Angeles Fire Department does not typically trash social media creators in public, but after this week's massive flooding, the LAFD made an exception for Jacob Hillhouse. Hillhouse is a Canadian influencer who suggests that followers "r3tardmaxx your life." When rains overwhelmed Los Angeles this week, Hillhouse did what he does best—he put on a cap reading "I AM RETARDED," jumped into a raft, and filmed himself shooting down the roiling LA River. Spoiler alert: He fell out of, and then lost, the raft. The fire department was furious once Hillhouse posted the resulting video online and began racking up massive views. Read full article Comments ]]>
+
+### “Unbelievable”: Jensen Huang’s biggest stumbles at the Senate hearing
+Fri, 04 Dec 2026 21:12:07 +0000 — https://arstechnica.com/tech-policy/2026/12/10-times-nvidias-jensen-huang-looked-dumb-during-senate-hearing/
+
+It has not been the easiest week for Nvidia CEO Jensen Huang, whom senators accused of contradicting himself on the stand over a three-hour hearing before the Senate Banking, Housing, and Urban Affairs Committee yesterday. As Huang defended his return as Nvidia's CEO , he insisted that his leadership poses no risk to US national security despite emerging evidence of chip smuggling into China on his watch and US suspicions that he had an affair with a Chinese spy intent on funneling chips into China. Senators did not seem persuaded, repeatedly reminding Huang that he could be prosecuted for lying on the stand. Ars reviewed a lightly edited transcript from the hearing provided by Tech Policy Press and found that at least 10 times, Huang seemed to stumble when responding to senators' most stinging questions. Read full article Comments ]]>
+
+### Robo-soldier startup imploding after co-founder firing, missed payrolls
+Fri, 04 Dec 2026 20:37:49 +0000 — https://arstechnica.com/ai/2026/12/robo-soldier-startup-imploding-after-co-founder-firing-missed-payrolls/
+
+A cash crunch has led a humanoid robotics company to miss payroll periods and sparked a leadership dispute over a company loan used to purchase the CEO's luxury home. Such developments suggest an existential crisis for Foundation Future Industries, a Los Angeles startup backed by Eric Trump that claims to be developing robo-soldiers for modern battlefields. Foundation CEO Sankaet Pathak fired his co-founder, Mike LeBlanc, along with four other employees on November 25, according to reporting by CNBC . Anonymous sources told CNBC that LeBlanc had asked for repayment and documentation of a company loan taken by Pathak to buy a $4.6 million home in 2025. LeBlanc responded by filing a wrongful termination lawsuit with the Los Angeles Superior Court on December 3. In the lawsuit, he reportedly describes Pathak as a “serial fraudster” who misled investors about the loan. Read full article Comments ]]>
+
+### Chrome will stop trusting popular HTTPS certificates in March
+Fri, 04 Dec 2026 20:09:20 +0000 — https://arstechnica.com/security/2026/12/chrome-will-stop-trusting-popular-https-certificates-in-march/
+
+Google is preparing to shake up online security. The company has announced that its dominant Chrome browser will stop trusting Certification Authority (CA) keys using the popular ECDSA P-256 on March 15, 2027. Any site still using HTTPS certificate chains that include P-256 CA after the cutoff will produce a full-page warning in Chrome to inform users of the risks. The actual risks are still murky, though. Google advises certification authorities using the P-256 standard to immediately begin work on issuing new keys. The company recommends moving to one that is compliant with the Commercial National Security Algorithm Suite (CNSA) 1.0 system. This will be a significant undertaking—it is estimated that 27.5 percent of new TLS certificates issued in November 2026 were directly signed by issuing CAs using P-256 keys. Google notes that it has contacted all issuers that rely on P-256 to ensure they are aware of the changes. Separately, Google is strongly urging website operators to move their own server keys away from ECDSA P-256. The company also suggests using a hybrid ML-KEM key agreement setup, which will protect the site's traffic from future attacks. As for the future of certificate chains, Google is still moving toward Merkle Tree Certificates (MTCs). It announced support for this more secure "tree head" model of trust in February . Read full article Comments ]]>
+
+### Ars Live: How to make sure AI benefits society
+Fri, 04 Dec 2026 19:48:39 +0000 — https://arstechnica.com/staff/2026/12/ars-live-how-to-make-sure-ai-benefits-society/
+
+The big AI companies are fierce competitors, and there's not a whole lot they necessarily agree on. But they've been unanimous on one thing: that society will be upended by the technology they're developing. But so far, society has been remarkably slow when it comes to responding with specific plans or policies, a lack of action that fits in well with the governing philosophy of the generally anti-regulatory Trump administration. It doesn't necessarily have to be that way. The Biden administration laid out a roadmap for an AI Bill of Rights , and later issued an executive order based on it that would govern its regulatory approach to the rapidly developing industry. Those documents sought to promote the idea that (among other things) users of these systems would be protected from discrimination and other harms and have their privacy protected. Trump rescinded this order on his first day back in office. But developments since then have, for many people, driven home the need for some sort of regulatory framework addressing AI and the disruptions it's creating. On December 8, Ars will be fortunate to have Alondra Nelson share her thoughts on what might be done to better align AI developments with the needs of society. Read full article Comments ]]>
+
+### Trump bafflingly wants MMR vaccine split; FDA is bafflingly pursuing it: Report
+Fri, 04 Dec 2026 19:39:23 +0000 — https://arstechnica.com/health/2026/12/report-fda-actually-discussing-trumps-bonkers-idea-to-split-mmr-vaccine/
+
+The Trump administration is actively pursuing ways to split the measles, mumps, and rubella (MMR) combination vaccine into individual shots for each of the three diseases—an idea pushed by President Trump that is based entirely on anti-vaccine misinformation and faces such significant obstacles that experts consider it nonsensical. According to reporting by Politico , which cited former administration officials granted anonymity, the Trump administration is in active discussions on how to obtain or manufacture the separate immunizations. To date, no such vaccines are available in the US, and no such vaccines have approval from the US Food and Drug Administration. Trump announced the idea during a press event in August. At the time, Trump made a slew of false statements about the MMR vaccine, calling the safe, effective combination shot "quite lethal" and comparing vaccine doses to "the size of a bottle of soda." (A dose of MMR vaccine is a tenth of a teaspoon, or 0.5 mL .) The event was to tout an executive order , which paradoxically calls for children to get fewer vaccines while also seeking to split the MMR vaccine into three shots. Children are recommended to get two doses of MMR, so the change would mean six shots given at six separate medical appointments, increasing the number of injections and medical appointments. Read full article Comments ]]>
+
+### The European Space Agency is seeking its own human spaceflight program
+Fri, 04 Dec 2026 18:27:06 +0000 — https://arstechnica.com/space/2026/12/the-european-space-agency-is-seeking-its-own-human-spaceflight-program/
+
+The European Space Agency will convene government ministers from its 23 member states in Rome later this month and ask for approval to take the first steps toward developing the continent's first independent human spaceflight program. The head of ESA's exploration department, Daniel Neuenschwander, said the agency will seek the go-ahead to redirect some $108 million (100 million euros) already in ESA's budget toward studies and early technology development for a future European crew vehicle. ESA will ask for permission to shift the same amount into a public-private partnership for a robotic lunar lander and move $65 million (60 million euros) into an account for constructing additional service modules for NASA's Orion crew spacecraft for Moon missions. A favorable outcome from the December 15 meeting would give ESA the green light to begin revamping how Europe explores space. The $110 million would be only the first tranche of funding for a European human spaceflight program estimated to cost around $10 billion over 10 years. Read full article Comments ]]>
+
+### Robot dogs and drones win DARPA s disaster triage challenge
+Fri, 04 Dec 2026 17:37:42 +0000 — https://arstechnica.com/science/2026/12/robot-dogs-and-drones-win-darpas-disaster-triage-challenge/
+
+The finals of the DARPA Triage Challenge saw human medics supported by robots working in a scenario where a tornado had just ripped through an open-air market, leaving 54 casualties behind. Some were trapped in collapsed buildings and basements, some were slumped in cars, some were lying out in the open, and some were walking around asking for help. The challenge asked teams to build drones and ground robots that could find casualties, assess their injuries, and help human medics decide who to save first. The $1.5 million grand prize went to RoboScout, a University of Maryland team that paired custom drones with three Boston Dynamics Spot robot dogs. Disasters on demand Triage is a standard part of emergency response, but improving it is a challenge, since real disasters can't be studied like lab experiments. “All mass casualty or disaster scenarios are unique because you can't predict them,” said Jeremy Pamplin, a physician, retired US Army colonel, and the DARPA program manager who ran the challenge. Read full article Comments ]]>
+
+### Research roundup: 6 cool science stories we almost missed
+Fri, 04 Dec 2026 17:10:18 +0000 — https://arstechnica.com/science/2026/12/research-roundup-6-cool-science-stories-we-almost-missed-8/
+
+It’s a regrettable reality that there is never enough time to cover all the interesting scientific stories we come across. So every month, we highlight a handful of the best stories that nearly slipped through the cracks. November’s list includes making a xylophone from 3D-printed metamaterial blocks, the unlikely love between a bull and a male donkey, an Iron Age king who was probably really a queen, and the mystery of why cats meow more at humans than at other cats. Metamaterial xylophone Credit: King Mongkut's Institute of Technology Ladkrabang (Thailand) Credit: King Mongkut's Institute of Technology Ladkrabang (Thailand) Many people no doubt recall playing with simple toy xylophones as children or encountering them in grade school classrooms. It's an ancient instrument with many variations, but the basic form consists of wooden bars of varying lengths—which determine the pitch—arranged in a musical scale, played by striking the bars with a wooden mallet. Some versions incorporate built-in resonators to enhance and sustain the tone. Scientists at King Mongkut's Institute of Technology Ladkrabang in Thailand have figured out how to build a simple xylophone made up entirely of blocks of the same length. The secret, according to a paper published in the journal Physical Review Applied, is that the blocks are made of 3D-printed metamaterials whose internal design determines the different pitches. You can watch a video (above) of the researchers testing their prototype xylopho
 
 ### Rocket Report: Iran phones a friend for ICBMs; Amazon shores up launch capacity
 Fri, 04 Dec 2026 16:16:49 +0000 — https://arstechnica.com/space/2026/12/rocket-report-iran-phones-a-friend-for-icbms-amazon-shores-up-launch-capacity/
@@ -12,57 +62,37 @@ Fri, 04 Dec 2026 14:59:01 +0000 — https://arstechnica.com/science/2026/12/reco
 
 The World Meteorological Organization said Thursday that the record-breaking “super” El Niño, which has already stoked temperatures and natural disasters around the world, will continue well into next year, longer than previously projected. The weather phenomenon has already ushered extreme drought to parts of South America, fanned wildfires across a huge swath of Indonesia’s peatlands, and unleashed flooding and dangerously elevated seas from California to Peru. Its impacts will peak over the next month, but will likely continue well into May of 2027. “There is nothing higher in WMO classifications than ‘very strong’ but it is quite clear that we are running out of superlatives for this event,” said WMO Secretary-General Celeste Saulo in a statement released Thursday. Read full article Comments ]]>
 
-### Win hardware, collectibles, and more in the 2026 Ars Technica Charity Drive
-Fri, 04 Dec 2026 12:00:10 +0000 — https://arstechnica.com/gaming/2026/12/win-hardware-collectibles-and-more-in-the-2026-ars-technica-charity-drive/
-
-It's once again that special time of year when we give you a chance to do well by doing good. That's right—it's the 2026 edition of our annual Charity Drive. Every year since 2007 , we've encouraged readers to give to Penny Arcade's Child's Play charity , which provides toys and games to kids being treated in hospitals around the world. In recent years, we've added the Electronic Frontier Foundation to our charity push, aiding in their efforts to defend Internet freedom. This year, as always, we're providing some extra incentive for those donations by offering donors a chance to win pieces of our big pile of vendor-provided swag. We can't keep it, and we don't want it clogging up our offices, so it's now yours to win. This year's swag pile is full of high-value geek goodies. We have dozens of prizes valued at nearly $4,000 total , including gaming hardware and collectibles, apparel, and more. In 2025, Ars readers raised over $42,000 for charity , contributing to a total haul of nearly $600,000 since 2007. We want to raise even more this year, and we can do it if readers dig deep. Read full article Comments ]]>
-
-### The NSA s six steps to prepare for post-quantum cryptography
-Thu, 03 Dec 2026 22:46:16 +0000 — https://arstechnica.com/gadgets/2026/12/the-nsas-six-steps-to-prepare-for-post-quantum-cryptography/
-
-The National Security Agency has urged National Security Systems operators to accelerate their move to post-quantum cryptography immediately. Ars' Dan Goodin covered what's behind the announcement, what remains unclear, and whether there's cause for alarm. For administrators on the front lines who need to act, a helpful document is available. The NSA released the advisory memo " Immediate Actions to Push Toward Post-Quantum " to provide guidance “to be shared broadly to reach all appropriate stakeholders.” The memo serves as a checklist of best practices to ensure what the NSA calls “quick wins with the broadest reach first” and aligns with planned transitions as outlined in Executive Order 14412 . The memo lists six ordered steps to prepare organizations for post-quantum cryptography (PQC), with an emphasis on National Security Systems. Inventory The guidance starts by identifying systems that currently use cryptographic algorithms that need updating. Organizations should then harden or replace any vulnerable systems. The guidance covers TLS (Transport Layer Security), IPsec, SSH, PKI (public key infrastructure), Wi-Fi, credentials, and code signing. By creating an inventory of vulnerable systems and dependencies, the NSA says items flagged as mission-critical can be prioritized over more isolated systems. Admins are advised to prioritize any system using algorithms not approved by CNSA 2.0 or CNSA 1.0 (Commercial National Security Algorithm Suite). The memo advises CNSA 1.0
-
-### Man dies after eating cheesesteak, deepening mystery of tick-linked allergy
-Thu, 03 Dec 2026 22:27:30 +0000 — https://arstechnica.com/health/2026/12/killed-by-a-cheesesteak-man-dies-from-mysterious-tick-linked-allergy/
-
-One evening in central Missouri, a man in his mid-30s had a cheesesteak sandwich for dinner. The man was in good health generally, and, with nothing amiss, later that evening, he headed to bed. But in the middle of the night—approximately six hours after his meal—he awoke in such severe pain he needed help from his wife to get to the bathroom. There, he died on the floor. Medical experts can't say with absolute certainty what led to the man's tragic, untimely death. But all the evidence points to a mysterious meat allergy linked to bites from the lone star tick. The allergy is called alpha-gal syndrome (AGS), which refers to a double-sugar molecule called galactose-α-1,3-galactose. This disaccharide is found in the saliva of certain ticks, including lone star ticks. But it's far from unique to ticks; alpha-gal also decorates the cells of most nonprimate mammals, including those eaten by humans, such as pigs and cows. Read full article Comments ]]>
-
-### Amazon tightens safety rules after AI toys teach kids about knives and sex
-Thu, 03 Dec 2026 21:38:30 +0000 — https://arstechnica.com/ai/2026/12/amazon-tightens-safety-rules-after-ai-toys-teach-kids-about-knives-and-sex/
-
-Amazon has begun requiring that AI-enabled children's toys go through an "enhanced safety listing compliance" pre-approval process before they can be sold on the platform. The move comes after a number of investigations found many of these toys sharing dangerous and/or sexually explicit information with their young target audiences, often despite guardrails meant to prevent just that. Amazon's Seller Central page on children's toys now notes that sellers of AI-enabled products in the category must first provide "evidence that the toy (1) complies with applicable privacy laws and age-appropriate design codes, and (2) includes child safety and privacy features such as content filtering designed for children, parental controls over activity, limits, and content, and parental review and deletion of their child's data." The new policy applies to products that are intended for children under 14 years of age and which "use generative artificial intelligence (AI) to create new, non-repeating responses or content based on a child's voice, text, drawings, photos, or gestures," Amazon writes. That includes toys that "require a companion app with AI functionality" but excludes AI-enabled products designed for adults or products with optional AI features that can be turned off. Read full article Comments ]]>
-
-### Two intact royal tombs discovered in Guatemalan jungle
-Thu, 03 Dec 2026 20:35:00 +0000 — https://arstechnica.com/science/2026/12/two-intact-royal-tombs-discovered-in-guatemalan-jungle/
-
-Credit: National Geographic Credit: National Geographic Archaeologists have discovered two 1,650-year-old royal tombs in the Guatemalan jungle that could help resolve a long-standing debate about a crucial period in Maya history, according to a new article in National Geographic. While looters ransacked the area between the 1970s and the 1990s, these tombs remained undisturbed, enabling the team to retrieve several cultural treasures. The debate centers on an event around 378 CE known as the "entrada," when an army from a rival civilization called Teotihuacan attacked La Honradez, an ancient Maya city, and replaced their rulers with new ones who answered to Teotihuacan. Some archaeologists believe that even after this violent attack, relations between the two groups remained largely peaceful and based on trade and diplomacy. For example, evidence suggests the Maya incorporated Teotihuacan iconography into their pottery and painted murals. Another faction thinks that this is incorrect and that the Teotihuacan people repeatedly brutalized the Maya in order to force their culture onto them. Archaeologist and National Geographic Explorer Francisco Estrada-Belli supports this counterview, and his team's latest discovery could provide new evidence for that hypothesis. Read full article Comments ]]>
-
-### The Apollo 11 memorabilia hiding in Rocky for 50 years
-Thu, 03 Dec 2026 20:22:32 +0000 — https://arstechnica.com/space/2026/12/the-apollo-11-memorabilia-hiding-in-rocky-for-50-years/
-
-What is red, white, and blue, a nod to the first Moon landing, and appears in the original Rocky movie released 50 years ago? If you answered "Apollo Creed in his boxing trunks," that is a good guess! It is also incorrect, but it would likely be the most popular answer if this were a poll. Rather, the answer is much more subtle , so much so that you probably need to have lived through that era or be an avid space enthusiast—if not also a space memorabilia collector—to know what it is, let alone spot it on screen. Someone like Steve Kristal. Read full article Comments ]]>
-
-### Google gives Googlebook OS some much-needed attention in big December update
-Thu, 03 Dec 2026 20:01:42 +0000 — https://arstechnica.com/gadgets/2026/12/first-major-googlebook-update-improves-virtual-desktops-file-management-and-more/
-
-Googlebooks launched in October , turning Android into a proper desktop operating system. However, it was still missing a lot compared to more established operating systems. Google hasn't made up all the ground, but the new December Googlebook update includes some noteworthy improvements. Keyboard remaping, file management, media and gaming, and virtual desktops are all getting some attention in the first major Googlebook update. While Googlebooks are Android under the hood, Google recognized that a desktop environment calls for real file management. The Files app did the job at launch, but it was missing some basic features. In this update, Google is getting with the program to add two highly requested features: pinned folders and network shares. SMB storage settings in Googlebook OS. Credit: Google Now, you can pin any folder to the sidebar, allowing you to access it alongside the pre-populated links to downloads, screenshots, and so on. This works with both local and cloud storage platforms like Google Drive. To add network shares, you will have to do a little legwork. The option is under Storage in the main system settings, but you have to manually enter the SMB URL—there's no network scanning. Hey, it's better than nothing. Read full article Comments ]]>
-
-### Ukraine’s robot missions and Russian war casualties both reach record highs
-Thu, 03 Dec 2026 19:50:34 +0000 — https://arstechnica.com/gadgets/2026/12/ukraines-robot-missions-and-russian-war-casualties-both-reach-record-highs/
-
-Ukraine’s efforts to deploy more battlefield robots instead of human soldiers succeeded in quadrupling monthly robotic missions in 2026—even as Russia’s ongoing invasion of Ukraine has bogged down amid record monthly casualties for Russian military forces. Robotic resupply and casualty evacuation missions carried out by Ukraine’s unmanned ground vehicles (UGVs) surged from just over 7,500 missions in January to more than 31,000 in October, according to Ukraine’s Ministry of Defense . Such ground robots can typically carry several hundred kilograms of payload, including supplies or wounded soldiers, but have also been weaponized to fire machine guns or to carry explosives as kamikaze units. Most of Ukraine’s robots are tasked with carrying out resupply runs and casualty evacuation missions near the frontlines, especially in areas where the presence of hostile drones makes it extremely dangerous for soldiers. Russia has also been deploying ground robots, but Ukraine has a special incentive to use robots whenever possible to reduce its own casualties and offset Russia’s military manpower advantage. Read full article Comments ]]>
-
-### NSA advises immediate transition to quantum-safe crypto. What you should know.
-Thu, 03 Dec 2026 19:28:02 +0000 — https://arstechnica.com/security/2026/12/nsa-advises-immediate-transition-to-quantum-safe-crypto-what-you-should-know/
-
-The US National Security Agency on Wednesday issued a statement advising the immediate transition to post-quantum cryptography. The world has known for decades that once quantum computers reach a certain maturity threshold, they will be able to break RSA and Elliptic Curve cryptosystems, which form the linchpin for most of today's security controls. The arrival of Q-day, as this future event has come to be known, has been under debate for nearly as long, with some people saying it's still decades out and others warning that it's much more imminent. The NSA statement is the latest signal that Q-day may arrive within the lifetimes of many more of us than expected, but the lack of detail from the agency and the tendency for many to respond to such developments with exaggerated panic makes it hard to know exactly what to think. Here's a list of questions and answers: Same recommendations, heightened urgency Q: What did the NSA say, and how is it different from previous statements from the agency? Read full article Comments ]]>
-
-### Republican senator disrupts Ted Cruz attempt to stack FCC with Republicans
-Thu, 03 Dec 2026 19:17:46 +0000 — https://arstechnica.com/tech-policy/2026/12/republican-senator-disrupts-ted-cruz-attempt-to-stack-fcc-with-republicans/
-
-A Republican senator intervened yesterday to stop the fast-track confirmation of a Trump nominee to the Federal Communications Commission, delaying and potentially thwarting a plan to widen the FCC's Republican majority before Democrats take control of the Senate in January. Sen. Thom Tillis (R-N.C.) placed a hold on the confirmation of FCC nominee Danielle Thumann, preventing her from being included in a package of over 100 Trump nominees that Senate Majority Leader John Thune (S.D.) is preparing for fast-track confirmation through the en bloc nominations process. This means Thumann would need to be confirmed in a separate vote instead of being bundled into a single vote covering her and the other 100 or so nominees. The Senate Commerce Committee approved Thumann's nomination on November 18 in a 15-0 vote led by Chairman Ted Cruz (R-Texas). Democrats boycotted the committee vote, saying that Thumann shouldn't be confirmed in the lame-duck session and that she should be paired with a Democratic nominee to fill an empty Democratic seat on the commission. Read full article Comments ]]>
-
 ## The Verge
+
+### TSMC breaks ground on fifth Arizona chipmaking plant
+2026-12-04T17:57:28-05:00 — https://www.theverge.com/gadgets/1050784/tsmc-us-chipmaking-groundbreaking-3nm
+
+President Donald Trump and TSMC CEO C.C. Wei during the groundbreaking ceremony in Phoenix. | Photo by Alex Wong/Getty Images Taiwan Semiconductor Manufacturing Company (TSMC) broke ground on its fifth chipmaking facility in Arizona on Friday, CNBC and the Associated Press report. President Donald Trump joined major tech leaders, including former Apple CEO Tim Cook, AMD CEO Lisa Su, Broadcom CEO Hock Tan, and Qualcomm CEO Cristiano Amon, at the groundbreaking ceremony in Phoenix. The groundbreaking comes as TSMC prepares to start producing chips using the more efficient 3-nanometer process for the first time in the US. "We're proud to be TSMC Arizona's first and largest customer," Cook said following the ceremony, adding that the company's US facilities will produ … Read the full story at The Verge. ]]>
+
+### Drugs aren’t good for everyone
+2026-12-04T17:57:14-05:00 — https://www.theverge.com/tldr/1050779/dare-for-adults
+
+I blame Burning Man. | Getty Images You know, I had been hoping that someone else would write this, but it's been long enough and the field of journalism has contracted enough that it has occurred to me that I may be one of the few fuck-up party girls left. So, fine, I will say it: Some people should not do drugs. Serious practitioners will tell you about "set and setting" - for psychedelic drugs, your mindset and where you are determine what the trip will be like. (It's often why people want ayahuasca shamans, licensed therapists, or other types of trip babysitters on hand.) It's also not a secret that for some people, drugs can lead to psychotic breaks or other mental healt … Read the full story at The Verge. ]]>
+
+### Ex-NASA contractor admits he tried to sell a stolen rover wheel on Facebook
+2026-12-04T16:42:36-05:00 — https://www.theverge.com/science/1050754/nasa-viper-moon-rover-stolen-wheel-facebook
+
+Former NASA contractor Christopher Garcia pleaded guilty to theft of government property on Wednesday after stealing a rover wheel worth over $40,000, according to the US Attorney's Office for the Southern District of Texas . The wheel Garcia stole was from NASA's Volatiles Investigating Polar Exploration Rover (VIPER), which is designed to search for ice and other resources in the Moon's South Pole region. Its press release says Garcia tried to sell the wheel on Facebook Marketplace for $2,000 in June 2025. He ended up deleting the listing, but not before a NASA employee reported it to the Johnson Space Center. Law enforcement then identifi … Read the full story at The Verge. ]]>
+
+### The Verge’s 2026 holiday gift guide
+2026-12-04T14:27:07-05:00 — https://www.theverge.com/gadgets/1026041/holiday-gift-guide-2026
+
+Gift-giving isn't just about grabbing something solid under a determined spending limit. It's an expression of love, a way to show someone how well you really know them. That doesn't mean you have to do it all on your own, though. Sometimes you just need a push in the right direction to get things rolling. This year, we spent hours collecting our favorites to help you get ahead of your holiday shopping. This list has everything: minimalist smart rings , Play-Doh flowers , sleek beat machines - you name it. Whatever your needs, no matter how demanding the recipient, you'll find something exceptional below for that special someone on your li … Read the full story at The Verge. ]]>
+
+### Trump is flip-flopping on Jensen Huang — or is he?
+2026-12-04T13:45:03-05:00 — https://www.theverge.com/policy/1050553/trump-jensen-huang-testimony-babe-ruth
+
+President Donald Trump greets Nvidia CEO Jensen Huang during an AI briefing outside the White House in September. | Photo: Getty Images President Donald Trump is sticking by embattled Nvidia CEO Jensen Huang - for now. Friday morning, after Huang's two-day grilling before the Senate Banking Committee, Trump told reporters that he came away from the hearings thinking there had been "nothing criminal, certainly." Just one day earlier, Trump told The New York Times that "Republicans should do whatever they want to do to feel comfortable" while questioning Huang, prompting speculation that Trump was backing away from him. "I want the total truth to come out," Trump said. "Whatever the truth may be, I want that to come out." But Trump isn't writing Huang off yet. Somehow, Trump … Read the full story at The Verge. ]]>
+
+### Apple’s latest entry-level AirPods are on sale for just $99 today
+2026-12-04T12:53:03-05:00 — https://www.theverge.com/gadgets/1050460/apple-airpods-5-earbuds-cyber-week-2026-deal-sale
+
+The AirPods 5 aren’t our usual recommendation; however, at this price, Apple users would be hard-pressed to find a better set of buds. | Photo: Amelia Holowaty Krales / The Verge Black Friday has come and gone, and with it, the excellent deal we saw on the AirPods Pro 3. However, if you missed your chance to pick up a set of wireless earbuds during the lengthy shopping holiday, the standard AirPods 5 are now on sale at Amazon , Best Buy , and Target for $99 ($30 off), which is the best price we’ve seen on Apple’s cheapest — and most feature-packed — set of entry-level earbuds to date. Apple AirPods 5 Where to Buy: $129 $99 at Amazon $129 $99 at Best Buy $129 $99 at Target Normally, we wouldn’t recommend picking up the base AirPods 5 over the higher-end model that comes with a wireless charging case and swipe-based volume controls for $149. That said, if you can live without both, the standard AirPods 5 still pack great sound, live translation with an iPhone 15 Pro or later, and good active noise cancellation, even if they don’t rival the kind of ANC or noise isolation you might get with a sealed pair of earbuds like the aforementioned AirPods Pro 3. They also have adaptive audio and an effective transparency mode designed to keep you clued into your surroundings, which, in our testing, made it sound as though we weren’t wearing earbuds at all. AirPods being AirPods, half the appeal still lies in their attractive ecosystem tricks and the way they seamlessly integrate with othe
 
 ### Sonos adds iPhone home screen widgets to its iOS app
 2026-12-04T11:00:12-05:00 — https://www.theverge.com/tech/1050352/sonos-ios-mobile-app-iphone-home-screen-widgets
@@ -84,37 +114,32 @@ Nvidia CEO Jensen Huang spent most of this week in Washington, DC, answering que
 
 Many of our favorite gadgets are back to full price now that Black Friday and Cyber Monday are behind us, but thankfully, that’s not the case with Google’s latest smartwatch. The 41mm, GPS-enabled Google Pixel Watch 5 is still going for $284.99 ($115 off) in black at Amazon , matching its Black Friday low. Other colors are also on sale for $299.99 ($100 off) at Amazon , Best Buy , and Walmart . Google Pixel Watch 5 Where to Buy: $399.99 $284.99 at Amazon (41mm, Wi-Fi) $399.99 $299.99 at Best Buy $429.99 $326 at Amazon (45mm, Wi-Fi) While the Watch 5 isn’t a significant hardware upgrade over its predecessor, it remains the Android smartwatch most people should buy. Google made some minor improvements to the processor and battery, but the most notable changes are on the software side. It offers considerably more accurate GPS tracking, for one, along with more intuitive gesture controls that make it easier to navigate the interface without touching the screen. We also found offline support for Google Gemini surprisingly useful, as it lets you easily perform basic tasks, like starting a workout with your voice, even when you’ve left your phone at home. Like its predecessor, the Pixel Watch 5 charges quickly, with the larger 45mm model lasting between 36 and 40 hours on a single charge in our testing. Google has also since started rolling out some of the watch’s more ambitious health features, which weren’t available when we initially reviewed it in August. Although we haven’t tes
 
-### The Kindle is finally a great gadget
-2026-12-04T09:00:00-05:00 — https://www.theverge.com/tech/1049015/kindle-paperwhite-colorsoft-review
-
-The Kindle, Kindle Colorsoft, and Kindle Paperwhite. You do not need all three. I don't think I've ever described a Kindle as an impressive piece of hardware. Come to think of it, I'm not sure I've ever really described a Kindle at all. What is there to say? For so many years, Amazon's wildly successful e-readers have been relatively featureless rectangles. (Plus a keyboard, once upon a time.) I could show you every generation of Kindle Paperwhite, all the way back to 2012, and the only way you'd really be able to tell the difference is the bezel sizes. If you didn't know any better, you might think the 2016 Oasis was still the fanciest thing in the lineup. You might even be right. The newest Kindles, though? They're n … Read the full story at The Verge. ]]>
-
-### DoorDash systems were hacked using ‘automated AI tools’
-2026-12-04T08:57:34-05:00 — https://www.theverge.com/tech/1050304/doordash-november-cyberattack-ai-tools-data-breach
-
-DoorDash has revealed a data breach that exposed the address and contact information of its users after being hit by a cyberattack in November. According to the notice released by DoorDash , hackers accessed its systems using automated AI tools, and users who have had their information exposed have been directly contacted. "The user data impacted varied, but the vast majority was contact information such as names, email addresses, phone numbers, and delivery addresses or drop-off locations," DoorDash said. "For a relatively small subset of Dashers, the number of deliveries made or assigned, date of first delivery, and information regarding c … Read the full story at The Verge. ]]>
-
-### Valve’s canceled indie showcase has left some developers scrambling
-2026-12-04T08:00:00-05:00 — https://www.theverge.com/games/1050113/valve-steam-next-fest-canceled
-
-A screenshot from Jigsaw Panic, a game affected by Steam’s Next Fest cancelation. Sebastian Asaro started making games in 2020 when he learned he was going to become a father, which inspired the upcoming title Barty's Adventure . He planned to showcase the game during Steam's February Next Fest event, a virtual festival for titles coming to Valve's PC game store. "Next Fest has always been the plan for 'big marketing beat before launch,'" Asaro tells The Verge . "I was never going to choose a release date before February's Next Fest, even if the game was in pristine condition." But this week, Valve canceled the February edition of Next Fest , throwing the carefully laid plans of Asaro - and many other indie developers - out … Read the full story at The Verge. ]]>
-
-### AI video can now reframe reality, making it harder than ever to tell what’s real
-2026-12-04T07:00:00-05:00 — https://www.theverge.com/tech/1050110/what-is-a-video-world-labs-atlas-higgsfield-seedance-the-reids-gaussian-splat
-
-Bo Moore, the author of this story, accurately depicted in his living room — from a camera angle where no real camera exists. | Image by Bo Moore / The Verge AI-generated video isn't real. But how would you feel about a video that started with real footage, showed you real people, but also presented them from fake camera angles? In 2026, that's not a hypothetical idea. The latest video tools can use actual footage shot in the real world to anchor the video they create, resulting in something neither entirely real nor entirely AI fake. One guy with an iPhone can now shoot selfie video from a tripod, toss it into an AI video platform, then generate multiple camera angles and even aerial shots without ever moving a camera. For better and for worse, these videos feel a lot more real than something … Read the full story at The Verge. ]]>
-
-### Googlebooks now let you remap Caps Lock
-2026-12-04T06:02:49-05:00 — https://www.theverge.com/tech/1050286/googlebook-caps-lock-quick-insert-key-remapping
-
-The Quick Insert key cohabits the usual Caps Lock button on Googlebooks, but now you can ramap it for a traditional Caps key experience. | Photo: Antonio G. Di Benedetto / The Verge Google has addressed a notable gripe on Googlebook devices: you can now have a dedicated Caps Lock key again instead of relying on Shift keys or shortcuts. The December 2026 Googlebook update adds the ability to remap the Quick Insert button, which replaced the usual Caps Lock key and instead required you to hold the function key and tap Quick Insert to access Caps Lock functionality. This is a nuisance for anyone who prefers having a direct Caps Lock button, but Google previously didn't support the ability to remap Quick Insert. Now you can do so, alongside the G key, by adjusting the "Modifier keys" option in settings. This new capabilit … Read the full story at The Verge. ]]>
-
-### Tesla shareholders lavish praise on Elon Musk and his robots — and avoid SpaceX merger talks
-2026-12-03T19:06:25-05:00 — https://www.theverge.com/transportation/1049833/tesla-shareholder-meeting-spacex-merger-silence
-
-At Tesla's annual meeting in Austin on Thursday, shareholders spent 90 minutes fawning over Elon Musk's sci-fi roadmap - robotaxis, humanoid armies, and an "abundant" future - while dutifully ignoring the $3.7 trillion elephant in the room: a potential merger with SpaceX . The reason they avoided the topic was clear from the get-go: Tesla said don't ask. In her introductory remarks, the company's board chair, Robyn Denholm, acknowledged that she was leading the special committee at Tesla that's exploring the merger. But other than that, she said the topic was off the table for the shareholder meeting: We continue to work closely with our a … Read the full story at The Verge. ]]>
-
 ## Tom's Hardware
+
+### Intel’s Nova Lake processors will not require new CPU cooler — chips require new motherboard, but existing LGA 1851 hardware gets compatibility support
+Fri, 04 Dec 2026 21:30:00 +0000 — https://www.tomshardware.com/pc-components/cooling/intels-nova-lake-processors-will-not-require-new-cpu-cooler-chips-require-new-motherboard-but-existing-lga-1851-hardware-gets-compatibility-support
+
+Intel’s Core Ultra Series 4 has been officially confirmed and will launch January at CES 2027. Based on the Nova Lake architecture, the upcoming lineup is set to introduce the new LGA 1954 socket. This means that upgrading to the next generation will require investing in a new 900-series motherboard . Thankfully, several manufacturers have confirmed that their existing LGA 1851-compatible cooling products will be supported. Essentially, users can reuse their current cooling hardware without having to invest in a new CPU cooler. Go deeper with TH Premium: CPU (Image credit: Tom's Hardware) Intel VP Robert Hallock sets Nova Lake expectations, teases return to Raptor Lake for DDR4 platforms CPU scaling with DLSS Intel's one-two punch plan in desktop CPUs is taking shape Benchmarking AMD's BC-250, offering Steam Machine-like performance at half the price AMD splits Zen 7 into three EPYC families for 2028 and starts selling server CPUs by the agent Noctua was one of the first manufacturers to address LGA 1954 compatibility, as it confirmed support last year . The company said that all its CPU coolers compatible with LGA 1851 and LGA 1700 will also work with Intel’s upcoming socket. The company also confirmed that users won’t need additional mounting hardware, and the installation process will be identical to installing its coolers on current platforms. Soon after Intel’s teaser for the arrival of Nova Lake, MSI confirmed that its existing LGA 1851 mounting brackets and screws are 
+
+### Japanese artist creates 600 million fake records with AI to poison the well of stolen data sold online
+Fri, 04 Dec 2026 21:00:00 +0000 — https://www.tomshardware.com/tech-industry/cyber-security/japanese-artist-creates-600-million-fake-records-with-ai-to-poison-the-well-of-stolen-data-sold-online-spoof-database-hosted-on-deliberately-flimsy-website-envision-every-country-having-fictional-information-in-the-future
+
+Databases containing stolen information are a lucrative business for bad actors, especially as they can be used for further cyberattacks and other crimes. Because of this, Japanese artist Sogen Handa shared on X [machine translated] that they built a website containing hundreds of millions of AI-generated entries designed to poison the well of stolen data being sold online. Handa says that the WordPress website has a lot of vulnerabilities to make hackers think that they’ve stumbled upon a poorly protected personal information database. Although the artist has not revealed its URL, a visualization of external access and real-time attacks will be available later to show its effectiveness. 不正アクセスによる個人情報流出が相次いでいるので、脆弱性が高いwordpressを設置して、AIで生成した6億件の架空の個人情報をサーバーに設置、流出させる作品を作ってます。外部からのアクセスや攻撃もリアルタイムで可視化します。流出して行った個人情報の価値を意図的に低下させていく試みです https://t.co/BWj6bSZJSm November 28, 2026 Data theft is one of the biggest problems that modern societies face, with attackers using AI to find, categorize, and process stolen data for potential use in other crimes. The attacks are geographically widespread, too, with incidents reported in Latin America , Japan , Russia , and even China . While institutions and individuals must continually protect the information they hold, the Japanese artist decided to go on the offensive and use AI to build a massive fake database. “I am creating this work not as a white-hat hacker or an engineer, but as a media artist,” Handa said. “…I believe that artists and ar
+
+### Kioxia CD9P-R 7.68TB SSD Review: Rock-steady Gen 5 performance for read-heavy servers
+Fri, 04 Dec 2026 20:44:46 +0000 — https://www.tomshardware.com/pc-components/ssds/kioxia-cd9p-r-7-68tb-ssd-review
+
+The Kioxia CD9P-R looks like a boring drive on the surface, but you kind of want boring in an enterprise SSD, as surprises can be very expensive. This drive delivered the same write performance at the beginning as it did at the end throughout our entire rigorous test, no matter what we threw at it, and we frankly find that exciting. The CD9P-R is Kioxia’s read-intensive PCIe 5.0 data center drive, rated for one drive write per day (DWPD), in E3.S capacities from 1.92TB all the way up to 30.72TB, with a 2.5” version up to 61.44TB. Big drives, but not super big. For write-heavy workloads, its mixed-use sibling, the CD9P-V, is the better bet at 3 DWPD. What’s new with this generation is Kioxia’s 218-layer BiCS8 TLC at 7.68TB and up, the same generation of flash that has brought wondrous things to consumer drives. There, it’s been found in the drives that bring the very lowest 4K random read latency, which everybody loves. Kioxia credits it for the step up from the older CD8P, and the faster flash gets the series from 12 to 14.8 GB/s for sequential reads and 2.0 to 2.6 million random read IOPS. The drive series is aimed at cloud and hyperscale servers and, at least in its newer material, AI training and inference. Our testing supports most of those claims. The 7.68TB model did, in fact, meet or beat every rated figure we could test, and admirably held a single write rate through the entire 16-hour run. It really shined at low and moderate queue depths. We were less impressed on t
+
+### Gigabyte MO32U24 4K OLED gaming monitor review: Impressive color, brightness, speed, and value
+Fri, 04 Dec 2026 18:10:42 +0000 — https://www.tomshardware.com/monitors/gaming-monitors/gigabyte-mo32u24-32-inch-4k-oled-gaming-monitor-review
+
+When shopping for one of the best OLED gaming monitors , it is likely that your search results will be filled with companies that begin with the letter A. But equally worth consideration is the letter G; namely, Gigabyte. This brand and its subsidiary Aorus have consistently proven to be among the top performers in my tests, scoring highly in both image quality and responsiveness. Of late, I’ve been checking out their new OLEDs and have already been impressed by the GO27Q24G I reviewed recently. On my desk now is the MO32U24, a 32-inch Quantum Dot OLED with 4K resolution , 240 Hz, Adaptive-Sync , DisplayHDR 500 and wide gamut color. Let’s take a look. Gigabyte MO32U24 Specs Panel Type / Backlight Quantum Dot Organic Light Emitting Diode (QD-OLED) Screen Size / Aspect Ratio 32 inches / 16:9 Max Resolution and Refresh Rate 3840x2160 @ 240 Hz reeSync and G-Sync Compatible Native Color Depth and Gamut 10-bit LUT / DCI-P3+ HDR10, DisplayHDR 500 Response Time (GTG) 0.03ms Brightness (mfr) 300 nits full screen 1,000 nits 3% window Contrast Unmeasurable Speakers 2x 5w Video Inputs 1x DisplayPort 1.4 2x HDMI 2.1, 1x USB-C Audio 3.5mm headphone output USB 3.2 1x up, 2x down Power Consumption 37.8w, brightness @ 200 nits Panel Dimensions WxHxD w/base 28.3 x 18.8-24 x 9.5 inches (719 x 478-610 x 240mm) Panel Thickness 2.56 inches (65mm) Bezel Width Top: 0.28 inch (7mm) Sides: 0.39 inch (10mm) Bottom: 0.75 inch (19mm) Weight 17.5 pounds (7.95kg) Warranty 3 years The MO32U24 doesn’t bring 
+
+### Rockstar submits GTA 6 and previously unseen archive of game’s creation to National Library of France on a hard drive
+Fri, 04 Dec 2026 17:15:00 +0000 — https://www.tomshardware.com/video-games/rockstar-submits-gta-6-and-previously-unseen-archive-of-games-creation-to-national-library-of-france-on-a-hard-drive-unprecedented-donation-sees-game-sketches-transcripts-internal-documents-immortalized-alongside-mozart-victor-hugo
+
+Game companies and game preservationists have been facing off in a legal tug of war for years, with major institutions like Nintendo fighting against efforts like this in the name of protecting its intellectual property. However, French publication Le Parisien [machine translated] says that Rockstar gave the National Library of France (BnF) more than just a copy of the game, but private internal documents outlining the eight-year creative process behind the biggest video game ever launched. “For the first time, a studio of the scale of Rockstar Games, known for its creative strength but also for the confidentiality of its work, agrees to hand over to a heritage institution not only GTA VI but also the traces of its design, intermediate steps, sketches, and working versions,” BnF Director General Philippine Lonné told the publication. Rockstar Games Vice President of Technology Alex Hadjadj said that the information the company handed over is “internal documents never shown, never made public.” He also added, “It is an infinite price to know that the traces of our work will be preserved here, alongside such major works as the manuscripts of Victor Hugo, Marcel Proust, and even those of Colette.” The documents, which have been turned over to the Paris institution on a hard drive, will be accessible to researchers beginning in 2027. GTA VI is the first digital-only release in the franchise, which disappointed some fans who had to settle for a disc-shaped KFC fried chicken . Rock
 
 ### Lego is finally selling the SMART Brick alone for $30
 Fri, 04 Dec 2026 15:45:00 +0000 — https://www.tomshardware.com/tech-industry/lego-is-finally-selling-the-smart-brick-alone-for-usd30-including-an-all-in-one-activator-81-piece-set-with-a-smart-brick-and-charger-for-usd40
@@ -151,32 +176,27 @@ Fri, 04 Dec 2026 12:00:00 +0000 — https://www.tomshardware.com/networking/uali
 
 Marvell this week announced during its Q3 2027 earnings call that it has ceased development of native UALink switches, as several of its major customers have opted for Ethernet-based scale-up networks for their next-generation AI accelerators. The company will continue to support the UALink protocol over Ethernet, but will focus its switch development efforts on Ethernet-based solutions. The decision represents a major setback for native UALink and raises questions about its future as an alternative to proprietary NVLink interconnects, as well as OPC-led Ethernet for Scale-Up Networking (ESUN). Earlier this year at Computex 2026, we saw AMD's MI455X platform debut with UALink over Ethernet . "Over the past quarter, it has become clear that our leading customers have decisively shifted towards Ethernet-based architectures for scale-up networking and away from dedicated UAL switches," said Matt Murphy, chief executive of Marvell, at the company's earnings call. "Based on these customer decisions, we believe there is no longer a market for dedicated UAL switches. However, we will continue to support customers that were planning to utilize the UAL protocol by transitioning them to UAL over Ethernet solutions." PCIe, UALink and ESUN At present, developers of AI accelerators have several options to build scale-up networks that enable multiple accelerators to operate as a single system: PCIe, native UALink, Ethernet-based fabrics, and proprietary interconnects like AMD's Infinity Fa
 
-### GameStop’s $100 million Game Informer Vault auction hits a wall as eBay reportedly halts bidding
-Fri, 04 Dec 2026 11:41:55 +0000 — https://www.tomshardware.com/video-games/gamestops-usd100-million-game-informer-vault-auction-hits-a-wall-as-ebay-reportedly-halts-bidding-relaunched-magazine-steps-in-with-offer-to-turn-35-year-archive-into-a-museum-following-controversial-sale-attempt
-
-GameStop's sale of the Game Informer magazine's huge memorabilia collection has hit a roadblock. In a statement released on X , the company reports that it rejects eBay's "unsolicited intervention" in the auction, suggesting that eBay has stopped any further bids from progressing past the current $100 million mark. The post follows a flurry of comment and controversy over GameStop's move to sell what it calls the Game Informer Vault . GameStop, which owned Game Informer from 2000 to 2024 before shutting it down, is selling the vast archive of over 14,000 pieces of "games, consoles, controllers, collectibles, statues, promotional materials, posters, accessories, strategy guides and memorabilia," according to its original post. GameStop's statement, signed by CEO Ryan Cohen, calls eBay's move "neither credible nor attractive," going on to mention the collection's "historical significance" and "demonstrated demand." Cohen's statement suggests that GameStop's motivation is for the collection's preservation, stating that it "believes the collection deserves to be made available to the public and ultimately placed in the hands of someone who appreciates its significance." GameStop sold Game Informer magazine to Gunzilla Games in 2025, which relaunched it with all of its original staff. That new iteration of the magazine has since publicly approached GameStop to acquire the 35-year collection. In a post on BlueSky , Game Informer confirms that it has approached GameStop directly to 
-
-### Score a huge $660 discount on this 1440p gaming PC with an RTX 5060 Ti 16GB, now $1,639
-Fri, 04 Dec 2026 10:31:16 +0000 — https://www.tomshardware.com/desktops/gaming-pcs/score-a-huge-usd660-discount-on-this-1440p-gaming-pc-with-an-rtx-5060-ti-16gb-now-usd1-639-liquid-cooled-skytech-rig-features-an-eight-core-amd-cpu-16gb-ddr-and-a-1tb-ssd
-
-Building a pre-built is the best value way to start PC gaming, and Best Buy has a deal to get you started. You can pick up this Skytech Gaming King95 machine with an RTX 5060 Ti 16GB GPU, giving you 1440p gaming power for only $1,639.99 right now, along with a $660 savings. ● Check out this deal at Best Buy This is a good set of specs for the price you're paying, and you'd struggle to pick up these parts at the same price to build a similar spec'd rig yourself. You're getting the Nvidia GeForce RTX 5060 Ti here with 16GB of VRAM: that's a nice boost over 8GB models and a formidable option for any budget-friendly gaming PC. There's also an eight-core AMD Ryzen 7 9700X CPU included, as well as 16GB of DDR5 RAM and a 1TB SSD for your games and operating system. King95 Gaming PC (RTX 5060 Ti): was $2299.99 now $1639.99 This Skytech Gaming King96 gaming PC is ready for 1080p and 1440p gaming. It features an Nvidia GeForce RTX 5060 Ti 16GB, 16GB DDR5 RAM, a 1TB SSD, and an eight-core AMD Ryzen 7 9700X CPU. View Deal Front and center of this gorgeous water-cooled build is the Nvidia GeForce RTX 5060 Ti. You're getting one of Nvidia’s latest-generation mid-tier graphics cards here, and it comes with 4,608 CUDA cores and a boost clock speed of 2,527MHz. Unlike the more power-hungry top-end RTX 50-series cards, you're only going to need one eight-pin PCIe connector to deliver power here, so you can banish those worries about burning GPU cables. Our RTX 5060 Ti 16 GB review makes clear 
-
-### Chinese satellite firm used 16 Nvidia A800 GPUs to train military-spotting AI before selling a satellite to Iran
-Fri, 04 Dec 2026 10:30:00 +0000 — https://www.tomshardware.com/tech-industry/artificial-intelligence/chinese-satellite-firm-used-16-nvidia-a800-gpus-to-train-military-spotting-ai-before-selling-a-satellite-to-iran-tehran-used-it-to-target-u-s-bases-in-saudi-arabia-and-jordan
-
-It is not a secret that U.S. adversaries use American technologies to advance their military capability. Earlier this year it transpired that Iran-controlled Houthi rebels used Anthropic Claude AI to target U.S. warships, but it was not an isolated case. As it turns out, Iran's Revolutionary Guard used satellite images procured from a Chinese satellite company, which has developed and trained an AI model on Nvidia's A800 compute GPU, reports CNBC . China-based Chang Guang Satellite Technology, which develops, produces, and operates satellites, used 16 Nvidia A800 GPUs to train its CGEarthEye remote-sensing vision foundation models, according to a research paper published on arXiv on July 1, 2025. The model analyzes high-resolution images obtained from Chang Guang's Jilin-1, China's largest commercial satellite constellation, for four general-purpose Earth observation tasks: scene classification, object detection, semantic segmentation, and change detection. Chang Guang acknowledged in a regulatory filing that its technology helps create a worldwide database of military assets, according to CNBC . CGEarthEye software runs on a cluster based on Nvidia hardware. The U.S. Treasury sanctioned Chang Guang in December 2023 over its provision of satellite images to Russia's Wagner Group mercenaries when they invaded Ukraine in 2022. In May 2026, the U.S. State Department imposed sanctions on Chang Guang and three other entities for providing satellite images of U.S. military assets t
-
-### Overclocker uses Claude to crack a three-year-old RTX 3050 bottleneck
-Fri, 04 Dec 2026 10:00:00 +0000 — https://www.tomshardware.com/pc-components/gpus/overclocker-uses-claude-to-crack-a-three-year-old-rtx-3050-bottleneck-ai-built-cuda-tools-expose-a-hidden-37-5-w-vbios-power-limit
-
-Three years ago, hardware modder SkatterBencher went on an adventure to try and overclock a modest EVGA RTX 3050 with a water block as an educational experiment. He wasn't fully successful at the time, as despite managing to establish sky-high clock speeds, some unknown protection mechanism in the card's power-and-heat management smarts forced clock throttling down no matter what he did. Now, SkatterBencher got his revenge with the help of his buddy Claude. His write-up is more about the journey than the achievement itself, as the RTX 3050 isn't exactly high-spec hardware. For the most part, SkatterBencher was frustrated at what he saw as artificial limitations imposed by Nvidia, and theorized he'd need an unlocked BIOS to accomplish his goal — but no such software was available. In his new attempt, he used tools (and AI) that weren't available at the time. SkatterBencher enlisted mVolt+ (for advanced power tuning), the Nvidia VBIOS Vix Editor (for inspecting configuration values), the Nvidia Windows VBIOS Vix Loader (to read BIOS values), and he'd also use LACT if it wasn't Linux-only. After this adventure, he published his own tools in a GitHub repository for others to use. His first challenge was actually being able to accurately reproduce the problem short of running Furmark every time, and log all the card's parameters and values as it occurred to try and find precisely what triggered the slowdown. Putting Claude to work, he ran a small CUDA kernel program timing the cor
-
-### Congressman accuses Nvidia, Trump of violating constitutional restrictions on GPU export fees to China — ‘They were trying to do something illegal,’ says Gregory Meeks
-Thu, 03 Dec 2026 21:00:00 +0000 — https://www.tomshardware.com/pc-components/gpus/congressman-accuses-nvidia-trump-of-violating-constitutional-restrictions-on-gpu-export-fees-to-china-they-were-trying-to-do-something-illegal-says-gregory-meeks
-
-Gregory Meeks, a high-ranking member of the United States House Committee on Foreign Affairs, is accusing the Trump administration of evading constitutional restrictions and Nvidia of a questionable contribution to Trump's White House ballroom project. He says that when the U.S. government introduced a mechanism under which it could collect fees for every AI GPU sold by AMD or Nvidia to China, it was a circumvention of the Constitution as it does not allow the government to introduce export taxes or fees for export licenses. "What came out clearly in this testimony [with Tim Teter, general counsel of Nvidia], and what differs from what Huang said yesterday, is that Trump initiated the effort to collect a license fee based on a share of the profits from sales of H200 chips to China, and that this was, in fact, done for the benefit of the president," Meeks said in an interview with MS Now . "They were trying to do something illegal. The president was asking [to] get something done, and they could not get it done, and Mr. Teeter indicated that he objected to it initially for the H20 chips. And as a result, […] the president designed a way to get around the constitution so that they could get that money from Nvidia." Trump initially demanded 50% of Nvidia's profits from sales of its H200 processors to Chinese entities in exchange for export licenses, according to Meeks. The original proposal faced at least two legal obstacles: the U.S. Constitution explicitly prohibits taxes and 
-
 ## Phoronix
+
+### Wine 12.0-rc1 Released Following Last Minute Changes
+Fri, 04 Dec 2026 16:43:55 -0500 — https://www.phoronix.com/news/Wine-12.0-rc1-Released
+
+Like usual for early December, the Wine project is kicking off the feature freeze and release candidate process in working toward their next annual stable release. The release dance is now on toward the Wine 12.0 release that should occur in January...
+
+### systemd 263-rc2 Comes With A Useful Change For Thunderbolt/USB4 Peripherals
+Fri, 04 Dec 2026 14:55:22 -0500 — https://www.phoronix.com/news/systemd-263-rc2
+
+Following the release of systemd 263-rc1 in late November that brought initial support for Rust programs, the new experimental pseudo TTY broker, the systemd-manifest tool, and more, out today is systemd 263-rc2...
+
+### TLMI: Lenovo Preps New Linux Driver Ahead Of 2027 ThinkPads, ThinkStations, ThinkCenters
+Fri, 04 Dec 2026 14:03:06 -0500 — https://www.phoronix.com/news/Lenovo-TLMI-Linux-Driver
+
+Lenovo is rolling out a new, open-source and upstream-intended Linux kernel driver ahead of next year's ThinkPad, ThinkStation, and ThinkCenter systems...
+
+### Intel Linux Display Driver Maintainer Stepping Down After 12+ Years, Leaving The Company
+Fri, 04 Dec 2026 11:55:40 -0500 — https://www.phoronix.com/news/Jani-Nikula-Leaving-Intel
+
+Intel graphics driver engineer Jani Nikula sent out patches yesterday noting he was stepping down as the i915 DRM kernel driver maintainer and of the Intel display driver code used by both the i915 and Xe drivers. Today he elaborated that he's also leaving Intel...
 
 ### Bald: A New Linker With A New Claim To "The World s Fastest Linker"
 Fri, 04 Dec 2026 11:09:00 -0500 — https://www.phoronix.com/news/Bald-Linker
@@ -218,27 +238,32 @@ Fri, 04 Dec 2026 06:11:22 -0500 — https://www.phoronix.com/news/Mir-2.32-Relea
 
 Mir 2.32 released on Thursday for this library maintained by Canonical for developing Wayland shells. The notable feature with this new release is support for customizing server-side decorations...
 
-### New Linux Patch Confirms AMD Zen 6 CPUs Not Affected By VMScape
-Fri, 04 Dec 2026 06:03:31 -0500 — https://www.phoronix.com/news/AMD-Zen-6-No-VMScape
-
-A new patch floated to the Linux kernel mailing list confirms AMD Zen 6 processors are not affected by the VMScape virtualization security vulnerability and thus no mitigation necessary...
-
-### The Ur Project Begins Taking Shape For Linux Distro Led By Former Intel Clear Linux Dev
-Fri, 04 Dec 2026 05:44:11 -0500 — https://www.phoronix.com/news/The-Ur-Project-Takes-Shape
-
-Back in August was the announcement of The Ur Project as a new Linux distro being crafted by a former Intel Clear Linux architect. In the few months since the project began, it's beginning to take shape with more functionality being established...
-
-### Amazon Looks To Expand Linux s Core Scheduling To Fend Off More Side Channel Attacks
-Thu, 03 Dec 2026 20:29:14 -0500 — https://www.phoronix.com/news/AWS-Core-Scheduling-Beyond-SMT
-
-The Linux kernel for several years now has supported the notion of core scheduling to address security issues around SMT/HT. With core scheduling up to now it's been focused on ensuring only trusted tasks can share a core with the SMT sibling and that any distrusted tasks are not simultaneously sharing a core via an SMT sibling. Amazon/AWS is now working on expanding the core scheduling to additional considerations for better isolating tasks in light of ongoing CPU side channel security concerns...
-
-### OpenZFS 2.4.5 Released With Support For Linux 7.3
-Thu, 03 Dec 2026 17:04:03 -0500 — https://www.phoronix.com/news/OpenZFS-2.4.5-Released
-
-OpenZFS 2.4.5 is out today to incorporate all of the fixes for OpenZFS 2.4 that have accumulated since the prior point release all the way back in August...
-
 ## The Register
+
+### Attackers batter open source medical record system a day after bugs disclosed
+Fri, 04 Dec 2026 21:50:23 +0000 — https://www.theregister.com/security/2026/12/04/attackers-batter-open-source-medical-record-system-a-day-after-bugs-disclosed/5314810
+
+OpenEMR, an open source electronic medical record system, contained multiple bugs that attackers are exploiting in unpatched versions to steal database credentials and plant webshells. The attacks began just a day after the first vulnerabilities were disclosed. OpenEMR is a free electronic health record (EHR) and medical practice management platform used by around 100,000 medical providers serving more than 120 million patients globally. As such, the system collects a ton of very sensitive personal and protected health information along with patients’ financial and insurance data. Last month, more than 100 CVEs identifying OpenEMR vulnerabilities came to light, and VulnCheck, a CVE Numbering Authority (CNA), disclosed many of these. The vulnerability intelligence shop dropped the first batch on November 8 and the second on November 13, while also deploying vulnerable Docker containers into its honeypot canary network to see what attackers would do with the bugs. “On November 9, the first attacks landed,” VulnCheck chief technology officer Jacob Baines said on Friday. “Over the next 23 days, our canaries recorded more than 1,000 attacks from 12 IPs targeting 8 OpenEMR CVEs (six new CVEs plus two from earlier in 2026).” The vulnerabilities are: CVE-2026-124469 , a critical, 9.4 CVSS-rated SQL injection vulnerability that allows authenticated miscreants to extract patient data and users_secure bcrypt hashes. CVE-2026-124450 , a critical, 9.3-rated broken access control and path 
+
+### Researchers try and pin down exactly how fickle AI is with its changing answers
+Fri, 04 Dec 2026 20:46:21 +0000 — https://www.theregister.com/ai-and-ml/2026/12/04/researchers-try-and-pin-down-exactly-how-fickle-ai-is-with-its-changing-answers/5314777
+
+Computing output is generally expected to be repeatable under identical conditions. Provide the same input repeatedly, and you should expect exactly the same output, though AI models can produce different results under certain circumstances. Andrés Mac Allister, founder and CEO of The SEMQ Group, an AI infrastructure biz, argues that output reproducibility isn't just a desirable feature for corporate AI use - it's a necessity. In an effort to help organizations understand this issue, The SEMQ Group has introduced the AI Reproducibility Index (ARI), a benchmark for assessing the consistency of AI systems. ARI's initial run covers embedding models, which turn input data such as text, images, and audio into vectors so they can be used in applications like semantic search, retrieval-augmented generation (RAG), recommendations, and categorization tasks. SEMQ stands for Symbolic Embedding Multi-Quantization, which is a technique that Mac Allister developed for transforming embeddings into representations that make them less susceptible to variation during execution. In an ARI test evaluating 14 different embedding models – five cloud-hosted and nine self-hosted – the cloud-hosted models performed poorly, apart from one, while the self-hosted models remained consistent, at least when using FP32 precision to represent model weights. Google's model, Gemini Embedding 001, was the only cloud-hosted model that provided 100 percent consistent output during the test . The self-hosted model
+
+### FyshOS 0.1: A first glimpse of Tyde's all-new, all Go desktop
+Fri, 04 Dec 2026 18:33:00 +0000 — https://www.theregister.com/os-platforms/2026/12/04/fyshos-01-a-first-glimpse-of-tydes-all-new-all-go-desktop/5314728
+
+If you want to try Tyde, a new Linux desktop built entirely in Go – and not based on Wayland — FyshOS is for you. FyshOS 0.1 is the first shipping version of a desktop whose development this vulture has been watching for several years. It's an all-new desktop environment that runs on good old X.org, and unlike any other Linux desktop environment that we’ve seen so far, it's built in the Go programming language. Specifically, the environment is built using a Go GUI toolkit called Fyne . As the Fyne GitHub repository shows, its development has commits going back seven years, and it reached version 2.8 in July . Appropriately enough, the desktop environment built on Fyne used to be called FyneDesk, but last month it reached version 0.5 and was renamed Tyde . We’re going into the version numbers for two reasons. Firstly, because while the distro is only at its initial 0.1 release, some of the components underneath are rather more mature, and work has been underway for at least six years – indeed it got to the stage of a demo LiveCD back in 2021. Secondly, it long predates ChatGPT and the rise of LLM coding assistants. FyshOS does include support for an AI assistant called Fathom, which defaults to using Claude as its provider, but while the developers may use LLM assistance, this isn’t another project that’s been prompted into existence. Indeed, the release announcement itself says that there's one main thing in this release that is not in Go or part of the project: The installat
+
+### Latest brain-reading LLM can see into your mind's eye with startling accuracy
+Fri, 04 Dec 2026 18:03:45 +0000 — https://www.theregister.com/ai-and-ml/2026/12/04/latest-brain-reading-llm-can-see-into-your-minds-eye-with-startling-accuracy/5314721
+
+We've seen AIs that can pick out a few sentences from brain scans. But now one promises to identify aspects of what someone is perceiving. Researchers at AI startup Sabi say that they’ve developed an AI model that can, with a feed of electroencephalogram (EEG) data, identify 40 categories of concepts from electrical activity in the brain. No implants needed, either - the system uses electrodes positioned on the scalp. Dubbed Brain-LLM , the specially trained model uses 10-second snippets of EEG data to infer what a person is perceiving at a given moment. It builds on a foundation model trained on 60,000 hours' worth of EEG recordings, with its concept-decoding experiments involving people reading text and watching videos. New data is acquired from electrode caps, and Sabi's EEG codec compresses the brain data into a 4 kbps stream that's then piped into the model for interpretation. To understand how we can intuit particular thoughts from EEGs, it helps to understand a bit about how the brain works. It’s well established that different elements of thought come from different parts of the brain. “A concept like coffee is a pattern of small patches in many regions that light up together, covering what it looks like, how it smells, what you do with it and the word itself,” the researchers gave as one example in their writeup. Greater electrode coverage across a person's scalp can provide a more detailed picture of brain activity, improving the model's ability to decode concepts. 
+
+### Google, Mozilla kicking out P-256 in wake of mystery cryptographic algo weakness
+Fri, 04 Dec 2026 17:02:00 +0000 — https://www.theregister.com/security/2026/12/04/google-mozilla-kicking-out-p-256-in-wake-of-mystery-cryptographic-algo-weakness/5314707
+
+Both Google and Mozilla are turning their backs on P-256 amid rampant speculation about which of the widely used modern cryptographic algorithms is weakened by recent AI discoveries. The two companies issued statements on Thursday saying they are moving away from the P-256 algorithm, although neither company has drawn an explicit link between these moves and the weakness disclosed by intelligence agencies this week . In Google's case, it said by March 15, 2027, Chrome will stop trusting certificate chains that contain root or intermediate certificate authority (CA) keys using P-256, a widely used algorithm based on elliptic curve cryptography (ECC). The Chocolate Factory advised all web operators to request new certificates from their CA that are CNSA 1.0-compliant, which means opting for P-384, RSA-3072, or stronger. Separately, Google recommends enabling a hybrid scheme - those that combine classical and post-quantum cryptography (PQC) - such as X25519MLKEM768 for TLS key exchange, If web operators and CAs fail to upgrade from P-256 by Google’s deadline, Chrome users will be served a full-page warning that their intended destination’s TLS cert is unsafe. The Register asked Google if the announcement was in any way related to this week's disclosures by intelligence agencies , but it did not respond. Mozilla, meanwhile, hinted a little more strongly at the motivation behind its shift in mentality. Its blog cited the recent discoveries related to modern cryptographic systems a
 
 ### Microsoft updates Teams with unexpected meeting avoidance feature
 Fri, 04 Dec 2026 16:15:00 +0000 — https://www.theregister.com/saas/2026/12/04/microsoft-updates-teams-with-unexpected-meeting-avoidance-feature/5314612
@@ -275,32 +300,32 @@ Fri, 04 Dec 2026 12:29:00 +0000 — https://www.theregister.com/security/2026/12
 
 A European police operation has drilled into the core of a veteran money laundering machine used by some of Russia's most prolific cybercriminals, seizing huge sums of cash and securing four arrests. Led by German authorities, investigators shuttered the SEVA cryptocurrency laundering service, grabbing its "meticulously maintained accounting records" as well as its backend infrastructure. Formerly known as SEVA Club, the money-laundering-as-a-service site was primarily marketed to Russian-speaking users via underground forums since 2015, with known clients including Conti , Rhysida , and Trickbot . All three of the groups were frontrunning outfits in the cybercrime and ransomware scenes during their respective heydays. SEVA allowed clients to exchange cryptocurrencies for other tokens, as well as make transfers to bank accounts and cash withdrawals in fiat currencies, such as US dollars and Russian rubles. These withdrawals were made in the US, EU, and Russia. Through examining SEVA's files and accounting records, investigators said they uncovered a "highly complex network of money mules" with more than 150 user accounts, and the same records kept a clear tally of its customers. Ongoing analyses of these files, as well as the 12 million private messages seized from SEVA's servers, are expected to result in additional arrests, officials said. Police have already made four arrests. Two of the main alleged operators, a man and a woman, both Russian nationals aged 37, were detain
 
-### Project Gutenberg stuck offline after vandal turns book pages into smut link farm
-Fri, 04 Dec 2026 11:44:00 +0000 — https://www.theregister.com/security/2026/12/04/project-gutenberg-stuck-offline-after-vandal-turns-book-pages-into-smut-link-farm/5314326
-
-Project Gutenberg has been offline for more than two weeks after an intruder used credentials belonging to its late CEO to pepper popular book pages with links to porn sites. Founded in 1971, Project Gutenberg is the oldest digital library and offers tens of thousands of free ebooks, the vast majority of which are works whose US copyrights have expired. Its collection is available without registration or payment. Eric Hellman, executive director of the Project Gutenberg Literary Archive Foundation, told The Register that the incident occurred on November 15 and was discovered by a staffer a few hours later. Hellman confirmed that internal systems had been compromised but reported no data theft, deletion, or encryption. It's not yet clear how the miscreant got hold of the credentials or how many book pages they managed to deface. Perhaps the most frustrating chapter in this particular tale is that Project Gutenberg says it could have been back online a fortnight ago. Hellman told us the website was ready to return three days after the incident, but the Information Security Office at the University of North Carolina, which hosts the website, has yet to sign off on its return. "The website has not been turned on because the Information Security Office at the University of North Carolina, a unit of which hosts our website, has apparently not had time to review our security checklist," Hellman told The Register . "I'm sure they have bigger fish to fry." We've asked the university 
-
-### Microsoft techie recreates 365 companion apps destined for the Redmond scrapheap
-Fri, 04 Dec 2026 11:01:00 +0000 — https://www.theregister.com/offbeat/2026/12/04/microsoft-techie-recreates-365-companion-apps-destined-for-the-redmond-scrapheap/5314260
-
-Microsoft's Scott Hanselman has built unofficial, open source replacements for two Microsoft 365 companion apps the company is about to retire. The People, Calendar, and Files tools will stop working on December 16. They provided a quick way to find people in an organization, search for files, or see what was coming up on a calendar. They were handy, but also duplicated functionality elsewhere in Windows and Microsoft 365. In 2025, Microsoft announced it would be crowbarring Copilot into the experience. Less than a year later, the Windows behemoth decided that it didn't want to carry the companion apps forward and announced their retirement. Updates and fixes ended in September. Administrators were advised to stop deploying the apps and remove existing installations before December 16. The problem is that some users really liked these little applications. Hanselman, noted soda stasher and Member of Technical Staff, wrote : "I loved the little Microsoft 365 Companion Apps, and I particularly use the little Calendar one all the time. Pin to your taskbar, one click, join Zoom or Teams meetings. I'm sad that they are being retired in a month." Rather than wait for retirement day, he built his own replacements. The result , which Hanselman admitted involved more than a little agentic assistance, recreates the Calendar and People tools Microsoft is about to ditch. The code is also open source and uses the MIT license. Open Calendar Companion shows upcoming events and meeting links;
-
-### NHS England faces tax bill over IR35 failings involving 4,500 contractors
-Fri, 04 Dec 2026 10:15:00 +0000 — https://www.theregister.com/public-sector/2026/12/04/nhs-england-faces-tax-bill-over-ir35-failings-involving-4500-contractors/5314351
-
-NHS England faces a potential tax bill over historical failings involving up to 4,500 contractors under IR35 – tax rules covering people who work like employees but bill through their own companies. The Department of Health and Social Care (DHSC), NHS England's parent department, disclosed £74.3 million in contingent liabilities for the NHS England Group, mainly relating to a potential off-payroll tax bill from HM Revenue & Customs (HMRC). Tax adviser IR35 Shield highlighted NHS England's Operational Risk Register for Q2 2026/27 , which warns of a "significant financial penalty" from HMRC. The register attributes the historical failings to the use of temporary workers within Health Education England (HEE), which merged with NHS England. HEE was heavily involved with building technology and content platforms to support learning among the health service's huge workforce. "This risk affects multiple budgets and involves over 37 role groups and up to 4,500 individuals, many of whom worked on a sessional basis, making compliance tracking challenging," the document said. "The final liability may be reduced following a detailed assessment and HMRC's review. Penalties could be suspended if NHSE demonstrates improved processes and controls, but this is not yet confirmed." The register says a working group established in Q3 2024/25 has reviewed compliance, with workers moved onto payroll where appropriate. NHS England is now discussing a final settlement with HMRC and expects its expos
-
-### HPE Hybrid Cloud biz burns through quarterly AI budget in a month
-Fri, 04 Dec 2026 09:30:00 +0000 — https://www.theregister.com/ai-and-ml/2026/12/04/hpe-hybrid-cloud-biz-burns-through-quarterly-ai-budget-in-a-month/5314206
-
-HPE's Hybrid Cloud division burned through its quarterly AI budget in weeks and is on course to spend at least twice its annual allocation. "We set a budget for x number of dollars for tokens spent in the next fiscal year," said Cheri Williams, senior veep and general manager of HPE's Private Cloud and Flex Solutions, who was speaking to us at the HPE Discover conference in Barcelona. " We are so far out of scope of that budget right now that in the first month of Q1, we have already exceeded the budget for Q1, and we're on a trajectory right now to spend at least two times the budget… or token spend by the end of our fiscal '27." " So we're spending a lot of tokens, but none of it is all coordinated and aligned," she added. "There's a need to actually decide where the models should run most effectively." HPE's Q1 of fiscal 2027 began in November. Williams declined to disclose the budget for the 5,000-person Hybrid Cloud division, citing confidentiality. She said all its employees use AI, with HPE planning to move more work onto its private cloud using open models. The company did not identify the model providers. HPE told us it wants the R&D department to become "agentic-first, redesigning the product and software development lifecycle so AI agents increasingly orchestrate work across product, engineering and QA, with humans setting goals, guardrails and accountability." This work includes development, testing, finding and fixing defects and prepping releases. Williams said 
-
-### AWS European Sovereign Cloud: architecture, assurance, and compliance
-Fri, 04 Dec 2026 09:00:00 +0000 — https://www.theregister.com/paas-and-iaas/2026/12/04/partner-content-partner-content-aws-european-sovereign-cloud-architecture-assurance-and-compliance/5312386
-
-Hi, I'm Mustafa Isik, Chief Technologist, Sovereign Cloud, Amazon Web Services. I lead a team of technology and compliance specialists focused on digital sovereignty, working closely with customers, partners, regulators, but also national and international cybersecurity authorities in Europe and globally. In this presentation, I will give you a comprehensive overview of the AWS European Sovereign Cloud, what it is, how it's built, why it matters, and what's available to you today. I'll walk you through the sovereignty assurances we've designed into the architecture, the compliance milestones we've already achieved, the services and capabilities available, and real examples of organizations building on it today. Whether you're evaluating sovereign cloud options, navigating regulatory requirements like DORA or NIS2 or simply exploring how to innovate without compromising control, this session is for you. How does digital sovereignty differ from traditional data residency? There is no single definition of digital sovereignty. It means different things to different organizations, depending on their industry, their regulatory environment, and their risk posture. But from our conversations with thousands of customers, partners and regulators, we've identified consistent themes. At AWS, we organize these into two core dimensions. What are the key pillars of AWS European Sovereign Cloud? First, data sovereignty. This is about data residency: where your data physically resides? And it
-
 ## Engadget
+
+### Paramount sued for allegedly failing to protect employees from a data breach
+Fri, 04 Dec 2026 22:16:37 +0000 — https://www.engadget.com/2336894/paramount-sued-for-allegedly-failing-to-protect-employees-from-a-data-breach/
+
+A new class-action lawsuit claims a group called Inception stole 5.9 terabytes of the company's employee data.
+
+### Commodore (yes that one) just launched an old-school flip phone and a cellular service plan
+Fri, 04 Dec 2026 18:31:49 +0000 — https://www.engadget.com/2336387/commodore-yes-that-one-just-launched-an-old-school-flip-phone-and-a-cellular-service-plan/
+
+This is the same company behind some of the most iconic, though ancient, PCs of all time.
+
+### US teens, and only teens, can now opt out of the Instagram algorithm
+Fri, 04 Dec 2026 17:04:48 +0000 — https://www.engadget.com/2336210/us-teens-and-only-teens-can-now-opt-out-of-the-instagram-algorithm/
+
+Meta made the change as part of its multibillion-dollar settlement with state attorneys general.
+
+### NYC bans the fastest class of e-bikes
+Fri, 04 Dec 2026 16:41:51 +0000 — https://www.engadget.com/2336160/nyc-bans-the-fastest-class-of-e-bikes/
+
+The law will take effect in December 2029 and there will be a trade-in program for food delivery workers who use those models.
+
+### Boox Picco just might be the no-frills tiny ereader of my dreams
+Fri, 04 Dec 2026 14:30:00 +0000 — https://www.engadget.com/2334595/boox-picco-just-might-be-the-no-frills-tiny-ereader-of-my-dreams/
+
+The Boox Picco is an ereader you really can take anywhere.
 
 ### Samsung Odyssey G8 6K review: When more pixels don't make for a better gaming monitor
 Fri, 04 Dec 2026 13:30:00 +0000 — https://www.engadget.com/2335006/samsung-odyssey-g8-6k-review/
@@ -337,32 +362,32 @@ Thu, 03 Dec 2026 20:22:20 +0000 — https://www.engadget.com/2335404/6-key-takea
 
 I made statements that were truthful.
 
-### Meta won't rule out a phone-like device for Muse AI
-Thu, 03 Dec 2026 18:40:11 +0000 — https://www.engadget.com/2335192/meta-wont-rule-out-a-phone-like-device-for-muse-ai/
-
-The company increasingly sees Muse as the center of a constellation of devices.
-
-### YouTube TV's base plan now costs $90 per month after the latest price hike
-Thu, 03 Dec 2026 17:53:29 +0000 — https://www.engadget.com/2335101/youtube-tvs-base-plan-now-costs-90-per-month-after-the-latest-price-hike/
-
-The price of the standard plan last went up in December 2024.
-
-### Gaia telescope maps thousands of possible exoplanets and 23 new dormant black holes in the Milky Way
-Thu, 03 Dec 2026 16:49:16 +0000 — https://www.engadget.com/2334980/gaia-telescope-maps-thousands-of-possible-exoplanets-and-23-new-dormant-black-holes-in-the-milky-way/
-
-The trove of data includes more than 400TB of new information about our galaxy and its surroundings.
-
-### Snap Specs review: Standalone AR glasses are neat, all the bugs are not
-Thu, 03 Dec 2026 14:00:00 +0000 — https://www.engadget.com/2334218/snap-specs-review/
-
-Hand tracking fails are incredibly frustrating on a product that costs over $2,000.
-
-### Motorola Signature 27 review: Technical superiority
-Thu, 03 Dec 2026 14:00:00 +0000 — https://www.engadget.com/2334436/motorola-signature-27-review-technical-superiority/
-
-Motorola's latest phone is crammed full of next-gen hardware its rivals won't get until next year.
-
 ## TechCrunch
+
+### Yo is back to remind us of a time when the internet was fun
+Fri, 04 Dec 2026 22:22:13 +0000 — https://techcrunch.com/2026/12/04/yo-is-back-to-remind-us-of-a-time-when-the-internet-was-fun/
+
+Yo, the once-viral one-word messenger from 2014 gets a modern reboot with end-to-end encryption, widgets, and more.
+
+### TSMC adds $100B to Arizona factory because everyone is thirsty for chips
+Fri, 04 Dec 2026 22:07:35 +0000 — https://techcrunch.com/2026/12/04/tsmc-adds-100b-to-arizona-factory-because-everyone-is-thirsty-for-chips/
+
+You want chips? TSMC is going to pour another $100 billion into its new Arizona chip factory.
+
+### OpenAI is restricting its independent evaluators, Apollo Research exec says
+Fri, 04 Dec 2026 21:02:42 +0000 — https://techcrunch.com/2026/12/04/openai-is-restricting-its-independent-evaluators-apollo-research-exec-says/
+
+OpenAI's pilot for hosting independent evaluators in its lab is already running into complaints.
+
+### India gives global startup investors a clearer tax playbook after Tiger Global setback
+Fri, 04 Dec 2026 20:51:06 +0000 — https://techcrunch.com/2026/12/04/india-gives-global-startup-investors-a-clearer-tax-playbook-after-tiger-global-setback/
+
+Months of industry lobbying have led to clarity on how overseas investors claim tax treaty benefits in India.
+
+### Jensen Huang s testimony has made Nvidia s mess a lot bigger
+Fri, 04 Dec 2026 18:52:15 +0000 — https://techcrunch.com/2026/12/04/jensen-huangs-testimony-has-made-nvidias-mess-a-lot-bigger/
+
+Jensen Huang went to Capitol Hill to shut down a chip-smuggling story and it had the opposite effect.
 
 ### No, Amazon didn’t lay off Goodreads’ entire engineering team (just some of them)
 Fri, 04 Dec 2026 14:29:53 +0000 — https://techcrunch.com/2026/12/04/no-amazon-didnt-lay-off-goodreads-entire-engineering-team-just-some-of-them/
@@ -382,7 +407,7 @@ A surprisingly mundane obstacle may be keeping AI agents from spreading unchecke
 ### A former textile factory in Lithuania aims to become Europe s largest tech campus
 Fri, 04 Dec 2026 08:50:43 +0000 — https://techcrunch.com/2026/12/04/a-former-textile-factory-in-lithuania-aims-to-become-europes-largest-tech-campus/
 
-Tech Zity Vilnius, a tech campus that has ambitions to become Europe’s largest, officially opened its doors as Lithuania's burgeoning tech scene is scaling up.
+Tech Zity Vilnius has officially opened its first two buildings in a former textile factory, as Lithuania's startup scene produces bigger companies in need of room to grow.
 
 ### T. Rowe Price raises $880M for late-stage startups
 Fri, 04 Dec 2026 00:38:56 +0000 — https://techcrunch.com/2026/12/03/t-rowe-price-raises-880m-for-late-stage-startups/
@@ -398,29 +423,4 @@ Senators from both parties challenged Nvidia CEO Jensen Huang’s credibility, p
 Fri, 04 Dec 2026 00:14:12 +0000 — https://techcrunch.com/2026/12/03/jensen-huang-lied-to-congress-and-should-be-prosecuted-warren-says/
 
 The Senate Banking Committee's top Democrat said she would talk with colleagues about referring Huang to the Justice Department for possible criminal prosecution.
-
-### Inference startup Baseten raises $3B at $30B valuation
-Thu, 03 Dec 2026 23:49:46 +0000 — https://techcrunch.com/2026/12/03/inference-startup-baseten-raises-3b-at-30b-valuation/
-
-This latest raise comes just six months after its last mega raise and represents more than double a bump in valuation.
-
-### Trump backs congressional investigation into Nvidia CEO Jensen Huang
-Thu, 03 Dec 2026 22:46:02 +0000 — https://techcrunch.com/2026/12/03/trump-backs-congressional-investigation-into-nvidia-ceo-jensen-huang/
-
-President Trump signaled that he supported a "strong, tough, and concise" probe into Nvidia, whose embattled CEO, Jensen Huang, has been a key Trump ally throughout his administration.
-
-### Vibe-coding startups look to advertising for growth, but spam risks loom
-Thu, 03 Dec 2026 22:22:38 +0000 — https://techcrunch.com/2026/12/03/vibe-coding-startups-look-to-advertising-for-growth-but-spam-risks-loom/
-
-Google-backed Emergent and Silicon Valley startup Replit are integrating Google Ads into their AI coding platforms to help users attract customers.
-
-### US banks are sharing Social Security numbers with advertising giants Reddit and X
-Thu, 03 Dec 2026 22:10:01 +0000 — https://techcrunch.com/2026/12/03/us-banks-are-sharing-social-security-numbers-with-advertising-giants-reddit-and-x/
-
-One bank removed the offending data-collecting code after researchers found that it shared the Social Security number and personal information of bank account applicants with tech and advertising companies.
-
-### Tesla and SpaceX aren t merging yet: We cannot guarantee that we will
-Thu, 03 Dec 2026 21:58:21 +0000 — https://techcrunch.com/2026/12/03/tesla-and-spacex-arent-merging-yet-we-cannot-guarantee-that-we-will/
-
-Tesla and SpaceX aren't close to reaching a deal to merge, Tesla board chair Robyn Denholm said.
 

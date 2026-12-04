@@ -1,172 +1,177 @@
-# Film & TV — harvested 2026-12-04T16:24:13.094Z
+# Film & TV — harvested 2026-12-04T23:31:35.228Z
 
 ## Variety
 
-### Angry Birds Sets New Games, Platform Expansions Ahead of Third Film Debut (Gaming News Roundup)
-Fri, 04 Dec 2026 16:16:00 +0000 — https://variety.com/2026/gaming/news/gaming-news-roundup-november-30-1236962075/
+### ‘Toy Story 5’ Director Andrew Stanton on Returning to the Franchise, Exploring Jessie’s Arc, and Landing Taylor Swift
+Fri, 04 Dec 2026 23:25:00 +0000 — https://variety.com/2026/artisans/news/toy-story-5-andrew-stanton-jessie-arc-taylor-swift-1236966281/
 
-The Angry Birds franchise is expanding to new experiences across mobile, Fortnite, NEX Playground, Roblox and Imagine Island. The expansion comes ahead of the release of “The Angry Birds Movie 3,” which hits theaters Dec. 23. Angry Birds: Egg Wars launches in Fortnite on Dec. 16. Rovio and Team Unite team up on the franchise’s [ ]
+If anyone is an expert on the “Toy Story” franchise, it’s director Andrew Stanton. Stanton has worked at Pixar for over 30 years; he co-wrote the screenplay for the first “Toy Story” and the subsequent films.It was only natural that when he was asked to be involved in the latest film, “Toy Story 5,” he [ ]
 
-### The Best Movies of 2026
-Fri, 04 Dec 2026 16:15:00 +0000 — https://variety.com/lists/best-movies-of-2026/
+### ‘Spider-Man: Beyond the Spider-Verse’ Directors Phil Lord and Chris Miller Tease Old and New Variants as Eye-Popping First Footage Drops Online
+Fri, 04 Dec 2026 23:12:11 +0000 — https://variety.com/2026/film/news/spider-man-beyond-the-spider-verse-phil-lord-chris-miller-1236962558/
 
-Contrary to what the title of one of the year’s most talked-about releases (and — spoiler alert — one selection on this list) would have you believe, you can’t see everything. The sheer explosion of movies in theatres, on streaming outlets and the far-flung reaches of the international festival circuit has even the most dedicated [ ]
+Directors Phil Lord and Chris Miller talked all things Miles Morales during a Q A at the Imax headquarters in Los Angeles following a screening of the Spider-Man: Beyond the Spider-Verse trailer. The longtime directing duo touched on everything from their favorite things about franchise star Shameik Moore to the pressures of closing out the Spider-Verse [ ]
 
-### Practical Magical 2 Sets HBO Max Streaming Release Date
-Fri, 04 Dec 2026 16:05:31 +0000 — https://variety.com/2026/film/news/practical-magic-2-streaming-release-date-hbo-max-1236872740/
+### Black Bear Chief Teddy Schwarzman Calls for Peace and Speaking Out in the Face of Antisemitism at Jewish Federation of Los Angeles Gala
+Fri, 04 Dec 2026 22:28:33 +0000 — https://variety.com/2026/biz/news/teddy-schwarzman-jewish-federation-la-black-bear-1236965795/
 
-“Practical Magic 2” will cast a spell on HBO Max and begin streaming on Dec. 11 after earning $68 million at the domestic box office and $105 million worldwide. Sandra Bullock and Nicole Kidman s sequel to the 1998 original movie hit theaters on Sept. 11. Directed by Susanne Bier, the film picks up 25 years [ ]
+“Everyone in this room is very pro-Palestinian,” Black Bear CEO Teddy Schwarzman said Thursday night as he was honored by the Jewish Federation of Los Angeles at its annual fundraising gala. Schwarzman was recognized by the Jewish Federation’s Los Angeles arm for the work that he has championed over the past 15 years with his [ ]
 
-### Gia Coppola to Direct Lily Collins as Audrey Hepburn in Breakfast at Tiffany s Making-of Movie Golightly
-Fri, 04 Dec 2026 16:00:00 +0000 — https://variety.com/2026/film/news/gia-coppola-lily-collins-breakfast-at-tiffanys-golightly-1236965243/
+### 29 Best Movies New to Streaming in December: Cliff Booth, La Bola Negra, Practical Magic 2 and Does Spider-Man: Brand New Day Finally Hit Netflix?
+Fri, 04 Dec 2026 22:20:00 +0000 — https://variety.com/lists/best-movies-streaming-december-2026/
 
-Gia Coppola will direct Lily Collins as Hollywood icon Audrey Hepburn in “Golightly,” a film about the making of “Breakfast at Tiffany’s.” “Golightly” is being adapted from Sam Wasson’s 2010 bestseller “Fifth Avenue, 5 A.M.: Audrey Hepburn, Breakfast at Tiffany’s and the Dawn of the Modern Woman,” which chronicles the production history of the 1961 [ ]
+The end of 2026 is upon us, and Netflix is closing out of the year with a massive bang. The streamer is sure to be the go-to destination for home viewing in December thanks to the arrival of one of the biggest movies of all time, the launch of a few major Oscar contenders and [ ]
 
-### Emmys Tweak Variety Series and Guest Performer Categories, as TV Academy Reveals 2027 Rule Changes and Calendar
-Fri, 04 Dec 2026 15:36:19 +0000 — https://variety.com/2026/tv/news/emmys-tv-academy-2027-rule-changes-calendar-1236965736/
+### YouTube to Demonetize AI-Generated Music Across Platform, Introduce Tool to Detect Vocal Deepfakes
+Fri, 04 Dec 2026 21:43:11 +0000 — https://variety.com/2026/music/news/youtube-demonetize-ai-music-1236966009/
 
-The Television Academy is streamlining the approach to how the Emmy variety series operates and tweaking the definition of a “guest performer.” Those are some of the rule changes the org announced Friday, along with revealing this upcoming year’s awards calendar — the first under its new deal with Amazon’s Prime Video. For the 79th [ ]
+YouTube plans to demonetize AI-generated music across much of its platform, Variety has learned, dealing a blow to a wave of AI-powered tracks as record labels and platforms seek to curb the risk of revenue loss from the rise of “slop” tunes. Fully AI-generated tracks will be removed from its subscription royalty pool, according to two [ ]
 
-### The Debut Releases First Single This City May Have Chewed Me Up (But It Hasn’t Spit Me Out) by Jesse Eisenberg, Performed by Julianne Moore
-Fri, 04 Dec 2026 15:05:00 +0000 — https://variety.com/2026/artisans/news/the-debut-song-jesse-eisenberg-julianne-moore-1236965697/
+### Courteney Cox to Play Serial Killer Dorothea Puente in Developing Netflix Series
+Fri, 04 Dec 2026 21:34:00 +0000 — https://variety.com/2026/tv/news/courteney-cox-dorothea-puente-netflix-show-1236966177/
 
-A24 Music has released the single “This City May Have Chewed Me Up (But It Hasn’t Spit Me Out),” performed by Julianne Moore, from “The Debut.” The film is set in the world of a local community theater. Moore plays Mona Friedman, a meek housewife who auditions for a local production. She meets Paul Giamatti, [ ]
+Courteney Cox has found her next role in Dorothea Puente. The Friends and Scream star will play the notorious California serial killer in a Netflix series in the works titled Dorothea, Variety has confirmed. The limited drama series hails from Sex and the City executive producer Jenny Bicks and former NBCUniversal TV chief Susan Rovner, [ ]
 
-### International Feature Oscar: How Catalonia Has Come to Have Five Candidates
-Fri, 04 Dec 2026 15:01:14 +0000 — https://variety.com/2026/film/global/catalonia-fasten-films-miyagi-rehearsals-for-a-revolution-1236965714/
+### Matt Damon Says He’s ‘Not Worried’ About AI ‘Replacing’ Actors or Directors: It ‘Will Be a Tool We Use’
+Fri, 04 Dec 2026 20:56:52 +0000 — https://variety.com/2026/film/global/matt-damon-not-worried-ai-replacing-actors-slop-1236966116/
 
-For nearly all of its history, since its launch in 1956, the Foreign-Language and now International Feature Oscar have seen countries represented by one submission. That now is radically changing. In 2026, indirectly at least, Catalonia, the northeast region of Spain with a vibrant filmmaking scene, has five productions in the running for International Feature [ ]
+Matt Damon isn t worried about AI replacing actors or directors anytime soon. During a BAFTA: Life in Pictures event in London on Friday night, Damon was asked by Paul Greengrass — who has directed him in four movies, including three from the Jason Bourne franchise — what he thinks AI means for the future of [ ]
 
-### Rosalía Gets Deep About ‘Lux,’ Singing En Pointe, U2 Naming a Song After Her, and the Importance of Shining a Light on Women in Charge
-Fri, 04 Dec 2026 15:00:00 +0000 — https://variety.com/2026/music/news/rosalia-lux-u2-1236958338/
+### Paramount Sued by Ex-CBS News Manager Over Alleged Breach of Personal Data on 99,000 Employees
+Fri, 04 Dec 2026 20:32:09 +0000 — https://variety.com/2026/tv/news/paramount-sued-data-breach-99000-employees-1236966088/
 
-One day, when Rosalía Vila Tobella was little more than a toddler, she went tearing full speed down a hill near her home outside Barcelona. “I loved running really fast when I was a kid,” she recalls. “It was one of my favorite things to do.” But that time she fell and got a nasty [ ]
+Paramount Skydance, the predecessor company to Skydance prior to its merger with Warner Bros. Discovery, is the target of a proposed class-action lawsuit brought by a former CBS News IT manager alleging the company failed to protect private personal information for thousands of current and former employees. The lead plaintiff, Reynold Supoint, was employed by [ ]
 
-### We Come to This Place for Camp: Marla Mindelle and Josh Sharp on Playing Nicole Kidman and Cate Blanchett in Oscar Season Parody A Kidman Carol
-Fri, 04 Dec 2026 15:00:00 +0000 — https://variety.com/2026/legit/features/a-kidman-carol-off-broadway-nicole-kidman-cate-blanchett-marla-mindelle-josh-sharp-1236964265/
+### Animol and Florid Producer Joy Gharoro-Akpojotor on Landing 12 BIFA Nominations and Launching Phase 2 of Her Production Company
+Fri, 04 Dec 2026 20:24:27 +0000 — https://variety.com/2026/film/global/joy-gharoro-akpojotor-on-landing-12-bifa-nominations-1236965839/
 
-Like so many pop-culture obsessives living in remote corners of the country, playwright Kevin Zak spent his childhood in Buffalo, New York, waiting for the annual Academy Awards. “I remember when Itzhak Perlman played the ‘Brokeback Mountain’ theme,” he says of the 2006 ceremony. “As a young gay teen, I was like, ‘This is majestic!’” [ ]
+If there was one word to describe this year’s British Independent Film Awards, whose annual ceremony takes place this Sunday, it’s “eclectic.” A quick glance at the Best Performance category underlines this rather well. The six-strong list sees French acting royalty Juliette Binoche (“Queen at Sea”), this year’s Oscar favourite Andrew Scott (“Elsinore”) and Emmy [ ]
 
-### Tim Cunningham, Cheers Bar Patron, Dies at 80
-Fri, 04 Dec 2026 14:32:34 +0000 — https://variety.com/2026/tv/obituaries-people-news/tim-cunningham-dead-cheers-bar-actor-1236965683/
+### How Blackpink s Jennie Gave Tame Impala s Dracula a Second Life
+Fri, 04 Dec 2026 20:00:00 +0000 — https://variety.com/2026/music/news/how-blackpink-jennie-gave-tame-impala-dracula-second-life-1236958228/
 
-Tim Cunningham, who appeared regularly as a bar patron on Cheers and became a Little League baseball coach, died on July 3. His death was reported after it was featured in the in memoriam section of SAG-AFTRA s fall/winter magazine. The funniest person I knew passed on Friday in South Carolina, wrote Eric Sondheimer, the Los [ ]
+Without belaboring an obvious metaphor, “Dracula” has had quite the afterlife. Originally released in September 2025, it was the third single from Tame Impala’s “Deadbeat” album and was already a sizable global hit when a new version, featuring Blackpink’s Jennie, lofted into a whole other realm: It peaked at No. 5 on the Billboard Hot [ ]
 
 ## The Hollywood Reporter
 
-### DistroKid Seeks to Dismiss Universal Music Lawsuit As Battle Over AI Slop Songs Heats Up (Exclusive)
-Fri, 04 Dec 2026 16:20:39 +0000 — https://www.hollywoodreporter.com/music/music-industry-news/distrokid-seeks-to-dismiss-umg-ai-lawsuit-1236768978/
+### Marshals Boss Unpacks Kayce Dutton s Fears, Romance Heading Into Midseason Finale: We Need to Earn It
+Fri, 04 Dec 2026 23:21:30 +0000 — https://www.hollywoodreporter.com/tv/tv-features/marshals-season-2-kayce-dutton-romance-showrunner-interview-1236769884/
 
-Two months after UMG sued on claims that DistroKid releases mass amounts of AI slop, the company said UMG "is flat-out wrong in asserting that DistroKid lacks sufficient filtration or guardrails" against AI.
+Spencer Hudnut, showrunner of the hit 'Yellowstone' spinoff, also opens up about the pressure and excitement around 'Marshals' success, the Reservation stories they are shining a light on and expanding the ensemble in season two.
 
-### Celebrity Hair Stylist Chris Appleton Signs With CAA (Exclusive)
-Fri, 04 Dec 2026 16:17:48 +0000 — https://www.hollywoodreporter.com/business/business-news/celebrity-hair-stylist-chris-appleton-caa-1236769508/
+### Harrison Ford Opens Up About How Shrinking and Going Back to TV Has Changed His Career
+Fri, 04 Dec 2026 22:52:37 +0000 — https://www.hollywoodreporter.com/tv/tv-news/harrison-ford-shrinking-back-to-tv-changed-career-1236769653/
 
-The A-list styling guru is best known for his glass hair looks for Kim Kardashian, Jennifer Lopez and Dua Lipa and will make his acting debut in the upcoming 'Baywatch' reboot.
+The actor was honored alongside Goldie Hawn, Melissa McCarthy and Greg Berlanti at the Paley Honors Fall Gala.
 
-### How Bob Iger Pulled Off the Biggest Deal of His Career: There Was Some Pretty Weird Sh*t Going on There
-Fri, 04 Dec 2026 16:14:22 +0000 — https://www.hollywoodreporter.com/business/business-news/bob-iger-rupert-murdoch-excerpt-house-of-mouse-1236769506/
+### China Cracks Down on 500,000 “Harmful, Vulgar” Microdramas in Thriving Sector
+Fri, 04 Dec 2026 21:59:59 +0000 — https://www.hollywoodreporter.com/tv/tv-news/china-cracks-down-microdramas-1236769836/
 
-The “Shakespearean” negotiations — and Murdoch sibling infighting — behind Disney’s 2019 acquisition of 21st Century Fox. “It was very, very important to him to be seen as the guy who turned around Disney.”
+Around 195,000 offending vertical dramas have been taken down, and another 280,000 short works have been “cleaned up” by Chinese authorities.
 
-### Soho House, But for Tweens
-Fri, 04 Dec 2026 16:00:00 +0000 — https://www.hollywoodreporter.com/lifestyle/lifestyle-news/tween-club-baton-baton-los-angeles-1236766398/
+### No One Has Heard of the Cooper Brothers. Sony Just Bought Their Movie Tickle Monster in a 5-Studio Bidding War (Exclusive)
+Fri, 04 Dec 2026 21:52:24 +0000 — https://www.hollywoodreporter.com/movies/movie-news/tickle-monster-sparks-bidding-war-sony-1236769548/
 
-A soon-to-open private club in Sherman Oaks sets its sights on the city’s most elitist adolescents.
+They planned to submit their low-budget horror movie to festivals to find a buyer there. Now the film, starring Emma Myers and Shawn Hatosy, is headed for a major studio release.
 
-### Lily Collins to Star as Audrey Hepburn in Gia Coppola’s Golightly
-Fri, 04 Dec 2026 16:00:00 +0000 — https://www.hollywoodreporter.com/movies/movie-news/audrey-hepburn-lily-collins-gia-coppolas-golightly-1236769458/
+### How Disney Became Vexed by Hexed
+Fri, 04 Dec 2026 21:51:39 +0000 — https://www.hollywoodreporter.com/movies/movie-features/hexed-disney-movie-bombed-1236769759/
 
-‘Ocean’s 8’ scripter Olivia Milch will pen the 'Breakfast at Tiffany's' making of adaptation based on an initial screenplay by Alena Smith.
+A last-minute creative overhaul couldn't save a movie, which opened to just $32 million over a long holiday weekend and highlights the challenges of launching original animated movies.
 
-### Rhea Norwood Wants to Show You a Lydia Bennet You ve Never Seen Before
-Fri, 04 Dec 2026 15:45:00 +0000 — https://www.hollywoodreporter.com/tv/tv-features/rhea-norwood-pride-and-prejudice-lydia-bennet-interview-1236764099/
+### YouTube to Add Voice Likeness Detection to Combat AI Deepfakes for Recording Artists
+Fri, 04 Dec 2026 21:50:39 +0000 — https://www.hollywoodreporter.com/music/music-industry-news/youtube-to-add-voice-likeness-detection-tool-1236769616/
 
-The British star, who can't quite believe she's landed a role in this generation's 'Pride and Prejudice' adaptation, is diving deep into doing the youngest Bennet sister justice.
+"We've heard over and over and over again from the music industry that they are really focused on having controls over their content and making sure that it's being valued properly," YouTube's Waleed Diab told THR.
 
-### Lennon Stella On Six-Year Hiatus Before Sleeping Lion : It Had to Be Quiet Enough to Hear My True Desire
-Fri, 04 Dec 2026 15:15:00 +0000 — https://www.hollywoodreporter.com/music/music-news/lennon-stella-sleeping-lion-interview-1236768862/
+### Elizabeth Holmes Partner Billy Evans to Emcee Charity Auction at Trump International
+Fri, 04 Dec 2026 21:40:45 +0000 — https://www.hollywoodreporter.com/news/general-news/elizabeth-holmes-billy-evans-trump-auction-1236769838/
 
-Stella, who starred on ABC's 'Nashville' before embarking on a music career, will tour her sophomore album in February.
+The 'You Can See Everything' star volunteered for the cancer charity fundraiser in West Palm Beach, organizers say.
 
-### Jörgen Persson, Cinematographer on ‘Pelle the Conqueror,’ ‘A Swedish Love Story’ and ‘The House of the Spirits,’ Dies at 90
-Fri, 04 Dec 2026 14:42:42 +0000 — https://www.hollywoodreporter.com/movies/movie-news/jorgen-persson-dead-pelle-the-conqueror-house-of-spirits-1236769456/
+### Spider-Man: Beyond the Spider-Verse Reveals Emotional First Trailer
+Fri, 04 Dec 2026 21:07:12 +0000 — https://www.hollywoodreporter.com/movies/movie-news/spider-man-beyond-the-spider-verse-first-trailer-1236769770/
 
-Best known for his work with Scandinavian directors, he was a pioneer in the use of natural light for period dramas.
+Shameik Moore joined directors Bob Persichetti and Justin K. Thompson on stage at CCXP in Brazil to tease Sony's animated sequel that hits theaters next summer.
 
-### Inside Mat Ishbia s Plan to Eventize NBA All-Star Weekend (Exclusive)
-Fri, 04 Dec 2026 14:30:02 +0000 — https://www.hollywoodreporter.com/business/business-news/inside-mat-ishbia-plan-eventize-nba-all-star-weekend-1236766349/
+### David Harbour Talks Violent Night 2 and the Day Real Thieves Robbed a Fake Jewelry Store on Set
+Fri, 04 Dec 2026 20:59:23 +0000 — https://www.hollywoodreporter.com/movies/movie-features/david-harbour-violent-night-2-avengers-doomsday-1236769760/
 
-The Phoenix Suns owner is launching an effort to create a cultural event around the game, with musical performances, live experiences, and NBA stars.
+The recent Emmy winner also discusses his confidence in 'Avengers: Doomsday,' the end of 'Stranger Things' and his upcoming Rambo prequel.
 
-### Trust Me, Documentaries Are One of the Best Industry Spaces for Women
-Fri, 04 Dec 2026 14:30:00 +0000 — https://www.hollywoodreporter.com/movies/movie-features/docs-industry-spaces-women-1236766416/
+### Dune: Part Three Debuts, Violent Night 2 Hits Hollywood and This Week s Best Events
+Fri, 04 Dec 2026 20:51:18 +0000 — https://www.hollywoodreporter.com/gallery/dune-part-three-violent-night-2-red-carpet-events-1236764668/
 
-Sure, docs have grappled with a host of creative and corporate challenges lately. But women still dominate, and we should be grateful for that.
+Inside this week's biggest Hollywood premieres, parties and openings.
 
 ## Deadline
 
-### Janeane Garofalo Takes To Hulu With New Stand-Up Special With Further Ado
-Fri, 04 Dec 2026 16:09:09 +0000 — https://deadline.com/2026/12/janeane-garofalo-comedy-special-hulu-with-further-ado-1237240656/
+### Cynthia Erivo Wants To Perform Next James Bond Title Track:
+Fri, 04 Dec 2026 23:31:07 +0000 — https://deadline.com/2026/12/cynthia-erivo-wants-perform-james-bond-title-track-1237241206/
 
-EXCLUSIVE: Comedian Janeane Garofalo has unveiled a new stand-up special, Janeane Garofalo: With Further Ado, on Hulu today. In her first special in a decade, Garofalo contends with the fact that she s getting older, and with each passing day, finding it harder to adapt to the modern world. From wanting to use cash and having [ ]
+While the hunt is on for the next Bond girl, Cynthia Erivo has put her name in the mix for another major role in the franchise. The 2x Grammy winner recently manifested on live television, I want to do the Bond title track for the next 007 movie in the works at Amazon MGM Studios, [ ]
 
-### Denmark s Everybody Loves Rasmus Scandal Claims Another Exec: This Time TV2 s CEO
-Fri, 04 Dec 2026 16:07:15 +0000 — https://deadline.com/2026/12/tv2-ceo-resigns-everybody-loves-rasmus-scandal-1237240638/
+### Don t Stop Til You Get Enough: Paris Jackson Scores Big Bucks Win Over Estate; Praised By Judge For Money Recovered Preserved For Family
+Fri, 04 Dec 2026 22:47:41 +0000 — https://deadline.com/2026/12/paris-jackson-legal-win-1237241122/
 
-The crisis engulfing Denmark s TV2 has now claimed the broadcaster s CEO after the departures of its content and program bosses. Anne Engdal Stig Christensen has informed the TV2 board she will step down to allow a new CEO to chance to lead efforts into rebuilding trust at the public service broadcaster. This all relates back [ ]
+All things considered, Paris Jackson likely isn t hurting for cash, but no one ever feels bad about getting an extra $1 million before the holidays. It s actually a bit more than $1,000,000 to be paid to Paris for legal fees and as a consequence of seeking transparency in the long roller coaster battle Michael Jackson s [ ]
 
-### Adewale Akinnuoye-Agbaje Troy Kotsur Join Patrick Schwarzenegger Leslie Grace In The Journeyman , Filming Underway
-Fri, 04 Dec 2026 16:05:00 +0000 — https://deadline.com/2026/12/adewale-akinnuoye-agbaje-troy-kotsur-join-journeyman-1237240546/
+### What s Up With Backrooms 2 ? Kane Parsons Might See $60M Between A24 First Look Sequel Deals
+Fri, 04 Dec 2026 22:45:30 +0000 — https://deadline.com/2026/12/backrooms-2-kane-parsons-a24-deals-1237241093/
 
-EXCLUSIVE: Adewale Akinnuoye-Agbaje (Euphoria) and Oscar winner Troy Kotsur (CODA) have joined Patrick Schwarzenegger and Leslie Grace in crime-thriller The Journeyman, which is now underway in San Juan, Puerto Rico. The White Lotus actor Schwarzenegger stars as Marcus, a down-on-his-luck tennis pro who is drawn into the dark world of match-fixing to make ends meet [ ]
+Kane Parsons, who delivered A24 their highest grossing movie ever in Backrooms at $400.3M worldwide, has closed a first look film and TV deal with the studio that is worth between $15M-$30M. But there s much more for the YouTube born filmmaker, especially when you start submerging yourself into Backrooms 2. First of all, the swing [ ]
 
-### Violent Night 2 Scares Up $950K Previews; Hunger Games To Win Weekend With $20M+ Box Office
-Fri, 04 Dec 2026 16:01:00 +0000 — https://deadline.com/2026/12/box-office-violent-night-2-hunger-games-1237240635/
+### Olivia Colman Unpacks Monologue That “Totally Clinched” Mrs. Bennet Role For Her In Netflix’s ‘Pride And Prejudice’; Co-Star Rufus Sewell Praises Her “Last Word” Moments
+Fri, 04 Dec 2026 22:09:56 +0000 — https://deadline.com/2026/12/olivia-colman-monologue-mrs-bennet-pride-and-prejudice-1237241113/
 
-The delta following Thanksgiving at the B.O. and the explosion of Avengers: Doomsday and Dune: Part Three will be a dry one, and we ll have to rely on carryovers, genre films and specialty titles to get us through; the hope being a $10M billion end of. year of which there is still around $700M left [ ]
+Olivia Colman’s Mrs. Bennet anchors Netflix’s new take on Pride and Prejudice, adapted by Dolly Alderton from Jane Austen’s beloved novel, in several key moments involving intimate speeches to family members. At the end of the second episode, the mother of five daughters gets a moment with her husband in which to express her fears [ ]
 
-### Gia Coppola To Direct Lily Collins In Golightly Film About Making Of Breakfast At Tiffany s
-Fri, 04 Dec 2026 16:00:00 +0000 — https://deadline.com/2026/12/gia-coppola-directing-audrey-hepburn-movie-golightly-1237240627/
+### Toy Story 5 : Read The Screenplay That Pits Pixar’s Toys Against The Digital Age
+Fri, 04 Dec 2026 22:00:00 +0000 — https://deadline.com/2026/12/toy-story-5-script-read-the-screenplay-1237239559/
 
-The Last Showgirl s Gia Coppola has come aboard to direct Lilly Collins in Golightly, the new film from Imagine Entertainment and Case Study Films on Audrey Hepburn and the making of her 1961 romantic comedy classic Breakfast at Tiffany s. Golightly is based on Sam Wasson s book Fifth Avenue, 5 A.M.: Audrey Hepburn, Breakfast at Tiffany s [ ]
+Deadline’s Read the Screenplay series continues with Disney and Pixar’s Toy Story 5, the fifth installment in the groundbreaking animated franchise that, more than 30 years after its inception, finds its beloved ensemble of toys navigating an increasingly digital world. Directed by Andrew Stanton and co-directed by Kenna Harris, from a screenplay penned by the [ ]
 
-### Ron Perlman Says Orange County Officials Should “Grow A Pair” In Response To John Wayne Airport Name Change
-Fri, 04 Dec 2026 15:56:28 +0000 — https://deadline.com/2026/12/ron-perlman-orange-county-john-wayne-1237240650/
+### Golden Globes Honoring Sylvester Stallone With Cecil B. DeMille Award During Golden Eve Special
+Fri, 04 Dec 2026 21:58:31 +0000 — https://deadline.com/2026/12/golden-globes-honor-sylvester-stallone-cecil-b-demille-award-1237241098/
 
-Ron Perlman shared his opinion on Orange County’s decision to rename its airport during a TV interview with Piers Morgan. Orange County s Board of Supervisors voted on Tuesday to switch the name from John Wayne Airport to Orange County Airport. The airport has been named for the legendary actor since his death in 1979. He [ ]
+As Hollywood gears up for the 84th Golden Globe Awards, the Golden Eve primetime special is returning for its second year, this time honoring Sylvester Stallone. On Friday, the Golden Globes announced Stallone as the recipient of the 2027 Cecil B. DeMille Award, to be presented during the upcoming special, celebrating his extraordinary and enduring [ ]
 
-### TV Academy Tweaks Emmy Rules For Variety Category (Again) Guest Performer, Raises Caps, Sets 2027 Calendar (Sans Ceremonies)
-Fri, 04 Dec 2026 15:47:38 +0000 — https://deadline.com/2026/12/emmy-rules-changes-variety-guest-performer-2027-calendar-1237240601/
+### Matt Damon Talks Hollywood Mergers Questions Skydance’s 30-Film-A-Year Pledge At BAFTA Q A
+Fri, 04 Dec 2026 21:39:07 +0000 — https://deadline.com/2026/12/matt-damon-hollywood-merger-skydance-1237241077/
 
-The TV Academy has released its rule changes for the 2027 Emmy Awards, and the Variety Category is once again being tinkered with. No, it is not being split into Talk and Scripted Series, and that possibility has now all but disappeared. Under the new guidelines, the Talk and Scripted tracks within the Variety category, [ ]
+Matt Damon raised a sharp eyebrow this evening when discussing the topic of Hollywood mergers and Skydance s 30-film-a-year pledge during a fascinating Q A session at BAFTA in London. Damon spoke for just under 90 minutes on stage at BAFTA headquarters alongside his Bourne director Paul Greengrass. The veteran actor discussed working on several titles across [ ]
 
-### ‘La Bola Negra’: Will The Festival Smash Help Spain Regain Its Oscar Mojo?
-Fri, 04 Dec 2026 14:45:00 +0000 — https://deadline.com/2026/12/international-oscar-contenders-la-bola-negra-spain-1237235388/
+### Bernadette Peters Joins NCIS: New York As Guest Star
+Fri, 04 Dec 2026 21:35:22 +0000 — https://deadline.com/2026/12/bernadette-peters-cast-ncis-new-york-1237241072/
 
-Last year was a boom time for the Academy Awards’ International competitors, with a slew of films that broke out of the subtitled ghetto and spread into other categories. Top of the list was Joachim Trier’s Sentimental Value, which, aside from winning the first ever Best International Feature Film award for Norway, was nominated for [ ]
+Bernadette Peters will join the cast of CBS LL Cool J-led series NCIS: New York as a guest star. She will portray Kelly Schaeffer, Special Agent Nick Schaeffer’s (Scott Caan) mom. NCIS: New York airs Tuesdays at 9 PM ET/PT on CBS and was recently renewed for a second season. In NCIS: New York, LL [ ]
 
-### U.S. Economy Lost 6,000 Jobs In November; Entertainment Industry Employment Rises
-Fri, 04 Dec 2026 14:20:09 +0000 — https://deadline.com/2026/12/jobs-november-report-unemployment-1237240574/
+### Tomi Adeyemi Praises Children of Blood Bone Adaptation, Apologizes For Detracting From The Power Of This Moment
+Fri, 04 Dec 2026 21:25:27 +0000 — https://deadline.com/2026/12/tomi-adeyemi-praises-children-of-blood-bone-adaptation-apologizes-1237241059/
 
-The U.S. economy lost jobs in November, according to a surprisingly lackluster report that came after months of estimated employment gains. Employers shed 6,000 jobs during the month, and the employment rate was at 4.0%. The Bureau of Labor Statistics also revised down estimates for September by 57,000, to 3,000, and in October, by 21,000 [ ]
+Months after publicly vowing not to watch Children of Blood Bone, Tomi Adeyemi has come around to the adaptation of her 2018 YA fantasy novel. On Friday, the Nigerian-American author praised Gina Prince-Bythewood s big screen take, which premieres Jan. 15 in theaters, and apologized for detracting from the power of this moment when she [ ]
 
-### Hunter S. Thompson Stage Musical Sets Invited Workshop Presentations In NYC
-Fri, 04 Dec 2026 14:00:00 +0000 — https://deadline.com/2026/12/hunter-s-thompson-stage-musical-1237240215/
+### Oscar Winner Joshua Seftel Joins Award Winning Short ‘The Tuners’ As Executive Producer
+Fri, 04 Dec 2026 21:15:38 +0000 — https://deadline.com/2026/12/the-tuners-executive-producer-joshua-seftel-1237241058/
 
-The Untitled Unauthorized Hunter S. Thompson Musical with music by Joe Iconis and direction by Come From Away s Christopher Ashley will get invited workshop presentations in New York next month, producers announced today. Producers Ariana Sarfarazi and Carmen Quiñones will present the workshops on January 15, 2027. Further details will be announced at a later [ ]
+EXCLUSIVE: Filmmaker Joshua Seftel, who won an Academy Award earlier this year for All the Empty Rooms, has signed on to executive produce the award-winning short documentary The Tuners. Seftel joins an impressive roster of EPs Academy Award-nominated filmmaker Agnieszka Holland, European Film Award-winning actress Joanna Kulig (Cold War), and award-winning Polish filmmakers Weronika [ ]
 
-### Catherine Herridge Seeks Supreme Court Review Of Order To Reveal Source Or Face $800-Per-Day Fines: It Affects Every Journalist Working Today
-Fri, 04 Dec 2026 13:51:48 +0000 — https://deadline.com/2026/12/catherine-herridge-supreme-court-confidential-sources-1237238795/
+### ‘Behemoth!’, ‘The Gallerist’ Join Sundance Top Doc ‘Nuisance Bear’, Tehran-Set ‘The Friend’s House Is Here’ Specialty Preview
+Fri, 04 Dec 2026 21:15:00 +0000 — https://deadline.com/2026/12/indie-films-opening-behemoth-the-gallerist-nuisance-bear-1237240941/
 
-Supreme Court justices are meeting for a conference on Friday, and one of the petitions they are expected to consider is one that may have huge implications for investigative journalism: Catherine Herridge s challenge to $800-per-day fines for not revealing a source in a civil case. Herridge, a former national security correspondent for CBS News and [ ]
+Behemoth! bows wide with several acclaimed indies in limited release including Sundance s top documentary Nuisance Bear. Sony Pictures Classics launches an Academy run for Cannes prize-winning animation Iron Boy by Louis Clichy. Ditto for Mubi, with Andrew Haigh’s Telluride-premiering A Long Winter starring Fred Hechinger, Ebon Moss-Bachrach and Caitriona Balfe. Awards season has exploded as [ ]
 
-### GB News Loses Court Bid To Overturn Fine For Breaking UK Impartiality Rules
-Fri, 04 Dec 2026 13:17:50 +0000 — https://deadline.com/2026/12/gb-news-loses-court-battle-ofcom-rishi-sunak-1237240565/
+### You Can See Everything Breaks The Documentary Mold, But Can It Win Over Oscar Voters?
+Fri, 04 Dec 2026 21:00:00 +0000 — https://deadline.com/2026/12/top-oscar-documentary-contenders-you-can-see-everything-and-more-1237234280/
 
-GB News has lost a legal bid to quash the £100,000 ($130,000) fine it received from Ofcom for breaking UK impartiality rules when broadcasting People’s Forum: The Prime Minister with Rishi Sunak. GB News aired the debate show in February 2024, but was admonished by Ofcom, which concluded that Sunak had a “mostly uncontested platform [ ]
+As night fell on September 6, Telluride Film Festival director Julie Huntsinger stepped into the spotlight at the Werner Herzog Theatre to unveil the festival’s super-secret screening, an annual Telluride tradition. “Digger!,” shouted someone in the packed audience. No, Huntsinger said, it wasn’t going to be the Tom Cruise satirical drama. Instead, the crowd would [ ]
 
 ## befores & afters
+
+### Words of great encouragement: realizing Rocky for Project Hail Mary
+Fri, 04 Dec 2026 22:50:37 +0000 — https://beforesandafters.com/2026/12/05/words-of-great-encouragement-realizing-rocky-for-project-hail-mary/
+
+On-set puppetry and CG combined to create the memorable character. An excerpt from issue #72 of befores & afters magazine. For Rocky—the multi-limbed rock-like alien creature facing a similar predicament to his star as Grace—early conversations between the directors and visual effects team centered on the methodology for bringing the character to life as practically as possible. “Those conversations were about wanting to use a puppet for the work, trying to use something physical in the set,” shares production visual effects supervisor Paul Lambert. “I ve always talked about not having a tennis ball for your CG character. I’ve seen it so many times, an actor acting towards a tennis ball, but the creature ends up doing all these things and the actor is still just looking at a single point. The reason is, of course, you don t know what the performance is going to be, you don’t know what decisions might be made in post.” “Whereas,” says production visual effects supervisor Mag Sarnowska, “what we wanted was to always try to have something in there which would give us the performance. We said, it doesn t matter about the clean-up. The clean-up we can do. We can figure it out. It s about the performance because it s about the believability. The only way to do that was to have Ryan act into something which is there.” These initial conversations led to the development of a physical Rocky puppet by creature effects supervisor Neal Scanlan. On set, the puppet was operated (and voiced)
 
 ### Like a big science experiment
 Thu, 03 Dec 2026 22:58:41 +0000 — https://beforesandafters.com/2026/12/04/like-a-big-science-experiment/
@@ -183,174 +188,169 @@ Wed, 02 Dec 2026 23:54:54 +0000 — https://beforesandafters.com/2026/12/03/phot
 
 See how in this new featurette. And don t forget the befores afters magazine on the film! Meet Godzilla and King Ghidorah in the new magazine The post Photography of miniature sets helped build Ginza in Godzilla Minus Zero appeared first on befores & afters .
 
-### Behind the visual effects of La Bola Negra
-Wed, 02 Dec 2026 18:47:48 +0000 — https://beforesandafters.com/2026/12/03/behind-the-visual-effects-of-la-bola-negra/
-
-Find out where VFX was used on the film. Today on the befores afters podcast, we’re chatting about the film La Bola Negra from directors Javier Calvo and Javier Ambrossi. I’m joined by visual effects supervisor Laura Pedro and special effects supervisor Pau Costa. With a setting that includes the Spanish Civil War, there were bombings and other wartime effects to deal with. But also a whole range of invisible effects work which is what I started the conversation with Laura and Pau about. Listen in above, and below, check out a series of before and after stills, plus a behind the scenes reel from Pedro. View this post on Instagram A post shared by Laura Pedro (@laurapetter) The post Behind the visual effects of La Bola Negra appeared first on befores & afters .
-
 ## IndieWire
 
-### James Gray Celebrates the Most Beautiful Art Form the Human Race Has Ever Invented at IndieWire Honors
-Fri, 04 Dec 2026 16:00:00 +0000 — https://www.indiewire.com/news/events/james-gray-most-beautiful-art-form-indiewire-honors-1235233041/
+### How Do You Cast a Movie About Actors? Watch the Elsinore Casting Director Explain
+Fri, 04 Dec 2026 23:00:00 +0000 — https://www.indiewire.com/features/craft/elsinore-casting-director-craft-roundtables-1235232874/
 
-IndieWire Honors: The "Paper Tiger" filmmaker accepted IndieWire's Wavelength Award on behalf of himself and his star Adam Driver, and used his speech to express his love for cinema.
+At IndieWire's Craft Roundtables, "Elsinore" casting director Jessica Ronane opened up about the joy of making a movie about the craft of acting.
 
-### Gia Coppola Will Direct That Long-Gestating Film About Making Breakfast at Tiffany s, with Lily Collins as Audrey Hepburn
-Fri, 04 Dec 2026 16:00:00 +0000 — https://www.indiewire.com/news/breaking-news/gia-coppola-lily-collins-film-making-breakfast-at-tiffanys-1235233070/
+### Wildwood Director Travis Knight Makes a Plea for More Imagination, Not Information, in Hollywood
+Fri, 04 Dec 2026 22:41:00 +0000 — https://www.indiewire.com/news/events/travis-knight-laika-wildwood-indiewire-honors-1235233035/
 
-The "Last Showgirl" filmmaker will next helm "Golightly," based on Sam Wasson’s best-selling book “Fifth Avenue, 5 A.M.: Audrey Hepburn, Breakfast at Tiffany’s and the Dawn of the Modern Woman."
+IndieWire Honors: Accepting the Spark Award at the 2026 show, the Laika stop-motion wizard discussed going beyond algorithms to find the thing people will love.
 
-### Demi Adejuyigbe Kicks Off IndieWire Honors with Jokes About I Play Rocky Spoilers and What ChatGPT Really Thinks About Artificial
-Fri, 04 Dec 2026 15:00:00 +0000 — https://www.indiewire.com/news/events/demi-adejuyigbe-indiewire-honors-host-monologue-1235233038/
+### ‘Dune: Part Three Crashes the Oscar Race as ‘I Play Rocky, Sophie Okonedo, and Antonio Banderas Surge in This Week’s Awards
+Fri, 04 Dec 2026 21:42:12 +0000 — https://www.indiewire.com/awards/consider-this/dune-part-three-oscar-chances-critics-choice-1235233160/
 
-IndieWire Honors: The ceremony's host got the evening going with cracks about the Oscars, AI, and the perpetually inoperable AMC Burbank 16 escalator.
+"The Odyssey" and "La Bola Negra" continue to lead the pack, but who's coming up on the outside? Watch out for Jeon Do-yeon. And how did "Dune" fare amid mixed early reactions?
 
-### Bonnets Before Boys: Jane Austen’s Latest Adaptations Find Fresh Love Stories in Sisterhood
-Fri, 04 Dec 2026 14:00:00 +0000 — https://www.indiewire.com/features/commentary/jane-austen-latest-adaptations-love-sisterhood-1235230783/
+### John Ford and Akira Kurosawa Shaped the Cinematography of Rose — but the Most Valuable Influence Was Collaboration
+Fri, 04 Dec 2026 20:30:00 +0000 — https://www.indiewire.com/features/craft/rose-cinematographer-gerald-kerkletz-black-and-white-1235231259/
 
-Sisterhood may not always be the easiest bond in Austen's stories, but a slew of new adaptations are reframing it as perhaps the most important one. In Austen's own life, after all, that was true.
+Director of photography Gerald Kerkletz tells IndieWire about crafting the year's most exquisite period piece in his third collaboration with director Markus Schleinzer.
 
-### IndieWire s Visual Effects Roundtable Celebrated All of the VFX Work That Audiences Never See — Watch
-Fri, 04 Dec 2026 01:39:10 +0000 — https://www.indiewire.com/features/craft/craft-roundtables-2026-watch-full-vfx-panel-1235233021/
+### Sundance 2027 Predictions: 25 Movies We Hope to (and Hear We Could) See
+Fri, 04 Dec 2026 20:20:00 +0000 — https://www.indiewire.com/news/festivals/sundance-film-festival-2027-predictions-1235232958/
 
-Artists from six unique films joined IndieWire to break down the multitude of tasks that the department is asked to perform on a given day.
+New films from Lin-Manuel Miranda, India Donaldson, Emily Mortimer, Sean Durkin, Bill Hader, and more are tipped to debut during Sundance's maiden trip to Boulder.
 
-### What Should the Fox Village Theatre s Marquee Say When It Lights Up Again?
-Fri, 04 Dec 2026 00:14:25 +0000 — https://www.indiewire.com/news/general-news/jason-reitman-fox-village-theatre-marquee-la-1235232983/
+### Filmmakers Behind Three Netflix Documentary Shorts Ask: What s Worth Remembering? — Watch the Panel
+Fri, 04 Dec 2026 20:15:00 +0000 — https://www.indiewire.com/features/interviews/netflix-documentary-shorts-panel-whats-worth-remembering-1235231818/
 
-Jason Reitman and his fellow filmmakers want it to read “Directors Village.” But at City Hall on Thursday, public supporters of the $25 million restoration project asked how the new owners could get their due — and keep Westwood’s name in lights.
+Co-directors Lauren DeFilippo and Sam Soko ("One Last Order"), director Teboho Edkins and producer Don Edkins ("an open field"), and producer Ben Proudfoot ("The Baddest Speechwriter of All") discuss how their films preserve real history.
 
-### Watch the Josephine Casting Director Explain How You Talk to Child Actors About Authenticity
-Thu, 03 Dec 2026 23:00:00 +0000 — https://www.indiewire.com/features/craft/josephine-casting-director-craft-roundtables-1235232877/
+### A24 s Expensive New Bet on Kane Parsons Is One It Can Now Afford to Make
+Fri, 04 Dec 2026 19:36:21 +0000 — https://www.indiewire.com/news/analysis/a24-expensive-bet-kane-parsons-analysis-1235233148/
 
-At IndieWire's Craft Roundtables, Sarah Kliband explained that working with young performers often involves getting them to un-learn bad habits they picked up from other projects.
+The "Backrooms" director signed a first look film and TV deal with A24 and is closing a deal to direct a "Backrooms" sequel.
 
-### For Glenn Close, Working with Los Javis on La Bola Negra Was a Way to Test One s Courage
-Thu, 03 Dec 2026 22:15:00 +0000 — https://www.indiewire.com/features/interviews/glenn-close-los-javis-la-bola-negra-courage-1235232836/
+### It Might Be Your Fault Because You Were Such a Big Influence on Me : Michael Mann and Peter Berg Reunite to Talk Mosquito Bowl
+Fri, 04 Dec 2026 19:00:00 +0000 — https://www.indiewire.com/features/interviews/michael-mann-peter-berg-the-mosquito-bowl-1235232886/
 
-IndieWire Honors: The recent honorary Oscar winner tells the story of how she met her "La Bola Negra" directors Los Javis, and why she accepted a role in a language she doesn't speak.
+The two filmmakers, who previously collaborated on Mann's "Collateral" (which Berg acted in) and "The Kingdom" (which Mann produced and Berg directed) sit down to talk about Berg's new Netflix film in this exclusive conversation.
 
-### ‘La Bola Negra’ Directors Los Javis Detail How They Learned to Work ‘Without a Net, Without Fear’
-Thu, 03 Dec 2026 22:00:00 +0000 — https://www.indiewire.com/features/interviews/la-bola-negra-interview-los-javis-1235232837/
+### Everytime Trailer: Sandra Wollner s Open World Exploration of Memory and Grief Is IndieWire s Best Film of 2026
+Fri, 04 Dec 2026 18:53:07 +0000 — https://www.indiewire.com/news/trailers/everytime-sandra-wollner-trailer-best-movie-2026-1235233159/
 
-IndieWire Honors: The Spanish filmmaking duo, who will receive this season's Visionary Award, talk through how "La Bola Negra" helped them understand what it means to be directors.
+Germany's Oscar entry, which had an awards-qualifying run this fall, releases in select theaters for all to experience on February 12 via 1-2 Special.
 
-### A Long Winter Review: Andrew Haigh Goes Cold with an Immaculately Crafted Coming-of-Age Story Too Restrained for Its Own Good
-Thu, 03 Dec 2026 21:45:00 +0000 — https://www.indiewire.com/criticism/movies/a-long-winter-movie-review-1235214822/
+### La Bola Negra Director Javier Ambrossi Thanks Hollywood for Making Los Javis Feel Like They Belong
+Fri, 04 Dec 2026 18:00:00 +0000 — https://www.indiewire.com/news/events/javier-ambrossi-indiewire-honors-speech-la-bola-negra-1235233096/
 
-Fred Hechinger and Eben Moss-Bachrach are terrific in a queer period drama about a young man trying to escape his father's shadow in 1950s Colorado.
+IndieWire Honors: At the 2026 ceremony, Ambrossi, one of our Visionary Award winners, reflected on the people who believed in him before he believed in himself.
 
-### Ray Gunn Review: Brad Bird s Longtime Passion Project Is a Retro-Futurist Detective Story with a Muddled Message
-Thu, 03 Dec 2026 21:15:00 +0000 — https://www.indiewire.com/criticism/movies/ray-gunn-review-brad-bird-retro-detective-sam-rockwell-1235220330/
+### The Odyssey Leads 2027 Critics Choice Awards Nominations with Record-Breaking 19 Nods
+Fri, 04 Dec 2026 17:45:15 +0000 — https://www.indiewire.com/awards/results/2027-critics-choice-awards-nominations-1235233131/
 
-The "Iron Giant" and "Incredibles" filmmaker and legendary animator has been kicking around his jetpack-powered noir-meets-"Blade Runner" feature for decades. The result is immersive, but too sprawling.
+Christopher Nolan's "The Odyssey" broke the record for Critics Choice Awards nominations, previously set by Greta Gerwig's "Barbie."
 
-### Toy Story 5 Director Andrew Stanton on Bringing Jessie to the Forefront, Lilypad, and Pixar s Future
-Thu, 03 Dec 2026 21:00:00 +0000 — https://www.indiewire.com/awards/consider-this/toy-story-5-andrew-stanton-interview-1235232169/
+### A New Podcast Explores the Growing Crisis of AI Music in Movies
+Fri, 04 Dec 2026 16:36:55 +0000 — https://www.indiewire.com/features/craft/light-box-podcast-suno-ai-music-1235228494/
 
-Pixar magic remains strong in this hilarious, heartfelt blockbuster sequel from a member of the franchise's original Braintrust.
+Mark Henry Phillips, creator of the "Light Box" podcast, tells IndieWire how AI is impacting composers now that services like Suno have struck studio deals.
 
 ## The Wrap
 
-### BBC Chief Warns of ‘Spiral of Decline’ as Trump Administration Opposes Streaming Fee Expansion
-Fri, 04 Dec 2026 16:16:00 +0000 — https://www.thewrap.com/industry-news/business/bbc-trump-administration-streaming-license-fee-netflix/
+### Top Hollywood Marketing Execs Detail the Last 5 Years’ Biggest Industry Shifts
+Fri, 04 Dec 2026 22:48:49 +0000 — https://www.thewrap.com/industry-news/industry-trends/power-women-summit-marketing-shifts-interview/
 
-BBC Director General Matt Brittin made the case Friday for extending the British public broadcaster’s license fee to viewers of Netflix, Disney+ and Amazon Prime Video, after the Trump administration warned that such a move would discriminate against American companies. The dispute raises the prospect of higher costs for British streaming subscribers at a time when the BBC is struggling to replace lost revenue from traditional television viewers. The broadcaster’s license fee income has fallen 26% in inflation-adjusted terms over the past nine years, according to Britain’s National Audit Office, and the British government is expected to unveil proposals for its future funding as soon as next week. “We continue to oppose measures that discriminate against US companies while also hurting consumers,” a U.S. State Department spokesperson told The Telegraph Thursday. British households are currently required to pay an annual £180 ($233) television license fee if they watch live television on any service or use the BBC’s iPlayer platform. Households that exclusively watch on-demand programming from other streaming services are exempt. Speaking on BBC Radio 4’s “Today” program Friday, Brittin said he anticipated opposition from the U.S. government but argued there was a case for expanding the fee, given that viewers who watch live programming on those same platforms are already required to pay it. Brittin said the BBC did not have a preferred funding model but warned that maintainin
+If there s one thing in life that s constant, it s change. That s extra true in the world of marketing major film and television projects, even just in the last five years, according to top execs at TheWrap’s Power Women Summit . Coming together for the Women Who Run It: Leadership in Motion panel, Amanda Kozlowski, President, Worldwide Marketing, Lionsgate Motion Picture Group; Diana Pessin, Chief Marketing Officer, BritBox; Ingke Purrmann, Co-Founder & Chief Revenue Officer, JustWatch Media; Lara Krug, President and COO, Foolish Club Studios & CMO, Kansas City Chiefs; and Martha Morrison, Head of Marketing, Disney Entertainment – Studios detailed some of the biggest changes they ve seen in the industry in the last few years. For Pessin, the thing that s changed dramatically is how marketers now have to think about growth. For streaming, specifically, I think it s been sort of the shift from growth at all costs to profitable growth, she explained. And as that streaming industry matures, that there is less and less organic growth, particularly for the mass streamers. It is a lot about consolidation and acquisition. Pessin noted that specialty streamers like BritBox have had a different trajectory, but eventually will experience the same situation. For Purrmann, that timeline was more of a surprise. We were also expecting that the amount of resources gets lower and fewer earlier, she detailed. Because we were seeing that the tasks the industry will have will get more content, 
 
-### Vivid 1970s Colors in a Lush Landscape: the Costumes of Wild Horse Nine
-Fri, 04 Dec 2026 16:00:00 +0000 — https://www.thewrap.com/industry-news/awards/wild-horse-nine-costume-designer-interview/
+### CBS Local Stations Lose Veteran Anchors and Reporters as Skydance Buyouts Take Effect
+Fri, 04 Dec 2026 22:43:44 +0000 — https://www.thewrap.com/media-platforms/tv/cbs-local-news-station-anchor-reporter-buyouts-skydance/
 
-When she got the script for Wild Horse Nine, a darkly funny drama about two CIA officers in 1973 Chile, Eimer Ní Mhaoldomhnaigh knew what writer-director Martin McDonagh wasn’t looking for: your classic spooks in suits. She had collaborated with McDonagh on 2022’s The Banshees of Inisherin and was prepared to work within a “slightly heightened realism” that reflected Chile’s impending military coup by Augusto Pinochet and the precarious emotional states of the two main characters. Chris (John Malkovich) is dying of cancer and grappling with guilt over the CIA-backed murders he’s facilitated over his career (including, perhaps, JFK’s), and Lee (Sam Rockwell) is tasked with monitoring Chris’ erratic behavior during a last-hurrah buddy getaway on Easter Island. Teaming up with production designer Denis Schnegg and cinematographer Ben Davis, Ní Mhaoldomhnaigh created a 1970s color scheme that served as her guide. “I absolutely love the whole color palette (of that era),” she said. “It’s very strong, but it’s very coherent. There’s an orange that is very 1970s. There’s a green. All of those colors are tonally working together.” John Malkovich in Wild Horse Nine (Searchlight Pictures) We first meet Chris and Lee in the CIA’s austere Santiago offices, clad in staid suits in browns and grays. But as soon as they get to Easter Island, their wardrobes come alive in vibrant colors and patterns that are in dialogue with the lush green of the landscape. Chris, whose porkpie hats are a tri
+CBS-owned television stations are losing decades of institutional knowledge as veteran anchors, reporters and producers accept voluntary buyouts amid parent company Skydance’s efforts to reduce costs. Among them is Tony Aiello, who signed off Wednesday after 24 years at WCBS in New York. The beloved veteran reporter told TheWrap that he received more than 600 emails and social media messages from viewers following news of his departure. “There’s no doubt that our audience likes familiar faces who know the communities they cover,” Aiello said. “Veterans know who to reach out to, and more importantly, the people they reach out to get back to them.” More than 100 employees across CBS’ local stations are set to depart in the coming months, Status reported Thursday . TheWrap has not independently confirmed that figure. A CBS Stations spokesperson did not immediately respond to TheWrap’s request for comment. The departures come as Skydance seeks at least $6 billion in annualized savings within three years following its acquisition of Warner Bros. Discovery. Aiello, who turns 64 in March, said his decision to accept the buyout was personal and had nothing to do with his assessment of the industry’s future. “The offer worked for me, and so I took it,” he told TheWrap. “41 years in local news, that’s a lot of crime scenes and snowstorms. I gave the industry a full measure of my professional devotion!” Among those departing Friday is veteran CBS Colorado investigative reporter Brian Ma
 
-### Gia Coppola to Direct Golightly Starring Lily Collins as Audrey Hepburn
-Fri, 04 Dec 2026 16:00:00 +0000 — https://www.thewrap.com/creative-content/movies/gia-coppola-to-direct-golightly-starring-lily-collins/
+### Power Women Summit 2026 Portrait Studio: Desi Lydic, Dale Dickey and More Industry Leaders Strike a Pose Photos
+Fri, 04 Dec 2026 22:10:41 +0000 — https://www.thewrap.com/culture-lifestyle/culture/power-women-summit-2026-portrait-studio-photos/
 
-Gia Coppola has been tapped to direct Golightly, a film about the making of Breakfast at Tiffany s starring Lily Collins as Audrey Hepburn. Golightly will follow the legendary actress and fashion icon as she brings the 1961 romantic comedy classic “Breakfast at Tiffany’s” to life, a description for the film reads. Olivia Milch will pen the adaptation based on an initial screenplay by Alena Smith. Brian Grazer, Jeb Brody and Justin Wilkes will produce for Imagine Entertainment, with Marc Gilbar serving as executive producer and Joyce Choi overseeing development. Collins, Charlie McDowell and Alex Orlovsky will produce for Case Study Films alongside Scott LaStaiti. Sam Wasson and Brandon Millan will executive produce for Felix Farmer Productions. Michael Shamberg will also executive produce. Limited time &ndash; 75% off Cyber Sale Get unlimited access to TheWrap. $ 1 /week $52 billed annually &middot; Ends Dec. 31 Subscribe now Already a subscriber? Sign in Coppola made her directorial debut with 2013 s coming-of-age film Palo Alto. Her 2024 drama, The Last Showgirl, garnered lead Pamela Anderson a Golden Globe nomination for Best Actress in a Drama Motion Picture. Coppola is the granddaughter of legendary filmmaker Francis Ford Coppola. Golightly is named after Holly Golightly, Hepburn s iconic character in Breakfast at Tiffany s. The film netted Hepburn a Best Actress Oscar nod, and was also nominated for Best Screenplay – Based on Material from Another Medium, Best Art Direc
+Desi Lydic, Zazie Beetz, Ziwe and Dale Dickey were among the stars who stepped in front of TheWrap’s camera at the 2026 Power Women Summit, where actors, creators and entertainment leaders gathered Tuesday at The Maybourne Beverly Hills for a day celebrating the women shaping the industry. TheWrap’s exclusive portrait studio captured some of the event’s featured participants, including “The Daily Show” host Lydic, “Nocturne” star Beetz, comedian and television personality Ziwe and “Widow s Bay” Emmy nominee Dickey. They were joined by a wide-ranging group of talent that included “House of the Dragon” star Emma D’Arcy, “Shrinking” star Jessica Williams, “Nobody Wants This” actor Justine Lupe, “St. Denis Medical” star Wendi McLendon-Covey, “P-Valley” creator Katori Hall and star Gail Bean. Presented by Starz, the summit additionally featured conversations spanning film, television, business, politics and the creator economy. Entrepreneur Emma Grede, ESPN host Malika Andrews, “The Devil Wears Prada 2” producer Wendy Finerman and Foxxhole Productions president Corinne Foxx were among the other influential participants. See the portraits of the stars and industry leaders who joined TheWrap for this year’s Power Women Summit. (Photography by Alyson Aliano for TheWrap) Desi Lydic , Host, The Daily Show (Photography by Alyson Aliano for TheWrap) Emma D Arcy, Actor, House of the Dragon (Photography by Alyson Aliano for TheWrap) Emma D Arcy, Actor, House of the Dragon (Photography by A
 
-### Jimmy Fallon Startles Audience With NSFW Joke About Finishing First
-Fri, 04 Dec 2026 15:58:30 +0000 — https://www.thewrap.com/creative-content/tv-shows/jimmy-fallon-startles-audience-nsfw-joke/
+### How Spike Lee, Shrinking and Mel Brooks Influenced 4 Animated Shorts
+Fri, 04 Dec 2026 22:00:00 +0000 — https://www.thewrap.com/industry-news/awards/wrap-screening-series-animated-shorts-2026/
 
-Jimmy Fallon doesn t always make NSFW jokes, but when he does, they tend to take his audience by surprise. Such was the case on Thursday night, when he startled everyone even his own assistant Steve Higgins with a punchline about finishing first. The joke came during the NBC host s monologue, as he highlighted a horse at Churchill Downs, who won a race after being the biggest long shot. The animal s name? Mr. Mmmm. Fallon then played a series of clips from the race, in which the commentators had to very seriously narrate the moves of Mr. Mmmm. It s not often you hear the announcer finish before the horse, Fallon quipped. The punchline drew a very immediate reaction from Higgins, who called out Oy! multiple times. Meanwhile, the audience let out a chorus of audible ohs. Elsewhere in his monologue, the Tonight Show host poked fun at Trump s National Christmas Tree Lighting, which he joked included songs like Deck the Halls, Jingle Bells, and I Saw Mommy Kissing Jensen Huang. The best part was when Trump recited the 12 Days of Christmas using animals from his cognitive tests: 12 grizzly bears, three penguins, two elephants, and a raccoon in a palm tree!' Fallon joked. That said, the host did pick out an awkward moment from the tree lighting. It was a great night, although it got awkward when Trump refused to light the tree until the entire crowd donated to his ballroom, Fallon quipped. Two easy payments of $10 million. But the tree will be up for a month and then put through a w
+Two children fighting for their friendship during South African apartheid. A woman hiding under the hills of her home. A man shrinking into nothingness. A guy trying to spend just a few minutes away from his phone. These topics provide the basis for a collection of the animated short films that hit the circuit in 2026 — some of which were influenced by talent like Spike Lee, Mel Brooks and Dionne Warwick, as well as, in one case, the Apple TV series “ Shrinking .” “I saw a billboard for the Apple TV show ‘Shrinking,’ and I thought, ‘I wonder if that’s about a guy seeing a shrink because he’s shrinking,’” said David Ferrier, writer-director of “Beyond Measure,” in a discussion that was part of TheWrap Screening Series . “Then the metaphor struck.” At the center of “Beyond Measure,” a father tries to care for his newborn daughter after being afflicted by a mysterious disease that renders him smaller and smaller as days go by — a clear allegory for life-threatening illness ripping a parent from their child. “The film is kind of me telling myself everything is going to be OK, because it’s a thing I’ve spent so much time thinking about and rationalizing and trying to be OK with — and trying to be OK that you can’t be OK with it,” Ferrier said. “My mother passed away, and I had cancer when I was 22. I’m good now. It was well over a decade ago now, but the film is like a father-daughter thing. I wanted it to be fictional … where I land with it is this concept of surrender and laughi
 
-### Doomsday Sneak Peek: Robert Downey Jr. and Pedro Pascal Promise A Greater Plan
-Fri, 04 Dec 2026 15:42:38 +0000 — https://www.thewrap.com/creative-content/movies/avengers-doomsday-sneak-peek-robert-downey-jr-pedro-pascal-gma/
+### GLAAD President Sarah Kate Ellis Says Hollywood Actually Needs to Step Up to Protect LGBTQ Storytelling
+Fri, 04 Dec 2026 21:54:07 +0000 — https://www.thewrap.com/culture-lifestyle/culture/glaad-sarah-kate-ellis-lgbtq-representation-in-hollywood-media/
 
-It s beginning to look a lot like Doomsday, as Disney is offering another quick glimpse at the Avengers sequel ahead of its theatrical release later this month. Robert Downey Jr., Pedro Pascal, Letitia Wright and Anthony Mackie sat down for a Good Morning America interview in Brazil on Friday, introducing a short sneak peek at their movie featuring Thor, Victor von Doom and Reed Richards. Did you do this? Victor, did you do this? Answer me, Victor! Mister Fantastic demands, to which Doctor Doom responds: There is a greater plan. Elsewhere in their interview, GMA co-host Sam Champion asked the stars what it s like promoting a movie they haven t even fully seen themselves apart from Downey Jr., that is. Contractually, I like to keep all my co-stars in the dark, RDJ joked. No, it just wound up that I was able to. People have been all over the place promoting other things in other parts of the world. So far, so good. I m excited, Wright added, while Pascal agreed, I loved it. Mackie, meanwhile, admitted it s pretty big, bigger than I thought it would be. Directed by Anthony Russo and Joe Russo, the fifth Avengers movie will unite dozens of characters from throughout the Marvel Cinematic Universe/Multiverse as they team up and stand together to prevent, well, doomsday. It will include fan-favorites from the Avengers, Wakanda, the New Avengers, the Fantastic Four the X-Men and much, much more. The countdown is on for Avengers: Doomsday, in theaters Dec. 18. The post Doomsday Sneak 
+GLAAD President and CEO Sarah Kate Ellis urged Hollywood and those in the media to continue telling LGBTQ stories in order to combat anti-queer rhetoric ahead of the 2028 political cycle. What comes on the screen tells you what s important and who belongs and that s a lot of power, she said at the non-profit s Tidings holiday party in Beverly Hills on Wednesday night. Citing GLAAD s own internal studies and polling , Ellis revealed that the average American currently consumes 12.8 hours of media a day, up from 12 hours in 2025. Every scroll, stream and broadcast is a battleground today for truth, dignity and empathy. Amid relentless attacks over the last two years, GLAAD is the only organization monitoring every minute of those 13 hours to drive 100% acceptance for our community. We ve created a modern media playbook to meet them right where they are. We ve built an infrastructure of over 100 creators and 50 podcasters across comedy, gaming, sports and faith, weaving authentic LGBTQ stories into content that audiences already trust. We created a first-of-its-kind AI agent that debunks social media misinformation in real time, she explained. There s 41% of the American population that lives in this movable middle area. That s 108 million people who are good on some things with the LGBTQ community and not so good on other things, and that s who we target in our communications, Ellis further noted. We have to remember that as trust in institutions wanes, people now spend seven t
 
-### Chris Hemsworth Dodges Ambusher and Shields Reporter on Doomsday Carpet
-Fri, 04 Dec 2026 14:54:02 +0000 — https://www.thewrap.com/culture-lifestyle/culture/chris-hemsworth-ambushed-doomsday-carpet/
+### Tomi Adeyemi Walks Back ‘Children of Blood and Bone’ Opposition: ‘I’m Proud of the Project’
+Fri, 04 Dec 2026 21:10:53 +0000 — https://www.thewrap.com/creative-content/movies/tomi-adeyemi-apologizes-for-children-of-blood-and-bone-criticism/
 
-Chris Hemsworth was ambushed by a man at an international Avengers: Doomsday event this week, but the actor swiftly sidestepped him, and protected the reporter he was speaking to in the process. The moment came during an event on Australia’s Gold Coast, as Hemsworth was chatting with Angela Bishop, the Entertainment Editor at the Aussie outlet Network 10. As they were speaking, the camera briefly shook, before Hemsworth suddenly began saying Woah, woah, woah. The actor swiftly stepped aside and took Bishop with him, as security and a fellow reporter wrestled the man to the ground. Thank you for saving my life just then, Bishop said with a laugh. Hemsworth brushed off his response, arguing he didn t do as much as he should ve, and repeatedly checking in on Bishop. The reporter admitted she was shaken, but fine, before using the moment to joke about how much fans love Doomsday and Hemsworth. I think that was affection, I m not sure, Hemsworth joked. Interesting version. Yeah. Sorry about that. The actor immediately noted he wished he d done more, but Bishop assured him he did just fine. Bishop reported that some fans behind the fence were hurt when the man jumped over, and offered some information on him. I believe he s done this at a couple of other events for a couple of other big stars overseas, she said. Though he wasn t identified by name by News10, other Australian outlets and some fans identified the ambusher as Johnson Wen, the same man who hopped a barricade at the Sin
+Children of Blood and Bone author Tomi Adeyemi walked back her vocal opposition to Paramount Pictures adaptation of her 2018 novel after previously saying she would never watch the film. On Friday, Adeyemi shared an Instagram apology , saying she had attended a friends-and-family screening of the film. In the post, she thanked her supporters and added that the triumph is bigger than what it took to get here. The author spoke out several times against the film s production earlier this year, claiming the experience was so disastrous that she was still being antagonized behind the scenes and had suffered such severe somatic pain and so many panic attacks. However, in her Friday post, Adeyemi said she was proud of the end result and apologized for detracting from the power of this moment. Last week I got to watch the culmination of a 12-year journey on the big screen with my family and the team who have stood by me and this film from the very beginning, she wrote. My loved ones have been big in helping me reflect on this moment, and ultimately this history making triumph is bigger than what it took to get here. I’m proud of the project, feeling grateful we’re all coming back together to support the film, and genuinely sorry for detracting from the power of this moment. Shoutout to every member of the cast, crew, and studio for bringing this world to life and carrying it across the finish line. You killed it, she continued. Can’t wait for the world to experience this magic soon! 
 
-### News Corp Ends Legal Battle With Brave Over AI Copyright Claims
-Fri, 04 Dec 2026 14:23:33 +0000 — https://www.thewrap.com/industry-news/public-policy-legal/news-corp-brave-ai-copyright-lawsuit-dismissed/
+### Ron Perlman Torches John Wayne Airport Cancel Culture Renaming: Never Kowtow
+Fri, 04 Dec 2026 20:46:13 +0000 — https://www.thewrap.com/culture-lifestyle/culture/ron-perlman-torches-john-wayne-airport-cancel-culture-renaming/
 
-News Corp and search engine company Brave Software have agreed to end their legal battle over the alleged unauthorized sale of copyrighted journalism to artificial intelligence companies, closing one chapter in the publishing industry’s fight to get paid for its reporting by the tech industry. In a Wednesday court filing obtained by TheWrap, Brave, News Corp and its subsidiaries agreed to dismiss all claims and counterclaims with prejudice, meaning those claims cannot be brought again. The case was formally closed Thursday in the U.S. District Court for the Northern District of California. The filing did not disclose whether the agreement involved financial compensation or a content licensing deal. News Corp and Brave did not immediately respond to TheWrap’s requests for comment. The case ends without a ruling on whether Brave’s use of copyrighted journalism constituted fair use, a key legal defense for tech companies facing copyright lawsuits from publishers. Brave still faces similar allegations from four other major U.S. newspapers. The dispute dates back to February 2025, when News Corp, the parent company of The Wall Street Journal and New York Post, sent Brave a cease-and-desist letter over its alleged unauthorized use of the company’s reporting. Brave responded by suing News Corp the following month, arguing that its search practices were protected under the fair use doctrine. The parties agreed to dismiss that lawsuit without prejudice in June 2025, allowing them to r
+Ron Perlman torched Orange County as it set in motion the renaming of its John Wayne Airport, telling them to never kowtow. On Thursday s episode of Piers Morgan Uncensored, the Sons of Anarchy alum came on and blasted the very idea that Orange County could rename the John Wayne Airport to something else. The vote to rename went into effect on Dec. 1, but it has caused heaps of upheaval in the following days. “This whole John Wayne thing … if it was 1920 and the situation with the internet and social media and everybody getting butthurt about absolutely f king everything that they want to get butthurt about, we would have never seen Ernest Hemingway,” he said. “We would never have seen Frank Sinatra. All of my heroes, all of the greatest people that have ever walked this earth are really flawed people and they wouldn’t survive in this culture.” When asked what he thought people should do about the proposed name change, Perlman did not mince his words. Grow a f king pair, Perlman said. Call the airport whatever you want to call it. Never kowtow to the people who are trying to drag you down to their level. The Orange County Board of Supervisors voted along party lines to restore the facility’s former name, Orange County Airport, amid renewed scrutiny of racist comments Wayne made in a 1971 Playboy interview, in which he expressed support for white supremacy and defended the seizure of Native American land. The decision bothered many, including President Donald Trump. He was qui
 
-### Byron Allen s BuzzFeed to Launch First Branded Free, Ad-Supported Streaming Service
-Fri, 04 Dec 2026 14:00:00 +0000 — https://www.thewrap.com/media-platforms/streaming/buzzfeed-tv-streaming-service-byron-allen-local-now-launch/
+### Are Podcasts Still Worth Investing In?
+Fri, 04 Dec 2026 20:08:09 +0000 — https://www.thewrap.com/commentary-analysis/columns/are-podcasts-still-a-valuable-investment-the-ledger/
 
-Byron Allen s LocalNow is teaming up with BuzzFeed to launch its first branded free, ad-supported streaming service on Dec. 11. BuzzFeed TV, which spans a total 13 platforms, offers 765 channels from major networks and studios, including CBS, NBC, FOX, CNN, Skydance, Lionsgate and other major FAST partners, as well as tens of thousands of movies and television shows on demand. It will also deliver 223 localized BuzzFeed City channels, providing local news, weather and sports tailored to each viewer’s personal zip code. BuzzFeed Studios will deliver free original movies and series, popular videos from BuzzFeed’s signature video franchises, culinary content from Tasty, and news and lifestyle coverage from HuffPost. In addition to giving BuzzFeed immediate free streaming scale, the move connects over 75 million monthly active users and more than 700 million social media followers the company reaches across BuzzFeed, HuffPost, BuzzFeed Celeb, BuzzFeed Unsolved, Cocoa Butter, Tasty and more with Local Now’s fully established distribution footprint. I am proud to say BuzzFeed is going into free-streaming with the highest quality of content. Most companies need years to get into the living room. BuzzFeed TV is there on day one and forever,” Allen said in a statement. “For the first time, 700 million-plus social media followers who go to BuzzFeed, HuffPost, and Tasty for content every day can access premium content on our free-streaming platform – as well as super hyper-localization 
+In this week s The Ledger column: Podcast assets are still hot with a couple of new deals being announced this week. A look at legendary investor Warren Buffett’s successful history of media bets. Tough times are likely to continue for the cable industry. A third-quarter increase in pay-TV subscribers is likely to be short lived, while pressure on the broadband business from telcos and satellite is expected to continue. THE DEEP DIVE Acast CEO Gregory Glenday Are Podcasts Sound Investments? Podcasts have been a hot sector for more than a year now, but a few recent deals show they haven t lost their sizzle. Just this week, podcast platform Acast agreed to buy podcastcompany Libsyn in a deal that valued it at $103 million, while Audioboom acquired Sonoro, a Spanish-language podcast network in a deal worth as much as $29 million. In June, James Murdoch’s Lupa Systems acquired assets from Vox, including the Vox Media Podcast network, in a deal valued at $300 million. And in February, Fox’s Red Seat Ventures acquired Supercast, a podcast creator subscription platform. A series of recent deals turned up the volume on podcast M&A activity. Valuations have been rising, according to Bart Spiegel, a partner at PwC. The firm expects U.S. podcast ad revenues to top $3 billion by 2030. At Spotify, podcasting has gone from a money loser to a profitable business, with margins expected to grow from 20% to 40%, according to analyst Robert Fishman of MoffettNathanson. The interest in podcasts 
 
-### Film Financing 101: Solving the Funding Puzzle
-Fri, 04 Dec 2026 14:00:00 +0000 — https://www.thewrap.com/creative-content/movies/film-financing-101-solving-the-funding-puzzle/
+### All About That Ubiquitous Coat John Turturro Wears in The Only Living Pickpocket in New York
+Fri, 04 Dec 2026 20:00:00 +0000 — https://www.thewrap.com/industry-news/awards/only-living-pickpocket-in-new-york-john-turturro-coat-costume-designer-interview/
 
-In this installment, we navigate the thorny world of film financing. Financing is the big hurdle between every filmmaker and their creative vision. And for a first-time filmmaker, it can seem like a daunting task. On top of the long list of jargon and myriad sources of funding, the fracturing of pop culture has eliminated the old systems of film and TV distribution, and the banks, financiers and studios that fund projects are still in the midst of figuring out how to make their money back in a world where linear TV and physical home media are well into their decline. Of course, it would be great to have a major studio handle all of that financing. But for the vast majority of filmmakers, figuring out how to get the required money for their script requires a wide array of options that include banks, financing deals with indie producers, grants, tax credits, and sometimes, crowdfunding. And all of it with the realization that the vast majority of films do not turn a profit. The other hard truth is that there is no step-by-step formula for the bespoke process of film financing. Every movie has different budgetary needs, and every film has different advantages, whether it is location, tax credits or simply the personal connections a filmmaker has to people who can write a check or know how to make the most out of every dollar. This edition is about teaching you your options as a filmmaker. And the more you know about the options available, and the needs and potential audience of 
+Costume designer Cailey Breneman was recently working on the set of an upcoming Nicole Kidman series called Discretion when she was approached by a man from the camera crew she’d never spoken to before. He said, earnestly, “Do you know where I can get the coat that John Turturro is wearing in the Pickpocket movie?” The camera guy was referring to the salt-and-pepper gray wool piece that fits Turturro like a holy vestment in The Only Living Pickpocket in New York, in which the veteran actor gives an acclaimed performance as a petty thief. Turturro wears the overcoat for all but a few minutes of the film’s running time. And as Breneman explained, the garment’s origin story begins with an unexpected fashion model in Italy. John Turturro walks the Zegna fashion show in Milan, 2025 (Pietro D Aprano/Getty Images) “We were talking about a brown, double-breasted peacoat for John,” she said. “But before we started the full prep stage, John actually walked the runway for Zegna in Milan, wearing a salt-and-pepper gray coat with a big fur collar. [Director Noah Segan] and I were texting each other and losing our minds over the amazing photos of John in that coat. It became a huge evolving process, and someone from John’s team reached out to Zegna on behalf of the movie to see if they would make us a custom version, inspired by the one he wore on the runway. It’s important to John that he not repeat outfits from other movies, and he had never worn salt and pepper. So it all came together 
 
-### House Committee to Hold Hearing on Federal Film Tax Incentive Next Week
-Fri, 04 Dec 2026 06:23:29 +0000 — https://www.thewrap.com/industry-news/public-policy-legal/house-committee-to-hold-hearing-on-federal-film-tax-incentive-next-week/
+### Paramount Skydance Sued for Alleged Data Breach Impacting Thousands of Employees
+Fri, 04 Dec 2026 19:50:20 +0000 — https://www.thewrap.com/industry-news/public-policy-legal/paramount-class-action-lawsuit-over-alleged-data-breach/
 
-The bipartisan Motion Picture, Television and Entertainment Revitalization Act that stalled in a lame duck session now has some movement. Late Thursday, Rep. Jason Smith (R-MO) announced via press release that the House Ways and Means Committee will hold a hearing on the state of domestic film and television production and relevant federal tax policy considerations” next Thursday. The hearing is set for 10 a.m ET on Dec. 10 and will be livestreamed via the committee website . In order to spur domestic productions, the tax credit would create a federal transferable tax credit of 20% to 30% on qualified U.S. labor costs for eligible film and television productions. The bill has bipartisan support. Last month, President Trump reiterated his support for the film tax credit, acknowledging the lack of momentum but assuring that meetings are being set up to GET THIS DONE. California s Sen. Adam Schiff and Rep. Laura Friedman, both Democrat co-sponsors on the bill, followed suit, noting that there is still strong support for the tax credit in both parties and saying that Congress shouldn t wait until next year, when their party will take significant majorities, to take up the incentive. With time running out, both lawmakers and filmmakers are hoping for renewed momentum. On Wednesday, Directors Guild of America President Christopher Nolan and National Executive Director Russell Hollander urged Congress to pass the federal film tax credit introduced to legislature earlier this fall in
+A class action lawsuit was filed against Paramount Skydance Corporation Thursday accusing the company of a data breach that exposed thousands of employees personal data, according to legal documents reviewed by TheWrap. Among the allegedly leaked data, nearly 99,000 employees directory information was exposed with 47,935 employee payroll and pension records, identity records, social security numbers and dates of birth at risk. “We have not been formally served, but we are reviewing the allegations in the complaint,” said a spokesperson for parent company Skydance in a statement. The leak took place Nov. 26 when cybercriminal group Inception claimed to have stolen the data. The group claimed to have stolen approximately 5.9 terabytes of Paramount data, giving the company 24 hours to contact them before making it publicly available to download. Reynold Supoint, a former CBS News employee who worked as an IT manager in Manhattan from approximately March to October 2026, brought forward the class action suit. The lawsuit seeks to represent current and former Paramount employees whose personally identifiable information was allegedly compromised. Inception also claimed it stole master key art for Paramount’s movie and TV slate next year across Paramount+, Showtime, BET, MTV, guild residuals ledgers and an accounting report showing financial transactions recorded in CBS’s ledger broken out by individual deals. That information was not detailed in the class action lawsuit. The lawsu
 
 ## Collider
 
-### NCIS Is Officially No. 1 on Streaming
-Fri, 04 Dec 2026 16:15:12 GMT — https://collider.com/ncis-origins-new-york-fall-finale-streaming-success-paramount-plus-december-2026/
+### 6 Must-Read Books for Fans of Christopher Nolan
+Fri, 04 Dec 2026 23:21:12 GMT — https://collider.com/books-for-christopher-nolan-fans/
 
-It's that time of year when network television heads into its winter break, and several fan-favorite shows have already announced their fall finale schedules . The NCIS franchise is among them, having revealed last month when three of its four ongoing series will wrap up for the year. NCIS , NCIS: Origins , and the newcomer NCIS: New York will all air their fall finales on December 8, then return on January 12. As for the fourth spin-off, NCIS: Sydney, which aired its Season 3 finale in May, it will return for Season 4 on January 26.
+Christopher Nolan made me afraid of a spinning top. Think about how ridiculous that is. An ordinary object, barely worth a second glance, becomes the difference between a man accepting his happiness and questioning his entire existence. That's the sort of storytelling I can't resist. Give something apparently insignificant enormous emotional consequences, and suddenly I'm studying every detail like my life depends upon it.
 
-### ‘Avengers: Doomsday’ Directors Reveal the Secret Behind Marvel’s Biggest Crossover
-Fri, 04 Dec 2026 16:00:12 GMT — https://collider.com/avengers-doomsday-russo-brothers-cast-family-story/
+### Netflix’s ‘American Primeval’ Director Reveals How His Hit Western Led to a Massive New World War II Epic
+Fri, 04 Dec 2026 23:20:08 GMT — https://collider.com/the-mosquito-bowl-peter-berg-interview/
 
-One of the most impressive things Anthony and Joe Russo managed to do with Avengers: Infinity War was to take characters we'd spent the better part of a decade getting to know and put them in situations with people they'd never met before. There was something quite wonderful about watching Thor interact with the Guardians of the Galaxy , particularly given how much Thor and Rocket had in common at that point in their respective lives, and it's those smaller moments between characters that tend to get overlooked when we talk about the sheer scale of the movie. With Avengers: Doomsday , the Russos have an altogether different challenge on their hands, given that some of the characters they're bringing together have spent more than two decades living in entirely different cinematic universes.
+Peter Berg is one of the most exciting action filmmakers working in the industry today. The Friday Night Lights director is something of a cult classic machine, having previously helmed beloved classics like Hancock , Lone Survivor , Patriots Day , and has even dabbled in TV with Netflix 's smash-hit Western, American Primeval . It's no wonder he's been chosen to take on Taylor Sheridan 's Call of Duty movie, and his newest movie feels like the perfect stepping stone into that ambitious project.
 
-### Alan Ritchson Has a Brutal Warning for ‘Reacher’ Season 5 Fans
-Fri, 04 Dec 2026 15:28:28 GMT — https://collider.com/reacher-season-5-filming-status-alan-ritchson-update/
+### 'The X-Files' Forgotten Spin-Off Is Officially Getting a Revival
+Fri, 04 Dec 2026 23:15:12 GMT — https://collider.com/the-x-files-spin-off-millenium-reboot-chris-carter/
 
-There aren’t many action stars in 2026 who carry as much weight as Alan Ritchson , both literally with his massive stature, and figuratively with his draw, especially on streaming. Just in the last few days, Ritchson took to Prime Video to debut his new holiday action movie with Arnold Schwarzenegger , The Man with the Bag , which has already landed in the top 10 in more than 25 countries. Earlier in the year, Ritchson starred in other action thrillers like Runner and Motor City , and though neither exploded at the box office, both have done well on streaming. Although fans continue to watch Ritchson’s new movies on streaming, his newfound stardom can all be traced back to his role in Prime Video’s hit action series, Reacher , which is based on Lee Child ’s collection of Jack Reacher novels.
+The X-Files is getting a highly anticipated reboot from Ryan Coogler , which is expected to premiere sometime next year. While the Hulu reboot will center on a new cast and characters, there's a chance that OG stars David Duchovny and Gillian Anderson could also appear . Nothing is certain for now, though, but as we await more details on Coogler's reboot, original series creator Chris Carter has dropped a massive update on the larger X-Files universe.
 
-### 'Abbott Elementary' Officially Recruits 2 TV Veterans for a Major Fall Finale Reveal
-Fri, 04 Dec 2026 15:20:03 GMT — https://collider.com/abbott-elementary-season-6-jacob-parents-kristin-davis-dylan-mcdermott/
+### Win Tickets to Our Early Screening of Robert Eggers' 'Werwulf' in NYC
+Fri, 04 Dec 2026 23:00:55 GMT — https://collider.com/werwulf-robert-eggers-screening/
 
-In less than a week, ABC' s most-watched sitcom, Abbott Elementary , will air its fall finale before taking its scheduled month-long winter break , which ends on January 13. The episode, "Parents", airs on December 9 at 8:30 p.m. and, as its title implies, will feature a surprising yet long-awaited parent reveal.
+The dead of winter is coming, and that can only mean one thing: Robert Eggers ’ newest feature, Werwulf , is racing into theaters this month. If you can’t wait until December 25, Collider is thrilled to announce that we’re partnering with Focus Features to offer our readers the opportunity to see the film over a week early at a special fan screening event. Read on for the full details on how you can enter for your chance to win tickets!
 
-### Titus Welliver Says ‘Bosch’ Fans Were “Ripped Off” by ’Legacy’s Cancellation
-Fri, 04 Dec 2026 15:00:12 GMT — https://collider.com/titus-welliver-bosch-legacy-cancellation-fans-ripped-off/
+### Win Tickets to Our Early 'Pendulum' Screening With Cast and Director Q&A
+Fri, 04 Dec 2026 22:55:51 GMT — https://collider.com/pendulum-screening-jena-malone-mark-heyman-q-and-a/
 
-Harry Bosch has spent much of his life telling people that closure is a myth, although you'd imagine the circumstances under which Titus Welliver said goodbye to his own television series have given him an altogether different appreciation of that sentiment. What was so frustrating about the cancellation of Bosch: Legacy was that, for the first time in 10 seasons of watching Welliver play Harry, we were getting an idea of what the world of law enforcement might look like with all three members of its central cast working in different capacities. We'd gotten to see Mimi Rogers ' Honey Chandler become district attorney, while Madison Lintz 's Maddie was still in the infancy of her career with the LAPD . There was an awful lot of mileage left in those three characters.
+It’s the happiest season of all, but that doesn’t mean horror lovers should have to compromise at the theaters. In just a few short weeks, Robert Eggers ’ Werwulf will unleash on cinemas, and not too long after, we’ll ring in the New Year with the feature directorial debut of Black Swan screenwriter Mark Heyman , the star-powered Pendulum . Before this psychological horror hits the big screen, though, Collider is proud to announce that we’re partnering with Vertical to offer our readers the chance to attend an advanced screening of the movie, followed by an exclusive Q&A with the writer-director and star Jena Malone ( The Boroughs, The Hunger Games franchise).
 
-### Jason Statham Officially Returns to the Hive in First Look at ‘The Beekeeper 2’
-Fri, 04 Dec 2026 15:00:12 GMT — https://collider.com/the-beekeeper-2-jason-statham-image/
+### 3 Best Movies on Prime Video To Watch This Weekend (Dec 5-6)
+Fri, 04 Dec 2026 22:48:12 GMT — https://collider.com/best-prime-video-movies-watch-weekend-december-5-2026/
 
-One of the more amusing things about Jason Statham 's The Beekeeper was that, having spent much of his professional life working for a clandestine government organization known as the Beekeepers, Adam Clay decided that what he wanted to do with his retirement was actually keep bees. Of course, it turned out that there was quite a bit of crossover between his two professions, and much of what Clay told us about the inner workings of a beehive went some way toward explaining the rather uncompromising approach he took to dealing with those who threatened the people around him. And given where Clay ended up taking his fight in the first movie, there was always going to be quite a bit of scope for exploring the organization that trained him. Fortunately for those of us who enjoyed watching Statham work his way through an entire criminal enterprise in the space of 105 minutes, we're getting another outing with Clay in January.
+This weekend in theaters, The Hunger Games: Sunrise on the Reaping is set to take home the box office crown once again as it hunts down the $500 million mark. But it will face new competition from familiar and new faces. The Pedro Pascal -led Behemoth! and the Christmas actioner Violent Night 2 are new titles in Tinseltown, but the re-release of the highest-grossing film in domestic box office history, Spider-Man: Brand New Day , poses the biggest threat. But what about the best of film from the comfort of your own couch? With that in mind, here's a look at three Prime Video movies you should watch this weekend .
 
-### ‘Tracker’ Officially Airs Final Episode of 2026 This Sunday, But There’s a Catch
-Fri, 04 Dec 2026 14:55:56 GMT — https://collider.com/tracker-season-4-fall-finale-december-6-2026-new-airtime-return-date/
+### Tobey Maguire’s Spider-Man Officially Sets Return Ahead of ‘Avengers: Doomsday’
+Fri, 04 Dec 2026 22:45:12 GMT — https://collider.com/tobey-maguire-spider-man-sam-raimi-lego-2027-avengers-doomsday/
 
-CBS has had a plethora of shows blossoming under its banner in the last few years, but not many have succeeded at the same rate as Tracker . Starring Justin Hartley in every episode and featuring other guest stars like Jensen Ackles and Josh Holloway , Tracker has become one of CBS’ most coveted properties. The first season of Tracker hit the air at the start of 2024, and CBS has released three new seasons of the show after Season 1, and it isn’t expected to go anywhere anytime soon. A few months before the premiere of Season 4, when filming on the new season was about to get started, CBS announced that the entire production for Tracker was being moved to Los Angeles starting with Season 4 — the first three seasons were all filmed in Vancouver.
+For all the criticism leveled at Sam Raimi 's Spider-Man 3 over the last 19 years, it's fair to say that the movie has afforded us rather more entertainment in the intervening years than some considerably better Marvel movies. There can't be many people who grew up watching Tobey Maguire as Peter Parker who haven't attempted his little dance from the third movie at some point in their lives. It was also lovely to see Maguire and Willem Dafoe share the screen again in Spider-Man: No Way Home , given that there was still quite a bit of affection for Norman Osborn on Peter's part despite everything he'd put him through. And just in time for another Marvel movie that'll see us revisit some familiar faces, two of Raimi's movies are getting a little more love from LEGO .
 
-### Tom Cruise’s Latest Movie Officially Becomes the Biggest Box Office Bomb in History
-Fri, 04 Dec 2026 14:00:12 GMT — https://collider.com/digger-tom-cruise-biggest-box-office-bomb-250-million-loss/
+### ‘Rick and Morty’ Meets ‘Futurama’ in BritBox’s 12-Part Sci-Fi Cult Classic
+Fri, 04 Dec 2026 22:41:12 GMT — https://collider.com/red-dwarf-britbox-rick-and-morty-meets-futurama/
 
-When Tom Cruise decided to make his first movie following the conclusion of his Mission: Impossible series with Alejandro González Iñárritu , there was every reason to be excited about what the two of them might accomplish together. We'd spent much of the previous 15 years watching Cruise put himself through increasingly ridiculous things in the name of entertaining us, but there was a time when we were just as accustomed to seeing him work with the likes of Paul Thomas Anderson and Stanley Kubrick . Unfortunately, having played a man who'd spent much of his adult life saving the world from impending catastrophe, Cruise has now made a movie about a man trying to avert a catastrophe of his own making. And there's quite a financial catastrophe for Warner Bros . to contend with as a result.
+When the British sci-fi comedy Red Dwarf first aired in 1988, a lot of people thought it was a punchline. The sets were wobbly, the lighting was harsh, and the premise sounded like something cooked up on a napkin during the last call at a pub: a lazy slob, a hologram of his dead bunkmate, and a humanoid cat floating through deep space on a mining ship three million light-years away from Earth. It was a sitcom dressed like sci-fi with an unapologetically scrappy BBC look .
 
-### ‘Nocturne’ Stars Tease a “Big Reveal” in the Apple TV Thriller’s Final Episodes
-Fri, 04 Dec 2026 14:00:12 GMT — https://collider.com/nocturne-apple-tv-finale-reveal-tease-liev-schreiber-zazie-beetz/
+### Forget ‘The Odyssey,’ Spider-Verse Duo’s Sci-Fi Hit Is Officially the Best Movie of 2026
+Fri, 04 Dec 2026 22:15:12 GMT — https://collider.com/project-hail-mary-best-film-of-2026-the-national-board-of-review/
 
-Editor's note: The following contains spoilers for Nocturne, Episode 7.
+2026 has been a rollercoaster for movies in theaters, delivering some of the most noteworthy box office performances in years. Earlier in the year, Michael and The Super Mario Galaxy Movie broke records with billion-dollar earnings, while Project Hail Mary , though it didn't reach a billion, became Amazon MGM Studios' highest-grossing film of all time . Then in the summer, Spider-Man: Brand New Day and The Odyssey became the year's two highest-grossing films , in first and second place, respectively.
 
-### 3 Elite Netflix Series to Binge This Weekend (Dec 5-6)
-Fri, 04 Dec 2026 13:42:12 GMT — https://collider.com/netflix-shows-binge-weekend-december-5-2026/
+### 3 Best Fantasy-Adventure Movies To Watch on Netflix This Weekend (December 5-6)
+Fri, 04 Dec 2026 22:05:12 GMT — https://collider.com/best-netflix-fantasy-adventure-movies-watch-weekend-december-5-2026/
 
-The return of one of Netflix's steamiest shows has defeated all the streaming competition as November turns to December. The Hunting Wives , an adaptation of the book of the same name by May Cobb , was a huge hit in its first season, with Sophie O'Neil ( Brittany Snow ) and Margo Banks ( Malin Akerman )'s dramatic relationship producing even more must-see twists and turns in this second installment. The second season earned 4.2 million views in its first four days, boosted by the Thanksgiving holiday. But it isn't the only show worth watching on the streamer right now. With that in mind, here's a look at three shows you should binge-watch on Netflix this weekend .
+Few genres go together as perfectly as fantasy and adventure . After all, who doesn't love to go on an exhilarating journey full of peril, set in a fascinating, changing world completely different from everything we know? Fantasy-adventure movies are a favorite of many fans exactly for that reason, producing many incredible and rewatchable movies.
 

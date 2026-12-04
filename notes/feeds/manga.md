@@ -1,6 +1,26 @@
-# Manga — harvested 2026-12-04T16:24:13.094Z
+# Manga — harvested 2026-12-04T23:31:35.228Z
 
 ## Anime News Network
+
+### Webtoon-Based Live-Action Series Nameless Lantern to Debut in 2027
+Fri, 04 Dec 2026 17:15:00 -0500 — https://www.animenewsnetwork.com/news/2026-12-04/webtoon-based-live-action-series-nameless-lantern-to-debut-in-2027/.244467
+
+Actor Jong-hyeop Chae will star in series as king's second son who is known for his handsome appearance, abilities in both literary & martial arts
+
+### Omniscient Reader Wins Grand Prize at 2026 World Webtoon Awards
+Fri, 04 Dec 2026 15:15:00 -0500 — https://www.animenewsnetwork.com/news/2026-12-04/omniscient-reader-wins-grand-prize-at-2026-world-webtoon-awards/.244466
+
+Other winners included: <i>A Man's Man</i>, <i>Formula for Romance</i>, <i>Savior of Divine Blood</i>, <i>Yumi's Cells</i>
+
+### New Live-Action Hana-Kimi Series Casts Manahiro Ishikawa
+Fri, 04 Dec 2026 13:15:00 -0500 — https://www.animenewsnetwork.com/news/2026-12-04/new-live-action-hana-kimi-series-casts-manahiro-ishikawa/.244347
+
+Ishikawa plays Takeshi Kitahanada
+
+### Mashle: Magic and Muscles Volumes 1-9 Manga Review
+Fri, 04 Dec 2026 12:00:00 -0500 — https://www.animenewsnetwork.com/review/mashle/magic-and-muscles/volumes-1-9/.244081
+
+Mash Burnedead has absolutely no magical ability, but he does have something else: muscles. Are muscles and a love for cream puffs enough to survive in an increasingly hostile world?
 
 ### Ai Okaue's Roar: A Star in the Abyss Manga Resumes After Almost 2 Years
 Fri, 04 Dec 2026 11:15:00 -0500 — https://www.animenewsnetwork.com/news/2026-12-04/ai-okaue-roar-a-star-in-the-abyss-manga-resumes-after-almost-2-years/.244358
@@ -42,31 +62,26 @@ Fri, 04 Dec 2026 06:14:31 -0500 — https://www.animenewsnetwork.com/news/2026-1
 
 Ine, KAF perform opening theme
 
-### The Diary of a Middle-Aged Sage's Carefree Life in Another World TV Anime Reveals January 4 Debut in Video
-Fri, 04 Dec 2026 05:54:33 -0500 — https://www.animenewsnetwork.com/news/2026-12-04/the-diary-of-a-middle-aged-sage-carefree-life-in-another-world-tv-anime-reveals-january-4-debut-in-/.244474
-
-More cast, theme song artists also revealed
-
-### Steel Ball Run JoJo's Bizarre Adventure Anime's '4th Stage' Debuts on June 25
-Fri, 04 Dec 2026 05:23:22 -0500 — https://www.animenewsnetwork.com/news/2026-12-04/steel-ball-run-jojo-bizarre-adventure-anime-4th-stage-debuts-on-june-25/.244471
-
-Teaser PV for '4th stage' of anime revealed
-
-### Fudou Fudono's Sagami-san wa Nisemono Manga Gets Live-Action Series
-Fri, 04 Dec 2026 03:07:55 -0500 — https://www.animenewsnetwork.com/news/2026-12-04/fudou-fudono-sagami-san-wa-nisemono-manga-gets-live-action-series/.244454
-
-Series starring Kōshū Hirano, Ayana Taniguchi debuts on January 4
-
-### Akane-banashi Season 2 Anime Debuts on Netflix Worldwide on January 10
-Fri, 04 Dec 2026 00:00:00 -0500 — https://www.animenewsnetwork.com/news/2026-12-04/akane-banashi-season-2-anime-debuts-on-netflix-worldwide-on-january-10/.244455
-
-Series to also stream on ADN, aniverse, Ani-One YouTube, Catchplay, other services
-
 ## Crunchyroll News
 
 _Nothing in the last 48 hours._
 
 ## Anime Corner
+
+### The Dangers in My Heart Season 3 to Stream on HIDIVE in April 2027, English Sub Trailer and Visual Revealed
+Fri, 04 Dec 2026 23:15:00 GMT — https://animecorner.me/the-dangers-in-my-heart-season-3-to-stream-on-hidive-in-april-2027-english-sub-trailer-and-visual-revealed/
+
+The Dangers in My Heart Season 3 will stream exclusively on HIDIVE starting in April 2027, with an English sub trailer and visual revealed.
+
+### The Promised Neverland Releases First New Novel in 6 Years Featuring Stories After Manga's Ending
+Fri, 04 Dec 2026 18:13:30 GMT — https://animecorner.me/the-promised-neverland-releases-first-new-novel-in-6-years-featuring-stories-after-mangas-ending/
+
+The Promised Neverland released its fifth novel in Japan on December 4, 2026, commemorating&hellip;
+
+### Demon Slayer Gets Marugame Udon Collaboration With New ufotable Illustrations and Character-Inspired Menu
+Fri, 04 Dec 2026 17:58:57 GMT — https://animecorner.me/demon-slayer-gets-marugame-udon-collaboration-with-new-ufotable-illustrations-and-character-inspired-menu/
+
+Demon Slayer is collaborating with Japanese udon restaurant chain Marugame Seimen, featuring new illustrations by studio ufotable.
 
 ### The Apothecary Diaries Season 3 Reveals Anime Music Video for Opening Theme by Yorushika
 Fri, 04 Dec 2026 14:55:55 GMT — https://animecorner.me/the-apothecary-diaries-season-3-reveals-anime-music-video-for-opening-theme-by-yorushika/
@@ -112,21 +127,6 @@ Seraph of the End: Vampire Reign manga has officially ended its approximately 14
 Fri, 04 Dec 2026 09:21:13 GMT — https://animecorner.me/blue-box-final-manga-volume-released-alongside-special-trailer-featuring-anime-voice-cast/
 
 Kouji Miura’s Blue Box manga released its 28th and final volume in Japan today on December 4, 2026, along with a special trailer featuring the anime cast.
-
-### STEEL BALL RUN JoJo's Bizarre Adventure 4th Stage Trailer Revealed, Returns June 25, 2027 With New Weekly Episodes
-Fri, 04 Dec 2026 08:46:00 GMT — https://animecorner.me/steel-ball-run-jojos-bizarre-adventure-4th-stage-trailer-revealed-returns-june-25-2027-with-new-weekly-episodes/
-
-STEEL BALL RUN JoJo’s Bizarre Adventure revealed a new teaser trailer for its 4th STAGE, which will begin streaming weekly on June 25, 2027.
-
-### Horimiya Celebrates 15th Anniversary With New Illustrations, Pop-Up Shops in Japan
-Fri, 04 Dec 2026 08:13:45 GMT — https://animecorner.me/horimiya-celebrates-15th-anniversary-with-new-illustrations-pop-up-shops-in-japan/
-
-Horimiya is celebrating its 15th anniversary with a series of pop-up shops in Japan, beginning on December 4, 2026 in Tokyo.
-
-### Senren＊Banka Anime Reveals Teaser Visual, Main Staff and April 2027 Release
-Fri, 04 Dec 2026 06:52:55 GMT — https://animecorner.me/senren%ef%bc%8abanka-anime-reveals-teaser-visual-main-staff-and-april-2027-release/
-
-Senren＊Banka has revealed its first teaser visual and main production staff, along with an April 2027 release date.
 
 ## MyAnimeList News
 

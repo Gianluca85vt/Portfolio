@@ -1,4 +1,4 @@
-# Source feeds — harvested 2026-12-04T16:24:13.094Z
+# Source feeds — harvested 2026-12-04T23:31:35.228Z
 
 Fetched by GitHub Actions, which is not behind the writer's egress proxy.
 One file per category. Each item is what the publisher syndicates in its
@@ -13,10 +13,8 @@ own feed: headline, link, date, and their summary.
 
 Already aired, so a round-up rather than a preview:
 
-- Eurogamer — CD Projekt Red seems to confirm a Witcher 4 showing at next week's The Game Awards
-- Push Square — Here Are the 8 Games That ll Lose to a Gacha Game in The Game Awards Player s Voice
+- GameSpot — Here’s Everything We Know Will Be At The Game Awards This Year (So Far)
 - GameSpot — GTA 6 s Music Will Take Center Stage At The Game Awards
-- GameSpot — The Witcher 4 Fans Might Want To Tune In To The Game Awards Next Week
 
 > **A dated showcase gets two articles, not one.** A preview before it
 > airs, carrying the stream link and the start time in Italian time, and a
@@ -41,8 +39,8 @@ silently skipping it.
 - [Manga](manga.md) **owed** — 39 items
 - [Games](games.md) — 98 items
 - [Tech](tech.md) — 82 items
-- [3D](3d.md) — 16 items
-- [AI](ai.md) — 10 items
+- [3D](3d.md) — 17 items
+- [AI](ai.md) — 9 items
 - [Film & TV](film-tv.md) — 68 items
 
 Total: 313 items.

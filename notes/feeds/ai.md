@@ -1,4 +1,4 @@
-# AI — harvested 2026-12-04T16:24:13.094Z
+# AI — harvested 2026-12-04T23:31:35.228Z
 
 ## OpenAI
 
@@ -6,6 +6,11 @@
 Fri, 04 Dec 2026 16:00:00 GMT — https://openai.com/index/expanding-ai-access-california-government
 
 Eligible California state and local agencies can get ChatGPT Enterprise with no monthly platform fee per user and 50% off usage. Learn how to request a quote.
+
+### Sierra completes 3 months of work in 2 days with Codex
+Fri, 04 Dec 2026 00:00:00 GMT — https://openai.com/business/customer-stories/sierra-internal-ai-codex
+
+Sierra uses Codex to build and scale an internal AI platform that helps employees find answers, prepare for meetings, ship code, and more.
 
 ### How we measure alignment
 Thu, 03 Dec 2026 12:00:00 GMT — https://openai.com/index/how-we-measure-alignment
@@ -21,16 +26,6 @@ NightFalcon combines Intuit’s business context with OpenAI’s cyber capabilit
 Thu, 03 Dec 2026 08:00:00 GMT — https://openai.com/business/customer-stories/pillsbury
 
 Chief AI Officer Oz Benamram explains how AI could help lawyers draw on the firm’s prior work while keeping legal judgment in their hands.
-
-### The demand for frontier intelligence
-Wed, 02 Dec 2026 20:00:00 GMT — https://openai.com/index/the-demand-for-frontier-intelligence
-
-OpenAI Economic Research examines how business use of frontier reasoning models is growing and how usage varies across roles and capabilities.
-
-### How Leave a Nest’s CIO caught an outdated slide with his dot
-Wed, 02 Dec 2026 20:00:00 GMT — https://openai.com/business/customer-stories/leave-a-nest
-
-The day before a seminar, George Yoshida’s dot spotted an outdated slide. The CIO of Leave a Nest shares how his dot also helps him handle IT requests in Slack.
 
 ## Hugging Face
 
