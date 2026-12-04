@@ -1,6 +1,11 @@
-# AI — harvested 2026-12-04T07:14:04.013Z
+# AI — harvested 2026-12-04T16:24:13.094Z
 
 ## OpenAI
+
+### Expanding AI access for California’s public servants
+Fri, 04 Dec 2026 16:00:00 GMT — https://openai.com/index/expanding-ai-access-california-government
+
+Eligible California state and local agencies can get ChatGPT Enterprise with no monthly platform fee per user and 50% off usage. Learn how to request a quote.
 
 ### How we measure alignment
 Thu, 03 Dec 2026 12:00:00 GMT — https://openai.com/index/how-we-measure-alignment
@@ -27,12 +32,10 @@ Wed, 02 Dec 2026 20:00:00 GMT — https://openai.com/business/customer-stories/l
 
 The day before a seminar, George Yoshida’s dot spotted an outdated slide. The CIO of Leave a Nest shares how his dot also helps him handle IT requests in Slack.
 
-### Joint statement on transition to post-quantum cryptography
-Wed, 02 Dec 2026 08:00:00 GMT — https://openai.com/index/joint-statement-post-quantum-cryptography
-
-Amazon, Anthropic, Apple, Cloudflare, Google, Microsoft, OpenAI, and Oracle back the U.S. call for faster adoption of NIST’s post-quantum cryptography standards.
-
 ## Hugging Face
+
+### Ash: a leading Physical AI model built for the edge
+Fri, 04 Dec 2026 15:30:06 GMT — https://huggingface.co/blog/MultiverseComputingCAI/ash-a-compact-robot-model
 
 ### Welcome Qwen 4: Cutting-edge intelligence on-device
 Fri, 04 Dec 2026 00:00:00 GMT — https://huggingface.co/blog/qwen4
@@ -42,9 +45,6 @@ Thu, 03 Dec 2026 15:55:32 GMT — https://huggingface.co/blog/allenai/molmo3
 
 ### VisionPsy2: Pushing the Sub-1B Frontier for On-Device VLMs
 Thu, 03 Dec 2026 05:01:31 GMT — https://huggingface.co/blog/qvac/visionpsy2-blog
-
-### EVA-Bench Goes Multilingual: What English Scores Don't Tell You
-Wed, 02 Dec 2026 15:06:47 GMT — https://huggingface.co/blog/ServiceNow-AI/eva-bench-goes-multilingual
 
 ## Google DeepMind
 

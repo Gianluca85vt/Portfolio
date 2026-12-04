@@ -1,66 +1,66 @@
-# Manga — harvested 2026-12-04T07:14:04.013Z
+# Manga — harvested 2026-12-04T16:24:13.094Z
 
 ## Anime News Network
+
+### Ai Okaue's Roar: A Star in the Abyss Manga Resumes After Almost 2 Years
+Fri, 04 Dec 2026 11:15:00 -0500 — https://www.animenewsnetwork.com/news/2026-12-04/ai-okaue-roar-a-star-in-the-abyss-manga-resumes-after-almost-2-years/.244358
+
+Manga went on hiatus in 2025 for Okaue to focus on son's college exams, her injured hand's rehabilitation
+
+### This Week in Games - Generating Problems
+Fri, 04 Dec 2026 10:00:00 -0500 — https://www.animenewsnetwork.com/this-week-in-games/2026-12-04/generating-problems/.244351
+
+Generative AI may be ruining everything for everyone, but at least we know why American Kirby is so angry.
+
+### Panzer Dragoon II Zwei: Remake Game Launches January 21
+Fri, 04 Dec 2026 09:15:00 -0500 — https://www.animenewsnetwork.com/news/2026-12-04/panzer-dragoon-ii-zwei-remake-game-launches-january-21/.244419
+
+Remake will be available for PS5, Switch 2, Xbox Series X|S, PC
+
+### Interview: All That's New with Muramasa: Revenant Blades
+Fri, 04 Dec 2026 09:00:00 -0500 — https://www.animenewsnetwork.com/interview/2026-12-04/all-that-new-with-muramasa-revenant-blades/.244205
+
+Director Wataru Nakanishi and Producer Makoto Shioda talk about all that's new with the updated HD remaster of Vanillaware's <cite>Muramasa: The Demon Blade</cite>.
+
+### He Does a Body Good Anime's Video Reveals Theme Song, December 11 Debut
+Fri, 04 Dec 2026 08:15:00 -0500 — https://www.animenewsnetwork.com/news/2026-12-04/he-does-a-body-good-anime-video-reveals-theme-song-december-11-debut/.244468
+
+OceanVeil to also begin streaming anime on December 11
+
+### Booty Royale: Never Go Down Without a Fight! Anime Reveals Theme Song Artist, January 3 Debut
+Fri, 04 Dec 2026 07:15:00 -0500 — https://www.animenewsnetwork.com/news/2026-12-04/booty-royale-never-go-down-without-a-fight-anime-reveals-theme-song-artist-january-3-debut/.244470
+
+Hitomi Sano performs theme song; anime gets uncensored version on AnimeFesta
+
+### Ghost Mikawa, Takami Nobi's Sotsugyō Album no Kanojo-tachi Manga Gets TV Anime
+Fri, 04 Dec 2026 06:51:01 -0500 — https://www.animenewsnetwork.com/news/2026-12-04/ghost-mikawa-takami-nobi-sotsugyo-album-no-kanojo-tachi-manga-gets-tv-anime/.244478
+
+Romantic comedy manga launched in February 2025
+
+### Gacha Girls Corps TV Anime Reveals Opening Theme, January 7 Debut in Video
+Fri, 04 Dec 2026 06:14:31 -0500 — https://www.animenewsnetwork.com/news/2026-12-04/gacha-girls-corps-tv-anime-reveals-opening-theme-january-7-debut-in-video/.244476
+
+Ine, KAF perform opening theme
+
+### The Diary of a Middle-Aged Sage's Carefree Life in Another World TV Anime Reveals January 4 Debut in Video
+Fri, 04 Dec 2026 05:54:33 -0500 — https://www.animenewsnetwork.com/news/2026-12-04/the-diary-of-a-middle-aged-sage-carefree-life-in-another-world-tv-anime-reveals-january-4-debut-in-/.244474
+
+More cast, theme song artists also revealed
+
+### Steel Ball Run JoJo's Bizarre Adventure Anime's '4th Stage' Debuts on June 25
+Fri, 04 Dec 2026 05:23:22 -0500 — https://www.animenewsnetwork.com/news/2026-12-04/steel-ball-run-jojo-bizarre-adventure-anime-4th-stage-debuts-on-june-25/.244471
+
+Teaser PV for '4th stage' of anime revealed
+
+### Fudou Fudono's Sagami-san wa Nisemono Manga Gets Live-Action Series
+Fri, 04 Dec 2026 03:07:55 -0500 — https://www.animenewsnetwork.com/news/2026-12-04/fudou-fudono-sagami-san-wa-nisemono-manga-gets-live-action-series/.244454
+
+Series starring Kōshū Hirano, Ayana Taniguchi debuts on January 4
 
 ### Akane-banashi Season 2 Anime Debuts on Netflix Worldwide on January 10
 Fri, 04 Dec 2026 00:00:00 -0500 — https://www.animenewsnetwork.com/news/2026-12-04/akane-banashi-season-2-anime-debuts-on-netflix-worldwide-on-january-10/.244455
 
 Series to also stream on ADN, aniverse, Ani-One YouTube, Catchplay, other services
-
-### Eyes of One Piece's Nerona Imu Light Up Tokyo Tower
-Thu, 03 Dec 2026 23:59:00 -0500 — https://www.animenewsnetwork.com/interest/2026-12-03/eyes-of-one-piece-nerona-imu-light-up-tokyo-tower/.244444
-
-<i>One Piece's</i> King of The World is looking upon Tokyo
-
-### Senren * Banka Anime Reveals Staff, April Debut, Deregula Production
-Thu, 03 Dec 2026 23:08:15 -0500 — https://www.animenewsnetwork.com/news/2026-12-03/senren-banka-anime-reveals-staff-april-debut-deregula-production/.244453
-
-Anime gets censored, uncensored version; Takumi Tsukumo directs anime at Zero-G, ZG-R
-
-### My Sword Saint Master Is Too Cute to Live With! Anime's New Video Unveils Theme Songs, January 3 Debut
-Thu, 03 Dec 2026 23:05:15 -0500 — https://www.animenewsnetwork.com/news/2026-12-03/my-sword-saint-master-is-too-cute-to-live-with-anime-new-video-unveils-theme-songs-january-3-debut/.244452
-
-Hinano Sakikawa, Tomomi Jiena Sumi perform opening, ending songs
-
-### The Iceblade Sorcerer Shall Rule the World Season 2 Casts Jun Fukuyama
-Thu, 03 Dec 2026 23:02:05 -0500 — https://www.animenewsnetwork.com/news/2026-12-03/the-iceblade-sorcerer-shall-rule-the-world-season-2-casts-jun-fukuyama/.244451
-
-Fukuyama plays Freesia Rosenkreuz who debuted in episode 9
-
-### Giant Ojosama Anime's Video Reveals More Cast, Opening Song, January 11 TV Debut
-Thu, 03 Dec 2026 22:53:30 -0500 — https://www.animenewsnetwork.com/news/2026-12-03/giant-ojosama-anime-video-reveals-more-cast-opening-song-january-11-tv-debut/.244450
-
-Ryōtarō Okiayu, Miyuri Shimabukuro join cast; Masayoshi Ōishi performs opening song
-
-### Izumi Takemoto's Kuru Hi mo Neko Meewaku Manga Gets TV Anime Next Spring
-Thu, 03 Dec 2026 20:26:10 -0500 — https://www.animenewsnetwork.com/news/2026-12-03/izumi-takemoto-kuru-hi-mo-neko-meewaku-manga-gets-tv-anime-next-spring/.244449
-
-<cite>Apocalypse Hotel</cite> designer's manga about college student & sentient cats from future
-
-### Doom Breaker Action Fantasy Webtoon Gets Anime in 2027
-Thu, 03 Dec 2026 19:00:00 -0500 — https://www.animenewsnetwork.com/news/2026-12-03/doom-breaker-action-fantasy-webtoon-gets-anime-in-2027/.244435
-
-Gō Kurosaki directs series at Sublimation; video game adaptation also announced
-
-### Firefly Wedding's Oreco Tachibana's New Manga Launches in December
-Thu, 03 Dec 2026 14:15:00 -0500 — https://www.animenewsnetwork.com/news/2026-12-03/firefly-wedding-oreco-tachibana-new-manga-launches-in-december/.244422
-
-<cite>Ikusaotome to Ryūtei</cite> debuts on <cite>Manga ONE</cite> on December 14
-
-### Men of the Harem Live-Action Series Set for 2027 Netflix Release
-Thu, 03 Dec 2026 13:15:00 -0500 — https://www.animenewsnetwork.com/news/2026-12-03/men-of-the-harem-live-action-series-set-for-2027-netflix-release/.244392
-
-Suzy was first reported to be considering the lead role of Latil
-
-### Webtoon-Based Live-Action Series Study Group Season 2 Set for 2027 Release
-Thu, 03 Dec 2026 12:15:00 -0500 — https://www.animenewsnetwork.com/news/2026-12-03/webtoon-based-live-action-series-study-group-season-2-set-for-2027-release/.244393
-
-<cite>Study Group</cite> follows martial arts expert who hides his abilities to focus on getting good grades
-
-### Star Blazers: Be Forever Yamato - Rebel 3199 Episode 23-26 Anime Review
-Thu, 03 Dec 2026 12:00:00 -0500 — https://www.animenewsnetwork.com/review/star-blazers/be-forever-yamato-rebel-3199/episode-23-26/.243825
-
-You can’t have a proper <cite>Space Battleship Yamato</cite> season without at least one planet exploding.
 
 ## Crunchyroll News
 
@@ -68,67 +68,77 @@ _Nothing in the last 48 hours._
 
 ## Anime Corner
 
+### The Apothecary Diaries Season 3 Reveals Anime Music Video for Opening Theme by Yorushika
+Fri, 04 Dec 2026 14:55:55 GMT — https://animecorner.me/the-apothecary-diaries-season-3-reveals-anime-music-video-for-opening-theme-by-yorushika/
+
+The Apothecary Diaries Season 3 has released a special anime music video for its first cour opening theme song by Yorushika.
+
+### BanG Dream! Band millsage Covers Dramaturgy by Eve
+Fri, 04 Dec 2026 14:19:39 GMT — https://animecorner.me/bang-dream-band-millsage-covers-dramaturgy-by-eve/
+
+One of BanG Dream!'s newest band millsage, covered the song "Dramaturgy" by Eve. The&hellip;
+
+### Fool Night Reveals New Post-Release Trailer Featuring Ending Theme Song by Nowlu
+Fri, 04 Dec 2026 14:17:33 GMT — https://animecorner.me/fool-night-reveals-new-post-release-trailer-featuring-ending-theme-song-by-nowlu/
+
+FOOL NIGHT anime has released a new commemorative trailer following its worldwide Netflix debut on November 26, 2026.
+
+### Genshin Impact Version 7.3 Launches December 16, Introduces Anastasya and Danica as Teyvat's Final Battle Begins
+Fri, 04 Dec 2026 13:50:35 GMT — https://animecorner.me/genshin-impact-version-7-3-launches-december-16-introduces-anastasya-and-danica-as-teyvats-final-battle-begins/
+
+HoYoverse has announced that Genshin Impact Version 7.3, titled "The World She Loves," will&hellip;
+
+### Fall 2026 Anime Rankings – Week 9
+Fri, 04 Dec 2026 12:30:00 GMT — https://animecorner.me/fall-2026-anime-rankings-week-9/
+
+Blue Box Season 2 takes its first win in Fall 2026 Week 9, narrowly ahead of Firefly Wedding. STEEL BALL RUN places third, while Fool Night enters in fourth.
+
+### Witch on the Holy Night Movie Shares New Post-Release Trailer Featuring Original Game's Ending Theme
+Fri, 04 Dec 2026 12:24:42 GMT — https://animecorner.me/witch-on-the-holy-night-movie-shares-new-post-release-trailer-featuring-original-games-ending-theme/
+
+Witch on the Holy Night anime movie shared a new trairler featuring “Hoshi ga Matataku Konna Yoru ni -movie ver.-” by supercell and Hideyuki Fukasawa.
+
+### The Heroines in My Graduation Albums Manga Gets TV Anime Adaptation
+Fri, 04 Dec 2026 11:16:58 GMT — https://animecorner.me/the-heroines-in-my-graduation-albums-manga-gets-tv-anime-adaptation/
+
+Sotsugyo Album no Kanojo-tachi (The Heroines in My Graduation Albums) is officially getting a TV anime adaptation.
+
+### Seraph of the End Manga Ends After 14 Years, Final Volume to Release in February 2027
+Fri, 04 Dec 2026 10:17:16 GMT — https://animecorner.me/seraph-of-the-end-manga-ends-after-14-years-final-volume-to-release-in-february-2027/
+
+Seraph of the End: Vampire Reign manga has officially ended its approximately 14-year serialization today on December 4, 2026.
+
+### Blue Box Final Manga Volume Released Alongside Special Trailer Featuring Anime Voice Cast
+Fri, 04 Dec 2026 09:21:13 GMT — https://animecorner.me/blue-box-final-manga-volume-released-alongside-special-trailer-featuring-anime-voice-cast/
+
+Kouji Miura’s Blue Box manga released its 28th and final volume in Japan today on December 4, 2026, along with a special trailer featuring the anime cast.
+
+### STEEL BALL RUN JoJo's Bizarre Adventure 4th Stage Trailer Revealed, Returns June 25, 2027 With New Weekly Episodes
+Fri, 04 Dec 2026 08:46:00 GMT — https://animecorner.me/steel-ball-run-jojos-bizarre-adventure-4th-stage-trailer-revealed-returns-june-25-2027-with-new-weekly-episodes/
+
+STEEL BALL RUN JoJo’s Bizarre Adventure revealed a new teaser trailer for its 4th STAGE, which will begin streaming weekly on June 25, 2027.
+
+### Horimiya Celebrates 15th Anniversary With New Illustrations, Pop-Up Shops in Japan
+Fri, 04 Dec 2026 08:13:45 GMT — https://animecorner.me/horimiya-celebrates-15th-anniversary-with-new-illustrations-pop-up-shops-in-japan/
+
+Horimiya is celebrating its 15th anniversary with a series of pop-up shops in Japan, beginning on December 4, 2026 in Tokyo.
+
 ### Senren＊Banka Anime Reveals Teaser Visual, Main Staff and April 2027 Release
 Fri, 04 Dec 2026 06:52:55 GMT — https://animecorner.me/senren%ef%bc%8abanka-anime-reveals-teaser-visual-main-staff-and-april-2027-release/
 
 Senren＊Banka has revealed its first teaser visual and main production staff, along with an April 2027 release date.
 
-### The Guy She Was Interested In Wasn't a Guy At All Reveals New Anime Preview Images and Illustrations
-Fri, 04 Dec 2026 05:51:33 GMT — https://animecorner.me/the-guy-she-was-interested-in-wasnt-a-guy-at-all-reveals-new-anime-preview-images-and-illustrations/
-
-The Guy She Was Interested In Wasn’t a Guy At All anime revealed new preview images and original artwork for 2 upcoming collaborations.
-
-### Giant Ojosama Reveals Main Trailer, Key Visual, January 11 Premiere and Additional Cast
-Fri, 04 Dec 2026 05:03:06 GMT — https://animecorner.me/giant-ojosama-reveals-main-trailer-key-visual-january-11-premiere-and-additional-cast/
-
-Giant Ojosama has revealed its main trailer and key visual, along with a January 11, 2027 premiere in Japan.
-
-### My Sword Saint Master Is Too Cute to Live With! Reveals Main Trailer, New Visual and January 3 Premiere
-Fri, 04 Dec 2026 04:34:33 GMT — https://animecorner.me/my-sword-saint-master-is-too-cute-to-live-with-reveals-main-trailer-new-visual-and-january-3-premiere/
-
-My Sword Saint Master Is Too Cute to Live With! has revealed its main trailer and second key visual, along with a January 3, 2027 premiere.
-
-### Dark Gathering Season 2 Reveals Fourth Horror Visual, Koji Yusa Joins Cast
-Fri, 04 Dec 2026 04:23:35 GMT — https://animecorner.me/dark-gathering-season-2-reveals-fourth-horror-visual-koji-yusa-joins-cast/
-
-Dark Gathering Season 2 has revealed its fourth horror visual, alongside the addition of Koji Yusa to the voice cast as Kyusaku Tamamura.
-
-### HoYoverse's Petit Planet Launches Worldwide on PC and Mobile, Nintendo Switch 2 Release Set for 2027
-Fri, 04 Dec 2026 03:57:22 GMT — https://animecorner.me/hoyoverses-petit-planet-launches-worldwide-on-pc-and-mobile-nintendo-switch-2-release-set-for-2027/
-
-HoYoverse has officially launched Petit Planet, its first galactic life simulation game, worldwide on&hellip;
-
-### Doom Breaker Anime Announced for 2027, First Visual and Trailer Revealed Alongside Main Staff
-Fri, 04 Dec 2026 03:14:14 GMT — https://animecorner.me/doom-breaker-anime-announced-for-2027-first-visual-and-trailer-revealed-alongside-main-staff/
-
-Blue-Deep’s webtoon Doom Breaker is officially getting an anime adaptation in 2027, with the staff, a key visual and first trailer revealed.
-
-### Anime Tokyo Station Holds Girls Band Cry Special Exhibition
-Thu, 03 Dec 2026 15:03:41 GMT — https://animecorner.me/anime-tokyo-station-holds-girls-band-cry-special-exhibition/
-
-Anime Tokyo Station, an anime exhibition site focused on Japanese anime content, is holding&hellip;
-
-### Kusunoki’s Flunking Her High School Glow-Up Anime Unveils Key Visual, Additional Cast
-Thu, 03 Dec 2026 10:12:55 GMT — https://animecorner.me/kusunokis-flunking-her-high-school-glow-up-anime-unveils-key-visual-additional-cast/
-
-Kusunoki’s Flunking Her High School Glow-Up anime unveiled a key visual and two additional&hellip;
-
-### I Was Exiled as a Villainess Anime Reveals Teaser Visual, Main Cast and Staff
-Thu, 03 Dec 2026 10:04:24 GMT — https://animecorner.me/i-was-exiled-as-a-villainess-anime-reveals-teaser-visual-main-cast-and-staff/
-
-The previously announced I Was Exiled as a Villainess I Am Now a Sister&hellip;
-
-### The Isekai Doctor Gets Anime
-Thu, 03 Dec 2026 06:29:43 GMT — https://animecorner.me/the-isekai-doctor-gets-anime/
-
-The Isekai Doctor: Any Sufficiently Advanced Medical Science Is Indistinguishable from Magic manga is&hellip;
-
-### Yurayura Q Anime Reveals Teaser Visual, Trailer, Main Cast, Staff
-Thu, 03 Dec 2026 05:53:59 GMT — https://animecorner.me/yurayura-q-anime-reveals-teaser-visual-trailer-main-cast-staff/
-
-Yurayura Q anime revealed a teaser visual and trailer, along with the main voice&hellip;
-
 ## MyAnimeList News
+
+### Manga Sotsugyou Album no Kanojo-tachi Gets TV Anime
+Fri, 04 Dec 2026 03:16:58 -0800 — https://myanimelist.net/news/75017986?_location=rss
+
+A television anime adaptation of Ghost Mikawa and Takami Nobi s Sotsugyou Album no Kanojo-tachi (The Heroines in My Graduation Albums) manga was announced on Friday, revealing an announcement visual (pictured). Mikawa and Takami began serializing the harem romance comedy manga in Magazine pocket in February 2025. Kodansha published the fifth volume on August 17, with the sixth volume scheduled for a December 7 release. Synopsis "A love that was supposed to be just a memory starts movin...
+
+### Around 40 Kenja no Isekai Seikatsu Nikki Reveals Additional Cast, Staff, Theme Songs, Main Promo
+Fri, 04 Dec 2026 01:51:59 -0800 — https://myanimelist.net/news/75017854?_location=rss
+
+The official website for the Around 40 Kenja no Isekai Seikatsu Nikki (The Diary of a Middle-Aged Sage s Carefree Life in Another World) television anime revealed the additional cast, staff, theme songs, a key visual (pictured), and the main promotional video on Friday. The anime adapting Yasukiyo Kotobuki s action fantasy light novel will premiere on AT-X on January 4 at 9.30 p.m., followed by Tokyo MX, WOWOW, and Me~Tele. Cast Celestina Van Solistia: Saya Aizawa (Majutsushi Kunon wa...
 
 ### Manga Kemono Jihen Ends in Two Chapters
 Thu, 03 Dec 2026 21:52:04 -0800 — https://myanimelist.net/news/75017387?_location=rss
@@ -180,21 +190,16 @@ Thu, 03 Dec 2026 01:41:00 -0800 — https://myanimelist.net/news/75014528?_locat
 
 The official website of the Kusunoki-san wa Koukou Debut ni Shippaishiteiru (Kusunoki s Flunking Her High School Glow-Up) television anime revealed a pair of additional cast and key visual (pictured). The anime series adapting Mitsuki Mii s romantic comedy manga will premiere in April 2027. Voice actresses Miyu Tomita (Kaguya-sama wa Kokurasetai? Tensai-tachi no Renai Zunousen) and Yui Ishikawa (Shingeki no Kyojin) are joining the cast as Moe Otobe and Ririsa Hebikawa, respectively. Mi...
 
-### Akuyaku Reijou no Tsuihougo! Reveals Main Cast, Staff, 2027 Debut
-Thu, 03 Dec 2026 01:22:27 -0800 — https://myanimelist.net/news/75014494?_location=rss
-
-The official website of the Akuyaku Reijou no Tsuihougo!: Kyoukai Kaikaku Gohan de Yuuyuu Sister-gurashi (I was Exiled as a Villainess! I am Now a Sister Living the Good life Through a Culinary Reform) television anime revealed the main cast, staff, and a teaser visual (pictured) on Thursday. The anime series adapting Tail Yuzuhara s fantasy romance light novel will premiere in 2027. Voice actors Ikumi Hasegawa (Bocchi the Rock!) and Youhei Azakami (Yuusha-kei ni Shosu) are starring as Eliz...
-
-### Madhouse Produces New Esper Mami TV Anime for Fall 2027
-Wed, 02 Dec 2026 22:37:26 -0800 — https://myanimelist.net/news/75014098?_location=rss
-
-Broadcast station NHK announced a new television anime adaptation of Fujio F. Fujiko s Esper Mami manga on Thursday. The new anime will premiere on NHK in October 2027. Madhouse, the animation studio behind Sousou no Frieren (Frieren: Beyond Journey s End) and Yamada-kun to Lv999 no Koi wo Suru (My Love Story with Yamada-kun at Lv999) is producing the anime project. Fujiko (Doraemon) serialized the comedy adventure manga in Manga-kun magazine from December 1976 to August 1978 before t...
-
 ## Otaku USA
 
 _Nothing in the last 48 hours._
 
 ## Anime UK News
+
+### The Art Of Osamu Tezuka God Of Manga Review
+Fri, 04 Dec 2026 10:00:07 +0000 — https://animeuknews.net/2026/12/the-art-of-osamu-tezuka-god-of-manga-review/
+
+Everything you ever wanted to know about Osamu Tezuka, the God of Manga, in one epic book.
 
 ### Talking Monster Girls With the Director of ChaO
 Thu, 03 Dec 2026 15:00:20 +0000 — https://animeuknews.net/2026/12/talking-monster-girls-with-the-director-of-chao/
@@ -205,14 +210,4 @@ Ahead of the wacky wedding that is Studio 4°C's eccentric romantic comedy ChaO 
 Thu, 03 Dec 2026 10:00:33 +0000 — https://animeuknews.net/2026/12/lonely-deaths-lie-thick-as-snow-volumes-3-and-4-review/
 
 A trip to a remote part of Hokkaido sheds more light on the Mansion Murder case, but Jin and Kanon have a dangerous encounter in the process of investigating...
-
-### Crunchyroll Reveals Home Entertainment Release Schedule from December 2026 to February 2027
-Wed, 02 Dec 2026 14:40:00 +0000 — https://animeuknews.net/2026/12/crunchyroll-reveals-home-entertainment-release-schedule-from-december-2026-to-february-2027/
-
-New anime releases announced by Crunchyroll including SteelBook® editions of fan favourites.
-
-### Sailor Moon Season 1 Blu-Ray Steelbook Review
-Wed, 02 Dec 2026 10:00:19 +0000 — https://animeuknews.net/2026/12/sailor-moon-season-1-blu-ray-steelbook-review/
-
-The classic magical girl series is finally here in the UK and whilst there are faults with the set overall, it doesn’t take away the shine from this long-awaited release.
 

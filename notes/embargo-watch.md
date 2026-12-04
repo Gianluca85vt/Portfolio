@@ -31,7 +31,7 @@ _Nothing inside three days._
 
 ---
 
-*1450 upcoming titles scanned, 1341 with a firm date inside
+*1400 upcoming titles scanned, 1292 with a firm date inside
 14 days, 4 above the price line. Titles showing
 "Q4 2026" or "To be announced" are dropped: a quarter says nothing about when
 reviews arrive.*
