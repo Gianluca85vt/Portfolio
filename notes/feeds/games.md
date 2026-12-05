@@ -1,6 +1,16 @@
-# Games — harvested 2026-12-04T23:31:35.228Z
+# Games — harvested 2026-12-05T13:44:51.163Z
 
 ## Eurogamer
+
+### From Umurangi Generation to Penguin Colony: the small indigenous developer tackling the world's biggest issues
+Sat, 05 Dec 2026 11:40:40 +0000 — https://www.eurogamer.net/umurangi-generation-penguin-colony-origame-digital-interview
+
+"Next time with our games, when the title or logo shows, we're just gonna have someone say the word," laughs Naphtali Faulkner, founder of Origame Digital, the studio behind Umurangi Generation and most recently, the critically acclaimed Penguin Colony. "It's got a little bit of a common notation to origami &ndash; that was kind of one of the reasons we chose that," Faulkner says, "but the idea with the studio name was original games from the original people." Read more
+
+### What we've been playing - "it was deliriously ridiculous in a way that reminded me sharply of TV series 24"
+Sat, 05 Dec 2026 08:00:00 +0000 — https://www.eurogamer.net/what-weve-been-playing-reminded-me-of-24
+
+Remember, remember, the fifth of December. I think it goes like that? Don't at me. Welcome back to our regular feature where we say a bit about the games we've been playing! This week, Bertie continues to admire GTA 6 - especially its ridiculous setpieces; and Dom posits that Monster Hunter is - and perhaps always will be to them - a handheld game. Read more
 
 ### Crusader Kings 3 game director admits he used AI to help write new scenes that "did not meet our quality standards"
 Fri, 04 Dec 2026 20:08:50 +0000 — https://www.eurogamer.net/crusader-kings-3-director-ai-new-scenes
@@ -51,16 +61,6 @@ It's been close to three years since No Man's Sky follow-up Light No Fire made i
 Fri, 04 Dec 2026 12:03:50 +0000 — https://www.eurogamer.net/uk-government-loot-boxes-report
 
 The campaign against loot boxes is gathering momentum, it seems. The UK government has just announced the results of independent research into loot boxes - paid-for packs or containers containing randomised items - in games, concluding that the industry "must strengthen protections" because the current measures "have not been fully effective in protecting children". Read more
-
-### Baldur's Gate 3 dev says there are so many choices in its new game, Divinity, it makes the 2023 RPG seem "linear" by comparison
-Fri, 04 Dec 2026 10:19:20 +0000 — https://www.eurogamer.net/divinity-baldurs-gate-3-choices-linear
-
-Larian CEO Swen Vincke has given us some tantalising new information about the Baldur's Gate 3 studio's next game, Divinity. In a new mini-documentary first shown during the PC Gaming Show: Most Wanted livestream , Vincke revealed that the studio is doubling down on narrative freedom, suggesting its turn-based RPG has so much choice, it "actually makes BG3 look like it was a linear game". Read more
-
-### Dispatch Season 2 officially confirmed, and yes, your choices from the first game will affect what happens in the new story
-Fri, 04 Dec 2026 10:14:00 +0000 — https://www.eurogamer.net/dispatch-season-2-announced-aaron-paul-adhoc
-
-Dispatch Season 2 has officially been announced. Developer AdHoc confirmed the news last night at the end of a Dispatch anniversary musical concert in Hollywood, Los Angeles. Actor Aaron Paul, who plays lead character Robert Robertson in Dispatch - and will reprise the role in Season 2 - announced the news on stage , flanked by various other voice actors from the game. Read more
 
 ## GamesIndustry.biz
 
@@ -114,21 +114,26 @@ Thu, 03 Dec 2026 14:58:20 +0000 — https://www.gamesindustry.biz/dino-patti-pla
 
 After three days in court last week, Playdead co-founder Dino Patti shared his account of the IP lawsuit brought against him by co-founder and creative director Arnt Jensen. Read more
 
-### Sensor Tower: People playing games other than GTA 6 dropped 38% on PlayStation and 25% on Xbox 11 days following launch
-Thu, 03 Dec 2026 13:05:30 +0000 — https://www.gamesindustry.biz/sensor-tower-people-playing-games-other-than-gta-6-dropped-38-on-playstation-and-25-on-xbox-11-days-following-launch
-
-Sensor Tower estimates that following the launch of Grand Theft Auto 6, player counts for other games declined by 38% on PlayStation and 25% on Xbox, with Call of Duty seeing a 56% and 48% decline respectively. Read more
-
-### Does AI cloning mean the end of simple games? | Opinion
-Thu, 03 Dec 2026 11:00:00 +0000 — https://www.gamesindustry.biz/does-ai-cloning-mean-the-end-of-simple-games-opinion
-
-Indie games have been disrupted. The discussion is raging about how AI cloning is changing the way these games are marketed and launched . Read more
-
 ## VG247
 
 _Nothing in the last 48 hours._
 
 ## Push Square
+
+### Guide: These 20+ PS5 Games Are Coming Out Next Week (7-13th December)
+Sat, 05 Dec 2026 12:00:00 GMT — https://www.pushsquare.com/guides/these-20plus-ps5-games-are-coming-out-next-week-7-13th-december
+
+Professor Layton! Stage Tour! Attack on Titan 3! We're getting closer to Christmas now, but new games are coming as quickly as ever. Next week sees the arrival of some major titles, like Stage Tour and Professor Layton and the New World of Steam , the latter making its PS5 debut. Read the full article on pushsquare.com
+
+### Talking Point: What Are You Playing This Weekend? - Issue 661
+Sat, 05 Dec 2026 01:00:00 GMT — https://www.pushsquare.com/news/2026/12/talking-point-what-are-you-playing-this-weekend-issue-661
+
+A legendary issue. How are we feeling about GTA 6 now it's been out a couple of weeks? Still enjoying it? Finished it? Maybe you're playing something new already, like Rayman Legends Retold . It'll be interesting to hear how you're getting on. Aaron Bayne It's another weekend of GTA 6. I'm on Chapter 4 now (around about 73% done with the story according to the in-game tracker). I'm actually having some fun just playing through the content at the moment and trying to get my money up. Read the full article on pushsquare.com
+
+### Jak & Daxter s 25th Anniversary Celebrated with PS5 Theme, Free Avatars, More
+Sat, 05 Dec 2026 00:30:00 GMT — https://www.pushsquare.com/news/2026/12/jak-and-daxters-25th-anniversary-celebrated-with-ps5-theme-free-avatars-more
+
+Jak for good? Wow, it’s been 25 years since Jak & Daxter: The Precursor Legacy . Naughty Dog’s classic PS2 platformer may not have had the cultural impact of Crash Bandicoot or the longevity of Ratchet & Clank , but it’s still a great game. I personally think the franchise peaked with its first instalment, as I don’t love its sequels. Read the full article on pushsquare.com
 
 ### Hardware Review: PlayStation Pulse Wireless Headset - Essential PS5 Accessory Punches Above Its Weight
 Fri, 04 Dec 2026 19:00:00 GMT — https://www.pushsquare.com/features/hardware-review-playstation-pulse-wireless-headset-essential-ps5-accessory-punches-above-its-weight
@@ -174,21 +179,6 @@ The story continues, and your choices carry over. AdHoc Studio has confirmed tha
 Fri, 04 Dec 2026 10:00:00 GMT — https://www.pushsquare.com/news/2026/12/the-talos-principle-3-asks-the-big-questions-when-it-launches-on-ps5-in-march
 
 Puzzling indeed. Publisher Devolver Digital and developer Croteam have announced the release date for The Talos Principle 3 , the third and final game in the acclaimed puzzle series. It comes to PS5 on 11th March, 2027, as revealed in this brief new trailer: Read the full article on pushsquare.com
-
-### PS1 FPS Alien Trilogy Revived by Nightdive for PS5
-Fri, 04 Dec 2026 03:00:00 GMT — https://www.pushsquare.com/news/2026/12/ps1-fps-alien-trilogy-revived-by-nightdive-for-ps5
-
-Let 'er Ripley. Hands up if you had Alien Trilogy on PS1. The 1996 Probe Entertainment FPS was always on the shelf at my local Woolworths (UK readers will remember) but I personally never picked it up. Read the full article on pushsquare.com
-
-### Fourteen Years of Flames Captures the Horrors of War Through the Eyes of the Chinese
-Fri, 04 Dec 2026 02:00:00 GMT — https://www.pushsquare.com/news/2026/12/fourteen-years-of-flames-captures-the-horrors-of-war-through-the-eyes-of-the-chinese
-
-Extended gameplay trailer released. The majority of war games focus on historic battles like Pearl Harbour and the Normandy Landings, but Chinese outfit Flames Studio hopes its new title Fourteen Years of Flames will shed light on the horrors of its country’s resistance to Japanese aggression. As the name implies, the cinematic first-person shooter is set between 1931 and 1945, and will depict various encounters from the Second Sino-Japanese War. Read the full article on pushsquare.com
-
-### PS5 Stock Is So Scarce, Sony s Now Taking Pre-Orders for Refurbished Units
-Fri, 04 Dec 2026 01:00:00 GMT — https://www.pushsquare.com/news/2026/12/ps5-stock-is-so-scarce-sonys-now-taking-pre-orders-for-refurbished-units
-
-May be your best option. PS5 stock is now so scarce, Sony has opened pre-orders for refurbished units on PS Direct . The consoles – which are certified by the Japanese giant and come with a 12-month warranty – are available to order in the US now, with an 18th December shipping date attached. Read the full article on pushsquare.com
 
 ## Game Developer
 
@@ -276,57 +266,72 @@ Every code and puzzle solution to find and hunt the Giant Mutant Karkinos Crab i
 
 ## Polygon
 
-### Spider-Man: Beyond the Spider-Verse Officially Reveals New Teaser and Story Details
-Fri, 04 Dec 2026 23:18:27 GMT — https://www.polygon.com/spider-man-beyond-the-spider-verse-teaser-poster-official-synopsis/
+### The 5 Best GTA 6 Story Missions, Ranked
+Sat, 05 Dec 2026 13:00:19 GMT — https://www.polygon.com/gta-6-best-missions-ranked/
 
-Ahead of the first official trailer for Spider-Man: Beyond the Spider-Verse , which arrives online on Monday , Sony Pictures is giving fans another sneak peek at Miles Morales' long-awaited cinematic adventure. On Friday, Sony Pictures Animation revealed a new look at the third and final chapter in the Spider-Verse saga, posting a short teaser, an updated story synopsis, and the movie 's first official poster.
+Weeks after rolling credits on it, I’m still thinking about Grand Theft Auto 6 ’s wild story . Jason and Lucia go through hell over the course of 100 missions , getting mixed up in increasingly dangerous situations as they try to save enough money to get out of town. Rockstar excels at making each of the game’s five chapters feel like their own season of television, each one culminating in an explosive finale that brings a simmering pot to a full-on boil.
 
-### How to get the resource crusher in Subnautica 2
-Fri, 04 Dec 2026 22:28:34 GMT — https://www.polygon.com/subnautica-2-resource-crusher-blueprint-how-to-get/
+### Joey Pants Reveals Why He Originally Turned Down 'Violent Night 2'
+Sat, 05 Dec 2026 12:01:18 GMT — https://www.polygon.com/violent-night-2-joey-pants-interview/
 
-You'll need Subnautica 2 's resource crusher as you make your way through the "Tar Trek" update, as it's the only way to process certain large materials like lye clusters . It takes three resource crusher scans to unlock the blueprint though, and with little in the way of guidance showing you where to look, it's easy to spend a lot of time exploring the wrong areas and attracting the unwanted attention of the local Collector Leviathan.
+Violent Night 2 is out in theaters now, featuring the return of David Harbour as the most ruthless Santa in cinema history. For the sequel, Harbour is joined by a trio of stellar supporting players. Most notable is Kristen Bell as Mrs. Claus, a fiercely protective warrior (just like her husband) who joins the fight at just the right moment. Opposite Harbour is Jared Harris as a ruthless gangster named Mason. Finally, there’s Joe Pantoliano as Hartman, a kindly old toymaker who works in the mall where Harbour's now-depowered Santa is trapped after winding up on his own Naughty List .
 
-### The Rise of Cozy Driving
-Fri, 04 Dec 2026 22:06:59 GMT — https://www.polygon.com/cozy-driving-games-over-the-hill/
+### One of the Best Cartoons Ever Made Is Now Streaming for Free on Pluto TV
+Sat, 05 Dec 2026 11:06:18 GMT — https://www.polygon.com/samurai-jack-where-to-stream-pluto-tv-free/
 
-There was one noble exception to this rule: For years, bus and truck simulators have celebrated the workaday pleasure of calmly cruising around vast maps at the legal speed limit. SCS Software's mighty Euro Truck Simulator 2 and American Truck Simulator feature vast, ever-expanding maps of amazing realism to haul goods around. But their vibe is nerdy and hobbyist rather than cozy or aspirational.
+There are plenty of animated shows where casual viewing is totally acceptable. If you’ve seen every episode of Futurama a dozen times and just want to half-watch it while you’re getting stuff done around the house, that’s fine. Sure, you’ll miss some of the visual gags, but you’re still going to laugh. Then there are shows that demand much more of your attention. Even upon repeat viewing, some shows demand that you put your phone down and commit to the full experience. Samurai Jack is one of those shows and, thankfully, after HBO Max removed it from its catalog over the summer , it's found a new home on Pluto TV for free .
 
-### 10 New Movies to Watch This Weekend on Netflix, Prime Video, and Hulu (December 4-6)
-Fri, 04 Dec 2026 22:01:18 GMT — https://www.polygon.com/new-movies-streaming-this-weekend-netflix-december-4-6/
+### Forget Silksong DLC, 2026's Best Metroidvania Is a Must-Play on Steam
+Sat, 05 Dec 2026 11:00:17 GMT — https://www.polygon.com/monomoon-pc-recommendation/
 
-Happy weekend! There are movies for everyone this weekend, from The Hunger Games: Sunrise on the Reaping , which is doing great at the box office, to a holiday treat for genre lovers with Violent Night 2 . There's also Tony Gilroy’s Behemoth , which might be a contender this upcoming awards season.
+Monomoon is a classic example of a video game that’s nearly impossible to talk about without giving away what makes it special. Like Animal Well and Tunic , two influential games that have their paw prints all over Monomoon , the magic of developer Gentle Giant’s big-brained puzzle platformer is in discovering secrets that are hidden in plain sight from the moment you begin your adventure.
 
-### Fortnite Officially Announces New Boosted Treasure Hours Ahead of Season Finale
-Fri, 04 Dec 2026 21:59:23 GMT — https://www.polygon.com/fortnite-new-treasure-hours-boosted-pirate-shop-token-dec-4/
+### Forget Blade Runner 2099, Ridley Scott’s Canceled Sci-Fi Series Is Westworld Meets Blade Runner
+Sat, 05 Dec 2026 10:05:17 GMT — https://www.polygon.com/ridley-scott-raised-by-wolves-hbo-peak-scifi/
 
-Fortnite players who've been on the Treasure Hunters grind for the last month have just one more day to snag a Pirate Shop Access token , granting them unfettered free access to the battle royale game's in-game shop. On Saturday, prior to the end of Chapter 7 and the Out of Time event, players will get their best odds yet with a Treasure Hour that runs from 11:20 a.m. ET to 1:20 p.m. ET.
+The premise of Blade Runner 2099 is an easy sell. Give us more time in the world where Ridley Scott made the question of what it means to be human feel like a matter of life and death. But my favorite version of that question in Scott’s science fiction comes from a different show altogether. What happens when you leave the future of humanity in the hands of two androids who have to figure out how to be parents?
 
-### Final treasure hours schedule in the Fortnite Chapter 7 mini season
-Fri, 04 Dec 2026 21:28:34 GMT — https://www.polygon.com/fornite-treasure-hours-chapter-7-mini-season-c7ms/
+### A Definitive List of Every 'Doctor Who' Christmas Episode, Ranked From Worst to Best
+Sat, 05 Dec 2026 10:00:17 GMT — https://www.polygon.com/the-best-doctor-who-christmas-specials-ranked/
 
-Fortnite is continuing the tradition of special Saturday hourly events during the Chapter 7 mini season , though this time they're treasure hours , centered around the pirate-themed "Treasure Hunters" season. During these hours, certain sprites will get increased drop rates, and you'll drop into the game with special items.
+As a Brit, I’ve always loved a good televised Christmas special. There’s nothing better than settling down on Christmas Eve, Christmas Day, or even Boxing Day to enjoy a standalone or extended episode of your favorite series. While U.S. series also feature holiday episodes, Christmas specials in the UK are, well, special: they’re timed to fit your Christmas holiday schedule.
 
-### 20 Years Later, The Departed’s Iconic Opening Line Hits Just as Hard — and It’s Streaming for Free
-Fri, 04 Dec 2026 21:06:19 GMT — https://www.polygon.com/best-quote-gangster-movie-the-departed-streaming-netflix-december-2026/
+### 26 Years Later, Peppermint Patty's Final 'Peanuts' Strip Is Still Her Most Memorable Quote
+Sat, 05 Dec 2026 09:04:17 GMT — https://www.polygon.com/peanuts-best-peppermint-patty-quote/
 
-In crime cinema , a lethal line of dialogue can carry just as much weight as a loaded gun. Martin Scorsese's Goodfellas hooks audiences with Henry Hill's seductive declaration, “As far back as I can remember, I always wanted to be a gangster,” framing a life of crime as the ultimate aspiration. Miller's Crossing features Tom Reagan's wonderfully blunt take on underworld survival, while Casino , Scarface , and The Godfather overflow with dialogue that has long since bled into the cultural lexicon. Immortal phrases like “keep your friends close, but your enemies closer” and “an offer you can’t refuse” remain cinematic icons right alongside the actors and directors who brought them to life.
+Here's an interesting fact about Peanuts : Peppermint Patty has a full canonical name, which was mentioned only once . It’s Patricia Reichardt, as revealed in the Jan. 15, 1972, comic strip . She was named after Peanuts creator Charles Schulz's secretary Susan Reichardt , although six years passed in real time between Patty's introduction and the sole strip in which she gave her surname .
 
-### 8 New TV Shows to Watch This Weekend on Netflix, Prime Video, and Starz (December 4-6)
-Fri, 04 Dec 2026 21:00:19 GMT — https://www.polygon.com/new-tv-shows-streaming-this-weekend-netflix-december-4-6/
+### 33 Years Later, the Best 'Calvin and Hobbes' Quote About Love Is Still an All-Time Classic
+Sat, 05 Dec 2026 09:00:17 GMT — https://www.polygon.com/calvin-hobbes-love/
 
-Happy weekend! There have been many exciting TV releases over the past month, from the second season of the insane and compulsively watchable The Hunting Wives to the end of The Rings of Power and Blade Runner: 2099 . If you’re interested in reading more about Sauron’s evil plans for the future, we’ve got you covered. We also have a story if you want a spoiler-filled breakdown of Blade Runner 2099 ’s finale .
+"What did Calvin and Hobbes have to say on the subject of love?" my editor asked, because he enjoys giving me strange challenges. (Send help.) My first reaction, as someone who's read the entire run a couple of times now, was to point at the comic's deliberate ambivalence on almost every major topic that you could care to name.
 
-### Audacity stock mission location and best time to sell in GTA 6
-Fri, 04 Dec 2026 20:55:41 GMT — https://www.polygon.com/gta-6-audacity-papa-stock-location-how-to-start/
+### 8 Fantasy Books With the Most Expansive Worldbuilding
+Sat, 05 Dec 2026 05:00:18 GMT — https://www.polygon.com/fantasy-books-with-the-most-expansive-worldbuilding/
 
-The Papa Audacity mission in Grand Theft Auto 6 takes you through the unusual plans of a mysterious stuntman to make his digital currency appreciate in value and create the AudaCity, a digital utopia. Lucia and Jason will help this eccentric figure attract investors and anyone who has the money to help his project grow. As a reward, they also receive some DacityCoin .
+Fantasy readers have spent decades getting lost in massive fictional worlds, from the cutthroat political machinations of George R.R. Martin’s A Song of Ice and Fire to the deep histories and mythologies of J.R.R. Tolkien’s The Lord of the Rings . Both remain touchstones for the fantasy genre, and for good reason. Yet there's plenty of extraordinary worldbuilding beyond Westeros and Middle-earth , with authors big and small dreaming up entire civilizations, intricate magic systems, and landscapes that feel every bit as lived-in as our own.
 
-### 3 Upcoming Sci-Fi RPGs Better Than Waiting for a New Mass Effect Comeback
-Fri, 04 Dec 2026 20:36:25 GMT — https://www.polygon.com/upcoming-new-games-like-mass-effect/
+### Marvel's Digital App is Officially Shutting Down in 2026
+Sat, 05 Dec 2026 02:58:18 GMT — https://www.polygon.com/marvel-unlimited-shutting-down-end-date-november-2026/
 
-When EA closed BioWare and canceled the next Mass Effect game, it took away a future many of us had been looking forward to for a long, long time. Think: more squadmates to fall for, more ships that you slowly realize feel like home, more decisions that haunt you years later.
+For the past two decades, Marvel Comics fans have had one major and reliable option for reading the company's library of comic books : Marvel Unlimited. That era will soon come to an end, as Marvel announced this week that it plans to retire the Marvel Unlimited app in December and replace it with a new option from an established digital comics provider .
 
 ## PC Gamer
+
+### Crusader Kings 3 game director admits to using AI in writing its latest DLC, but claims the bigger problem is he didn't let anyone check the results: 'A portion of the events have writing that is significantly below our quality standards'
+Sat, 05 Dec 2026 12:39:45 +0000 — https://www.pcgamer.com/games/strategy/crusader-kings-3-game-director-admits-to-using-ai-in-writing-its-latest-dlc-but-claims-the-bigger-problem-is-he-didnt-let-anyone-check-the-results-a-portion-of-the-events-have-writing-that-is-significantly-below-our-quality-standards/
+
+Crusader Kings 3 's Silk & Silver DLC set sail on Steam last month, letting players assume control of a medieval mercantile operation. But purchasers of the DLC soon began reporting something off about the writing for the expansion, suspecting that significant portions of it had been generated with AI. Players noticed that many of the DLC's events have bizarre intonation or use phrase structures routinely deployed by LLM chatbots. Yesterday, these suspicions were confirmed by CK3's game director Alexander Oltner, who confessed to personally using AI tools to write events for the addon. On the Paradox forum (via Kotaku ) Oltner started a thread to "address" AI usage in Silk & Silver. But not before first discussing what he viewed as "the bigger problem", namely that "a portion of the events have writing that is significantly below our quality standards, which is an issue we're going to take action on regardless of why the writing is bad." Oltner writes that, typically, Paradox will internally review any bit of art or writing that goes into one of its products, and that most of the writing in CK3 is done by other people. For Silk & Silver, however, Oltner wrote some scenes himself, and for some reason decided to both use AI to help him do this while also skipping Paradox's verification process. "I used AI along the way to help with ideation and to suggest phrasings. As game director, my sign-off is final, so once I'd approved the events, they were treated as reviewed." Oltner a
+
+### A new technology 'that will literally change your future' will be revealed at The Game Awards, says Geoff Keighley
+Sat, 05 Dec 2026 00:41:02 +0000 — https://www.pcgamer.com/gaming-industry/events-conferences/a-new-technology-that-will-literally-change-your-future-will-be-revealed-at-the-game-awards-says-geoff-keighley/
+
+The Game Awards host and producer Geoff Keighley has announced that a new technology will be revealed at next week's Game Awards ceremony, which airs Thursday, December 10. The technology will "literally change your future," according to Keighley. The accompanying graphic features a logo for something called "Soul" atop a celestial egg. The only other clue in the image is a little "c" logo at the top, which looks suspiciously like the Coinbase logo, but could also just be a stylized "c" with no connection to the cryptocurrency exchange. Alright, place your bets. Is this a crypto thing? An AI thing? Something else entirely? The Game Awards is one of the games industry's premier hype-building venues, but it doesn't always go as hoped: Recall last year when the 'one more thing' reveal was Highguard, a multiplayer shooter that is now most remembered for the skeptical reaction it received after being hyped up as the next great thing from former Apex Legends and Titanfall developers. Highguard came out not long after the awards and was fine , but as also demonstrated by Concord, today's gaming landscape has very little tolerance for big budget live service games that require a large audience to sustain. Either they're hits, or they're flops. Highguard closed in March . (Image credit: Geoff Keighley) It seems clear that Soul isn't a game, though: "a new technology" suggests that it's a platform or tool. My money is on it being a generative AI something-or-other, given the suggestive
+
+### Twitch's new CEO donated more than $160,000 to MAGA-aligned politicians and PACs over the past 4 years
+Fri, 04 Dec 2026 23:38:18 +0000 — https://www.pcgamer.com/hardware/streaming/twitchs-new-ceo-donated-more-than-usd160-000-to-maga-aligned-politicians-and-pacs-over-the-past-4-years/
+
+Twitch announced yesterday that its new CEO is Stephen Gillett , currently chair of the board at Discord and chief executive of Verily Health, and also a long-time gamer—important for a streaming platform that centers gaming so prominently. But as more of Gillett's background comes to light, including his active support for right-wing politicians and political movements, some Twitch users are questioning his selection. Shortly after the announcement, Zach Bussey, who covers content creators, streamers, and platforms, revealed that Gillett had "recently" chatted in seven Twitch channels, most notably zackrawrr, a channel belonging to notorious streamer Asmongold. The channel was suspended for 14 days in 2024 following Asmongold's racist rant about Palestinians amidst the ongoing genocide in Gaza. (Image credit: Zach Bussey (Twitter)) Gillett is also a supporter of numerous right-wing and MAGA-aligned political causes. The US Federal Election Commission website reveals that in August alone, Gillett made the following donations: Brandon Gill Victory Fund : $50,000 (Gill is a staunch MAGA supporter who supports mass deportation and circulated a petition calling for Democrat representative Ilhan Omar to be removed from the country. He is also anti-abortion, opposed to gender-affirmed health care, believes "our educational institutions have been hijacked by radical ideologies," and has publicly shared virulently racist beliefs .) National Republican Congressional Committee : $40,00
 
 ### PUBG creator's studio quietly filed for bankruptcy and ceased operations in August
 Fri, 04 Dec 2026 22:13:26 +0000 — https://www.pcgamer.com/games/survival-crafting/pubg-creators-studio-quietly-filed-for-bankruptcy-and-ceased-operations-in-august/
@@ -372,21 +377,6 @@ World of Warcraft: Forever's somewhat redefined what a "hotfix" actually means t
 Fri, 04 Dec 2026 12:53:18 +0000 — https://www.pcgamer.com/software/windows/microsoft-confirms-some-pcs-arent-starting-after-the-latest-windows-update-and-gives-a-whole-string-of-commands-to-get-them-working/
 
 If you are unlucky enough to have downloaded the late October Windows update ( KB5127936 ) and also have Adobe Photoshop Elements 9, or "older versions of Roxio, Corel, or Sonic disc-burning software", there's a chance your PC is now refusing to turn on. Turns out it's not just you. Microsoft has confirmed that version 3.1.16 of the PxHlpa64.sys driver, which is installed with any of the above programs, is running into a problem, meaning "affected devices might restart repeatedly, stop responding at the Windows logo, or open Automatic Repair or the Windows recovery screen." If you don't yet have the latest Windows version and want to prevent this issue, you can find the driver by going to C:\Windows\System32\drivers , then right-clicking on PxHlpa64 , selecting Properties , then hitting Details . Update any of the software above to update the driver, then restart your device, and you should be good to go. (Image credit: Microsoft) The boot problem workaround If, however, you have run into the problem already, Microsoft has detailed the workaround: Open the Windows Recovery Environment by trying to boot up the pc and turning it down a few times until Automatic Repair pops up, then clicking Advanced options. From here, open Command Prompt and type in the following command to find the drive your driver is on. for %d in (C D E F G H I J K L M N O P Q R S T U V W Y Z) do @if exist %d:\Windows\System32\drivers\PxHlpa64.sys echo ren %d:\Windows\System32\drivers\PxHlpa64.sys PxHlpa64
-
-### One of Thief's most beloved fan-expansions is all spruced up and ready to go for Nightdive's remaster
-Fri, 04 Dec 2026 12:19:34 +0000 — https://www.pcgamer.com/games/sim/one-of-thiefs-most-beloved-fan-expansions-is-all-spruced-up-and-ready-to-go-for-nightdives-remaster/
-
-It finally happened. After all the hubbub, all the PR glitz and glamour, all the frenzied speculation and hushed conjecture, the biggest and coolest videogame event of the year—perhaps ever—is here. Thief: The Dark Project Remastered is out, and our Ted (licensed Thief expert) thinks it's ace, scoring it 92% in his Thief Remastered review . And whaddaya know? It comes with a delightful bonus: popular Thief megamod The Black Parade is right there in the Steam Workshop for the game's remaster, and it's had an update too. Arkane Lyon designer and Black Parade project lead Romain Barrilliot announced on Bluesky that "As one last treat, we've updated The Black Parade to 1.1 with fixes to a few egregious issues and other broken things… Thief Remastered is out NOW! As one last treat, we've updated The Black Parade to 1.1 with fixes to a few egregious issues and other broken things (changelog below).The Black Parade is also available on the Workshop, with a new hi-res menu courtesy of @wungusdaspungus.com using the original PSDs. — @skacky.bsky.social ( @skacky.bsky.social.bsky.social ) 2026-12-04T12:19:33.767Z "The Black Parade is also available on the Workshop, with a new hi-res menu courtesy of @wungusdaspungus.com using the original PSDs". The Black Parade is a fan-made, full-length expansion for Thief Gold released in 2023, to mark the original game's 25th anniversary. You're not Garrett, but Hume, a criminal "sent into exile as a punishment for his crimes" who's now back in the
-
-### All Genshin Impact 7.3 livestream codes
-Fri, 04 Dec 2026 12:08:02 +0000 — https://www.pcgamer.com/games/rpg/genshin-impact-codes-7-3-livestream/
-
-The Genshin Impact 7.3 livestream codes are here, commemorating the fourth version since the Traveler arrived in the snowy climes of Snezhnaya. As usual with these special programs, there are three codes to claim, giving you a little booster of Primogems to help when wishing for the new update's characters. This time we're apparently getting Anastasya, the Cryo Archon and Tsaritsa of Snezhnaya, and I'm sure (as is usually the case for Archons), it'll be a popular banner to pull. Oh and we're also getting Danica, though nothing is confirmed on the rerun front. As usual, I'll add the codes as they drop during the stream—redeem them asap if you want them, since livestream codes generally expire within a day or so. Genshin Impact codes: All current livestream Primogems THEWORLDSHELOVES - 100 Primogems and 10 Mystic Enhancement Ore CRYOARCHONAFS - 100 Primogems and five Hero’s Wit THEHEADMAID - 100 Primogems and 50,000 Mora How to redeem Genshin Impact codes To claim your Genshin codes, you first need to achieve Adventure Rank 10 in the game, though this is pretty easy and won't take too long if you've just started. Once there, you can redeem codes in two different ways. Either through the game itself: Open Genshin Impact Enter the in-game menu Click Settings and then Account Select Redeem Now and paste a code into the box Collect your Primogems from the in-game mailbox Or through the official code redemption website: Head to the Genshin Impact code redemption website Input your i
-
-### Google, Microsoft, Anthropic and OpenAI join the NSA in push for even more advanced encryption 'as soon as possible'
-Fri, 04 Dec 2026 11:26:44 +0000 — https://www.pcgamer.com/software/security/google-microsoft-anthropic-and-openai-join-the-nsa-in-push-for-even-more-advanced-encryption-as-soon-as-possible/
-
-Some encryption standards may be on their way out due to the threat of AI and quantum computing. Now, there are already new standards of encryption to replace them, known as Post-Quantum Cryptography (PQC), and those should be implemented post-haste according to new guidance from the Cybersecurity and Infrastructure Security Agency (CISA) and the NSA . You might've seen more dramatic language being used to describe this announcement. In classic Big Tech style, one CEO had to be the main character for the day and decided to vaguepost weird inflammatory statements on X before everyone had all the details. Really helpful. Thanks, Matt. The Cyber Defense Agency states that the recent advances in AI technology by the likes of Anthropic, OpenAI, and Google are not an immediate threat to cryptography. "Our current assessment, in consultation with these technology companies, is that recent SI advances do not present an immediate and widespread threat to that cryptography. However, with the rapid evolution of SI and the tremendous capabilities being developed, it is incumbent upon industry and the government to work together to expeditiously upgrade our digital infrastructure and cybersecurity capabilities, with the interests of the American people front of mind." The NSA is a little more upfront about the threat posed by AI, and specifically recent discoveries that may challenge some encryption in use today. "Frontier SI companies have engaged with the US government to responsibly di
 
 ## GameSpot
 
@@ -452,6 +442,16 @@ Methodical Games, a studio featuring veterans of franchises like Titanfall, Gear
 
 ## Rock Paper Shotgun
 
+### Thousand Hells is this year's most charming storyteller, with a bottomless bag of twists
+Sat, 05 Dec 2026 12:00:00 +0000 — https://www.rockpapershotgun.com/thousand-hells-is-this-years-most-charming-storyteller-with-a-bottomless-bag-of-twists
+
+You're knocking back your third flagon of mead when the stranger slides onto the bench in front of you, a towering figure decked in scarlet fur, eyes glinting through a thicket of coarse white hair. One enormous gloved hand beckons the tavernkeeper to refill your cup. The other tosses a pouch of chocolate coins across the table. The stranger has a job for a person of your... talents. They want you to go steal a PC game they've taken a liking to. The catch: it's locked away in an underworld fortress, under the protection of a horned demon equipped with a mighty stick of birch. You lean back, flashing a crooked smile. Of course, you already know about the game in question &ndash; everybody in your particular line of work has dealings with it, sooner or later. It can only be... Thousand Hells . Read more
+
+### What are we all playing this weekend?
+Sat, 05 Dec 2026 09:00:00 +0000 — https://www.rockpapershotgun.com/what-are-we-all-playing-this-weekend-411
+
+I&rsquo;m bringing WAWAPTW back to its roots: short intros. Here's the games we're playing. Read more
+
 ### Dawn of War 4 has me hankering for a Warhammer 40K game as lop-sided as terrific boardgame Root
 Fri, 04 Dec 2026 18:00:00 +0000 — https://www.rockpapershotgun.com/dawn-of-war-4-has-me-hankering-for-a-warhammer-40k-game-as-lop-sided-as-terrific-boardgame-root
 
@@ -501,14 +501,4 @@ Last year at The Geoffies , Larian announced that their followup to their widely
 Thu, 03 Dec 2026 22:00:00 +0000 — https://www.rockpapershotgun.com/we-carve-we-crave-roadwarden-developer-moral-anxiety-announces-roadless-a-new-party-based-fantasy-rpg-set-in-the-same-world
 
 Good news, spoilt brats &ndash; one of the best RPGs of the past few years is getting a sequel of sorts. Roadwarden developer Moral Anxiety has announced Roadless, a text-based "spiritual successor" set in the same narrative universe, in which you control a party of three characters roving an overgrown pixelart landscape. Read more
-
-### "What will come after us?": The Talos Principle 3 is wrapping up its grand sci-fi puzzley narrative with a March 2027 release date
-Thu, 03 Dec 2026 22:00:00 +0000 — https://www.rockpapershotgun.com/what-will-come-after-us-the-talos-principle-3-is-wrapping-up-its-grand-sci-fi-puzzley-narrative-with-a-march-2027-release-date
-
-The end of The Talos Principle is almost upon us! Earlier this year , developer Croteam revealed the third and final entry in the puzzle series, aptly titled The Talos Principle 3 , promising more of what you've come to expect of the series: beautiful sci-fi vistas, and lots of laser puzzles. Now, as revealed at the latest PC Gaming Show, the release date for the threequel has been confirmed. Read more
-
-### Thief has escaped the boring first-person stealth genre and finally achieved its glorious true form as a deckbuilder, created by former Looking Glass devs
-Thu, 03 Dec 2026 21:30:00 +0000 — https://www.rockpapershotgun.com/thief-has-escaped-the-boring-first-person-stealth-genre-and-finally-achieved-its-glorious-true-form-as-a-deckbuilder-created-by-former-looking-glass-devs
-
-Vintage PC stealth series Thief has broken out of retro gaming prison, slipped the grasp of the Looking Glass modding community and re-emerged as... a tactical deckbuilder. The game in question is Thief: Reign of Ash , a top-down turn and card-based sneak 'em up created by former Looking Glass devs Randy Smith Evergreen and Daniel Thron in collaboration with Eidos Montr&eacute;al, who still own the license. Read more
 

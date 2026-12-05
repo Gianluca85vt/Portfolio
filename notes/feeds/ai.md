@@ -1,4 +1,4 @@
-# AI — harvested 2026-12-04T23:31:35.228Z
+# AI — harvested 2026-12-05T13:44:51.163Z
 
 ## OpenAI
 
@@ -12,20 +12,10 @@ Fri, 04 Dec 2026 00:00:00 GMT — https://openai.com/business/customer-stories/s
 
 Sierra uses Codex to build and scale an internal AI platform that helps employees find answers, prepare for meetings, ship code, and more.
 
-### How we measure alignment
-Thu, 03 Dec 2026 12:00:00 GMT — https://openai.com/index/how-we-measure-alignment
-
-We measure alignment through static evals, monitoring during training and deployment, and adversarial auditing. We explain what each approach can reveal and where it falls short.
-
 ### Intuit and OpenAI build NightFalcon to secure complex workflows
 Thu, 03 Dec 2026 14:00:00 GMT — https://openai.com/business/customer-stories/intuit
 
 NightFalcon combines Intuit’s business context with OpenAI’s cyber capabilities to automate investigations and guide remediation.
-
-### Pillsbury is rethinking access to its collective legal knowledge
-Thu, 03 Dec 2026 08:00:00 GMT — https://openai.com/business/customer-stories/pillsbury
-
-Chief AI Officer Oz Benamram explains how AI could help lawyers draw on the firm’s prior work while keeping legal judgment in their hands.
 
 ## Hugging Face
 
@@ -37,9 +27,6 @@ Fri, 04 Dec 2026 00:00:00 GMT — https://huggingface.co/blog/qwen4
 
 ### Molmo 3: Bringing 3D understanding and grounding to an open vision-language model
 Thu, 03 Dec 2026 15:55:32 GMT — https://huggingface.co/blog/allenai/molmo3
-
-### VisionPsy2: Pushing the Sub-1B Frontier for On-Device VLMs
-Thu, 03 Dec 2026 05:01:31 GMT — https://huggingface.co/blog/qvac/visionpsy2-blog
 
 ## Google DeepMind
 

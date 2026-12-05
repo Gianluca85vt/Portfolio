@@ -1,6 +1,11 @@
-# Tech — harvested 2026-12-04T23:31:35.228Z
+# Tech — harvested 2026-12-05T13:44:51.163Z
 
 ## Ars Technica
+
+### TikTok pushed looksmaxxing, self-harm videos to fake teen accounts
+Sat, 05 Dec 2026 12:00:40 +0000 — https://arstechnica.com/tech-policy/2026/12/tiktok-pushed-looksmaxxing-self-harm-videos-to-fake-teen-accounts/
+
+TikTok’s algorithm is responding to teen boys’ body anxiety by inundating their feeds with looksmaxxing and self-harm content, according to researchers from the Center for Countering Digital Harm. Looksmaxxing, the online trend tied to young men’s extreme commitment to physical self-improvement, encourages men to undertake radical makeovers that include everything from injecting copper peptides and severe dieting to taking unregulated drugs. But these recommendations often come with serious physical and mental health risks and little benefit. A new report, The Looks Trap , places blame not on the trend’s most vocal figureheads, like Clavicular, but the platforms behind them. CCDH researchers suggest that TikTok, with its “relentless promotion of body image content,” has allowed harmful content to go unchecked among teen boys, leading to “new levels of intensity and risk.” Read full article Comments ]]>
 
 ### California to chatbot-weary customers: Starting in 2027, you can demand a human agent
 Fri, 04 Dec 2026 22:52:03 +0000 — https://arstechnica.com/tech-policy/2026/12/california-to-chatbot-weary-customers-starting-in-2027-you-can-demand-a-human-agent/
@@ -57,12 +62,22 @@ Fri, 04 Dec 2026 16:16:49 +0000 — https://arstechnica.com/space/2026/12/rocket
 
 Welcome to Edition 9.21 of the Rocket Report! We're back with plenty of news after a hearty Thanksgiving. Amazon is moving to shore up launch capacity for its satellite broadband network after United Launch Alliance's Vulcan rocket failed last month. Germany's Isar Aerospace is chasing higher ambitions with a new launch pad and a new rocket. And there's news on the intersection of Russian rockets and Russia's role in two wars. We also note one of the most unique launch photos ever taken. NASA astronaut Anil Menon caught a glimpse from the International Space Station of a SpaceX Falcon 9 rocket shortly after liftoff from Cape Canaveral, Florida, on the way to the complex with a Cygnus cargo ship. Read full article Comments ]]>
 
-### An unprecedented El Niño is making a bad climate situation worse
-Fri, 04 Dec 2026 14:59:01 +0000 — https://arstechnica.com/science/2026/12/record-breaking-el-nino-could-wreak-havoc-well-into-2027/
-
-The World Meteorological Organization said Thursday that the record-breaking “super” El Niño, which has already stoked temperatures and natural disasters around the world, will continue well into next year, longer than previously projected. The weather phenomenon has already ushered extreme drought to parts of South America, fanned wildfires across a huge swath of Indonesia’s peatlands, and unleashed flooding and dangerously elevated seas from California to Peru. Its impacts will peak over the next month, but will likely continue well into May of 2027. “There is nothing higher in WMO classifications than ‘very strong’ but it is quite clear that we are running out of superlatives for this event,” said WMO Secretary-General Celeste Saulo in a statement released Thursday. Read full article Comments ]]>
-
 ## The Verge
+
+### Solitaire is having a moment
+2026-12-05T08:00:00-05:00 — https://www.theverge.com/entertainment/1050453/solitaire-games-2026
+
+At the same time that I've been immersed in the most realistic virtual world ever created , I've also been spending a lot of time with a much simpler game: humble old solitaire. The card game is ubiquitous, which makes it familiar in any form but also prime for reinvention. Over the last few weeks there has been a handful of new iterations of the game that have sucked me right back into obsessively stacking cards. First up is Solitaire(ish) , an Apple Arcade exclusive from the internal development team at Playstack, the indie publisher behind a little game called Balatro . The two games have a lot in common. Solitaire(ish) shares some core fun … Read the full story at The Verge. ]]>
+
+### A great new app for saving almost anything
+2026-12-05T08:00:00-05:00 — https://www.theverge.com/tech/1050578/basicclips-bookmarking-ray-gunn-installer
+
+Hi, friends! Welcome to Installer No. 154, your guide to the best and Verge -iest stuff in the world. (If you're new here, welcome, happy Wrapped Week , and also you can read all the old editions at the Installer homepage .) This week, I've been reading about Warren Buffett and Sarah Guo and Aaron Rodgers and Blade Runner 2099 , watching Blade Runner 2099 and a bunch of old Bond movies during late-night baby feedings, using Claude Code to finally hack Workflowy into my perfect outlining app, playing Little Wordy every morning, reading a fascinating history of the telephone , fighting with John Gruber about social media on The Talk Show, finally … Read the full story at The Verge. ]]>
+
+### Chamberlain is giving itself a permanent license to your data and may use it to train AI
+2026-12-04T18:32:35-05:00 — https://www.theverge.com/tech/1050757/chamberlain-garage-door-smart-home-camera-tos-terms-service-train-ai-license
+
+Chamberlain Group, the company behind the vast majority of garage door openers in the United States through its LiftMaster, MyQ, and Chamberlain brands, seems to be giving itself the right to reach into your home and do anything it likes with what it sees. On January 6th, 2027, it's overhauling its Terms of Service to seemingly give itself full, unfettered, permanent access to any data - including video - that its MyQ smart home devices touch. What's more, the document suggests that Chamberlain will begin using your video to train AI, and that it will launch a new feature that "uses AI and machine learning to attempt to recognize patterns … Read the full story at The Verge. ]]>
 
 ### TSMC breaks ground on fifth Arizona chipmaking plant
 2026-12-04T17:57:28-05:00 — https://www.theverge.com/gadgets/1050784/tsmc-us-chipmaking-groundbreaking-3nm
@@ -72,7 +87,7 @@ President Donald Trump and TSMC CEO C.C. Wei during the groundbreaking ceremony 
 ### Drugs aren’t good for everyone
 2026-12-04T17:57:14-05:00 — https://www.theverge.com/tldr/1050779/dare-for-adults
 
-I blame Burning Man. | Getty Images You know, I had been hoping that someone else would write this, but it's been long enough and the field of journalism has contracted enough that it has occurred to me that I may be one of the few fuck-up party girls left. So, fine, I will say it: Some people should not do drugs. Serious practitioners will tell you about "set and setting" - for psychedelic drugs, your mindset and where you are determine what the trip will be like. (It's often why people want ayahuasca shamans, licensed therapists, or other types of trip babysitters on hand.) It's also not a secret that for some people, drugs can lead to psychotic breaks or other mental healt … Read the full story at The Verge. ]]>
+I blame Burning Man. | Photo: Andrew Harnik / Getty Images You know, I had been hoping that someone else would write this, but it's been long enough and the field of journalism has contracted enough that it has occurred to me that I may be one of the few fuck-up party girls left. So, fine, I will say it: Some people should not do drugs. Serious practitioners will tell you about "set and setting" - for psychedelic drugs, your mindset and where you are determine what the trip will be like. (It's often why people want ayahuasca shamans, licensed therapists, or other types of trip babysitters on hand.) It's also not a secret that for some people, drugs can lead to psychotic breaks or other mental healt … Read the full story at The Verge. ]]>
 
 ### Ex-NASA contractor admits he tried to sell a stolen rover wheel on Facebook
 2026-12-04T16:42:36-05:00 — https://www.theverge.com/science/1050754/nasa-viper-moon-rover-stolen-wheel-facebook
@@ -99,24 +114,39 @@ The AirPods 5 aren’t our usual recommendation; however, at this price, Apple u
 
 After adding support for iOS' Live Activities in August , an update to the Sonos iPhone app earlier this week introduced three home screen widgets providing quick access to playback controls and favorites without having to completely open the app. The Recently Played widget starts playing music you've recently enjoyed with a single tap, while Sonos Favorites plays tracks at the top of your Sonos Favorites list. Both widgets will start playing in your most recently used room by default, but you can also pin a specific room in your home where you'd prefer it to play, and choose to include grouped rooms. The Presets widget triggers what's at th … Read the full story at The Verge. ]]>
 
-### The director of The Incredibles made a slick sci-fi caper for Netflix
-2026-12-04T11:00:00-05:00 — https://www.theverge.com/entertainment/1050313/ray-gunn-review-netflix
-
-Few directors have had the impact on animation that Brad Bird has. His first three projects as director were The Iron Giant , The Incredibles , and Ratatouille , all of which left a lasting mark on the field, with a level of appreciation that only seems to have grown over time. This means that any new film with him at the helm, particularly when it's the first one in close to a decade, will be saddled with sky-high expectations. Such is the burden of Ray Gunn , Bird's long-gestating passion project that's coming to Netflix. It's a slick sci-fi romp that's bursting with ideas, even if it doesn't quite live up to the director's previous work. Ray … Read the full story at The Verge. ]]>
-
-### Jensen Huang’s testimony does not compute
-2026-12-04T10:03:43-05:00 — https://www.theverge.com/podcast/1050329/jensen-huangs-testimony-does-not-compute
-
-Nvidia CEO Jensen Huang spent most of this week in Washington, DC, answering questions from members of Congress. Much of it was in a marathon private session that did not seem to appease lawmakers; the rest of it was a public hearing on Thursday that might have made things even worse. Everyone seems to have questions about Huang's personal affairs, his company's business dealings in China, and his political relationships in the Trump White House. And no one seems particularly satisfied by the answers. On this episode of The Vergecast , Nilay and David talk through Huang's Thursday hearing - what we learned, what we didn't, and what this rema … Read the full story at The Verge. ]]>
-
-### The Google Pixel Watch 5 is still nearly 30 percent off following Black Friday
-2026-12-04T10:01:58-05:00 — https://www.theverge.com/gadgets/1049666/google-pixel-watch-5-jbl-go-4-bluetooth-speaker-deal-sale
-
-Many of our favorite gadgets are back to full price now that Black Friday and Cyber Monday are behind us, but thankfully, that’s not the case with Google’s latest smartwatch. The 41mm, GPS-enabled Google Pixel Watch 5 is still going for $284.99 ($115 off) in black at Amazon , matching its Black Friday low. Other colors are also on sale for $299.99 ($100 off) at Amazon , Best Buy , and Walmart . Google Pixel Watch 5 Where to Buy: $399.99 $284.99 at Amazon (41mm, Wi-Fi) $399.99 $299.99 at Best Buy $429.99 $326 at Amazon (45mm, Wi-Fi) While the Watch 5 isn’t a significant hardware upgrade over its predecessor, it remains the Android smartwatch most people should buy. Google made some minor improvements to the processor and battery, but the most notable changes are on the software side. It offers considerably more accurate GPS tracking, for one, along with more intuitive gesture controls that make it easier to navigate the interface without touching the screen. We also found offline support for Google Gemini surprisingly useful, as it lets you easily perform basic tasks, like starting a workout with your voice, even when you’ve left your phone at home. Like its predecessor, the Pixel Watch 5 charges quickly, with the larger 45mm model lasting between 36 and 40 hours on a single charge in our testing. Google has also since started rolling out some of the watch’s more ambitious health features, which weren’t available when we initially reviewed it in August. Although we haven’t tes
-
 ## Tom's Hardware
 
-### Intel’s Nova Lake processors will not require new CPU cooler — chips require new motherboard, but existing LGA 1851 hardware gets compatibility support
+### Score a 3D printer for as low as $199 before the holidays, thanks to these huge winter sale discounts
+Sat, 05 Dec 2026 13:00:00 +0000 — https://www.tomshardware.com/3d-printing/score-a-3d-printer-for-as-low-as-usd199-before-the-holidays-thanks-to-these-huge-winter-sale-discounts-bargain-deals-on-bambu-lab-elegoo-and-creality-printers-with-filament-and-resin-models-and-consumables-on-sale
+
+If you thought the deals on 3D printers had ended now that we're through Black Friday and Cyber Monday, you were wrong. The big manufacturers, including Bambu Lab, Creality, and Elegoo, are keeping their prices low this December, all the way up to Christmas, with a series of big-deal discounts on filament and 3D printers. This could be the best time to start thinking about a new 3D printer, especially if you want to pick one up before the holidays. We're just weeks away from the Christmas and New Year shutdown periods, so if you're looking for a gift to give, or you just want a new kit yourself, you'll need to start thinking about buying one now. ● Check out Creality's 3D printer deals ● Check out Elegoo's 3D printer deals ● Check out Bambu Lab's 3D printer deals ● Check out Prusa's 3D printer deals There are options out there that'll suit anyone: beginners, pros, and everyone in between. For someone on a budget, the Bambu Lab A1 Mini for $199 could be a great place to start. At the other end of the scale is the massive Elegoo OrangeStorm Giga for $2,299 . To help you decide, we've put together a big list of some of the best discounts right now, with discounts on some of the best 3D printer models out there today. These sales may change without notice, and the most popular options may end up out of stock. Make sure to check stock levels and delivery times if you want to secure any orders for delivery ahead of Christmas, too. Winter 3D Printer Deals P1S with AMS 2 Pro: was $57
+
+### Car owner uses Claude to diagnose car problem from 2-minute audio recording
+Sat, 05 Dec 2026 12:42:33 +0000 — https://www.tomshardware.com/tech-industry/artificial-intelligence/car-owner-uses-claude-to-diagnose-car-problem-from-2-minute-audio-recording-ai-identifies-odd-throbbing-sound-qualified-mechanic-confirms-claudes-spectrogram-analysis-diagnosis
+
+An enterprising car owner noticed a weird sound coming from their vehicle, so they used Claude to figure out what was wrong. But instead of just asking the AI LLM what was wrong, u/poetry_in_shm said on the r/ClaudeAI subreddit that they recorded a two-minute audio while driving at 20 mph. They then uploaded the recording to Claude to identify the source of the “low throbbing sound,” and the AI tool completed a full spectrogram analysis of the audio. It took Claude about 18 minutes to analyze it using Opus 5.5 Max, after which it said that the problem was with a rear wheel bearing. The Reddit user then brought their car to a mechanic the next day, who confirmed through an independent diagnosis that the issue was indeed a rear wheel bearing. Experienced mechanics have used the sounds they hear in a car to diagnose problems for years, so many Redditors agreed that using a sound recording and AI to diagnose the issue was an interesting use case. So, instead of having to scroll through hundreds of videos on YouTube to find another car enthusiast dealing with a similar issue, a person who’s not into cars could just record what’s wrong and feed it into an AI LLM. Others pointed out that you’d still need an expert to confirm what Claude said (which is exactly what the Redditor did), because AI’s prone to being confidently wrong on many subjects. This is one of the more unique use cases we’ve seen with Claude, especially as it is most often used for programming, engineering, or scien
+
+### Go ad-free with Tom's Hardware Premium and unlock this week's bonus stories
+Sat, 05 Dec 2026 12:30:00 +0000 — https://www.tomshardware.com/tech-industry/policy/go-ad-free-with-toms-hardware-premium-and-unlock-this-weeks-bonus-stories-nvidias-next-steps-in-the-ai-race-ualink-under-threat-enterprise-ssd-roadmaps-and-the-global-cybersecurity-panic
+
+If you're reeling from the Black Friday period and want some fresh stories to sink your teeth into on Tom's Hardware , you're in luck. With Tom's Hardware Premium , we don't simply offer ad-free reading across the entire website, but you can also feast upon our wealth of bonus stories ranging from exclusive local AI benchmarking and faceoffs to news analysis from the biggest topics of the week, and access Bench, our browsable database of granular benchmarks across a range of product categories. To read any of the articles we feature in this week's roundup, be sure to arm yourself with a subscription. Supporting us with a subscription allows us to continue to deliver best-in-class coverage you won't find anywhere else. Subscribe to Tom's Hardware Premium from $7/month, or $29/year This week's chunky roadmap article centers around the race to build petabyte-class enterprise SSDs, and we've put our resident enterprise SSD tester Shane Downing on the case to analyze every facet of what's coming next. As AI accelerators continue to demand higher classes of flash, the infrastructure supporting these devices is also yet to be built: PCIe 7.0 remains a bottleneck for these ultra-high-capacity drives to make it onto the market; meanwhile, today, we're already seeing 245 TB capacities land in the market. This detailed breakdown of where the segment is at and where it'll go next will clue you into the next generation of data center-grade NAND storage. Enterprise SSD roadmaps examined — 
+
+### Pipeline feeding xAI’s Colossus 2 data center vents 219 tonnes of natural gas to the atmosphere in 20 minutes
+Sat, 05 Dec 2026 12:00:00 +0000 — https://www.tomshardware.com/tech-industry/data-centers/pipeline-feeding-xais-colossus-2-data-center-vents-219-tons-of-natural-gas-to-the-atmosphere-loss-of-air-pressure-in-safety-systems-triggered-emergency-discharge
+
+The sheer size and rapid development of xAI's Colossus 2 datacenter are breathtaking, but a recent event in the gas pipeline feeding it turned that adjective a little too literal. On Oct. 5 there was a significant gas release from the compressor station at Lake Cormorant, a few miles from the facility. The volume was an estimated 219 tonnes (12 million ft³) of natural gas, presumably 95% methane, which is equivalent to the emissions of 3,900 cars. Go deeper with TH Premium: AI and data centers (Image credit: Microsoft) The data center cooling state of play The custom AI ASIC state of play America’s AI chip rules keep changing — and the rest of the world is paying the price GTC 2026: Ian Buck press Q&A transcript — VP of Hyperscale and HPC speaks out on shelving CPX and shipping LPU decode this year Demand for data center CPUs has surged, and AI agents are responsible To be clear, the leak itself is only indirectly related to Colossus 2 and any xAI facilities. The compressor is operated by Texas Gas Transmission (TGT) and is part of the pipeline pouring gas into Colossus 2's temporary truck-mounted turbines. According to Data Desk, citing data and satellite images from the Space Research Organization Netherlands, the plume measured 3.4 miles long at one point and passed over a high school that wasn't having classes that day. Although it was of significant dimension, the leak thankfully only lasted 20 minutes. The reported reason was that it was an emergency vent, triggered by 
+
+### Micron exits mobile NAND storage business for smartphones after dropping its Crucial retail sales
+Sat, 05 Dec 2026 11:30:00 +0000 — https://www.tomshardware.com/pc-components/ssds/micron-exits-mobile-nand-after-dropping-its-crucial-retail-business-ceo-shifts-3d-nand-output-to-high-margin-data-center-ssds-keeps-lpddr5x-and-lpddr6
+
+In an attempt to maximize its earnings and profitability, Micron has been gradually pivoting production of 3D NAND from consumer- and mobile-oriented flash memory devices to high-capacity 3D NAND devices aimed at data center applications, and now the company has almost entirely shifted its output to data center SSDs. "Last year we de-emphasized mobile NAND, and we are pretty much out of mobile NAND at this time," said Sanjay Mehrotra, chief executive of Micron Technology, at the 30 th Annual UBS Global Technology and AI Conference. "[…] Our execution [is] on data center SSD […], which is the area of focus for us, has been really strong. We have continued to gain share in data center SSD. This is the high-growth, high-profit-margin part of the NAND industry. This is where our focus is." The claim follows Micron's December 2025 decision to abandon its branded Crucial retail client DRAM and SSD business and reallocate limited wafer capacity to large strategic AI and data center customers. Yet, truth be told, the disclosure is not exactly surprising. Micron began winding down smartphone NAND in mid-2025, wound down dedicated mobile/embedded flash engineering teams (there were reports about layoffs at application and engineering teams in China back then), and has halted future mobile flash development to a degree that it shelved the launch of UFS 5.0 storage devices. Existing smartphone storage trends have largely proceeded their course, which means that Micron has largely lost it
+
+### Russian overclocker pushes Ryzen CPU to 5.4 GHz on a PC inside an inflatable kiddie pool on a balcony in -8.5C weather
+Sat, 05 Dec 2026 11:00:00 +0000 — https://www.tomshardware.com/pc-components/overclocking/russian-overclocker-pushes-ryzen-5-5600-to-5-4-ghz-on-a-pc-inside-an-inflatable-kiddie-pool-on-a-balcony-in-8-5c-weather-chip-reaches-number-four-slot-on-cinebench-r23-leaderboard-in-its-class
+
+There's no shortage of wacky overclocking setups , but this one certainly stands out. A Russian overclocker who goes by ilyakuz33 on HWBot shared a few photos of a Ryzen 5 5600 setup that reached the fourth position on the Cinebench R23 leaderboard for the CPU. The machine was run on a balcony during -8.5 °C weather inside a kiddie pool, with the HDMI and power cables routed inside through a kitchen window. as well OC on russian balcony in winter #4 hwbot on ryzen 5 5600 -8.5C from r/overclocking You can see the photos above shared on Reddit. Although ilyakuz33 says they were able to reach 5.4 GHz, the overclock wasn't stable. Instead, it reached 5.3 GHz in single-core benches and between 5.15 and 5.2 GHz in multi-core tests. The third image in the series shows the clock speeds for each test. 5.3 GHz is nothing special among more modern CPUs, but it's important to remember that the Ryzen 5 5600 officially tops out at just 4.4 GHz. A 900 MHz jump is massive. ilyakuz33 used a Gigabyte Aorus Elite B550M motherboard, an RTX 3060 Ti (it appears to be a Gigabyte Eagle model), and 32GB of DDR4 memory running at 3,800 MT/s CL16. It looks to be Crucial Ballistix memory. ilyakuz33 didn't share what cooler they were using, but it looks like a DeepCool LE240, fitted with third-party fans. A third fan is situated over the middle of the AIO's tubing to keep the coolant chilly as it runs between the CPU and radiator. The overclocker says they pushed to 1.5V with the 5.4 GHz all-core overclo
+
+### Intel’s Nova Lake processors will not require new CPU cooler
 Fri, 04 Dec 2026 21:30:00 +0000 — https://www.tomshardware.com/pc-components/cooling/intels-nova-lake-processors-will-not-require-new-cpu-cooler-chips-require-new-motherboard-but-existing-lga-1851-hardware-gets-compatibility-support
 
 Intel’s Core Ultra Series 4 has been officially confirmed and will launch January at CES 2027. Based on the Nova Lake architecture, the upcoming lineup is set to introduce the new LGA 1954 socket. This means that upgrading to the next generation will require investing in a new 900-series motherboard . Thankfully, several manufacturers have confirmed that their existing LGA 1851-compatible cooling products will be supported. Essentially, users can reuse their current cooling hardware without having to invest in a new CPU cooler. Go deeper with TH Premium: CPU (Image credit: Tom's Hardware) Intel VP Robert Hallock sets Nova Lake expectations, teases return to Raptor Lake for DDR4 platforms CPU scaling with DLSS Intel's one-two punch plan in desktop CPUs is taking shape Benchmarking AMD's BC-250, offering Steam Machine-like performance at half the price AMD splits Zen 7 into three EPYC families for 2028 and starts selling server CPUs by the agent Noctua was one of the first manufacturers to address LGA 1954 compatibility, as it confirmed support last year . The company said that all its CPU coolers compatible with LGA 1851 and LGA 1700 will also work with Intel’s upcoming socket. The company also confirmed that users won’t need additional mounting hardware, and the installation process will be identical to installing its coolers on current platforms. Soon after Intel’s teaser for the arrival of Nova Lake, MSI confirmed that its existing LGA 1851 mounting brackets and screws are 
@@ -146,37 +176,32 @@ Fri, 04 Dec 2026 15:45:00 +0000 — https://www.tomshardware.com/tech-industry/l
 
 LEGO SMART Bricks launched earlier this year as part of its SMART Play sets; however, LEGO’s blog post on Wednesday announced two cheaper ways to get SMART Bricks: The All-in-One Activator set and a standalone Extra SMART Brick. LEGO’s Wednesday blog post revealed its “latest additions to the LEGO SMART Play lineup”: the All-in-One Activator, which includes a SMART Brick, charging pad, three SMART Tags, and a few pieces to build a few things with the SMART Brick — totalling 81 pieces. The three SMART Tags correspond to the shapes you can build: A hippo, a construction vehicle, and a plane. The All-in-One Activator set costs $39.99, while the standalone Extra SMART Brick costs $29.99, with preorders for the 81-piece set available today to be shipped by the New Year. Upon LEGO Smart Brick’s launch , it could only be accessed through Star Wars sets that ranged from $70 to $160. If you broke or lost the high-tech brick, the only way to get another one was to buy a whole set. A Charizard vs. Jolteon Pokémon set introduced in August included two SMART Bricks, a charger, and four SMART Tags, allowing collectors to have a more interactive experience. The set only cost $120, which became the most financially efficient way to get a SMART Brick at only $60 each. Considering the SMART Brick could only be activated with a SMART Tag or SMART Minifigure, there's limited use for it as a standalone product. However, LEGO says it might add new sounds and features to the brick through the SMART
 
-### Intel Foundry customers mulling equity investments, CFO reveals
-Fri, 04 Dec 2026 15:30:00 +0000 — https://www.tomshardware.com/tech-industry/semiconductors/intel-foundry-customers-mulling-equity-investments-cfo-reveals-we-do-not-need-to-raise-money-company-says-prepayments-also-being-considered
-
-Some of Intel Foundry's customers have expressed interest in making equity investments in Intel in a bid to ensure that the company has enough capacity to serve their needs and secure that capacity for their silicon, the company's chief financial officer, David Zinsner, disclosed. For now, the company has plenty of its own cash to support its capacity expansion, though it admits that such deals could be appealing. "We do not need to raise money," said David Zinsner, chief financial officer of Intel, at the UBS Global Technology and AI Conference earlier this week. "I would say that we have seen interest from certain customers on the foundry side. There are a couple of ways they could obviously provide cash to us: one is some kind of prepayment, the other is some kind of equity investment. And there has been some interest in doing it that way. And I think in the right structure, with the right kind of business, that could be appealing to us, and I think pretty accretive to investors overall. So, we would look at that, but that would be the only reason we would be issuing more equity." There are only three companies in the world that develop leading-edge process technologies — Intel, Samsung Foundry, and TSMC — and demand for advanced nodes they offer exceeds their ability to supply. To that end, TSMC began to accept 'temporary receipts from customers,' which are pre-payments for future production capacity. As Intel Foundry is not exactly an established player on the contract c
-
-### AMD’s rebadged Steam Deck chip begins to appear in budget Chinese laptops
-Fri, 04 Dec 2026 14:45:00 +0000 — https://www.tomshardware.com/laptops/amds-rebadged-steam-deck-chip-begins-to-appear-in-budget-chinese-laptops-processor-resurfaces-as-ryzen-5-7525u-cpu-for-the-budget-market
-
-An AMD chip very similar to that used in the Steam Deck has been found in Chinese brand Firebat's latest laptop release. Reports about the budget laptop from Notebook Check uncovered it on Chinese retailer JD.com, and it is spec'd out with a Ryzen 5 7525U, which AMD details as having launched in the third quarter of 2026. When digging under the hood, the chip appears to be a repurposed Steam Deck processor, as the specs line up with the hardware onboard Valve's PC handheld. Firebat is mostly a maker of low-end devices, including mini PCs and laptops, with the newest entry still in that same vein. Priced around $400 (2,699 yuan), it sports up to 512GB of storage and 16GB of RAM. At the time of writing, there's no real indication if the laptop will be released in the West. Valve's Steam Deck APU has been repurposed by AMD for other devices. (Image credit: Valve) Similarities to the AMD Ryzen 5 7525U are mostly on paper at this point, as it doesn't appear that there's much in the way of real-world testing. One major link between this being an ex-Steam Deck-adjacent chip is on Geekbench . Initial benchmarks circulated online on Geekbench with other hardware using the 7525U list "Van Gogh" as the codename. This is the same as the Steam Deck's, which also used names inspired by Final Fantasy VII, like "Aerith," before the Van Gogh name. However, the laptop's CPU comes with four Zen 2 cores, eight RDNA 2 graphics cores, and a maximum total Thermal Design Power (TDP) of 20 watts, but
-
-### US senators grill Jensen Huang on chip smuggling during brutal hearing
-Fri, 04 Dec 2026 14:16:19 +0000 — https://www.tomshardware.com/tech-industry/big-tech/us-senators-grill-jensen-huang-on-chip-smuggling-during-brutal-hearing-your-only-priority-is-nvidias-profits-and-u-s-national-security-be-damned
-
-Nvidia founder and CEO Jensen Huang faced the U.S. Senate yesterday and was brutally rebuked by lawmakers during the live hearing. The entire public testimony has been streamed via C-SPAN on YouTube , lasting a little over three hours, with multiple senators asking Mr. Huang about AI chip exports, national security concerns, compliance with export controls, as well as his company’s relationship with the Trump administration. Jensen Huang has been embroiled in a scandal since the explosive revelation of his relationship with former Megaspeed executive Alice Huang, who’s also been accused of passing information to Chinese intelligence. This led to his resignation as the CEO of the company he founded and led for over 30 years, although the Nvidia board subsequently reinstated him 11 days later under pressure from President Donald Trump . Despite his return at the helm of the company, he still had to face investigations by the House Select Committee on China and the Senate Banking Committee. The House Select Committee on China held an intense 12-hour session last December 1, with committee members accusing Mr. Huang of “willful blindness” over multiple issues regarding export controls, particularly with Nvidia’s dealings with Megaspeed, and his affair with Alice Huang. Although the meeting was private, the committee said that it expects to release the transcript by mid-week. On the other hand, the Senate Banking Committee hearing, held yesterday, December 3, was a public testimon
-
-### Enterprise SSD roadmaps examined: who has dated 512TB drives and 100 million IOPS
-Fri, 04 Dec 2026 13:00:00 +0000 — https://www.tomshardware.com/pc-components/ssds/enterprise-ssd-roadmaps-examined-245tb-drives-shipping-now-512tb-dated-for-2027-and-the-race-to-100-million-iops-rests-on-pcie-7-0
-
-The need for fast storage is ramping up in a big way, and by big we mean 245TB and larger for enterprise, with 512TB to petabyte-scale and larger drives on the horizon. SSDs, which are significantly faster than HDDs, are moving from PCIe 5.0 to 6.0, with 7.0 planned. Capacity and bandwidth aren’t at odds — you normally need more flash to get higher performance, to a certain extent — but there is a limit to that scaling. The trade-offs come where the two desires meet: power consumption, which is a big problem because of the heat it generates. However, next-gen storage has a 100 million input/output operations per second (IOPS) target for the necessary 512-byte I/O, which means better and more efficient ways to get performance out of the flash must be employed. Seven vendors have announced 245TB to 256TB drives, with Micron’s on sale since May, and Solidigm’s due by year’s end by current estimates, while one, DapuStor, has demonstrated a 512TB product. Samsung and SanDisk were both reported in 2025 to have that capacity planned for 2027, with no updated dates since, and petabyte drives are on SK hynix’s and SanDisk’s roadmaps but with no year in place. On the performance side, PCIe 6.0 drives in production at Micron and Samsung are hitting about 28 GB/s, and Kioxia’s is sampling. FADU’s PCIe 6.0 controller is reportedly due for delivery by the end of this year, and Phison is also expecting sampling by then. The 100 million IOPS target was reported for 2027 and still requires PC
-
-### 32-year-old 1994 Jeep Cherokee transformed into an AI-controlled car with Claude-designed central computer
-Fri, 04 Dec 2026 12:10:12 +0000 — https://www.tomshardware.com/tech-industry/artificial-intelligence/1994-jeep-cherokee-hacked-with-claude-now-has-ai-controlled-electronics-chatgpt-or-any-ai-can-be-used-to-operate-wipers-and-lights-monitor-fuel-and-more
-
-A YouTube user has documented the further adventures of integrating artificial intelligence into his 1994 Jeep Cherokee. Originally using Anthropic's Claude to get it through California's emissions test , the online creator is now back using ChatGPT - or any AI - as the car's "brain." In his latest video, Muhammed Zulali reveals AI can now control multiple functions on the 32-year-old Jeep and supports a multitude of different AI models. Muhammad Zulali has followed up this week by showing ChatGPT not only starting his car and wipers, but also activating "eco-mode." Originally doing this with an Arduino Nano, he is now also using an ESP-32 , which is typically more capable. According to Zulali, the AI isn't limited to just OpenAI's options, supporting multiple popular AI agents ("focused" versions of LLMs that are intended to complete tasks). Zulali jokes that he wanted a Tesla, but preferred the Jeep. After a week of following an AI chatbot's instructions on how to wire up the car properly, it's now significantly smarter than the original project. Through various connected sensors, the Jeep can now detect Zulali through the hardware inside, connecting to a phone hotspot. When the seatbelt is plugged in, the car will automatically start. The AI enthusiast has also built a central computer for the Jeep to pilot all the electronics around the car. Using that ESP-32, Zulali is able to control things like the windows and lights. To achieve this, he leveraged the large language mo
-
-### UALink adopters drop the technology as Marvell cancels native UALink switches — ‘as they say in the networking business, Ethernet always wins’ says CEO during earnings call
-Fri, 04 Dec 2026 12:00:00 +0000 — https://www.tomshardware.com/networking/ualink-adopters-drop-the-technology-as-marvell-cancels-native-ualink-switches-as-they-say-in-the-networking-business-ethernet-always-wins-says-ceo-during-earnings-call
-
-Marvell this week announced during its Q3 2027 earnings call that it has ceased development of native UALink switches, as several of its major customers have opted for Ethernet-based scale-up networks for their next-generation AI accelerators. The company will continue to support the UALink protocol over Ethernet, but will focus its switch development efforts on Ethernet-based solutions. The decision represents a major setback for native UALink and raises questions about its future as an alternative to proprietary NVLink interconnects, as well as OPC-led Ethernet for Scale-Up Networking (ESUN). Earlier this year at Computex 2026, we saw AMD's MI455X platform debut with UALink over Ethernet . "Over the past quarter, it has become clear that our leading customers have decisively shifted towards Ethernet-based architectures for scale-up networking and away from dedicated UAL switches," said Matt Murphy, chief executive of Marvell, at the company's earnings call. "Based on these customer decisions, we believe there is no longer a market for dedicated UAL switches. However, we will continue to support customers that were planning to utilize the UAL protocol by transitioning them to UAL over Ethernet solutions." PCIe, UALink and ESUN At present, developers of AI accelerators have several options to build scale-up networks that enable multiple accelerators to operate as a single system: PCIe, native UALink, Ethernet-based fabrics, and proprietary interconnects like AMD's Infinity Fa
-
 ## Phoronix
+
+### AMD Readies More GFX13/RDNA5 Enablement For Linux 7.5, Other Display Updates
+Sat, 05 Dec 2026 08:05:21 -0500 — https://www.phoronix.com/news/Linux-7.5-Last-AMDGPU
+
+On Friday AMD submitted their last planned batch of feature patches for the AMDGPU kernel graphics driver and AMDKFD kernel compute driver ahead of the upcoming Linux 7.5 merge window. AMD RDNA5 / GFX13 enablement remains one of the main themes for AMDGPU in Linux 7.5 along with various display improvements and fixes...
+
+### Mozilla Releases Updated Llamafile After Three Month Hiatus
+Sat, 05 Dec 2026 06:29:42 -0500 — https://www.phoronix.com/news/Llamafile-0.10.7
+
+One of Mozilla's AI open-source software initiatives has been Llamafile as a means of distributing and running LLMs as a single file that works nicely across hardware and software platforms. It's convenient in making LLMs more accessible to end users, especially new users in an easy execution process, and also for developers. Llamafile releases have become more sporadic over the past year or two, but out this week is now Llamafile 0.10.7...
+
+### FEX 2612 Brings More JIT Improvements For Running x86_64 Games/Apps On ARM64 Linux
+Sat, 05 Dec 2026 06:09:11 -0500 — https://www.phoronix.com/news/FEX-2612-Released
+
+FEX 2612 released on Friday as the newest monthly feature release for this open-source emulator software used by the Steam Frame and elsewhere for running x86_64 games and applications in AArch64 (ARM64) Linux environments...
+
+### KDE Plasma 6.9 Will Finally Let You Re-Arrange System Tray Icons
+Sat, 05 Dec 2026 06:00:29 -0500 — https://www.phoronix.com/news/KDE-Plasma-6.9-System-Tray
+
+It's been another busy week in the KDE Plasma development world in working toward the official Plasma 6.9 desktop release in late February...
+
+### NVIDIA 621.73.03 Linux Driver Released For Testing Latest Vulkan Capabilities
+Fri, 04 Dec 2026 20:38:50 -0500 — https://www.phoronix.com/news/NVIDIA-621.73.03-Linux-Driver
+
+While the current, latest NVIDIA driver series on Linux is the NVIDIA 620 release branch, a NVIDIA 621.73.03 driver surfaced today in their Vulkan beta channel for helping to test their latest Vulkan API capabilities...
 
 ### Wine 12.0-rc1 Released Following Last Minute Changes
 Fri, 04 Dec 2026 16:43:55 -0500 — https://www.phoronix.com/news/Wine-12.0-rc1-Released
@@ -213,32 +238,17 @@ Fri, 04 Dec 2026 09:49:01 -0500 — https://www.phoronix.com/news/AMDGPU-PF-SR-I
 
 AMD today posted a request for comments (RFC) patch series of 34 patches introducing PF SR-IOV host driver support for the AMDGPU Linux kernel graphics driver. PF SR-IOV host driver functionality is for use in the host to control and configure a physical function (PF) on the SR-IOV capable graphics card and for creating and managing the virtual functions (VFs) for VMs/containers...
 
-### Ubuntu Working To Unify Its Desktop & Server OS Documentation
-Fri, 04 Dec 2026 09:20:22 -0500 — https://www.phoronix.com/news/Ubuntu-Unifying-Documentation
-
-Technical authors at Canonical have been experimenting with unifying the Ubuntu Desktop and Ubuntu Server documentation as a single resource for users...
-
-### Intel Nova Lake P s Xe3P Graphics Enabled-By-Default For Linux 7.5
-Fri, 04 Dec 2026 08:26:26 -0500 — https://www.phoronix.com/news/Nova-Lake-P-Xe3P-Stable-7.5
-
-Following Linux 7.3 treating Nova Lake S graphics as stable along with the U, H, and HX variants in being enabled by default and no longer hidden behind the "force_probe" module parameter, the upcoming Linux 7.5 kernel will be providing similar treatment for Nova Lake P hardware...
-
-### Vulkan 1.4.370 Debuts With Some Useful New Extensions
-Fri, 04 Dec 2026 08:07:11 -0500 — https://www.phoronix.com/news/Vulkan-1.4.370
-
-Out today is the Vulkan 1.4.370 API update and with it comes four new extensions worth highlighting...
-
-### WireGuard v2 In Development For Protecting Against AI Advances In Breaking Security
-Fri, 04 Dec 2026 06:19:19 -0500 — https://www.phoronix.com/news/WireGuard-v2-Development
-
-Due to ongoing concerns around advances in AI potentially breaking modern cryptography standards and affecting cryptographic security at large, WireGuard lead developer Jason Donenfeld confirmed this week that WireGuard v2 is in development...
-
-### Mir 2.32 Allows Customizing Server-Side Decorations
-Fri, 04 Dec 2026 06:11:22 -0500 — https://www.phoronix.com/news/Mir-2.32-Released
-
-Mir 2.32 released on Thursday for this library maintained by Canonical for developing Wayland shells. The notable feature with this new release is support for customizing server-side decorations...
-
 ## The Register
+
+### In-flight entertainment chickens out halfway to Doha
+Sat, 05 Dec 2026 12:33:00 +0000 — https://www.theregister.com/offbeat/2026/12/05/in-flight-entertainment-chickens-out-halfway-to-doha/5314332
+
+There are several forbidden words on aircraft. "Crash" is frowned upon, which can create problems for makers of in-flight entertainment systems. We'd call it the c-bomb, but that also has unfortunate connotations. Luckily, there are workarounds. Meg Kamiya, an eagle-eyed pal of Register reader Toby Howard, spotted this on a flight from Istanbul to Doha. An app had crashed – or, in language less alarming at 38,000 feet: "Unfortunately, Chicken Jump has stopped." We couldn't find the app in the airline's catalog, though we suspect it's a game where the player has limited control of a chicken character, probably jabbing the screen or controller when the avatar needs to evade an obstacle. It's one way of passing the time on a long flight for sure. Certainly better than staring at the moving map and willing the destination into sight. In-flight entertainment has improved by leaps and bounds over the years – a long way from the days of a projector subjecting a cabin to a wobbly showing of an old film and the charge to the bathroom as the end credits began to roll. This unit, we suspect, is Oryx One, Qatar Airways' entertainment offering. In addition to a selection of games to keep passengers amused, a wide variety of media are on offer, depending on the route and the airline's decisions. Tapping OK should dismiss the error and leave the moving map. We can only hope that limited progress was made in the game, although at least starting again would give the passenger something to thi
+
+### MPs probe the price of Britain's AI infrastructure ambitions
+Sat, 05 Dec 2026 09:24:00 +0000 — https://www.theregister.com/on-prem/2026/12/05/mps-probe-the-price-of-britains-ai-infrastructure-ambitions/5314647
+
+Britain's dash to build ever-bigger datacenters is getting a once-over from MPs who want to know whether the country has the electricity and water to spare, and what locals stand to gain from having one on their doorstep. The House of Commons' National Policy Statement for Data Centres Committee has launched a call for evidence as it scrutinizes the government's proposed planning framework for nationally significant datacenter developments. One of the questions MPs are asking is whether the proposed 100 MW threshold for nationally significant datacenter projects is pitched at the right level, and whether the planning rules have enough wriggle room to accommodate new technologies. Only the power available to IT equipment counts toward that threshold, so the juice needed to keep the servers cool doesn't come into it. Smaller datacenters could still be deemed nationally significant in exceptional circumstances. How much electricity these facilities will collectively draw from the grid is on the committee's radar too. MPs are seeking evidence on the implications for grid capacity and electricity bills, particularly in areas where multiple datacenters could be built. Additionally, they are seeking views on what to do with all the waste heat, how much water the facilities will guzzle, and whether existing proposals go far enough to protect wildlife and Green Belt land. The call for evidence comes a week after ministers knocked back calls for a national consultation on the environme
 
 ### Attackers batter open source medical record system a day after bugs disclosed
 Fri, 04 Dec 2026 21:50:23 +0000 — https://www.theregister.com/security/2026/12/04/attackers-batter-open-source-medical-record-system-a-day-after-bugs-disclosed/5314810
@@ -290,17 +300,27 @@ Fri, 04 Dec 2026 14:01:00 +0000 — https://www.theregister.com/security/2026/12
 
 More than 300 organizations had some unwelcome additions to their Microsoft 365 environments in November: devices registered by phishers intent on sticking around. Researchers at Huntress said on Thursday they'd spotted 468 instances of miscreants registering their own devices in victims' Microsoft Entra ID environments, giving themselves persistent access to corporate cloud services. The researchers traced the activity to 326 compromised user accounts across 305 organizations in November alone, and say the campaign is ongoing. The attackers are exploiting Microsoft's device code authentication mechanism, which lets users sign in on devices that lack a suitable interface for entering credentials. Victims are tricked into authorizing a login on Microsoft's legitimate authentication page, handing hackers session tokens without needing to steal passwords. One lure was a bogus non-disclosure agreement supposedly protected by Adobe, which victims were told they needed to authenticate with Microsoft to access. Rather than simply hijack an account, the crooks appear to be using the publicly available ROADtools toolkit to register their own Windows devices in victims' Entra ID tenants. That means they can keep access even if the victim changes their password. That's thanks to Microsoft's Primary Refresh Token (PRT), which facilitates single sign-on across applications. In the attacks observed by Huntress, the crooks used their newfound access to get into Microsoft Office and, in some
 
-### NASA contractor's $2,000 lunar rover wheel deal could buy him ten years
-Fri, 04 Dec 2026 13:15:00 +0000 — https://www.theregister.com/offbeat/2026/12/04/nasa-contractors-2000-lunar-rover-wheel-deal-could-buy-him-ten-years/5314576
-
-A former NASA contractor stole a wheel from the space agency's VIPER lunar rover program and attempted to sell it for $2,000 on Facebook Marketplace. Christopher Garcia, a 28-year-old former Air Force reservist and NASA contractor, has pleaded guilty to theft of government property. He faces up to ten years in federal prison and a possible $250,000 fine. The wheel itself is estimated to be worth more than $40,000. The listing appeared in June 2025, and it is unclear whether anyone made an offer before a NASA employee spotted it and reported it to authorities at Johnson Space Center. Garcia deleted the listing, but investigators identified him anyway, according to the Department of Justice. NASA canceled the Volatiles Investigating Polar Exploration Rover (VIPER) in 2024 after reviewing the project's cost overruns and deciding to cut its losses. Although the rover was complete, it still needed further testing and integration. The planned launch had slipped from late 2023 to late 2024 and then to September 2025, prompting NASA's bean counters to swing the axe. VIPER was to be stripped for parts. Its mission was to hunt for lunar resources, particularly water ice. The Register asked NASA whether the wheel that turned up on Facebook Marketplace was part of the rover or a flight spare, and will update this article if the space agency responds. On September 19, 2025, NASA announced another route to the Moon for VIPER after canceling an earlier partnership solicitation in May that y
-
-### Eurocops crack cash-cleaning platform used by Conti, Trickbot, arrest 4
-Fri, 04 Dec 2026 12:29:00 +0000 — https://www.theregister.com/security/2026/12/04/eurocops-crack-cash-cleaning-platform-used-by-conti-trickbot-arrest-4/5314622
-
-A European police operation has drilled into the core of a veteran money laundering machine used by some of Russia's most prolific cybercriminals, seizing huge sums of cash and securing four arrests. Led by German authorities, investigators shuttered the SEVA cryptocurrency laundering service, grabbing its "meticulously maintained accounting records" as well as its backend infrastructure. Formerly known as SEVA Club, the money-laundering-as-a-service site was primarily marketed to Russian-speaking users via underground forums since 2015, with known clients including Conti , Rhysida , and Trickbot . All three of the groups were frontrunning outfits in the cybercrime and ransomware scenes during their respective heydays. SEVA allowed clients to exchange cryptocurrencies for other tokens, as well as make transfers to bank accounts and cash withdrawals in fiat currencies, such as US dollars and Russian rubles. These withdrawals were made in the US, EU, and Russia. Through examining SEVA's files and accounting records, investigators said they uncovered a "highly complex network of money mules" with more than 150 user accounts, and the same records kept a clear tally of its customers. Ongoing analyses of these files, as well as the 12 million private messages seized from SEVA's servers, are expected to result in additional arrests, officials said. Police have already made four arrests. Two of the main alleged operators, a man and a woman, both Russian nationals aged 37, were detain
-
 ## Engadget
+
+### How to find your Amazon Music Delivered 2026
+Sat, 05 Dec 2026 13:15:00 +0000 — https://www.engadget.com/2333708/how-to-find-amazon-music-delivery-2026/
+
+Only users in a limited number of countries can access the annual recap feature.
+
+### Looking for a smartphone with a great camera? You'll want these 11 features
+Sat, 05 Dec 2026 13:15:00 +0000 — https://www.engadget.com/2330819/smartphone-great-camera-features-you-want/
+
+If you're looking to take the best possible photos with your next phone, cut through the marketing by understanding these camera specs.
+
+### Engadget review recap: Motorola Signature 27, Snap Specs and more
+Sat, 05 Dec 2026 12:30:00 +0000 — https://www.engadget.com/2336240/engadget-review-recap-motorola-signature-27-snap-specs-and-more/
+
+A roundup of recent reviews from Engadget.
+
+### YouTube is cutting off AI music from subscription revenue
+Fri, 04 Dec 2026 23:38:51 +0000 — https://www.engadget.com/2336963/youtube-is-cutting-off-ai-music-from-subscription-revenue/
+
+YouTube isn't banning AI music, but it is taking a step down that path.
 
 ### Paramount sued for allegedly failing to protect employees from a data breach
 Fri, 04 Dec 2026 22:16:37 +0000 — https://www.engadget.com/2336894/paramount-sued-for-allegedly-failing-to-protect-employees-from-a-data-breach/
@@ -312,7 +332,7 @@ Fri, 04 Dec 2026 18:31:49 +0000 — https://www.engadget.com/2336387/commodore-y
 
 This is the same company behind some of the most iconic, though ancient, PCs of all time.
 
-### US teens, and only teens, can now opt out of the Instagram algorithm
+### US teens, and only teens, can have a 'Following' feed as a default on Instagram
 Fri, 04 Dec 2026 17:04:48 +0000 — https://www.engadget.com/2336210/us-teens-and-only-teens-can-now-opt-out-of-the-instagram-algorithm/
 
 Meta made the change as part of its multibillion-dollar settlement with state attorneys general.
@@ -342,27 +362,17 @@ Fri, 04 Dec 2026 10:31:34 +0000 — https://www.engadget.com/2335797/nvidia-ceo-
 
 Jensen Huang was reportedly granted a highly restricted security clearance that gave him access to US nuclear secrets.
 
-### DoorDash confirms user data was lost in AI-enabled data breach
-Fri, 04 Dec 2026 09:20:18 +0000 — https://www.engadget.com/2335781/doordash-confirms-user-data-was-lost-in-ai-enabled-data-breach/
-
-It's the latest big organization to lose user data thanks to an AI-enabled hack.
-
-### Sony will now let you pre-order a refurbished PlayStation 5
-Thu, 03 Dec 2026 23:54:54 +0000 — https://www.engadget.com/2335689/sony-will-now-let-you-pre-order-a-refurbished-playstation-5/
-
-Any version of the six-year-old console is all but impossible to find in stores right now.
-
-### Dune 3 is getting an IMAX projector-shaped popcorn bucket
-Thu, 03 Dec 2026 21:58:26 +0000 — https://www.engadget.com/2335582/dune-3-is-getting-an-imax-projector-shaped-popcorn-bucket/
-
-If only the real ones were this easy to make.
-
-### 6 key takeaways from Jensen Huang's Senate Banking Committee testimony
-Thu, 03 Dec 2026 20:22:20 +0000 — https://www.engadget.com/2335404/6-key-takeaways-from-jensen-huangs-senate-banking-committee-testimony/
-
-I made statements that were truthful.
-
 ## TechCrunch
+
+### In new SEC filing, Nvidia faults its own bosses as Huang probe continues
+Sat, 05 Dec 2026 01:29:08 +0000 — https://techcrunch.com/2026/12/04/in-new-sec-filing-nvidia-faults-its-own-bosses-as-huang-probe-continues/
+
+Explaining why its quarterly report is late, the company pointed to a problem with the "tone at the top."
+
+### OpenAI s annualized revenue reportedly hovers at $50B
+Sat, 05 Dec 2026 00:14:47 +0000 — https://techcrunch.com/2026/12/04/openais-annualized-revenue-reportedly-hovers-at-50b/
+
+Revenue was reportedly stagnant for the quarter, but the company also had a billing issue with its two new frontier models, it said, and ad revenue may be improving.
 
 ### Yo is back to remind us of a time when the internet was fun
 Fri, 04 Dec 2026 22:22:13 +0000 — https://techcrunch.com/2026/12/04/yo-is-back-to-remind-us-of-a-time-when-the-internet-was-fun/
@@ -413,14 +423,4 @@ Tech Zity Vilnius has officially opened its first two buildings in a former text
 Fri, 04 Dec 2026 00:38:56 +0000 — https://techcrunch.com/2026/12/03/t-rowe-price-raises-880m-for-late-stage-startups/
 
 T. Rowe Price, the 89-year-old firm best known for mutual funds, just raised about $880 million to buy into big startups like Anthropic and Databricks before they go public.
-
-### Nvidia CEO Jensen Huang’s credibility takes a beating in the Senate
-Fri, 04 Dec 2026 00:35:52 +0000 — https://techcrunch.com/2026/12/03/nvidia-ceo-jensen-huangs-credibility-takes-a-beating-in-the-senate/
-
-Senators from both parties challenged Nvidia CEO Jensen Huang’s credibility, pressing him on chip smuggling to China, his relationship with Trump, and his affair with a former Megaspeed executive.
-
-### Jensen Huang lied to Congress and should be prosecuted, Warren says
-Fri, 04 Dec 2026 00:14:12 +0000 — https://techcrunch.com/2026/12/03/jensen-huang-lied-to-congress-and-should-be-prosecuted-warren-says/
-
-The Senate Banking Committee's top Democrat said she would talk with colleagues about referring Huang to the Justice Department for possible criminal prosecution.
 

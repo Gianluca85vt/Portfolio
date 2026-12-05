@@ -1,72 +1,107 @@
-# Manga — harvested 2026-12-04T23:31:35.228Z
+# Manga — harvested 2026-12-05T13:44:51.163Z
 
 ## Anime News Network
 
-### Webtoon-Based Live-Action Series Nameless Lantern to Debut in 2027
-Fri, 04 Dec 2026 17:15:00 -0500 — https://www.animenewsnetwork.com/news/2026-12-04/webtoon-based-live-action-series-nameless-lantern-to-debut-in-2027/.244467
+### FX Fighter Kurumi-chan ‒ Episode 10
+Sat, 05 Dec 2026 08:30:00 -0500 — https://www.animenewsnetwork.com/review/fx-fighter-kurumi-chan/episode-10/.244456
 
-Actor Jong-hyeop Chae will star in series as king's second son who is known for his handsome appearance, abilities in both literary & martial arts
+Thing is, I'm someone who loves characters who are lovable to hate, and I am <i>thriving</i> with Mochiko.
 
-### Omniscient Reader Wins Grand Prize at 2026 World Webtoon Awards
-Fri, 04 Dec 2026 15:15:00 -0500 — https://www.animenewsnetwork.com/news/2026-12-04/omniscient-reader-wins-grand-prize-at-2026-world-webtoon-awards/.244466
+### Red Riding Hood: A Detective Story Anime's 2nd Video Unveils More Cast, Songs, January 11 Debut
+Sat, 05 Dec 2026 08:18:33 -0500 — https://www.animenewsnetwork.com/news/2026-12-05/red-riding-hood-a-detective-story-anime-2nd-video-unveils-more-cast-songs-january-11-debut/.244496
 
-Other winners included: <i>A Man's Man</i>, <i>Formula for Romance</i>, <i>Savior of Divine Blood</i>, <i>Yumi's Cells</i>
+Sumire Morohoshi, Hiromi Igarashi, Yōko Hikasa, more join cast
 
-### New Live-Action Hana-Kimi Series Casts Manahiro Ishikawa
-Fri, 04 Dec 2026 13:15:00 -0500 — https://www.animenewsnetwork.com/news/2026-12-04/new-live-action-hana-kimi-series-casts-manahiro-ishikawa/.244347
+### Onegai AiPri TV Anime Gets 2nd Season
+Sat, 05 Dec 2026 07:25:48 -0500 — https://www.animenewsnetwork.com/news/2026-12-05/onegai-aipri-tv-anime-gets-2nd-season/.244495
 
-Ishikawa plays Takeshi Kitahanada
+New characters hinted in teaser
 
-### Mashle: Magic and Muscles Volumes 1-9 Manga Review
-Fri, 04 Dec 2026 12:00:00 -0500 — https://www.animenewsnetwork.com/review/mashle/magic-and-muscles/volumes-1-9/.244081
+### Mercedes and the Waning Moon TV Anime Reveals 3rd Promo Video, Theme Song Artists
+Sat, 05 Dec 2026 06:00:00 -0500 — https://www.animenewsnetwork.com/news/2026-12-05/mercedes-and-the-waning-moon-tv-anime-reveals-3rd-promo-video-theme-song-artists/.244488
 
-Mash Burnedead has absolutely no magical ability, but he does have something else: muscles. Are muscles and a love for cream puffs enough to survive in an increasingly hostile world?
+East of Eden, Nagi Yanagi perform themes for series debuting on January 10
 
-### Ai Okaue's Roar: A Star in the Abyss Manga Resumes After Almost 2 Years
-Fri, 04 Dec 2026 11:15:00 -0500 — https://www.animenewsnetwork.com/news/2026-12-04/ai-okaue-roar-a-star-in-the-abyss-manga-resumes-after-almost-2-years/.244358
+### emaqi Adds Ginva, Don't Call It Blue, 4 More Manga in December
+Sat, 05 Dec 2026 05:15:00 -0500 — https://www.animenewsnetwork.com/news/2026-12-05/emaqi-adds-ginva-dont-call-it-blue-4-more-manga-in-december/.244480
 
-Manga went on hiatus in 2025 for Okaue to focus on son's college exams, her injured hand's rehabilitation
+<cite>The Daishowa Robot Investigations, Heisei Holdout Sumire-chan, A Nobody Like Me Could Never Deserve the Prince's Proposal!</cite> more debut in English digitally
 
-### This Week in Games - Generating Problems
-Fri, 04 Dec 2026 10:00:00 -0500 — https://www.animenewsnetwork.com/this-week-in-games/2026-12-04/generating-problems/.244351
+### New N. American-Based Yuri Manga Publisher Prism Shell Announces 1st 3 Licenses
+Sat, 05 Dec 2026 04:15:00 -0500 — https://www.animenewsnetwork.com/news/2026-12-05/new-n-american-based-yuri-manga-publisher-prism-shell-announces-1st-3-licenses/.244486
 
-Generative AI may be ruining everything for everyone, but at least we know why American Kirby is so angry.
+Publisher to release 2 anthologies, Rei Kyouso's <cite>Pairing Gear</cite> manga in spring 2027
 
-### Panzer Dragoon II Zwei: Remake Game Launches January 21
-Fri, 04 Dec 2026 09:15:00 -0500 — https://www.animenewsnetwork.com/news/2026-12-04/panzer-dragoon-ii-zwei-remake-game-launches-january-21/.244419
+### Independent Manga Alliance to Launch Crowdfunding Campaign to Release Shuho Sato's Give My Regards to Black Jack Manga
+Sat, 05 Dec 2026 03:15:00 -0500 — https://www.animenewsnetwork.com/news/2026-12-05/independent-manga-alliance-to-launch-crowdfunding-campaign-to-release-shuho-sato-give-my-regards-to-/.244485
 
-Remake will be available for PS5, Switch 2, Xbox Series X|S, PC
+Campaign to launch in early 2027
 
-### Interview: All That's New with Muramasa: Revenant Blades
-Fri, 04 Dec 2026 09:00:00 -0500 — https://www.animenewsnetwork.com/interview/2026-12-04/all-that-new-with-muramasa-revenant-blades/.244205
+### Manga Mavericks Licenses Mata Yuki's Food on the Frontier, Ohtori's Master Soushen the Spirit Medium Manga
+Sat, 05 Dec 2026 02:15:00 -0500 — https://www.animenewsnetwork.com/news/2026-12-05/manga-mavericks-licenses-mata-yuki-food-on-the-frontier-ohtori-master-soushen-the-spirit-medium-/.244484
 
-Director Wataru Nakanishi and Producer Makoto Shioda talk about all that's new with the updated HD remaster of Vanillaware's <cite>Muramasa: The Demon Blade</cite>.
+Both manga debut digitally in early 2027
 
-### He Does a Body Good Anime's Video Reveals Theme Song, December 11 Debut
-Fri, 04 Dec 2026 08:15:00 -0500 — https://www.animenewsnetwork.com/news/2026-12-04/he-does-a-body-good-anime-video-reveals-theme-song-december-11-debut/.244468
+### HIDIVE to Stream Wit Studio's Original TV Anime LONA, The Dangers in My Heart Season 3 Anime in Spring 2027
+Sat, 05 Dec 2026 00:50:32 -0500 — https://www.animenewsnetwork.com/news/2026-12-05/hidive-to-stream-wit-studio-original-tv-anime-lona-the-dangers-in-my-heart-season-3-anime-in-spring-/.244483
 
-OceanVeil to also begin streaming anime on December 11
+Service to stream both series in U.S., Canada, U.K., Ireland, Australia, New Zealand
 
-### Booty Royale: Never Go Down Without a Fight! Anime Reveals Theme Song Artist, January 3 Debut
-Fri, 04 Dec 2026 07:15:00 -0500 — https://www.animenewsnetwork.com/news/2026-12-04/booty-royale-never-go-down-without-a-fight-anime-reveals-theme-song-artist-january-3-debut/.244470
+### Star Detective Precure's Cure Mystique Joins Street Fighter 6 Posing
+Fri, 04 Dec 2026 23:59:00 -0500 — https://www.animenewsnetwork.com/interest/2026-12-04/star-detective-precure-cure-mystique-joins-street-fighter-6-posing/.244475
 
-Hitomi Sano performs theme song; anime gets uncensored version on AnimeFesta
+Cure Answer had her turn. Now it's time for her partner
 
-### Ghost Mikawa, Takami Nobi's Sotsugyō Album no Kanojo-tachi Manga Gets TV Anime
-Fri, 04 Dec 2026 06:51:01 -0500 — https://www.animenewsnetwork.com/news/2026-12-04/ghost-mikawa-takami-nobi-sotsugyo-album-no-kanojo-tachi-manga-gets-tv-anime/.244478
+### Suikoden: The Anime ‒ Episodes 8-9
+Fri, 04 Dec 2026 20:30:00 -0500 — https://www.animenewsnetwork.com/review/suikoden-the-anime/episodes-8-9/.244458
 
-Romantic comedy manga launched in February 2025
+I certainly did not have “Riliu befriends a fantasy-alt Doggie Kruger voice by Takaya Kuroda aka Mister Kazuma Kiryu himself” on my 2026 bingo card.
 
-### Gacha Girls Corps TV Anime Reveals Opening Theme, January 7 Debut in Video
-Fri, 04 Dec 2026 06:14:31 -0500 — https://www.animenewsnetwork.com/news/2026-12-04/gacha-girls-corps-tv-anime-reveals-opening-theme-january-7-debut-in-video/.244476
+### Street Fighter: Duel Smartphone RPG to End Global Service on March 1
+Fri, 04 Dec 2026 20:21:45 -0500 — https://www.animenewsnetwork.com/news/2026-12-04/street-fighter-duel-smartphone-rpg-to-end-global-service-on-march-1/.244344
 
-Ine, KAF perform opening theme
+Game launched in November 2020
 
 ## Crunchyroll News
 
 _Nothing in the last 48 hours._
 
 ## Anime Corner
+
+### Mercedes and the Waning Moon Reveals New Trailer, Theme Songs
+Sat, 05 Dec 2026 12:47:36 GMT — https://animecorner.me/mercedes-and-the-waning-moon-reveals-new-trailer-theme-songs/
+
+Mercedes and the Waning Moon: The Dungeoneering Feats of a Discarded Vampire Aristocrat revealed&hellip;
+
+### Red Riding Hood: A Detective Story Reveals Key Visual, 2nd Trailer, January 11 Premiere
+Sat, 05 Dec 2026 12:22:33 GMT — https://animecorner.me/red-riding-hood-a-detective-story-reveals-key-visual-2nd-trailer-january-11-premiere/
+
+The previously announced Red Riding Hood: A Detective Story anime revealed a key visual,&hellip;
+
+### Umamusume Character Inspiration Win Variation Dies at 18
+Sat, 05 Dec 2026 10:12:27 GMT — https://animecorner.me/umamusume-character-inspiration-win-variation-dies-at-18/
+
+Win Variation, the retired racehorse who inspired a character in Uma Musume: Pretty Derby,&hellip;
+
+### Takopi’s Original Sin Movie Reveals Second Key Visual, First 13 Minutes Available on YouTube
+Sat, 05 Dec 2026 05:45:18 GMT — https://animecorner.me/takopis-original-sin-movie-reveals-second-key-visual-first-13-minutes-available-on-youtube/
+
+Takopi’s Original Sin -Thank You, See You Tomorrow- anime film revealed its second key visual and released the first 13 minutes of the movie on YouTube.
+
+### The Apothecary Diaries Movie Final Trailer Revealed, Gosho Aoyama and 21 Other Artists Join Illustration Project
+Sat, 05 Dec 2026 04:19:50 GMT — https://animecorner.me/the-apothecary-diaries-movie-final-trailer-revealed-gosho-aoyama-and-21-other-artists-join-illustration-project/
+
+The Apothecary Diaries: The Late Lady’s Treasure has revealed its final trailer ahead of its December 11, 2026 theatrical premiere in Japan.
+
+### The World's Finest Assassin and I Got a Cheat Skill in Another World Reveal Season 2 Collaboration Visual
+Sat, 05 Dec 2026 00:34:05 GMT — https://animecorner.me/the-worlds-finest-assassin-and-i-got-a-cheat-skill-in-another-world-reveal-season-2-collaboration-visual/
+
+The World’s Finest Assassin and I Got a Cheat Skill in Another World announced a collaboration project ahead of their second seasons.
+
+### HIDIVE Acquires WIT STUDIO's Original Sci-Fi Anime LONA to Exclusively Stream in Spring 2027
+Fri, 04 Dec 2026 23:45:00 GMT — https://animecorner.me/hidive-acquires-wit-studios-original-sci-fi-anime-lona-to-exclusively-stream-in-spring-2027/
+
+HIDIVE has acquired LONA, WIT STUDIO's upcoming original science fiction anime, for its Spring&hellip;
 
 ### The Dangers in My Heart Season 3 to Stream on HIDIVE in April 2027, English Sub Trailer and Visual Revealed
 Fri, 04 Dec 2026 23:15:00 GMT — https://animecorner.me/the-dangers-in-my-heart-season-3-to-stream-on-hidive-in-april-2027-english-sub-trailer-and-visual-revealed/
@@ -93,42 +128,17 @@ Fri, 04 Dec 2026 14:19:39 GMT — https://animecorner.me/bang-dream-band-millsag
 
 One of BanG Dream!'s newest band millsage, covered the song "Dramaturgy" by Eve. The&hellip;
 
-### Fool Night Reveals New Post-Release Trailer Featuring Ending Theme Song by Nowlu
-Fri, 04 Dec 2026 14:17:33 GMT — https://animecorner.me/fool-night-reveals-new-post-release-trailer-featuring-ending-theme-song-by-nowlu/
-
-FOOL NIGHT anime has released a new commemorative trailer following its worldwide Netflix debut on November 26, 2026.
-
-### Genshin Impact Version 7.3 Launches December 16, Introduces Anastasya and Danica as Teyvat's Final Battle Begins
-Fri, 04 Dec 2026 13:50:35 GMT — https://animecorner.me/genshin-impact-version-7-3-launches-december-16-introduces-anastasya-and-danica-as-teyvats-final-battle-begins/
-
-HoYoverse has announced that Genshin Impact Version 7.3, titled "The World She Loves," will&hellip;
-
-### Fall 2026 Anime Rankings – Week 9
-Fri, 04 Dec 2026 12:30:00 GMT — https://animecorner.me/fall-2026-anime-rankings-week-9/
-
-Blue Box Season 2 takes its first win in Fall 2026 Week 9, narrowly ahead of Firefly Wedding. STEEL BALL RUN places third, while Fool Night enters in fourth.
-
-### Witch on the Holy Night Movie Shares New Post-Release Trailer Featuring Original Game's Ending Theme
-Fri, 04 Dec 2026 12:24:42 GMT — https://animecorner.me/witch-on-the-holy-night-movie-shares-new-post-release-trailer-featuring-original-games-ending-theme/
-
-Witch on the Holy Night anime movie shared a new trairler featuring “Hoshi ga Matataku Konna Yoru ni -movie ver.-” by supercell and Hideyuki Fukasawa.
-
-### The Heroines in My Graduation Albums Manga Gets TV Anime Adaptation
-Fri, 04 Dec 2026 11:16:58 GMT — https://animecorner.me/the-heroines-in-my-graduation-albums-manga-gets-tv-anime-adaptation/
-
-Sotsugyo Album no Kanojo-tachi (The Heroines in My Graduation Albums) is officially getting a TV anime adaptation.
-
-### Seraph of the End Manga Ends After 14 Years, Final Volume to Release in February 2027
-Fri, 04 Dec 2026 10:17:16 GMT — https://animecorner.me/seraph-of-the-end-manga-ends-after-14-years-final-volume-to-release-in-february-2027/
-
-Seraph of the End: Vampire Reign manga has officially ended its approximately 14-year serialization today on December 4, 2026.
-
-### Blue Box Final Manga Volume Released Alongside Special Trailer Featuring Anime Voice Cast
-Fri, 04 Dec 2026 09:21:13 GMT — https://animecorner.me/blue-box-final-manga-volume-released-alongside-special-trailer-featuring-anime-voice-cast/
-
-Kouji Miura’s Blue Box manga released its 28th and final volume in Japan today on December 4, 2026, along with a special trailer featuring the anime cast.
-
 ## MyAnimeList News
+
+### Akazukin, Tabi no Tochuu de Shitai to Deau. Reveals Additional Cast, Theme Songs, Second Promo
+Sat, 05 Dec 2026 03:20:00 -0800 — https://myanimelist.net/news/75021593?_location=rss
+
+The livestream event for the television anime adaptation of Aito Aoyagi s Akazukin, Tabi no Tochuu de Shitai to Deau. (Red Riding Hood: A Detective Story) novel revealed additional cast, theme songs, a second key visual (pictured), and a second promotional video on Saturday. The anime is scheduled to premiere on Tokyo MX on January 11 at 11 p.m., followed by BS-NTV and Yomiuri TV. Cast Hilde Hilde: Youko Hikasa (Super no Ura de Yani Suu Futari) Snow White: Reina Ueda (Mao) Hansel: Sumire M...
+
+### Tougen Anki: Nikko Kegon no Taki-hen Announces Supporting Cast Pair
+Sat, 05 Dec 2026 01:45:45 -0800 — https://myanimelist.net/news/75021462?_location=rss
+
+The official website for the Tougen Anki: Nikko Kegon no Taki-hen (Tougen Anki: Nikko Kegon Falls Arc) television anime announced supporting cast pair on Saturday. The first part of the second season adapting Yura Urushibara s action fantasy manga premiered on October 2 at 11.30 p.m. on Nippon Television s Friday Anime Night programming block, followed by BS Nippon Television. Voice actors Shinnosuke Tokudome (Youkoso Jitsuryoku Shijou Shugi no Kyoushitsu e 4th Season: 2-nensei-hen 1 G...
 
 ### Manga Sotsugyou Album no Kanojo-tachi Gets TV Anime
 Fri, 04 Dec 2026 03:16:58 -0800 — https://myanimelist.net/news/75017986?_location=rss
@@ -175,26 +185,16 @@ Thu, 03 Dec 2026 06:41:47 -0800 — https://myanimelist.net/news/75015048?_locat
 
 Production company Bandai Namco Filmworks announced a new Uchuu Senkan Yamato (Space Battleship Yamato) remake series, titled Uchuu Senkan Yamato: Kanketsu-hen Zero - Mugen Kouro (Space Battleship Yamato: Final Chapter Zero &ndash; Infinite Voyage) on Thursday, revealing the main staff, an anime logo (pictured above), and announcement promo. The project commemorates the remake series 15th anniversary. Staff Original Work: Yoshinobu Nishizaki (Uchuu Senkan Yamato original co-creator) Chief...
 
-### Toratsugumi: Tsugumi Project Unveils Main Staff, Additional Cast, Opening Theme, First Promo
-Thu, 03 Dec 2026 02:32:08 -0800 — https://myanimelist.net/news/75014609?_location=rss
-
-The official website for the television anime adaptation of ippatu s Toratsugumi: Tsugumi Project manga revealed the main staff, additional cast, opening theme, and a first promotional video on Thursday. The anime series will premiere on January 7 at 11:30 p.m. on Tokyo MX, followed by ABC TV, BS Asahi, and AT-X. Cast Tama: Aoi Koga (Kaguya-sama wa Kokurasetai) Satake: Akeno Watanabe (Isekai Quartet) Tora: Yoshimitsu Shimoyama (Ousama Ranking) Staff Director: Yasuhiro Irie (Fullmetal Alchem...
-
-### Manga Reincarnation no Kaben Concludes with 26th Volume
-Thu, 03 Dec 2026 02:06:29 -0800 — https://myanimelist.net/news/75014567?_location=rss
-
-The official X account of Mikihisa Konishi s Reincarnation no Kaben (Petals of Reincarnation) announced on Thursday that the manga will end with its 26th volume, marking the end of its 12-year run. Konishi began serializing the supernatural action series in Comic Blade in May 2014. The series first was transferred to Comic Garden in September 2014, and then to the MAGCOMI platform on April 10. Mag Garden published the 24th volume on July 9. Reincarnation no Kaben has a cumulative 3.33 milli...
-
-### Kusunoki-san wa Koukou Debut ni Shippai shiteiru Reveals Additional Cast Pair, Spring 2027 Debut
-Thu, 03 Dec 2026 01:41:00 -0800 — https://myanimelist.net/news/75014528?_location=rss
-
-The official website of the Kusunoki-san wa Koukou Debut ni Shippaishiteiru (Kusunoki s Flunking Her High School Glow-Up) television anime revealed a pair of additional cast and key visual (pictured). The anime series adapting Mitsuki Mii s romantic comedy manga will premiere in April 2027. Voice actresses Miyu Tomita (Kaguya-sama wa Kokurasetai? Tensai-tachi no Renai Zunousen) and Yui Ishikawa (Shingeki no Kyojin) are joining the cast as Moe Otobe and Ririsa Hebikawa, respectively. Mi...
-
 ## Otaku USA
 
 _Nothing in the last 48 hours._
 
 ## Anime UK News
+
+### Tower Dungeon Volumes 5 and 6 Review
+Sat, 05 Dec 2026 10:00:43 +0000 — https://animeuknews.net/2026/12/tower-dungeon-volumes-5-and-6-review/
+
+Volumes 5 and 6 of Tower Dungeon provide greater character focus amongst the ever-dangerous threats lurking within the Dragon's Tower.
 
 ### The Art Of Osamu Tezuka God Of Manga Review
 Fri, 04 Dec 2026 10:00:07 +0000 — https://animeuknews.net/2026/12/the-art-of-osamu-tezuka-god-of-manga-review/
@@ -205,9 +205,4 @@ Everything you ever wanted to know about Osamu Tezuka, the God of Manga, in one 
 Thu, 03 Dec 2026 15:00:20 +0000 — https://animeuknews.net/2026/12/talking-monster-girls-with-the-director-of-chao/
 
 Ahead of the wacky wedding that is Studio 4°C's eccentric romantic comedy ChaO arriving in cinemas this month, Josh sat down with director Yasuhiro Aoki.
-
-### Lonely Deaths Lie Thick as Snow Volumes 3 and 4 Review
-Thu, 03 Dec 2026 10:00:33 +0000 — https://animeuknews.net/2026/12/lonely-deaths-lie-thick-as-snow-volumes-3-and-4-review/
-
-A trip to a remote part of Hokkaido sheds more light on the Mansion Murder case, but Jin and Kanon have a dangerous encounter in the process of investigating...
 
