@@ -1,4 +1,4 @@
-# Source feeds — harvested 2026-12-05T13:44:51.163Z
+# Source feeds — harvested 2026-12-05T21:32:26.633Z
 
 Fetched by GitHub Actions, which is not behind the writer's egress proxy.
 One file per category. Each item is what the publisher syndicates in its
@@ -13,9 +13,10 @@ own feed: headline, link, date, and their summary.
 
 Already aired, so a round-up rather than a preview:
 
+- Push Square — Capcom s Bringing Resident Evil Veronica to The Game Awards
+- Push Square — Ken Levine s Long-Awaited Judas Looking Like a Lock for The Game Awards
 - PC Gamer — A new technology 'that will literally change your future' will be revealed at The Game Awards, says Geoff Keighley
 - GameSpot — Here’s Everything We Know Will Be At The Game Awards This Year (So Far)
-- GameSpot — GTA 6 s Music Will Take Center Stage At The Game Awards
 
 > **A dated showcase gets two articles, not one.** A preview before it
 > airs, carrying the stream link and the start time in Italian time, and a
@@ -37,13 +38,13 @@ silently skipping it.
 
 ## Feeds
 
-- [Manga](manga.md) **owed** — 38 items
-- [Games](games.md) — 96 items
+- [Manga](manga.md) **owed** — 35 items
+- [Games](games.md) — 88 items
 - [Tech](tech.md) — 82 items
-- [3D](3d.md) — 19 items
-- [AI](ai.md) — 6 items
+- [3D](3d.md) — 20 items
+- [AI](ai.md) — 5 items
 - [Film & TV](film-tv.md) — 68 items
 
-Total: 309 items.
+Total: 298 items.
 
 Feeds that did not answer: VentureBeat AI (HTTP 429).

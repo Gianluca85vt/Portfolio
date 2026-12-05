@@ -1,6 +1,31 @@
-# Manga — harvested 2026-12-05T13:44:51.163Z
+# Manga — harvested 2026-12-05T21:32:26.633Z
 
 ## Anime News Network
+
+### Murciélago Anime's New Video Unveils More Cast, Theme Songs, January 9 Debut
+Sat, 05 Dec 2026 13:40:44 -0500 — https://www.animenewsnetwork.com/news/2026-12-05/murcielago-anime-new-video-unveils-more-cast-theme-songs-january-9-debut/.244502
+
+Nichika Ōmori, Yō Taichi join cast
+
+### The Ramparts of Ice Season 2 ‒ Episode 24
+Sat, 05 Dec 2026 13:30:00 -0500 — https://www.animenewsnetwork.com/review/the-ramparts-of-ice-season-2/episode-24/.244506
+
+I'm not against Koyuki and Minato getting together at all, but I can't be the only one that thinks it's way too soon for this to happen right?
+
+### That Time I Got Reincarnated as a Slime Season 4 Episodes 85-96 Anime Review
+Sat, 05 Dec 2026 12:00:00 -0500 — https://www.animenewsnetwork.com/review/that-time-i-got-reincarnated-as-a-slime-season-4-episodes-85-96/anime/.243963
+
+Not only is this the best arc of the series so far, but it also makes many of the weaker arcs better in retrospect.
+
+### The Apothecary Diaries Season 3 ‒ Episode 58
+Sat, 05 Dec 2026 10:30:00 -0500 — https://www.animenewsnetwork.com/review/the-apothecary-diaries-season-3/episode-58/.244501
+
+Maomao is present in the western capital as the princess of the La clan. To say that this annoys her may be understating the matter.
+
+### Magic Knight Rayearth ‒ Episode 9
+Sat, 05 Dec 2026 09:30:00 -0500 — https://www.animenewsnetwork.com/review/magic-knight-rayearth/episode-9/.244497
+
+This feels less like the moment we’ve all been waiting for, and more like the moment that just sort of happened.
 
 ### FX Fighter Kurumi-chan ‒ Episode 10
 Sat, 05 Dec 2026 08:30:00 -0500 — https://www.animenewsnetwork.com/review/fx-fighter-kurumi-chan/episode-10/.244456
@@ -37,36 +62,21 @@ Sat, 05 Dec 2026 03:15:00 -0500 — https://www.animenewsnetwork.com/news/2026-1
 
 Campaign to launch in early 2027
 
-### Manga Mavericks Licenses Mata Yuki's Food on the Frontier, Ohtori's Master Soushen the Spirit Medium Manga
-Sat, 05 Dec 2026 02:15:00 -0500 — https://www.animenewsnetwork.com/news/2026-12-05/manga-mavericks-licenses-mata-yuki-food-on-the-frontier-ohtori-master-soushen-the-spirit-medium-/.244484
-
-Both manga debut digitally in early 2027
-
-### HIDIVE to Stream Wit Studio's Original TV Anime LONA, The Dangers in My Heart Season 3 Anime in Spring 2027
-Sat, 05 Dec 2026 00:50:32 -0500 — https://www.animenewsnetwork.com/news/2026-12-05/hidive-to-stream-wit-studio-original-tv-anime-lona-the-dangers-in-my-heart-season-3-anime-in-spring-/.244483
-
-Service to stream both series in U.S., Canada, U.K., Ireland, Australia, New Zealand
-
-### Star Detective Precure's Cure Mystique Joins Street Fighter 6 Posing
-Fri, 04 Dec 2026 23:59:00 -0500 — https://www.animenewsnetwork.com/interest/2026-12-04/star-detective-precure-cure-mystique-joins-street-fighter-6-posing/.244475
-
-Cure Answer had her turn. Now it's time for her partner
-
-### Suikoden: The Anime ‒ Episodes 8-9
-Fri, 04 Dec 2026 20:30:00 -0500 — https://www.animenewsnetwork.com/review/suikoden-the-anime/episodes-8-9/.244458
-
-I certainly did not have “Riliu befriends a fantasy-alt Doggie Kruger voice by Takaya Kuroda aka Mister Kazuma Kiryu himself” on my 2026 bingo card.
-
-### Street Fighter: Duel Smartphone RPG to End Global Service on March 1
-Fri, 04 Dec 2026 20:21:45 -0500 — https://www.animenewsnetwork.com/news/2026-12-04/street-fighter-duel-smartphone-rpg-to-end-global-service-on-march-1/.244344
-
-Game launched in November 2020
-
 ## Crunchyroll News
 
 _Nothing in the last 48 hours._
 
 ## Anime Corner
+
+### Black Clover Season 2 Brings Back “Black Catcher” by Vicke Blanka in Episode 10, Releases Special Video
+Sat, 05 Dec 2026 19:32:18 GMT — https://animecorner.me/black-clover-season-2-brings-back-black-catcher-by-vicke-blanka-in-episode-10-releases-special-video/
+
+Black Clover Season 2 brought back another one of the original anime’s opening theme songs, “Black Catcher” by Vickeblanka, as an insert song in Episode 10.
+
+### MURCIÉLAGO Anime Reveals Main Trailer, Key Visual, Additional Cast and January 9 Premiere
+Sat, 05 Dec 2026 19:05:27 GMT — https://animecorner.me/murcielago-anime-reveals-main-trailer-key-visual-additional-cast-and-january-9-premiere/
+
+MURCIÉLAGO has revealed its main trailer and key visual, along with two additional voice cast members and the opening theme song by ALI.
 
 ### Mercedes and the Waning Moon Reveals New Trailer, Theme Songs
 Sat, 05 Dec 2026 12:47:36 GMT — https://animecorner.me/mercedes-and-the-waning-moon-reveals-new-trailer-theme-songs/
@@ -118,22 +128,17 @@ Fri, 04 Dec 2026 17:58:57 GMT — https://animecorner.me/demon-slayer-gets-marug
 
 Demon Slayer is collaborating with Japanese udon restaurant chain Marugame Seimen, featuring new illustrations by studio ufotable.
 
-### The Apothecary Diaries Season 3 Reveals Anime Music Video for Opening Theme by Yorushika
-Fri, 04 Dec 2026 14:55:55 GMT — https://animecorner.me/the-apothecary-diaries-season-3-reveals-anime-music-video-for-opening-theme-by-yorushika/
-
-The Apothecary Diaries Season 3 has released a special anime music video for its first cour opening theme song by Yorushika.
-
-### BanG Dream! Band millsage Covers Dramaturgy by Eve
-Fri, 04 Dec 2026 14:19:39 GMT — https://animecorner.me/bang-dream-band-millsage-covers-dramaturgy-by-eve/
-
-One of BanG Dream!'s newest band millsage, covered the song "Dramaturgy" by Eve. The&hellip;
-
 ## MyAnimeList News
+
+### Murciélago Unveils Supporting Cast, Main Promo, Opening Theme
+Sat, 05 Dec 2026 10:30:02 -0800 — https://myanimelist.net/news/75022603?_location=rss
+
+The official website of the Murci&eacute;lago television anime revealed two supporting cast, a key visual (pictured), the main promo, and opening theme on Sunday. The anime series adapting Kana Yoshimura s girls love manga will air on January 9, 2027 at 10:30 p.m. on Tokyo MX and BS11, followed by Kansai TV. Voice actresses Nichika Oomori (Jashin-chan Dropkick) and You Taichi (Princess Principal) are joining the cast as Rinko Asagi and Reiko Kuchiba, respectively. Jazz funk band ALI is perf...
 
 ### Akazukin, Tabi no Tochuu de Shitai to Deau. Reveals Additional Cast, Theme Songs, Second Promo
 Sat, 05 Dec 2026 03:20:00 -0800 — https://myanimelist.net/news/75021593?_location=rss
 
-The livestream event for the television anime adaptation of Aito Aoyagi s Akazukin, Tabi no Tochuu de Shitai to Deau. (Red Riding Hood: A Detective Story) novel revealed additional cast, theme songs, a second key visual (pictured), and a second promotional video on Saturday. The anime is scheduled to premiere on Tokyo MX on January 11 at 11 p.m., followed by BS-NTV and Yomiuri TV. Cast Hilde Hilde: Youko Hikasa (Super no Ura de Yani Suu Futari) Snow White: Reina Ueda (Mao) Hansel: Sumire M...
+The livestream event for the television anime adaptation of Aito Aoyagi s Akazukin, Tabi no Tochuu de Shitai to Deau. (Red Riding Hood: A Detective Story) novel revealed additional cast, theme songs, a second key visual (pictured), and a second promotional video on Saturday. The anime is scheduled to premiere on Tokyo MX and BS-NTV on January 11 at 11 p.m., followed by Yomiuri TV. Cast Hilde Hilde: Youko Hikasa (Super no Ura de Yani Suu Futari) Snow White: Reina Ueda (Mao) Hansel: Sumire M...
 
 ### Tougen Anki: Nikko Kegon no Taki-hen Announces Supporting Cast Pair
 Sat, 05 Dec 2026 01:45:45 -0800 — https://myanimelist.net/news/75021462?_location=rss
@@ -165,31 +170,16 @@ Thu, 03 Dec 2026 17:04:10 -0800 — https://myanimelist.net/news/75016749?_locat
 
 Production company Bandai Namco Filmworks opened an official website for an anime adaptation of Cheongdam s Doom Breaker webtoon on Friday, revealing the main staff, a super teaser visual (pictured), and super teaser promotional video. The anime will premiere under the Japanese title Toushin Tenseiki in 2027. Staff Director: Gou Kurosaki (Shikizakura) Series Composition: Toshiya Oono (86) Music: Yuki Kajiura (Sword Art Online) Studio: Sublimation Cheongdam began serializing the action fanta...
 
-### North American Anime & Manga Releases for December
-Thu, 03 Dec 2026 11:17:27 -0800 — https://myanimelist.net/news/75015912?_location=rss
-
-Here are the North American anime, manga, and light novel releases for December. Week 1: December 1 - 7 Anime Releases Akujiki Reijou to Kyouketsu Koushaku (Pass the Monster Meat, Milady!) Blu-ray Gate: Jieitai Kanochi nite, Kaku Tatakaeri (incl. Part 2) Complete Collection Blu-ray Kakuriyo no Yadomeshi Ni (Kakuriyo: Bed and Breakfast for Spirits 2) Blu-ray One Piece Season 14 Voyage 11 [incl. episodes 1013-1024] Sozai Saishuka no Isekai Ryokouki (A Gatherer s Adventure in Isekai) Blu-ray T...
-
-### Jump+ Shorts Anime Movie Adapts Three One-Shot Manga in 2027
-Thu, 03 Dec 2026 08:34:18 -0800 — https://myanimelist.net/news/75015384?_location=rss
-
-Production company Aniplex opened an official website for an anime movie titled Jump+ Shorts, adapting three one-shot manga published on Shounen Jump+: Kiss shitai Otoko, King, and Utsurou Kanojo-tachi on Friday. The website also revealed the animation studios, a teaser visual (pictured), and super teaser promotional video. The anime movie is scheduled to premiere theatrically in 2027. Kiss shitai Otoko Animation studio WIT Studio is handling the animation production of Kiss shitai Otoko. Taizan...
-
-### Manga Owari no Seraph Concludes Serialization
-Thu, 03 Dec 2026 07:04:34 -0800 — https://myanimelist.net/news/75015119?_location=rss
-
-The January 2027 issue of monthly Jump SQ. magazine published the 161th and final chapter of Takaya Kagami, Yamato Yamamoto, and Daisuke Furuya s Owari no Seraph (Seraph of the End) manga on Friday, marking the end of its 14-year serialization. Kagami, Yamamoto, and Furuya began serializing the dark fantasy manga in monthly Jump SQ. magazine in September 2012. Shueisha published the 36th volume on May 1, with the 37th and final volume scheduled for a February 2027 release. The manga has ov...
-
-### Uchuu Senkan Yamato Remake Series Gets New Sequel Anime
-Thu, 03 Dec 2026 06:41:47 -0800 — https://myanimelist.net/news/75015048?_location=rss
-
-Production company Bandai Namco Filmworks announced a new Uchuu Senkan Yamato (Space Battleship Yamato) remake series, titled Uchuu Senkan Yamato: Kanketsu-hen Zero - Mugen Kouro (Space Battleship Yamato: Final Chapter Zero &ndash; Infinite Voyage) on Thursday, revealing the main staff, an anime logo (pictured above), and announcement promo. The project commemorates the remake series 15th anniversary. Staff Original Work: Yoshinobu Nishizaki (Uchuu Senkan Yamato original co-creator) Chief...
-
 ## Otaku USA
 
 _Nothing in the last 48 hours._
 
 ## Anime UK News
+
+### “Deiji” Meets Girl Review
+Sat, 05 Dec 2026 14:00:20 +0000 — https://animeuknews.net/2026/12/deiji-meets-girl-review/
+
+Anime Limited bring the short form fantasy adventure anime to UK Blu-ray.
 
 ### Tower Dungeon Volumes 5 and 6 Review
 Sat, 05 Dec 2026 10:00:43 +0000 — https://animeuknews.net/2026/12/tower-dungeon-volumes-5-and-6-review/
@@ -200,9 +190,4 @@ Volumes 5 and 6 of Tower Dungeon provide greater character focus amongst the eve
 Fri, 04 Dec 2026 10:00:07 +0000 — https://animeuknews.net/2026/12/the-art-of-osamu-tezuka-god-of-manga-review/
 
 Everything you ever wanted to know about Osamu Tezuka, the God of Manga, in one epic book.
-
-### Talking Monster Girls With the Director of ChaO
-Thu, 03 Dec 2026 15:00:20 +0000 — https://animeuknews.net/2026/12/talking-monster-girls-with-the-director-of-chao/
-
-Ahead of the wacky wedding that is Studio 4°C's eccentric romantic comedy ChaO arriving in cinemas this month, Josh sat down with director Yasuhiro Aoki.
 

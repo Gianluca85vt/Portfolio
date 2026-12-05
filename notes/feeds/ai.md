@@ -1,6 +1,11 @@
-# AI — harvested 2026-12-05T13:44:51.163Z
+# AI — harvested 2026-12-05T21:32:26.633Z
 
 ## OpenAI
+
+### Joint statement from OpenAI and Anthropic on recent advances in cryptography
+Sat, 05 Dec 2026 09:00:00 GMT — https://openai.com/index/joint-statement-recent-advances-cryptography
+
+OpenAI and Anthropic report weaknesses in some cryptography used online and support faster adoption of NIST’s post-quantum standards, which are unaffected.
 
 ### Expanding AI access for California’s public servants
 Fri, 04 Dec 2026 16:00:00 GMT — https://openai.com/index/expanding-ai-access-california-government
@@ -12,11 +17,6 @@ Fri, 04 Dec 2026 00:00:00 GMT — https://openai.com/business/customer-stories/s
 
 Sierra uses Codex to build and scale an internal AI platform that helps employees find answers, prepare for meetings, ship code, and more.
 
-### Intuit and OpenAI build NightFalcon to secure complex workflows
-Thu, 03 Dec 2026 14:00:00 GMT — https://openai.com/business/customer-stories/intuit
-
-NightFalcon combines Intuit’s business context with OpenAI’s cyber capabilities to automate investigations and guide remediation.
-
 ## Hugging Face
 
 ### Ash: a leading Physical AI model built for the edge
@@ -24,9 +24,6 @@ Fri, 04 Dec 2026 15:30:06 GMT — https://huggingface.co/blog/MultiverseComputin
 
 ### Welcome Qwen 4: Cutting-edge intelligence on-device
 Fri, 04 Dec 2026 00:00:00 GMT — https://huggingface.co/blog/qwen4
-
-### Molmo 3: Bringing 3D understanding and grounding to an open vision-language model
-Thu, 03 Dec 2026 15:55:32 GMT — https://huggingface.co/blog/allenai/molmo3
 
 ## Google DeepMind
 

@@ -1,8 +1,13 @@
-# Tech — harvested 2026-12-05T13:44:51.163Z
+# Tech — harvested 2026-12-05T21:32:26.633Z
 
 ## Ars Technica
 
-### TikTok pushed looksmaxxing, self-harm videos to fake teen accounts
+### US official: China tested a new kind of space weapon nobody else has
+Sat, 05 Dec 2026 20:24:32 +0000 — https://arstechnica.com/space/2026/12/chinas-military-conducted-the-first-ever-test-of-a-new-kind-of-space-weapon/
+
+The circumstances of China's recent test of a space-based weapon, first revealed earlier this week, was surprising to US officials tracking the Chinese military's rapid buildup in orbit. Adm. Samuel Paparo, commander of US Pacific Command, confirmed the unprecedented missile defense test in remarks at the Reagan National Defense Forum on Saturday. "I was surprised by the brazenness of China's employment of a weapon from space, the first ever, and the veil has been taken off," Paparo said. "While I wasn't necessarily surprised by the capability, I was surprised by the brazenness of it, and it presents a challenge to all of us, a challenge we must answer." Read full article Comments ]]>
+
+### How TikTok turns teenage insecurity into an algorithmic rabbit hole
 Sat, 05 Dec 2026 12:00:40 +0000 — https://arstechnica.com/tech-policy/2026/12/tiktok-pushed-looksmaxxing-self-harm-videos-to-fake-teen-accounts/
 
 TikTok’s algorithm is responding to teen boys’ body anxiety by inundating their feeds with looksmaxxing and self-harm content, according to researchers from the Center for Countering Digital Harm. Looksmaxxing, the online trend tied to young men’s extreme commitment to physical self-improvement, encourages men to undertake radical makeovers that include everything from injecting copper peptides and severe dieting to taking unregulated drugs. But these recommendations often come with serious physical and mental health risks and little benefit. A new report, The Looks Trap , places blame not on the trend’s most vocal figureheads, like Clavicular, but the platforms behind them. CCDH researchers suggest that TikTok, with its “relentless promotion of body image content,” has allowed harmful content to go unchecked among teen boys, leading to “new levels of intensity and risk.” Read full article Comments ]]>
@@ -57,12 +62,37 @@ Fri, 04 Dec 2026 17:10:18 +0000 — https://arstechnica.com/science/2026/12/rese
 
 It’s a regrettable reality that there is never enough time to cover all the interesting scientific stories we come across. So every month, we highlight a handful of the best stories that nearly slipped through the cracks. November’s list includes making a xylophone from 3D-printed metamaterial blocks, the unlikely love between a bull and a male donkey, an Iron Age king who was probably really a queen, and the mystery of why cats meow more at humans than at other cats. Metamaterial xylophone Credit: King Mongkut's Institute of Technology Ladkrabang (Thailand) Credit: King Mongkut's Institute of Technology Ladkrabang (Thailand) Many people no doubt recall playing with simple toy xylophones as children or encountering them in grade school classrooms. It's an ancient instrument with many variations, but the basic form consists of wooden bars of varying lengths—which determine the pitch—arranged in a musical scale, played by striking the bars with a wooden mallet. Some versions incorporate built-in resonators to enhance and sustain the tone. Scientists at King Mongkut's Institute of Technology Ladkrabang in Thailand have figured out how to build a simple xylophone made up entirely of blocks of the same length. The secret, according to a paper published in the journal Physical Review Applied, is that the blocks are made of 3D-printed metamaterials whose internal design determines the different pitches. You can watch a video (above) of the researchers testing their prototype xylopho
 
-### Rocket Report: Iran phones a friend for ICBMs; Amazon shores up launch capacity
-Fri, 04 Dec 2026 16:16:49 +0000 — https://arstechnica.com/space/2026/12/rocket-report-iran-phones-a-friend-for-icbms-amazon-shores-up-launch-capacity/
-
-Welcome to Edition 9.21 of the Rocket Report! We're back with plenty of news after a hearty Thanksgiving. Amazon is moving to shore up launch capacity for its satellite broadband network after United Launch Alliance's Vulcan rocket failed last month. Germany's Isar Aerospace is chasing higher ambitions with a new launch pad and a new rocket. And there's news on the intersection of Russian rockets and Russia's role in two wars. We also note one of the most unique launch photos ever taken. NASA astronaut Anil Menon caught a glimpse from the International Space Station of a SpaceX Falcon 9 rocket shortly after liftoff from Cape Canaveral, Florida, on the way to the complex with a Cygnus cargo ship. Read full article Comments ]]>
-
 ## The Verge
+
+### Yo, one of the most pointless apps ever, is back
+2026-12-05T15:55:57-05:00 — https://www.theverge.com/tech/1050940/yo-social-app-back
+
+A decade after it originally shut down, Yo is back . In 2014, one of the silliest apps ever created, Yo, debuted. It allowed you to send a "yo" to a friend - literally just the word "yo" - and then they could send one back. That was it. It eventually added some actual features , but that wasn't enough to save it, and after two years it was forced to shut down. At the time, Yo was often derided as dumb and annoying , but in 2026, its minimal to the point of absurdity feature set feels appealingly quaint. Yo was a product of a more innocent time, when the internet in general seemed less like a mistake and could, at times, actually be fun. The … Read the full story at The Verge. ]]>
+
+### Fortnite launches its ‘next era’ with a new way to play
+2026-12-05T15:33:04-05:00 — https://www.theverge.com/games/1050746/fortnite-infinite-battle-royale-first-person
+
+Epic Games is rebooting Fortnite once again, and the game's "next era," called Fortnite Infinite , comes with a major change. If you win a battle royale match, you can appear in another live match with the loadout you had from your previous one. When you show up in the new match, there will be a shockwave announcing your presence, and powerful new weapons will become available. It's a significant shakeup to Epic's battle royale hit, which Epic is trying to keep fresh as the game approaches its 10-year anniversary in 2027. Epic isn't afraid to drastically change Fortnite , which is part of why it has remained popular after nearly a decade. But … Read the full story at The Verge. ]]>
+
+### OpenAI and Anthropic found ‘weaknesses’ in internet cryptography
+2026-12-05T14:49:32-05:00 — https://www.theverge.com/ai-artificial-intelligence/1050928/openai-anthropic-weaknesses-internet-cryptography
+
+OpenAI and Anthropic released a joint statement saying they had separately identified weaknesses in the cryptography that underlies internet security. These flaws are baked into the mathematics of our current cryptographic systems. The companies say they immediately disclosed these weaknesses to the US government and acknowledged that they were the "frontier SI companies" referred to in the December 2nd NSA announcement recommending accelerating the transition to post-quantum cryptography standards. Their joint statement begins: In recent months, while testing unreleased models, researchers at OpenAI and Anthropic separately found weaknes … Read the full story at The Verge. ]]>
+
+### Telepathic Instruments co-founder Charl Laubscher feels ‘gross’ about how much he relies on Google
+2026-12-05T11:00:00-05:00 — https://www.theverge.com/tech/1050315/telepathic-instruments-charl-laubscher-interview
+
+Charl Laubscher doesn't have the name recognition of Tame Impala's Kevin Parker. But without him, the viral sensation that is the Orchid synth would not exist. Fourteen years ago, Laubscher founded the design firm Love and Money , which eventually led him to become a cofounder of Telepathic Instruments , where he acts as CEO. Since launching its hardware synth, the company has also gotten into the world of virtual instruments with Pistil and Orchid V. While Laubscher has spent most of his career in design and as an entrepreneur (a term he says he hates), Telepathic Instruments is actually an opportunity for him to get back to his roots. Befor … Read the full story at The Verge. ]]>
+
+### Hallmark’s PlayStation ornament is a great console replica for just $20
+2026-12-05T10:58:00-05:00 — https://www.theverge.com/gadgets/1050844/hallmark-keepsake-sony-playstation-console-ornament-deal-sale
+
+Who doesn’t want to put Sony’s infamous boot sound on their Christmas tree? | Image: Cameron Faulkner / The Verge As a child of the ’90s, I admittedly have a soft spot for Sony’s original PlayStation console, which hit store shelves in the halcyon days of 95. That’s probably why Hallmark’s new-ish Keepsake ornament hits me as hard as it does, even if the MSRP of $28.99 has often discouraged me from picking it up. Thankfully, it’s now on sale at Amazon for $19.91 (about $9 off), which is less than $2 shy of its best price to date. PlayStation Console Ornament with Light and Sound Where to Buy: $28.99 $19.91 at Amazon Like Hallmark’s Xbox 360 replica from last year, the company’s PlayStation version is a miniature light-and-sound homage meant to hang from your tree. It’s the pre-DualShock version of the console, complete with a power plug, a faux A/V port, and a controller (model SCPH-1080), the latter of which is glued to the ornament alongside its flexible cable. However, despite all the little details, the best part is undoubtedly the power button, which, when pressed, triggers green LED lights and plays the signature PlayStation boot sound in full. It even comes with the required 1.5-volt coin batteries, saving you an unwanted trek to the store when it’s time to decorate the tree. Read our hands-on impressions . ]]>
+
+### How to train your robot, with Odyssey CEO Oliver Cameron
+2026-12-05T10:00:00-05:00 — https://www.theverge.com/podcast/1049436/odyssey-ceo-oliver-cameron-ai-world-models-robotics-self-driving-cars-automation
+
+We have a fun episode of Decoder today — a live taping we did at the AWS re:Invent conference with Oliver Cameron. He’s the CEO of Odyssey, an AI company building what are known as world models that can control robots and other mechanical devices in the real world. Oliver spent years working on self-driving cars, and you’ll hear him say he thinks the industry went about them all wrong — that the systems used for self-driving are pretty narrow. And world models trained on vast amounts of video would be much more robust, the same way large language models trained on vast amounts of text are much more flexible than traditional software. As Oliver sees it, this could be the secret to unlocking a robotic explosion, and the market for the video data to train these world models is enormous and growing. After our talk, a data vendor literally snuck backstage to pitch Oliver on sourcing whatever video data he wanted at a rate of $100 per hour of video, which apparently is quite high. It was a remarkable scene. Of course, I also had a lot of questions about what it might mean to build robots like this. There’s the obvious Terminator scenario, but also more prosaic safety and alignment concerns, especially for robots in the home. I also wanted to know where the compute for these robots would live, what other kinds of technologies we’d need to invent to make this work, and whether any of this is possible in our current political climate given that most of the world’s robots are currently
 
 ### Solitaire is having a moment
 2026-12-05T08:00:00-05:00 — https://www.theverge.com/entertainment/1050453/solitaire-games-2026
@@ -84,44 +114,39 @@ Chamberlain Group, the company behind the vast majority of garage door openers i
 
 President Donald Trump and TSMC CEO C.C. Wei during the groundbreaking ceremony in Phoenix. | Photo by Alex Wong/Getty Images Taiwan Semiconductor Manufacturing Company (TSMC) broke ground on its fifth chipmaking facility in Arizona on Friday, CNBC and the Associated Press report. President Donald Trump joined major tech leaders, including former Apple CEO Tim Cook, AMD CEO Lisa Su, Broadcom CEO Hock Tan, and Qualcomm CEO Cristiano Amon, at the groundbreaking ceremony in Phoenix. The groundbreaking comes as TSMC prepares to start producing chips using the more efficient 3-nanometer process for the first time in the US. "We're proud to be TSMC Arizona's first and largest customer," Cook said following the ceremony, adding that the company's US facilities will produ … Read the full story at The Verge. ]]>
 
-### Drugs aren’t good for everyone
-2026-12-04T17:57:14-05:00 — https://www.theverge.com/tldr/1050779/dare-for-adults
-
-I blame Burning Man. | Photo: Andrew Harnik / Getty Images You know, I had been hoping that someone else would write this, but it's been long enough and the field of journalism has contracted enough that it has occurred to me that I may be one of the few fuck-up party girls left. So, fine, I will say it: Some people should not do drugs. Serious practitioners will tell you about "set and setting" - for psychedelic drugs, your mindset and where you are determine what the trip will be like. (It's often why people want ayahuasca shamans, licensed therapists, or other types of trip babysitters on hand.) It's also not a secret that for some people, drugs can lead to psychotic breaks or other mental healt … Read the full story at The Verge. ]]>
-
-### Ex-NASA contractor admits he tried to sell a stolen rover wheel on Facebook
-2026-12-04T16:42:36-05:00 — https://www.theverge.com/science/1050754/nasa-viper-moon-rover-stolen-wheel-facebook
-
-Former NASA contractor Christopher Garcia pleaded guilty to theft of government property on Wednesday after stealing a rover wheel worth over $40,000, according to the US Attorney's Office for the Southern District of Texas . The wheel Garcia stole was from NASA's Volatiles Investigating Polar Exploration Rover (VIPER), which is designed to search for ice and other resources in the Moon's South Pole region. Its press release says Garcia tried to sell the wheel on Facebook Marketplace for $2,000 in June 2025. He ended up deleting the listing, but not before a NASA employee reported it to the Johnson Space Center. Law enforcement then identifi … Read the full story at The Verge. ]]>
-
-### The Verge’s 2026 holiday gift guide
-2026-12-04T14:27:07-05:00 — https://www.theverge.com/gadgets/1026041/holiday-gift-guide-2026
-
-Gift-giving isn't just about grabbing something solid under a determined spending limit. It's an expression of love, a way to show someone how well you really know them. That doesn't mean you have to do it all on your own, though. Sometimes you just need a push in the right direction to get things rolling. This year, we spent hours collecting our favorites to help you get ahead of your holiday shopping. This list has everything: minimalist smart rings , Play-Doh flowers , sleek beat machines - you name it. Whatever your needs, no matter how demanding the recipient, you'll find something exceptional below for that special someone on your li … Read the full story at The Verge. ]]>
-
-### Trump is flip-flopping on Jensen Huang — or is he?
-2026-12-04T13:45:03-05:00 — https://www.theverge.com/policy/1050553/trump-jensen-huang-testimony-babe-ruth
-
-President Donald Trump greets Nvidia CEO Jensen Huang during an AI briefing outside the White House in September. | Photo: Getty Images President Donald Trump is sticking by embattled Nvidia CEO Jensen Huang - for now. Friday morning, after Huang's two-day grilling before the Senate Banking Committee, Trump told reporters that he came away from the hearings thinking there had been "nothing criminal, certainly." Just one day earlier, Trump told The New York Times that "Republicans should do whatever they want to do to feel comfortable" while questioning Huang, prompting speculation that Trump was backing away from him. "I want the total truth to come out," Trump said. "Whatever the truth may be, I want that to come out." But Trump isn't writing Huang off yet. Somehow, Trump … Read the full story at The Verge. ]]>
-
-### Apple’s latest entry-level AirPods are on sale for just $99 today
-2026-12-04T12:53:03-05:00 — https://www.theverge.com/gadgets/1050460/apple-airpods-5-earbuds-cyber-week-2026-deal-sale
-
-The AirPods 5 aren’t our usual recommendation; however, at this price, Apple users would be hard-pressed to find a better set of buds. | Photo: Amelia Holowaty Krales / The Verge Black Friday has come and gone, and with it, the excellent deal we saw on the AirPods Pro 3. However, if you missed your chance to pick up a set of wireless earbuds during the lengthy shopping holiday, the standard AirPods 5 are now on sale at Amazon , Best Buy , and Target for $99 ($30 off), which is the best price we’ve seen on Apple’s cheapest — and most feature-packed — set of entry-level earbuds to date. Apple AirPods 5 Where to Buy: $129 $99 at Amazon $129 $99 at Best Buy $129 $99 at Target Normally, we wouldn’t recommend picking up the base AirPods 5 over the higher-end model that comes with a wireless charging case and swipe-based volume controls for $149. That said, if you can live without both, the standard AirPods 5 still pack great sound, live translation with an iPhone 15 Pro or later, and good active noise cancellation, even if they don’t rival the kind of ANC or noise isolation you might get with a sealed pair of earbuds like the aforementioned AirPods Pro 3. They also have adaptive audio and an effective transparency mode designed to keep you clued into your surroundings, which, in our testing, made it sound as though we weren’t wearing earbuds at all. AirPods being AirPods, half the appeal still lies in their attractive ecosystem tricks and the way they seamlessly integrate with othe
-
-### Sonos adds iPhone home screen widgets to its iOS app
-2026-12-04T11:00:12-05:00 — https://www.theverge.com/tech/1050352/sonos-ios-mobile-app-iphone-home-screen-widgets
-
-After adding support for iOS' Live Activities in August , an update to the Sonos iPhone app earlier this week introduced three home screen widgets providing quick access to playback controls and favorites without having to completely open the app. The Recently Played widget starts playing music you've recently enjoyed with a single tap, while Sonos Favorites plays tracks at the top of your Sonos Favorites list. Both widgets will start playing in your most recently used room by default, but you can also pin a specific room in your home where you'd prefer it to play, and choose to include grouped rooms. The Presets widget triggers what's at th … Read the full story at The Verge. ]]>
-
 ## Tom's Hardware
+
+### Best Buy accused of taking 4TB Samsung SSD during laptop warranty repair
+Sat, 05 Dec 2026 21:00:00 +0000 — https://www.tomshardware.com/pc-components/ssds/best-buy-accused-of-taking-4tb-samsung-ssd-during-laptop-warranty-repair-customer-files-police-report-over-missing-hardware
+
+A Reddit user claims they lost a 4TB Samsung M.2 SSD after sending their Asus gaming laptop to Best Buy for warranty repairs. The customer says the retailer returned their 2025 Asus ROG Zephyrus G16 with its original 1TB SSD installed, but the 4TB drive in the laptop's secondary slot was nowhere to be found. In their post, u/Zeddexs explains that they took the laptop to Best Buy on November 11 after experiencing random shutdowns and problems installing updates. They also mention installing a 4TB M.2 SSD a few days after purchasing it, using the original 1TB drive as secondary storage. After trying to reset and reinstall Windows without success, they contacted Asus for support, which directed them to Best Buy for warranty service, since they purchased the laptop through the retailer. Once the repair work was finished, u/Zeddexs was asked to collect their laptop from the store, where a technician told them that it was working again. However, since the laptop was reset, they needed a Wi-Fi connection to complete the Windows setup. This is where the laptop owner made the mistake of going back home without checking its internal components. Best Buy stole my 4tb M.2, I dont know what to do at this point from r/pcmasterrace After bringing the laptop home, u/Zeddexs checked the repair paperwork and noticed an entry for “Replaced 1TB storage.” They immediately checked Windows and the BIOS and discovered that the 4TB Samsung SSD was missing. Instead, the laptop had an OEM 1TB SSD insta
+
+### Corsair TC80 Gaming Chair Review: A balance of affordability and comfort
+Sat, 05 Dec 2026 16:13:39 +0000 — https://www.tomshardware.com/peripherals/gaming-chairs/corsair-tc80-gaming-chair-review
+
+Gaming chairs have come to include a wide range of features, price points, and use cases over the years. You need look no further than Tom Hardware’s Best Gaming Chair in 2026 guide to see the plethora of options available to fit every need on the market. However, at the end of the day, many gamers are simply looking for a chair that offers durability, comfort, and longevity. Enter the Corsair TC80 Gaming Chair: a budget-friendly, comfort-first option that, while lacking in features compared to other gaming chairs on the market, provides a sturdy and relaxing sitting experience. Built with ergonomics and durability in mind, every aspect of the Corsair TC80 Gaming Chair leans into that design philosophy. With a fairly modest price of $ 199.99 (£ 169.99), the Corsair TC80 Gaming Chair offers a wide, plush seat, a comfortable backrest, and soft yet durable fabric in a sleek profile. While there are a couple of features that leave room for improvement, such as the neck pillow and armrest design, the Corsair TC80 Gaming Chair does provide excellent value for its price. Assembly Tom's Hardware Tom's Hardware Tom's Hardware Upon receiving the Corsair TC80 Gaming Chair, I was pleasantly surprised at how compact and relatively small the shipping box was. Every component was exceptionally well packaged, with each being individually wrapped or covered. It's a small detail, but as someone who has had to return chairs scratched during shipping because of a lack of packaging care, it was a
+
+### Best Buy slashes $890 off the RTX 5070-powered HP HyperX Omen 15 gaming laptop — 16-core Ryzen 9 8940HX, 180 Hz 2.5K display, and upgradeable memory
+Sat, 05 Dec 2026 15:11:20 +0000 — https://www.tomshardware.com/laptops/gaming-laptops/best-buy-slashes-usd890-off-the-rtx-5070-powered-hp-hyperx-omen-15-gaming-laptop-16-core-ryzen-9-8940hx-180-hz-2-5k-display-and-upgradeable-memory
+
+Gaming laptops have become much more expensive because of the ongoing global memory crisis. However, if you are looking for a solid machine that can handle 1440p gaming, the HP HyperX Omen 15 is available for $1,499.99 at Best Buy, down from its original price of $2,389.99. That’s a massive $890 discount, which makes this deal worth considering. Check out the HP HyperX Omen 15 at Best Buy The HP HyperX Omen 15, as the name suggests, features a 15.3-inch IPS display with 2.5K (2560 x 1600) resolution. It offers 500 nits of peak brightness, plenty for indoor use, along with 100% sRGB color coverage, making it suitable for photo and video editing. The display also offers up to a 180 Hz refresh rate and 3ms response time, which is essential for fast-paced shooter games. Powering the laptop is AMD’s Ryzen 9 8940HX, a powerful mobile processor offering 16 cores, 32 threads, and up to 5.3 GHz boost clock speeds. For graphics, it features an RTX 5070 laptop GPU with 8GB of dedicated GDDR7 memory, bringing the benefits of Nvidia’s Blackwell architecture, including enhanced ray tracing, multi-frame generation, and DLSS 5 with neural rendering. HyperX Omen 15: was $2389.99 now $1499.99 With an RTX 5070 GPU, 16GB of DDR5 memory, and a fast 1TB SSD, this HP gaming laptop offers plenty of performance for modern games and everyday workloads. View Deal The laptop also comes with 16GB of DDR5 memory at 5200 MT/s, with an upgrade option down the line. It also includes a 1TB PCIe Gen 4 M.2 SSD,
+
+### Dev revamps 45-year-old DOS and Windows 3.1 with drivers that support modern audio, disks, and USB
+Sat, 05 Dec 2026 14:47:15 +0000 — https://www.tomshardware.com/video-games/retro-gaming/dev-revamps-45-year-old-dos-and-windows-3-1-with-drivers-that-support-modern-audio-disks-and-usb-on-new-systems-adds-nvme-usb4-thunderbolt-intel-hd-audio-and-blu-ray-udf-support
+
+Modern x86 processors are still fundamentally backward compatible all the way back to the Intel 8086 from 1978, nearly 50 years ago. However, running old software on modern systems runs into many barriers, one of the greatest of which is a lack of suitable driver software for newer hardware on older platforms. Well, as they say, you can either complain about something, or you can do something about it, and developer ages2001 has apparently decided to do something about it, as he's recently released the WINDRV pack , with four separate drivers that together enable full audio, disk access, and USB support for most modern machines under DOS, Windows 3.1, and Windows 9x. When I say "modern machines," I'm talking about current-generation stuff, as new as Socket AM5, and when I say "full audio, disk access, and USB support," I'm not really being hyperbolic. For example, WINAUDIO enables wave playback and recording, a General MIDI synthesizer, volume mixer controls, and Sound Blaster 16 emulation on nearly any x86 or x86-64 system with integrated audio all the way back to 1997. As long as the audio hardware follows the Intel HD Audio or AC'97 standard, the driver should support it. It also curiously supports the Ensoniq AudioPCI (aka Sound Blaster PCI 128) and even the Sound Blaster Live! to some degree. The rest of the WINDRV pack is no less absurdly awesome. WINDISK provides support for IDE, SATA/AHCI and NVMe storage, optical drives, SD card readers and eMMC, while WINUSB handles
+
+### China’s ‘scientific’ satellite reportedly tried to shoot down a ground-launched missile with a projectile shot from space
+Sat, 05 Dec 2026 14:06:03 +0000 — https://www.tomshardware.com/tech-industry/space/chinas-scientific-satellite-reportedly-tried-to-shoot-down-a-ground-launched-missile-with-a-projectile-shot-from-space-attempted-a-bullet-hitting-a-bullet-missile-intercept-from-orbit-u-s-officials-call-it-a-system-of-many-targets
+
+Multiple sources say that China’s Shiyan-33 satellite, which it claims is designed for “scientific experiments related to space environment exploration,” attempted to shoot down a missile that was launched from Earth. Reuters reports that it remains unknown where the missile was launched from and whether the demonstration was successful, as missions like this are often described as hitting a bullet with a bullet, both traveling at several times the speed of sound, while shooting from two different moving platforms. Regardless of the outcome, the exercise likely gave the Chinese valuable data to improve their capabilities. New reporting from @Reuters says China’s SHIYAN-33 satellite fired a projectile from orbit in an October attempt to intercept a missile launched from Earth.“China is moving fast in space, and we need to move faster. Knowing where a satellite is in orbit is no longer enough. We need to understand what it’s capable of and recognize changes in its behavior early enough to act. The U.S. has an incredibly capable commercial space industry that can help address this challenge today. We need to take full advantage of it.“—Dan Smoot, Vantor CEOOur on-orbit images of SHIYAN-33 show the detail commercial space intelligence can bring to that challenge.Our August and November collections, taken before and after the reported test, reveal gimballed, or steerable, thrusters that make SHIYAN-33 highly maneuverable. That maneuverability is an important consideration in asses
 
 ### Score a 3D printer for as low as $199 before the holidays, thanks to these huge winter sale discounts
 Sat, 05 Dec 2026 13:00:00 +0000 — https://www.tomshardware.com/3d-printing/score-a-3d-printer-for-as-low-as-usd199-before-the-holidays-thanks-to-these-huge-winter-sale-discounts-bargain-deals-on-bambu-lab-elegoo-and-creality-printers-with-filament-and-resin-models-and-consumables-on-sale
 
 If you thought the deals on 3D printers had ended now that we're through Black Friday and Cyber Monday, you were wrong. The big manufacturers, including Bambu Lab, Creality, and Elegoo, are keeping their prices low this December, all the way up to Christmas, with a series of big-deal discounts on filament and 3D printers. This could be the best time to start thinking about a new 3D printer, especially if you want to pick one up before the holidays. We're just weeks away from the Christmas and New Year shutdown periods, so if you're looking for a gift to give, or you just want a new kit yourself, you'll need to start thinking about buying one now. ● Check out Creality's 3D printer deals ● Check out Elegoo's 3D printer deals ● Check out Bambu Lab's 3D printer deals ● Check out Prusa's 3D printer deals There are options out there that'll suit anyone: beginners, pros, and everyone in between. For someone on a budget, the Bambu Lab A1 Mini for $199 could be a great place to start. At the other end of the scale is the massive Elegoo OrangeStorm Giga for $2,299 . To help you decide, we've put together a big list of some of the best discounts right now, with discounts on some of the best 3D printer models out there today. These sales may change without notice, and the most popular options may end up out of stock. Make sure to check stock levels and delivery times if you want to secure any orders for delivery ahead of Christmas, too. Winter 3D Printer Deals P1S with AMS 2 Pro: was $57
 
-### Car owner uses Claude to diagnose car problem from 2-minute audio recording
+### Car owner uses Claude AI to correctly diagnose car problem from 2-minute audio recording
 Sat, 05 Dec 2026 12:42:33 +0000 — https://www.tomshardware.com/tech-industry/artificial-intelligence/car-owner-uses-claude-to-diagnose-car-problem-from-2-minute-audio-recording-ai-identifies-odd-throbbing-sound-qualified-mechanic-confirms-claudes-spectrogram-analysis-diagnosis
 
 An enterprising car owner noticed a weird sound coming from their vehicle, so they used Claude to figure out what was wrong. But instead of just asking the AI LLM what was wrong, u/poetry_in_shm said on the r/ClaudeAI subreddit that they recorded a two-minute audio while driving at 20 mph. They then uploaded the recording to Claude to identify the source of the “low throbbing sound,” and the AI tool completed a full spectrogram analysis of the audio. It took Claude about 18 minutes to analyze it using Opus 5.5 Max, after which it said that the problem was with a rear wheel bearing. The Reddit user then brought their car to a mechanic the next day, who confirmed through an independent diagnosis that the issue was indeed a rear wheel bearing. Experienced mechanics have used the sounds they hear in a car to diagnose problems for years, so many Redditors agreed that using a sound recording and AI to diagnose the issue was an interesting use case. So, instead of having to scroll through hundreds of videos on YouTube to find another car enthusiast dealing with a similar issue, a person who’s not into cars could just record what’s wrong and feed it into an AI LLM. Others pointed out that you’d still need an expert to confirm what Claude said (which is exactly what the Redditor did), because AI’s prone to being confidently wrong on many subjects. This is one of the more unique use cases we’ve seen with Claude, especially as it is most often used for programming, engineering, or scien
@@ -151,32 +176,27 @@ Fri, 04 Dec 2026 21:30:00 +0000 — https://www.tomshardware.com/pc-components/c
 
 Intel’s Core Ultra Series 4 has been officially confirmed and will launch January at CES 2027. Based on the Nova Lake architecture, the upcoming lineup is set to introduce the new LGA 1954 socket. This means that upgrading to the next generation will require investing in a new 900-series motherboard . Thankfully, several manufacturers have confirmed that their existing LGA 1851-compatible cooling products will be supported. Essentially, users can reuse their current cooling hardware without having to invest in a new CPU cooler. Go deeper with TH Premium: CPU (Image credit: Tom's Hardware) Intel VP Robert Hallock sets Nova Lake expectations, teases return to Raptor Lake for DDR4 platforms CPU scaling with DLSS Intel's one-two punch plan in desktop CPUs is taking shape Benchmarking AMD's BC-250, offering Steam Machine-like performance at half the price AMD splits Zen 7 into three EPYC families for 2028 and starts selling server CPUs by the agent Noctua was one of the first manufacturers to address LGA 1954 compatibility, as it confirmed support last year . The company said that all its CPU coolers compatible with LGA 1851 and LGA 1700 will also work with Intel’s upcoming socket. The company also confirmed that users won’t need additional mounting hardware, and the installation process will be identical to installing its coolers on current platforms. Soon after Intel’s teaser for the arrival of Nova Lake, MSI confirmed that its existing LGA 1851 mounting brackets and screws are 
 
-### Japanese artist creates 600 million fake records with AI to poison the well of stolen data sold online
-Fri, 04 Dec 2026 21:00:00 +0000 — https://www.tomshardware.com/tech-industry/cyber-security/japanese-artist-creates-600-million-fake-records-with-ai-to-poison-the-well-of-stolen-data-sold-online-spoof-database-hosted-on-deliberately-flimsy-website-envision-every-country-having-fictional-information-in-the-future
-
-Databases containing stolen information are a lucrative business for bad actors, especially as they can be used for further cyberattacks and other crimes. Because of this, Japanese artist Sogen Handa shared on X [machine translated] that they built a website containing hundreds of millions of AI-generated entries designed to poison the well of stolen data being sold online. Handa says that the WordPress website has a lot of vulnerabilities to make hackers think that they’ve stumbled upon a poorly protected personal information database. Although the artist has not revealed its URL, a visualization of external access and real-time attacks will be available later to show its effectiveness. 不正アクセスによる個人情報流出が相次いでいるので、脆弱性が高いwordpressを設置して、AIで生成した6億件の架空の個人情報をサーバーに設置、流出させる作品を作ってます。外部からのアクセスや攻撃もリアルタイムで可視化します。流出して行った個人情報の価値を意図的に低下させていく試みです https://t.co/BWj6bSZJSm November 28, 2026 Data theft is one of the biggest problems that modern societies face, with attackers using AI to find, categorize, and process stolen data for potential use in other crimes. The attacks are geographically widespread, too, with incidents reported in Latin America , Japan , Russia , and even China . While institutions and individuals must continually protect the information they hold, the Japanese artist decided to go on the offensive and use AI to build a massive fake database. “I am creating this work not as a white-hat hacker or an engineer, but as a media artist,” Handa said. “…I believe that artists and ar
-
-### Kioxia CD9P-R 7.68TB SSD Review: Rock-steady Gen 5 performance for read-heavy servers
-Fri, 04 Dec 2026 20:44:46 +0000 — https://www.tomshardware.com/pc-components/ssds/kioxia-cd9p-r-7-68tb-ssd-review
-
-The Kioxia CD9P-R looks like a boring drive on the surface, but you kind of want boring in an enterprise SSD, as surprises can be very expensive. This drive delivered the same write performance at the beginning as it did at the end throughout our entire rigorous test, no matter what we threw at it, and we frankly find that exciting. The CD9P-R is Kioxia’s read-intensive PCIe 5.0 data center drive, rated for one drive write per day (DWPD), in E3.S capacities from 1.92TB all the way up to 30.72TB, with a 2.5” version up to 61.44TB. Big drives, but not super big. For write-heavy workloads, its mixed-use sibling, the CD9P-V, is the better bet at 3 DWPD. What’s new with this generation is Kioxia’s 218-layer BiCS8 TLC at 7.68TB and up, the same generation of flash that has brought wondrous things to consumer drives. There, it’s been found in the drives that bring the very lowest 4K random read latency, which everybody loves. Kioxia credits it for the step up from the older CD8P, and the faster flash gets the series from 12 to 14.8 GB/s for sequential reads and 2.0 to 2.6 million random read IOPS. The drive series is aimed at cloud and hyperscale servers and, at least in its newer material, AI training and inference. Our testing supports most of those claims. The 7.68TB model did, in fact, meet or beat every rated figure we could test, and admirably held a single write rate through the entire 16-hour run. It really shined at low and moderate queue depths. We were less impressed on t
-
-### Gigabyte MO32U24 4K OLED gaming monitor review: Impressive color, brightness, speed, and value
-Fri, 04 Dec 2026 18:10:42 +0000 — https://www.tomshardware.com/monitors/gaming-monitors/gigabyte-mo32u24-32-inch-4k-oled-gaming-monitor-review
-
-When shopping for one of the best OLED gaming monitors , it is likely that your search results will be filled with companies that begin with the letter A. But equally worth consideration is the letter G; namely, Gigabyte. This brand and its subsidiary Aorus have consistently proven to be among the top performers in my tests, scoring highly in both image quality and responsiveness. Of late, I’ve been checking out their new OLEDs and have already been impressed by the GO27Q24G I reviewed recently. On my desk now is the MO32U24, a 32-inch Quantum Dot OLED with 4K resolution , 240 Hz, Adaptive-Sync , DisplayHDR 500 and wide gamut color. Let’s take a look. Gigabyte MO32U24 Specs Panel Type / Backlight Quantum Dot Organic Light Emitting Diode (QD-OLED) Screen Size / Aspect Ratio 32 inches / 16:9 Max Resolution and Refresh Rate 3840x2160 @ 240 Hz reeSync and G-Sync Compatible Native Color Depth and Gamut 10-bit LUT / DCI-P3+ HDR10, DisplayHDR 500 Response Time (GTG) 0.03ms Brightness (mfr) 300 nits full screen 1,000 nits 3% window Contrast Unmeasurable Speakers 2x 5w Video Inputs 1x DisplayPort 1.4 2x HDMI 2.1, 1x USB-C Audio 3.5mm headphone output USB 3.2 1x up, 2x down Power Consumption 37.8w, brightness @ 200 nits Panel Dimensions WxHxD w/base 28.3 x 18.8-24 x 9.5 inches (719 x 478-610 x 240mm) Panel Thickness 2.56 inches (65mm) Bezel Width Top: 0.28 inch (7mm) Sides: 0.39 inch (10mm) Bottom: 0.75 inch (19mm) Weight 17.5 pounds (7.95kg) Warranty 3 years The MO32U24 doesn’t bring 
-
-### Rockstar submits GTA 6 and previously unseen archive of game’s creation to National Library of France on a hard drive
-Fri, 04 Dec 2026 17:15:00 +0000 — https://www.tomshardware.com/video-games/rockstar-submits-gta-6-and-previously-unseen-archive-of-games-creation-to-national-library-of-france-on-a-hard-drive-unprecedented-donation-sees-game-sketches-transcripts-internal-documents-immortalized-alongside-mozart-victor-hugo
-
-Game companies and game preservationists have been facing off in a legal tug of war for years, with major institutions like Nintendo fighting against efforts like this in the name of protecting its intellectual property. However, French publication Le Parisien [machine translated] says that Rockstar gave the National Library of France (BnF) more than just a copy of the game, but private internal documents outlining the eight-year creative process behind the biggest video game ever launched. “For the first time, a studio of the scale of Rockstar Games, known for its creative strength but also for the confidentiality of its work, agrees to hand over to a heritage institution not only GTA VI but also the traces of its design, intermediate steps, sketches, and working versions,” BnF Director General Philippine Lonné told the publication. Rockstar Games Vice President of Technology Alex Hadjadj said that the information the company handed over is “internal documents never shown, never made public.” He also added, “It is an infinite price to know that the traces of our work will be preserved here, alongside such major works as the manuscripts of Victor Hugo, Marcel Proust, and even those of Colette.” The documents, which have been turned over to the Paris institution on a hard drive, will be accessible to researchers beginning in 2027. GTA VI is the first digital-only release in the franchise, which disappointed some fans who had to settle for a disc-shaped KFC fried chicken . Rock
-
-### Lego is finally selling the SMART Brick alone for $30
-Fri, 04 Dec 2026 15:45:00 +0000 — https://www.tomshardware.com/tech-industry/lego-is-finally-selling-the-smart-brick-alone-for-usd30-including-an-all-in-one-activator-81-piece-set-with-a-smart-brick-and-charger-for-usd40
-
-LEGO SMART Bricks launched earlier this year as part of its SMART Play sets; however, LEGO’s blog post on Wednesday announced two cheaper ways to get SMART Bricks: The All-in-One Activator set and a standalone Extra SMART Brick. LEGO’s Wednesday blog post revealed its “latest additions to the LEGO SMART Play lineup”: the All-in-One Activator, which includes a SMART Brick, charging pad, three SMART Tags, and a few pieces to build a few things with the SMART Brick — totalling 81 pieces. The three SMART Tags correspond to the shapes you can build: A hippo, a construction vehicle, and a plane. The All-in-One Activator set costs $39.99, while the standalone Extra SMART Brick costs $29.99, with preorders for the 81-piece set available today to be shipped by the New Year. Upon LEGO Smart Brick’s launch , it could only be accessed through Star Wars sets that ranged from $70 to $160. If you broke or lost the high-tech brick, the only way to get another one was to buy a whole set. A Charizard vs. Jolteon Pokémon set introduced in August included two SMART Bricks, a charger, and four SMART Tags, allowing collectors to have a more interactive experience. The set only cost $120, which became the most financially efficient way to get a SMART Brick at only $60 each. Considering the SMART Brick could only be activated with a SMART Tag or SMART Minifigure, there's limited use for it as a standalone product. However, LEGO says it might add new sounds and features to the brick through the SMART
-
 ## Phoronix
+
+### Open-Source Developer Stands Up Against Synaptics Legal Threats For DisplayLink Driver
+Sat, 05 Dec 2026 15:36:28 -0500 — https://www.phoronix.com/news/Vino-Driver-Redacted-Back
+
+Debuting earlier this year was an open-source, reverse-engineered and AI-assisted Rust driver for modern DisplayLink hardware. This "Vino" driver was intended to be an open-source kernel driver for modern DisplayLink USB docks with hopes of eventually going to the mainline kernel. But Synaptics ultimately issued legal threats to take the driver down. In a surprising twist, the open-source Vino driver is now back up albeit with some code redacted while attempting to challenge Syanptics claims over patent infringement...
+
+### Opinion: Why So Many Open-Source Projects Burn Out
+Sat, 05 Dec 2026 14:10:00 -0500 — https://www.phoronix.com/news/Open-Source-Burn-Out
+
+The following is a Phoronix reader provided guest opinion piece on the topic of open-source burn-out increasingly facing community/personal open-source software projects...
+
+### Omarchy 4.6 Released WIth More AI Integration, New Apps & Gaming Optimizations
+Sat, 05 Dec 2026 12:57:21 -0500 — https://www.phoronix.com/news/Omarchy-4.6
+
+Omarchy 4.6 stable released today as the newest release of this Arch Linux distribution focused on local AI integration and a performant, modern experience from AI development to gaming...
+
+### Wine-Staging 12.0-RC1 Released With Fix For DualSense Controllers
+Sat, 05 Dec 2026 10:45:21 -0500 — https://www.phoronix.com/news/Wine-Staging-12.0-RC1
+
+Following yesterday's release of Wine 12.0-RC1, Wine-Staging 12.0-RC1 is now available for this experimental flavor of Wine that carries various extra experimental/testing patches...
 
 ### AMD Readies More GFX13/RDNA5 Enablement For Linux 7.5, Other Display Updates
 Sat, 05 Dec 2026 08:05:21 -0500 — https://www.phoronix.com/news/Linux-7.5-Last-AMDGPU
@@ -218,27 +238,12 @@ Fri, 04 Dec 2026 14:03:06 -0500 — https://www.phoronix.com/news/Lenovo-TLMI-Li
 
 Lenovo is rolling out a new, open-source and upstream-intended Linux kernel driver ahead of next year's ThinkPad, ThinkStation, and ThinkCenter systems...
 
-### Intel Linux Display Driver Maintainer Stepping Down After 12+ Years, Leaving The Company
-Fri, 04 Dec 2026 11:55:40 -0500 — https://www.phoronix.com/news/Jani-Nikula-Leaving-Intel
-
-Intel graphics driver engineer Jani Nikula sent out patches yesterday noting he was stepping down as the i915 DRM kernel driver maintainer and of the Intel display driver code used by both the i915 and Xe drivers. Today he elaborated that he's also leaving Intel...
-
-### Bald: A New Linker With A New Claim To "The World s Fastest Linker"
-Fri, 04 Dec 2026 11:09:00 -0500 — https://www.phoronix.com/news/Bald-Linker
-
-In recent years the Mold linker has captured the interest of many open-source developers for its very quick linking speeds compared to the likes of the GNU LD or LLVM LLD linkers. The Wild linker has also shown much potential too with very fast linking times. Now there is yet another new open-source linker out there with claims of being "the world's fastest linker" and that is Bald...
-
-### VKD3D-Proton 3.2 Released With DXIL-SPIRV Overhaul So More Of The New Games "Just Work"
-Fri, 04 Dec 2026 10:18:07 -0500 — https://www.phoronix.com/news/VKD3D-Proton-3.2
-
-VKD3D-Proton 3.2 is available today as the newest feature release to this Direct3D 12 implementation atop the Vulkan API that is used by Valve's Steam Play (Proton)...
-
-### AMD Posts Big Linux Patch Series For AMDGPU PF SR-IOV Host Driver
-Fri, 04 Dec 2026 09:49:01 -0500 — https://www.phoronix.com/news/AMDGPU-PF-SR-IOV-Host-Driver
-
-AMD today posted a request for comments (RFC) patch series of 34 patches introducing PF SR-IOV host driver support for the AMDGPU Linux kernel graphics driver. PF SR-IOV host driver functionality is for use in the host to control and configure a physical function (PF) on the SR-IOV capable graphics card and for creating and managing the virtual functions (VFs) for VMs/containers...
-
 ## The Register
+
+### Excel world title changes hands with less than a minute on the clock
+Sat, 05 Dec 2026 14:00:00 +0000 — https://www.theregister.com/offbeat/2026/12/05/excel-world-title-changes-hands-with-less-than-a-minute-on-the-clock/5314686
+
+There's a new Excel whiz in town. China's Zhang Yunyi was crowned 2026 Microsoft Excel World Champion at a Las Vegas event this week. The three-day competition whittled down the hopefuls to 12, including last year's champion, Ireland's Diarmuid Early . The final lasted 40 minutes, with one player eliminated every five minutes until six remained for the closing ten-minute shoot-out. Early went out, er, early, knocked out in the second round. As the competition continued, it looked like Australia's Andrew Ngai, who was behind Early in 2025, might take the win, but Zhang snatched first place with less than a minute left. Zhang competed for Team Datarails, making it the second year in a row that a Datarails-backed player has lifted the prize. He said: "This has been a tough year. I feel each player is getting stronger and stronger, and the challenge designers are getting more and more creative. In this competition we are all pushing our limits." It was indeed a tough year, with challenging problems to solve and a field that included the likes of 2025 UK Excel Champion Ha Dang . Along with a wrestling-like championship belt, Zhang also collected $20,000 in winnings. Zhang only began competing in Excel Esports in 2024. Two years later, he has beaten the likes of Early and Ngai. That said, it was a close-run thing. Student Benjamin Weber also reached the final, finishing fourth. Excel has been a mainstay of Microsoft's Office suite for decades and is now more than 40 years old. Its 
 
 ### In-flight entertainment chickens out halfway to Doha
 Sat, 05 Dec 2026 12:33:00 +0000 — https://www.theregister.com/offbeat/2026/12/05/in-flight-entertainment-chickens-out-halfway-to-doha/5314332
@@ -295,74 +300,99 @@ Fri, 04 Dec 2026 14:46:00 +0000 — https://www.theregister.com/cyber-crime/2026
 
 Food delivery giant DoorDash says hackers armed with AI tools helped themselves to users' personal information in a cyberattack discovered last month. The US company disclosed the breach on Thursday, confirming that the attackers got their hands on names, email addresses, phone numbers, and delivery locations. DoorDash says its investigation points to the use of "automated AI tools" by the intruders, though the company hasn't said which tools the miscreants used or how much of the attack was automated. For some of the company's delivery drivers, known as Dashers, the crooks may also have accessed information about their delivery history and referral bonuses. DoorDash says the intruders didn't get hold of passwords, payment card details, or full bank account information, and that drivers' government-issued ID numbers and driving license details weren't exposed either. The company has plugged the security hole, brought in an outside cybersecurity firm, and alerted law enforcement. It hasn't disclosed how many people were affected, nor has it identified the perpetrators or established what they were after. As for how DoorDash plans to fend off future AI-assisted attacks, the answer is apparently more AI. The delivery giant said it was already using the technology to hunt for security flaws in its own systems and intends to expand those efforts following the intrusion. DoorDash says it has notified those affected and has no evidence their information has been used to cause harm. 
 
-### Microsoft 365 phishers make themselves at home in hundreds of corporate networks
-Fri, 04 Dec 2026 14:01:00 +0000 — https://www.theregister.com/security/2026/12/04/microsoft-365-phishers-make-themselves-at-home-in-hundreds-of-corporate-networks/5314595
-
-More than 300 organizations had some unwelcome additions to their Microsoft 365 environments in November: devices registered by phishers intent on sticking around. Researchers at Huntress said on Thursday they'd spotted 468 instances of miscreants registering their own devices in victims' Microsoft Entra ID environments, giving themselves persistent access to corporate cloud services. The researchers traced the activity to 326 compromised user accounts across 305 organizations in November alone, and say the campaign is ongoing. The attackers are exploiting Microsoft's device code authentication mechanism, which lets users sign in on devices that lack a suitable interface for entering credentials. Victims are tricked into authorizing a login on Microsoft's legitimate authentication page, handing hackers session tokens without needing to steal passwords. One lure was a bogus non-disclosure agreement supposedly protected by Adobe, which victims were told they needed to authenticate with Microsoft to access. Rather than simply hijack an account, the crooks appear to be using the publicly available ROADtools toolkit to register their own Windows devices in victims' Entra ID tenants. That means they can keep access even if the victim changes their password. That's thanks to Microsoft's Primary Refresh Token (PRT), which facilitates single sign-on across applications. In the attacks observed by Huntress, the crooks used their newfound access to get into Microsoft Office and, in some
-
 ## Engadget
 
-### How to find your Amazon Music Delivered 2026
-Sat, 05 Dec 2026 13:15:00 +0000 — https://www.engadget.com/2333708/how-to-find-amazon-music-delivery-2026/
+### Why you probably shouldn't put your laptop in airplane seat pockets
+Sat, 05 Dec 2026 21:30:00 +0000 — https://www.engadget.com/2332330/why-not-put-laptop-in-airplane-seat-pocket/
 
-Only users in a limited number of countries can access the annual recap feature.
+There are better places to store your laptop on a plane than the seatback pocket. A bit more effort will keep it clean and safe.
 
-### Looking for a smartphone with a great camera? You'll want these 11 features
-Sat, 05 Dec 2026 13:15:00 +0000 — https://www.engadget.com/2330819/smartphone-great-camera-features-you-want/
+### Why iPhones hold their value better than most Android phones
+Sat, 05 Dec 2026 21:15:00 +0000 — https://www.engadget.com/2332119/iphones-hold-value-better-than-most-android-phones-why/
 
-If you're looking to take the best possible photos with your next phone, cut through the marketing by understanding these camera specs.
+Thanks to a combination of tech and branding, iPhones usually beat Android phones when it comes to resale value. And it's not particularly close.
 
-### Engadget review recap: Motorola Signature 27, Snap Specs and more
-Sat, 05 Dec 2026 12:30:00 +0000 — https://www.engadget.com/2336240/engadget-review-recap-motorola-signature-27-snap-specs-and-more/
+### Stop accidentally triggering Siri by changing these accessibility settings
+Sat, 05 Dec 2026 21:00:00 +0000 — https://www.engadget.com/2332136/reduce-siri-accidental-triggers-accessibility-settings/
 
-A roundup of recent reviews from Engadget.
+Siri can be over-eager to help, but there are ways to make sure it only wakes up when you say the right phrase.
 
-### YouTube is cutting off AI music from subscription revenue
-Fri, 04 Dec 2026 23:38:51 +0000 — https://www.engadget.com/2336963/youtube-is-cutting-off-ai-music-from-subscription-revenue/
+### Why the Raspberry Pi 5 now costs three times its launch price
+Sat, 05 Dec 2026 20:45:00 +0000 — https://www.engadget.com/2332116/raspberry-pi-5-price-increase/
 
-YouTube isn't banning AI music, but it is taking a step down that path.
+Why the 16GB Raspberry Pi 5 costs over 3x its launch price after a year of rises driven by AI-fueled memory shortages that haven't eased.
 
-### Paramount sued for allegedly failing to protect employees from a data breach
-Fri, 04 Dec 2026 22:16:37 +0000 — https://www.engadget.com/2336894/paramount-sued-for-allegedly-failing-to-protect-employees-from-a-data-breach/
+### 5 iPhone 18 Pro Max features that can come in handy while traveling
+Sat, 05 Dec 2026 20:30:00 +0000 — https://www.engadget.com/2331687/travel-handy-features-iphone-18-pro-max/
 
-A new class-action lawsuit claims a group called Inception stole 5.9 terabytes of the company's employee data.
+There's more here than just a bigger battery.
 
-### Commodore (yes that one) just launched an old-school flip phone and a cellular service plan
-Fri, 04 Dec 2026 18:31:49 +0000 — https://www.engadget.com/2336387/commodore-yes-that-one-just-launched-an-old-school-flip-phone-and-a-cellular-service-plan/
+### VRM is not VRAM, but both are crucial for your computer
+Sat, 05 Dec 2026 20:15:00 +0000 — https://www.engadget.com/2332068/vrm-vs-vram-crucial-computer-parts/
 
-This is the same company behind some of the most iconic, though ancient, PCs of all time.
+Computing is full of acronyms, some of which are close enough to cause confusion. But VRM and VRAM, despite their similar names, are very different.
 
-### US teens, and only teens, can have a 'Following' feed as a default on Instagram
-Fri, 04 Dec 2026 17:04:48 +0000 — https://www.engadget.com/2336210/us-teens-and-only-teens-can-now-opt-out-of-the-instagram-algorithm/
+### How is the Amazon Echo Time different from the rest of the lineup?
+Sat, 05 Dec 2026 20:00:00 +0000 — https://www.engadget.com/2332037/what-makes-amazon-echo-time-different/
 
-Meta made the change as part of its multibillion-dollar settlement with state attorneys general.
+Amazon's Echo Time wants to wake you up at the right moment. Here's what sets it apart from other Echo devices and who should think about buying one.
 
-### NYC bans the fastest class of e-bikes
-Fri, 04 Dec 2026 16:41:51 +0000 — https://www.engadget.com/2336160/nyc-bans-the-fastest-class-of-e-bikes/
+### 4 easy ways to reduce your daily screen time
+Sat, 05 Dec 2026 19:45:00 +0000 — https://www.engadget.com/2332017/easy-ways-reduce-daily-screen-time/
 
-The law will take effect in December 2029 and there will be a trade-in program for food delivery workers who use those models.
+Your devices have a lot of ways to waste your time, but there are settings and practical changes you can use to get this under control.
 
-### Boox Picco just might be the no-frills tiny ereader of my dreams
-Fri, 04 Dec 2026 14:30:00 +0000 — https://www.engadget.com/2334595/boox-picco-just-might-be-the-no-frills-tiny-ereader-of-my-dreams/
+### OpenAI and Anthropic confirm their models found weaknesses in the internet's encryption
+Sat, 05 Dec 2026 19:44:38 +0000 — https://www.engadget.com/2337128/openai-and-anthropic-confirm-their-models-found-weaknesses-in-the-internets-encryption/
 
-The Boox Picco is an ereader you really can take anywhere.
+US security agencies sounded the alarm earlier this week about threats to current cryptographic systems.
 
-### Samsung Odyssey G8 6K review: When more pixels don't make for a better gaming monitor
-Fri, 04 Dec 2026 13:30:00 +0000 — https://www.engadget.com/2335006/samsung-odyssey-g8-6k-review/
+### 3 smart home gadgets that can make winter a bit easier
+Sat, 05 Dec 2026 19:30:00 +0000 — https://www.engadget.com/2331752/smart-home-gadgets-for-winter-ease/
 
-This version of the Odyssey G8 is the first 6K gaming monitor, but far from the best one today.
+Remote controls and energy efficiency help take the edge off the winter chill.
 
-### Meta opens up WhatsApp group chats to third-party EU message apps
-Fri, 04 Dec 2026 11:32:04 +0000 — https://www.engadget.com/2335812/meta-opens-up-whatsapp-group-chats-to-third-party-eu-message-apps/
+### This Nintendo Switch 2 controller is a treat for Pokémon Pokopia fans
+Sat, 05 Dec 2026 19:15:00 +0000 — https://www.engadget.com/2331701/nintendo-switch-2-new-controller-pokemon-pokopia-fans/
 
-Meta is allowing people to join WhatsApp multi-party chats from external apps for the first time.
+If you've ever wanted your Switch controller to look like the shapeshifting protagonist of Pokémon Pokopia, this PowerA gamepad is available now.
 
-### NVIDIA CEO Jensen Huang reportedly had high-level US security clearance
-Fri, 04 Dec 2026 10:31:34 +0000 — https://www.engadget.com/2335797/nvidia-ceo-jensen-huang-reportedly-had-high-level-us-security-clearance/
+### What you should look for when buying workout headphones
+Sat, 05 Dec 2026 19:00:00 +0000 — https://www.engadget.com/2331684/workout-headphones-buying-guide/
 
-Jensen Huang was reportedly granted a highly restricted security clearance that gave him access to US nuclear secrets.
+AirPods may not be the most secure choice for your daily run.
 
 ## TechCrunch
+
+### OpenAI and Anthropic say newfound cryptography vulnerabilities ‘aren’t an immediate threat’
+Sat, 05 Dec 2026 20:22:40 +0000 — https://techcrunch.com/2026/12/05/openai-and-anthropic-say-newfound-cryptography-vulnerabilities-arent-an-immediate-threat/
+
+OpenAI and Anthropic released a joint statement discussing recent research that apparently set off alarms at federal security agencies.
+
+### YouTube says it’s cutting off ‘fully AI’ tracks from subscription payouts
+Sat, 05 Dec 2026 18:51:03 +0000 — https://techcrunch.com/2026/12/05/youtube-says-its-cutting-off-fully-ai-tracks-from-subscription-payouts/
+
+YouTube stopped short of removing or fully demonetizing AI-generated music.
+
+### XGIMI Elfin Flip 4K projector review: Impressive picture quality in a compact package
+Sat, 05 Dec 2026 17:00:00 +0000 — https://techcrunch.com/2026/12/05/xgimi-elfin-flip-4k-projector-review-impressive-picture-quality-in-a-compact-package/
+
+The Elfin Flip 4K is cheaper than most 4K triple-laser projectors, which I think makes it a great option for those just getting started with laser projectors.
+
+### Jensen Huang does not recall
+Sat, 05 Dec 2026 16:45:11 +0000 — https://techcrunch.com/2026/12/05/jensen-huang-does-not-recall/
+
+Nvidia CEO Jensen Huang said, “I do not recall” 138 times and “I don’t know” 122 times during his closed door congressional testimony.
+
+### Pebble’s $75 ring puts AI agents at your fingertips
+Sat, 05 Dec 2026 16:15:00 +0000 — https://techcrunch.com/2026/12/05/pebbles-75-ring-puts-ai-agents-at-your-fingertips/
+
+Pebble's Index 01 can take good notes and reminders, even if you don't use AI.
+
+### 8 more iPhone Duo apps that put its foldable screen to good use
+Sat, 05 Dec 2026 15:18:36 +0000 — https://techcrunch.com/2026/12/05/8-more-iphone-duo-apps-that-put-its-foldable-screen-to-good-use/
+
+With 400,000 apps now optimized for the iPhone Duo, indie developers continue to surprise us with creative uses for Apple's foldable.
 
 ### In new SEC filing, Nvidia faults its own bosses as Huang probe continues
 Sat, 05 Dec 2026 01:29:08 +0000 — https://techcrunch.com/2026/12/04/in-new-sec-filing-nvidia-faults-its-own-bosses-as-huang-probe-continues/
@@ -393,34 +423,4 @@ OpenAI's pilot for hosting independent evaluators in its lab is already running 
 Fri, 04 Dec 2026 20:51:06 +0000 — https://techcrunch.com/2026/12/04/india-gives-global-startup-investors-a-clearer-tax-playbook-after-tiger-global-setback/
 
 Months of industry lobbying have led to clarity on how overseas investors claim tax treaty benefits in India.
-
-### Jensen Huang s testimony has made Nvidia s mess a lot bigger
-Fri, 04 Dec 2026 18:52:15 +0000 — https://techcrunch.com/2026/12/04/jensen-huangs-testimony-has-made-nvidias-mess-a-lot-bigger/
-
-Jensen Huang went to Capitol Hill to shut down a chip-smuggling story and it had the opposite effect.
-
-### No, Amazon didn’t lay off Goodreads’ entire engineering team (just some of them)
-Fri, 04 Dec 2026 14:29:53 +0000 — https://techcrunch.com/2026/12/04/no-amazon-didnt-lay-off-goodreads-entire-engineering-team-just-some-of-them/
-
-The layoffs at the popular book-tracking app have reignited longtime fears that Amazon will eventually abandon Goodreads.
-
-### Data centers and startups face big changes with new permitting bill
-Fri, 04 Dec 2026 14:14:01 +0000 — https://techcrunch.com/2026/12/04/data-centers-and-startups-face-big-changes-with-new-permitting-bill/
-
-The newly enacted Bipartisan American Affordability and Jobs Act (BAAJA) promises to dramatically change the permitting landscape for data centers and startups alike.
-
-### The biggest obstacle to runaway AI is paying for compute
-Fri, 04 Dec 2026 13:00:00 +0000 — https://techcrunch.com/2026/12/04/the-biggest-obstacle-to-runaway-ai-is-paying-for-compute/
-
-A surprisingly mundane obstacle may be keeping AI agents from spreading unchecked: finding and paying for the computing power they need to survive.
-
-### A former textile factory in Lithuania aims to become Europe s largest tech campus
-Fri, 04 Dec 2026 08:50:43 +0000 — https://techcrunch.com/2026/12/04/a-former-textile-factory-in-lithuania-aims-to-become-europes-largest-tech-campus/
-
-Tech Zity Vilnius has officially opened its first two buildings in a former textile factory, as Lithuania's startup scene produces bigger companies in need of room to grow.
-
-### T. Rowe Price raises $880M for late-stage startups
-Fri, 04 Dec 2026 00:38:56 +0000 — https://techcrunch.com/2026/12/03/t-rowe-price-raises-880m-for-late-stage-startups/
-
-T. Rowe Price, the 89-year-old firm best known for mutual funds, just raised about $880 million to buy into big startups like Anthropic and Databricks before they go public.
 

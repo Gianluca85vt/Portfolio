@@ -1,170 +1,170 @@
-# Film & TV — harvested 2026-12-05T13:44:51.163Z
+# Film & TV — harvested 2026-12-05T21:32:26.633Z
 
 ## Variety
 
-### France’s Lumière Festival, Led by Thierry Frémaux, Announces 2027 Edition in Buenos Aires
-Sat, 05 Dec 2026 13:05:12 +0000 — https://variety.com/2026/film/global/lumiere-festival-thierry-fremaux-2027-edition-buenos-aires-1236966525/
+### David Benavidez vs. Michal Cieslak: Here’s How to Watch the Cruiserweight Unification Title Boxing Match Live Online
+Sat, 05 Dec 2026 21:00:00 +0000 — https://variety.com/2026/shopping/news/how-to-watch-benavidez-vs-cieslak-ppv-boxing-live-online-1236963296/
 
-France’s Lumière Festival, the classic cinema fest led by Cannes head Thiérry Frémaux which rates as one of the greatest heritage cinema events in the world, is set to stage a first Lumière Festival outside France in Buenos Aires over Feb. 17-21. Organized by the Lumière Festival backer Institut Lumière in Lyon, France, and the [ ]
+In a unification title fight, Mexican-American boxer David Benavidez takes on Polish fighter Michal Cieslak in a scheduled for 12 rounds of boxing on DAZN. What s on the line? Both cruiserweight fighters are champions, so there are three title belts are up for grabs. Benavidez is WBA and WBO champion, while Cieslak is WBC champion. [ ]
 
-### UFC Fight Night: Adesanya vs. Kopylov Livestream, Here’s Where to Watch MMA Online for Free
-Sat, 05 Dec 2026 12:00:00 +0000 — https://variety.com/2026/shopping/news/watch-ufc-fight-night-adesanya-vs-kopylov-mma-live-online-1236964588/
+### McKenna Grace Was Told She Was ‘Too Old’ to Play Daphne in Netflix s ‘Scooby-Doo’ Series: ‘I Auditioned a Million Times’ and Was ‘After the Job for Two Years’
+Sat, 05 Dec 2026 20:21:12 +0000 — https://variety.com/2026/tv/news/mckenna-grace-too-old-daphne-scooby-doo-origins-1236966652/
 
-After UFC 334, the promotion company turns to UFC Fight Night to get a better picture surrounding up-and-coming middleweight contenders. And since Shara Magomedov pulled out of the event due to illness, former-UFC champion Israel Adesanya steps in to take his place. On Saturday, Dec. 5, the main event features Nigerian Adesanya (24-6-0) taking on [ ]
+It’s been a big year for McKenna Grace, who starred in “The Hunger Games: Sunrise on the Reaping” and scored the role of Daphne in Netflix’s forthcoming live-action “Scooby-Doo” series. But landing the latter was actually a labor of love for the “Regretting You” star, who says she almost wasn’t cast because she was told [ ]
 
-### Interactive Animated Feature Replica Unveils First Trailer (EXCLUSIVE)
-Sat, 05 Dec 2026 10:17:42 +0000 — https://variety.com/2026/digital/news/interactive-animated-feature-replica-first-trailer-1236966484/
+### Final Golden Globes Nominations Predictions: The Odyssey Chases History as Robert Pattinson Eyes a Rare Film Hat Trick
+Sat, 05 Dec 2026 20:01:11 +0000 — https://variety.com/2026/film/awards/golden-globes-nominations-final-predictions-odyssey-pattinson-1236966623/
 
-Next Interactive Studio has debuted the first trailer for Replica, an interactive animated feature built to let theater audiences shape the film s plot in real time. The new footage offers a first glimpse of the film s animation and its live audience-voting system. Renee Yang conceived the original idea for Replica, which is among the earliest [ ]
+Netflix and Homer are predicted to rule the Globes. Christopher Nolan’s “The Odyssey” is heading into Monday’s nominations morning as the film to beat. The Universal Pictures epic is projected to land 10 nominations: motion picture (drama), director, screenplay, score, cinematic and box office achievement, lead actor for Matt Damon and a pair of nominees [ ]
 
-### Ranveer Singh s Dhurandhar Duology Returns to Cinemas for Marathon Re-Release
-Sat, 05 Dec 2026 09:56:26 +0000 — https://variety.com/2026/film/news/ranveer-singh-dhurandhar-duology-marathon-rerelease-1236966492/
+### Marlyne Barrett, ‘Chicago Med’ Actor, Dies at 48
+Sat, 05 Dec 2026 20:00:00 +0000 — https://variety.com/2026/tv/news/marlyne-barrett-dead-chicago-med-1236966636/
 
-Ranveer Singh s blockbuster Dhurandhar and its sequel, Dhurandhar The Revenge, will return to cinemas as a back-to-back marathon on March 19, 2027, the date the second film turns one. Aditya Dhar wrote and directed the duology, which was made under the B62 Studios banner with Jio Studios presenting. Singh heads an ensemble that also features [ ]
+Marlyne Barrett, best known for her role as Maggie Lockwood on NBC s Chicago Med, died on Dec. 5 after a brief illness. She was 48. “Marlyne’s contributions to ‘Chicago Med’ were invaluable and her loss is immeasurable to all us – her friends and family, her colleagues and, of course, those fans who truly adored [ ]
 
-### Trump Names UN Ambassador Michael Waltz, a Former Fox News Contributor, as Next White House Press Secretary
-Sat, 05 Dec 2026 05:05:23 +0000 — https://variety.com/2026/politics/news/trump-names-michael-waltz-white-house-press-secretary-1236966463/
+### Taylor Swift, Lady Gaga, Phoebe Bridgers Boost Oscar s Original Song Category
+Sat, 05 Dec 2026 19:20:00 +0000 — https://variety.com/2026/artisans/news/taylor-swift-oscars-original-song-category-1236966263/
 
-President Donald Trump has found his next White House press secretary: Michael Waltz, who currently serves at the U.S. ambassador to the United Nations and previously served as his national security adviser. Trump announced his latest pick for White House press secretary Friday night in a post on Truth Social. According to the president, Waltz [ ]
+Veteran observers of the film-music business say this year s crop of original songs is surprisingly thin. Oscar s shortlist, to be announced Dec. 15, consists of 15 entries, but finding even that many quality tunes this year has been a challenge. In alphabetical order by song title, likely to make that list: The Better Part of [ ]
 
-### Trump Issues Order Renaming San Bernadino National Forest After John Wayne on Heels of Orange County Airport Controversy
-Sat, 05 Dec 2026 04:22:47 +0000 — https://variety.com/2026/politics/news/trump-order-san-bernadino-national-forest-renamed-john-wayne-1236966451/
+### As Oscar Shortlist Voting Looms, the Academy Music Branch Digs Into Original Scores That Use a Wide Range of Sounds and Techniques
+Sat, 05 Dec 2026 19:15:00 +0000 — https://variety.com/2026/artisans/news/oscar-shortlist-music-branch-original-scores-1236966278/
 
-President Donald Trump issued an order renaming the San Bernardino National Forest in Southern California as “John Wayne National Forest.” The move comes after the Orange County board of supervisors voted Tuesday to strip Wayne s name off the county s airport 47 years after it was renamed in honor of the Oscar-winning actor. Trump announced the [ ]
+The Academy s music branch is now knee-deep in the process of watching, listening, and figuring out which scores should be on this year s shortlist for best original musical score. The range of approaches and sounds is as diverse as it s ever been. One of the early favorites, Tony Gilroy s Behemoth! — about a classical cellist [ ]
 
-### Billie Holiday Gets Trump Pardon for 1940s Drug Case
-Sat, 05 Dec 2026 01:19:47 +0000 — https://variety.com/2026/music/news/billie-holiday-trump-pardon-drug-case-1236966361/
+### How ‘Behemoth!’ Shot on Historic Hollywood Scoring Stages and Doubled L.A. for Chicago and Boston
+Sat, 05 Dec 2026 18:30:00 +0000 — https://variety.com/2026/film/features/behemoth-scoring-stages-los-angeles-locations-1236965316/
 
-President Trump has granted a posthumous pardon to jazz icon Billie Holiday for her 1947 conviction on a drug possession charge, for which she was sentenced to a year in jail. Holiday, whose legal name was Eleanora Fagan, was added to the Justice Department s pardon website on Friday. Trump also granted a pardon to boxer [ ]
+Some of cinema s most enduring soundtracks were created on the Newman Scoring Stage at Fox and the Barbra Streisand stage at Sony but filmgoers are more familiar with the sound of those spaces than their look. In Behemoth!, starring Pedro Pascal and directed by Tony Gilroy, audiences get a peek at the historic studio [ ]
 
-### Phoebe Bridgers on Her Primetime Acting Debut, and Rocking Her Original Theme Song On Video on Tour: Seeing Boyfriends or Fathers Who Got Dragged Along Headbang Is a Blast
-Sat, 05 Dec 2026 00:54:59 +0000 — https://variety.com/2026/music/news/phoebe-bridgers-primetime-song-on-video-film-acting-debut-1236966342/
+### Laurence Rosenthal, Emmy-Winning and Oscar-Nominated Composer of ‘The Miracle Worker,’ ‘Becket and ‘Peter the Great,’ Dies at 100
+Sat, 05 Dec 2026 18:27:43 +0000 — https://variety.com/2026/music/news/laurence-rosenthal-dead-the-miracle-worker-composer-1236966589/
 
-Before Primetime, the very accomplished Phoebe Bridgers had a couple of achievements missing from her resume that many musicians can t wait to take care of: acting in a film, and doing a song for a film. She had a natural reluctance about both, but first playing a supporting role and then being asked to also [ ]
+Laurence Rosenthal, Oscar-nominated composer of such classic film scores as The Miracle Worker and Becket and winner of seven Emmys for his television music, died Friday at a hospital in Geneva, Switzerland. He was 100 years old. His daughter Maria confirmed the death, noting that he died of multiple complications stemming from old age. But, [ ]
 
-### Sanfic Standout ‘Hot Springs’ Boarded by Amore Cine, Behind Berlin Winner ‘The Message’
-Sat, 05 Dec 2026 00:30:16 +0000 — https://variety.com/2026/film/global/sanfic-standout-hot-springs-gema-films-amore-cine-1236966371/
+### Viola Davis Exits Paramount+ Series ‘Ascent’
+Sat, 05 Dec 2026 18:18:59 +0000 — https://variety.com/2026/tv/news/viola-davis-exits-paramounts-ascent-1236966602/
 
-Spain-based Amore Cine has boarded Armín Marchesini Weihmuller’s “Hot Springs,” a big hit at Chile’s Sanfic Industria last month, one of South America’s key industry meets. Sweeping nearly half the awards on offer at Sanfic Industria’s Work in Progress Iberoamericana, its industry centerpiece, “Hot Springs” (“Las Termas”), produced by Gema Juárez Allen’s Buenos Aires-based Gema [ ]
+Viola Davis has exited Paramount+’s “Ascent,” which she had been set to star in, Variety has confirmed. The Oscar-winning actress left the thriller series due to creative differences, though the departure was amicable. A casting search has ensued to find Davis’ replacement, while other cast members will remain involved. Davis’ attachment to the project was [ ]
 
-### ‘Toy Story 5’ Director Andrew Stanton on Returning to the Franchise, Exploring Jessie’s Arc, and Landing Taylor Swift
-Fri, 04 Dec 2026 23:25:00 +0000 — https://variety.com/2026/artisans/news/toy-story-5-andrew-stanton-jessie-arc-taylor-swift-1236966281/
+### How ‘The Invite,’ ‘Digger,’ ‘Wicker’ and ‘The Odyssey’ Scores Broke the Rules and Found Unique Sounds
+Sat, 05 Dec 2026 18:15:00 +0000 — https://variety.com/2026/artisans/focus/unusual-film-scores-invite-digger-wicker-odyssey-1236962823/
 
-If anyone is an expert on the “Toy Story” franchise, it’s director Andrew Stanton. Stanton has worked at Pixar for over 30 years; he co-wrote the screenplay for the first “Toy Story” and the subsequent films.It was only natural that when he was asked to be involved in the latest film, “Toy Story 5,” he [ ]
+You don’t always need an orchestra, say the composers responsible for some of this year’s most intriguing and unusual scores. In the case of “The Invite,” Olivia Wilde’s comedy-drama about a couple whose marriage may be in trouble, English composer Devonté Hynes’ initial impulse was to consider operatic excerpts for the score. “It struck me [ ]
 
 ## The Hollywood Reporter
 
-### Trump Names Mike Waltz New White House Press Secretary
-Sat, 05 Dec 2026 06:24:25 +0000 — https://www.hollywoodreporter.com/news/politics-news/trump-mike-waltz-white-house-press-secretary-1236770049/
+### Marlyne Barrett, Chicago Med Actress, Dies at 48
+Sat, 05 Dec 2026 21:16:08 +0000 — https://www.hollywoodreporter.com/tv/tv-news/marlyne-barrett-chicago-med-chicago-fire-the-wire-actress-1236770103/
 
-Waltz is the current United States Ambassador to the United Nations and will begin his new role on Jan. 1.
+She starred in the NBC medical drama for 10 seasons from 2015 to 2025.
 
-### 2026 IDA Documentary Award Winners: Concrete Land Wins Best Feature
-Sat, 05 Dec 2026 06:20:26 +0000 — https://www.hollywoodreporter.com/movies/movie-news/2026-ida-documentary-awards-winners-list-1236770037/
+### Is Reality Slipping Away from Us?
+Sat, 05 Dec 2026 21:10:07 +0000 — https://www.hollywoodreporter.com/business/digital/ai-deepfakes-reality-simulation-phony-1236770020/
 
-Asmahan Bkerat’s film also took home the prizes for best sound design and writing.
+Shows like ‘Phony’ highlight an uncomfortable truth: the line between simulations and actuality is getting increasingly blurry.
 
-### Trump Signs Order Renaming San Bernardino National Forest After John Wayne
-Sat, 05 Dec 2026 04:51:25 +0000 — https://www.hollywoodreporter.com/news/general-news/trump-rename-san-bernadino-national-forest-john-wayne-1236770015/
+### Laurence Rosenthal, Composer on ‘Becket,’ ‘Man of La Mancha’ and ‘Fantasy Island,’ Dies at 100
+Sat, 05 Dec 2026 20:07:59 +0000 — https://www.hollywoodreporter.com/movies/movie-news/laurence-rosenthal-dead-becket-man-la-mancha-fantasy-island-1236770107/
 
-California’s Orange County voted to drop the movie star’s name from its airport on Tuesday.
+A seven-time Emmy winner and two-time Oscar nominee, he also worked on ‘The Music Man’ and ‘George M!’ on Broadway.
 
-### With The Body, Shirley Chen Finds Vulnerability and Heart: I m Really Searching for That Feeling of Honesty
-Fri, 04 Dec 2026 23:40:36 +0000 — https://www.hollywoodreporter.com/tv/tv-features/the-body-shirley-chen-interview-1236766306/
+### Where to Watch UCLA vs. Indiana Big Ten Championship Game Online
+Sat, 05 Dec 2026 20:00:00 +0000 — https://www.hollywoodreporter.com/tv/tv-news/watch-ucla-indiana-big-ten-championship-game-2026-free-fox-1236769322/
 
-The actress plays Maddie in Netflix's latest coming-of-age hit, which features an ensemble of young women: "We all have each other. That's how it always felt from day one."
+On Saturday, Dec. 5, the Bruins head to Indianapolis for the Big Ten title game against the Hoosiers.
 
-### Marshals Boss Unpacks Kayce Dutton s Fears, Romance Heading Into Midseason Finale: We Need to Earn It
-Fri, 04 Dec 2026 23:21:30 +0000 — https://www.hollywoodreporter.com/tv/tv-features/marshals-season-2-kayce-dutton-romance-showrunner-interview-1236769884/
+### Mike Leigh Breaks Down the Emotional Bedside Singalong in ‘Tender Loving Care’
+Sat, 05 Dec 2026 20:00:00 +0000 — https://www.hollywoodreporter.com/movies/movie-features/mike-leigh-bedside-singalong-scene-tender-loving-care-1236766696/
 
-Spencer Hudnut, showrunner of the hit 'Yellowstone' spinoff, also opens up about the pressure and excitement around 'Marshals' success, the Reservation stories they are shining a light on and expanding the ensemble in season two.
+The 83-year-old filmmaker breaks down a quiet family scene from the film which was crafted through his signature unscripted process.
 
-### Harrison Ford Opens Up About How Shrinking and Going Back to TV Has Changed His Career
-Fri, 04 Dec 2026 22:52:37 +0000 — https://www.hollywoodreporter.com/tv/tv-news/harrison-ford-shrinking-back-to-tv-changed-career-1236769653/
+### When Sherry Lansing Shot the Sheriff
+Sat, 05 Dec 2026 19:00:00 +0000 — https://www.hollywoodreporter.com/business/business-news/sherry-lansing-actress-studio-chief-1236766159/
 
-The actor was honored alongside Goldie Hawn, Melissa McCarthy and Greg Berlanti at the Paley Honors Fall Gala.
+The former studio chief started out as an actress — but found her greatest role in the C-suite
 
-### China Cracks Down on 500,000 “Harmful, Vulgar” Microdramas in Thriving Sector
-Fri, 04 Dec 2026 21:59:59 +0000 — https://www.hollywoodreporter.com/tv/tv-news/china-cracks-down-microdramas-1236769836/
+### Viola Davis Exits Paramount+ s Thriller Series Ascent Due to Creative Differences
+Sat, 05 Dec 2026 18:48:08 +0000 — https://www.hollywoodreporter.com/tv/tv-news/viola-davis-exits-paramount-series-ascent-1236770086/
 
-Around 195,000 offending vertical dramas have been taken down, and another 280,000 short works have been “cleaned up” by Chinese authorities.
+The Hollywood Reporter has learned that the EGOT winner's departure was amicable.
 
-### No One Has Heard of the Cooper Brothers. Sony Just Bought Their Movie Tickle Monster in a 5-Studio Bidding War (Exclusive)
-Fri, 04 Dec 2026 21:52:24 +0000 — https://www.hollywoodreporter.com/movies/movie-news/tickle-monster-sparks-bidding-war-sony-1236769548/
+### Robert Pattinson’s ‘Primetime’ Rain Scene Took Three Hours to Get Right
+Sat, 05 Dec 2026 18:30:00 +0000 — https://www.hollywoodreporter.com/movies/movie-features/robert-pattinson-primetime-rain-scene-1236766711/
 
-They planned to submit their low-budget horror movie to festivals to find a buyer there. Now the film, starring Emma Myers and Shawn Hatosy, is headed for a major studio release.
+Cinematographer David Bolen explains how the production crew hid in reflections and used Pattinson as a “lighting tool” in the A24 film about Chris Hansen.
 
-### How Disney Became Vexed by Hexed
-Fri, 04 Dec 2026 21:51:39 +0000 — https://www.hollywoodreporter.com/movies/movie-features/hexed-disney-movie-bombed-1236769759/
+### Where to Stream Amanda Seyfried s SNL Hosting Debut Live Online
+Sat, 05 Dec 2026 18:00:00 +0000 — https://www.hollywoodreporter.com/tv/tv-news/watch-amanda-seyfried-host-snl-free-nbc-live-stream-2026-1236769337/
 
-A last-minute creative overhaul couldn't save a movie, which opened to just $32 million over a long holiday weekend and highlights the challenges of launching original animated movies.
+'Saturday Night Live' returns after a three-week hiatus with first-time duo Seyfried and musical guest Don Toliver.
 
-### YouTube to Add Voice Likeness Detection to Combat AI Deepfakes for Recording Artists
-Fri, 04 Dec 2026 21:50:39 +0000 — https://www.hollywoodreporter.com/music/music-industry-news/youtube-to-add-voice-likeness-detection-tool-1236769616/
+### We re in for the Gayest Oscars Ever — But Voters Can Go Further
+Sat, 05 Dec 2026 17:30:00 +0000 — https://www.hollywoodreporter.com/movies/movie-features/2027-oscars-lgbtq-films-wins-recognitions-1236766694/
 
-"We've heard over and over and over again from the music industry that they are really focused on having controls over their content and making sure that it's being valued properly," YouTube's Waleed Diab told THR.
+This season brings films with major LGBTQ representation, but the industry doesn’t exactly have a consistent record of supporting them.
 
 ## Deadline
 
-### IDA Documentary Awards: ‘Concrete Land’ Takes Top Award; ‘A Fox Under A Pink Moon,’ ‘American Doctor,’ ‘Rehearsals For A Revolution’ Claim Prizes
-Sat, 05 Dec 2026 05:46:00 +0000 — https://deadline.com/2026/12/2026-ida-documentary-awards-winners-list-1237241392/
+### How Kosovo s Shame And Money Uses The Dinner Table To Depict A Family Shaken By The Cost-Of-Living Crisis — Contenders International
+Sat, 05 Dec 2026 21:28:00 +0000 — https://deadline.com/2026/12/shame-and-money-director-interview-1237233198/
 
-Concrete Land was a surprise winner of the top prize at the IDA Documentary Awards Friday night, winning Best Documentary Feature. The film directed by Asmahan Bkerat and set in Jordan triumphed over box office juggernaut You Can See Everything, as well as A Fox Under a Pink Moon, Rehearsals for a Revolution, and To [ ]
+Shame and Money may grapple with big questions about the global cost-of-living crisis, but it is the film s almost suffocating intimacy that lingers in the mind. This never is more true than during critical scenes that revolve around the most relatable of settings: the family dinner table. Shame and Money is the story of a [ ]
 
-### Donald Trump Names Mike Waltz As Next White House Press Secretary
-Sat, 05 Dec 2026 05:17:40 +0000 — https://deadline.com/2026/12/trump-mike-waltz-white-house-press-secretary-1237241421/
+### ‘The Spiral’s Paolo Strippoli Talks “Writing Out Of Fear” Weighs In On U.S. Remake Of His Italian Horror Hit – Contenders International
+Sat, 05 Dec 2026 21:15:00 +0000 — https://deadline.com/2026/12/the-spiral-paolo-strippoli-interview-oscars-1237241050/
 
-Donald Trump announced that he has selected Mike Waltz, the U.S. ambassador to the United Nations, to serve as his next White House press secretary. Trump posted on Truth Social on Friday, I am pleased to announce that Michael Waltz, our distinguished United States Ambassador to the United Nations, will become White House Press Secretary, [ ]
+When Paolo Strippoli first came up with the concept for Italian box office hit The Spiral, he envisaged it as anything but a movie. “I was trying to avoid making this movie at all costs because first I wanted to make a short novel of this and then a theater play, and then I met [ ]
 
-### Trump Plans To Rename San Bernardino National Forest After John Wayne Following OC Airport Change
-Sat, 05 Dec 2026 04:10:05 +0000 — https://deadline.com/2026/12/trump-rename-san-bernardino-forest-john-wayne-1237241413/
+### Marlyne Barrett Remembered: One Chicago Castmates Holly Robinson Peete, Steven Weber, Others Pay Tribute
+Sat, 05 Dec 2026 21:06:14 +0000 — https://deadline.com/2026/12/marlyne-barrett-tributes-reactions-1237241607/
 
-As Orange County strips John Wayne s name from its airport, Trump has responded with yet another big U.S. renaming. On Friday, the POTUS announced that he is signing an executive order for the Interior Department to rename San Bernardino National Forest to John Wayne National Forest, and O.C. s highest point, Santiago Peak, to John Wayne [ ]
+Friends, castmates and colleagues of Chicago Med star Marlyne Barrett reacted swiftly and emotionally to her passing today at the age of 48. I got to know Marlyne Barrett while working on Chicago Fire, wrote Holly Robinson Peete on Facebook, and the first thing I remember is how lovely she was. There’s a warmth about [ ]
 
-### Wilson Cruz Questions If He s On Forced Retirement After Five Years Without Substantial Work, AI Nipping At Those Heels
-Sat, 05 Dec 2026 02:36:26 +0000 — https://deadline.com/2026/12/wilson-cruz-forced-retirement-five-years-no-substantial-work-1237241405/
+### Martin Gonda’s On His Personal Connection To The Real-Life Tragedy That Inspired His Debut Feature ‘Flood’ Contenders International
+Sat, 05 Dec 2026 21:00:00 +0000 — https://deadline.com/2026/12/flood-director-interview-1237240649/
 
-More than 30 years after his trailblazing debut on My So-Called Life, Wilson Cruz is opening up about the struggles of a modern working actor. The Star Trek: Discovery alum recently questioned on social media if he s been placed on forced retirement by Hollywood after going five years without any substantial work on screen. Maybe [ ]
+Martin Gonda’s Flood has been selected as Slovakia’s entry for the Best International Feature Oscar race. Gonda’s feature debut is set in 1980s communist Czechoslovakia and based on real events. It centers on Mara (Sára Chripáková), who dreams of leaving her village for the city, where she can study to be a pilot, but is [ ]
 
-### Billy Ray Cyrus Jason Earles To Headline Music-Themed Sitcom Clyde , Reuniting With Hannah Montana Co-Creator Barry O Brien
-Sat, 05 Dec 2026 01:18:55 +0000 — https://deadline.com/2026/12/billy-ray-cyrus-jason-earles-clyde-hannah-montana-creator-1237241285/
+### ‘Gondhal’ Director Santosh Davakhar On Turning A Sacred Ritual Into India’s Oscar Entry Contenders International
+Sat, 05 Dec 2026 20:45:00 +0000 — https://deadline.com/2026/12/gondhal-stars-director-interview-1237240785/
 
-With Hannah Montana back in the zeitgeist following the success of the 20th Anniversary Special earlier this year, four key auspices have re-teamed for a new music-driven sitcom, Clyde. Hannah Montana series regulars Billy Ray Cyrus and Jason Earles are set to star in the project, which they are co-creating/executive producing with Hannah Montana co-creator [ ]
+Santosh Davakhar’s first feature Gondhal is India’s entry for the Best International Feature Film. The titular Gondhal is an all-night ritual performed in the Indian region of Maharashtra to mark weddings and family milestones. Davakhar, who also writes and produces the psychological thriller, used his own childhood memories as a jump-off point. “I used to [ ]
 
-### Sunrise On The Reaping Harvesting No. 1 With $21M; Violent Night 2 $13M+ WW Opening Box Office Update
-Sat, 05 Dec 2026 00:35:00 +0000 — https://deadline.com/2026/12/box-office-violent-night-2-hunger-games-1237240635/
+### Anthony Chen s ‘We Are All Strangers’ Wraps His Trilogy And Shines A Light On Hidden Poverty In Singapore – Contenders International
+Sat, 05 Dec 2026 20:30:00 +0000 — https://deadline.com/2026/12/we-are-strangers-anthony-chen-interview-1237235369/
 
-FRIDAY PM: Not a glamorous weekend, but that s to be expected and once again, exhibition can bow down to Lionsgate for the holding power of The Hunger Games: Sunrise on the Reaping, which is filing a third weekend of $21M at 3,592 theaters, -63%, after a $6M+ third Friday. That third weekend looks to [ ]
+Singapore’s entry for the Best International Feature Film at the upcoming Oscars, We Are All Strangers, is also the third and final entry in Anthony Chen’s Growing Up trilogy. Starting back in 2011 with Ilo Ilo and continuing with 2019’s Wet Season, Chen s trilogy has reflected a changing Singapore, which in 2025 celebrated its 65th [ ]
 
-### ‘Spider-Man: Beyond The Spider-Verse ‘First Look Amplifies The Stakes Of Family Bonds “If He Saves His Father, We Could Lose Everything,”; Phil Lord Chris Miller Tease Set-Up
-Sat, 05 Dec 2026 00:33:30 +0000 — https://deadline.com/2026/12/spider-man-beyond-the-spider-verse-trailer-preview-phil-lord-chris-miller-1237241279/
+### Yannis Economides Vasilis Bisbikis On Confronting The Crisis Of The Western World In Their Greek Oscar Entry ‘Broken Vein’ Contenders International
+Sat, 05 Dec 2026 20:15:00 +0000 — https://deadline.com/2026/12/broken-vein-star-director-interview-1237240646/
 
-All thwipping broke loose on Friday afternoon at Playa Vista’s IMAX Headquarters when filmmakers Chris Miller and Phil Lord came to show off the new trailer for Spider-Man: Beyond the Spider-Verse. The final installment in the Spider-Verse trilogy swings into action right where the last film, Across the Spider-Verse, ended: Miles (Shameik Moore) discovered that [ ]
+Greece has selected Yannis Economides’ latest feature Broken Vein as its submission for the Best International Feature Film Oscar race. The film follows Thomas Alexopoulos, a middle-aged businessman who owes money to the local loan shark and desperately seeks help. He’s running out of time to save his precious home, and he feels suffocated by [ ]
 
-### Avengers: Doomsday To Pay Tribute To Chadwick Boseman, Black Panther s Letitia Wright Says
-Sat, 05 Dec 2026 00:00:52 +0000 — https://deadline.com/2026/12/avengers-doomsday-tribute-chadwick-boseman-letitia-wright-1237241260/
+### Marlyne Barrett Dies: Chicago Med Star Was 48
+Sat, 05 Dec 2026 20:00:00 +0000 — https://deadline.com/2026/12/marlyne-barrett-dead-chicago-med-maggie-1237241570/
 
-Letitia Wright revealed that Avengers: Doomsday will pay homage to the late Black Panther star Chadwick Boseman. During a panel at CCXP for Vingadores: Doutor Destino, as the movie is titled in Brazil, Wright shared a special moment during filming of the Russo Brothers-directed movie. I love this character so much, Wright said in a [ ]
+The One Chicago family has suffered a big loss: Chicago Med original cast member Marlyne Barrett passed away earlier today, Dec. 5, after a brief illness. She was 48. According to Barrett s family, the illness was not related to her previous battle with cancer. Barrett is best known for playing doting yet no-nonsense charge nurse [ ]
 
-### Meghann Fahy To Headline Smokeshow Series Adaptation In Works At Netflix; David E. Kelley To Exec Produce
-Fri, 04 Dec 2026 23:59:24 +0000 — https://deadline.com/2026/12/meghann-fahy-smokeshow-series-netflix-david-e-kelley-1237241237/
+### Cypriot Writer-Director Myrsini Aristidou On Her “Very Personal” Debut Feature ‘Hold Onto Me’ – Contenders International
+Sat, 05 Dec 2026 19:45:00 +0000 — https://deadline.com/2026/12/hold-onto-me-myrsini-aristidou-interview-cyprus-oscars-1237240797/
 
-In a competitive situation, Netflix has landed the rights to develop Smokeshow, a drama series based on Catriona Stewart’s upcoming novel of the same name, with Meghann Fahy (The White Lotus, Sirens) attached to star. The spy thriller, scheduled for release on July 6, 2027, follows an undercover operative named Rory Campbell (whose real name [ ]
+Myrsini Aristidou’s debut feature Hold Onto Me was a deeply intimate film for the writer-director as she drew on her own relationship with her father from a young age for the movie s father-daughter story. “It’s a very personal thing,” the Cypriot filmmaker said in conversation at Deadline s Contenders Film International event. “I was trying to [ ]
 
-### Paramount Hit With Class Action Lawsuit Over Alleged Hack That Exposed Staffers Private Data
-Fri, 04 Dec 2026 23:58:00 +0000 — https://deadline.com/2026/12/paramount-hack-lawsuit-private-data-1237241283/
+### Moshe Rosenthal Unveils Reverse Coming-Out Story At Heart Of LGBT Family Drama In Israeli Oscar Entry ‘Tell Me Everything’ – Contenders International
+Sat, 05 Dec 2026 19:30:00 +0000 — https://deadline.com/2026/12/tell-me-everything-director-interview-1237235362/
 
-Paramount is facing a class action lawsuit in New York that claims the company failed to protect nearly 100,000 staffers from an alleged recent data breach that exposed terabytes of private data of the most sensitive kind. The data alleged stolen by the criminal group Inception ranges from birthdates, home addresses and bank account information [ ]
+Israeli director Moshe Rosenthal tells Deadline that the family story at the heart of his critically acclaimed drama Tell Me Everything is so complex and multilayered that he struggles to give a precise answer on what inspired it. Set in Israel in the late 1980s, at the peak of the AIDS crisis, the film revolves [ ]
 
-### NBC Sets Midseason Return Dates For Chicago Law Order Shows, Comedies Line Of Fire
-Fri, 04 Dec 2026 23:51:46 +0000 — https://deadline.com/2026/12/nbc-2027-midseason-return-dates-1237241203/
+### Jorge Theilen Armand Asia Argento On Shooting ‘Death Has No Master’ In Venezuela: “It’s Like Working On Quicksand” – Contenders International
+Sat, 05 Dec 2026 19:15:00 +0000 — https://deadline.com/2026/12/death-has-no-master-asia-argento-director-interview-1237240970/
 
-NBC is looking past the holidays at the first few weeks of 2027. The network has set midseason return dates for its drama and comedy series. First on the winter call sheet the comedies St. Denis Medical and which return Monday, January 4, for the second halves of their respective third and second seasons. Later [ ]
+“Death Has No Master came from a recurring nightmare that I’ve had since I left Venezuela 20 years ago,” writer-director Jorge Thielen Armand said during a panel for Deadline s Contenders Film International about his latest feature. “In the nightmare I often find myself in an abandoned building or some sort of factory and it’s always [ ]
 
-### Cynthia Erivo Wants To Perform Next James Bond Title Track: I Don t Want To Play Bond
-Fri, 04 Dec 2026 23:31:07 +0000 — https://deadline.com/2026/12/cynthia-erivo-wants-perform-james-bond-title-track-1237241206/
+### Nicolas Wadimoff Is On A Mission To Give A Human Face To Gazans In Swiss Oscar Entry ‘Who Is Still Alive’ – Contenders International
+Sat, 05 Dec 2026 18:45:00 +0000 — https://deadline.com/2026/12/who-is-still-alive-nicolas-wadimoff-interview-1237235547/
 
-While the hunt is on for the next Bond girl, Cynthia Erivo has put her name in the mix for another major role in the franchise. The 2x Grammy winner recently manifested on live television, I want to do the Bond title track for the next 007 movie in the works at Amazon MGM Studios, [ ]
+Prior to the Gaza War, construction entrepreneur Jawdat Khoudary was the owner of a private collection of Gazan antiquities, which he housed in the foyer of his Al-Mathaf hotel in the north of the Palestinian territory. Pictures of the hotel after Israeli ground troops passed though, as part of Israel’s military campaign in response to [ ]
 
 ## befores & afters
 
@@ -189,6 +189,31 @@ Thu, 03 Dec 2026 22:58:41 +0000 — https://beforesandafters.com/2026/12/04/like
 Issue #72 of befores & afters magazine covers the visual effects of Project Hail Mary. DIGITAL MAGAZINE members can download the issue right now from the shop post. Adapting Andy Weir’s Project Hail Mary novel for the screen presented directors Phil Lord and Christopher Miller with a particularly demanding visual effects challenge: how to make an interstellar science fiction story feel tangible while maintaining the emotional immediacy of a two-hander between a human and an entirely alien character. The visual effects for the sci-fi film were themselves tackled with a series of science experiments. It’s often stated by filmmakers that they would like to shoot everything as practically as possible—at least first. That way, visual effects would then have a tangible thing to base any digital work on the practical. Rocky became the clearest expression of that philosophy on Project Hail Mary . Neal Scanlan and his creature shop team developed a number of sophisticated practical puppets, operated on set by James Ortiz and a team of puppeteers, giving Gosling a performance partner to act against. That physical performance then became an important reference for Framestore to augment or to create their CG Rocky for shots the puppet could not achieve practically. That same hybrid methodology extended throughout the film, as orchestrated by production visual effects supervisors Paul Lambert and Mag Sarnowska, who both worked alongside visual effects producer Barrie Hemsley. Lambert and 
 
 ## IndieWire
+
+### Tatiana Maslany and Noah Segan Celebrate John Turturro, Who Inhabits Every Character Like a Rent-Controlled Apartment
+Sat, 05 Dec 2026 20:00:00 +0000 — https://www.indiewire.com/news/events/indiewire-honors-noah-segan-tatiana-maslany-john-turturro-1235233398/
+
+IndieWire Honors: Turturro's "The Only Living Pickpocket in New York" director Noah Segan and co-star Tatiana Maslany accepted the Vanguard Award on his behalf.
+
+### Ruth Madeley Pays Tribute to Judy Heumann at IndieWire Honors: It s Been the Privilege of a Lifetime to Play the Activist
+Sat, 05 Dec 2026 19:00:00 +0000 — https://www.indiewire.com/news/events/indiewire-honors-ruth-madeley-remembers-judy-heumann-1235233391/
+
+IndieWire Honors: Our 2026 Breakthrough Award winner used her acceptance speech to reflect on the long road to her first leading role and honor those who came before her.
+
+### Josephine Director Beth de Araújo Calls for Equal Financing for Films Directed by Women
+Sat, 05 Dec 2026 17:00:00 +0000 — https://www.indiewire.com/news/events/josephine-beth-de-araujo-financing-women-directors-1235233481/
+
+IndieWire Honors: "Josephine" filmmaker Beth de Araújo used her Impact Award acceptance speech alongside her stars Gemma Chan and Mason Reeves to advocate for more financial support for women directors.
+
+### The Artificial Cast Is Already So Sick of Talking About AI, Ike Barinholtz Is Ready to Vomit
+Sat, 05 Dec 2026 15:00:00 +0000 — https://www.indiewire.com/news/events/artificial-cast-indiewire-honors-ike-barinholtz-1235233138/
+
+IndieWire Honors: Accepting the Ensemble Award at this season's show, Andrew Garfield, Monica Barbaro, and Barinholtz of the OpenAI film praised director Luca Guadagnino and the film's crew.
+
+### Jeon Do-yeon Says Her Possible Love Performance Was Led by Lee Chang-dong Telling Her to Just Feel, Instead of Trying to Express
+Sat, 05 Dec 2026 14:00:00 +0000 — https://www.indiewire.com/news/events/jeon-do-yeon-possible-love-indiewire-honors-1235233259/
+
+IndieWire Honors: The Korean actress was feted for her staggering performance in the awards favorite at this season’s ceremony.
 
 ### IDA Documentary Award Winners Led by Concrete Land
 Sat, 05 Dec 2026 05:47:38 +0000 — https://www.indiewire.com/awards/results/2026-ida-documentary-award-winners-concrete-land-1235233498/
@@ -225,32 +250,47 @@ Fri, 04 Dec 2026 20:30:00 +0000 — https://www.indiewire.com/features/craft/ros
 
 Director of photography Gerald Kerkletz tells IndieWire about crafting the year's most exquisite period piece in his third collaboration with director Markus Schleinzer.
 
-### Sundance 2027 Predictions: 25 Movies We Hope to (and Hear We Could) See
-Fri, 04 Dec 2026 20:20:00 +0000 — https://www.indiewire.com/news/festivals/sundance-film-festival-2027-predictions-1235232958/
-
-New films from Lin-Manuel Miranda, India Donaldson, Emily Mortimer, Sean Durkin, Bill Hader, and more are tipped to debut during Sundance's maiden trip to Boulder.
-
-### Filmmakers Behind Three Netflix Documentary Shorts Ask: What s Worth Remembering? — Watch the Panel
-Fri, 04 Dec 2026 20:15:00 +0000 — https://www.indiewire.com/features/interviews/netflix-documentary-shorts-panel-whats-worth-remembering-1235231818/
-
-Co-directors Lauren DeFilippo and Sam Soko ("One Last Order"), director Teboho Edkins and producer Don Edkins ("an open field"), and producer Ben Proudfoot ("The Baddest Speechwriter of All") discuss how their films preserve real history.
-
-### A24 s Expensive New Bet on Kane Parsons Is One It Can Now Afford to Make
-Fri, 04 Dec 2026 19:36:21 +0000 — https://www.indiewire.com/news/analysis/a24-expensive-bet-kane-parsons-analysis-1235233148/
-
-The "Backrooms" director signed a first look film and TV deal with A24 and is closing a deal to direct a "Backrooms" sequel.
-
-### It Might Be Your Fault Because You Were Such a Big Influence on Me : Michael Mann and Peter Berg Reunite to Talk Mosquito Bowl
-Fri, 04 Dec 2026 19:00:00 +0000 — https://www.indiewire.com/features/interviews/michael-mann-peter-berg-the-mosquito-bowl-1235232886/
-
-The two filmmakers, who previously collaborated on Mann's "Collateral" (which Berg acted in) and "The Kingdom" (which Mann produced and Berg directed) sit down to talk about Berg's new Netflix film in this exclusive conversation.
-
-### Everytime Trailer: Sandra Wollner s Open World Exploration of Memory and Grief Is IndieWire s Best Film of 2026
-Fri, 04 Dec 2026 18:53:07 +0000 — https://www.indiewire.com/news/trailers/everytime-sandra-wollner-trailer-best-movie-2026-1235233159/
-
-Germany's Oscar entry, which had an awards-qualifying run this fall, releases in select theaters for all to experience on February 12 via 1-2 Special.
-
 ## The Wrap
+
+### ‘The Hunting Wives’ Boss Teases Season 3 and How the Netflix Hit May Have Turned Texas Blue
+Sat, 05 Dec 2026 20:30:00 +0000 — https://www.thewrap.com/creative-content/tv-shows/the-hunting-wives-season-2-ending-season-3-tease-texas-blue/
+
+The following story contains spoilers for “The Hunting Wives” Season 2 finale. “The Hunting Wives” returned for Season 2 with big shoes to fill after topping the Netflix charts with a shoestring budget for its freshman season. But showrunner Rebecca Cutter was ready for the challenge. “I had no idea what the tone was writing for Season 1 – not no idea – but I don t think I would have described it as camp,” she told TheWrap. “But really, for me as the showrunner, it s important that I try to follow my gut and not follow what I think other people will want.” The series captivated its audience with its unabashed sexiness and sometimes ridiculous storylines. Brittany Snow and Malin Akerman returned as Sophie O’Neill and Margo Banks, respectively, with a hill to climb as their unconventional love story took hold. Cutter said that understanding the women as actresses this season made it more exciting to write to their strengths and push them outside of their comfort zone. “The two of them, I think it s all about them realizing they re more alike than they are different,” she said. “If Sophie thought Margot was a murderer and a bad person, it s like, Well, wait 10 minutes because you re going to be exactly like her.' Malin Akerman as Margo, Brittany Snow as Sophie in The Hunting Wives (Courtesy of Netflix) Just a few weeks before “The Hunting Wives” second season was dropped, Texas flipped blue in the midterm election. Much of Season 2 follows Jed Banks’ (Dermot Mulroney) quest to b
+
+### Chicago Med Star Marlyne Barrett Dies at 48
+Sat, 05 Dec 2026 20:20:11 +0000 — https://www.thewrap.com/creative-content/tv-shows/marlyne-barrett-dead-chicago-med-star-dies-48/
+
+Marlyne Barrett, best known for playing charge nurse Maggie Lockwood on NBC’s “Chicago Med,” died on Dec. 5 following a brief illness. She was 48. Barrett appeared in 198 episodes of the Wolf Entertainment medical drama across its first 10 seasons. Her final appearance came in the Season 10 finale, which aired in May 2025. Barrett appeared in 198 episodes of the Wolf Entertainment medical drama across its first 10 seasons. Her final appearance came in the Season 10 finale, which aired in May 2025. In addition to “Chicago Med,” Barrett appeared in 10 episodes of “Chicago Fire” and five episodes of “Chicago P.D.,” making her a familiar face across Dick Wolf’s interconnected Chicago TV universe. “Marlyne was a valued member of the Wolf and Chicago families and we are deeply saddened to lose her so soon,” Peter Jankowski, COO of Wolf Entertainment and executive producer of “Chicago Med,” said in a statement. “Her optimism and spirit will always be woven into the DNA of our show both on screen and off.” While NBC and Universal Television said in a statement: “Marlyne’s contributions to ‘Chicago Med’ were invaluable and her loss is immeasurable to all us – her friends and family, her colleagues and, of course, those fans who truly adored her. Her character, Maggie Lockwood, was always patient-focused and she gave voice to all of us in some of the darkest and scariest times of our lives. We will miss her dearly.” Before joining “Chicago Med,” Barrett had a recurring role as Councilw
+
+### Viola Davis Exits Paramount+ Thriller Ascent Amid Creative Differences
+Sat, 05 Dec 2026 19:30:26 +0000 — https://www.thewrap.com/creative-content/tv-shows/viola-davis-exits-ascent-paramount-plus-series/
+
+Viola Davis is stepping away from Ascent, Paramount+ s upcoming thriller series from Penny Dreadful creator John Logan, following creative differences that have prompted the streamer to begin searching for a new lead actress. The departure marks a significant change for the project, which was developed with Davis attached to star as well as executive produce. An individual with knowledge told TheWrap the exit was amicable. The actress exit comes after the series had already assembled much of its principal cast. Sam Heughan, Amy Madigan, Alfred Molina and Selton Mello are expected to remain with the production, according to the report. It is not yet clear whether Davis and her husband, Julius Tennon, will continue their involvement as executive producers through their production company, JuVee Productions . Created by Logan, Ascent centers on Catriona Vail, an elite corporate fixer whose expertise in managing crises for billion-dollar companies is put to the ultimate test when her estranged daughter finds herself in danger. Davis was set to portray the central character, a woman forced to turn the same ruthless instincts that built her professional reputation toward protecting her family. The series also represents a return to television for Davis in a lead role following her Emmy-winning run on ABC s How to Get Away With Murder, which concluded in 2020. Logan, whose screenwriting credits include Gladiator, Skyfall and Michael, is attached as creator and showrunner. He also ex
+
+### The 3 Best Christmas Movies to Watch on Netflix This Weekend
+Sat, 05 Dec 2026 19:00:00 +0000 — https://www.thewrap.com/creative-content/movies/3-best-christmas-movies-netflix-dec-4-6/
+
+Tis officially the season for Christmas movies, and there are a lot to get through each year, between new offerings and your comfort favorites. Then, of course, they re all scattered across various streamers. You won t always find your Rankin/Bass favorites in the same place you ll find your favorite version of the Grinch. So, we re here to help you out at least, if you re specifically looking for a Christmas movie to watch on Netflix. Here are the three best Christmas movies on the streamer to check out this weekend. Netflix In a Holidaze If you re looking for a new Christmas watch, In a Holidaze just hit Netflix this week, and will scratch that itch for you. Starring Maddie Ziegler, Graham Phillips, Elias Kacavas, Patton Oswalt, Jackie Sandler and more, this is a good old-fashioned time loop movie. It’s rare those are anything less than fun and comforting, and this one includes a love triangle that needs to be sorted out over and over. It also features a surprise Rob Lowe appearance! Netflix only has four Christmas originals this year, and only one has time travel. 20th Century Deck the Halls Depending on your holiday timeline, you might just be getting your decorations up over the last few days. So, to fit that mood, and maybe to give you some inspiration, I ll recommend Deck the Halls. The film follows two families but mostly, the two patriarchs as they clash heads during the holidays. See, Buddy (Danny DeVito) has just moved to town after another failed job elsewhere, an
+
+### Trump’s Latest Election Remarks Left Audience Silent After He Appears to Overlook That 2026 Midterms Have Passed
+Sat, 05 Dec 2026 18:34:28 +0000 — https://www.thewrap.com/media-platforms/politics/rump-midterms-election-remarks-regan-defense-forum/
+
+President Donald Trump drew attention over his public remarks after referring to the November midterm elections as an upcoming contest, despite the elections having already taken place. During an appearance at the Reagan National Defense Forum in Simi Valley, California, on Friday, Dec. 4, Trump warned that the country would be in danger if Republicans did not win the election on Nov. 3 — a date that had already passed. “I ll tell you what. We don t win that election — Nov. 3 — we don t have a country any longer,” Trump told the audience, which as the MeidasTouch points out, were left silent. Of course, the comments were particularly striking given that the 2026 midterms had taken place nearly a month earlier, with Democrats winning control of both the House and Senate. The moment came during a speech at the Ronald Reagan Presidential Library, where Trump was discussing his administration s record and the importance of his party maintaining political power. The president s comments quickly drew attention online, with critics questioning whether he understood that the midterms were already over. Rep. Ted Lieu (D-Calif.) responded directly to the remarks, writing on X that Trump should be reminded it was December and that Republicans had already lost the election. Dear @WhiteHouse : Please let trump know that it is December, and that the election happened and he and the GOP got crushed. You may also want to take trump to see a doctor because he is clearly not of sound mind. htt
+
+### Pride and Prejudice Showrunner on Courting Olivia Colman, Reinventing Austen and Jack Lowden s Influence on Darcy s Speech
+Sat, 05 Dec 2026 18:30:00 +0000 — https://www.thewrap.com/creative-content/tv-shows/pride-and-prejudice-netflix-showrunner-dolly-alderton-interview/
+
+Note: This story contains spoilers from Pride and Prejudice. Dolly Alderton knew that taking a new crack at Jane Austen’s “Pride and Prejudice” for Netflix came with some high expectations. Yet, the writer and showrunner behind the streamer’s new six-part adaptation was determined to be loyal to the source material, while also looking at these characters through a different lens. The best example might be her take on Mrs. Bennet, played by Oscar and Emmy winner Olivia Colman. Rather than portray the Bennet matriarch as a meddling, marriage-obsessed mother — a take that most audiences are familiar with — Alderton put more weight and emotional depth behind Mrs. Bennet’s actions. “I enjoyed all the things that are hilarious about Mrs. Bennet, all her busy bodying and her nosiness and her social climbing, but I was just interested to know why she s like that,” Alderton told TheWrap. “And when I thought about it, it was because she s the only person who is thinking about this very, very serious danger that her daughters are in.” As for Colman s involvement in the project? Alderton admitted she wrote the character with the actress in mind, revealing she penned a letter “begging” her to be involved. Limited time &ndash; 75% off Cyber Sale Get unlimited access to TheWrap. $ 1 /week $52 billed annually &middot; Ends Dec. 31 Subscribe now Already a subscriber? Sign in “I wrote this for Olivia Colman from page one of the script, and I actually wrote a letter, a love letter, begging her 
+
+### Reality TV Stars Sound Off on the Lucrative Opportunity and Steep Price of Fighting On Camera
+Sat, 05 Dec 2026 17:00:00 +0000 — https://www.thewrap.com/creative-content/tv-shows/power-women-summit-bronwyn-newport-willam-brand-deals-fighting-regrets/
+
+“Real Housewives of Salt Lake City” star Bronwyn Newport sees the value in fighting with her castmates and sharing her authentic life for Bravo and Peacock audiences. It leads to big paychecks. And she’s not just talking about the money she gets from working on a hit series for NBCUniversal’s rare cable diamond. The reality television personality, who joined the franchise in 2024 and quickly gained prominence for her fashion style, referenced how one of this current season’s most iconic moments, featuring her nemesis Lisa Barlow and some MAC Cosmetics, was an opportunity to land a big brand deal with the makeup company. “I didn’t notice that as we were filming, specifically, Lisa with this lip liner,” Newport said of the infamous moment during a cast taping, when Barlow seemingly stopped interacting with her castmates to meticulously apply her lip liner in front of the camera. The moment may have been awkward in the moment, but not for Barlow, who ended up with a MAC Cosmetics collaboration launching just in time for airtime in October. “She got this MAC ad and she looks beautiful in it. And I can’t stand Lisa. So, if I say she looks beautiful, she looks really beautiful,” Newport said during a panel at TheWrap’s 2026 Power Women Summit earlier this week. “The other girls clocked it and were kind of irritated that she was using camera time to do this for herself in the future.” Bronwyn Newport during the “Main Character Energy: Women Dominating Unscripted TV” panel at TheWrap
+
+### Hunger Games Leads Slow Box Office Weekend as Hexed, Focker-in-Law Take Steep Drops
+Sat, 05 Dec 2026 16:10:56 +0000 — https://www.thewrap.com/creative-content/movies/hunger-games-leads-slow-box-office-weekend-as-hexed-focker-in-law-take-steep-drops/
+
+For the box office, it is a time of quiet between the storms as the top three films last weekend all took drops of more than 60% with Lionsgate s The Hunger Games: Sunrise on the Reaping being the only film this weekend with an estimated total of more than $10 million. With a 61% drop from its $56.2 million second weekend, Sunrise on the Reaping is adding an estimated $22 million in its third weekend. Despite that steeper drop, the second Hunger Games prequel is already a big success for Lionsgate with a total of $268 million through Sunday as it steams towards the half-billion mark worldwide. Universal/Paramount s Focker-in-Law is falling 64% to a $9.1 million second weekend total and a domestic cume of $54 million. That s just ahead of an $8 million opening for another Universal release, 87North s Violent Night 2, a Christmas-themed action comedy starring David Harbour as a surly Santa with a Viking past. For comparison, the first Violent Night opened to $13.4 million on the same early December weekend in 2022. Violent Night 2 has earned a B+ on CinemaScore and has a Rotten Tomatoes score of 41% critics and 73% audience. In fourth is Disney s Hexed, which after its poor Thanksgiving launch is sinking fast with just $6.6 million in its second weekend. With a domestic cume of just $41 million through Sunday, it is headed for a final North American total of around $60 million, just slightly above the $55.8 million domestic total of Laika s Wildwood, which had a much smaller ma
 
 ### Former GOP Rep Bursts Into Laughter After Learning of Trump s New Press Secretary
 Sat, 05 Dec 2026 05:56:47 +0000 — https://www.thewrap.com/media-platforms/politics/adam-kinzinger-laughs-after-learning-mike-waltz-named-press-secretary/
@@ -262,95 +302,55 @@ Sat, 05 Dec 2026 04:28:26 +0000 — https://www.thewrap.com/media-platforms/poli
 
 President Trump on Friday announced Mike Waltz as his newest press secretary. I am pleased to announce that Michael Waltz, our distinguished United States Ambassador to the United Nations, will become White House Press Secretary, one of the most prestigious positions, anywhere in the World, Trump wrote on his Truth Social account late Friday night. At the United Nations, Mike and his team have done more in one year, and helped us drive more Reforms, than any other Administration in the 81 years the UN has existed. He has cut BILLIONS of Dollars from the UN’s Budget, achieved incredible Success across the World Stage, and always put AMERICA FIRST! Mike has been outstanding at every level, and I have no doubt that he will be a truly great Press Secretary, following in the footsteps of Karoline Leavitt, and others, who have done such a wonderful job. Trump then went on to list Waltz s background. He wrote: Mike is a truly solid Citizen, a successful Businessman, a trusted PATRIOT, and former Congressman, who left to become part of the Trump Administration, first as National Security Advisor, and then as Ambassador to the United Nations. He also served with Distinction and Honor as a Green Beret. Mike is Highly Respected by all, and has done a FANTASTIC job in every capacity. He will be starting on January 1, 2027, as Press Secretary. His replacement at the United Nations will be announced at an appropriate time. Congratulations Mike! President DONALD J. TRUMP Before the appointm
 
-### Scott Pelley Says He’s ‘Never Had More Fun’ on Post-‘60 Minutes’ Projects
-Sat, 05 Dec 2026 02:58:49 +0000 — https://www.thewrap.com/media-platforms/journalism/scott-pelley-post-60-minutes-projects-update/
-
-Scott Pelley shed light on his post- 60 Minutes life, revealing he s never been busier in the six months since his ousting from the CBS news magazine . The veteran journalist, who was terminated from 60 Minutes after accusing editor-in-chief Bari Weiss of “murdering” the program, issued an update to his followers on Instagram Friday, sharing that he was working on a documentary and other projects these last several months. I hope everyone is having a wonderful holiday season, he wrote next to a photo of himself in the interviewer chair behind a camera. So many have asked what I m up to. This is a picture this week from a documentary I am shooting. Such fun! He added: At the same time, I am working on a writing project, traveling on a national speaking tour and guest lecturing at the Columbia Journalism School. More projects in development. I ve never been busier and I ve never had more fun. I ll have more news on these soon. Limited time &ndash; 75% off Cyber Sale Get unlimited access to TheWrap. $ 1 /week $52 billed annually &middot; Ends Dec. 31 Subscribe now Already a subscriber? Sign in Pelley s career update comes months after his firing from 60 Minutes, which followed a staff meeting clash with executive producer Nick Bilton in June. View this post on Instagram A post shared by Scott Pelley (@scottpelley1) “Your antipathy to the future of the show has come through loud and clear,” Bilton wrote in a letter sent to Pelley and reviewed by TheWrap in June. “And I have heard
-
-### Trump to Rename California National Forest After John Wayne
-Sat, 05 Dec 2026 02:48:36 +0000 — https://www.thewrap.com/culture-lifestyle/culture/trump-renames-california-national-forest-john-wayne/
-
-President Trump on Friday signed an executive order to rename a California national forest for John Wayne after the late actor s name was stripped from an Orange County airport earlier this week. The order renamed the San Bernadino National Forest as the John Wayne Forest, per Politico. He also said Santiago Peak in Cleveland National Forest would be renamed John Wayne Peak. The peak is the highest point in Orange County. The order comes after Wayne s name was stripped from Orange County Airport on Tuesday after supervisors voted 3-2 to return the airport to its original name, in light of the actor s derogatory comments about Black, Native American and gay people. Wayne died in June 11, 1979 at age 72. Orange County Airport was renamed John Wayne Airport just nine days later. President Trump is honoring the iconic legacy of American actor John Wayne as the personification of America’s frontier heritage by renaming Santiago Peak to John Wayne Peak, and San Bernardino National Forest to John Wayne National Forest. pic.twitter.com/6NWpNF1t9c &mdash; The White House (@WhiteHouse) December 5, 2026 President Trump is honoring the iconic legacy of American actor John Wayne as the personification of America’s frontier heritage by renaming Santiago Peak to John Wayne Peak, and San Bernardino National Forest to John Wayne National Forest, the official White House X account posted Friday night. Trump had threatened federal action against the name change earlier in the week. “By a vote o
-
-### US Appeals Court Reopens News Outlets Copyright Suit Against OpenAI
-Sat, 05 Dec 2026 02:00:05 +0000 — https://www.thewrap.com/industry-news/public-policy-legal/us-appeals-court-revives-media-copyright-suit-openai/
-
-A U.S. appeals court revived a lawsuit from media outlets Raw Story and AlterNet Friday that accused OpenAI of copyright infringement. The outlets specifically accused OpenAI of unlawfully removing their articles copyright management information, which included titles, authors and copyright owners. The initial lawsuit, filed in February 2024 , claimed that OpenAI illegally trained large language models by removing the copyright management information from Raw Story and AlterNet articles before entering the content into ChatGPT’s system. ChatGPT would then share answers based on their content without citing their work. U.S. District Judge Colleen McMahon dismissed the lawsuit in November 2024 , saying the two outlets failed to show “any actual adverse effects” from OpenAI using their information. The United States Court of Appeals for the Second Circuit returned to the decision and vacated the district court s initial judgment. It found that the publishers proposed amended complaint should not have been rejected and remanded the case to allow the publishers to amend their complaint two years later. The case will now return to the district court for further proceedings, but no decision has been made on whether OpenAI violated copyright law to train ChatGPT models. OpenAI ​extensively downloaded news articles from the internet, removed attribution information, and used ‌those ⁠culled-down copies to train its models, the outlets attorney Stephen Match of Loevy & Loevy said in a s
-
-### Knicks’ Josh Hart Apologizes to Wife for Comments About Black Women
-Sat, 05 Dec 2026 00:44:22 +0000 — https://www.thewrap.com/culture-lifestyle/sports/knicks-josh-hart-apologizes-to-wife-for-comments-about-black-women/
-
-New York Knicks forward Josh Hart issued an apology Friday to his wife, Shannon, for comments he made on a recent episode of his The Roommates Show after he implied Black women were difficult. I want to sincerely apologize to my wife Shannon for what I said on the pod, he said in a Friday X post. I also owe Black women an apology. My comment reinforced a stereotype that’s used to dismiss and disrespect Black women. It was wrong, and I’m sorry, he continued. I take responsibility for what I said, and I’ll be more thoughtful about how I speak on the podcast and beyond. I want to sincerely apologize to my wife Shannon for what I said on the pod. I also owe Black women an apology. My comment reinforced a stereotype that’s used to dismiss and disrespect Black women. It was wrong, and I’m sorry. I take responsibility for what I said, and I’ll be… &mdash; Josh Hart (@joshhart) December 4, 2026 On Thursday s episode of his podcast , which Hart co-hosts with his teammate Jalen Brunson, a fan asked the players which of them would have a harder time if they swapped lives for a week. Brunson said he thought Hart would have a harder time on and off the court managing. “What do you mean, there’s so much more you’d have to do, so many more obligations,” Brunson said. “There’s so much more responsibility that you have to do, on and off the court.” After a brief pause, Hart answered back, “But you’d have to deal with a Black wife. That’s the hardest thing.” Hart s wife, Shannon, is Black, whi
-
-### Cynthia Erivo Pushes Back on Rumor She Wanted to Play Bond, Clarifies She Just Wants to ‘Sing the Title Track’
-Sat, 05 Dec 2026 00:33:46 +0000 — https://www.thewrap.com/creative-content/movies/cynthia-erivo-pitches-herself-bond-title-song/
-
-Cynthia Erivo made clear that she had no interest in playing James Bond, despite previous fan speculation, but would welcome the opportunity to sing the franchise’s next title track. The “Wicked” star addressed the 007-related gossip during a Thursday appearance on “The Tonight Show,” telling host Jimmy Fallon point-blank that she never actually wanted to play James Bond. “I am a big fan of [Bond],” Erivo said. “I don t want to play Bond. I know that people have put that out there. I don t want to. I’m not interested.” Though, Erivo noted that she did want to be involved in one specific way, pitching, “I m not interested in playing Bond. I just want to sing the title track. I want to make a title track for a Bond movie.” Limited time &ndash; 75% off Cyber Sale Get unlimited access to TheWrap. $ 1 /week $52 billed annually &middot; Ends Dec. 31 Subscribe now Already a subscriber? Sign in Fallon co-signed this idea, adding, “I would love that.” “That s what I want,” she said. “I m putting it out there.” Erivo then issued a direct message to the producers of the new Bond film, looking straight at the “Tonight Show” camera and stating, “I want to do the Bond title track.” The three-time Oscar nominee s pitch comes on the heels of Robert Pattinson being named James Bond , beating out the other 007 frontrunners Callum Turner, Jack Lowden and Josh O’Connor. “James Bond is one of the most legendary characters in cinema, and to be entrusted with 007 is the honour of a lifetime,” Patti
-
-### Ralph Lauren Brings Its Feel-Good Holiday Market Back to Melrose
-Sat, 05 Dec 2026 00:01:01 +0000 — https://www.thewrap.com/culture-lifestyle/fashion/ralph-lauren-brings-its-feel-good-holiday-market-back-to-melrose/
-
-Ralph Lauren brings its feel-good holiday market back to Melrose Avenue. Jamie Haller returns to her Echo Park roots with her first L.A. store. Chanel and sexy suiting dominate the week’s red carpet highlights. Plus, Loewe’s Disney and Tim Burton The Nightmare Before Christmas collection, Brad Pitt s Moncler x God s True Cashmere tie-up and other covetable fashion collaborations arrive just in time for gift-giving season. The 2026 Ralph Lauren Holiday Experience is open to the public Dec. 3 to 6 in West Hollywood, Calif. Source: Ralph Lauren Ralph Lauren Kicks Off the Holiday Fashion Season The holiday party circuit in Los Angeles is shaping up to be particularly busy this year, with fashion brands vying for attention over the next few weeks and, in some cases, crowding the same night. Among the first out of the gate is Ralph Lauren, which is bringing back its Ralph Lauren Holiday Experience to Melrose Avenue from Dec. 3 to 6, following its debut last year. The American fashion giant already got a jump on the festivities in New York, dressing British singer-songwriter Raye in an elegant chocolate-brown wool look with a matching fringed shawl and elbow-length gloves for her opening performance at Saturday’s 100th Macy’s Thanksgiving Day Parade. Raye wearing Ralph Lauren to perform at the 2026 Macy s Thanksgiving Day Parade. Source: Getty/Ralph Lauren The immersive, woodland-inspired holiday market in L.A. will feature a retail pop-up selling one-of-a-kind gifts with custom sea
-
-### Soul Train Awards Sing With Biggest Audience Since 2015 After 3-Year Hiatus Exclusive
-Sat, 05 Dec 2026 00:00:00 +0000 — https://www.thewrap.com/creative-content/tv-shows/soul-train-awards-2026-ratings-bet-cbs/
-
-The Soul Train Awards returned from a three-year hiatus with a ratings bang as the ceremony brought in its biggest audience since 2015, TheWrap can reveal exclusively. The show, which aired on Friday, Nov. 27 with its first-ever simulcast on CBS, brought in an average of 2.85 million viewers across its simulcast on BET, CBS, BET HER, VH1, MTV2 and Logo, according to live-plus-same-day Nielsen big data plus panel numbers. That marks the show s biggest audience since the 2015 show scored 3.42 million viewers. The Soul Train Awards also saw notable performance on social media, significantly surpassing the last broadcast in 2023. On the day of the show, the 2026 ceremony tallied 17 million total views, 4 million total minutes viewed and 2 million total engagements, up from the 2023 show by 228%, 65% and 283%, respectively. Overall, the Soul Train Awards ranked as broadcast s No. 1 most social non-sports program across all of television on the night with 740,000 social interactions. The show also landed among the night s top 10 social programs overall, including sports, with BET ranking among the top 10 most social television networks, outperforming ESPN and NBC. After the 2023 Soul Train Awards, which was hosted by Keke Palmer, the show was put on pause by BET alongside the BET Hip-Hop Awards, though the show s revival was revealed in September with the goal of reimagining the ceremony. “The ‘Soul Train Awards’ has always been the home for R&B and soul, and this year we’re reimag
-
-### The 3 Best Movies to Stream on Prime Video This Week
-Fri, 04 Dec 2026 23:41:31 +0000 — https://www.thewrap.com/creative-content/movies/3-best-movies-prime-video-this-week/
-
-You re another week closer to your holiday break, friends. You can do it. We believe in you. Until you get there, there are plenty of movies to watch during your countdown to help you across the finish line. This week on Prime Video, there s a brand-new Christmas movie that ll remind you of an old favorite, there s a movie to get you ready for awards season, and just a comfort comedy that never fails on rewatch. Here are the three best movies to stream on Prime Video this week. Alan Ritchson in The Man With the Bag (Prime Video) The Man With the Bag Back in 1996, Arnold Schwarzenegger starred as a frazzled dad just trying to buy his kid s love in Jingle All the Way. Now he s back, and this time, he s Santa himself. And, instead of teaming up with/against Sinbad, it s Alan Ritchson. This recommendation isn t necessarily based on quality TheWrap s critic William Bibbiani definitely wasn t a fan but rather on the fact that this is a new Christmas original that, thanks to the return of Schwarzenegger, tugs on that nostalgia string. Realistically, you may just find yourself wanting to go back and rewatch Jingle All the Way afterward. Give it a chance, if you re merry! Zoolander Focker-in-Law is in theaters now, and it largely just re-treads ground that Ben Stiller and the gang have walked before. And if that s the case, why not just go back and watch a movie where Stiller not only treaded, but fully strutted. Zoolander is now streaming on Prime, and I guarantee, it s as bonkers as
-
 ## Collider
 
-### CBS Officially Sets 2027 Return Date for Jensen Ackles’ ‘Tracker’
-Sat, 05 Dec 2026 13:31:12 GMT — https://collider.com/cbs-tracker-season-4-jensen-ackles-return-date-january-2027/
+### It’s Officially the End of an Era for HBO’s 10/10 Historical Series
+Sat, 05 Dec 2026 21:30:12 GMT — https://collider.com/hbo-the-gilded-age-season-5-davita-scarlett-showrunner/
 
-CBS has released dozens of popular shows in the last few years, but not many have picked up as many viewers and fans around the world as Tracker . Starring Justin Hartley , who spent years recurring Dan Fogelman ’s This Is Us , Tracker is perfect for fans of other streaming action thrillers like Reacher , though it brings a much more grounded, episode-of-the-week touch to the show as part of it falling under the CBS umbrella.
+In less than a month, HBO will be overrun by long robes, magical hats, and flying brooms as the doors to Hogwarts open once more. HBO's new Harry Potter adaptation will debut on December 25 with not one but two episodes, before airing weekly through February 7, 2027. Dominic McLaughlin , Alastair Stout , and Arabella Stanton play the new Golden Trio , Harry, Ron, and Hermione, respectively, and have already been seen in their Hogwarts robes in first images and clips of the series.
 
-### The 10 Best Modern Nintendo Games, Ranked
-Sat, 05 Dec 2026 13:29:12 GMT — https://collider.com/best-modern-nintendo-games-ranked/
+### Apple TV’s 5-Episode Spielberg Reboot Is a Masterclass in Wasting a Great Premise
+Sat, 05 Dec 2026 21:24:12 GMT — https://collider.com/apple-tv-amazing-stories-steven-spielberg-reboot-failure/
 
-For decades, Nintendo has been among the best of the best when it comes to AAA gaming. Holding some of the most profitable gaming franchises, like Super Mario Bros. , Pokémon , and The Legend of Zelda , they, at times, seem unbeatable—especially when developing consoles that are inventive and unique across the board.
+Steven Spielberg is often regarded as one of the greatest directors on the planet, but his work has inspired just as many debates as accolades. Hook , now considered a masterpiece by a certain segment of millennials , received harsh reviews upon its release. Many argue whether Ready Player One is Spielberg "slumming it" or using its story to explore his role in shaping cinema , particularly the rise of blockbuster movies. Even his latest movie, Disclosure Day , is igniting discussions about its quality. But there's one Spielberg project that everyone agrees could have been way better than it turned out .
 
-### 7 'The Far Side' Comics That Are Basically One-Panel Horror Movies
-Sat, 05 Dec 2026 13:18:12 GMT — https://collider.com/far-side-best-horror-comics/
+### ‘Chicago Med’ Star Marlyne Barrett Dead at 48
+Sat, 05 Dec 2026 21:14:43 GMT — https://collider.com/chicago-med-marlyne-barrett-dead-at-48/
 
-Gary Larson 's The Far Side was one of the best comics of the 1980s and 1990s. Rather than being a multi-panel strip, Larson famously had only one panel to tell his story. This meant he was limited to the smallest amount of space possible to tell his stories.
+The One Chicago universe has officially lost one of its biggest stars. Marlyne Barrett , best known as the character Maggie Lockwood in the long-running series Chicago Med , has died at the age of 48. According to reports, Barrett passed away suddenly after a brief illness unrelated to her previous cancer battle.
 
-### Hulu’s Chilling 7-Part Miniseries Is a Psychological Thriller Masterpiece
-Sat, 05 Dec 2026 13:03:12 GMT — https://collider.com/a-murder-at-the-end-of-the-world-miniseries-thriller/
+### 8 Thriller Books That Are Perfect From Cover to Cover
+Sat, 05 Dec 2026 21:04:12 GMT — https://collider.com/thriller-books-perfect-cover-to-cover/
 
-In the expansive library of shows and miniseries about sinister rich people, murders, and criminal investigations, it's easy for even the most accomplished crime thrillers to get lost in the weeds. Nowadays, it feels like most shows on basic television and streaming services are either whodunnits, grisly crime thrillers, or "eat the rich" satires. With A Murder at the End of the World , you get all three rolled into one. Despite receiving positive reviews upon release on FX/Hulu in 2023, the seven-episode miniseries, created by the duo of Brit Marling and Zal Batmanglij , seems to have been lost to time. With the cold weather upon us, there is no better time to catch up on this intense psychological thriller set on an isolated Arctic retreat in Iceland. Starring Emma Corrin , Harris Dickinson , Joan Chen , and Clive Owen , A Murder at the End of the World will keep you spooked and guessing.
+I have a complaint about certain thriller readers . They'll discover a character is a murderer, announce that they suspected him all along, and congratulate themselves for being clever. Congratulations, Sherlock. Meanwhile, the author has spent three hundred pages making you sympathize with somebody monstrous , trust somebody dishonest, or desperately hope that a terrible person escapes punishment. That's the part worth discussing. Being surprised is easy compared with realizing you've been emotionally compromised.
 
-### Taylor Sheridan’s CBS Spin-Off Officially Reunites 3 Familiar Faces in ‘Marshals’ Finale
-Sat, 05 Dec 2026 13:00:12 GMT — https://collider.com/marshals-season-2-fall-finale-3-returning-characters/
+### Prime Video’s Official ‘Reacher’ Rival Won’t Return in 2026
+Sat, 05 Dec 2026 21:00:12 GMT — https://collider.com/prime-video-cross-season-3-release-window-2027/
 
-Had Kayce Dutton stayed in the Navy rather than coming back to Montana, you do wonder whether Luke Grimes might've spent the last few years appearing in something more akin to SEAL Team than Yellowstone . We heard an awful lot about Kayce's time in the military over the course of five seasons without necessarily getting to know many of the people he'd served with, and it's been nice to see Marshals account for that period of his life. The spin-off has also given former SEAL Team showrunner Spencer Hudnut the opportunity to work with some of his old colleagues again, one of whom we'll be seeing for the third consecutive week this Sunday.
+Prime Video may still trail Netflix when it comes to overall subscriber numbers, but the streamer still delivers some of the most-watched titles across various genres. When it comes to cop dramas, Prime Video has one of the biggest franchises in the world with Bosch , which was originally led by Titus Welliver before he passed the reins to Maggie Q for the Ballard spin-off, which is set to return soon for Season 2.
 
-### CBS Officially Replaces ‘NCIS: Origins’ in Early 2027
-Sat, 05 Dec 2026 13:00:12 GMT — https://collider.com/ncis-origins-replaced-ncis-sydney-cbs-winter-2027/
+### Netflix’s ‘Yellowstone’ Replacement Officially Plummets After Clocking 25 Million Views
+Sat, 05 Dec 2026 20:30:12 GMT — https://collider.com/heartland-yellowstone-replacement-streaming-drop-netflix-december-2026/
 
-With the first half of the 2026-2027 TV season almost in the rearview mirror, networks are looking ahead, and many have set the midseason premiere dates. For CBS, that means debuting new seasons and shows and airing the remaining episodes for those still on the air. The network has the biggest scripted lineup and, as a result, is shuffling things around to make room for new shows. Cupertino is moving to Sundays from Thursdays to make space for Matlock Season 3; Ghosts is airing new episodes on two nights to fit its season into the remaining time; and Sheriff Country is moving to 9 pm to make space for the new drama Einstein . On Mondays, FBI and CIA will shift one hour to make room for an hour-long comedy block featuring Eternally Yours and Ghosts .
+Netflix 's terrific streak of mid-budget genre movies hit a speed bump recently, with a neo-Western mystery that hasn't matched the success of its predecessors. Targeted at audiences who've enjoyed Taylor Sheridan 's hit shows on Paramount+, the film stars one of Sheridan's frequent collaborators alongside an Oscar-winning star. The film unfolds against the backdrop of the country music scene in Nashville, and revolves around the disappearance of an up-and-coming star.
 
-### How The Rolling Stones Hijacked a 90s Hit
-Sat, 05 Dec 2026 12:53:12 GMT — https://collider.com/the-verve-rolling-stones-bitter-sweet-symphony/
+### The 8 Most Epic Movies Since ‘Gladiator’
+Sat, 05 Dec 2026 20:17:12 GMT — https://collider.com/most-epic-movies-since-gladiator/
 
-The Verve is not a household name. However, it’s nearly impossible to stroll radio stations without hearing the infectious strings of “Bitter Sweet Symphony,” or picture Richard Ashcroft, the band's singer and primary songwriter, walking down a busy street in a trench coat, bumping into people. The song is easily one of the most easily recognizable of all time; it's even gotten a second life through various TikTok trends.
+Epic movies have been a part of filmmaking since the silent era. Every decade since has brought new kinds of epics, and advancements in technology have opened the door to many more. With every decade, there have also been epic cinematic milestones, totemic films that represented a major shift in the genre which often precipitated renewed popularity and a new cycle of large-scale movies. For the 21st century, it was Gladiator .
 
-### 13 Years Later, This ‘GTA 6’ Meets ‘Person of Interest’ Action Series Is Still a Masterpiece
-Sat, 05 Dec 2026 12:47:12 GMT — https://collider.com/burn-notice-action-masterpiece-gta-6-meets-person-of-interest/
+### Every First-Age Tale of Middle-earth, Ranked
+Sat, 05 Dec 2026 20:09:12 GMT — https://collider.com/tolkien-first-age-middle-earth-tales-ranked/
 
-The USA Network's Characters Welcome era was a true golden age on television, consisting of multi-genre series that were equal parts character-driven and uproariously funny. Despite their comedic elements, these shows still packed a dramatic punch with depth and nuance where it counted. One of USA's best series was Burn Notice , which ended its seven-season run just over 13 years ago. Part family drama, part spy thriller, and part action-comedy , the show delivered a weekly masterclass on television.
+Arguably the most important keystone of modern fantasy came from J. R. R. Tolkien 's Legendarium, which most people will recognize as The Hobbit and The Lord of the Rings . However, these books are set in the Third Age and serve as the tip of a vast iceberg of history and lore. Most of Tolkien's notes were compiled by his son, Christopher Tolkien, and published as The Silmarillion , a collection of legends and history that details the creation of the universe by the one god, Eru Ilúvatar; the war of conquest by the first Dark Lord, Morgoth; and detailed accounts of the forging of the Rings of Power and the sinking of the island kingdom of Númenor.
 
-### Hugh Jackman’s 131-Minute ‘The Mummy’ Replacement Is Officially Back on Streaming
-Sat, 05 Dec 2026 12:45:12 GMT — https://collider.com/hugh-jackman-van-helsing-streaming-starz-december-2026/
+### The Chilling Classic Quentin Tarantino Compared to ‘The Passion of the Christ’ Officially Hits Prime Video
+Sat, 05 Dec 2026 20:00:12 GMT — https://collider.com/night-of-the-hunter-streaming-prime-video-december-2026/
 
-Monster movies will forever be popular. The scope of cinema was made for city-destroying spectacles, such as the recent Godzilla Minus Zero . After setting a record for a live-action foreign-language movie in North America with its box office opening , this 39th film in the Godzilla franchise eventually returned $89 million worldwide, against a reported budget of just $15 million. This might've been short of its 2023 predecessor's $105 million haul, but it still marks financial success for the latest in a critically beloved franchise.
+Quentin Tarantino is back, and it seems like he's here to stay. Seven years after the release of Once Upon a Time in Hollywood , Tarantino is promoting its sequel, The Further Mis-Adventures of Cliff Booth . He serves purely as a writer on the new project, which features Brad Pitt reprising the central role and David Fincher taking over as director.
 
-### New ‘Cyberpunk 2077’ Game Officially Confirmed for 2027
-Sat, 05 Dec 2026 12:30:12 GMT — https://collider.com/cyberpunk-2077-tabletop-board-game-release-window-2027/
+### Forget ‘Silo,’ This 7-Part Sci-Fi Series Is Now Surging on Streaming
+Sat, 05 Dec 2026 19:38:12 GMT — https://collider.com/the-100-post-apocalyptic-sci-fi-streaming-charts/
 
-2026 has been a wonderful year for video games, even before the launch of Grand Theft Auto VI , the new game from Rockstar that fans around the world can’t stop playing. It’s no longer up for debate that GTA 6 is officially the most successful video game of all time , as the title sold $4 billion worth of copies in its first few days. It’s expected to be a heavy contender at this year’s Game of the Year awards.
+This has been a great year of TV for fans of science fiction, from the hit seasons of returning shows like Paradise and Silo to new series like Star City and Blade Runner 2099 , the genre is easily one of our favorites. Through its various subgenres, these stories put its characters into intense, high-stakes situations, while exploring complex ethical questions and both personal and political conflicts.
 
