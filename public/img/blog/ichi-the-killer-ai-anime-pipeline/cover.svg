@@ -1,0 +1,24 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1200" height="900" viewBox="0 0 1200 900" role="img" aria-label="Ichi the Killer AI anime: two of eight stages">
+  <defs>
+    <linearGradient id="bg" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0%" stop-color="#18011F"/>
+      <stop offset="62%" stop-color="#3A1A1E"/>
+      <stop offset="100%" stop-color="#C8891B"/>
+    </linearGradient>
+  </defs>
+  <rect width="1200" height="900" fill="url(#bg)"/>
+  <text x="80" y="140" font-family="Helvetica, Arial, sans-serif" font-size="30" letter-spacing="6" fill="#C8891B" opacity="0.95">ICHI THE KILLER</text>
+  <text x="80" y="330" font-family="Helvetica, Arial, sans-serif" font-size="230" font-weight="700" fill="#FFFFFF">2 of 8</text>
+  <text x="80" y="408" font-family="Helvetica, Arial, sans-serif" font-size="44" font-weight="600" fill="#FFFFFF" opacity="0.92">pipeline stages AI actually fits</text>
+  <text x="80" y="470" font-family="Helvetica, Arial, sans-serif" font-size="27" fill="#FFFFFF" opacity="0.66">In-betweens and digital paint. The other six are drawing.</text>
+  <g fill="#FFFFFF">
+    <rect x="80" y="528" width="112" height="9" opacity="0.95"/>
+    <rect x="204" y="528" width="112" height="9" opacity="0.95"/>
+    <rect x="328" y="528" width="112" height="9" opacity="0.22"/>
+    <rect x="452" y="528" width="112" height="9" opacity="0.22"/>
+    <rect x="576" y="528" width="112" height="9" opacity="0.22"/>
+    <rect x="700" y="528" width="112" height="9" opacity="0.22"/>
+    <rect x="824" y="528" width="112" height="9" opacity="0.22"/>
+    <rect x="948" y="528" width="112" height="9" opacity="0.22"/>
+  </g>
+</svg>
