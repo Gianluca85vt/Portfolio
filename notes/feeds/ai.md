@@ -1,4 +1,4 @@
-# AI — harvested 2026-12-06T13:56:53.030Z
+# AI — harvested 2026-12-06T22:56:26.850Z
 
 ## OpenAI
 
@@ -7,15 +7,9 @@ Sat, 05 Dec 2026 09:00:00 GMT — https://openai.com/index/joint-statement-recen
 
 OpenAI and Anthropic report weaknesses in some cryptography used online and support faster adoption of NIST’s post-quantum standards, which are unaffected.
 
-### Expanding AI access for California’s public servants
-Fri, 04 Dec 2026 16:00:00 GMT — https://openai.com/index/expanding-ai-access-california-government
-
-Eligible California state and local agencies can get ChatGPT Enterprise with no monthly platform fee per user and 50% off usage. Learn how to request a quote.
-
 ## Hugging Face
 
-### Ash: a leading Physical AI model built for the edge
-Fri, 04 Dec 2026 15:30:06 GMT — https://huggingface.co/blog/MultiverseComputingCAI/ash-a-compact-robot-model
+_Nothing in the last 48 hours._
 
 ## Google DeepMind
 

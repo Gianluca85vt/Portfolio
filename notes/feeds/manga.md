@@ -1,6 +1,21 @@
-# Manga — harvested 2026-12-06T13:56:53.030Z
+# Manga — harvested 2026-12-06T22:56:26.850Z
 
 ## Anime News Network
+
+### Because I, the True Saint, was Banished, that Country is Done For! Volumes 1-6 Manga Review
+Sun, 06 Dec 2026 12:00:00 -0500 — https://www.animenewsnetwork.com/review/because-i-the-true-saint-was-banished-that-country-is-done-for/volumes-1-6/.244409
+
+It probably won’t charm jaded fans who have had it up to <i>here</i> with saints and their storylines, but it’s a remarkably comfortable story.
+
+### Undead Unluck Anime Season 2 to Air in 2028
+Sun, 06 Dec 2026 10:18:12 -0500 — https://www.animenewsnetwork.com/news/2026-12-06/undead-unluck-anime-season-2-to-air-in-2028/.244524
+
+The official website for the television anime of Yoshifumi Tozuka's Undead Unluck manga posted an early teaser visual for the second anime season on Monday....
+
+### Cover Corporation Invests in Korean Virtual Idol Agency VRECORD
+Sun, 06 Dec 2026 09:15:00 -0500 — https://www.animenewsnetwork.com/news/2026-12-06/cover-corporation-invests-in-korean-virtual-idol-agency-vrecord/.244465
+
+VRECORD's virtual idol group MW:MEU has 200,000+ subscribers on YouTube
 
 ### The Fledgling Demon Lord's Starter Shop Anime Reveals More Cast, Theme Songs, January 4 Debut
 Sun, 06 Dec 2026 07:48:15 -0500 — https://www.animenewsnetwork.com/news/2026-12-06/the-fledgling-demon-lord-starter-shop-anime-reveals-more-cast-theme-songs-january-4-debut/.244523
@@ -47,26 +62,51 @@ Sat, 05 Dec 2026 23:30:59 -0500 — https://www.animenewsnetwork.com/news/2026-1
 
 Series debuts in April 2027
 
-### Maiden Blood Original Anime Reveals April Debut, More Cast in Video
-Sat, 05 Dec 2026 23:03:58 -0500 — https://www.animenewsnetwork.com/news/2026-12-05/maiden-blood-original-anime-reveals-april-debut-more-cast-in-video/.244515
-
-Hina Kino, Ami Koshimizu, Kenta Miyake join cast
-
-### That Time I Got Reincarnated as a Slime Side Story Novels Delayed to February 27
-Sat, 05 Dec 2026 21:00:00 -0500 — https://www.animenewsnetwork.com/news/2026-12-05/that-time-i-got-reincarnated-as-a-slime-side-story-novels-delayed-to-february-27/.244507
-
-<cite>Rimuru no Yūga na Dassō-geki</cite> originally slated for 2026
-
-### Cherry Magic! Manga Creator Yū Toyota to Launch New Series
-Sat, 05 Dec 2026 19:48:51 -0500 — https://www.animenewsnetwork.com/news/2026-12-05/cherry-magic-manga-creator-yu-toyota-to-launch-new-series/.244417
-
-<cite>40-sai de Motokare to Junai Suru Koto ni Nattan Da Ga</cite> launches before January 1
-
 ## Crunchyroll News
 
 _Nothing in the last 48 hours._
 
 ## Anime Corner
+
+### Manga Mavericks Books Announces Two New Manga Licenses at Anime Frontier 2026
+Sun, 06 Dec 2026 20:30:58 GMT — https://animecorner.me/manga-mavericks-books-announces-two-new-manga-licenses-at-anime-frontier-2026/
+
+North American manga publisher Manga Mavericks Books announced two new manga licenses during its&hellip;
+
+### Independent Manga Alliance Announces Give My Regards to Black Jack Print Release Plans, Two Distribution Deals
+Sun, 06 Dec 2026 20:13:53 GMT — https://animecorner.me/independent-manga-alliance-announces-give-my-regards-to-black-jack-print-release-plans-two-distribution-deals/
+
+The Independent Manga Alliance (IMA) announced at Anime Frontier 2026 that it plans to&hellip;
+
+### Lord of Mysteries Season 2: Faceless Arc Reveals New Trailer, January 2027 Release on Crunchyroll
+Sun, 06 Dec 2026 19:58:23 GMT — https://animecorner.me/lord-of-mysteries-season-2-faceless-arc-reveals-new-trailer-january-2027-release-on-crunchyroll/
+
+Lord of Mysteries Season 2 revealed a new trailer, with Crunchyroll confirming that the Chinese animated series (donghua) will return in January 2027.
+
+### New Yuri Manga Publisher Prism Shell Launches With Three Licenses for Spring 2027
+Sun, 06 Dec 2026 19:44:02 GMT — https://animecorner.me/new-yuri-manga-publisher-prism-shell-launches-with-three-licenses-for-spring-2027/
+
+Prism Shell has announced its launch as a new North American English-language manga publisher&hellip;
+
+### Demon Slayer: Infinity Castle Gets Deluxe Edition Blu-ray With New Artwork, 80-Track Soundtrack in February 2027
+Sun, 06 Dec 2026 19:36:59 GMT — https://animecorner.me/demon-slayer-infinity-castle-gets-deluxe-edition-blu-ray-with-new-artwork-80-track-soundtrack-in-february-2027/
+
+Demon Slayer Infinity Castle I is set to receive Deluxe and Standard Edition Blu-ray releases on February 23, 2027, in North America.
+
+### Crunchyroll to Stream SPY x FAMILY Season 4 in 2027, Reveals Teaser Trailer
+Sun, 06 Dec 2026 18:42:52 GMT — https://animecorner.me/crunchyroll-to-stream-spy-x-family-season-4-in-2027-reveals-teaser-trailer/
+
+Crunchyroll has confirmed that SPY x FAMILY Season 4 will stream on its platform in 2027, releasing an official teaser trailer alongside the announcement.
+
+### The Fledgling Demon Lord’s Starter Shop Reveals Main Trailer, Theme Songs and January 4 Premiere
+Sun, 06 Dec 2026 15:33:57 GMT — https://animecorner.me/the-fledgling-demon-lords-starter-shop-reveals-main-trailer-theme-songs-and-january-4-premiere/
+
+The Fledgling Demon Lord’s Starter Shop anime has revealed its main trailer, additional voice cast, and theme songs ahead of its January 4, 2027 premiere
+
+### Undead Unluck Season 2 Reveals Teaser Visual, Confirms 2028 Release Date
+Sun, 06 Dec 2026 15:09:29 GMT — https://animecorner.me/undead-unluck-season-2-reveals-teaser-visual-confirms-2028-release-date/
+
+Undead Unluck Season 2 anime series has revealed its first teaser visual and confirmed a 2028 release date window.
 
 ### The Guy She Was Interested In Wasn't a Guy At All Reveals Trailer and Ending Song
 Sun, 06 Dec 2026 10:23:07 GMT — https://animecorner.me/the-guy-she-was-interested-in-wasnt-a-guy-at-all-reveals-trailer-and-ending-song/
@@ -87,46 +127,6 @@ Toilet-Bound Hanako-kun creator AidaIro drew a special Maomao & Jinshi illustrat
 Sun, 06 Dec 2026 00:37:21 GMT — https://animecorner.me/nao-toyama-celebrates-10-year-singing-career-with-greatest-hits-album/
 
 Voice actress and singer Nao Toyama will celebrate her 10-year singing career in 2027.&hellip;
-
-### Black Clover Season 2 Brings Back “Black Catcher” by Vicke Blanka in Episode 10, Releases Special Video
-Sat, 05 Dec 2026 19:32:18 GMT — https://animecorner.me/black-clover-season-2-brings-back-black-catcher-by-vicke-blanka-in-episode-10-releases-special-video/
-
-Black Clover Season 2 brought back another one of the original anime’s opening theme songs, “Black Catcher” by Vickeblanka, as an insert song in Episode 10.
-
-### MURCIÉLAGO Anime Reveals Main Trailer, Key Visual, Additional Cast and January 9 Premiere
-Sat, 05 Dec 2026 19:05:27 GMT — https://animecorner.me/murcielago-anime-reveals-main-trailer-key-visual-additional-cast-and-january-9-premiere/
-
-MURCIÉLAGO has revealed its main trailer and key visual, along with two additional voice cast members and the opening theme song by ALI.
-
-### Mercedes and the Waning Moon Reveals New Trailer, Theme Songs
-Sat, 05 Dec 2026 12:47:36 GMT — https://animecorner.me/mercedes-and-the-waning-moon-reveals-new-trailer-theme-songs/
-
-Mercedes and the Waning Moon: The Dungeoneering Feats of a Discarded Vampire Aristocrat revealed&hellip;
-
-### Red Riding Hood: A Detective Story Reveals Key Visual, 2nd Trailer, January 11 Premiere
-Sat, 05 Dec 2026 12:22:33 GMT — https://animecorner.me/red-riding-hood-a-detective-story-reveals-key-visual-2nd-trailer-january-11-premiere/
-
-The previously announced Red Riding Hood: A Detective Story anime revealed a key visual,&hellip;
-
-### Umamusume Character Inspiration Win Variation Dies at 18
-Sat, 05 Dec 2026 10:12:27 GMT — https://animecorner.me/umamusume-character-inspiration-win-variation-dies-at-18/
-
-Win Variation, the retired racehorse who inspired a character in Uma Musume: Pretty Derby,&hellip;
-
-### Takopi’s Original Sin Movie Reveals Second Key Visual, First 13 Minutes Available on YouTube
-Sat, 05 Dec 2026 05:45:18 GMT — https://animecorner.me/takopis-original-sin-movie-reveals-second-key-visual-first-13-minutes-available-on-youtube/
-
-Takopi’s Original Sin -Thank You, See You Tomorrow- anime film revealed its second key visual and released the first 13 minutes of the movie on YouTube.
-
-### The Apothecary Diaries Movie Final Trailer Revealed, Gosho Aoyama and 21 Other Artists Join Illustration Project
-Sat, 05 Dec 2026 04:19:50 GMT — https://animecorner.me/the-apothecary-diaries-movie-final-trailer-revealed-gosho-aoyama-and-21-other-artists-join-illustration-project/
-
-The Apothecary Diaries: The Late Lady’s Treasure has revealed its final trailer ahead of its December 11, 2026 theatrical premiere in Japan.
-
-### The World's Finest Assassin and I Got a Cheat Skill in Another World Reveal Season 2 Collaboration Visual
-Sat, 05 Dec 2026 00:34:05 GMT — https://animecorner.me/the-worlds-finest-assassin-and-i-got-a-cheat-skill-in-another-world-reveal-season-2-collaboration-visual/
-
-The World’s Finest Assassin and I Got a Cheat Skill in Another World announced a collaboration project ahead of their second seasons.
 
 ## MyAnimeList News
 
@@ -160,6 +160,11 @@ The official website for the Tougen Anki: Nikko Kegon no Taki-hen (Tougen Anki: 
 _Nothing in the last 48 hours._
 
 ## Anime UK News
+
+### ChaO Review
+Sun, 06 Dec 2026 17:00:56 +0000 — https://animeuknews.net/2026/12/chao-review/
+
+ChaO has been seven years in the making, and with luscious visuals that mix hand-drawn and computer assisted imagery in a really dazzling way, I’m glad they took the time, but what about the actual story?
 
 ### Scotland Loves Anime 2026
 Sun, 06 Dec 2026 10:00:17 +0000 — https://animeuknews.net/2026/12/scotland-loves-anime-2026/

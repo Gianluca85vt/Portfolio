@@ -1,6 +1,11 @@
-# Tech — harvested 2026-12-06T13:56:53.030Z
+# Tech — harvested 2026-12-06T22:56:26.850Z
 
 ## Ars Technica
+
+### Prime Video drops Vought Rising trailer at CCXP Brazil
+Sun, 06 Dec 2026 17:29:12 +0000 — https://arstechnica.com/culture/2026/12/prime-video-drops-vought-rising-trailer-at-ccxp-brazil/
+
+Prime Video's The Boys ended its five-season run in May and just a few days later the streaming platform released a teaser for the prequel series, Vought Rising . We haven't heard much about it since, but now we have the full trailer, which debuted this weekend at CCXP Brazil. (Some spoilers for The Boys and Gen V below.) With spinoff series Gen V canceled after two seasons, Vought Rising and a planned The Boys: Mexico must carry the franchise banner. According to series creator Eric Kripke, the Supes in this prequel start out in the military before moving to a flashier private sector—what will ultimately become Vought International. Given that and the time period, the Supes’ outfit designs were inspired by those of USO performers. Showrunner Paul Grellong has said he's already been pitching ideas for a second season. Read full article Comments ]]>
 
 ### Steam s canceled Next Fest leaves indie developers scrambling to survive
 Sun, 06 Dec 2026 12:15:42 +0000 — https://arstechnica.com/gaming/2026/12/steams-canceled-next-fest-leaves-indie-developers-scrambling-to-survive/
@@ -17,52 +22,27 @@ Sat, 05 Dec 2026 12:00:40 +0000 — https://arstechnica.com/tech-policy/2026/12/
 
 TikTok’s algorithm is responding to teen boys’ body anxiety by inundating their feeds with looksmaxxing and self-harm content, according to researchers from the Center for Countering Digital Harm. Looksmaxxing, the online trend tied to young men’s extreme commitment to physical self-improvement, encourages men to undertake radical makeovers that include everything from injecting copper peptides and severe dieting to taking unregulated drugs. But these recommendations often come with serious physical and mental health risks and little benefit. A new report, The Looks Trap , places blame not on the trend’s most vocal figureheads, like Clavicular, but the platforms behind them. CCDH researchers suggest that TikTok, with its “relentless promotion of body image content,” has allowed harmful content to go unchecked among teen boys, leading to “new levels of intensity and risk.” Read full article Comments ]]>
 
-### California to chatbot-weary customers: Starting in 2027, you can demand a human agent
-Fri, 04 Dec 2026 22:52:03 +0000 — https://arstechnica.com/tech-policy/2026/12/california-to-chatbot-weary-customers-starting-in-2027-you-can-demand-a-human-agent/
-
-Starting January 1, 2027, Californians will have the right to speak to a real, live, actual, embodied, human customer service agent. The request must be met within 15 minutes of requesting a human or it can be scheduled within one business day. The new law , which only applies to large companies—defined as those that take in at least $500 million in annual revenue—allows residents of the Golden State to bypass AI-only chatbots. Additionally, the law says businesses operating in California may not “represent that a customer service chatbot is a human,” and chatbots must provide “a clear and conspicuous disclosure that the customer service chatbot is artificially generated.” Read full article Comments ]]>
-
-### Canadian moron enrages LA Fire Department, gets nabbed by ICE after social media stunt
-Fri, 04 Dec 2026 22:14:15 +0000 — https://arstechnica.com/tech-policy/2026/12/canadian-moron-enrages-la-fire-department-gets-nabbed-by-ice-after-social-media-stunt/
-
-The Los Angeles Fire Department does not typically trash social media creators in public, but after this week's massive flooding, the LAFD made an exception for Jacob Hillhouse. Hillhouse is a Canadian influencer who suggests that followers "r3tardmaxx your life." When rains overwhelmed Los Angeles this week, Hillhouse did what he does best—he put on a cap reading "I AM RETARDED," jumped into a raft, and filmed himself shooting down the roiling LA River. Spoiler alert: He fell out of, and then lost, the raft. The fire department was furious once Hillhouse posted the resulting video online and began racking up massive views. Read full article Comments ]]>
-
-### “Unbelievable”: Jensen Huang’s biggest stumbles at the Senate hearing
-Fri, 04 Dec 2026 21:12:07 +0000 — https://arstechnica.com/tech-policy/2026/12/10-times-nvidias-jensen-huang-looked-dumb-during-senate-hearing/
-
-It has not been the easiest week for Nvidia CEO Jensen Huang, whom senators accused of contradicting himself on the stand over a three-hour hearing before the Senate Banking, Housing, and Urban Affairs Committee yesterday. As Huang defended his return as Nvidia's CEO , he insisted that his leadership poses no risk to US national security despite emerging evidence of chip smuggling into China on his watch and US suspicions that he had an affair with a Chinese spy intent on funneling chips into China. Senators did not seem persuaded, repeatedly reminding Huang that he could be prosecuted for lying on the stand. Ars reviewed a lightly edited transcript from the hearing provided by Tech Policy Press and found that at least 10 times, Huang seemed to stumble when responding to senators' most stinging questions. Read full article Comments ]]>
-
-### Robo-soldier startup imploding after co-founder firing, missed payrolls
-Fri, 04 Dec 2026 20:37:49 +0000 — https://arstechnica.com/ai/2026/12/robo-soldier-startup-imploding-after-co-founder-firing-missed-payrolls/
-
-A cash crunch has led a humanoid robotics company to miss payroll periods and sparked a leadership dispute over a company loan used to purchase the CEO's luxury home. Such developments suggest an existential crisis for Foundation Future Industries, a Los Angeles startup backed by Eric Trump that claims to be developing robo-soldiers for modern battlefields. Foundation CEO Sankaet Pathak fired his co-founder, Mike LeBlanc, along with four other employees on November 25, according to reporting by CNBC . Anonymous sources told CNBC that LeBlanc had asked for repayment and documentation of a company loan taken by Pathak to buy a $4.6 million home in 2025. LeBlanc responded by filing a wrongful termination lawsuit with the Los Angeles Superior Court on December 3. In the lawsuit, he reportedly describes Pathak as a “serial fraudster” who misled investors about the loan. Read full article Comments ]]>
-
-### Chrome will stop trusting popular HTTPS certificates in March
-Fri, 04 Dec 2026 20:09:20 +0000 — https://arstechnica.com/security/2026/12/chrome-will-stop-trusting-popular-https-certificates-in-march/
-
-Google is preparing to shake up online security. The company has announced that its dominant Chrome browser will stop trusting Certification Authority (CA) keys using the popular ECDSA P-256 on March 15, 2027. Any site still using HTTPS certificate chains that include P-256 CA after the cutoff will produce a full-page warning in Chrome to inform users of the risks. The actual risks are still murky, though. Google advises certification authorities using the P-256 standard to immediately begin work on issuing new keys. The company recommends moving to one that is compliant with the Commercial National Security Algorithm Suite (CNSA) 1.0 system. This will be a significant undertaking—it is estimated that 27.5 percent of new TLS certificates issued in November 2026 were directly signed by issuing CAs using P-256 keys. Google notes that it has contacted all issuers that rely on P-256 to ensure they are aware of the changes. Separately, Google is strongly urging website operators to move their own server keys away from ECDSA P-256. The company also suggests using a hybrid ML-KEM key agreement setup, which will protect the site's traffic from future attacks. As for the future of certificate chains, Google is still moving toward Merkle Tree Certificates (MTCs). It announced support for this more secure "tree head" model of trust in February . Read full article Comments ]]>
-
-### Ars Live: How to make sure AI benefits society
-Fri, 04 Dec 2026 19:48:39 +0000 — https://arstechnica.com/staff/2026/12/ars-live-how-to-make-sure-ai-benefits-society/
-
-The big AI companies are fierce competitors, and there's not a whole lot they necessarily agree on. But they've been unanimous on one thing: that society will be upended by the technology they're developing. But so far, society has been remarkably slow when it comes to responding with specific plans or policies, a lack of action that fits in well with the governing philosophy of the generally anti-regulatory Trump administration. It doesn't necessarily have to be that way. The Biden administration laid out a roadmap for an AI Bill of Rights , and later issued an executive order based on it that would govern its regulatory approach to the rapidly developing industry. Those documents sought to promote the idea that (among other things) users of these systems would be protected from discrimination and other harms and have their privacy protected. Trump rescinded this order on his first day back in office. But developments since then have, for many people, driven home the need for some sort of regulatory framework addressing AI and the disruptions it's creating. On December 8, Ars will be fortunate to have Alondra Nelson share her thoughts on what might be done to better align AI developments with the needs of society. Read full article Comments ]]>
-
-### Trump bafflingly wants MMR vaccine split; FDA is bafflingly pursuing it: Report
-Fri, 04 Dec 2026 19:39:23 +0000 — https://arstechnica.com/health/2026/12/report-fda-actually-discussing-trumps-bonkers-idea-to-split-mmr-vaccine/
-
-The Trump administration is actively pursuing ways to split the measles, mumps, and rubella (MMR) combination vaccine into individual shots for each of the three diseases—an idea pushed by President Trump that is based entirely on anti-vaccine misinformation and faces such significant obstacles that experts consider it nonsensical. According to reporting by Politico , which cited former administration officials granted anonymity, the Trump administration is in active discussions on how to obtain or manufacture the separate immunizations. To date, no such vaccines are available in the US, and no such vaccines have approval from the US Food and Drug Administration. Trump announced the idea during a press event in August. At the time, Trump made a slew of false statements about the MMR vaccine, calling the safe, effective combination shot "quite lethal" and comparing vaccine doses to "the size of a bottle of soda." (A dose of MMR vaccine is a tenth of a teaspoon, or 0.5 mL .) The event was to tout an executive order , which paradoxically calls for children to get fewer vaccines while also seeking to split the MMR vaccine into three shots. Children are recommended to get two doses of MMR, so the change would mean six shots given at six separate medical appointments, increasing the number of injections and medical appointments. Read full article Comments ]]>
-
-### The European Space Agency is seeking its own human spaceflight program
-Fri, 04 Dec 2026 18:27:06 +0000 — https://arstechnica.com/space/2026/12/the-european-space-agency-is-seeking-its-own-human-spaceflight-program/
-
-The European Space Agency will convene government ministers from its 23 member states in Rome later this month and ask for approval to take the first steps toward developing the continent's first independent human spaceflight program. The head of ESA's exploration department, Daniel Neuenschwander, said the agency will seek the go-ahead to redirect some $108 million (100 million euros) already in ESA's budget toward studies and early technology development for a future European crew vehicle. ESA will ask for permission to shift the same amount into a public-private partnership for a robotic lunar lander and move $65 million (60 million euros) into an account for constructing additional service modules for NASA's Orion crew spacecraft for Moon missions. A favorable outcome from the December 15 meeting would give ESA the green light to begin revamping how Europe explores space. The $110 million would be only the first tranche of funding for a European human spaceflight program estimated to cost around $10 billion over 10 years. Read full article Comments ]]>
-
-### Robot dogs and drones win DARPA s disaster triage challenge
-Fri, 04 Dec 2026 17:37:42 +0000 — https://arstechnica.com/science/2026/12/robot-dogs-and-drones-win-darpas-disaster-triage-challenge/
-
-The finals of the DARPA Triage Challenge saw human medics supported by robots working in a scenario where a tornado had just ripped through an open-air market, leaving 54 casualties behind. Some were trapped in collapsed buildings and basements, some were slumped in cars, some were lying out in the open, and some were walking around asking for help. The challenge asked teams to build drones and ground robots that could find casualties, assess their injuries, and help human medics decide who to save first. The $1.5 million grand prize went to RoboScout, a University of Maryland team that paired custom drones with three Boston Dynamics Spot robot dogs. Disasters on demand Triage is a standard part of emergency response, but improving it is a challenge, since real disasters can't be studied like lab experiments. “All mass casualty or disaster scenarios are unique because you can't predict them,” said Jeremy Pamplin, a physician, retired US Army colonel, and the DARPA program manager who ran the challenge. Read full article Comments ]]>
-
 ## The Verge
+
+### Apple could build an App Store for AI agents
+2026-12-06T14:11:59-05:00 — https://www.theverge.com/ai-artificial-intelligence/1051081/apple-ai-agent-app-store
+
+We know Apple is racing to turn Siri into a fully agentic AI chatbot and is working to integrate it with third-party services. There had been speculation that those third-party extensions could get their own section of the App Store. But the latest from Bloomberg's Mark Gurman suggests the company might go further, essentially bundling an app with its own AI agent that Siri could hook into. This would let Apple update its model for the AI age without fully abandoning the App Store model that has been so successful for it. But Gurman suggests that might not be enough to help the company catch up, calling it a "legacy approach to software." … Read the full story at The Verge. ]]>
+
+### The uncredited father of the CD has died
+2026-12-06T13:25:27-05:00 — https://www.theverge.com/tech/1051076/the-uncredited-father-of-the-cd-has-died
+
+There’s some real gems in there. | Photo: Terrence O’Brien / The Verge James T. Russell conceived the idea of replacing the phonograph needle with a beam of light and storing music digitally as far back as 1964. He even developed an error correction process that could go back over digitally encoded music and remove cracks and pops. Unlike CDs, his version of optical music storage would have used a transparent card rather than a spinning disc, because he reportedly deemed it too unstable. He successfully patented his technology in 1970, but never managed to commercialize it. According to The New York Times , a number of companies, including Sony and Philips, visited Russell, but declined to license his technolog … Read the full story at The Verge. ]]>
+
+### YouTube is demonetizing AI music
+2026-12-06T11:21:15-05:00 — https://www.theverge.com/ai-artificial-intelligence/1051064/youtube-demonetizing-ai-music
+
+YouTube is demonetizing AI-generated music across its platforms. The move comes after other streaming platforms including Tidal and Deezer have taken steps to remove most fully AI-generated music from their royalty pools. It's also launching a new likeness detection tool for flagging AI imitators that steal artists' voices. YouTube already had likeness detection for videos, but now it will cover singing voices too. In a blog post announcing the move , Universal Music Group's Chief Digital Officer Michael Nash, said that "YouTube is taking a very meaningful step by excluding fully AI-generated tracks from subscription payouts. Its new tool w … Read the full story at The Verge. ]]>
+
+### Framework’s Laptop 12 is still flawed but it’s more fun with Linux
+2026-12-06T09:00:00-05:00 — https://www.theverge.com/tech/1050996/framework-laptop-12-fedora-linux-intel-wildcat-lake-8gb-review
+
+Linux is a wide open playground. | Photo: Antonio G. Di Benedetto / The Verge From the modular ports to the easy repairs and upgradeability, using a Framework laptop always feels a little special. But that sense of empowerment you feel can be offset a bit by Windows 11. Windows is fine , and still necessary for some apps and games, but it wastes no time hard-selling you on Microsoft services, software, and subscriptions. Enter the Framework Laptop 12. Framework's entry-level laptop is back after its debut last year , and the 12-inch convertible remains a charmer (just look at those colors). In addition to new Intel Wildcat Lake chips offering better battery life, and options for a backlit keyboard and fingerprint reade … Read the full story at The Verge. ]]>
 
 ### There are too many yearly app recaps
 2026-12-06T08:00:00-05:00 — https://www.theverge.com/column/1050556/year-recaps-spotify-apple-dunkin-too-many
@@ -94,27 +74,32 @@ OpenAI and Anthropic released a joint statement saying they had separately ident
 
 Charl Laubscher doesn't have the name recognition of Tame Impala's Kevin Parker. But without him, the viral sensation that is the Orchid synth would not exist. Fourteen years ago, Laubscher founded the design firm Love and Money , which eventually led him to become a cofounder of Telepathic Instruments , where he acts as CEO. Since launching its hardware synth, the company has also gotten into the world of virtual instruments with Pistil and Orchid V. While Laubscher has spent most of his career in design and as an entrepreneur (a term he says he hates), Telepathic Instruments is actually an opportunity for him to get back to his roots. Befor … Read the full story at The Verge. ]]>
 
-### Hallmark’s PlayStation ornament is a great console replica for just $20
-2026-12-05T10:58:00-05:00 — https://www.theverge.com/gadgets/1050844/hallmark-keepsake-sony-playstation-console-ornament-deal-sale
-
-Who doesn’t want to put Sony’s infamous boot sound on their Christmas tree? | Image: Cameron Faulkner / The Verge As a child of the ’90s, I admittedly have a soft spot for Sony’s original PlayStation console, which hit store shelves in the halcyon days of 95. That’s probably why Hallmark’s new-ish Keepsake ornament hits me as hard as it does, even if the MSRP of $28.99 has often discouraged me from picking it up. Thankfully, it’s now on sale at Amazon for $19.91 (about $9 off), which is less than $2 shy of its best price to date. PlayStation Console Ornament with Light and Sound Where to Buy: $28.99 $19.91 at Amazon Like Hallmark’s Xbox 360 replica from last year, the company’s PlayStation version is a miniature light-and-sound homage meant to hang from your tree. It’s the pre-DualShock version of the console, complete with a power plug, a faux A/V port, and a controller (model SCPH-1080), the latter of which is glued to the ornament alongside its flexible cable. However, despite all the little details, the best part is undoubtedly the power button, which, when pressed, triggers green LED lights and plays the signature PlayStation boot sound in full. It even comes with the required 1.5-volt coin batteries, saving you an unwanted trek to the store when it’s time to decorate the tree. Read our hands-on impressions . ]]>
-
-### How to train your robot, with Odyssey CEO Oliver Cameron
-2026-12-05T10:00:00-05:00 — https://www.theverge.com/podcast/1049436/odyssey-ceo-oliver-cameron-ai-world-models-robotics-self-driving-cars-automation
-
-We have a fun episode of Decoder today — a live taping we did at the AWS re:Invent conference with Oliver Cameron. He’s the CEO of Odyssey, an AI company building what are known as world models that can control robots and other mechanical devices in the real world. Oliver spent years working on self-driving cars, and you’ll hear him say he thinks the industry went about them all wrong — that the systems used for self-driving are pretty narrow. And world models trained on vast amounts of video would be much more robust, the same way large language models trained on vast amounts of text are much more flexible than traditional software. As Oliver sees it, this could be the secret to unlocking a robotic explosion, and the market for the video data to train these world models is enormous and growing. After our talk, a data vendor literally snuck backstage to pitch Oliver on sourcing whatever video data he wanted at a rate of $100 per hour of video, which apparently is quite high. It was a remarkable scene. Of course, I also had a lot of questions about what it might mean to build robots like this. There’s the obvious Terminator scenario, but also more prosaic safety and alignment concerns, especially for robots in the home. I also wanted to know where the compute for these robots would live, what other kinds of technologies we’d need to invent to make this work, and whether any of this is possible in our current political climate given that most of the world’s robots are currently
-
-### Solitaire is having a moment
-2026-12-05T08:00:00-05:00 — https://www.theverge.com/entertainment/1050453/solitaire-games-2026
-
-At the same time that I've been immersed in the most realistic virtual world ever created , I've also been spending a lot of time with a much simpler game: humble old solitaire. The card game is ubiquitous, which makes it familiar in any form but also prime for reinvention. Over the last few weeks there has been a handful of new iterations of the game that have sucked me right back into obsessively stacking cards. First up is Solitaire(ish) , an Apple Arcade exclusive from the internal development team at Playstack, the indie publisher behind a little game called Balatro . The two games have a lot in common. Solitaire(ish) shares some core fun … Read the full story at The Verge. ]]>
-
-### A great new app for saving almost anything
-2026-12-05T08:00:00-05:00 — https://www.theverge.com/tech/1050578/basicclips-bookmarking-ray-gunn-installer
-
-Hi, friends! Welcome to Installer No. 154, your guide to the best and Verge -iest stuff in the world. (If you're new here, welcome, happy Wrapped Week , and also you can read all the old editions at the Installer homepage .) This week, I've been reading about Warren Buffett and Sarah Guo and Aaron Rodgers and Blade Runner 2099 , watching Blade Runner 2099 and a bunch of old Bond movies during late-night baby feedings, using Claude Code to finally hack Workflowy into my perfect outlining app, playing Little Wordy every morning, reading a fascinating history of the telephone , fighting with John Gruber about social media on The Talk Show, finally … Read the full story at The Verge. ]]>
-
 ## Tom's Hardware
+
+### At least 300 companies routed $108 million in Nvidia GPUs to Russia despite sanctions
+Sun, 06 Dec 2026 16:06:54 +0000 — https://www.tomshardware.com/tech-industry/policy/at-least-300-companies-routed-usd108-million-in-nvidia-gpus-to-russia-despite-sanctions-chips-later-found-in-ai-drones-and-cruise-missiles-jetson-chips-discovered-in-wreckage
+
+Nvidia is facing a massive investigation into how China can get its most advanced chips despite Washington’s efforts to control their exports. However, it seems this isn’t the company’s only problem, as an investigation sponsored by Finland's public broadcaster Yle [machine translated] discovered that at least $108 million worth of Nvidia parts have ended up in Russia, despite sanctions. The report cited customs data showing the chips that Russia needed for the production of drones, missiles, satellites, and military AI were being routed through intermediaries circumventing Western sanctions. While these parts may not be the most powerful AI chips like those Chinese tech companies covet, they’ve apparently been used in Russia’s invasion of Ukraine, with the Ukraine intelligence agency noting that at least nine Nvidia components have been found in AI drones and cruise missiles that have hit the country. The report does not directly implicate Nvidia in sanction busting, though. Instead, it noted that at least 300 companies from the United Arab Emirates, Thailand, Serbia, China, and even Finland itself have imported Nvidia chips to Moscow. However, the publication said that most of the firms that were investigated “carried out only one export of Nvidia products to Russia,” indicating the sophistication of the Kremlin’s smuggling operations. Chip smuggling into Russia isn’t exactly news, as this has been reported as far back as 2024, when it was reported that the country bought $
+
+### Edifier Hecate G5 Max review: Battery for weeks
+Sun, 06 Dec 2026 16:00:00 +0000 — https://www.tomshardware.com/peripherals/gaming-headsets/edifier-hecate-g5-max-review
+
+Edifier has been a mainstay in the gaming and audiophile space for years and has made a number of acclaimed products, such as the S1000MKII bookshelf speakers and the recent STAX Spirit S5 headphones. And it hasn't neglected gamers, either — its gaming catalogue has grown deeper with each passing year, and includes numerous gaming headsets, speaker systems, and soundbars. Enter the Edifier Hecate G5 Max, the company’s most recent flagship gaming headset. With an MSRP of $149.99, and sales sometimes dropping to around $100, Edifier is aiming for the sweet spot right between price and performance. And it's a pretty good value in a lot of ways, such as audio and mic quality. But it left me wanting in others, such as build quality and how it feels to interact with. But there’s nuance in them there hills, so buckle in: this isn’t a one-size-fits-all headset. Design and Comfort of the Edifier Hecate G5 Max You’ve probably seen a gaming headset like the Edifier Hecate G5 Max before. It’s trimmed in gunmetal gray and black with illuminated logos on each earcup. The headband and cushions are trimmed in a supple leatherette that complements the headset's light 10.76 ounce (305g) weight. Compared to something like the Razer Blackshark V3 Pro at 367g, it’s a difference you can feel. Especially on the top of your head. You can pick the headset up in white, too, but the specs are otherwise the same. The earcups are mounted on metal yokes that allow them to angle and rotate. They’re able to
+
+### U.S. nuclear missile base orders seven DJI drones despite Pentagon ban
+Sun, 06 Dec 2026 15:05:00 +0000 — https://www.tomshardware.com/tech-industry/drones/u-s-nuclear-missile-base-orders-seven-dji-drones-despite-pentagon-ban-procurement-officer-wanted-specific-chinese-brand-to-make-up-red-force-for-counter-uas-training
+
+Despite the Pentagon’s ban on DJI drones , the F. E. Warren Air Force Base, which hosts the Minuteman III ICBMs of the 90th Missile Wing, Twentieth Air Force, Air Force Global Strike Command, has ordered seven DJI drones to outfit the “Red” force for its counter-drone training. According to Defence Blog , the procurement order covers two DJI Air 3s, two Mini 5 Pro Fly More Combos, one Mavic 4 Pro, and two Avata 2 first-person-view kits with goggles, plus the associated shipping costs. These drones will be used by the Security Operations Squadron of the 90th Missile Wing for Counter-Small Unmanned Aircraft Systems training. The U.S. Air Force specifically ordered DJI drones, saying that the company holds about 80% to 85% of the drone market across the world, and that it uses “highly distinct, proprietary electronic protocols, radio frequency (RF) signatures, and flight capabilities.” Contracting officer Patrick Enriquez added that these are “the exact devices adversaries are most likely to employ.” The USAF also said that since other drones use different signal bands, control protocols, and frequency-hopping patterns, they would not be able to reproduce actual situations that security forces would likely face and “would leave our detection sensors functionally blind to the very platforms most likely to be weaponized.” It also argued that a computer simulation cannot recreate what it’s like to face the real thing, especially in terms of low-altitude maneuvers and multipath radi
+
+### Wrist-mounted radar turns your forearm into a multi-finger, force-sensitive trackpad
+Sun, 06 Dec 2026 14:40:00 +0000 — https://www.tomshardware.com/peripherals/wearable-tech/wrist-mounted-radar-turns-your-forearm-into-a-multi-finger-force-sensitive-trackpad-millimeter-wave-radar-fits-in-a-4-to-5mm-watch-bezel-achieves-over-92-percent-gesture-accuracy-after-a-4-minute-ai-calibration
+
+A new device called the EpiPad allows users to interact with their forearms for device control, reports IEEE Spectrum . Researchers from North Carolina State University (NCSU) have shared images of EpiPad showing it located near the wrist, and from this position it surveys interactions with the forearm using millimeter-wave radio signals. Minute movements of fingers and forearm skin can be sensed by EpidPad providing much better interactive control of small devices like smartwatches and smart glasses. EpiPad also sounds like it could be a great solution for computing, gaming, and smart TV control. (Image credit: Yuliang Fu ) According to the researchers a forearm is a good surface for trackpad functionality as it offers about 60 sq cm of surface area. The prototype looks ungainly as a rectangular PCB sticking sharply up from the wrist but the researchers indicate it could be far more compact. “A small radar chip on the side of a watch can tell your fingers’ motion on the forearm, how many fingers you are using, and how hard you are pressing,” said Chenhan Xu, an assistant professor of computer science at NCSU. The sensor array needs only about 4 to 5mm on a bezel side. What’s it capable of? Nowadays computer users are familiar with multi-touch, gestures, and expect more from their input devices. EpiPad is indeed claimed to fit the bill and be the first device that can offer multifinger and force-sensitive interactivity for smartwatches. “The radar is sensitive to skin movemen
+
+### Steam game lets you build your own GPU from scratch
+Sun, 06 Dec 2026 14:20:41 +0000 — https://www.tomshardware.com/video-games/pc-gaming/steam-game-lets-you-build-your-own-gpu-from-scratch-title-turns-engineering-problems-into-a-factory-simulation-while-teaching-you-about-logic
+
+GPUs have gone from a mostly gaming-focused hardware product into a global commodity powering the artificial intelligence wave that every business wants to get involved in. This has led to shortages that caused prices to spike due to the lack of supply of both GPU and VRAM chips. But whether you’re a gamer hungry for a reasonably priced graphics card or just curious about how the hardware works, you should check out Catchy’s It Thinks! Build Your Own GPU! game (which is called chipwright when you add it to your cart). This title, now available on Steam for $14.99, lets you build a GPU from scratch and lets you learn about the inner workings. You don’t have to worry about it being a boring game about switches and numbers that will confuse you from the very start. You can try out the demo version of the game first, which guides you through everything — from building the individual logic gates, starting with NAND and then moving towards NOR, OR, AND, NOT, and more, to creating a completed GPU for an AI lab. Any of the working circuits that you make are turned into reusable chips, so you don’t have to rebuild everything from scratch, but that also means you can make optimizations down the line that would help make your GPU run more efficiently and gain more performance. (Image credit: Jowi Morales/Tom's Hardware) There’s also a guide that lets you learn at your own pace, so you can progress whether you like discovering things on your own or if you’d rather be guided by the “Maste
 
 ### Homemade Pentium Pro-class PC released for Xilinx FPGA users
 Sun, 06 Dec 2026 13:05:00 +0000 — https://www.tomshardware.com/video-games/retro-gaming/homemade-pentium-pro-class-pc-released-for-xilinx-fpga-users-z86-pc-platform-demonstrated-running-windows-95-nt-4-and-quake
@@ -151,32 +136,17 @@ Sat, 05 Dec 2026 16:13:39 +0000 — https://www.tomshardware.com/peripherals/gam
 
 Gaming chairs have come to include a wide range of features, price points, and use cases over the years. You need look no further than Tom Hardware’s Best Gaming Chair in 2026 guide to see the plethora of options available to fit every need on the market. However, at the end of the day, many gamers are simply looking for a chair that offers durability, comfort, and longevity. Enter the Corsair TC80 Gaming Chair: a budget-friendly, comfort-first option that, while lacking in features compared to other gaming chairs on the market, provides a sturdy and relaxing sitting experience. Built with ergonomics and durability in mind, every aspect of the Corsair TC80 Gaming Chair leans into that design philosophy. With a fairly modest price of $ 199.99 (£ 169.99), the Corsair TC80 Gaming Chair offers a wide, plush seat, a comfortable backrest, and soft yet durable fabric in a sleek profile. While there are a couple of features that leave room for improvement, such as the neck pillow and armrest design, the Corsair TC80 Gaming Chair does provide excellent value for its price. Assembly Tom's Hardware Tom's Hardware Tom's Hardware Upon receiving the Corsair TC80 Gaming Chair, I was pleasantly surprised at how compact and relatively small the shipping box was. Every component was exceptionally well packaged, with each being individually wrapped or covered. It's a small detail, but as someone who has had to return chairs scratched during shipping because of a lack of packaging care, it was a
 
-### Best Buy slashes $890 off the RTX 5070-powered HP HyperX Omen 15 gaming laptop — 16-core Ryzen 9 8940HX, 180 Hz 2.5K display, and upgradeable memory
-Sat, 05 Dec 2026 15:11:20 +0000 — https://www.tomshardware.com/laptops/gaming-laptops/best-buy-slashes-usd890-off-the-rtx-5070-powered-hp-hyperx-omen-15-gaming-laptop-16-core-ryzen-9-8940hx-180-hz-2-5k-display-and-upgradeable-memory
-
-Gaming laptops have become much more expensive because of the ongoing global memory crisis. However, if you are looking for a solid machine that can handle 1440p gaming, the HP HyperX Omen 15 is available for $1,499.99 at Best Buy, down from its original price of $2,389.99. That’s a massive $890 discount, which makes this deal worth considering. Check out the HP HyperX Omen 15 at Best Buy The HP HyperX Omen 15, as the name suggests, features a 15.3-inch IPS display with 2.5K (2560 x 1600) resolution. It offers 500 nits of peak brightness, plenty for indoor use, along with 100% sRGB color coverage, making it suitable for photo and video editing. The display also offers up to a 180 Hz refresh rate and 3ms response time, which is essential for fast-paced shooter games. Powering the laptop is AMD’s Ryzen 9 8940HX, a powerful mobile processor offering 16 cores, 32 threads, and up to 5.3 GHz boost clock speeds. For graphics, it features an RTX 5070 laptop GPU with 8GB of dedicated GDDR7 memory, bringing the benefits of Nvidia’s Blackwell architecture, including enhanced ray tracing, multi-frame generation, and DLSS 5 with neural rendering. HyperX Omen 15: was $2389.99 now $1499.99 With an RTX 5070 GPU, 16GB of DDR5 memory, and a fast 1TB SSD, this HP gaming laptop offers plenty of performance for modern games and everyday workloads. View Deal The laptop also comes with 16GB of DDR5 memory at 5200 MT/s, with an upgrade option down the line. It also includes a 1TB PCIe Gen 4 M.2 SSD,
-
-### Dev revamps 45-year-old DOS and Windows 3.1 with drivers that support modern audio, disks, and USB
-Sat, 05 Dec 2026 14:47:15 +0000 — https://www.tomshardware.com/video-games/retro-gaming/dev-revamps-45-year-old-dos-and-windows-3-1-with-drivers-that-support-modern-audio-disks-and-usb-on-new-systems-adds-nvme-usb4-thunderbolt-intel-hd-audio-and-blu-ray-udf-support
-
-Modern x86 processors are still fundamentally backward compatible all the way back to the Intel 8086 from 1978, nearly 50 years ago. However, running old software on modern systems runs into many barriers, one of the greatest of which is a lack of suitable driver software for newer hardware on older platforms. Well, as they say, you can either complain about something, or you can do something about it, and developer ages2001 has apparently decided to do something about it, as he's recently released the WINDRV pack , with four separate drivers that together enable full audio, disk access, and USB support for most modern machines under DOS, Windows 3.1, and Windows 9x. When I say "modern machines," I'm talking about current-generation stuff, as new as Socket AM5, and when I say "full audio, disk access, and USB support," I'm not really being hyperbolic. For example, WINAUDIO enables wave playback and recording, a General MIDI synthesizer, volume mixer controls, and Sound Blaster 16 emulation on nearly any x86 or x86-64 system with integrated audio all the way back to 1997. As long as the audio hardware follows the Intel HD Audio or AC'97 standard, the driver should support it. It also curiously supports the Ensoniq AudioPCI (aka Sound Blaster PCI 128) and even the Sound Blaster Live! to some degree. The rest of the WINDRV pack is no less absurdly awesome. WINDISK provides support for IDE, SATA/AHCI and NVMe storage, optical drives, SD card readers and eMMC, while WINUSB handles
-
-### China’s ‘scientific’ satellite reportedly tried to shoot down a ground-launched missile with a projectile shot from space
-Sat, 05 Dec 2026 14:06:03 +0000 — https://www.tomshardware.com/tech-industry/space/chinas-scientific-satellite-reportedly-tried-to-shoot-down-a-ground-launched-missile-with-a-projectile-shot-from-space-attempted-a-bullet-hitting-a-bullet-missile-intercept-from-orbit-u-s-officials-call-it-a-system-of-many-targets
-
-Multiple sources say that China’s Shiyan-33 satellite, which it claims is designed for “scientific experiments related to space environment exploration,” attempted to shoot down a missile that was launched from Earth. Reuters reports that it remains unknown where the missile was launched from and whether the demonstration was successful, as missions like this are often described as hitting a bullet with a bullet, both traveling at several times the speed of sound, while shooting from two different moving platforms. Regardless of the outcome, the exercise likely gave the Chinese valuable data to improve their capabilities. New reporting from @Reuters says China’s SHIYAN-33 satellite fired a projectile from orbit in an October attempt to intercept a missile launched from Earth.“China is moving fast in space, and we need to move faster. Knowing where a satellite is in orbit is no longer enough. We need to understand what it’s capable of and recognize changes in its behavior early enough to act. The U.S. has an incredibly capable commercial space industry that can help address this challenge today. We need to take full advantage of it.“—Dan Smoot, Vantor CEOOur on-orbit images of SHIYAN-33 show the detail commercial space intelligence can bring to that challenge.Our August and November collections, taken before and after the reported test, reveal gimballed, or steerable, thrusters that make SHIYAN-33 highly maneuverable. That maneuverability is an important consideration in asses
-
-### Score a 3D printer for as low as $199 before the holidays, thanks to these huge winter sale discounts
-Sat, 05 Dec 2026 13:00:00 +0000 — https://www.tomshardware.com/3d-printing/score-a-3d-printer-for-as-low-as-usd199-before-the-holidays-thanks-to-these-huge-winter-sale-discounts-bargain-deals-on-bambu-lab-elegoo-and-creality-printers-with-filament-and-resin-models-and-consumables-on-sale
-
-If you thought the deals on 3D printers had ended now that we're through Black Friday and Cyber Monday, you were wrong. The big manufacturers, including Bambu Lab, Creality, and Elegoo, are keeping their prices low this December, all the way up to Christmas, with a series of big-deal discounts on filament and 3D printers. This could be the best time to start thinking about a new 3D printer, especially if you want to pick one up before the holidays. We're just weeks away from the Christmas and New Year shutdown periods, so if you're looking for a gift to give, or you just want a new kit yourself, you'll need to start thinking about buying one now. ● Check out Creality's 3D printer deals ● Check out Elegoo's 3D printer deals ● Check out Bambu Lab's 3D printer deals ● Check out Prusa's 3D printer deals There are options out there that'll suit anyone: beginners, pros, and everyone in between. For someone on a budget, the Bambu Lab A1 Mini for $199 could be a great place to start. At the other end of the scale is the massive Elegoo OrangeStorm Giga for $2,299 . To help you decide, we've put together a big list of some of the best discounts right now, with discounts on some of the best 3D printer models out there today. These sales may change without notice, and the most popular options may end up out of stock. Make sure to check stock levels and delivery times if you want to secure any orders for delivery ahead of Christmas, too. Winter 3D Printer Deals P1S with AMS 2 Pro: was $57
-
-### Car owner uses Claude AI to correctly diagnose car problem from 2-minute audio recording
-Sat, 05 Dec 2026 12:42:33 +0000 — https://www.tomshardware.com/tech-industry/artificial-intelligence/car-owner-uses-claude-to-diagnose-car-problem-from-2-minute-audio-recording-ai-identifies-odd-throbbing-sound-qualified-mechanic-confirms-claudes-spectrogram-analysis-diagnosis
-
-An enterprising car owner noticed a weird sound coming from their vehicle, so they used Claude to figure out what was wrong. But instead of just asking the AI LLM what was wrong, u/poetry_in_shm said on the r/ClaudeAI subreddit that they recorded a two-minute audio while driving at 20 mph. They then uploaded the recording to Claude to identify the source of the “low throbbing sound,” and the AI tool completed a full spectrogram analysis of the audio. It took Claude about 18 minutes to analyze it using Opus 5.5 Max, after which it said that the problem was with a rear wheel bearing. The Reddit user then brought their car to a mechanic the next day, who confirmed through an independent diagnosis that the issue was indeed a rear wheel bearing. Experienced mechanics have used the sounds they hear in a car to diagnose problems for years, so many Redditors agreed that using a sound recording and AI to diagnose the issue was an interesting use case. So, instead of having to scroll through hundreds of videos on YouTube to find another car enthusiast dealing with a similar issue, a person who’s not into cars could just record what’s wrong and feed it into an AI LLM. Others pointed out that you’d still need an expert to confirm what Claude said (which is exactly what the Redditor did), because AI’s prone to being confidently wrong on many subjects. This is one of the more unique use cases we’ve seen with Claude, especially as it is most often used for programming, engineering, or scien
-
 ## Phoronix
+
+### Intel Further Enhancing USB4STREAM PC-To-PC Transfers With New Coupling Feature
+Sun, 06 Dec 2026 15:32:27 -0500 — https://www.phoronix.com/news/USB4STREAM-Coupling
+
+Earlier this year Intel introduced USB4STREAM to Linux for transferring raw packets from one host to another via USB4/Thunderbolt. This can allow for some nifty uses of high speed transfers over USB4 between systems. For Linux 7.5, they are preparing to introduce a new coupling feature to USB4STREAM to help with setups where more than two systems are connected via USB4...
+
+### First Linux Patch Appears For Intel Wildcat Lake R
+Sun, 06 Dec 2026 11:15:16 -0500 — https://www.phoronix.com/news/Intel-Wildcat-Lake-R-Linux
+
+The first patch surfaced on the Linux kernel mailing list this week for "Wildcat Lake R". There have been rumors of a Wildcat Lake Refresh launching in 2027 to provide more performance and on the Intel 18A-P process while "Panther Lake R" has also appeared in the Linux kernel in recent months as the rugged version of Panther Lake...
 
 ### Linux 7.5 Finally Updating Zlib DEFLATE Code From The Late 1990s
 Sun, 06 Dec 2026 07:37:16 -0500 — https://www.phoronix.com/news/Linux-7.5-Zlib-Update
@@ -228,16 +198,6 @@ Sat, 05 Dec 2026 10:45:21 -0500 — https://www.phoronix.com/news/Wine-Staging-1
 
 Following yesterday's release of Wine 12.0-RC1, Wine-Staging 12.0-RC1 is now available for this experimental flavor of Wine that carries various extra experimental/testing patches...
 
-### AMD Readies More GFX13/RDNA5 Enablement For Linux 7.5, Other Display Updates
-Sat, 05 Dec 2026 08:05:21 -0500 — https://www.phoronix.com/news/Linux-7.5-Last-AMDGPU
-
-On Friday AMD submitted their last planned batch of feature patches for the AMDGPU kernel graphics driver and AMDKFD kernel compute driver ahead of the upcoming Linux 7.5 merge window. AMD RDNA5 / GFX13 enablement remains one of the main themes for AMDGPU in Linux 7.5 along with various display improvements and fixes...
-
-### Mozilla Releases Updated Llamafile After Three Month Hiatus
-Sat, 05 Dec 2026 06:29:42 -0500 — https://www.phoronix.com/news/Llamafile-0.10.7
-
-One of Mozilla's AI open-source software initiatives has been Llamafile as a means of distributing and running LLMs as a single file that works nicely across hardware and software platforms. It's convenient in making LLMs more accessible to end users, especially new users in an easy execution process, and also for developers. Llamafile releases have become more sporadic over the past year or two, but out this week is now Llamafile 0.10.7...
-
 ## The Register
 
 ### Lisp machines refuse to stay consigned to the parentheses of history
@@ -260,109 +220,99 @@ Sat, 05 Dec 2026 09:24:00 +0000 — https://www.theregister.com/on-prem/2026/12/
 
 Britain's dash to build ever-bigger datacenters is getting a once-over from MPs who want to know whether the country has the electricity and water to spare, and what locals stand to gain from having one on their doorstep. The House of Commons' National Policy Statement for Data Centres Committee has launched a call for evidence as it scrutinizes the government's proposed planning framework for nationally significant datacenter developments. One of the questions MPs are asking is whether the proposed 100 MW threshold for nationally significant datacenter projects is pitched at the right level, and whether the planning rules have enough wriggle room to accommodate new technologies. Only the power available to IT equipment counts toward that threshold, so the juice needed to keep the servers cool doesn't come into it. Smaller datacenters could still be deemed nationally significant in exceptional circumstances. How much electricity these facilities will collectively draw from the grid is on the committee's radar too. MPs are seeking evidence on the implications for grid capacity and electricity bills, particularly in areas where multiple datacenters could be built. Additionally, they are seeking views on what to do with all the waste heat, how much water the facilities will guzzle, and whether existing proposals go far enough to protect wildlife and Green Belt land. The call for evidence comes a week after ministers knocked back calls for a national consultation on the environme
 
-### Attackers batter open source medical record system a day after bugs disclosed
-Fri, 04 Dec 2026 21:50:23 +0000 — https://www.theregister.com/security/2026/12/04/attackers-batter-open-source-medical-record-system-a-day-after-bugs-disclosed/5314810
-
-OpenEMR, an open source electronic medical record system, contained multiple bugs that attackers are exploiting in unpatched versions to steal database credentials and plant webshells. The attacks began just a day after the first vulnerabilities were disclosed. OpenEMR is a free electronic health record (EHR) and medical practice management platform used by around 100,000 medical providers serving more than 120 million patients globally. As such, the system collects a ton of very sensitive personal and protected health information along with patients’ financial and insurance data. Last month, more than 100 CVEs identifying OpenEMR vulnerabilities came to light, and VulnCheck, a CVE Numbering Authority (CNA), disclosed many of these. The vulnerability intelligence shop dropped the first batch on November 8 and the second on November 13, while also deploying vulnerable Docker containers into its honeypot canary network to see what attackers would do with the bugs. “On November 9, the first attacks landed,” VulnCheck chief technology officer Jacob Baines said on Friday. “Over the next 23 days, our canaries recorded more than 1,000 attacks from 12 IPs targeting 8 OpenEMR CVEs (six new CVEs plus two from earlier in 2026).” The vulnerabilities are: CVE-2026-124469 , a critical, 9.4 CVSS-rated SQL injection vulnerability that allows authenticated miscreants to extract patient data and users_secure bcrypt hashes. CVE-2026-124450 , a critical, 9.3-rated broken access control and path 
-
-### Researchers try and pin down exactly how fickle AI is with its changing answers
-Fri, 04 Dec 2026 20:46:21 +0000 — https://www.theregister.com/ai-and-ml/2026/12/04/researchers-try-and-pin-down-exactly-how-fickle-ai-is-with-its-changing-answers/5314777
-
-Computing output is generally expected to be repeatable under identical conditions. Provide the same input repeatedly, and you should expect exactly the same output, though AI models can produce different results under certain circumstances. Andrés Mac Allister, founder and CEO of The SEMQ Group, an AI infrastructure biz, argues that output reproducibility isn't just a desirable feature for corporate AI use - it's a necessity. In an effort to help organizations understand this issue, The SEMQ Group has introduced the AI Reproducibility Index (ARI), a benchmark for assessing the consistency of AI systems. ARI's initial run covers embedding models, which turn input data such as text, images, and audio into vectors so they can be used in applications like semantic search, retrieval-augmented generation (RAG), recommendations, and categorization tasks. SEMQ stands for Symbolic Embedding Multi-Quantization, which is a technique that Mac Allister developed for transforming embeddings into representations that make them less susceptible to variation during execution. In an ARI test evaluating 14 different embedding models – five cloud-hosted and nine self-hosted – the cloud-hosted models performed poorly, apart from one, while the self-hosted models remained consistent, at least when using FP32 precision to represent model weights. Google's model, Gemini Embedding 001, was the only cloud-hosted model that provided 100 percent consistent output during the test . The self-hosted model
-
-### FyshOS 0.1: A first glimpse of Tyde's all-new, all Go desktop
-Fri, 04 Dec 2026 18:33:00 +0000 — https://www.theregister.com/os-platforms/2026/12/04/fyshos-01-a-first-glimpse-of-tydes-all-new-all-go-desktop/5314728
-
-If you want to try Tyde, a new Linux desktop built entirely in Go – and not based on Wayland — FyshOS is for you. FyshOS 0.1 is the first shipping version of a desktop whose development this vulture has been watching for several years. It's an all-new desktop environment that runs on good old X.org, and unlike any other Linux desktop environment that we’ve seen so far, it's built in the Go programming language. Specifically, the environment is built using a Go GUI toolkit called Fyne . As the Fyne GitHub repository shows, its development has commits going back seven years, and it reached version 2.8 in July . Appropriately enough, the desktop environment built on Fyne used to be called FyneDesk, but last month it reached version 0.5 and was renamed Tyde . We’re going into the version numbers for two reasons. Firstly, because while the distro is only at its initial 0.1 release, some of the components underneath are rather more mature, and work has been underway for at least six years – indeed it got to the stage of a demo LiveCD back in 2021. Secondly, it long predates ChatGPT and the rise of LLM coding assistants. FyshOS does include support for an AI assistant called Fathom, which defaults to using Claude as its provider, but while the developers may use LLM assistance, this isn’t another project that’s been prompted into existence. Indeed, the release announcement itself says that there's one main thing in this release that is not in Go or part of the project: The installat
-
-### Latest brain-reading LLM can see into your mind's eye with startling accuracy
-Fri, 04 Dec 2026 18:03:45 +0000 — https://www.theregister.com/ai-and-ml/2026/12/04/latest-brain-reading-llm-can-see-into-your-minds-eye-with-startling-accuracy/5314721
-
-We've seen AIs that can pick out a few sentences from brain scans. But now one promises to identify aspects of what someone is perceiving. Researchers at AI startup Sabi say that they’ve developed an AI model that can, with a feed of electroencephalogram (EEG) data, identify 40 categories of concepts from electrical activity in the brain. No implants needed, either - the system uses electrodes positioned on the scalp. Dubbed Brain-LLM , the specially trained model uses 10-second snippets of EEG data to infer what a person is perceiving at a given moment. It builds on a foundation model trained on 60,000 hours' worth of EEG recordings, with its concept-decoding experiments involving people reading text and watching videos. New data is acquired from electrode caps, and Sabi's EEG codec compresses the brain data into a 4 kbps stream that's then piped into the model for interpretation. To understand how we can intuit particular thoughts from EEGs, it helps to understand a bit about how the brain works. It’s well established that different elements of thought come from different parts of the brain. “A concept like coffee is a pattern of small patches in many regions that light up together, covering what it looks like, how it smells, what you do with it and the word itself,” the researchers gave as one example in their writeup. Greater electrode coverage across a person's scalp can provide a more detailed picture of brain activity, improving the model's ability to decode concepts. 
-
-### Google, Mozilla kicking out P-256 in wake of mystery cryptographic algo weakness
-Fri, 04 Dec 2026 17:02:00 +0000 — https://www.theregister.com/security/2026/12/04/google-mozilla-kicking-out-p-256-in-wake-of-mystery-cryptographic-algo-weakness/5314707
-
-Both Google and Mozilla are turning their backs on P-256 amid rampant speculation about which of the widely used modern cryptographic algorithms is weakened by recent AI discoveries. The two companies issued statements on Thursday saying they are moving away from the P-256 algorithm, although neither company has drawn an explicit link between these moves and the weakness disclosed by intelligence agencies this week . In Google's case, it said by March 15, 2027, Chrome will stop trusting certificate chains that contain root or intermediate certificate authority (CA) keys using P-256, a widely used algorithm based on elliptic curve cryptography (ECC). The Chocolate Factory advised all web operators to request new certificates from their CA that are CNSA 1.0-compliant, which means opting for P-384, RSA-3072, or stronger. Separately, Google recommends enabling a hybrid scheme - those that combine classical and post-quantum cryptography (PQC) - such as X25519MLKEM768 for TLS key exchange, If web operators and CAs fail to upgrade from P-256 by Google’s deadline, Chrome users will be served a full-page warning that their intended destination’s TLS cert is unsafe. The Register asked Google if the announcement was in any way related to this week's disclosures by intelligence agencies , but it did not respond. Mozilla, meanwhile, hinted a little more strongly at the motivation behind its shift in mentality. Its blog cited the recent discoveries related to modern cryptographic systems a
-
-### Microsoft updates Teams with unexpected meeting avoidance feature
-Fri, 04 Dec 2026 16:15:00 +0000 — https://www.theregister.com/saas/2026/12/04/microsoft-updates-teams-with-unexpected-meeting-avoidance-feature/5314612
-
-Microsoft has admitted that a Teams client update has left some users unable to join meetings. The Windows giant began looking into reports of problems early this morning. Users attempting to enter meetings through the desktop client or browser encountered "intermittent failures." The advice for affected customers is "to start a new Teams meeting if their meeting isn't joinable." It took Microsoft just under an hour to find the culprit, although we suspect users accustomed to the company's somewhat creative approach to "quality" beat them to it: "We've determined that a code issue introduced by a recent Microsoft Teams client update is resulting in intermittent impact." Microsoft says it expects the fix to take effect by its next status update, scheduled for 0300 GMT on December 9. The incident is tracked as TM1578723. No rush, then. In the meantime, Microsoft suggests creating a new meeting – presumably hoping the next one proves more joinable. Microsoft has a bit of a habit of making updates that break things in its cloud. A bug that stops users from joining online meetings strikes at the very heart of what Teams does. Then again, it also allows those users to skip gatherings that could have been an email. Redmond reportedly declared a "code red" after an outage that disrupted Exchange Online and laid bare shortcomings in the company's engineering and crisis management. The quality problems aren't confined to the cloud. Windows updates have long needed emergency fixes of th
-
-### Your coding agents are burying you in pull requests. Now what?
-Fri, 04 Dec 2026 16:00:00 +0000 — https://www.theregister.com/ai-and-ml/2026/12/04/partner-content-your-coding-agents-are-burying-you-in-pull-requests-now-what/5312571
-
-AI coding agents are helping developers take on more features and fixes, but what happens after the agent finishes its turn? Does a colleague still have to read every pull request (PR), check what changed, and manually test each new flow? If so, the time you saved writing code gets spent waiting for someone to validate it. Asking senior engineers to work through a bigger pile of PRs will only get your team so far. How much bigger is the pile getting? CodeRabbit tracked the same 20,000 developers for a year and found their PR volume increased 128 percent, as The Pragmatic Engineer reported. DX’s Q3 2026 research shows the same strain on review. Organizations generating at least 80 percent of their code with AI waited a median of 82 minutes for a first review, compared with a 40-minute wait at organizations in the 20 percent to 40 percent range. You could ask the coding agent to review its own work, but that amounts to self-review, without the independent scrutiny you'd expect before shipping a colleague's code. Specialized code review agents typically produce better reviews because they use a dedicated harness, the system around a model that controls its instructions, tools, context, and workflow. A coding agent's harness is built to write and change code, while a review agent's is built to investigate the implementation and check findings before reporting them. CodeRabbit is the governance layer for agentic software, built around a dedicated review agent that fixes bugs befor
-
-### Good news, everyone! Fortnite on Linux is in beta
-Fri, 04 Dec 2026 15:42:11 +0000 — https://www.theregister.com/os-platforms/2026/12/04/good-news-everyone-fortnite-on-linux-is-in-beta/5314701
-
-The real news here is that Epic Games gets its anti-cheating tools working… with serious requirements in terms of Secure Boot, a digitally signed kernel, and much more. Epic Games titles its announcement that the Windows version of Fortnite is on its way to Linux to lead with the tech that enabled this: EAC Linux v2 Brings Fortnite to Linux in Beta . In other words, this isn't really about video games at all. It's really about the background tools that make sure you're not up to anything naughty – everyday reality on Windows, but coming soon to the OS that was once considered the hackers' playground. "EAC" stands for Easy Anti-Cheat, and that was the real bottleneck there. Back in mid-October, Epic Games announced that it was working on upgrading EAC for Windows games on Linux , and it started showing results earlier this week with a beta of Fortnite on Linux. We know, The Register says it's an enterprise tech news publication , and you might be wondering what Fornite is and how it's relevant – but it genuinely is. Fortnite is a free-to-play game, so it doesn't show up in the bestseller charts, but even so, it's pretty big: DemandSage reckons it's number seven in the top ten most-played games. CBR (which formerly stood for Comic Book Resources ) puts it at number six . As we write, 1.6 million people are online playing . Fortnite may be free, but it is big business. (If you're wondering who or what Epic Games is, it's the company behind the infamous Unreal games engine; in 20
-
 ## Engadget
 
-### How to stop Outlook from syncing your personal data to Microsoft Cloud
-Sun, 06 Dec 2026 13:45:00 +0000 — https://www.engadget.com/2333475/stop-outlook-from-syncing-to-microsoft-cloud/
+### 4 ways to make your old iPad feel faster
+Sun, 06 Dec 2026 22:30:00 +0000 — https://www.engadget.com/2334804/ways-make-old-ipad-feel-faster/
 
-Keeping your information off of Microsoft Cloud servers when you use Outlook is doable, for the most part. Here's how.
+Your older iPad might be a bit slower, but it doesn't have to be painfully slow when you put a few tips into practice.
 
-### How to cast any device to your Google TV
-Sun, 06 Dec 2026 13:30:00 +0000 — https://www.engadget.com/2333320/how-to-cast-devices-google-tv/
+### 5 cool apps you should try out on your iPhone Duo
+Sun, 06 Dec 2026 22:15:00 +0000 — https://www.engadget.com/2334619/iphone-duo-cool-apps-to-try/
 
-Use this guide to cast from Android, iPhone, iPad or Chrome to a Google TV. It covers Wi-Fi requirements, app casting, screen mirroring and Cast settings.
+Apple's first foldable is only as good as its software. These five iPhone Duo apps go beyond bigger layouts to make the most of the hinge and inner screen.
 
-### 11 iOS features that will help you get the most out of your iPhone
-Sun, 06 Dec 2026 13:15:00 +0000 — https://www.engadget.com/2330836/ios-features-get-most-out-of-iphone/
+### This Pixel Camera feature will make sure you look your best in every photo
+Sun, 06 Dec 2026 22:00:00 +0000 — https://www.engadget.com/2334468/google-pixel-best-take-camera-feature/
 
-iOS hides so many tips and little features that it's easy to lose track of them all. These are some every iPhone owner should know about.
+Getting you or your friends to look your best in a photo can require a ton of retakes, but Google's Pixel phones have a clever AI-powered solution.
 
-### How to use portable solar panels to charge your laptop and other devices
-Sun, 06 Dec 2026 13:15:00 +0000 — https://www.engadget.com/2333012/how-to-charge-laptop-devices-with-portable-solar-panels/
+### 4 ways to test your PC's power supply and find out if it's failing
+Sun, 06 Dec 2026 21:45:00 +0000 — https://www.engadget.com/2334454/how-to-test-your-pc-power-supply/
 
-Heading off the grid with a laptop in tow? Portable solar panels can help keep it powered, though there's more to it than plugging in and hoping for sun.
+You can't always rely on symptoms to figure out whether you have a faulty PSU or some other component has failed, so these PSU tests can be very useful.
 
-### How to rename a Bluetooth device on your iPhone, iPad and Mac
-Sun, 06 Dec 2026 01:30:00 +0000 — https://www.engadget.com/2333440/how-to-rename-bluetooth-device-on-iphone-ipad-mac/
+### Why do TVs use HDMI instead of DisplayPort?
+Sun, 06 Dec 2026 21:30:00 +0000 — https://www.engadget.com/2334573/why-tvs-use-hdmi-not-displayport/
 
-Long and confusing Bluetooth device names don't help anyone. Rename your devices on Apple hardware to keep track of what's connected.
+Wondering why your new TV uses HDMI instead of DisplayPort? Here is why HDMI maintains its iron grip on the living room entertainment market.
 
-### How long do solar batteries usually last?
-Sun, 06 Dec 2026 01:00:00 +0000 — https://www.engadget.com/2332945/how-long-solar-batteries-last/
+### How Google Maps uses AI to forecast traffic
+Sun, 06 Dec 2026 21:15:00 +0000 — https://www.engadget.com/2334483/how-google-maps-uses-ai-for-traffic/
 
-How many years can you really expect from a solar battery? Get the lowdown on lifespan, warranties and the signs it's time for a replacement.
+Google Maps' ability to predict traffic and suggest alternate routes on the fly unsurprisingly relies on the firm's AI smarts. Here's how it all comes together.
 
-### Common problems with Fitbit devices and how to fix them
-Sun, 06 Dec 2026 00:45:00 +0000 — https://www.engadget.com/2333051/fitbit-common-problems-how-to-fix-them/
+### The downsides of switching from Fitbit to Apple Watch
+Sun, 06 Dec 2026 21:00:00 +0000 — https://www.engadget.com/2334456/downsides-switching-from-fitbit-to-apple-watch/
 
-Your Fitbit can hit snags at the worst possible moment. Learn about the most common trouble spots and what to try before you call it quits for good.
+The Apple Watch is an impressive, do-it-all smartwatch with fitness tracking features, but it might not be a straightforward replacement for your Fitbit.
 
-### 5 Android phones that outlast the iPhone 18 Pro on battery life
-Sun, 06 Dec 2026 00:30:00 +0000 — https://www.engadget.com/2332127/androids-with-better-battery-life-than-iphone-18-pro/
+### Broadband speeds in 2001 vs 2026: How much faster are they 25 years later?
+Sun, 06 Dec 2026 20:45:00 +0000 — https://www.engadget.com/2331672/broadband-speeds-how-much-faster-2021-vs-2026/
 
-Apple's latest Pro iPhone is no slouch when it comes to battery life, but it's still no match for some Chinese flagships and one budget Motorola.
+We're used to getting hundreds of megabits per second from our broadband internet now, but what were things like at the turn of the millennium?
 
-### 10 fun tiny gadgets you've probably never heard of
-Sun, 06 Dec 2026 00:15:00 +0000 — https://www.engadget.com/2330826/tiny-gadgets-you-never-heard-of/
+### How to clear the cache on Instagram
+Sun, 06 Dec 2026 20:30:00 +0000 — https://www.engadget.com/2334032/how-to-clear-cache-instagram/
 
-Tiny tech is great for saving space, and it's amazing what companies can pack into such small packages.
+If unchecked long enough, Instagram can eat up many gigabytes of storage. Here's how to clear IG's cache and that of its built-in web browser.
 
-### What is a solar inverter and how does it work?
-Sun, 06 Dec 2026 00:00:00 +0000 — https://www.engadget.com/2332825/what-is-solar-inverter-how-works/
+### Why you should never dock your Nintendo Switch 2 without a screen protector
+Sun, 06 Dec 2026 20:15:00 +0000 — https://www.engadget.com/2334412/nintendo-switch-2-docking-without-screen-protector-warning/
 
-Your solar panels can't power your home on their own. Learn what a solar inverter does and why it matters for your system's output and safety.
+The Switch 2 is a big upgrade over the original model, but can still fall victim to scratches in a similar way.
 
-### How to resize and annotate an image on Mac Preview
-Sat, 05 Dec 2026 23:45:00 +0000 — https://www.engadget.com/2332637/resize-and-annotate-image-on-mac-preview/
+### Don't throw away your old security cameras – use them to deter burglars instead
+Sun, 06 Dec 2026 20:00:00 +0000 — https://www.engadget.com/2334399/dont-throw-away-old-security-cameras-use-deter-burglars/
 
-If you're using a Mac and need to do some basic image editing, it's likely that you can accomplish it right in the Preview app.
+Making your home an unlikely burglary target involves several layers, which decommissioned cameras can be a part of.
 
-### Clear cache vs. clear storage on Android: What's the difference?
-Sat, 05 Dec 2026 23:30:00 +0000 — https://www.engadget.com/2332531/clear-cache-vs-clear-storage-android/
+### What the different cloud icons mean on your Mac files
+Sun, 06 Dec 2026 19:45:00 +0000 — https://www.engadget.com/2334385/cloud-icons-on-mac-files-meaning/
 
-You can clear data for Android apps in two different ways, but be sure you understand what you're erasing before you do.
+Apple doesn't do a great job of explaining what all the cloud icons mean in Finder, but they give you important clues about the cloud status of your files.
 
 ## TechCrunch
+
+### Vibe-coding startup Anything shuts down its AI app builder a year after reaching $100M valuation
+Sun, 06 Dec 2026 21:42:49 +0000 — https://techcrunch.com/2026/12/06/vibe-coding-startup-anything-shuts-down-its-ai-app-builder-a-year-after-reaching-100m-valuation/
+
+Anything is recommending that its app-building customers migrate to rival Replit.
+
+### SNL lampoons the ‘bipartisan whoopass’ of Jensen Huang’s Senate hearing
+Sun, 06 Dec 2026 21:03:40 +0000 — https://techcrunch.com/2026/12/06/snl-lampoons-the-bipartisan-whoopass-of-jensen-huangs-senate-hearing/
+
+This was probably inevitable.
+
+### Attorney General Todd Blanche doesn t think Nvidia committed any crimes
+Sun, 06 Dec 2026 20:29:22 +0000 — https://techcrunch.com/2026/12/06/attorney-general-todd-blanche-doesnt-think-nvidia-committed-any-crimes/
+
+The U.S. attorney general appeared on multiple Sunday news shows to defend Nvidia.
+
+### TechCrunch Mobility: Motional CEO on Zoox, AI, and Hyundai s role in scaling robotaxis
+Sun, 06 Dec 2026 17:05:00 +0000 — https://techcrunch.com/2026/12/06/techcrunch-mobility-motional-ceo-on-zoox-ai-and-hyundais-role-in-scaling-robotaxis/
+
+Welcome back to TechCrunch Mobility, your hub for the future of transportation and, now more than ever, the role AI is playing in it.
+
+### Pangram CEO says we should ‘not pretend’ its AI detector is ‘infallible’
+Sun, 06 Dec 2026 16:32:36 +0000 — https://techcrunch.com/2026/12/06/pangram-ceo-says-we-should-not-pretend-its-ai-detector-is-infallible/
+
+Even Pangram CEO Max Spero thinks that it’s a mistake to treat the startup’s AI detection tool as “infallible.”
+
+### Done obsessing over Spotify Wrapped? Meet the copycats
+Sun, 06 Dec 2026 16:00:00 +0000 — https://techcrunch.com/2026/12/06/done-obsessing-over-spotify-wrapped-meet-the-copycats/
+
+Once you're done obsessing over Spotify Wrapped 2026, and that mysterious audio twin of yours, here are other copycats to check out.
 
 ### OpenAI and Anthropic say newfound cryptography vulnerabilities ‘aren’t an immediate threat’
 Sat, 05 Dec 2026 20:22:40 +0000 — https://techcrunch.com/2026/12/05/openai-and-anthropic-say-newfound-cryptography-vulnerabilities-arent-an-immediate-threat/
@@ -393,34 +343,4 @@ Pebble's Index 01 can take good notes and reminders, even if you don't use AI.
 Sat, 05 Dec 2026 15:18:36 +0000 — https://techcrunch.com/2026/12/05/8-more-iphone-duo-apps-that-put-its-foldable-screen-to-good-use/
 
 With 400,000 apps now optimized for the iPhone Duo, indie developers continue to surprise us with creative uses for Apple's foldable.
-
-### In new SEC filing, Nvidia faults its own bosses as Huang probe continues
-Sat, 05 Dec 2026 01:29:08 +0000 — https://techcrunch.com/2026/12/04/in-new-sec-filing-nvidia-faults-its-own-bosses-as-huang-probe-continues/
-
-Explaining why its quarterly report is late, the company pointed to a problem with the "tone at the top."
-
-### OpenAI s annualized revenue reportedly hovers at $50B
-Sat, 05 Dec 2026 00:14:47 +0000 — https://techcrunch.com/2026/12/04/openais-annualized-revenue-reportedly-hovers-at-50b/
-
-Revenue was reportedly stagnant for the quarter, but the company also had a billing issue with its two new frontier models, it said, and ad revenue may be improving.
-
-### Yo is back to remind us of a time when the internet was fun
-Fri, 04 Dec 2026 22:22:13 +0000 — https://techcrunch.com/2026/12/04/yo-is-back-to-remind-us-of-a-time-when-the-internet-was-fun/
-
-Yo, the once-viral one-word messenger from 2014 gets a modern reboot with end-to-end encryption, widgets, and more.
-
-### TSMC adds $100B to Arizona factory because everyone is thirsty for chips
-Fri, 04 Dec 2026 22:07:35 +0000 — https://techcrunch.com/2026/12/04/tsmc-adds-100b-to-arizona-factory-because-everyone-is-thirsty-for-chips/
-
-You want chips? TSMC is going to pour another $100 billion into its new Arizona chip factory.
-
-### OpenAI is restricting its independent evaluators, Apollo Research exec says
-Fri, 04 Dec 2026 21:02:42 +0000 — https://techcrunch.com/2026/12/04/openai-is-restricting-its-independent-evaluators-apollo-research-exec-says/
-
-OpenAI's pilot for hosting independent evaluators in its lab is already running into complaints.
-
-### India gives global startup investors a clearer tax playbook after Tiger Global setback
-Fri, 04 Dec 2026 20:51:06 +0000 — https://techcrunch.com/2026/12/04/india-gives-global-startup-investors-a-clearer-tax-playbook-after-tiger-global-setback/
-
-Months of industry lobbying have led to clarity on how overseas investors claim tax treaty benefits in India.
 

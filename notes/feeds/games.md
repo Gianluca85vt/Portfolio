@@ -1,4 +1,4 @@
-# Games — harvested 2026-12-06T13:56:53.030Z
+# Games — harvested 2026-12-06T22:56:26.850Z
 
 ## Eurogamer
 
@@ -17,63 +17,25 @@ Sat, 05 Dec 2026 08:00:00 +0000 — https://www.eurogamer.net/what-weve-been-pla
 
 Remember, remember, the fifth of December. I think it goes like that? Don't at me. Welcome back to our regular feature where we say a bit about the games we've been playing! This week, Bertie continues to admire GTA 6 - especially its ridiculous setpieces; and Dom posits that Monster Hunter is - and perhaps always will be to them - a handheld game. Read more
 
-### Crusader Kings 3 game director admits he used AI to help write new scenes that "did not meet our quality standards"
-Fri, 04 Dec 2026 20:08:50 +0000 — https://www.eurogamer.net/crusader-kings-3-director-ai-new-scenes
-
-Crusader Kings 3 's Silk and Silver update recently went live with some events that were written using AI, which sparked backlash from the acclaimed strategy game's playerbase. Game director Alexander Oltner has now said the scenes in question were handled by him, they're being removed, and the studio is making sure future updates are reviewed by several developers. Read more
-
-### GTA 6 players manage to boundary break into the zombie minigame, and some fans reckon it looks a lot like Liberty City
-Fri, 04 Dec 2026 19:12:30 +0000 — https://www.eurogamer.net/gta-6-liberty-city-zombie-minigame
-
-GTA 6 players have managed to break into a map housing the crime fest's playable zombie minigame, and what they've found is an area that seems almost too detailed and too similar to Liberty City for a simple, fleeting side activity. Read more
-
-### A Marvel's Wolverine update expands the game's combat, adds permadeath, introduces a beefy boss rush trial, and much more
-Fri, 04 Dec 2026 17:58:20 +0000 — https://www.eurogamer.net/marvels-wolverine-update-combat-permadeath-boss-rush
-
-The lukewarm and often divisive reaction to Marvel's Wolverine hasn't deterred developer Insomniac Games . A new update has now taken a few swipes at the game's combat and introduced several fresh ways to play. Read more
-
-### Invention that makes Lego PlayStation sets play actual PlayStation games reaches goal on Kickstarter
-Fri, 04 Dec 2026 16:57:40 +0000 — https://www.eurogamer.net/play-games-on-lego-playstation-brickstation-kickstarter
-
-The biggest drawback of the Lego PlayStation kit released earlier this year is that for all it looks like the real thing, it doesn't play games. But a new invention called BrickStation allows you to change that. Read more
-
-### Two years after losing its developer and being indefinitely delayed, Prison Architect 2 resurfaces with a new release window - and yet another developer
-Fri, 04 Dec 2026 16:26:50 +0000 — https://www.eurogamer.net/prison-architect-2-indefinite-delay-finally-release-date
-
-Two years after Paradox Interactive announced an indefinite delay for Prison Architect 2, the publisher has revealed its long-in-the-works management sequel will finally launch in "spring" 2027. It's also confirmed the project has shifted developer once more, meaning it's now been in the hands of three known studios since its inception. Read more
-
-### PUBG creator Brendan Greene's studio PlayerUnknown Productions has filed for bankruptcy
-Fri, 04 Dec 2026 15:48:30 +0000 — https://www.eurogamer.net/brendan-greene-playerunknown-productions-brankruptcy
-
-The dream of remaking the internet appears to be over: PUBG creator Brendan Greene's studio PlayerUnknown Productions has declared bankruptcy. Read more
-
-### Dressmaker review
-Fri, 04 Dec 2026 14:12:10 +0000 — https://www.eurogamer.net/dressmaker-review
-
-I've been fussing in the moonlight over my silk flowers. I'd like to trail their prosecco petals down the neck of my newest dress, but I don't know if Marie would find the style too lachrymose for what's meant to be a romantic Spring Fete. I'm always facing these issues of time and taste as I play the made-to-order fashion sim Dressmaker, but they never deter me. Actually, they're part of the Christmas gift euphoria Dressmaker makes me feel - I haven't experienced this since my nightly routine of playing browser dress-up games in the early 00s. But, even then, no other game has quite captured the creative tension and subsequent eureka moment of meticulously putting an outfit together like Dressmaker. Read more
-
 ## GamesIndustry.biz
 
-### "They're making entertainment in a factory, not a studio" – veteran execs Bing Gordon and Danny Bilson on AI tools, education, and the benefits of the Hollywood model
-Fri, 04 Dec 2026 17:05:00 +0000 — https://www.gamesindustry.biz/theyre-making-entertainment-in-a-factory-not-a-studio-veteran-execs-bing-gordon-and-danny-bilson-on-ai-tools-education-and-the-benefits-of-the-hollywood-model
-
-There are very few people who have been in the games industry as long as Bing Gordon, chiefly because he's been here for almost as long as it has existed: he joined Electronic Arts shortly after it was founded in 1982 and left as its chief creative officer in 2008, moving into venture capital and holding a series of director roles at firms ranging from Amazon to Nex . Read more
-
-### 45% of UK children spend money on loot boxes according to government research; four-point plan implemented to strengthen safeguards
-Fri, 04 Dec 2026 15:12:20 +0000 — https://www.gamesindustry.biz/45-of-uk-children-spend-money-on-loot-boxes-according-to-government-research-four-point-plan-implemented-to-strengthen-safeguards
-
-The UK Department for Digital, Culture, Media and Sport (DCMS) has called on the games industry to strengthen safeguards for loot boxes after research found existing protections "have not been fully effective." Read more
-
-### Activision acquires Methodical Games to lead development on next Halo title
-Fri, 04 Dec 2026 14:15:50 +0000 — https://www.gamesindustry.biz/activision-acquires-methodical-games-to-lead-development-on-next-halo-title
-
-Activision has acquired Raleigh-based Methodical Games for an undisclosed sum to lead development of the next Halo title. Read more
+_Nothing in the last 48 hours._
 
 ## VG247
 
 _Nothing in the last 48 hours._
 
 ## Push Square
+
+### Silver Palace s Resident Evil-Inspired Gothic Multiplayer Mode Fully Revealed for PS5
+Sun, 06 Dec 2026 14:30:00 GMT — https://www.pushsquare.com/news/2026/12/silver-palaces-resident-evil-inspired-gothic-multiplayer-mode-fully-revealed-for-ps5
+
+Coming free in a future update. Silver Palace is a Victorian open world RPG that’s launching on 14th December for PS5, and you can read my full report on its pre-launch blowout through here . However, you may recall at Gamescom earlier this year, Elementa teased a Resident Evil -inspired online multiplayer mode for the title. Read the full article on pushsquare.com
+
+### This Is Your Next Free PS5 RPG Obsession
+Sun, 06 Dec 2026 14:00:00 GMT — https://www.pushsquare.com/news/2026/12/this-is-your-next-free-ps5-rpg-obsession
+
+Fairy tale fun. Silver Palace is capping off an extremely busy year for new PS5 releases, but it looks like it’s going to help 2026 go out with a bang. It’s coming out on 14th December. I briefly played this upcoming free-to-play RPG earlier in the year and was a little underwhelmed by its similarities to other titles in the genre. Read the full article on pushsquare.com
 
 ### These 15+ PS5 Games Will Be Delisted in December 2026
 Sun, 06 Dec 2026 01:00:00 GMT — https://www.pushsquare.com/news/2026/12/these-15plus-ps5-games-will-be-delisted-in-december-2026
@@ -125,128 +87,120 @@ Sat, 05 Dec 2026 00:30:00 GMT — https://www.pushsquare.com/news/2026/12/jak-an
 
 Jak for good? Wow, it’s been 25 years since Jak & Daxter: The Precursor Legacy . Naughty Dog’s classic PS2 platformer may not have had the cultural impact of Crash Bandicoot or the longevity of Ratchet & Clank , but it’s still a great game. I personally think the franchise peaked with its first instalment, as I don’t love its sequels. Read the full article on pushsquare.com
 
-### Hardware Review: PlayStation Pulse Wireless Headset - Essential PS5 Accessory Punches Above Its Weight
-Fri, 04 Dec 2026 19:00:00 GMT — https://www.pushsquare.com/features/hardware-review-playstation-pulse-wireless-headset-essential-ps5-accessory-punches-above-its-weight
-
-Finger on the Pulse. The new PlayStation Pulse Wireless Headset is a sequel of sorts to the PlayStation Pulse Elite from 2024. It is the cheaper of two models (the other being the Pulse Edge), and promises superior sound quality without the meaty price tag. I’ve been testing these over the last few weeks to nail down whether they are the entry-level headphones you should consider, so let’s get into it. Read the full article on pushsquare.com
-
-### Poll: Vote for Your PS5 Game of the Year 2026
-Fri, 04 Dec 2026 17:00:00 GMT — https://www.pushsquare.com/features/poll-vote-for-your-ps5-game-of-the-year-2026
-
-Help decide Push Square's GOTY. Our Game of the Year coverage on Push Square begins right here, right now, with one of the most important parts of the whole thing: the community poll. Longtime readers will know that this is where you get to have your say in our official Game of the Year rankings. Your votes really do matter, as they're counted alongside our own. Read the full article on pushsquare.com
-
 ## Game Developer
 
-### Developers using Godot Engine can now port to console without going through W4 Games
-Fri, 04 Dec 2026 18:09:10 GMT — https://www.gamedeveloper.com/programming/godot-foundation-can-now-do-console-porting-without-going-through-w4
-
-W4 Games has donated its console porting technology to the Godot Foundation, which will make its console porting tools available for free.
-
-### PlayerUnknown Productions, from PUBG: Battlegrounds creator Brendan Greene, files for bankruptcy
-Fri, 04 Dec 2026 17:00:06 GMT — https://www.gamedeveloper.com/business/playerunknown-productions-from-pubg-creator-brendan-greene-files-for-bankruptcy
-
-The independent studio started by Greene after PUBG's success appears to have filed for bankruptcy and subsequently closed down.
+_Nothing in the last 48 hours._
 
 ## VGC
 
-### GTA 6 Full Sahara Driver secret mission walkthrough
-Fri, 04 Dec 2026 17:27:10 +0000 — https://www.videogameschronicle.com/guide/gta-6-sahara-driver-secret-mission-walkthrough/
+### GTA 6 Power Play walkthrough: How to get the $40,000
+Sun, 06 Dec 2026 22:03:42 +0000 — https://www.videogameschronicle.com/guide/gta-6-power-play-walkthrough-how-to-get-the-40000/
 
-How to become a Sahara Delivery Driver in Grand Theft Auto 6… Source
+Here's how to complete Power Play in GTA 6… Source
 
-### Grand Theft Auto 6 complete walkthrough hub
-Fri, 04 Dec 2026 17:00:06 +0000 — https://www.videogameschronicle.com/guide/grand-theft-auto-6-complete-walkthrough-hub/
+### GTA 6 Child s Play mission walkthrough: How to rescue Rafa and deal with Gustavo
+Sun, 06 Dec 2026 20:02:50 +0000 — https://www.videogameschronicle.com/guide/gta-6-childs-play-walkthrough/
 
-Everything you need to know to complete GTA 6… Source
+Here's how to rescue Rafa, escape the kidnappers, chase Gustavo and earn the Family Matters trophy… Source
 
-### GTA 6 Frampton Islands Bunker Code: How to open the bunker and Easter egg explained
-Fri, 04 Dec 2026 16:08:57 +0000 — https://www.videogameschronicle.com/guide/gta-6-frampton-islands-bunker-code/
+### Should You Shoot Gustavo in GTA 6? Kill or Spare Choice Explained
+Sun, 06 Dec 2026 20:02:39 +0000 — https://www.videogameschronicle.com/guide/should-you-shoot-gustavo-in-gta-6/
 
-How to open the Frampton Islands bunker… Source
+Here's what happens if you shoot Gustavo or don't in GTA 6… Source
 
-### GTA 6 The Final Flush questline walkthrough: Get a permanent stamina upgrade
-Fri, 04 Dec 2026 16:00:04 +0000 — https://www.videogameschronicle.com/guide/gta-6-the-final-flush-guide/
+### GTA 6 Amateur Hour mission walkthrough
+Sun, 06 Dec 2026 19:24:08 +0000 — https://www.videogameschronicle.com/guide/gta-6-amateur-hour-walkthrough/
 
-Meet Dr Merle and complete The Final Flush… Source
-
-### GTA 6: Ocelot Jugular vehicle location
-Fri, 04 Dec 2026 15:30:06 +0000 — https://www.videogameschronicle.com/guide/gta-6-ocelot-jugular-vehicle-location/
-
-How to find an Ocelot Jugular that respawns over time in Grand Theft Auto 6… Source
-
-### GTA 6: Gang Panther location, secret Unique Animal
-Fri, 04 Dec 2026 15:04:00 +0000 — https://www.videogameschronicle.com/guide/gta-6-gang-panther-location-secret-unique-animal/
-
-How to find the Beaded Leonida Panther and more loot in Grand Theft Auto 6… Source
-
-### Fanatical’s Build Your Own Mega Bento Bundle lets you pick up to 30 anime-inspired games for as low as $0.95 each
-Fri, 04 Dec 2026 14:47:38 +0000 — https://www.videogameschronicle.com/news/fanaticals-build-your-own-mega-bento-bundle-lets-you-pick-up-to-30-anime-inspired-games-for-as-low-as-0-95-each/
-
-Games include Until Then and the Gal Gun series… Source
-
-### Podcast: The Game Informer vault belongs in a museum
-Fri, 04 Dec 2026 14:12:02 +0000 — https://www.videogameschronicle.com/blog/podcast/podcast-the-game-informer-vault-belongs-in-a-museum/
-
-Plus: Kojima's next game will move you… Source
-
-### Amazon Prime s six free games for December include Warhammer 40,000 Space Marine
-Fri, 04 Dec 2026 14:03:19 +0000 — https://www.videogameschronicle.com/news/amazon-primes-six-free-games-for-december-include-warhammer-40000-space-marine/
-
-Amazon Prime subscribers can claim the games to keep via its Luna service… Source
+Here's how to complete Amateur Hour in GTA 6… Source
 
 ## Polygon
 
-### All 8 Dungeon Crawler Carl Books Ranked (by Their Goodreads Score)
-Sun, 06 Dec 2026 13:08:18 GMT — https://www.polygon.com/dungeon-crawler-carl-best-books-ranked-by-their-goodreads-score/
+### Apple TV’s Masterclass Satire Series Is So Good, Even Its Weakest Episode Is a Masterpiece
+Sun, 06 Dec 2026 21:00:18 GMT — https://www.polygon.com/apple-the-studio-missing-reel-worst-episode/
 
-Matt Dinniman's Dungeon Crawler Carl takes one of fantasy's oldest setups and throws it into a blender with reality television, apocalyptic horror, and video game logic, creating a series that has evolved into one of the biggest breakout hits in modern speculative fiction. The premise is fairly simple, starting with a fight for survival inside an alien-dominated game show that escalates into a sprawling saga of bizarre monsters, convoluted mechanics, and a talking cat with an ego to match.
+Apple TV has earned a sterling reputation as a streaming service . It racked up the most wins of any network at the 2026 Emmys for a mix of programs, including the tense spy drama Slow Horses , the twisty sci-fi show Pluribus , and the horror comedy Widow’s Bay . It also set a record at the 2025 Primetime Emmy Awards for the most nominations ever for a comedy debut and the most wins for a comedy in a single season. That accomplishment came from a show that’s so good, even its weakest episode is still a masterpiece.
 
-### Forgotten Realms Creator’s New D&D Book Is a Return to Form
-Sun, 06 Dec 2026 12:00:18 GMT — https://www.polygon.com/dnd-forgotten-realms-guide-to-the-dalelands-ed-greenwood-review-interview/
+### Violent Night 3’s Potential Setting Could Finally Reveal the Franchise’s Biggest Mystery
+Sun, 06 Dec 2026 20:00:17 GMT — https://www.polygon.com/violent-night-3-story-setting-teasers/
 
-If you have played Dungeons & Dragons before, there is a good chance that you have ventured into the Forgotten Realms at least once. The setting created by Ed Greenwood is without a doubt the most popular among the many worlds in the D&D multiverse. In it, countless players have explored popular locations like Baldur’s Gate, Waterdeep, and the Dalelands.
+The action comedy Violent Night is about Santa Claus saving a family from a gang of deadly mercenaries. While the movie was released just a few years ago, the original idea was developed decades earlier, when screenwriters Josh Miller and Patrick Casey were still in high school. “We and our friends had a cable access show in high school back in Bloomington, Minnesota — this was long before YouTube ,” Miller tells Polygon. “One of our episodes was basically this movie. Terrorists took over our TV studio and Santa landed on the roof to give us all presents, only to discover us prisoners.”
 
-### 6 Perfect Star Trek Episodes That Prove Patrick Stewart Was Born to Play Picard
-Sun, 06 Dec 2026 11:06:17 GMT — https://www.polygon.com/star-trek-best-patrick-stewart-picard-episodes/
+### New Switch 2 Game Finally Puts the Console’s Most Overlooked Feature to Use
+Sun, 06 Dec 2026 19:01:21 GMT — https://www.polygon.com/mouse-work-impressions-switch-2/
 
-Even more significant than the amount of Star Trek in which Stewart appeared was the quality. Kirk is in many ways a classic pulp action hero. He faces conflicts head-on , never afraid to throw a punch or flirt with a sexy alien. Picard represents a different form of masculinity, valuing compassion, knowledge, and communication above all else. He is an endlessly patient father figure to his crew and to generations of Star Trek viewers, embodying one of the most beautiful visions of what the future could look like.
+When Nintendo first announced that the Switch 2’s Joy-cons could be used like computer mice , two thoughts crossed my mind. One was that it would surely be another in a long line of Nintendo gimmicks used sparingly in a handful of first-party games. The other was that some indie developer was going to have a field day with the feature.
 
-### 9 Best Books From the 21st Century That Hooked Me From the Opening Chapter
-Sun, 06 Dec 2026 11:00:17 GMT — https://www.polygon.com/best-books-21st-century-hooked-me-opening-chapter/
+### 28 Years Later, Paramount's Near-Perfect Sci-Fi Classic is Officially Free on Streaming
+Sun, 06 Dec 2026 18:00:19 GMT — https://www.polygon.com/star-trek-insurrection-underrated-next-generation-movie/
 
-Some books take a while to find their footing, asking you to settle into their worlds before the story really gets going. Others grab you by the collar almost immediately, dropping you into a murder mystery, a desperate fight for survival, or a strange environment that makes you question reality itself . I'm always drawn to the latter. There's something special about a novel that can pull you into its story almost immediately and make you forget about everything else within its first few chapters.
+When a popular television series makes the jump to the big screen, there's an expectation that everything needs to be bigger. The action sequences become more elaborate, the villains become more formidable, and the stakes are considerably higher. But sometimes, in the pursuit of making a blockbuster, filmmakers can lose sight of what made a television series so appealing in the first place.
 
-### 11 Classic 'Calvin and Hobbes' Christmas Comics That Still Capture the Magic of the Holidays
-Sun, 06 Dec 2026 10:00:17 GMT — https://www.polygon.com/calvin-and-hobbes-best-christmas-comics/
+### Power Rangers' 2019 Fighting Game Is Going Offline This Month
+Sun, 06 Dec 2026 17:37:51 GMT — https://www.polygon.com/power-rangers-battle-for-the-grid-delisted/
 
-If you want to get that warm Christmas feeling from a newspaper comic strip , Peanuts is probably your best bet. Even apart from the TV special A Charlie Brown Christmas , Charles Schulz used his daily comic strip to make the most of the holiday for 50 years straight. After that, I’d say Garfield is the way to go. A Garfield Christmas is also a nostalgic TV special, and Jim Davis usually puts a bit of Garfield’s cynicism aside for the holiday. Plus, Garfield’s vast array of merchandise includes a number of ornaments and other Christmas decor.
+On Dec. 4, Power Rangers: Battle for the Grid was suddenly delisted from the digital storefronts it was available on. This comes ahead of the Marvel vs. Capcom-like Power Rangers fighting game's online servers going offline later this month.
 
-### Calvin and Hobbes' Best Babysitter Quote Is Still Among the Funniest in Comic Strip History
-Sun, 06 Dec 2026 09:00:18 GMT — https://www.polygon.com/calvin-and-hobbes-best-rosalyn-quote-babysitter/
+### GTA 6 Proves More Games Need to Embrace Failure
+Sun, 06 Dec 2026 17:00:17 GMT — https://www.polygon.com/gta-6-mission-failure-shark-breakfast-run/
 
-Batman has the Joker, Superman has Lex Luthor, Captain America has the Red Skull, and 6-year-old Calvin’s avowed arch-nemesis is Rosalyn, the diabolical babysitter who makes him go to bed at 6:30.
+I didn’t mean for it to happen. But I was locked in on the steady stream of pings coming from my metal detector. Beneath the silt-covered shipwreck, more glittering treasures beckoned, even though the terrified shouts above me strongly suggested time was running out. Oh well. If I failed the mission and didn’t rescue the boozy bachelor party boys from that shark in time, I’d know precisely where to find this last cache of booty when I inevitably had to redo the sequence from an earlier checkpoint.
 
-### When Will 'Godzilla Minus Zero' Come to Streaming, Blu-ray, and DVD?
-Sun, 06 Dec 2026 09:00:18 GMT — https://www.polygon.com/godzilla-minus-zero-movie-streaming-release-date-vod-netflix/
+### Disney's Latest Flop Had A Troubled Final Year Of Production
+Sun, 06 Dec 2026 16:31:38 GMT — https://www.polygon.com/hexed-troubled-production/
 
-Takashi Yamazaki updated the 1954 film Godzilla with his 2023 masterpiece Godzilla Minus One , returning the monster to his roots as a metaphor for America’s atomic bombings of Japan during World War II. Yamazaki continues his deeply emotional tale of disgraced kamikaze pilot Kōichi Shikishima (Ryunosuke Kamiki) and Japan’s attempts to recover from war with Godzilla Minus Zero , where Godzilla returns to challenge the dragon-like monster Ghidorah. The spectacle is extremely impressive on a big screen, but if your local theater doesn’t show many international releases, you may be wondering when you’ll be able to see Godzilla Minus Zero at home. Here’s our best estimate of when the kaiju will rampage into your living room.
+It's been a relatively quiet weekend at the box office, but Disney animated movie Hexed continues to underperform. The film's mixed critical reception and lack of cultural staying power became a lot more understandable after a new report revealed that most of the movie was reworked this year, with only months to go until its theatrical release.
 
-### Liam Neeson’s Tense Airplane Thriller Is Now Free to Watch on YouTube
-Sun, 06 Dec 2026 05:00:18 GMT — https://www.polygon.com/non-stop-free-youtube/
+### Crusader Kings 3 Is At The Center Of One Of Gaming's Most Embarrassing AI Controversies Yet
+Sun, 06 Dec 2026 15:44:42 GMT — https://www.polygon.com/crusader-kings-3-ai-controversy/
 
-Part of my annual Christmas tradition is keeping a list of movies that I can use to keep a specific relative entertained for a couple of hours at a time. Ideally, these are action movies, ideally set in or near World War II, with a high degree of gunplay and a few funny one-liners. If the protagonist can also be a cranky older gentleman who beats the living hell out of some rude younger folks, that's worth extra credit.
+Paradox Interactive released the $30 Silk & Silver DLC for Crusader Kings 3 in November and quickly found itself embroiled in a generative AI controversy. It turned out that the director of the grand strategy game used generative AI to write those parts of Silk & Silver and then approved it himself despite the AI writing's obvious flaws.
 
-### Overwatch's Daddy Detective Hudson Might Be Its Most Stylish Hero Yet
-Sun, 06 Dec 2026 04:30:17 GMT — https://www.polygon.com/overwatch-hudson-preview/
+### Say Goodbye to the JRPG That Changed Everything Before It Leaves Xbox Game Pass
+Sun, 06 Dec 2026 15:00:17 GMT — https://www.polygon.com/final-fantasy-1-leaving-xbox-game-pass-december-2026/
 
-Hudson the Omnic detective is Overwatch 's newest hero, set to round off the game's big relaunch year when he debuts in Season 6 on Dec. 8, and he's intensely daddy-coded. The latter part was, so I'm told, entirely a coincidence.
+The early Final Fantasy games have an exasperating habit of hopping on and off subscription services. One month they’re here, the next month they’re gone. The great-grandaddy of modern role-playing games, the original Final Fantasy , will be leaving Xbox Game Pass on Dec. 31. It’s the 2022 Pixel Remaster version, the most pleasant way to experience this enormously influential game.
 
-### All new sprites in Fortnite Infinite Season 1
-Sun, 06 Dec 2026 02:11:21 GMT — https://www.polygon.com/fortnite-infinite-season-1-sprites-list-abilities-variants/
+### Bethesda Gives Terminally Ill Fan A Chance To Play The Elder Scrolls 6 Early
+Sun, 06 Dec 2026 14:37:29 GMT — https://www.polygon.com/elder-scrolls-6-fan-plays-early/
 
-Sprites have made their way into Fortnite Infinite Season 1 , allowing you to collect unique buffs that carry on from match-to-match, as long as you can extract them before you're eliminated. Just like previous seasons, you can find them from chests around the island as you play.
+Bethesda Game Studios gave a terminally ill fan the opportunity to visit their studio in Maryland and play The Elder Scrolls 6: Sentinel for an hour and a half. After trying Sentinel out, that fan says the next Elder Scrolls game is "going to be what the fans want."
 
 ## PC Gamer
+
+### GTA 6 gave Steam a weaker November than the previous year for the first time ever and 83% of new Steam games failed to crack 10 concurrent players, but it's still on track for a record-breaking 2026
+Sun, 06 Dec 2026 19:39:10 +0000 — https://www.pcgamer.com/games/grand-theft-auto/gta-6-gave-steam-a-weaker-november-than-the-previous-year-for-the-first-time-ever-and-83-percent-of-new-steam-games-failed-to-crack-10-concurrent-players-but-its-still-on-track-for-a-record-breaking-2026/
+
+The latest Alinea Insight newsletter on December 1 (spotted via VGC ) dug into some of the stats surrounding the current flood of games on Steam⁠—and the absence of one very important game in particular. Alinea's data largely supports my personal experience of Steam remaining perfectly usable, and games still break out like they always have based on word of mouth or third party coverage⁠—see the excellent Queen's Domain , which launched at the end of October. But there's been a yearslong growing tension between player loyalty to Steam and dissatisfaction among developers. As a player, I'm still Steam for life, but the platform's 30% cut of sales and uneven content moderation⁠—laissez faire, except when it's weirdly, glaringly not⁠ —were frustrating developers before the slop game tide added yet another stressor. Valve has generally shied away from overt moderation and curation of Steam as much as possible, and I think it has a lot of runway with ubiquity and player goodwill before developer-side issues become acute. The money's still good, for one, with Steam having already nearly matched its 2025 total revenue at the end of November ($19.86 vs. $19.93 billion, according to Alinea). But Valve clearly has to act if staple events like Next Fest are being so heavily impacted . Steam needs devs to buy into it to keep the machine running. That may not be a problem within the next year, but it will be eventually. On the GTA side, the fact that Rockstar's console-only release had an
+
+### Modder breaks into GTA 6's zombie minigame as Jason & Lucia to discover shockingly detailed city
+Sun, 06 Dec 2026 18:27:58 +0000 — https://www.pcgamer.com/games/grand-theft-auto/modder-breaks-into-gta-6s-zombie-minigame-as-jason-and-lucia-to-discover-shockingly-detailed-city/
+
+As reported by Eurogamer , experienced PlayStation-focused modder Speclizer has managed to load into the map from GTA 6's game-within-a-game, Street Trash 3, with full control of Jason and Lucia. This has allowed Speclizer to analyze the in-universe Liberty City pastiche, Freedom City, in greater detail than is usually possible with Street Trash 3's isometric camera. Speclizer has uploaded two videos of the map from GTA 6's normal camera perspective. One shows survival gameplay against zombies in the map at nighttime, essentially converting Street Trash 3's gameplay to GTA 6's normal third person shooting. The other video shows Jason exploring the map during the day with no zombies loaded, allowing a relaxed inspection of the map's details. And it really is something, a level of urban environmental detail that most games can only aspire to. Like many commenters, I'm impressed at how New York it all is, really selling the gag of Freedom City as a videogame parody of Liberty City, as LC is to NYC. I've seen some speculation that this is indicative of future Liberty City DLC, harkening back to the cancelled story addition that was planned for GTA 5, but I just don't buy that. GTA 6 is so lavish as to have multiple game-within-a-game gags, including its showstopper artsy indie sendup, Tenebrae Lux. This Freedom City exercise was undoubtedly good practice for Rockstar's artists to create a Liberty City-style environment at current gen levels of graphical detail, but I think it's a
+
+### What's your go-to cosy gaming soundtrack for the winter months?
+Sun, 06 Dec 2026 18:00:00 +0000 — https://www.pcgamer.com/games/whats-your-go-to-cosy-gaming-soundtrack-for-the-winter-months/
+
+Critical Hit (Image credit: Future) Welcome to Critical Hit , where I (or someone else on the PC Gamer team) celebrate and lament all things videogame music, audio design, and the ways our favourite games make our ears tingle. For those of us dwelling in the northern hemisphere, it's starting to get proper cold, isn't it? Winter is approaching, my bank account cries out as I succumb to societal gift-giving pressure, and everyone suddenly wants to start a new Minecraft server that'll barely last a month. As the temperature drops, the urge to go full cosy hermit mode is strong. For me, my taste in music shifts as the days get shorter and the nights get colder. I love reaching for music that feels warm and nostalgic, and there's no better place for that than videogame soundtracks. (Image credit: Future) Whether it's the kind of stuff I grew up listening to, or stuff that simply matches the vibe, I'm already stocked and ready to go with all kinds of cosy winter listening. Stardew Valley unsurprisingly occupies a huge number of tracks, its twinkly Winter tracks are some of my favourites for late-night relaxing. I do also have a major soft spot for Undertale's Snowy—a track that seems to have found itself all over social media over the years, and for good reason. I think the thing I'm discovering is, as long as it has the word "winter" or "snow" in the title, I'm gonna be listening to it over this festive period. But what about you? Which videogame soundtracks or select songs are y
+
+### Andrew Hulshult, composer for Amid Evil, Dusk, and Doom, has almost 5,000 hours in Hunt: Showdown: 'I feel like I've corrupted most of the New Blood developers'
+Sun, 06 Dec 2026 17:00:00 +0000 — https://www.pcgamer.com/gaming-industry/andrew-hulshult-composer-for-amid-evil-dusk-and-doom-has-almost-5-000-hours-in-hunt-showdown-i-feel-like-ive-corrupted-most-of-the-new-blood-developers/
+
+Disk Cleanup (Image credit: Future) Welcome to Disk Cleanup , our regular weekend feature delving into the PCs of PC gaming luminaries. Come back every weekend to read a new interview, digging into the important questions, like "How tidy is your desktop?" and "What game will you never uninstall?" It's surprisingly rare for the first PC game a person encounters to be the one that defines the rest of their life, but for Andrew Hulshult, that was very much the case. While visiting his uncle's house in Ohio, his cousins invited him to check out a little game called Doom . "They booted up Doom and I couldn't process what was happening on the screen," he says. Doom would prove to have a lasting influence on Hulshult. As a composer, Hulshult was heavily involved with the retro-FPS revival, creating soundtracks for Dusk , Amid Evil , Prodeus and the 2013 remake of Rise of The Triad . More recently, Hulshult has collaborated with id Software itself, scoring the first part of Doom Eternal 's The Ancient Gods expansion, and the recently released Revelations DLC for Doom: The Dark Ages . In addition, his independently created remake of Doom's soundtrack IDKFA , was integrated into Bethesda's remaster of Doom + Doom 2. Alongside his ongoing videogame work, Hulshult is preparing to release a new album—Datafall—co-written with fellow musicians Ryan Ragus and Ryan Scherschell. Datafall has been in production for four years, starting after Hulshult finished work on Doom Eternal's DLC. "Me and
+
+### Tar Trek is Subnautica 2's scariest chapter so far, but also its smartest
+Sun, 06 Dec 2026 16:00:00 +0000 — https://www.pcgamer.com/games/rpg/tar-trek-is-subnautica-2s-scariest-chapter-so-far-but-also-its-smartest/
+
+Play This Right Now Welcome to Play This Right Now, the site version of our weekly newsletter in which we celebrate a new game, update, or DLC that we think is well worth checking out. You can subscribe to the newsletter at the link if you want to get our thoughts about a new videogame happening direct to your inbox every Thursday. I can't see shit. Hovering in my Tadpole above a crashed colony ship in a vast tar pool, some little blighter pops out of its muddy surface and spits tar all over my screen. Turns out, tar is heavy. My submersible slowly sinks towards the surface, where a gang of said serpents wait hungrily. The tar clears at the last minute and I pull up, but just in time to spot a bigger problem. A Collector Leviathan emerges from the dark. Turns out I accidentally stumbled into its nest. As this alien kraken rumbles towards me, its crest glowing menacingly, I tuck tail and speed away through the ravines, narrowly threading the needle between its tentacles thrashing above and the black river filled with hungry, spitting creatures below. This is the Tar Delta, Subnautica 2 's new deep biome of giant squids, gooey black tributaries, and Great Jaw farms. It's also the smartest region added to the game so far, seeing you build a mech, before braving its warren of tar-filled, leviathan-haunted ravines to recover materials to repair a reactor. It's the perfect example of Subnautica 2's best-in-class environmental puzzle solving and storytelling, presenting you with an 
+
+### Thief: The Dark Project Remastered benefited hugely from Nightdive's previous work on System Shock 2: 'Using the same team definitely made things quicker this time around'
+Sun, 06 Dec 2026 15:04:07 +0000 — https://www.pcgamer.com/games/sim/thief-the-dark-project-remastered-benefited-hugely-from-nightdives-previous-work-on-system-shock-2-using-the-same-team-definitely-made-things-quicker-this-time-around/
+
+Thief: The Dark Project Remastered is probably the best overhaul Nightdive Studios has produced. But the excellent redux of Looking Glass' classic stealth game didn't arrive from nowhere. Alongside the general experience Nightdive has built up over the last fourteen years, Thief's remaster was more specifically aided by Nightdive's work on last year's redux of System Shock 2 . In a chat over email with PC Gamer's Ted Litchfield, Thief's Remastered's co-producers Daniel Grayshon and Grover Wimberly IV explained how working on Looking Glass' sci-fi horror game helped prepare them for the Thief project. "A high priority for us was to keep as much of the System Shock 2: 25 th Anniversary Remaster team intact for Thief: The Dark Project Remastered," Wimberly explained. Wimberly emphasised how retaining the team's institutional knowledge contributed to the success of the latter project. "Adapting and fixing the Dark Engine during the development of SS2 25 th made development of Thief TDP Remastered a lot easier for us. Keeping those learnings from title to title with games using the same engine and using the same team definitely made things quicker and more efficient this time around." Grayshon echoes Wimberly's point regarding understanding System Shock 2's tech. "We learnt a lot about the fundamentals of the engine from System Shock 2, and we've been able to establish a rock-solid base in our Kex Engine." This doesn't mean remastering Thief was easy, however. Grayshon cites an ex
+
+### Not all puzzle games have to be mind-bending migraines, some can just be straightforward fun like Woodo
+Sun, 06 Dec 2026 15:00:00 +0000 — https://www.pcgamer.com/games/puzzle/not-all-puzzle-games-have-to-be-mind-bending-migraines-some-can-just-be-straightforward-fun-like-woodo/
+
+As a kid, I could never understand the appeal of mindfulness. Sitting in one place meditating or colouring something in for hours on end—I think I'll pass. But as I've gotten older, I've begun to appreciate the power of a colouring book. Perhaps it's an ache for simpler times, but finding meditative ways to relax sounds pretty good to me now. In comes Woodo , which is essentially the mindfulness colouring book of puzzle games. It follows some simple stories like that of a little fox who moves to the countryside to take a break from all the buzz of the city and the relentless grip of the internet. As the story progresses you fill in the gaps by piecing together each diorama. Daedalic Entertainment Daedalic Entertainment Daedalic Entertainment All you have to do is drag objects to the spot where they should fit, bringing colour and life to the story as you go. It's not a particularly hard puzzle game, but it's still very rewarding. There are farm animals like geese and bulls that are hellbent on causing mischief, like chasing you around and trying to steal your backpack. Once you complete their model, you can actually see them act out their schemes. There's also enough going on in each scene that, on occasion, I'd really have to search for where the last piece goes. I spent an embarrassing amount of time trying to find where to place a little fly. After practically turning the puzzle on its head, I ended up finding its spot on top of one of the window shutters. Woodo is simple,
 
 ### Tabletop Simulator creator declares the game uses 'zero AI assets', after its massive 2.0 update arouses suspicion from the community
 Sun, 06 Dec 2026 13:03:57 +0000 — https://www.pcgamer.com/gaming-industry/game-development/tabletop-simulator-creator-declares-the-game-uses-zero-ai-assets-after-its-massive-2-0-update-arouses-suspicion-from-the-community/
@@ -256,7 +210,7 @@ Back in January, Berserk Games announced a massive update for its digital boardg
 ### Widow's Bay actor Stephen Root says he recorded 15,000 lines of incidental dialogue for Grand Theft Auto 6's Brian: 'It's lots and lots of different scenarios'
 Sun, 06 Dec 2026 11:39:09 +0000 — https://www.pcgamer.com/games/grand-theft-auto/widows-bay-actor-stephen-root-says-he-recorded-15-000-lines-of-incidental-dialogue-for-grand-theft-auto-6s-brian-its-lots-and-lots-of-different-scenarios/
 
-IGN I've just finished Chapter 1 of Grand Theft Auto 6 , and one of my favourite things about it was the regular appearance of Stephen Root, the Emmy award-winning actor seen in shows like Barry and Widow's Bay. In GTA 6, Root plays Brian Heder, Jason's boss and landlord who keeps him supplied with drug runs and other petty crime jobs during the game's opening act. Brian features heavily in the main storyline, but players can also have a lot of incidental interactions with him in bars and on the phone as well as during missions. To make all this possible, Root says that he recorded thousands of lines of ADR—Additional Dialogue Replacement—for these alternative and optional scenarios. In an interview on The Today Show (via IGN ) Root was asked by one of the hosts "Knowing how this game works, there are a thousand different ways a storyline can play out. How do you account for that?" To this, Root quickly responded "15,000 lines of ADR." Going into slightly more detail, Root said, "it's lots and lots of different scenarios. You can walk up to me and have a drink with me at the bar, or you can walk up to me and say, 'Nah, I don't wanna see you today, I'll see you tomorrow'. And you have to have different iterations for all that stuff." Given Root specifically mentions ADR, this number presumably doesn't include his main voice lines for the actual story. Root also mentions that he hasn't played GTA 6 himself yet, though he plans to jump in with his son once his current media tour
+I've just finished Chapter 1 of Grand Theft Auto 6 , and one of my favourite things about it was the regular appearance of Stephen Root, the Emmy award-winning actor seen in shows like Barry and Widow's Bay. In GTA 6, Root plays Brian Heder, Jason's boss and landlord who keeps him supplied with drug runs and other petty crime jobs during the game's opening act. Brian features heavily in the main storyline, but players can also have a lot of incidental interactions with him in bars and on the phone as well as during missions. To make all this possible, Root says that he recorded thousands of lines of ADR—Additional Dialogue Replacement—for these alternative and optional scenarios. In an interview on The Today Show (via IGN ) Root was asked by one of the hosts "Knowing how this game works, there are a thousand different ways a storyline can play out. How do you account for that?" To this, Root quickly responded "15,000 lines of ADR." Going into slightly more detail, Root said, "it's lots and lots of different scenarios. You can walk up to me and have a drink with me at the bar, or you can walk up to me and say, 'Nah, I don't wanna see you today, I'll see you tomorrow'. And you have to have different iterations for all that stuff." Given Root specifically mentions ADR, this number presumably doesn't include his main voice lines for the actual story. Root also mentions that he hasn't played GTA 6 himself yet, though he plans to jump in with his son once his current media tour is 
 
 ### Stardew Valley players are theorizing next year's 1.7 update will expand the soulless corporate JojaMart route
 Sun, 06 Dec 2026 02:39:00 +0000 — https://www.pcgamer.com/games/life-sim/stardew-valley-players-are-theorizing-next-years-1-7-update-will-expand-the-soulless-corporate-jojamart-route/
@@ -273,41 +227,6 @@ Sat, 05 Dec 2026 21:02:14 +0000 — https://www.pcgamer.com/games/sim/thief-the-
 
 Fuzzy memories are pretty hard to beat, so any time a dearly beloved classic gets dredged up from the depths for a remaster or expansion, the question inevitably arises: is this really an improvement, or did you just put something I already like back in my cone of vision? So it went with re-release magnate Nightdive's new Thief: The Dark Project remaster, though the studio has earned something of a reputation for handling its cherished goods with care. Mercifully, Thief has turned out to be no exception . A particular highlight has been the new campaign that came with it, The Tarnished Mirror—and in a recent interview with PC Gamer associate editor Ted Litchfield, Tarnished Mirror co-director Romain Barrilliot said working on it was "a privilege words can't describe." "Never had I expected to, one day, contribute to adding new things to my favorite game of all time in an official capacity," said Barrilliot, who is also a level designer at Arkane Studios, and previously worked on the lauded Black Parade mod. "That is the reason why we approached The Tarnished Mirror with as much seriousness as possible. We did not want The Tarnished Mirror to feel like it didn’t belong, that it betrayed Garrett’s character and Looking Glass’s legacy." The new campaign's other co-director, who only goes by usernames Dirk or DirkBogan, echoed Barrilliot's sentiments. "I think I only processed that when overseeing the two sessions with [voice actors Stephen Russell and Terri Brosius]]. Having tha
 
-### Thief Remastered made surgical QoL changes to its most controversial levels, but the devs thought 'layout changes would have crossed the line'
-Sat, 05 Dec 2026 20:46:28 +0000 — https://www.pcgamer.com/games/sim/thief-remastered-made-surgical-qol-changes-to-its-most-controversial-levels-but-the-devs-thought-layout-changes-would-have-crossed-the-line/
-
-Before the launch of the excellent Thief remaster , I sent some interview questions to Nightdive and its collaborators in Feuillade Industries (The Black Parade, The Tarnished Mirror). I had wondered if there was any temptation to rework Thief's least-liked levels, the final three missions of the campaign, or to smooth over common sticking points elsewhere, like the amount of backtracking demanded by trolling ghost questgiver Brother Murus . 2026 games : All the upcoming games Best PC games : Our all-time favorites Free PC games : Freebie fest Best FPS games : Finest gunplay Best RPGs : Grand adventures Best co-op games : Better together ]]>
-
-### WoW: Forever's profession overhaul needs a lot more care before it exists as-promised
-Sat, 05 Dec 2026 18:00:00 +0000 — https://www.pcgamer.com/games/world-of-warcraft/wow-forevers-profession-overhaul-needs-a-lot-more-care-before-it-exists-as-promised/
-
-Terminally Online (Image credit: Future) This is Terminally Online : PC Gamer's very own MMO column. Every other week, I'll be sharing my thoughts on the genre, interviewing fellow MMO-heads like me, taking a deep-dive into mechanics we've all taken for granted, and, occasionally, bringing in guest writers to talk about their MMO of choice. Now I've had time to sit at the top of my—genuinely blissful—journey from 1-60 in WoW: Forever (and I am, besides, about 24 levels deep into an alt), it's starting to become evident to me that WoW: Forever's profession 'rework', while well-intended and great in a lot of areas, also has a few glaring things that need to be sorted, pronto. For the unfamiliar, one of Forever's selling points was this idea that professions would be-retooled and become far more relevant during your levelling—augmented with the writ and mislaid crates system. The intended gameplay loop, it seemed, was to keep crafting-minded players arm deep in rewards with a stream of solid, obtainable bind-on-pickup crafted items. Then, underneath the hood of that, the Azeroth Commerce Authority reputation and Merchant's Favor grind is—in theory—a nice metagame to supplement things. A side-hustle to give you a break from your levelling now and then. But with a lot more exploration of the new crafting systems in the rearview, it's become evident that the state of this new design just isn't finished. It took me a minute to realise, given I levelled Engineering, which was an enti
-
-### Deus Ex: Invisible War devs had to sacrifice 'huge, gigantic levels' just like the first game's when they realised how limited console tech was
-Sat, 05 Dec 2026 18:00:00 +0000 — https://www.pcgamer.com/games/sim/deus-ex-invisible-war-devs-had-to-sacrifice-huge-gigantic-levels-just-like-the-first-games-when-they-realised-how-limited-console-tech-was/
-
-We all know the story. Deus Ex: Invisible War didn't live up to its predecessor because it was hemmed in on all sides by the limitations of console memory and the game's engine, which it shared with Thief: Deadly Shadows. Where DX1's levels were vast, sweeping, and filled with nooks and crannies, IW's were cramped and filled with loading screens. You ask me, I think the devs still did a very good job cramming in a bunch of cool imsim stuff in there, but it's inarguable the tech deficiencies hampered the game. "You've heard a lot about how the game engine itself was a bad choice", Sheldon Pacotti, DX: IW lead writer, told me earlier this year. "Of course, we were building Thief at the same time, so we wanted to share technology, so [Invisible War] had to have the dynamic lighting that crushed down the size of the levels". But it actually took Pacotti and co a good long while to realise just how constrained IW was going to end up being. "We didn't really wrap our minds around it until at least a year into production, maybe a year and a half." This meant, tragically, that the team had a lot of time to design a whole bunch of DX: IW in the style of the original Deus Ex, work which then had to be drastically cut down or scrapped entirely. Pacotti has seen "quotes from folks on the team, like Ricardo [Bare], just bemoaning the amount of content that had to be cut. And there was so much . The maps were so huge, and sprawling, and gorgeous. They were just building in Unreal like they
-
-### Tiny Glade-inspired cozy building games are on the rise, judging by this year's Wholesome Snack
-Sat, 05 Dec 2026 17:35:00 +0000 — https://www.pcgamer.com/games/life-sim/tiny-glade-inspired-cozy-building-games-are-on-the-rise-judging-by-this-years-wholesome-snack/
-
-Wholesome Games presented another of its "snack" size showcases today featuring 28 cozy games with upcoming launches, updates, and demos. The curated showcase is a good way to cut through the increasing noise in the cozy gaming corner (I think we're in the cozy gold rush era ) to find out what's actually worth keeping an eye on. You can check out Wholesome Games' own list of every game in the Wholesome Snack for a rundown but I'd rather do a little dissection on what it says about cozy gaming trends. Cozy gamers still love a simulation—job sim, life sim, farm sim, shop sim, etc.—that's no surprise. What stuck out to me was seeing three different games that seemed to draw some inspiration from the sandboxy diorama builder Tiny Glade . Three Tiny Glade-inspired builders Sandcastle Release date: December 15, 2026 The most pure building sandbox of the three, pun not intended. It really doubles down on the satisfaction of doodling paths and watching the scenery react, and here it's water filling in your little sand excavations. What I'm really digging (again, not intended) is how many of the tools are diegetic. Drawing a path in the sand doesn't just appear out of thin air, it's done with a trowel, while towers are built with a charming red pail. The gorgeous water simulation and photo mode are really calling to me and hey, it's coming out quite soon as announced during the show. Little Sheep Valley Release date: February 4, 2027 I'd call this a sim game, if anything, where you're
-
-### How would Dan Houser have tackled GTA 6? American Caper offers one possible answer
-Sat, 05 Dec 2026 17:00:00 +0000 — https://www.pcgamer.com/games/grand-theft-auto/how-would-dan-houser-have-tackled-gta-6-american-caper-offers-one-possible-answer/
-
-Weird Weekend Weird Weekend is our regular Saturday column where we celebrate PC gaming oddities: peculiar games, strange bits of trivia, forgotten history. Pop back every weekend to find out what Jeremy, Josh, Ted, and Rick have become obsessed with this time, whether it's the canon height of Thief's Garrett or that time someone in the Vatican pirated Football Manager . If anyone could have been called Grand Theft Auto's showrunner, that person was Dan Houser. As lead writer throughout the vast majority of Rockstar's history, his craft evolved with the series—from the crude cockneyisms of GTA: London in 1997, to the dark majesty of GTA 4's doomed immigrant story. While his trademark tone of cynicism forever rubbed some up the wrong way, by the time of Red Dead Redemption 2 the consensus was near unanimous: Houser had led the creation of one of the great interactive narratives. Then he was gone, from Rockstar at least: departing in the earliest epoch of GTA 6 's development to start again. The plan is for his new company, Absurd Ventures, to eventually produce two open world games. But in the meantime, it's been busy pumping out curious side projects. (Image credit: Dark Horse Comics/Absurd Ventures) I've dabbled in A Better Paradise, the novel and audio drama series that finds the scared and contrite survivors of big tech picking over the remains of a world half-ruined by rampaging AI. That's a project in which Houser wears his worries about the future on his sleeve, letting
-
-### The great RPG debate: Should we give crafting in RPGs the boot?
-Sat, 05 Dec 2026 16:00:00 +0000 — https://www.pcgamer.com/games/rpg/the-great-rpg-debate-should-we-give-crafting-in-rpgs-the-boot/
-
-Dungeon Master (Image credit: Future) Welcome to Dungeon Master , PC Gamer's regular RPG column, where Online Editor Fraser Brown delves into PC gaming's most beloved and enduring genre. Grab a seat in our badly-lit tavern and please ignore the goblin puke. Crafting—in one form or another—has become an RPG mainstay, encouraging you to take a break from your thrilling adventures to gather up a bunch of materials and cash before transforming them into something hopefully useful. I mostly hate it. I say "mostly" because there are some exceptions, usually when magic is involved. I will gladly spend time making custom alchemical elixirs and new spells because those tasks feel like they fit into the fantasy of playing a magically-inclined character. A wizard is a scholar and, effectively, a fantasy scientist, so experimenting with weird ingredients and making custom invocations seems appropriate. You're also not typically delving into dungeons to find new spells and potions, either. Alchemy and spellcrafting can fill a gap, then, rather than serving as a less exciting way to get your hands on new toys. Weapons and armour, though? Nah, not for me. It's exciting to find an ancient blade in some long-forgotten crypt, especially if there's a good story attached. A wee bit of history. It makes the weapon feel special. It has a legacy, and you had to fight through a whole dungeon to get it. Simply transforming raw materials into some gear can't compete with that. It's just not really par
-
-### Power Rangers fighting game Battle for the Grid is being pulled from Steam, while online services will end later this month
-Sat, 05 Dec 2026 15:36:54 +0000 — https://www.pcgamer.com/games/fighting/power-rangers-fighting-game-battle-for-the-grid-is-being-pulled-from-steam-while-online-services-will-end-later-this-month/
-
-Power Rangers: Battle for the Grid , nWay Inc's fighting game based on Saban's superhero TV show, is being pulled from Steam, while online services will end later this month. NWay shared the announcement on the game's website . "After more than 7 years of battles, we're sharing some difficult news. Power Rangers: Battle from the Grid will be removed from digital storefronts, and online services will be shut down." No reason was given for the shutdown, though licensing issues are the most likely cause. According to the announcement, the game was to be removed from Steam (as well as the Microsoft Store, Nintendo eShop, and PlayStation store) yesterday, while online services will end on New Year's Eve. At the time of writing, Battle for the Grid is still available to purchase on Steam, though nWay noted that the timing of removal "may vary per platform." Alongside the base game, all DLC is scheduled to be pulled from storefronts. Released on PC in 2019, Battle for the Grid let players duke it out as Power Rangers from across the series 25-year history, as well as various villains from the series, in 3 v 3 tag battles. Battle for the Grid, carried a 'Very Positive' rating on Steam, with players praising the depth of its fighting systems and surprisingly challenging story mode. Judging by the fact that Battle for the Grid was announced and (theoretically) pulled from stores at the same time, all of this has happened rather suddenly. In 2020, nWay was purchased by Hong Kong-based c
-
 ## GameSpot
 
 ### Meet Leonida Man, The Worst Thing To Happen To GTA 6
@@ -315,42 +234,27 @@ Sat, 05 Dec 2026 19:00:00 +0000 — https://www.gamespot.com/articles/meet-leoni
 
 Several years ago, the GameSpot video team ran a series of Red Dead Redemption 2 Dirty Arty videos with one goal in mind: Turning Arthur Morgan into the grossest, vilest, most low-down piece of human garbage the world has ever seen. Fast-forward a few years, and while times may have changed, the urge to create a truly irredeemable video game protagonist hasn't, and GTA 6 has plenty of tools to help us on our mission to be proper bastards in Vice City. In the first episode of Leonida Man, join Jake Dekker and GameSpot alum Rob Handlery on their quest to sow chaos throughout the state of Leonida. Beards will be grown, gas station conspiracy theorists will be punched, and the fashion sense will be questionable at best. https://www.youtube.com/watch?v=ZhHkkOg9QSs One of the great things about GTA 6 is how it allows you to immerse yourself in its world through a variety of subtle systems that it doesn't tell you about. Not exercising can have a physical impact on the game's protagonists Jason and Lucia, avoiding showers will make NPCs remark about how smelly you are, and acting like a public nuisance will result in you building a criminal profile. Sure, Jake and Rob aren't crafting a next-gen Zodiac with their antics, but they are ready to join an elite club of Florida Men on the newspaper front page with all their in-game public intoxication, random fights, and crimes against fashion. And the real magic here lies in how the world of GTA 6 reacts to their shenanigans, as this is o
 
-### In GTA 6, The Most Dangerous Crime Is Texting And Driving
-Fri, 04 Dec 2026 21:08:20 +0000 — https://www.gamespot.com/articles/in-gta-6-the-most-dangerous-crime-is-texting-and-driving/
-
-The first few times I took out my cell phone while driving in Grand Theft Auto 6 gave me minor jump scares. As anyone who's played the game knows, bringing up Jason or Lucia's phone screen snaps you to a first-person mode, which initially comes across as a disorienting and incongruous design choice. But it was one way GTA 6 prompted me to really think about how I interact with the game's sandbox. GTA 4 and 5, by default, had your character's phone as a relatively nonintrusive part of the game's HUD, with the phone appearing on the bottom-right part of the screen for you to navigate through. But in GTA 6, you're looking at your phone from the character's own perspective, while the game still allows you to walk--and yes, drive--while on your phone. Those notifications can wait. It's an effective technique by GTA 6 that drives home how locked onto our screens we are when we have them out, and how phone use practically takes over our attention. Just like in real life, where you have to mind your surroundings if you look at your phone as you walk down stairs or cross the street (though you really shouldn't be looking at it at all, in those cases), you must also be wary when your phone is out in GTA 6. Unsurprisingly, it's super hard to drive while using your phone in GTA 6. Not only does the switch to first-person limit your range of vision, but your phone is also a prominent visual obstacle. And that can lead to a degree of comedy, with some of the earliest GTA 6 clips featuring 
-
-### Here’s Everything We Know Will Be At The Game Awards This Year (So Far)
-Fri, 04 Dec 2026 20:53:01 +0000 — https://www.gamespot.com/articles/heres-everything-we-know-will-be-at-the-game-awards-this-year-so-far/
-
-With the holidays comes The Game Awards, the annual awards show/trailer extravaganza hosted by Geoff Keighley. The 2026 edition of TGA is coming December 10, but the social media teaser have already begun to sprout--some by the companies making the games, and some by Keighley himself. We're gathering all of the teases we can find here, so you can know (some of) what to expect when The Game Awards kicks off December 10. Preshow is scheduled to begin at 4:30 PM PT / 7:30 PM ET, with the main show following at 5 PM PT / 8 PM ET. The Witcher https://twitter.com/geoffkeighley/status/2128497480832827773 The first major tease from Geoff Keighley himself involves The Witcher, as Keighley has posted that Witcher fans should "keep an eye on The Game Awards." While speculation is leaning heavily toward an update for The Witcher 4--which debuted at The Game Awards last year--the upcoming Songs of the Past DLC for The Witcher 3: Wild Hunt might also appear. Guilty Gear Strive https://twitter.com/ArcSystemWorksU/status/2128552775189668288 The next DLC character for Guilty Gear Strive, the second guest character in the franchise's history, will be revealed at The Game Awards. Lucy from Cyberpunk: Edgerunners was the first guest character added to the Strive roster. Vindictus: Defying Fate https://twitter.com/V_DefyingFate/status/2128648032409227693 Nexon has confirmed that its action-RPG based in Celtic myth, Vindictus: Defying Fate, will be part of The Game Awards. Exodus https://twitter.c
-
-### Acclaimed Tabletop Co-Op Card Game Arkham Horror Is Going Digital
-Fri, 04 Dec 2026 20:30:00 +0000 — https://www.gamespot.com/articles/acclaimed-tabletop-co-op-card-game-arkham-horror-is-going-digital/
-
-Since its release in 2016, Arkham Horror: The Card Game has brought eldritch horror to board game nights around the world. Today, during the Fantasy Flight panel at PAX Unplugged, Tree Fort Games and publisher Secret Plan revealed Arkham Horror: The Card Game - Digital Edition, a fully digital recreation of the popular card game, which will launch in 2027. Arkham Horror: The Card Game pits up to four players against hordes of Lovecraftian monsters in 1920s Arkham, Massachusetts. Choices made during each player's turn will affect the rest of the campaign, meaning that one wrong move could be the difference between victory and defeat. https://www.youtube.com/watch?v=LJ8OyPrWlV4 Each player chooses one of five classes--Guardian, Seeker, Rogue, Mystic, or Survivor--each with unique perks and cards. Once a class is chosen, each player can either use a corresponding prebuilt deck, or create their own before the adventure begins. The digital version of Arkham Horror will feature "hundreds of cards" at launch, including every card and ruling currently available in the physical game's Revised Core Set and first expansion, The Dunwich Legacy. Players interested in checking out the digital version of Arkham Horror can sign up for a playtest on the game's official website , and wishlist the game on Steam.
-
-### Marvel’s Wolverine’s New Permadeath Mode Is A Particularly Cruel Joke
-Fri, 04 Dec 2026 16:54:34 +0000 — https://www.gamespot.com/articles/marvel-wolverine-new-permadeath-mode-is-a-particularly-cruel-joke/
-
-A new update is out for Marvel's Wolverine , and it brings sizable changes to Insomniac's take on the not-so-merry mutant. Overall, players can expect a new suit, Nightmare Trials, combat updates, quality-of-life improvements, and--ironically for a game about an almost-unkillable mutant--a new permadeath mode. The update follows several other recent updates to Marvel's Wolverine, which added visibility toggles and support for the new QSSR mode on base PS5 consoles. First off, you can unlock Wolverine's new suit by completing the new Nightmare Trials. Inspired by X-Men '97, Bone Claw Animated is a cel-shaded take on the fan-favorite brown-and-tan costume. As for those new Nightmare Trials, there'll be four in total: an Endless trial, a Boss Rush trial, a Team Up trial, and a Destructive trial. An Endless Gauntlet mode will also let you fight away to your heart's content, and the more waves you claw through, the tougher the mode gets. There's also a slight roguelite edge, as you can choose between various idols to buff your skills or make things even harder with debuffs. Progress will also see several of Wolverine's allies join the fray, like Jean Grey, Mystique, and Sabretooth. https://youtu.be/KvvBXiOnzts If you really want to prove how tough you are, you can take on three bosses in back-to-back fights, or, if you want to make Limp Bizkit proud, the Rage Room lets you let off some steam and break stuff. The other big addition to Marvel's Wolverine is Permadeath Mode, which do
-
-### GTA 6 s Music Will Take Center Stage At The Game Awards
-Fri, 04 Dec 2026 15:13:10 +0000 — https://www.gamespot.com/articles/gta-6-music-will-take-center-stage-at-the-game-awards/
-
-The year's biggest game, Grand Theft Auto 6, is officially headed to The Game Awards. A special live musical performance will be held at the show, though it's not yet clear who will be in the lineup. https://twitter.com/thegameawards/status/2128855367950147999 This is part of a longstanding tradition at The Game Awards, where artists behind the soundtracks of critically acclaimed games appear on stage each year. Last year saw Lorién Testard & Alice Duport-Percier perform "Une vie à t'aimer" from Clair Obscur: Expedition 33, and other notable musical moments from TGA history include the Old Gods of Asgard doing a live performance of "Herald of Darkness" from Alan Wake 2, Hozier & Bear McCreary presenting "Blood Upon the Snow" from God of War Ragnarok, and Lyn Inaizumi performed "Last Surprise" from Persona 5. For GTA 6, the game has two soundtracks. The first features 34 licensed tracks by multiple artists, including old-school hits like Tom Petty's "Love Is a Long Road" and Phil Collins's "Against All Odds." Several of those songs are also woven into memorable montage moments in GTA 6, including Carly Rae Jepsen's "Run Away With Me," which has re-entered several music charts in recent weeks. Then there's the original GTA 6 soundtrack produced by French electronic music duo Justice , which will officially be released later this month. The album's flagship song, "Flower in a Hurricane," also features vocals by Tame Impala, SZA, King Gizzard, and the Lizard Wizard, and as of now
-
-### Game Informer Veterans Respond To GameStop’s Attempt To Auction Off Vault
-Fri, 04 Dec 2026 15:05:27 +0000 — https://www.gamespot.com/articles/game-informer-veterans-respond-to-gamestops-attempt-to-auction-off-vault/
-
-GameStop announced its plans to auction off items from the Game Informer Vault on eBay on December 2 and was met with immediate backlash. Since then, several current and former Game Informer staff members have reacted to the situation, while GameStop appears unconcerned by the backlash. Game Informer staff gathered this massive library of games, consoles, and other development-related materials over decades, but GameStop kept it when it shut the publication down in 2024 (the magazine was revived in 2025 by Gunzilla). In a statement provided to GameSpot, though, GameStop saw this vault as an opportunity to sell collectibles rather than a collection it could help preserve. "These items are part of a collection accumulated by Game Informer over the years," a GameStop representative said. "The fact that something was originally distributed for editorial or promotional purposes doesn’t preclude it from becoming a collectible. In fact, limited distribution, rarity, and original provenance are often what make these items desirable to collectors. Promotional movie posters, advance copies of books, and original marketing memorabilia have been bought and sold by collectors for decades. We don’t see why video games should be treated any differently." https://www.youtube.com/watch?v=LEKRLUhHa2Y After receiving this response from GameStop, I reached out to past and present Game Informer staff members to get their reaction. Ben Hanson, a video producer for Game Informer from 2010-2019 and 
-
-### More Than 9,000 New Steam Releases Couldn t Find 10 Concurrent Players Last Month
-Fri, 04 Dec 2026 14:14:40 +0000 — https://www.gamespot.com/articles/more-than-9000-new-steam-releases-couldnt-find-10-players-last-month/
-
-More games than ever are being released on Steam, and barely anyone is playing them. According to a new report by Alinea Analytics head of market analysis Rhys Elliott, the last five years have seen Steam releases skyrocket from around 1,900 titles--including demos and DLC--per month, with last month alone seeing 11,127 new games released. "The yearly discoverability picture is grimmer. Steam has already had over 74K releases this year and will hit 80K by year’s end (up from 47K in 2025)," Elliott wrote . "Of the 11,127 games, demos, and DLC that launched on Steam last month, only 1,925 (around 17%) managed to get over 10 players at the same time (concurrent players, or CCUs). The other 83% couldn’t get over 10 CCUs." https://www.youtube.com/watch?v=sLGD_Wb07uA As Elliott noted, these numbers suggest players know slop when they see it and will gravitate toward higher-quality games rather than waste their money on low-effort releases. But while slop games aren't directly depriving proper releases of revenue, they are indirectly affecting developers' fortunes. More AI-coded games mean studios are fighting for discoverability, and if no one knows about your game, no one is going to buy it. The other major problem is getting those games out the door, as developers have said they've been stuck in Steam’s mandatory QA review line, waiting for certification . Because of a glut of submissions, several games have missed their scheduled release date, with Australia Did It: End-of-the-W
-
 ## Rock Paper Shotgun
+
+### Who's Aller is a Y2K, furry take on the creature collector that takes an Into the Breach shaped hammer to Pokemon's turn-based combat
+Sun, 06 Dec 2026 21:27:00 +0000 — https://www.rockpapershotgun.com/whos-aller-is-a-y2k-furry-take-on-the-creature-collector-that-takes-an-into-the-breach-shaped-hammer-to-pokemons-turn-based-combat
+
+My number one rule when it comes to creature collectors is that I have to like the guys. Nothing else matters! Okay maybe the mechanics do a little bit, but they really are secondary to having guys that I actually want to spend time with. On a first look, Who's Aller might have some guys I could clown with, as well as some 2000s era, borderline Y2K vibes that I'm keen to see more of. Read more
+
+### PlayerUnknown Productions are seemingly no more, having filed for bankruptcy mere months after ending development on Prologue: Go Wayback
+Sun, 06 Dec 2026 18:53:00 +0000 — https://www.rockpapershotgun.com/playerunknown-productions-are-seemingly-no-more-having-filed-for-bankruptcy-mere-months-after-ending-development-on-prologue-go-wayback
+
+Earlier this year, PlayerUnknown Productions, the studio behind Prologue: Go Wayback that was founded by PUBG creator Brendan "PlayerUnknown" Greene, laid off an unspecified amount of staff and confirmed that development was ending on the early access survival game. Now, apparently, the studio has filed for bankruptcy and seemingly shut down. Read more
+
+### Forager: Kingdoms is an incremental city-building take on the survival idle original that has echoes of Farmville, of all games
+Sun, 06 Dec 2026 18:10:30 +0000 — https://www.rockpapershotgun.com/forager-kingdoms-is-an-incremental-city-building-take-on-the-survival-idle-original-that-has-echoes-of-farmville-of-all-games
+
+Whenever I see Forager I think, "oh, the main guy from Fez jumped ship, did he?" I'm being reductive here to be sure, especially because the former is a neat puzzler and the latter is a Zelda and Stardew Valley inspired idle game about wracking up resources to grow your base. And now the game is jumping from the second to the third dimension with Forager: Kingdoms, an incremental city-builder spinoff about doing much the same, only more from a god-like perspective. Read more
+
+### Crusader Kings 3's director admits to using AI to help write its latest DLC and concludes that the main problem is the writing was bad, not how it was written
+Sun, 06 Dec 2026 17:00:20 +0000 — https://www.rockpapershotgun.com/crusader-kings-3s-director-admits-to-using-ai-to-help-write-its-latest-dlc-and-concludes-that-the-main-problem-is-the-writing-was-bad-not-how-it-was-written
+
+You know what's really fun? Discovering a game has used genAI/LLMs in its development process! I lied, actually, it's miserable. In this particular case I'm talking about Crusader Kings 3 and, specifically, its most recent bit of DLC, Silk & Silver. Pop a quick glance over at the DLC's Steam page reviews you can find a litany of negative reviews levying accusations of it using AI for its writing. Accusations that the game's director, Alexander Oltner, has now confirmed to be true. Read more
 
 ### Delving through databases has never been as fascinating as in TR-49, Inkle's evocative codebreaking puzzler
 Sun, 06 Dec 2026 12:00:00 +0000 — https://www.rockpapershotgun.com/delving-through-databases-has-never-been-as-fascinating-as-in-tr-49-inkles-evocative-codebreaking-puzzler
@@ -371,24 +275,4 @@ You're knocking back your third flagon of mead when the stranger slides onto the
 Sat, 05 Dec 2026 09:00:00 +0000 — https://www.rockpapershotgun.com/what-are-we-all-playing-this-weekend-411
 
 I&rsquo;m bringing WAWAPTW back to its roots: short intros. Here's the games we're playing. Read more
-
-### Dawn of War 4 has me hankering for a Warhammer 40K game as lop-sided as terrific boardgame Root
-Fri, 04 Dec 2026 18:00:00 +0000 — https://www.rockpapershotgun.com/dawn-of-war-4-has-me-hankering-for-a-warhammer-40k-game-as-lop-sided-as-terrific-boardgame-root
-
-I find Warhammer 40,000: Dawn of War 4 most entertaining when its four major factions make least sense to one another - when each side's atrocious technologies and malignant cultural dynamics create the feeling of four different games, scrapping for supremacy. I find the game least entertaining when all those eccentricities are reduced to flavour text, and the proceedings descend into a bog-standard exchange of blades and bullets. I like it the most, in other words, when it's asymmetrical to the point of becoming incoherent, and I think Warhammer 40K adaptations at large could go much further. In the wake of my campaign write-up , I've been thinking about what DOW4 and other grimdark drag-clickers share with a tabletop boardgame (and nowadays, videogame ) dear to my heart: the mighty Root. Please accept a little campaign postscript, before I dip my plasteel jackboots into multiplayer over the week to come. Read more
-
-### Alien Trilogy, the 90s shooter which handed you a gun, pointed at the Xenomorph and said good luck, is getting the Nightdive remaster treatment
-Fri, 04 Dec 2026 16:53:10 +0000 — https://www.rockpapershotgun.com/alien-trilogy-the-90s-shooter-which-handed-you-a-gun-pointed-at-the-xenomorph-and-said-good-luck-is-getting-the-nightdive-remaster-treatment
-
-Alien Trilogy, the 90s horror shooter adaptation of everyone's favourite tales about endoparasitoids from outer space who've got fairly phallic heads and just want their crawly little mates to give your face a little hug, has gotten a fresh coat of point from remaster specialists Nightdive. The revamped version, Alien Trilogy: Definitive Edition, is set to crawl out of the vents in 2027. Read more
-
-### Dispatch Season 2 is on the way, AdHoc confirm, and you will face the consequences of your actions in Season 1
-Fri, 04 Dec 2026 14:55:00 +0000 — https://www.rockpapershotgun.com/dispatch-season-2-is-on-the-way-adhoc-confirm-and-you-will-face-the-consequences-of-your-actions-in-season-1
-
-"I tried to be heartless in Dispatch , but its characters had too much heart to let me," Callum cried amid last year's advent calendar posts . "Well, guess what kiddo," I write amid this year's advent calendar posts, "AdHoc are working on a second season which'll force you to confront the consequences of any heartlessness you managed to pull off before the charm overwhelmed you." Read more
-
-### How a "keen ear" helped save Thief: The Dark Project Remastered from a potential copyright showdown with Silent Hill
-Fri, 04 Dec 2026 14:21:40 +0000 — https://www.rockpapershotgun.com/how-a-keen-ear-helped-save-thief-the-dark-project-remastered-from-a-potential-copyright-showdown-with-silent-hill
-
-When I described the light gem as the "heart" of Thief: The Dark Project in our Tarnished Mirror campaign write-up , I was peddling half-truths. Another vital element of Thief's stealth simulation is, of course, the positional 3D sound simulation, which was unique back in 1998 and is still rather extraordinary today. In Thief, different surfaces produce different footstep noises, affected by distance and orientation. Sentries also cough, whistle and mutter somewhat farcically to themselves as they patrol, allowing you to trace them around corners. Nightdive were naturally keen to do all that justice in Thief: The Dark Project Remastered , which launched this week. In a nice flourish, their sensitivity to Thief's sound design also helped them avoid some angry letters from lawyers, while considering whether to bundle a famous Thief mod campaign with the remaster. Read more
 

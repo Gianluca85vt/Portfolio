@@ -1,4 +1,4 @@
-# Source feeds — harvested 2026-12-06T13:56:53.030Z
+# Source feeds — harvested 2026-12-06T22:56:26.850Z
 
 Fetched by GitHub Actions, which is not behind the writer's egress proxy.
 One file per category. Each item is what the publisher syndicates in its
@@ -15,8 +15,6 @@ Already aired, so a round-up rather than a preview:
 
 - Push Square — Capcom s Bringing Resident Evil Veronica to The Game Awards
 - Push Square — Ken Levine s Long-Awaited Judas Looking Like a Lock for The Game Awards
-- GameSpot — Here’s Everything We Know Will Be At The Game Awards This Year (So Far)
-- GameSpot — GTA 6 s Music Will Take Center Stage At The Game Awards
 
 > **A dated showcase gets two articles, not one.** A preview before it
 > airs, carrying the stream link and the start time in Italian time, and a
@@ -26,10 +24,10 @@ Already aired, so a round-up rather than a preview:
 
 ## Editorial mix — what the archive owes
 
-**Write Manga and anime next.** 7 articles have gone out since the last one.
+**Write Manga and anime next.** 8 articles have gone out since the last one.
 
-- **Manga and anime** — BROKEN. 7 articles since the last one; quota is one in 6. 27 in the archive of 335.
-- **Film & TV** — on track. 0 articles since the last one; quota is one in 8, never worse than one in 10. 35 in the archive of 335.
+- **Manga and anime** — BROKEN. 8 articles since the last one; quota is one in 6. 27 in the archive of 336.
+- **Film & TV** — on track. 1 article since the last one; quota is one in 8, never worse than one in 10. 35 in the archive of 336.
 
 The run is what counts, not the percentage: a burst last month does not
 excuse thirty in a row without one. If a category is owed and the feeds
@@ -38,13 +36,13 @@ silently skipping it.
 
 ## Feeds
 
-- [Manga](manga.md) **owed** — 32 items
-- [Games](games.md) — 74 items
-- [Tech](tech.md) — 82 items
-- [3D](3d.md) — 19 items
-- [AI](ai.md) — 3 items
+- [Manga](manga.md) **owed** — 33 items
+- [Games](games.md) — 50 items
+- [Tech](tech.md) — 66 items
+- [3D](3d.md) — 12 items
+- [AI](ai.md) — 1 items
 - [Film & TV](film-tv.md) — 67 items
 
-Total: 277 items.
+Total: 229 items.
 
 Feeds that did not answer: VentureBeat AI (HTTP 429).

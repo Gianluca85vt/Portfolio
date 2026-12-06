@@ -1,172 +1,177 @@
-# Film & TV — harvested 2026-12-06T13:56:53.030Z
+# Film & TV — harvested 2026-12-06T22:56:26.850Z
 
 ## Variety
 
-### A Girl Unknown Wins Golden Hanoman at Jogja-Netpac Asian Film Festival, Jani Be Good Takes Indonesian Screen Awards Best Film
-Sun, 06 Dec 2026 08:24:02 +0000 — https://variety.com/2026/film/festivals/girl-unknown-top-prize-jogja-netpac-asian-film-festival-1236967012/
+### British Independent Film Awards: I See Buildings Fall Like Lightning Claims Top Honor as Newcomer Jonathan Jules Wins Best Lead Performance
+Sun, 06 Dec 2026 22:41:01 +0000 — https://variety.com/2026/film/global/bifa-winners-announced-i-see-buildings-top-award-1236967048/
 
-Zou Jing s A Girl Unknown has won the Golden Hanoman, the top award at the 21st Jogja-Netpac Asian Film Festival (JAFF), at the closing ceremony at Empire XXI in Yogyakarta, Indonesia. Zou s first feature is set in China during the one-child policy era. It follows a girl who lives under three separate names. The main [ ]
+I See Buildings Fall Like Lightning, Clio Barnard s drama about a group of disillusioned working-class friends navigating adulthood and inequality, has claimed the top honor at the British Independent Film Awards. The film — which first bowed to acclaim in Cannes and stars Anthony Boyle, Joe Cole, Lola Petticrew, Jay Lycurgo and Daryl McCormack — won best [ ]
 
-### SNL : Jensen Huang Got His Job Back After The First Company-Mandated No Nut November, Colin Jost Says in Weekend Update
-Sun, 06 Dec 2026 06:00:13 +0000 — https://variety.com/2026/tv/news/snl-weekend-update-jensen-huang-porn-search-wife-1236967001/
+### Denis Villeneuve Says He’s ‘Meditating’ on Florence Pugh’s Request to Play a Bond Villain: ‘One Thing at a Time’
+Sun, 06 Dec 2026 21:53:46 +0000 — https://variety.com/2026/film/news/denis-villeneuve-florence-pugh-bond-villain-1236967213/
 
-Colin Jost opened this week s Weekend Update on Saturday Night Live with a series of jokes about Jensen Huang, the scandal-wracked tech executive. Nvidia CEO Jensen Huang, who got his job back after completing the first company-mandated No Nut November, testified before Congress this week, Jost said. And 138 times, he answered, I do not [ ]
+Florence Pugh has made her desire to play a villain in Denis Villeneuve’s forthcoming James Bond film abundantly clear, and now the director is weighing in on the chances of seeing the “Dune: Part Three” star pop up in the world of 007. In a newly shared video clip from Time magazine, a pre-recorded Pugh [ ]
 
-### Amanda Seyfried Gets Pregnant by a Horse in ‘Mean Girls’-Esque SNL Sketch: It’s Legal for Girls to Marry Horses and No One Thinks It’s Weird!
-Sun, 06 Dec 2026 05:44:14 +0000 — https://variety.com/2026/tv/news/amanda-seyfried-snl-mean-girls-sketch-pregnant-by-horse-1236967000/
+### Gwyneth Paltrow Says Madonna Wrote a Letter Urging Her to Quit Smoking as a Teen and Signed It ‘Good Girls Live Longer’
+Sun, 06 Dec 2026 21:20:23 +0000 — https://variety.com/2026/film/news/madonna-letter-gwyneth-paltrow-smoking-1236967177/
 
-More than two decades after playing one of the Plastics in “Mean Girls,” Amanda Seyfried returned to the fraught social hierarchy of high school on “Saturday Night Live” — this time on the other end of the bullying. In one of the night’s more absurd sketches, Seyfried played Casey, a bespectacled, braces-wearing teenager whose obsession [ ]
+Gwyneth Paltrow recently recalled the time she received a letter from Madonna encouraging her to stop smoking as a teenager. The actor and Goop founder revealed her father, Bruce Paltrow, had caught her smoking when she was 13. At the time, Sean Penn s dad worked as a director on her father s show and was married [ ]
 
-### Amanda Seyfried Quotes Regina George From Mean Girls in Elizabeth Holmes Voice and Jokes About Her Mamma Mia 3 Contract
-Sun, 06 Dec 2026 05:14:14 +0000 — https://variety.com/2026/tv/news/snl-amanda-seyfried-mean-girls-elizabeth-holmes-mamma-mia-1236966990/
+### Zendaya Stuns at Dune: Part Three Premiere in Berlin, Amanda Seyfried Celebrates Hosting SNL and More Celeb Red Carpet Photos: December 2026
+Sun, 06 Dec 2026 20:25:10 +0000 — https://variety.com/gallery/best-red-carpet-photos-celeb-december-2026/
 
-Amanda Seyfried didn t reference Elizabeth Holmes by name in her Saturday Night Live monologue, but she did reference her. But first, she talked about Mean Girls : Not a lot of people know this, but I originally auditioned to play Regina George, and I almost got it. I did, she said. They loved my take on [ ]
+December started with a rain day in Los Angeles. The world premiere of “Dune: Part Three” was postponed from Dec. 1 to the following day due to the storm that clobbered much of the area with rain and high winds. When the (dry) carpet was eventually rolled out, Zendaya, Timothée Chalamet, Anya Taylor-Joy and Florence [ ]
 
-### Kate McKinnon Crashes ‘SNL’ Cold Open to Grill Bowen Yang as Jensen Huang: We’re Both ‘Straight People Who Look Like Lesbians’
-Sun, 06 Dec 2026 04:55:35 +0000 — https://variety.com/2026/tv/news/snl-kate-mckinnon-elizabeth-warren-bowen-yang-jensen-huang-1236966991/
+### David Corenswet Addresses His Future as Superman After James Gunn’s DC Exit: I’ll Accept the Call If They Decide I m Who Should Be Doing It
+Sun, 06 Dec 2026 19:29:17 +0000 — https://variety.com/2026/film/news/david-corenswet-superman-james-gunns-dc-exit-1236967126/
 
-Kate McKinnon returned as Elizabeth Warren on “Saturday Night Live, making a surprise appearance in a cold open that skewered Nvidia CEO Jensen Huang’s contentious congressional hearing last week. Bowen Yang, who returned to the NBC sketch comedy show last month to debut his impression of the embattled tech billionaire, reprised the role Saturday night, [ ]
+David Corenswet is addressing his future as Superman following the departure of former DC Studio co-heads James Gunn and Peter Safran. Corenswet first stepped into the role of Clark Kent for Gunn s Superman, released in 2025, and reprised the iconic character in the forthcoming sequel, “Man of Tomorrow,” also directed and written by Gunn. “As [ ]
 
-### Hitmakers Photo Gallery: Raye, Olivia Rodrigo, Rosalía, Cardi B, Sienna Spiro, Katseye, Justin Bieber, Hilary Duff and Other Stars Celebrate 2026 s Best
-Sun, 06 Dec 2026 02:50:26 +0000 — https://variety.com/gallery/hitmakers-variety-photo-gallery-raye-olivia-rodrigo/
+### Antarctica Romance Shiver, Starring Olivia De Jonge and Xavier Samuel, Gets First Looks From Netflix
+Sun, 06 Dec 2026 19:00:00 +0000 — https://variety.com/2026/tv/news/antarctica-romance-shiver-first-look-netflix-1236966479/
 
-Variety celebrated the 10th anniversary of Hitmakers with a brunch in Hollywood that honored Raye as the magazine s current cover star and Hitmaker of the Year, with other top honors going to Olivia Rodrigo, Rosalía, Cardi B, Katseye, Hilary Duff, Slayyyter, Andrew Watt, Amy Allen, Jodi Gerson and Ron Perry. Scroll through here to see [ ]
+Netflix has unveiled first looks at Shiver, a love story set in Antarctica from Australian filmmaker Robert Connolly, with Olivia De Jonge ( Elvis ) and Xavier Samuel ( Blonde ) in the lead roles. The production filmed on location on the frozen continent. No Australian narrative feature had been shot there before. De Jonge plays Fin, a jaded [ ]
 
-### Katseye Accepts Variety s Hitmakers Group of the Year Award: We Hope People See Themselves in Us
-Sun, 06 Dec 2026 01:36:32 +0000 — https://variety.com/2026/music/news/katseye-accepts-variety-hitmakers-group-of-the-year-1236966003/
+### ‘90210’ Star Jennie Garth Says She Still Has a ‘Very Hard Time Accepting’ Luke Perry’s Death
+Sun, 06 Dec 2026 18:39:37 +0000 — https://variety.com/2026/tv/news/90210-jennie-garth-luke-perry-death-1236967109/
 
-Katseye members Lara Raj and Megan Skiendiel accepted Variety s Hitmakers Group of the Year Award on Saturday afternoon in Los Angeles, thanking fans for their support and sharing that they hope people see a little bit of themselves in us. After pop singer Jade introduced them, Raj and Skindiel took the stage to thank everyone [ ]
+Jennie Garth, who rose to fame while playing Kelly Taylor on “Beverly Hills, 90210,” recently admitted that she still has a “very hard time accepting” the death of her co-star, Luke Perry, on an episode of her “9021OMG” rewatch podcast. During a recent episode, the actress was joined by guest Randy James, her manager, and [ ]
 
-### Cardi B Confirms a Third Album and Tour, Says She Has No Plans to Act: I Just Don t Like Doing It
-Sun, 06 Dec 2026 01:17:12 +0000 — https://variety.com/2026/music/news/cardi-b-confirms-third-album-tour-no-plans-to-act-hitmakers-1236966782/
+### Sense and Sensibility Costume Designer Grace Snell Had to Get Really Personal for Her First Foray Into Period Work
+Sun, 06 Dec 2026 18:30:00 +0000 — https://variety.com/2026/awards/news/sense-and-sensibility-costume-designer-first-period-drama-1236965282/
 
-Cardi B shared that she is planning on a third album and that she absolutely has a tour in the works for next year while talking with Variety on the red carpet at the Hitmakers 2026 event in Los Angeles. When asked if fans could expect the follow-up to last year s Am I the Drama?, [ ]
+Twenty years ago, a pair of Converse sneakers included in Sofia Coppola’s period drama “Marie Antoinette” hit the world of costume design like an atom bomb. It was a simple, yet punk-rock, artistic choice that perfectly embodied the disruptive energy the film brought to the sometimes-stodgy period-piece genre. At the Academy Awards in 2007, the [ ]
 
-### Amanda Seyfried Says She Turned Down Hosting ‘SNL’ Quite a Bit of Times Because Live Television Is ‘One of My Biggest Fears’
-Sun, 06 Dec 2026 00:54:49 +0000 — https://variety.com/2026/tv/news/amanda-seyfried-turned-down-hosting-snl-biggest-fears-1236966768/
+### ‘P-Valley’ Is Back, But Its Long Absence Says Plenty About Black Women s Stories On Television
+Sun, 06 Dec 2026 18:00:00 +0000 — https://variety.com/2026/tv/columns/p-valley-season-3-is-back-bigger-bolder-1236964496/
 
-Amanda Seyfried will overcome one of her biggest fears when she makes her “Saturday Night Live” hosting debut Saturday. The actress recently admitted she s turned down the show “quite a bit of times” because live television scares her. “I’m about to, finally. I said no quite a bit of times,” she told W Magazine on [ ]
+More than six years ago, amid a global pandemic and a contentious presidential race, Katori Hall’s dazzling drama series, “P-Valley,” debuted on Starz. The television landscape is no stranger to stories about sex work, and in the the years preceding “P-Valley,” HBO s “The Deuce” and Starz’s “The Girlfriend Experience” had explored the industry from their [ ]
 
-### Drake’s ‘Fortnite’ Concert Draws 19 Million Players, Sets Record for Largest Live Event in Game’s History
-Sun, 06 Dec 2026 00:43:36 +0000 — https://variety.com/2026/gaming/news/drakes-fortnite-concert-draws-19-million-players-1236966764/
+### Los Angeles Film Critics Awards 2026: Winners List (Updating Live)
+Sun, 06 Dec 2026 17:20:00 +0000 — https://variety.com/2026/film/awards/los-angeles-film-critics-lafca-winners-2026-1236967081/
 
-“Fortnite’s” Out of Time event, which featured a one-time concert by Drake, drew more than 19 million players on Saturday, setting records for the largest live event in the game s history and the largest digital concert globally. The event was created with Drake, who performed hits like “Shabang,” “God’s Plan,” “Hotline Bling,” “Burning Bridges,” “One [ ]
+The Los Angeles Film Critics Association is voting on the best in film for 2026, with winners being announced on the eve of tomorrow’s Golden Globes nominations. Ryusuke Hamaguchi won best director for “All of a Sudden,” putting the Neon drama in a formidable position for major Academy recognition. The Japanese filmmaker won best film [ ]
 
 ## The Hollywood Reporter
+
+### BIFAs: I See Buildings Fall Like Lightning Steals the Night With 5 Awards, Elsinore Shut Out, La Bola Negra Wins Best Int l Film
+Sun, 06 Dec 2026 22:40:17 +0000 — https://www.hollywoodreporter.com/movies/movie-news/bifa-awards-2026-winners-i-see-buildings-fall-like-lightning-1236769414/
+
+'Florid,' 'Queen at Sea,' 'Tender Loving Care,' 'Effi o Blaenau' and 'Everybody to Kenmure Street' were also among the honorees at the 2026 British Independent Film Awards in London.
+
+### David Corenswet on His Future as Superman After James Gunn’s DC Studios Exit: I’m the Last One to Find Out
+Sun, 06 Dec 2026 22:15:32 +0000 — https://www.hollywoodreporter.com/movies/movie-news/david-corenswet-future-superman-james-gunn-dc-studios-exit-1236770383/
+
+Corenswet debuted his Clark Kent in Gunn's 2025 reboot and reprised his role in the forthcoming sequel, 'Man of Tomorrow.'
+
+### Jesse Eisenberg Is Disgusted By Former Co-Star Who He Calls an Utter Blowhard
+Sun, 06 Dec 2026 20:49:16 +0000 — https://www.hollywoodreporter.com/movies/movie-news/jesse-eisenberg-disgusted-former-co-star-utter-blowhard-1236770344/
+
+'The Debut' filmmaker admitted his "biggest fear is to become that person" who is "famous for all the wrong reasons."
+
+### When East of Eden Turned Its Leads Into Movie Stars
+Sun, 06 Dec 2026 19:15:00 +0000 — https://www.hollywoodreporter.com/movies/movie-news/east-of-eden-movie-stars-james-dean-1236766713/
+
+The 1955 adaptation gave James Dean his first leading role, earned him an Oscar nomination and won over author John Steinbeck.
+
+### Chicago Med Stars Pay Tribute to Marlyne Barrett: A Truly Gifted Actor
+Sun, 06 Dec 2026 18:45:50 +0000 — https://www.hollywoodreporter.com/tv/tv-news/marlyne-barrett-dead-chicago-med-cast-tributes-1236770310/
+
+Barrett, who starred on the NBC medical drama for 10 seasons, died Saturday after a brief illness, her rep said.
+
+### LAFCA Award Winners Voting Underway (Updating Live)
+Sun, 06 Dec 2026 18:13:45 +0000 — https://www.hollywoodreporter.com/movies/movie-news/2026-la-film-critics-association-awards-winners-1236769190/
+
+Jeon Do-yeon and Andrew Scott won the best lead performance award for 'Possible Love' and 'Elsinore,' respectively.
+
+### Emmy Rossum Struggled to Shake Her ‘Furious’ Character: “I Almost Could Not Be Physically Touched For Months”
+Sun, 06 Dec 2026 17:15:00 +0000 — https://www.hollywoodreporter.com/tv/tv-features/emmy-rossum-furious-liz-meriwether-conversation-1236766714/
+
+The star and EP of the Hulu series and creator and showrunner Liz Meriwether discuss how fury can manifest in “contemporary womanhood.”
+
+### Hunger Games Hits $500M Globally as Violent Night 2 Unwraps Third Place in Subdued Weekend
+Sun, 06 Dec 2026 17:00:30 +0000 — https://www.hollywoodreporter.com/movies/movie-news/hunger-games-box-office-violent-night-2-spider-man-behemoth-1236770085/
+
+Pedro Pascal drama 'Behemoth!' quietly opened wide in the frame that saw 'Spider-Man: Brand New Day' return to theaters as the sluggish pre-holiday stretch continues.
+
+### Screenwriter Billy Ray Co-Wrote Sunrise on the Reaping. Now He Plans to Adapt His Own YA Trilogy
+Sun, 06 Dec 2026 16:30:00 +0000 — https://www.hollywoodreporter.com/lifestyle/arts/sunrise-on-the-reaping-screenwriter-ya-book-interview-1236766858/
+
+The writer talks about his 'Romeo and Juliet'-inspired novel 'Burn the Water,' the sequel coming in March and advice from 'Hunger Games' author Suzanne Collins.
 
 ### ICG Publicists Awards Nominations: East of Eden, Cupertino Among Contenders for Best TV Publicity Campaign
 Sun, 06 Dec 2026 05:07:36 +0000 — https://www.hollywoodreporter.com/news/general-news/icg-publicists-awards-nominations-2027-1236769018/
 
 Winners will be announced at a luncheon on March 12, 2027.
 
-### Amanda Seyfried Shares Her Mean Girls Regina George Audition With an Elizabeth Holmes Twist, Hopes for Mamma Mia! 3 on SNL
-Sun, 06 Dec 2026 04:56:47 +0000 — https://www.hollywoodreporter.com/tv/tv-news/amanda-seyfried-snl-elizabeth-holmes-regina-mamma-mia-1236770155/
-
-Former SNL castmembers Bowen Yang and Kate McKinnon popped up in the cold open.
-
-### Drake Fortnite Concert Sets Global Digital Concert Record With 19 Million Players
-Sun, 06 Dec 2026 02:48:40 +0000 — https://www.hollywoodreporter.com/music/music-news/drake-fortnite-concert-global-record-digital-concert-1236770171/
-
-The Out of Time event also marked the largest live event for the video game.
-
-### McKenna Grace Was Told She Was Too Old to Play Daphne in Netflix s Scooby-Doo
-Sat, 05 Dec 2026 23:49:44 +0000 — https://www.hollywoodreporter.com/tv/tv-news/mckenna-grace-too-old-daphne-netflix-scooby-doo-1236770150/
-
-The actress, who is 20 years old, recounted the two-year process of landing the role in the prequel series.
-
-### Vought Rising Reveals Premiere Date and Trailer for The Boys Spinoff
-Sat, 05 Dec 2026 22:30:00 +0000 — https://www.hollywoodreporter.com/tv/tv-news/vought-rising-premiere-date-trailer-the-boys-spinoff-1236770109/
-
-Stars Jensen Ackles and Aya Cash took the stage at CCXP in Brazil to debut new footage for the Prime Video prequel series focusing on the origins of Vought International: "It is its own thing."
-
-### Jake Gyllenhaal s Road House 2 Sets 2027 Release and Debuts First 8 Minutes
-Sat, 05 Dec 2026 22:23:52 +0000 — https://www.hollywoodreporter.com/movies/movie-news/road-house-2-jake-gyllenhaal-sequel-release-date-trailer-1236770128/
-
-The star and producer hit the CCXP stage in Brazil to promote his return as Dalton in the Amazon MGM sequel: "It's bigger, bolder, more fights, less clothes."
-
-### Marlyne Barrett, Chicago Med Actress, Dies at 48
-Sat, 05 Dec 2026 21:16:08 +0000 — https://www.hollywoodreporter.com/tv/tv-news/marlyne-barrett-chicago-med-chicago-fire-the-wire-actress-1236770103/
-
-She starred as nurse Maggie Lockwood on the NBC drama for 10 seasons through 2025 and battled uterine and ovarian cancer.
-
-### Is Reality Slipping Away from Us?
-Sat, 05 Dec 2026 21:10:07 +0000 — https://www.hollywoodreporter.com/business/digital/ai-deepfakes-reality-simulation-phony-1236770020/
-
-Shows like ‘Phony’ highlight an uncomfortable truth: the line between simulations and actuality is getting increasingly blurry.
-
-### Laurence Rosenthal, Composer on ‘Becket,’ ‘Man of La Mancha’ and ‘Fantasy Island,’ Dies at 100
-Sat, 05 Dec 2026 20:07:59 +0000 — https://www.hollywoodreporter.com/movies/movie-news/laurence-rosenthal-dead-becket-man-la-mancha-fantasy-island-1236770107/
-
-A seven-time Emmy winner and two-time Oscar nominee, he also worked on ‘The Music Man’ and ‘George M!’ on Broadway.
-
-### Mike Leigh Breaks Down the Emotional Bedside Singalong in ‘Tender Loving Care’
-Sat, 05 Dec 2026 20:00:00 +0000 — https://www.hollywoodreporter.com/movies/movie-features/mike-leigh-bedside-singalong-scene-tender-loving-care-1236766696/
-
-The 83-year-old filmmaker breaks down a quiet family scene from the film which was crafted through his signature unscripted process.
-
 ## Deadline
 
-### Chuck Schumer Will Not Seek Re-Election In 2028; Announcement Comes Days After He Fought Off Challenge To Serve As Senate Majority Leader
-Sun, 06 Dec 2026 13:43:22 +0000 — https://deadline.com/2026/12/chuck-schumer-to-retire-senate-2028-1237241893/
+### British Independent Film Awards: Clio Barnard’s ‘I See Buildings Fall Like Lightning’ Takes Best Film — Full Winners List
+Sun, 06 Dec 2026 22:41:38 +0000 — https://deadline.com/2026/12/bifas-2026-winners-1237242104/
 
-Sen. Chuck Schumer (D-NY), the incoming Senate majority leader, said that he will not seek reelection in 2028, an announcement that is coming just days after he defeated a challenge for the top post. It s time to pass the torch, Schumer told The New York Times. He planned to make a formal announcement later on [ ]
+Clio Barnard’s I See Buildings Fall Like Lightning dominated this evening’s British Independent Film Awards in London, winning five awards, including Best British Independent Film. Jason Isaacs presented the Best British Independent Film award to the I See Buildings Fall Like Lightning team. Barnard also won Best Director. The film won five BIFAs in total, [ ]
 
-### Heated Rivalry Author Reveals Seasons 2 3 Have Finished Filming
-Sun, 06 Dec 2026 05:25:16 +0000 — https://deadline.com/2026/12/heated-rivalry-author-reveals-seasons-2-3-finished-filming-1237241807/
+### Luke Grimes Says Marshals Was Very Daunting Without Kelsey Asbille, Thought It Handled Monica s Death In Really Beautiful Way
+Sun, 06 Dec 2026 21:42:48 +0000 — https://deadline.com/2026/12/luke-grimes-marshals-very-daunting-without-kelsey-asbille-1237242105/
 
-It s officially preseason mode for Heated Rivalry fans as the Crave show gets an exciting update ahead of Season 2. During a Q A at a recent romance book festival, author Rachel Reid noted that they ve finished filming after Deadline revealed that the gay hockey romance series based on her Game Changer novels would film Season [ ]
+Although Luke Grimes delivers the second season of his Yellowstone spin-off, one familiar face is missed on set. The Marshals star recently opened up about reprising his role as Kayce Dutton the CBS show without his great friend Kelsey Asbille returning as wife Monica, who was revealed in the debut episode to have died of [ ]
 
-### Amanda Seyfried Kicks Off SNL Debut With Mamma Mia Performance, Pitches Third Movie Does Elizabeth Holmes Mean Girls Audition
-Sun, 06 Dec 2026 04:58:07 +0000 — https://deadline.com/2026/12/amanda-seyfried-snl-debut-mamma-mia-3-pitch-1237241809/
+### Phoebe Bridgers On Doing Double Duty In Primetime With Songwriting Acting, And Advice To Younger Self Crew Call Podcast
+Sun, 06 Dec 2026 21:30:00 +0000 — https://deadline.com/2026/12/phoebe-bridgers-primetime-song-in-video-1237242040/
 
-More than 20 years after making her onscreen debut in the Lorne Michaels-produced Mean Girls, Amanda Seyfried has brought her comedic genius to Saturday Night Live. With her SNL hosting debut this weekend, the two-Oscar nominee joked during her opening monologue tonight that she originally auditioned to play Regina George in the 2004 teen movie. [ ]
+The best actors disappear on-screen, and if you blink, you won t realize until the end credits that 4x Grammy winning emo-folk artist Phoebe Bridgers just stole the screen as Del Harvey, one of To Catch a Predator host Chris Hansen s young adult decoys in A24 s Primetime. The Pasadena, CA native chats with Deadline s Crew Call [ ]
 
-### Saturday Night Live Skewers Jensen Huang s Ripe-For-Satire Senate Hearing; Kate McKinnon And Bowen Yang Return For Cold Open
-Sun, 06 Dec 2026 04:56:36 +0000 — https://deadline.com/2026/12/saturday-night-live-open-jensen-huang-senate-hearing-1237241804/
+### Indies Flex With ‘Josephine’, ‘Minotaur’, ‘Cameron Winter’ Concert Film Specialty Box Office
+Sun, 06 Dec 2026 20:15:00 +0000 — https://deadline.com/2026/12/indie-film-box-office-josephine-minotaur-cameron-winter-1237241962/
 
-It was a pretty safe bet that Saturday Night Live would open with a satire on this week s Senate hearing with Nvidia CEO Jensen Huang, a three-hour event that was plenty entertaining in real life. In tonight s cold open, Bowen Yang returned again as Huang, and Kate McKinnon was back as Sen. Elizabeth Warren (D-MA), [ ]
+A handful of indies, expanding and new and sprinkled with awards and nominations, are standing tall this weekend. Sumerian Pictures release of Josephine expanded nationally in its third weekend, grossing an estimated$410k 468 screens for a cume of $559k. Nominated for five Film Independent Spirit Awards including Best Feature and a Best Young Actor Critics [ ]
 
-### Suge Knight Thinks Tupac Tapes Interview Would Have Made Hip-Hop Way Better Today If Released In 1996
-Sun, 06 Dec 2026 03:19:17 +0000 — https://deadline.com/2026/12/suge-knight-tupac-tapes-interview-would-made-hip-hop-way-better-1237241792/
+### Robert Richardson Appreciates Tarantino, Scorsese Stone Comments In ‘White Devil’ Pic Contenders Documentary
+Sun, 06 Dec 2026 20:00:00 +0000 — https://deadline.com/2026/12/robert-richardson-documentary-interview-1237238557/
 
-As a never-released Tupac Shakur interview gets the Netflix treatment, Suge Knight feels it s long overdue. The Death Row Records co-founder, who was with Shakur the night he was shot to death in 1996, thinks the interview conducted that year by Angie Martinez could have resulted in something really magical and powerful for hip-hop. The [ ]
+Robert Richardson: The White Devil highlights Robert Richardson’s work as a cinematographer. He has been Oscar nominated for films directed by Quentin Tarantino, Martin Scorsese and Oliver Stone and won for Stone’s JFK and Scorsese’s The Aviator and Hugo. The three directors speak about Richardson in the film comments he only saw in the [ ]
 
-### Meghan McCain Apologizes For Comments About Savannah Guthrie s Thanksgiving Parade Coverage, Promises To Do Better
-Sun, 06 Dec 2026 02:44:47 +0000 — https://deadline.com/2026/12/meghan-mccain-apologizes-savannah-guthrie-thanksgiving-parade-1237241788/
+### In ‘Ash And Crayons’, Director Evgeny Afineevsky Shows Resilience Of Ukrainian Children Wounded In Russia’s War – Contenders Documentary
+Sun, 06 Dec 2026 19:45:00 +0000 — https://deadline.com/2026/12/ash-and-crayons-director-evgeny-afineevsky-interview-1237238544/
 
-After drawing backlash over her comments about Savannah Guthrie s Macy s Thanksgiving Day Parade coverage, Meghan McCain has issued an apology. On Saturday, The View alum apologized for being too casual and more cruel than intended in her remarks about being uncomfortable seeing Guthrie dance on the NBC broadcast following her mother Nancy Guthrie s disappearance in [ ]
+Oscar-nominated filmmaker Evgeny Afineevsky has been documenting Ukraine’s fight for freedom, and for its very survival, for more than a decade now. In Ash and Crayons, his latest Oscar-contending film, he returns to the war in Ukraine, this time tightly focused on children badly wounded in Russia’s indiscriminate attacks on innocent civilians. “I realized that [ ]
 
-### Kate Hudson Teases How To Lose A Guy In 10 Days Sequel Is Cooking
-Sun, 06 Dec 2026 00:56:09 +0000 — https://deadline.com/2026/12/kate-hudson-how-to-lose-a-guy-in-10-days-sequel-cooking-1237241763/
+### André Ricciardi Still Making Impact After Death Via ‘Andre Is An Idiot’ Contenders Documentary
+Sun, 06 Dec 2026 19:30:00 +0000 — https://deadline.com/2026/12/andre-is-an-idiot-film-documentary-director-interview-1237238549/
 
-After Paramount began developing a sequel to How to Lose a Guy in 10 Days, Kate Hudson has confirmed there s nothing BS about it. The 2x Oscar nominee, who starred as columnist Andie Anderson in the 2003 romantic comedy, recently teased that we re cooking on the followup, which Deadline reported was in early development in [ ]
+Tony Benna directed André Is an Idiot when his friend André Ricciardi asked him to document his Stage 4 colon cancer treatment. It was a very André thing to do, but Benna did not take the task lightly. Ricciardi did not catch his cancer in time to see the film premiere at Sundance 2025, but [ ]
 
-### Amanda Seyfried Explains Why She Turned Down SNL Hosting Spot Quite A Bit Of Times : One Of My Biggest Fears
-Sun, 06 Dec 2026 00:13:14 +0000 — https://deadline.com/2026/12/amanda-seyfried-turned-down-snl-quite-bit-times-1237241757/
+### ‘Bloodlines, Mississippi’ And ‘Some Kind Of Refuge’ Showcase Unique Communities In Flux Contenders Documentary
+Sun, 06 Dec 2026 19:15:00 +0000 — https://deadline.com/2026/12/bloodlines-mississippi-some-kind-of-refuge-directors-1237239051/
 
-As Amanda Seyfried makes her Saturday Night Live hosting debut this weekend, she s overcoming one of her biggest fears. Ahead of tonight s episode of the NBC sketch comedy show, which also features musical guest Don Toliver, the Oscar nominee explained that she s turned down the show quite a bit of times because live television scares [ ]
+One Contenders Film Documentary panel spotlighted two documentary shorts with something in common. In Bloodlines, Mississippi, Dr. Foluso Fakorede treats diabetes patients at Cardiovascular Solutions of Central Mississippi in the Delta. Some Kind of Refuge, meanwhile, follows people including author Macon Fry living in The Batture, in houses elevated just above the Mississippi River. Some [ ]
 
-### Frisco King : Samuel L. Jackson Sylvester Stallone In New Clip For Paramount+ Series From Taylor Sheridan
-Sun, 06 Dec 2026 00:00:00 +0000 — https://deadline.com/2026/12/frisco-king-samuel-l-jackson-sylvester-stallone-paramount-plus-1237241325/
+### 2026 U.S. Box Office Is $659M Away From $10B Despite Slow Post-Thanksgiving Frame; Hunger Games No. 1 With $21M+
+Sun, 06 Dec 2026 18:47:00 +0000 — https://deadline.com/2026/12/box-office-violent-night-2-hunger-games-1237240635/
 
-Samuel L. Jackson appeared at CCXP in São Paulo, Brazil, to preview a clip from his new series, Frisco King. In the video, Jackson appears alongside Sylvester Stallone, who is helping him buy new clothes and a car to blend in. The new series, written by Taylor Sheridan, will premiere with two episodes on December [ ]
+SUNDAY AM: The 2026 North American box office is $659M away from crossing the $10 billion mark, the highest it has ever been since 2019 s $11.3 billion. This is all per Rentrak this AM. And despite a sluggish post Thanksgiving frame that grossed $73.5M, off 53% from last year s post Thanksgiving all-time high of $156.2M, [ ]
 
-### Laurence Rosenthal Dies: Oscar-Nominated Composer Of Clash Of The Titans Man Of La Mancha Was 100
-Sat, 05 Dec 2026 23:14:16 +0000 — https://deadline.com/2026/12/laurence-rosenthal-dies-oscar-nominated-composer-1237241736/
+### B.J. Rouse’s Oscar-Qualifying Short Film ‘First Fruit’ Is A Timeless Portrait Of Grief
+Sun, 06 Dec 2026 18:30:00 +0000 — https://deadline.com/2026/12/firstfruit-short-film-interview-bj-rouse-1237233954/
 
-Laurence Rosenthal, the Oscar-nominated composer of Clash of the Titans and Man of La Mancha, has died. He was 100. The composer s daughter announced that he died of multiple complications with old age on Friday at a hospital in Geneva, Switzerland, according to Variety, noting that he continued composing up until the week before his [ ]
+The people we meet by happenstance can sometimes leave behind an unforgettable mark on our lives. With very little dialogue, B.J. Rouse’s First Fruit offers a quiet and empathetic portrait of a friendship that grows from one such encounter. Set in Los Angeles, the short film follows Paul (Darrin DeWitt Henson), a new arrival to [ ]
 
-### Road House 2 Gets Release Date Ahead Of Teaser, Plus First Look At Jake Gyllenhaal s Bloody, Shirtless Return — CCXP Brazil
-Sat, 05 Dec 2026 23:08:28 +0000 — https://deadline.com/2026/12/road-house-2-release-date-teaser-trailer-first-look-jake-gyllenhaal-1237241742/
+### David Corenswet Addresses Superman s Future Amid DC Studios Shakeup: I m The Last One To Find Out
+Sun, 06 Dec 2026 18:06:44 +0000 — https://deadline.com/2026/12/david-corenswet-addresses-superman-future-dc-studios-shakeup-1237241958/
 
-Jake Gyllenhaal s Elwood Dalton is back to bust up some more bar fights in Road House 2, which just got a release date. On Saturday at CCXP Brazil, Prime Video announced that the sequel to the 2024 reboot will premiere March 31 on the platform, sharing a first look of Gyllenhaal s bloody, shirtless return as [ ]
+With a new boss at DC Studios, David Corenswet is just as curious about Superman s onscreen future. The Man of Tomorrow star recently addressed James Gunn and Peter Safran s exit from DC Studios, which is now under former Marvel exec Jeremy Latcham s rule, and whether he ll continue portraying the Man of Steel beyond the sequel, [ ]
 
-### Vought Rising Trailer: The Boys Prequel Series Teases Supes Nefarious Origins — CCXP Brazil
-Sat, 05 Dec 2026 22:49:00 +0000 — https://deadline.com/2026/12/vought-rising-trailer-the-boys-prequel-series-ccxp-brazil-1237241738/
+### In Award-Winning ‘There’s No Place Like Home,’ Ethnic Armenians Forced Out Of Artsakh Begin To Rebuild Their Lives – Contenders Documentary
+Sun, 06 Dec 2026 18:01:00 +0000 — https://deadline.com/2026/12/theres-no-place-like-home-director-interview-1237240698/
 
-As The Boys fans mourn the end of the show s five-season run, a new look at Vought Rising takes the franchise back to the beginnings. On Saturday at CCXP Brazil, Prime Video released the first trailer for Vought Rising, premiering March 3, 2027 on the platform, teasing the origins of the titular corporations nefarious supe [ ]
+Look for Artsakh on a world map, and you might have trouble finding it. Most of the international community considers it part of Azerbaijan, which refers to the region as Nagorno-Karabakh. But to ethnic Armenians who have called the enclave home for millennia, it is and always will be Artsakh. That vital sense of place [ ]
 
 ## befores & afters
+
+### 134 pages on the VFX of Backrooms
+Sun, 06 Dec 2026 21:32:58 +0000 — https://beforesandafters.com/2026/12/07/134-pages-on-the-vfx-of-backrooms/
+
+Issue #73 of befores & afters magazine covers the visual effects of Backrooms. DIGITAL MAGAZINE members can download the issue right now from the shop post. In 2022, 16-year-old filmmaker Kane Parsons began uploading his own vision of ‘The Backrooms’ to YouTube. In the process, he transformed the internet’s eerie liminal space phenomenon into an increasingly elaborate series of found-footage shorts. Created largely with Blender, Parsons’ videos quickly attracted millions of viewers and established a distinctive mythology around the seemingly endless yellow corridors, what lay within them and where they came from. Cut to four years later and Parsons made the leap from YouTube creator to horror feature film director with A24’s Backrooms . The film follows Clark (Chiwetel Ejiofor), a struggling furniture store owner who discovers a doorway into the seemingly infinite Backrooms. When Clark disappears, his therapist, Dr. Mary Kline (Renate Reinsve), enters the strange dimension in an attempt to find him. In this special issue of befores & afters magazine, we take an in-depth look at the making of Backrooms. We start with an exclusive interview with director Kane Parsons, reflecting on his earliest use of Blender on the YouTube series and continuing his ‘on-the-box’ approach on the feature. Then we explore the worlds and characters created for the film with visual effects supervisor Edward Douglas, associate visual effects supervisor Calvin Romeyn, in-house compositor Solène Kerhar
 
 ### The puppets, special effects and CGI of Gnomes
 Sat, 05 Dec 2026 10:00:26 +0000 — https://beforesandafters.com/2026/12/05/the-puppets-special-effects-and-cgi-of-gnomes/
@@ -178,12 +183,47 @@ Sat, 05 Dec 2026 06:50:11 +0000 — https://beforesandafters.com/2026/12/05/get-
 
 The slit-scan photography behind the incredible Stargate sequence effect in 2001: A Space Odyssey. This episode is sponsored by fxphd . https://www.fxphd.com/product/join/?attribute_pa_premium=premium Buy WOAH! Great Moments in Effects History Vol. 1 by @beforesmag at Amazon in PRINT and on KINDLE: https://amzn.to/4xpXmqo Get early access to these videos at the @beforesmag Patreon on the VFX Bonus Access tier: https://www.patreon.com/c/beforesandafters/membership Want to sponsor a weekly video? Send Ian an email: beforesandafters@gmail.com Music by Matt Estela: https://soundcloud.com/cgwiki The post Get your mind blown appeared first on befores & afters .
 
-### Words of great encouragement: realizing Rocky for Project Hail Mary
-Fri, 04 Dec 2026 22:50:37 +0000 — https://beforesandafters.com/2026/12/05/words-of-great-encouragement-realizing-rocky-for-project-hail-mary/
-
-On-set puppetry and CG combined to create the memorable character. An excerpt from issue #72 of befores & afters magazine. Now in PRINT! USA: https://www.amazon.com/dp/B0HTVHTGSS UK: https://www.amazon.co.uk/dp/B0HTVHTGSS Canada: https://www.amazon.ca/dp/B0HTVHTGSS For Rocky—the multi-limbed rock-like alien creature facing a similar predicament to his star as Grace—early conversations between the directors and visual effects team centered on the methodology for bringing the character to life as practically as possible. “Those conversations were about wanting to use a puppet for the work, trying to use something physical in the set,” shares production visual effects supervisor Paul Lambert. “I ve always talked about not having a tennis ball for your CG character. I’ve seen it so many times, an actor acting towards a tennis ball, but the creature ends up doing all these things and the actor is still just looking at a single point. The reason is, of course, you don t know what the performance is going to be, you don’t know what decisions might be made in post.” “Whereas,” says production visual effects supervisor Mag Sarnowska, “what we wanted was to always try to have something in there which would give us the performance. We said, it doesn t matter about the clean-up. The clean-up we can do. We can figure it out. It s about the performance because it s about the believability. The only way to do that was to have Ryan act into something which is there.” These initial conversati
-
 ## IndieWire
+
+### I See Buildings Fall Like Lightning Wins Top Prize at British Independent Film Awards
+Sun, 06 Dec 2026 22:45:34 +0000 — https://www.indiewire.com/awards/results/i-see-buildings-fall-like-lightning-wins-bifa-1235233556/
+
+Clio Barnard's film won five BIFA prizes, including Best Director and three from the crafts categories.
+
+### Costume Designer Trish Summerville Signed On to Cliff Booth Without Knowing What Film David Fincher Was Making
+Sun, 06 Dec 2026 20:30:00 +0000 — https://www.indiewire.com/news/events/costume-designer-trish-summerville-cliff-booth-1235233603/
+
+IndieWire Honors: Spotlight Honoree Yahya Abdul-Mateen II jokes he got an award for costumes because “I look good in clothes.”
+
+### Rare Marilyn Monroe Photographs Reveal the Care Behind This Short Film About Time Travel
+Sun, 06 Dec 2026 19:20:00 +0000 — https://www.indiewire.com/features/interviews/new-marilyn-monroe-photos-dark-paradise-short-film-1235233517/
+
+Exclusive: How color photos from "The Misfits" and candid images from Monroe's "Some Like It Hot" press tour helped filmmaker Remi Gangarossa and historian Scott Fortner retrace her steps for the short film, "Marilyn’s Dark Paradise."
+
+### Project Hail Mary Team Shares the Credit for Its Scene-Stealing Alien: We Play Rocky
+Sun, 06 Dec 2026 19:00:00 +0000 — https://www.indiewire.com/news/events/project-hail-mary-team-rocky-indiewire-honors-speech-1235233388/
+
+IndieWire Honors: Paul Lambert, Mag Sarnowska, Neal Scanlan, and James Ortiz used their Innovation Award to recognize the many artists who brought Rocky to life.
+
+### David Greaves Is Overcome by the Reaction to Once Upon in Harlem — a Film 54 Years in the Making
+Sun, 06 Dec 2026 17:00:00 +0000 — https://www.indiewire.com/news/events/david-greaves-once-upon-in-harlem-reaction-1235233541/
+
+IndieWire Honors: Accepting the Magnify Award, the documentarian joked that when he agreed to help shoot a film with his father decades ago, "I had no idea that it would bring me here."
+
+### Box Office: The Hunger Games: Sunrise on the Reaping Crosses $500 Million Globally
+Sun, 06 Dec 2026 16:55:06 +0000 — https://www.indiewire.com/news/box-office/hunger-games-sunrise-on-the-reaping-earns-500-million-1235233564/
+
+"Violent Night 2" fizzled at the box office, spelling the end for the schlocky franchise.
+
+### Box Office: Pedro Pascal’s ‘Behemoth!’ Fizzles with $2.7 Million Debut
+Sun, 06 Dec 2026 15:53:49 +0000 — https://www.indiewire.com/news/box-office/box-office-pedro-pascal-behemoth-flops-1235233557/
+
+The indie studio scored this fall with "Wild Horse Nine," but Tony Gilroy's drama about a troubled cellist won't be another hit.
+
+### Anthony Ippolito Pays Tribute to Sylvester Stallone and Hopes His Example Inspires Like-Minded Dreamers
+Sun, 06 Dec 2026 15:00:00 +0000 — https://www.indiewire.com/news/events/anthony-ippolito-tribute-stallone-indewire-honors-1235233037/
+
+IndieWire Honors: At our fall event, the star of "I Play Rocky" accepted the Breakthrough Award and talked about his personal connection to the story.
 
 ### IndieWire s Casting Roundtable Celebrated the Search for This Year s Movie Stars — Watch
 Sat, 05 Dec 2026 23:56:37 +0000 — https://www.indiewire.com/features/craft/craft-roundtables-casting-panel-watch-1235233478/
@@ -205,147 +245,107 @@ Sat, 05 Dec 2026 17:00:00 +0000 — https://www.indiewire.com/news/events/joseph
 
 IndieWire Honors: "Josephine" filmmaker Beth de Araújo used her Impact Award acceptance speech alongside her stars Gemma Chan and Mason Reeves to advocate for more financial support for women directors.
 
-### The Artificial Cast Is Already So Sick of Talking About AI, Ike Barinholtz Is Ready to Vomit
-Sat, 05 Dec 2026 15:00:00 +0000 — https://www.indiewire.com/news/events/artificial-cast-indiewire-honors-ike-barinholtz-1235233138/
-
-IndieWire Honors: Accepting the Ensemble Award at this season's show, Andrew Garfield, Monica Barbaro, and Barinholtz of the OpenAI film praised director Luca Guadagnino and the film's crew.
-
-### Jeon Do-yeon Says Her Possible Love Performance Was Led by Lee Chang-dong Telling Her to Just Feel, Instead of Trying to Express
-Sat, 05 Dec 2026 14:00:00 +0000 — https://www.indiewire.com/news/events/jeon-do-yeon-possible-love-indiewire-honors-1235233259/
-
-IndieWire Honors: The Korean actress was feted for her staggering performance in the awards favorite at this season’s ceremony.
-
-### IDA Documentary Award Winners Led by Concrete Land
-Sat, 05 Dec 2026 05:47:38 +0000 — https://www.indiewire.com/awards/results/2026-ida-documentary-award-winners-concrete-land-1235233498/
-
-"You Can See Everything" left empty-handed, heading into the 2027 documentary feature Oscar race.
-
-### The Behemoth Score Explained: Why 9 Composers Writing 9 Cues for Wildly Different Source Material Makes Total Sense
-Sat, 05 Dec 2026 01:52:04 +0000 — https://www.indiewire.com/features/podcast/the-behemoth-score-explained-1235232973/
-
-This week's Filmmaker Toolkit Podcast digs deep into the music of "Behemoth" with writer/director Tony Gilroy and two of "The Behemoth Collective" composers.
-
-### For the Filmmakers Celebrated at IndieWire Honors, the True Reward Was Their Films Being Made
-Sat, 05 Dec 2026 00:31:11 +0000 — https://www.indiewire.com/features/general/indiewire-honors-2026-film-recap-1235233448/
-
-The winter 2026 of IndieWire Honors was a celebration of the collaboration and resilience it took to make some of the best films of the year.
-
-### How Do You Cast a Movie About Actors? Watch the Elsinore Casting Director Explain
-Fri, 04 Dec 2026 23:00:00 +0000 — https://www.indiewire.com/features/craft/elsinore-casting-director-craft-roundtables-1235232874/
-
-At IndieWire's Craft Roundtables, "Elsinore" casting director Jessica Ronane opened up about the joy of making a movie about the craft of acting.
-
-### Wildwood Director Travis Knight Makes a Plea for More Imagination, Not Information, in Hollywood
-Fri, 04 Dec 2026 22:41:00 +0000 — https://www.indiewire.com/news/events/travis-knight-laika-wildwood-indiewire-honors-1235233035/
-
-IndieWire Honors: Accepting the Spark Award at the 2026 show, the Laika stop-motion wizard discussed going beyond algorithms to find the thing people will love.
-
-### ‘Dune: Part Three Crashes the Oscar Race as ‘I Play Rocky, Sophie Okonedo, and Antonio Banderas Surge in This Week’s Awards
-Fri, 04 Dec 2026 21:42:12 +0000 — https://www.indiewire.com/awards/consider-this/dune-part-three-oscar-chances-critics-choice-1235233160/
-
-"The Odyssey" and "La Bola Negra" continue to lead the pack, but who's coming up on the outside? Watch out for Jeon Do-yeon. And how did "Dune" fare amid mixed early reactions?
-
 ## The Wrap
 
-### ‘SNL’: Kate McKinnon Returns as Elizabeth Warren to Grill Jensen Huang in Cold Open
-Sun, 06 Dec 2026 04:46:32 +0000 — https://www.thewrap.com/creative-content/tv-shows/snl-cold-open-kate-mckinnon-elizabeth-warren-bowen-yang-jensen-huang-hearing/
+### Ynon Kreiz Says Skydance Merger Is About More Than Cost-Cutting as He Addresses ‘Terminator’ Reputation and Talks ‘Barbie’ Future
+Sun, 06 Dec 2026 21:18:29 +0000 — https://www.thewrap.com/industry-news/business/ynon-kreiz-skydance-merger-first-solo-interivew/
 
-Kate McKinnon returned as Senator Elizabeth Warren to grill Nvidia CEO Jensen Huang (Bowen Yang) in tonight s Saturday Night Live cold open, excitedly telling the latter, This is my GTA IV! I m back, kiddos. Mama s been hungry for a fight. I ve been waiting a long time for this one, McKinnon s Massachusetts senator announced. For the last two years, Democrats haven t been allowed to do jack-ass. I ve been holed up in the basement of Congress playing strip mahjong with Chuck Schumer. That s a game with no winners. In its send-up of Huang s senate hearing earlier this week, SNL had Yang s Nvidia CEO preface his remarks with a disclaimer to all the gathered representatives, which included McKinnon s Warren, Senator Tim Scott (Kenan Thompson) and Senator John N. Kennedy (Andrew Dismukes). Throughout my entire testimony today, I will be making two points very clear, Yang s Huang promised. 1). I am the only person who can run my company, and 2.) I have no idea how that company works. Because, like many of the smartest men in the world, I am one of the dumbest men in the world. Huang s refusal to take any accountability or profess any knowledge about the situation involving his company and his affair with a suspected Chinese spy was not met warmly by McKinnon s Warren. Ass in seat, Jimmy Neutron! she instructed Yang s Nvidia president after he tried to slip away. You have not only betrayed your country, but you have betrayed our shared community: Straight people who look like lesbia
+Ynon Kreiz is pushing back on the idea that he joined Skydance to be its corporate hatchet man. In his first solo interview since joining the company, the former Mattel CEO addressed his reputation as Hollywood s resident Terminator, his working relationship with David Ellison and the enormous task of integrating Paramount and Warner Bros. Discovery. Speaking with The New York Times , Kreiz said his mandate is about fundamentally changing how the combined entertainment company operates, not simply reducing its expenses. This is beyond cost savings, Kreiz told the Times. This is about re-engineering how we work. Kreiz, who became co-CEO of Skydance in October , is taking on one of the most complicated corporate integrations in Hollywood history. The combined company brings together two legacy studios, multiple streaming platforms and dozens of television networks, including CBS, HBO and CNN. The company must also contend with substantial debt. Kreiz wants the company to operate with the urgency of a start-up, despite its enormous size and history. In the interview, he described his vision for Skydance as a start-up that is made of two hundred-year-old companies. Three senior talent agents who spoke to The Times compared Kreiz to the Terminator, a reference to both his resemblance to a younger Arnold Schwarzenegger and his reputation for aggressive corporate turnarounds. Asked by a reporter whether he was essentially David s Terminator — someone Ellison could just point him in 
 
-### Meghan McCain Apologizes to Savannah Guthrie After Backlash Over Thanksgiving Parade Comments
-Sun, 06 Dec 2026 00:29:20 +0000 — https://www.thewrap.com/culture-lifestyle/culture/meghan-mccain-apologizes-savannah-guthrie-parade-comments/
+### The 3 Best Movies to Watch on Hulu This Week
+Sun, 06 Dec 2026 21:00:00 +0000 — https://www.thewrap.com/culture-lifestyle/culture/3-best-movies-to-watch-hulu-this-week-dec-6-12/
 
-Meghan McCain has apologized to Savannah Guthrie after facing backlash for criticizing the “Today” anchor’s appearance during the Macy’s Thanksgiving Day Parade amid the ongoing disappearance of her mother, Nancy Guthrie. McCain addressed the controversy in a statement posted to X on Saturday, saying she had taken time to listen to the criticism and reflect on her remarks. “First and foremost I want to apologize to Savannah and anyone else I triggered with my remarks,” McCain wrote. “In hindsight, I was much too casual and more cruel in my commentary than I ever intended. That being said, I make no excuses.” The apology comes after McCain questioned Guthrie’s decision to appear jovial during NBC’s Thanksgiving Day Parade coverage while her mother remained missing. Speaking on her “Citizen McCain” podcast, the conservative commentator said she felt “weird” and “uncomfortable” watching Guthrie on television. “I know her claim is no one can steal my joy, these kidnappers can’t steal our joy, and I certainly understand that, but, yeah I felt weird watching it,” McCain said on the Dec. 1 episode. Her comments prompted criticism from social media users, the Arizona Daily Star and even a source at NBC . Many questioned why she was judging how Guthrie navigates an extraordinarily difficult period. “Its not our business how she handles it. It’s hers and hers alone. Don’t you people get sick of judging everyone??” one commentator left on the Citizen McCain instagram account. In her apo
+Hulu is ramping up the holiday season in style, but that doesn t mean you should only be watching holiday movies. The streamer s films to look into this week do certainly include two of the absolute classic holiday movies on most people s rewatch lists, but also if you want to get a bit weird with an underrated Robert Pattinson flick, don t be afraid to hold off on the Christmas movies for another week. These are the three movies on Hulu you should stream this weekend. Warner Bros. Mickey 17 If you have a Robert Pattinson obsession, there might not be a better movie to watch this November than “Mickey 17.” The Bong Joon Ho film has Pattinson playing multiple iterations of Mickey – a disposable employee who gets a new body regenerated while the previous one was still alive. Now the pair have to brave the bleak, icy planet he’s been tasked to work on and the even more dangerous ship he is employed by. Pattinson is truly doing the most with this role, from voice choice to facial expressions. It’s a ride you need to see to believe. Warner Bros. National Lampoon s Christmas Vacation Tis the season and nothing screams Christmas like National Lampoon s Christmas Vacation. The film is a staple for thousands of families getting into the holiday spirit, so this is likely more of a rewatch suggestion than checking it out for the first time (though if you have missed out on the movie, this should be your first Christmas stop). The Griswold family Christmas perfectly captures the complete
 
-### The Boys Prequel Series Vought Rising Drops First Trailer and Premiere Date
-Sat, 05 Dec 2026 22:56:29 +0000 — https://www.thewrap.com/creative-content/tv-shows/vought-rising-premiere-date-trailer-prime-video/
+### Todd Blanche Says He Doesn’t Believe Nvidia or Jensen Huang Broke Laws
+Sun, 06 Dec 2026 19:42:08 +0000 — https://www.thewrap.com/media-platforms/journalism/todd-blanche-nvidia-jensen-huang-no-evidence-criminal-laws/
 
-The first trailer for Vought Rising – a prequel series set in The Boys universe – just dropped along with a premiere date. Fans of the franchise will be able to watch the spinoff on March 3, 2027 on Prime Video. The show stars Jensen Ackles as Soldier Boy – a role he s reprising from The Boys – as he celebrates coming home from fighting in World War II as America s premier superhero. But all is not well back home after the war as the trailer reveals. Suffering from PTSD and the kind of textbook inadequacies that the franchise s characters are known for, Solider Boy is told by his lover and teammate Stormfront (Aya Cash) that they could start a company. That company will evolve into the one that Hughie and the rest of The Boys fight so hard against in the core series, which aired its finale in May. https://www.youtube.com/watch?v=TAGL8r0Ywic We will transform you from tools of the military into symbols of prosperity, Stormfront tells Soldier Boy. When asked how they d do that, her answer is a simple one. A company, she says. With superheroes. We can build an army big enough to seize control. Even in the 50s when the series is set, there are those who aren t sold on the rise of the superhero. Some are already rising up against them and considered them killers who wear masks. Soldier Boy disagrees, believing he knows who he really is. I might be a selfish prick, but I am no monster, he says. The show will track the “humble” origins of the superhero corporation Vought Internation
+Attorney General Todd Blanche said Sunday that he does not believe Nvidia or its CEO Jensen Huang broke any laws, pushing back on questions about the chipmaker’s role in the alleged smuggling of its technology to China. Appearing on NBC’s Meet the Press with Kristen Welker, Blanche was asked whether he believed Huang broke any laws after watching the Nvidia CEO’s recent congressional testimony. Do you believe having watched that hearing that Jensen Huang broke any laws? Welker asked. “I mean, no, not based on watching the hearing,” Blanche responded. He added that the Justice Department currently has no evidence that Nvidia is violating criminal laws. “We don’t have evidence that Nvidia is violating our criminal laws and we do view them as a good corporate citizen,” Blanche said. However, Blanche emphasized that the department’s investigations into companies allegedly facilitating the shipment of Nvidia servers to China remain ongoing. He explained that investigators are examining how third-party companies are obtaining the servers. According to Blanche, some companies have allegedly provided Nvidia with fabricated documentation claiming they were complying with US laws and regulations. So they have this false paperwork and you’ve seen there’s photographs they create that are completely fictitious claiming to Nvidia, the attorney general said. He went on to say Nvidia remains an important part of the investigations because the company is expected to maintain a robust complian
 
-### Laurence Rosenthal, Noted Composer Behind The Miracle Worker and Fantasy Island, Dies at 100
-Sat, 05 Dec 2026 22:47:54 +0000 — https://www.thewrap.com/creative-content/movies/laurence-rosenthal-composer-dies/
+### Abbott Elementary at 100 Episodes: Showrunners and Cast Tell All on Disneyland, Changes and What s Next
+Sun, 06 Dec 2026 18:30:00 +0000 — https://www.thewrap.com/creative-content/tv-shows/abbott-elementary-100-episodes-showrunners-cast-interviews/
 
-Laurence Rosenthal, the composer whose work ranged from the emotional drama The Miracle Worker to the fantasy adventure Clash of the Titans, has died. He was 100. Rosenthal died Friday, Dec. 4, at a hospital in Geneva, Switzerland, his daughter Maria confirmed to Variety . He died from multiple complications stemming from old age. Over a career spanning more than six decades, Rosenthal established himself as a prolific composer for film and television, earning two Academy Award nominations and seven Emmy Awards. Born in Detroit on Nov. 4, 1926, Rosenthal began studying piano at age 3 under the guidance of his mother. He later enrolled at the Eastman School of Music in Rochester, New York, where he studied piano and composition before continuing his musical education in Paris. His introduction to film scoring came during his service in the U.S. Air Force, where he worked as a staff composer for its documentary film unit. The experience helped establish the foundation for a career that would eventually encompass more than 100 film and television productions. Rosenthal s early film work included Daniel Petrie s A Raisin in the Sun (1961) and Arthur Penn s The Miracle Worker (1962), starring Anne Bancroft and Patty Duke. He earned his first Academy Award nomination for his work on Peter Glenville s Becket (1964), the historical drama starring Richard Burton and Peter O Toole. His second nomination followed for the 1972 film adaptation of Man of La Mancha, for which he received th
+At the “Abbott Elementary” 100th episode bash in Los Angeles in November, chatter swirled around the list of other comedy series to have reached the same milestone: Think iconic sitcoms like M*A*S*H , Cheers, Curb your Enthusiasm and All in the Family. The list isn t too long, especially in this day and age when eight or 10 episodes is commonplace for a season order, but as of Wednesday it includes ABC s Emmy darling Abbott Elementary. But Sheryl Lee Ralph, who has starred as beloved teacher Barbara for six seasons, always knew the school-set comedy would make it there. I m not surprised at all that we ve made it — I knew we would be here, Ralph told TheWrap on the carpet of the 100th episode celebration. I thought it would have happened sooner, but with all of the things that have gone on in the world, I thought it would have been our fifth season. But here we are at the beginning of our sixth season with this wonderful 100, and believe it or not, it could be 200 if that s what was wanted. It s all by design of creator and star Quinta Brunson, who aimed to give the show what she calls an engine in place to make sure that the show would last long, starting with Day 1 on the pilot. I think a good show needs a good engine, not just twists and turns and thrills, but a good sitcom needs something people can come back and count on, Brunson told TheWrap. They want to come back to these people, count on them, eat lunch with them. You can trust certain things it was built that way. B
 
-### Daniel Dae Kim, Zohran Mamdani and Lawmakers Mourn Jacky Liang After Fatal NYC Subway Attack
-Sat, 05 Dec 2026 21:48:56 +0000 — https://www.thewrap.com/media-platforms/politics/daniel-dae-kim-zohran-mamdani-hakeem-jeffries-jacky-liang-death-reactions/
+### Chuck Schumer Will Not Seek Reelection in 2028, Ending Nearly 50-Year Congressional Career
+Sun, 06 Dec 2026 18:20:04 +0000 — https://www.thewrap.com/media-platforms/politics/chuck-schumer-not-seeking-reelection-2028-senate-retirement/
 
-Actor Daniel Dae Kim , New York City Mayor Zohran Mamdani and several lawmakers are mourning the death of Jacky Jie Cai Liang , a 42-year-old Brooklyn chef who died Friday after being brutally beaten by three teenagers while riding the New York City subway. Liang, who also went by Jacky, died Dec. 4, nine days after the Nov. 25 attack at the Fort Hamilton Parkway station in Brooklyn. He had been returning home after completing an 11-hour shift at a Chinese restaurant when he was assaulted. Kim shared a lengthy statement on social media mourning Liang s death and reflecting on the history of anti-Asian violence in America. “He was murdered,” Kim wrote, describing the killing as another painful reminder of the fears experienced by Asian Americans. “Painful echoes of those who met a similar fate rise again from the depths of history, leaving many of us in the Asian American community wondering whether we will ever be safe in our own country,” the actor wrote. Kim opened up about how on previous acts of violence have affected his own daily routines, explaining that he avoids standing near the edge of subway platforms in New York and remains on guard while walking through Los Angeles Koreatown. The actor also addressed Mamdani directly, asking whether the city s new leadership would deliver on its promises to protect Asian American communities. Adding that he hoped Mamdani would not become another “performative politician” who ignores the community s concerns. I do my best not to 
+Senate Democratic leader Chuck Schumer will not seek reelection in 2028, bringing an end to a nearly 50-year career in elected office and marking a major turning point for the Democratic Party as it looks toward the next presidential election. Schumer, 76, announced Sunday that he would leave the Senate when his current term expires in January 2029. The decision follows decades of influence in Washington, where he rose from a young New York state legislator to one of the most powerful figures in the Democratic Party. It s time to pass the torch, Schumer said in an interview with The New York Times , describing his plans to help prepare the party for a new generation of leadership. The senator intends to devote his remaining time in office to advancing Democratic priorities and positioning the party for a return to power in 2028. His agenda includes pushing economic initiatives, challenging President Donald Trump s administration and laying the groundwork for what he hopes will be a Democratic-controlled White House and Congress. The announcement comes at a consequential moment for Schumer and his party. Democrats are preparing to enter the next Congress with a 56-seat Senate majority after a series of victories in November, giving Schumer an opportunity to lead from a position of renewed strength. However, his tenure in Senate has not been without friction. Schumer has faced growing criticism from progressive Democrats, which have become increasingly visible in recent years. 
 
-### ‘The Hunting Wives’ Boss Teases Season 3 and How the Netflix Hit May Have Turned Texas Blue
-Sat, 05 Dec 2026 20:30:00 +0000 — https://www.thewrap.com/creative-content/tv-shows/the-hunting-wives-season-2-ending-season-3-tease-texas-blue/
+### Los Angeles Film Critics Awards 2026 Winners List: Updating Live
+Sun, 06 Dec 2026 18:03:18 +0000 — https://www.thewrap.com/industry-news/awards/los-angeles-film-critics-awards-2026-winners-list/
 
-The following story contains spoilers for “The Hunting Wives” Season 2 finale. “The Hunting Wives” returned for Season 2 with big shoes to fill after topping the Netflix charts with a shoestring budget for its freshman season. But showrunner Rebecca Cutter was ready for the challenge. “I had no idea what the tone was writing for Season 1 – not no idea – but I don t think I would have described it as camp,” she told TheWrap. “But really, for me as the showrunner, it s important that I try to follow my gut and not follow what I think other people will want.” The series captivated its audience with its unabashed sexiness and sometimes ridiculous storylines. Brittany Snow and Malin Akerman returned as Sophie O’Neill and Margo Banks, respectively, with a hill to climb as their unconventional love story took hold. Cutter said that understanding the women as actresses this season made it more exciting to write to their strengths and push them outside of their comfort zone. “The two of them, I think it s all about them realizing they re more alike than they are different,” she said. “If Sophie thought Margot was a murderer and a bad person, it s like, Well, wait 10 minutes because you re going to be exactly like her.' Malin Akerman as Margo, Brittany Snow as Sophie in The Hunting Wives (Courtesy of Netflix) Just a few weeks before “The Hunting Wives” second season was dropped, Texas flipped blue in the midterm election. Much of Season 2 follows Jed Banks’ (Dermot Mulroney) quest to b
+The Los Angeles Film Critics Association is announcing its annual awards on Sunday. TheWrap will update the list of winners as they are revealed, one category at a time, on social media. Jeon Do-yeon and Andrew Scott won the gender-neutral Best Lead Performance award for their starring turns in Possible Love and Elsinore respectively. They were joined by Best Supporting Performance winners Tao Okamoto for All of a Sudden and Sophie Okonedo for Mouse. Last year, these awards went to Rose Byrne, Ethan Hawke, Stellan Skarsgård and Teyana Taylor — all of whom were nominated at the Academy Awards, but none of whom won. The runners-up in Best Lead Performance were Virginie Efira ( All of a Sudden ) and Julianne Moore ( The Debut ), while the runners-up in Best Supporting Performance were Samantha Morton ( The Odyssey ) and Amanda Seyfried ( You Can See Everything ). All of a Sudden and Possible Love swapped places for the Best Director and Best Screenplay categories. Lee Chang-dong and Oh Jung-mi won Best Screenplay for Possible Love, with Ryusuke Hamaguchi and Léa Le Dimna as runners-up for All of a Sudden. Later, Hamaguchi took home Best Director, with Lee as a runner-up. The first award to be announced, Best Cinematography, went to Łukasz Żal for Fatherland, with Gris Jordana taking the runner-up spot for La Bola Negra. The film editing awards were given to a pair of documentaries, with You Can See Everything the runner-up and Once Upon a Time in Harlem the winner. This is the f
 
-### Chicago Med Star Marlyne Barrett Dies at 48
-Sat, 05 Dec 2026 20:20:11 +0000 — https://www.thewrap.com/creative-content/tv-shows/marlyne-barrett-dead-chicago-med-star-dies-48/
+### The 3 Best Movies to Watch on Netflix This Week
+Sun, 06 Dec 2026 17:00:00 +0000 — https://www.thewrap.com/creative-content/what-to-watch/best-movies-on-netflix-this-week-dec-4-6/
 
-Marlyne Barrett, best known for playing charge nurse Maggie Lockwood on NBC’s “Chicago Med,” died on Dec. 5 following a brief illness. She was 48. Barrett appeared in 198 episodes of the Wolf Entertainment medical drama across its first 10 seasons. Her final appearance came in the Season 10 finale, which aired in May 2025. Barrett appeared in 198 episodes of the Wolf Entertainment medical drama across its first 10 seasons. Her final appearance came in the Season 10 finale, which aired in May 2025. In addition to “Chicago Med,” Barrett appeared in 10 episodes of “Chicago Fire” and five episodes of “Chicago P.D.,” making her a familiar face across Dick Wolf’s interconnected Chicago TV universe. “Marlyne was a valued member of the Wolf and Chicago families and we are deeply saddened to lose her so soon,” Peter Jankowski, COO of Wolf Entertainment and executive producer of “Chicago Med,” said in a statement. “Her optimism and spirit will always be woven into the DNA of our show both on screen and off.” While NBC and Universal Television said in a statement: “Marlyne’s contributions to ‘Chicago Med’ were invaluable and her loss is immeasurable to all us – her friends and family, her colleagues and, of course, those fans who truly adored her. Her character, Maggie Lockwood, was always patient-focused and she gave voice to all of us in some of the darkest and scariest times of our lives. We will miss her dearly.” Before joining “Chicago Med,” Barrett had a recurring role as Councilw
+Netflix has one of the most diverse collections of movies of any streaming platform. For that reason, it can be difficult to choose which films to actually watch on the streamer on any given weekend. With that in mind, we have compiled three of the best movies you can watch on Netflix this week, including an oft-forgotten 2018 Western anthology film directed by the Coen Brothers and a 2017 social media satire starring Aubrey Plaza and Elizabeth Olsen. The streamer s best current offerings also include one of the most overlooked films that Heat director Michael Mann has ever made. Here are the best movies on Netflix you can watch this week. The Ballad of Buster Scruggs (Netflix) The Ballad of Buster Scruggs (2018) The last film that writer-director duo Joel and Ethan Coen made together, 2018 s The Ballad of Buster Scruggs is also one of their most underrated collaborations. An anthology film consisting of six different, disconnected chapters, this blackly comic Western is equally cartoonish and contemplative, earnest and sardonic. The film s opening chapter, its eponymous section, sees the Coens operating at their most animated and comically violent, while a later story, the understated The Gal Who Got Rattled, is a bittersweet rumination on both the romance and the cost of the American West and which feels deeply indebted to the works of John Ford and Howard Hawks. The Ballad of Buster Scruggs, in other words, has it all, and it is the rare anthology film in which every singl
 
-### Viola Davis Exits Paramount+ Thriller Ascent Amid Creative Differences
-Sat, 05 Dec 2026 19:30:26 +0000 — https://www.thewrap.com/creative-content/tv-shows/viola-davis-exits-ascent-paramount-plus-series/
+### The 7 Best Sci-Fi Movies on Paramount+ in December
+Sun, 06 Dec 2026 17:00:00 +0000 — https://www.thewrap.com/creative-content/what-to-watch/best-sci-fi-movies-paramount-plus-december-2026/
 
-Viola Davis is stepping away from Ascent, Paramount+ s upcoming thriller series from Penny Dreadful creator John Logan, following creative differences that have prompted the streamer to begin searching for a new lead actress. The departure marks a significant change for the project, which was developed with Davis attached to star as well as executive produce. An individual with knowledge told TheWrap the exit was amicable. The actress exit comes after the series had already assembled much of its principal cast. Sam Heughan, Amy Madigan, Alfred Molina and Selton Mello are expected to remain with the production, according to the report. It is not yet clear whether Davis and her husband, Julius Tennon, will continue their involvement as executive producers through their production company, JuVee Productions . Created by Logan, Ascent centers on Catriona Vail, an elite corporate fixer whose expertise in managing crises for billion-dollar companies is put to the ultimate test when her estranged daughter finds herself in danger. Davis was set to portray the central character, a woman forced to turn the same ruthless instincts that built her professional reputation toward protecting her family. The series also represents a return to television for Davis in a lead role following her Emmy-winning run on ABC s How to Get Away With Murder, which concluded in 2020. Logan, whose screenwriting credits include Gladiator, Skyfall and Michael, is attached as creator and showrunner. He also ex
+Paramount+ has become a haven for sci-fi fans and in the last month of the year there are a lot of good options for holiday binging. The streamer is the home to the Star Trek franchise which means there are already some serious options for sci-fi fanatics but outside of that Paramount+ has options ranging from Oscar-nominated marvels to true popcorn flicks. Both lanes are excellent to go down. These are the seven best sci-fi movies on Paramount+ to check out in December. Interstellar (Credit: Paramount Pictures) Interstellar Christopher Nolan’s latest film “The Odyssey” lit up the film world earlier this year, so its the perfect time to revisit what many consider to be his best film. The sci-fi story follows a man tasked with traveling through a wormhole to try to find a new home for Earth’s residents after a second Dust Bowl ravages the planet. What follows is a twisting, turning, heart-on-its-sleeve thrill ride that has become commonplace for Nolan’s films. Pair the story with an all-time showing from Hans Zimmer and “Interstellar” proves to be just as exhilarating whether it’s the first of 31st watch. The Running Man (Paramount) The Running Man Fans of Stephen King and those yearning for a post-apocalyptic future, “The Running Man” is ready to be seen. The film reveals a grimy future where the easiest way to make a buck is by competing in one of several deadly game shows. The most dangerous is “The Running Man,” where contestants must evade hunters—and the general public—f
 
-### The 3 Best Christmas Movies to Watch on Netflix This Weekend
-Sat, 05 Dec 2026 19:00:00 +0000 — https://www.thewrap.com/creative-content/movies/3-best-christmas-movies-netflix-dec-4-6/
+### Hunger Games Crosses $500 Million Worldwide on Slow Weekend for Box Office
+Sun, 06 Dec 2026 16:35:03 +0000 — https://www.thewrap.com/culture-lifestyle/culture/hunger-games-crosses-500-million-worldwide-on-slow-weekend-for-box-office/
 
-Tis officially the season for Christmas movies, and there are a lot to get through each year, between new offerings and your comfort favorites. Then, of course, they re all scattered across various streamers. You won t always find your Rankin/Bass favorites in the same place you ll find your favorite version of the Grinch. So, we re here to help you out at least, if you re specifically looking for a Christmas movie to watch on Netflix. Here are the three best Christmas movies on the streamer to check out this weekend. Netflix In a Holidaze If you re looking for a new Christmas watch, In a Holidaze just hit Netflix this week, and will scratch that itch for you. Starring Maddie Ziegler, Graham Phillips, Elias Kacavas, Patton Oswalt, Jackie Sandler and more, this is a good old-fashioned time loop movie. It’s rare those are anything less than fun and comforting, and this one includes a love triangle that needs to be sorted out over and over. It also features a surprise Rob Lowe appearance! Netflix only has four Christmas originals this year, and only one has time travel. 20th Century Deck the Halls Depending on your holiday timeline, you might just be getting your decorations up over the last few days. So, to fit that mood, and maybe to give you some inspiration, I ll recommend Deck the Halls. The film follows two families but mostly, the two patriarchs as they clash heads during the holidays. See, Buddy (Danny DeVito) has just moved to town after another failed job elsewhere, an
+Lionsgate s The Hunger Games: Sunrise on the Reaping has crossed $500 million at the global box office, adding $22 million domestically in its third weekend on a typically slow post-Thanksgiving frame in which it was the only film to clear $10 million on the charts. With $267.8 million domestic and $502 million worldwide, Sunrise on the Reaping is now the eighth Lionsgate film to cross the half-billion mark, joining the four original Hunger Games films, La La Land, Twilight: Breaking Dawn Part 2, and this year s Michael, which was released overseas by Universal. The sole newcomer in the top 5 is Universal/87North s Violent Night 2, the sequel to the 2022 action comedy starring David Harbour as a Viking Santa. While that film opened to $13.4 million in the same early December slot four years ago, the sequel is making little more than half that amount with a $7.5 million opening from 3,025 locations. The film has Rotten Tomatoes scores of 41% critics and 73% audience. The other wide release this weekend, Searchlight s Behemoth! failed to crack the top 5 with a $2.7 million opening from 2,135 locations. The film from Andor creator Tony Gilroy stars Pedro Pascal as a cellist who returns to Los Angeles to become a session musician on film scores. It has a B+ on CinemaScore and RT scores of 79% critics and 87% audience. Among holdovers, Universal/Paramount s Focker-in-Law added $9.1 million in its second weekend domestically, bringing its total to $54 million domestic and $90 milli
 
-### Trump’s Latest Election Remarks Left Audience Silent After He Appears to Overlook That 2026 Midterms Have Passed
-Sat, 05 Dec 2026 18:34:28 +0000 — https://www.thewrap.com/media-platforms/politics/rump-midterms-election-remarks-regan-defense-forum/
+### The Boys Star Tomer Capone Reveals His Hanukkah Miracle to Noa Tishby Exclusive
+Sun, 06 Dec 2026 15:00:00 +0000 — https://www.thewrap.com/culture-lifestyle/culture/tomer-capone-noa-tishby-hannukah-candle-lighting-celebration/
 
-President Donald Trump drew attention over his public remarks after referring to the November midterm elections as an upcoming contest, despite the elections having already taken place. During an appearance at the Reagan National Defense Forum in Simi Valley, California, on Friday, Dec. 4, Trump warned that the country would be in danger if Republicans did not win the election on Nov. 3 — a date that had already passed. “I ll tell you what. We don t win that election — Nov. 3 — we don t have a country any longer,” Trump told the audience, which as the MeidasTouch points out, were left silent. Of course, the comments were particularly striking given that the 2026 midterms had taken place nearly a month earlier, with Democrats winning control of both the House and Senate. The moment came during a speech at the Ronald Reagan Presidential Library, where Trump was discussing his administration s record and the importance of his party maintaining political power. The president s comments quickly drew attention online, with critics questioning whether he understood that the midterms were already over. Rep. Ted Lieu (D-Calif.) responded directly to the remarks, writing on X that Trump should be reminded it was December and that Republicans had already lost the election. Dear @WhiteHouse : Please let trump know that it is December, and that the election happened and he and the GOP got crushed. You may also want to take trump to see a doctor because he is clearly not of sound mind. htt
+The Boys star Tomer Capone shared some of his favorite memories as a boy, joining Noa Tishby for her third-annual celebrity Hanukkah candle lighting series. What do you remember from Hanukkah? Tishby asked – in a sneak peek viewed by TheWrap – as they prepared to light a menorah. You know, it s all about miracles and wonders, Capone said. My miracle was they literally let me, as a 3- or 4-year-old, hold fire in my hand alone. So I got the permission, you know, to play with fire. And you hold that candle, it gives you a lot of strength and power as a kid. It s something mystical and beautiful, and when you re around a menorah, it s always with your loved ones. Tishby then asked what Capone loved most about being Jewish. It s part of my DNA, he explained. It s just something that I was born with, my own culture, and just something that I m very proud of. Tishby then complimented Capone on his five-season run portraying Frenchie on the Prime Video series The Boys, which aired its fifth and final season in May. And, according to Capone, the cast literally walked around and begged people to come into the screening to see our show before it came out. He added: The show changed my life. For more of their conversation, including how a Jewish mother helped Capone, an Israeli, land the role of a Frenchman and why he never [shies] away from my Jewishness, be sure to check out Tishby s YouTube page at 8 a.m. PT. On why he felt it was important to participate in this project, Capone told 
 
 ## Collider
 
-### ‘Mayfair Witches’ Star’s Willy Wonka Replacement Officially Hits Major Box Office Milestone
-Sun, 06 Dec 2026 13:45:12 GMT — https://collider.com/finn-witrock-alexandra-daddario-hershey-biopic-removed-from-500-theaters-box-office/
+### Quentin Tarantino Officially Takes Over Free Streaming With 2 Acclaimed Westerns
+Sun, 06 Dec 2026 22:30:12 GMT — https://collider.com/django-unchained-the-hateful-eight-quentin-tarantino-free-streaming-success-pluto-tv-december-2026/
 
-A battle of biopics is currently unfolding at the domestic box office, with I Play Rocky facing off against Hershey . The two movies have received starkly different critical reactions, though both appear to have struck a chord with their target audiences. While I Play Rocky continues to build momentum in its theatrical run, its counterpart is slowing down after just one week in theaters. On the face of it, Hershey falls into the same category as recent movies such as Barbie and Masters of the Universe , but it also belongs to a more specific subcategory .
+Quentin Tarantino is reconsidering his 10-movie rule following the successful release of his tenth film, The Further Mis-Adventures of Cliff Booth . Keep in mind that both volumes of Kill Bill officially now count as one movie. Directed by David Fincher , The Further Mis-Adventures of Cliff Booth picks up the title character's story eight years after the events of Once Upon a Time in Hollywood . Now Cliff Booth is no longer a stuntman ; instead, he works odd jobs, including as a fixer, and lives with his old man.
 
-### HBO Max Officially Brings Back Batman Ahead of New R-Rated Movie
-Sun, 06 Dec 2026 13:30:12 GMT — https://collider.com/batman-knightfall-hbo-max-streaming-release-knightquest/
+### Christopher Nolan and Steven Spielberg’s Favorite War Classic Is Officially Streaming
+Sun, 06 Dec 2026 22:15:12 GMT — https://collider.com/paths-of-glory-streaming-prime-video-december-2026/
 
-When Christopher Nolan decided to have Bane break Bruce Wayne 's back in The Dark Knight Rises , one of the more interesting decisions he made was to have Gotham go without Batman for much of the movie. Readers of the comics will know that somebody actually took Bruce's place when that happened in the '90s, and that Gotham arguably had as much to fear from its new Batman as it did from Bane. It's a story that we've been waiting more than 30 years to see adapted in its entirety, and DC has afforded its animation department three movies in which to tell it. We'll be getting the second of those movies later this month, but there's some good news for those who've yet to see the first.
+Both Christopher Nolan and Steven Spielberg had new movies out this year. While Nolan enjoyed the success of the biggest hit of his career, the epic fantasy The Odyssey , Spielberg returned to the sci-fi genre with Disclosure Day . Both films were released in theaters by Universal, and both were influenced by a classic war drama from nearly seven decades ago. The classic in question was recently added to the Prime Video library, giving a new generation of fans the opportunity to check it out.
 
-### 10 Best Sci-Fi Shows That Never Needed a Second Season
-Sun, 06 Dec 2026 13:21:12 GMT — https://collider.com/best-sci-fi-shows-didnt-need-second-season/
+### TV Guide’s Greatest Detective Series of All Time Is a 6-Part Masterclass in Mysteries
+Sun, 06 Dec 2026 22:14:12 GMT — https://collider.com/rockford-files-series-detective-procedural/
 
-Often, genre television—science fiction most certainly included—lends itself perfectly to years-long runs that deliver banger season after banger season. Indeed, over the years, several of the greatest sci-fi shows of all time have just so happened to be ones with several great seasons under their belts . However, a truly great sci-fi series is that which is able to stand on its own two feet and fully cement its legacy in a single season.
+If a crime is committed on television, whether it be murder or insurance fraud, there’s never been a shortage of detectives ready to solve the case. Angela Lansbury 's Jessica Fletcher would take a break from writing novels to solve a homicide in Murder, She Wrote , and Peter Falk always had one more question to ask as Lieutenant Frank Columbo on Columbo . Yes, television has a long history of detective shows, but it only ever had one Jim Rockford.
 
-### 6 Must-Read Books for Fans of David Fincher
-Sun, 06 Dec 2026 13:19:12 GMT — https://collider.com/books-for-david-fincher-fans/
+### Ryan Coogler’s ‘X-Files’ Reboot Just Left the Door Open for Mulder and Scully
+Sun, 06 Dec 2026 22:03:12 GMT — https://collider.com/ryan-coogler-x-files-reboot-chris-carter-mulder-scully-plans/
 
-The most dangerous character in a David Fincher thriller is often the one who appears perfectly reasonable. He speaks politely, has a convincing explanation, and knows exactly when to smile. Meanwhile, I'm watching him arrange his desk or answer an innocent question, convinced something terrible is happening beneath the surface.
+The X-Files remains a fixture in pop culture, thanks to its status as one of the best television series to blend a procedural format with science fiction . It's also notable for the partnership between FBI agents Fox Mulder ( David Duchovny ) and Dana Scully ( Gillian Anderson ), which morphed from professional to romantic over the course of the series. An X-Files revival is currently in the works at Hulu , with Ryan Coogler ( Sinners , Black Panther ) producing. Mulder and Scully haven't been confirmed to appear in the revival, but X-Files creator Chris Carter recently addressed t heir future .
 
-### The 10 Greatest Number One Songs of 1986, Ranked
-Sun, 06 Dec 2026 13:06:14 GMT — https://collider.com/the-10-greatest-number-one-songs-of-1986-ranked/
+### Britain’s Longest-Running Sci-Fi Series Officially Becomes an Apple TV Hit
+Sun, 06 Dec 2026 22:00:12 GMT — https://collider.com/doctor-who-streaming-hit-itunes-december-2026/
 
-The 1980s cranked up the volume on everything: the hooks, the hair and the stars themselves. The decade is full of bold new sounds with synthesizers, punchy electronic drums and high-treble guitars filling arenas as dance-pop, new wave, hard rock and the evolution of hip-hop reshaped the mainstream. MTV made the spectacle impossible to ignore, transforming music videos into cultural events, creating style icons that dot the colorful decade.
+What will happen to Doctor Who ? From the highs of an exciting new era backed by Disney and helmed by the returning Russell T. Davies , to the lows of the series being put out to competitive tender by the BBC earlier this year, it's been a whirlwind few years for Whovians, and the chaos isn't over yet. At least, according to the latest reports, the future is looking brighter, as the series eyes a return in either 2028 or 2029.
 
-### ‘NCIS’ Officially Recruits a Beloved ’80s Sitcom Star for Its Fall Finale
-Sun, 06 Dec 2026 13:00:13 GMT — https://collider.com/ncis-season-24-fall-finale-mindy-cohn-facts-of-life/
+### ‘John Wick’ Director’s New Action Movie Officially Earns Just $53 Per Theater
+Sun, 06 Dec 2026 21:45:12 GMT — https://collider.com/david-leitch-how-to-rob-a-bank-box-office-per-theater-average/
 
-Christmas is fast approaching, which means it's time for the fall television season to wrap up. This coming week, CBS 's primetime lineup will air its midseason finales as everyone heads into the holiday break before a triumphant return in January. That includes the various NCIS teams, which have enjoyed very strong fall runs spearheaded by returning fan-favorites Mark Harmon , Michael Weatherly , and LL COOL J , and are looking to close out the year on a high note. For the flagship, that involves bringing in a special guest who will factor into the Major Case Response Team's latest mission and complicate Tony DiNozzo's role as director .
+There was something rather lovely about David Leitch getting to make a movie about a stuntman in The Fall Guy , given that we'd spent years watching movies in which Leitch himself had been doing much of the work on behalf of people like Brad Pitt . Unfortunately, not nearly enough people went to see Ryan Gosling 's Colt Seavers, with the movie making just over $181 million worldwide on a reported budget of $125 million.
 
-### ‘Hunger Games’ Biggest Rival Officially Surges on Prime Video’s Streaming Charts
-Sun, 06 Dec 2026 13:00:13 GMT — https://collider.com/divergent-streaming-success-prime-video-december-2026/
+### Steven Spielberg’s War Masterpiece Officially Finds a New Streaming Home 15 Years Later
+Sun, 06 Dec 2026 21:30:12 GMT — https://collider.com/steven-spielberg-war-horse-movie-streaming-peacock-december-2026/
 
-Fans of The Hunger Games are obsessed with the newly released Sunrise on the Reaping , now in its second week in theaters and already earning over $422 million worldwide . Set 24 years before the original film, this second prequel explores Haymitch Abernathy's origin story . At 16, Haymitch, who lives in Panem's District 12, is forced to compete in the 50th Hunger Games — a special edition of the annual competition that selects twice the usual number of tributes. The story takes place years after 2023's The Hunger Games: The Ballad of Songbirds & Snakes .
+With three back-to-back commercial underperformers , Steven Spielberg is gearing up to make the furthest thing to a sure-fire hit next. Spielberg will soon direct a Western, a first in his legendary career. In fairness, the filmmaker's latest movie, this year's Disclosure Day , comfortably doubled its reported budget at the box office. But it wasn't as successful as some of his other sci-fi movies, including relatively recent ones such as War of the Worlds and Ready Player One . There was a time when Spielberg could release two vastly different movies in the same calendar year and see both succeed at the box office .
 
-### This Forgotten 4-Season Sci-Fi Series Is a Masterclass in Space Operas
-Sun, 06 Dec 2026 12:57:12 GMT — https://collider.com/lexx-sci-fi-cult-classic-free-youtube/
+### Prime Video’s Acclaimed Sci-Fi Thriller Officially Begins Its Final Chapter
+Sun, 06 Dec 2026 21:00:12 GMT — https://collider.com/the-devils-hour-season-3-final-season-prime-video-release/
 
-The breadth of imagination in the world of television science fiction is wonderfully staggering. But, by and large, most can be defined relatively simply. Star Trek: The Original Series follows the crew of a starship on a five-year mission to explore strange new worlds and civilizations. Andor is about the rise of the Rebellion, first introduced as a fully formed movement in Star Wars: Episode IV – A New Hope . However, can a sci-fi TV series be defined by its very inability to actually be defined? Confusing, yes, but one of the 1990s' weirdest sci-fi series, Lexx , can't really be explained any other way.
+Given how much of Peter Capaldi 's time on Doctor Who was spent trying to prevent terrible things from happening to people, there's a certain irony in the fact that one of his best performances since leaving the TARDIS has come in a show in which we've had to question the morality of doing exactly that. Capaldi's character doesn't have the luxury of being able to go back to a particular point in time, either, but rather has to live his entire life all over again in order to change something. We've had a little over two years to get our heads around what happened at the end of the second season , and we're finally going to find out how this particular story ends.
 
-### Ridley Scott and Russell Crowe’s First Movie Together Is Officially Streaming Now
-Sun, 06 Dec 2026 12:45:12 GMT — https://collider.com/ridley-scott-russell-crowe-gladiator-streaming-peacock-december-2026/
+### 13 Years Later, Showtime’s Greatest Crime Thriller Is Getting a Second Chance in ‘GTA 6’
+Sun, 06 Dec 2026 20:41:12 GMT — https://collider.com/gta-6-dexter-easter-eggs/
 
-Over the course of a decade, director Ridley Scott and star Russell Crowe worked on a period gangster movie, a spy thriller, and a mega-budget reboot. However, in recent years, they've taken shots at each other over the creative direction of Gladiator II . Scott chose to proceed with the project without the involvement of Crowe, who expected to be invited back. On at least two occasions, Crowe has publicly criticized Gladiator II , comparing it unfavorably with the original . The landmark movie, which was released in 2000, was recently added to Peacock's U.S. library, giving a new generation of viewers the opportunity to watch it .
+If you haven't heard, a video game called Grand Theft Auto 6 has taken the world by storm , with custom gameplay, stunning graphics, a killer soundtrack, and, of course, a compelling story, making its release the biggest in the franchise to date . Grand Theft Auto has been around since 1997 , with gamers controlling characters who steal cars and beat up everyone while exploring fictional locations inspired by real-life cities. While not explicitly stated, GTA 6 's Leonida is inspired by Florida, with its influence evident around every corner. The game takes the franchise's Easter eggs to a new level by paying homage to a series that once called Miami home .
 
-### ‘MobLand’ Star’s 109-Minute Crime Thriller Officially Takes Over Netflix
-Sun, 06 Dec 2026 12:30:12 GMT — https://collider.com/helen-mirren-the-good-liar-streaming-success-netflix-december-2026/
+### ‘The Pitt’ Meets ‘The Office’ in NBC’s Medical Series Officially Topping the Streaming Charts
+Sun, 06 Dec 2026 20:30:12 GMT — https://collider.com/st-denis-medical-peacock-streaming-success-december-2026/
 
-There haven't been many shows in the last few years that pick up as many viewers as MobLand , the Paramount Plus original crime thriller that is directed and produced by Guy Ritchie . The show has launched into the top 10 on streaming on the back of Tom Hardy 's stardom, but it also features outstanding performances from other stars such as Pierce Brosnan and Helen Mirren .
+NBC still remains one of the best networks for fans of classic network television. From Law & Order to One Chicago, the network has a solid roster of procedurals that have kept fans invested for over a decade. NBC also landed a new hit series with Line of Fire , the Peter Krause -led drama that is winning fans both domestically and internationally. The network is also expected to debut the much-anticipated reboot of The Rockford Files starring David Boreanaz . However, NBC also features diverse programming, including comedies, and one of its newest comedies is making a mark on streaming.
 
