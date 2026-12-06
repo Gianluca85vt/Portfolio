@@ -1,72 +1,92 @@
-# Manga — harvested 2026-12-05T21:32:26.633Z
+# Manga — harvested 2026-12-06T13:56:53.030Z
 
 ## Anime News Network
 
-### Murciélago Anime's New Video Unveils More Cast, Theme Songs, January 9 Debut
-Sat, 05 Dec 2026 13:40:44 -0500 — https://www.animenewsnetwork.com/news/2026-12-05/murcielago-anime-new-video-unveils-more-cast-theme-songs-january-9-debut/.244502
+### The Fledgling Demon Lord's Starter Shop Anime Reveals More Cast, Theme Songs, January 4 Debut
+Sun, 06 Dec 2026 07:48:15 -0500 — https://www.animenewsnetwork.com/news/2026-12-06/the-fledgling-demon-lord-starter-shop-anime-reveals-more-cast-theme-songs-january-4-debut/.244523
 
-Nichika Ōmori, Yō Taichi join cast
+Satoshi Hino voices demon Jabara with songs by Mega Shinnosuke, Subaru Ōzora
 
-### The Ramparts of Ice Season 2 ‒ Episode 24
-Sat, 05 Dec 2026 13:30:00 -0500 — https://www.animenewsnetwork.com/review/the-ramparts-of-ice-season-2/episode-24/.244506
+### Darkroom Streams The Piano Forest Anime Film
+Sun, 06 Dec 2026 07:15:00 -0500 — https://www.animenewsnetwork.com/news/2026-12-06/darkroom-streams-the-piano-forest-anime-film/.244518
 
-I'm not against Koyuki and Minato getting together at all, but I can't be the only one that thinks it's way too soon for this to happen right?
+Film adaptation of Makoto Isshiki's manga premiered in Japan in 2007
 
-### That Time I Got Reincarnated as a Slime Season 4 Episodes 85-96 Anime Review
-Sat, 05 Dec 2026 12:00:00 -0500 — https://www.animenewsnetwork.com/review/that-time-i-got-reincarnated-as-a-slime-season-4-episodes-85-96/anime/.243963
+### The Guy She Was Interested In Wasn't A Guy at All Anime Unveils Main Video, Ending Song Artist
+Sun, 06 Dec 2026 06:59:10 -0500 — https://www.animenewsnetwork.com/news/2026-12-06/the-guy-she-was-interested-in-wasnt-a-guy-at-all-anime-unveils-main-video-ending-song-artist/.244522
 
-Not only is this the best arc of the series so far, but it also makes many of the weaker arcs better in retrospect.
+Otoha performs "NO DOUBT" ending song for anime debuting on January 8
 
-### The Apothecary Diaries Season 3 ‒ Episode 58
-Sat, 05 Dec 2026 10:30:00 -0500 — https://www.animenewsnetwork.com/review/the-apothecary-diaries-season-3/episode-58/.244501
+### Hollywood Reporter: Ichi the Killer Has AI-Animated Adaptation in Development
+Sun, 06 Dec 2026 05:15:00 -0500 — https://www.animenewsnetwork.com/news/2026-12-06/hollywood-reporter-ichi-the-killer-has-ai-animated-adaptation-in-development/.244505
 
-Maomao is present in the western capital as the princess of the La clan. To say that this annoys her may be understating the matter.
+Staff plan to use AI tools at every step of production
 
-### Magic Knight Rayearth ‒ Episode 9
-Sat, 05 Dec 2026 09:30:00 -0500 — https://www.animenewsnetwork.com/review/magic-knight-rayearth/episode-9/.244497
+### Kemono Jihen Manga Ends in 2 Chapters
+Sun, 06 Dec 2026 03:15:00 -0500 — https://www.animenewsnetwork.com/news/2026-12-06/kemono-jihen-manga-ends-in-2-chapters/.244508
 
-This feels less like the moment we’ve all been waiting for, and more like the moment that just sort of happened.
+Series debuted in December 2016
 
-### FX Fighter Kurumi-chan ‒ Episode 10
-Sat, 05 Dec 2026 08:30:00 -0500 — https://www.animenewsnetwork.com/review/fx-fighter-kurumi-chan/episode-10/.244456
+### Digimon Story: Time Stranger, Resident Evil Requiem, More Games Win 2026 PlayStation Partner Awards
+Sun, 06 Dec 2026 01:15:00 -0500 — https://www.animenewsnetwork.com/news/2026-12-06/digimon-story-time-stranger-resident-evil-requiem-more-games-win-2026-playstation-partner-awards/.244509
 
-Thing is, I'm someone who loves characters who are lovable to hate, and I am <i>thriving</i> with Mochiko.
+<cite>Crimson Desert</cite>, <cite>Nioh 3</cite>, <cite>Onimusha: Way of the Sword</cite>, more also win awards
 
-### Red Riding Hood: A Detective Story Anime's 2nd Video Unveils More Cast, Songs, January 11 Debut
-Sat, 05 Dec 2026 08:18:33 -0500 — https://www.animenewsnetwork.com/news/2026-12-05/red-riding-hood-a-detective-story-anime-2nd-video-unveils-more-cast-songs-january-11-debut/.244496
+### One Piece Spinoff Mini-Anime Chopper's Gets 2nd Season
+Sun, 06 Dec 2026 00:50:59 -0500 — https://www.animenewsnetwork.com/news/2026-12-06/one-piece-spinoff-mini-anime-chopper-gets-2nd-season/.244517
 
-Sumire Morohoshi, Hiromi Igarashi, Yōko Hikasa, more join cast
+1st season debuted on January 5
 
-### Onegai AiPri TV Anime Gets 2nd Season
-Sat, 05 Dec 2026 07:25:48 -0500 — https://www.animenewsnetwork.com/news/2026-12-05/onegai-aipri-tv-anime-gets-2nd-season/.244495
+### Look Stylish in Sailor Moon's New Global Apparel Brand
+Sat, 05 Dec 2026 23:59:00 -0500 — https://www.animenewsnetwork.com/interest/2026-12-05/look-stylish-in-sailor-moon-new-global-apparel-brand/.244482
 
-New characters hinted in teaser
+It's time to “moon prism power makeup!”
 
-### Mercedes and the Waning Moon TV Anime Reveals 3rd Promo Video, Theme Song Artists
-Sat, 05 Dec 2026 06:00:00 -0500 — https://www.animenewsnetwork.com/news/2026-12-05/mercedes-and-the-waning-moon-tv-anime-reveals-3rd-promo-video-theme-song-artists/.244488
+### Free Fire: Daybreak Anime Will Stream Worldwide for Free on YouTube
+Sat, 05 Dec 2026 23:30:59 -0500 — https://www.animenewsnetwork.com/news/2026-12-05/free-fire-daybreak-anime-will-stream-worldwide-for-free-on-youtube/.244516
 
-East of Eden, Nagi Yanagi perform themes for series debuting on January 10
+Series debuts in April 2027
 
-### emaqi Adds Ginva, Don't Call It Blue, 4 More Manga in December
-Sat, 05 Dec 2026 05:15:00 -0500 — https://www.animenewsnetwork.com/news/2026-12-05/emaqi-adds-ginva-dont-call-it-blue-4-more-manga-in-december/.244480
+### Maiden Blood Original Anime Reveals April Debut, More Cast in Video
+Sat, 05 Dec 2026 23:03:58 -0500 — https://www.animenewsnetwork.com/news/2026-12-05/maiden-blood-original-anime-reveals-april-debut-more-cast-in-video/.244515
 
-<cite>The Daishowa Robot Investigations, Heisei Holdout Sumire-chan, A Nobody Like Me Could Never Deserve the Prince's Proposal!</cite> more debut in English digitally
+Hina Kino, Ami Koshimizu, Kenta Miyake join cast
 
-### New N. American-Based Yuri Manga Publisher Prism Shell Announces 1st 3 Licenses
-Sat, 05 Dec 2026 04:15:00 -0500 — https://www.animenewsnetwork.com/news/2026-12-05/new-n-american-based-yuri-manga-publisher-prism-shell-announces-1st-3-licenses/.244486
+### That Time I Got Reincarnated as a Slime Side Story Novels Delayed to February 27
+Sat, 05 Dec 2026 21:00:00 -0500 — https://www.animenewsnetwork.com/news/2026-12-05/that-time-i-got-reincarnated-as-a-slime-side-story-novels-delayed-to-february-27/.244507
 
-Publisher to release 2 anthologies, Rei Kyouso's <cite>Pairing Gear</cite> manga in spring 2027
+<cite>Rimuru no Yūga na Dassō-geki</cite> originally slated for 2026
 
-### Independent Manga Alliance to Launch Crowdfunding Campaign to Release Shuho Sato's Give My Regards to Black Jack Manga
-Sat, 05 Dec 2026 03:15:00 -0500 — https://www.animenewsnetwork.com/news/2026-12-05/independent-manga-alliance-to-launch-crowdfunding-campaign-to-release-shuho-sato-give-my-regards-to-/.244485
+### Cherry Magic! Manga Creator Yū Toyota to Launch New Series
+Sat, 05 Dec 2026 19:48:51 -0500 — https://www.animenewsnetwork.com/news/2026-12-05/cherry-magic-manga-creator-yu-toyota-to-launch-new-series/.244417
 
-Campaign to launch in early 2027
+<cite>40-sai de Motokare to Junai Suru Koto ni Nattan Da Ga</cite> launches before January 1
 
 ## Crunchyroll News
 
 _Nothing in the last 48 hours._
 
 ## Anime Corner
+
+### The Guy She Was Interested In Wasn't a Guy At All Reveals Trailer and Ending Song
+Sun, 06 Dec 2026 10:23:07 GMT — https://animecorner.me/the-guy-she-was-interested-in-wasnt-a-guy-at-all-reveals-trailer-and-ending-song/
+
+The Guy She Was Interested In Wasn’t a Guy At All anime revealed a new trailer and ending theme song by 音羽-otoha-.
+
+### Original Anime Maiden Blood Reveals First Trailer, Key Visual, Additional Cast and April 2027 Premiere
+Sun, 06 Dec 2026 03:50:56 GMT — https://animecorner.me/original-anime-maiden-blood-reveals-first-trailer-key-visual-additional-cast-and-april-2027-premiere/
+
+Maiden Blood original anime revealed its first full trailer and key visual, along with three new voice cast members and an April 2027 release.
+
+### Toilet-Bound Hanako-kun Creator Draws Maomao and Jinshi Illustration for The Apothecary Diaries Movie
+Sun, 06 Dec 2026 03:12:01 GMT — https://animecorner.me/toilet-bound-hanako-kun-creator-draws-maomao-and-jinshi-illustration-for-the-apothecary-diaries-movie/
+
+Toilet-Bound Hanako-kun creator AidaIro drew a special Maomao & Jinshi illustration for The Apothecary Diaries: The Late Lady’s Treasure.
+
+### Nao Toyama Celebrates 10-Year Singing Career with Greatest Hits Album
+Sun, 06 Dec 2026 00:37:21 GMT — https://animecorner.me/nao-toyama-celebrates-10-year-singing-career-with-greatest-hits-album/
+
+Voice actress and singer Nao Toyama will celebrate her 10-year singing career in 2027.&hellip;
 
 ### Black Clover Season 2 Brings Back “Black Catcher” by Vicke Blanka in Episode 10, Releases Special Video
 Sat, 05 Dec 2026 19:32:18 GMT — https://animecorner.me/black-clover-season-2-brings-back-black-catcher-by-vicke-blanka-in-episode-10-releases-special-video/
@@ -108,32 +128,22 @@ Sat, 05 Dec 2026 00:34:05 GMT — https://animecorner.me/the-worlds-finest-assas
 
 The World’s Finest Assassin and I Got a Cheat Skill in Another World announced a collaboration project ahead of their second seasons.
 
-### HIDIVE Acquires WIT STUDIO's Original Sci-Fi Anime LONA to Exclusively Stream in Spring 2027
-Fri, 04 Dec 2026 23:45:00 GMT — https://animecorner.me/hidive-acquires-wit-studios-original-sci-fi-anime-lona-to-exclusively-stream-in-spring-2027/
-
-HIDIVE has acquired LONA, WIT STUDIO's upcoming original science fiction anime, for its Spring&hellip;
-
-### The Dangers in My Heart Season 3 to Stream on HIDIVE in April 2027, English Sub Trailer and Visual Revealed
-Fri, 04 Dec 2026 23:15:00 GMT — https://animecorner.me/the-dangers-in-my-heart-season-3-to-stream-on-hidive-in-april-2027-english-sub-trailer-and-visual-revealed/
-
-The Dangers in My Heart Season 3 will stream exclusively on HIDIVE starting in April 2027, with an English sub trailer and visual revealed.
-
-### The Promised Neverland Releases First New Novel in 6 Years Featuring Stories After Manga's Ending
-Fri, 04 Dec 2026 18:13:30 GMT — https://animecorner.me/the-promised-neverland-releases-first-new-novel-in-6-years-featuring-stories-after-mangas-ending/
-
-The Promised Neverland released its fifth novel in Japan on December 4, 2026, commemorating&hellip;
-
-### Demon Slayer Gets Marugame Udon Collaboration With New ufotable Illustrations and Character-Inspired Menu
-Fri, 04 Dec 2026 17:58:57 GMT — https://animecorner.me/demon-slayer-gets-marugame-udon-collaboration-with-new-ufotable-illustrations-and-character-inspired-menu/
-
-Demon Slayer is collaborating with Japanese udon restaurant chain Marugame Seimen, featuring new illustrations by studio ufotable.
-
 ## MyAnimeList News
+
+### Kininatteru Hito ga Otoko ja Nakatta Reveals Additional Staff, Ending Theme, Main Promo
+Sun, 06 Dec 2026 03:29:31 -0800 — https://myanimelist.net/news/75025679?_location=rss
+
+The livestream event for the television anime adaptation of Sumiko Arai s Kininatteru Hito ga Otoko ja Nakatta (The Guy She Was Interested in Wasn t a Guy at All) manga revealed additional staff, ending theme, and the main promotional video on Sunday. The anime is scheduled to premiere on January 8 at 11:00 p.m. on NTV s Friday Anime Night timeslot. Staff Design Works: Ukia, Akane Idota (Mahou Shoujo Lyrical Nanoha EXCEEDS: Gun Blaze Vengeance sub-character design), Natsumi Yamash...
+
+### Maiden Blood Reveals Additional Cast, First Promo for Spring 2027
+Sat, 05 Dec 2026 20:09:58 -0800 — https://myanimelist.net/news/75024872?_location=rss
+
+The official website of the original television anime Maiden Blood revealed additional cast, a key visual (pictured), and the first promotional video on Saturday. The anime is scheduled to premiere on the Animeism programming block in April 2027. Cast Taya: Hina Kino (Kusuriya no Hitorigoto) Sabine: Ami Koshimizu (Danganronpa 3: The End of Kibougamine Gakuen - Zetsubou-hen) David: Kenta Miyake (Berserk) Seiji Kishi (Angel Beats!) is directing the anime at Polygon Pictures. Makoto Uezu (Akame ga...
 
 ### Murciélago Unveils Supporting Cast, Main Promo, Opening Theme
 Sat, 05 Dec 2026 10:30:02 -0800 — https://myanimelist.net/news/75022603?_location=rss
 
-The official website of the Murci&eacute;lago television anime revealed two supporting cast, a key visual (pictured), the main promo, and opening theme on Sunday. The anime series adapting Kana Yoshimura s girls love manga will air on January 9, 2027 at 10:30 p.m. on Tokyo MX and BS11, followed by Kansai TV. Voice actresses Nichika Oomori (Jashin-chan Dropkick) and You Taichi (Princess Principal) are joining the cast as Rinko Asagi and Reiko Kuchiba, respectively. Jazz funk band ALI is perf...
+The official website of the Murci&eacute;lago television anime revealed two supporting cast, a key visual (pictured), the main promo, and opening theme on Sunday. The anime series adapting Kana Yoshimura s girls love manga will air on January 9, 2027 at 10:30 p.m. on Tokyo MX and BS11, followed by Kansai TV. Voice actresses Nichika Oomori (Jashin-chan Dropkick) and You Taichi (Princess Principal) are joining the cast as Rinko Asagi and Reiko Kuchiba, respectively. Jazz funk band ALI (Dr. St...
 
 ### Akazukin, Tabi no Tochuu de Shitai to Deau. Reveals Additional Cast, Theme Songs, Second Promo
 Sat, 05 Dec 2026 03:20:00 -0800 — https://myanimelist.net/news/75021593?_location=rss
@@ -145,36 +155,16 @@ Sat, 05 Dec 2026 01:45:45 -0800 — https://myanimelist.net/news/75021462?_locat
 
 The official website for the Tougen Anki: Nikko Kegon no Taki-hen (Tougen Anki: Nikko Kegon Falls Arc) television anime announced supporting cast pair on Saturday. The first part of the second season adapting Yura Urushibara s action fantasy manga premiered on October 2 at 11.30 p.m. on Nippon Television s Friday Anime Night programming block, followed by BS Nippon Television. Voice actors Shinnosuke Tokudome (Youkoso Jitsuryoku Shijou Shugi no Kyoushitsu e 4th Season: 2-nensei-hen 1 G...
 
-### Manga Sotsugyou Album no Kanojo-tachi Gets TV Anime
-Fri, 04 Dec 2026 03:16:58 -0800 — https://myanimelist.net/news/75017986?_location=rss
-
-A television anime adaptation of Ghost Mikawa and Takami Nobi s Sotsugyou Album no Kanojo-tachi (The Heroines in My Graduation Albums) manga was announced on Friday, revealing an announcement visual (pictured). Mikawa and Takami began serializing the harem romance comedy manga in Magazine pocket in February 2025. Kodansha published the fifth volume on August 17, with the sixth volume scheduled for a December 7 release. Synopsis "A love that was supposed to be just a memory starts movin...
-
-### Around 40 Kenja no Isekai Seikatsu Nikki Reveals Additional Cast, Staff, Theme Songs, Main Promo
-Fri, 04 Dec 2026 01:51:59 -0800 — https://myanimelist.net/news/75017854?_location=rss
-
-The official website for the Around 40 Kenja no Isekai Seikatsu Nikki (The Diary of a Middle-Aged Sage s Carefree Life in Another World) television anime revealed the additional cast, staff, theme songs, a key visual (pictured), and the main promotional video on Friday. The anime adapting Yasukiyo Kotobuki s action fantasy light novel will premiere on AT-X on January 4 at 9.30 p.m., followed by Tokyo MX, WOWOW, and Me~Tele. Cast Celestina Van Solistia: Saya Aizawa (Majutsushi Kunon wa...
-
-### Manga Kemono Jihen Ends in Two Chapters
-Thu, 03 Dec 2026 21:52:04 -0800 — https://myanimelist.net/news/75017387?_location=rss
-
-The official X (formerly Twitter) account of author Shou Aimoto announced on Friday that the Kemono Jihen manga will end in two more chapters, concluding its 10-year serialization. Aimoto began serializing the supernatural action manga in the Jump SQ. magazine in December 2016. Shueisha published the 25th volume on August 4. The manga has over 8 million copies of its volume in circulation. Seven Seas Entertainment licensed the manga in English in February 2022 and released the 23rd volume on Dec...
-
-### Senren*Banka Reveals Production Staff, Spring 2027 Debut
-Thu, 03 Dec 2026 19:34:53 -0800 — https://myanimelist.net/news/75017103?_location=rss
-
-WWWave Corporation s Deregula animation label opened an official website for the television anime adaptation of the Senren*Banka visual novel on Friday, revealing the production staff and a teaser visual (pictured). The anime series will premiere in April 2027. Staff Director: Hiroshi Negishi (Tenchi Muyou!) Series Composition: Motofumi Nakajou (Ushiro no Shoumen Kamui-san) Character Design: Yoshihiro Watanabe (Frontier One) (Boku wa Tomodachi ga Sukunai) Sub-character Design: Nana Hiiragi...
-
-### Webtoon Doom Breaker Gets Anime Adaptation in 2027
-Thu, 03 Dec 2026 17:04:10 -0800 — https://myanimelist.net/news/75016749?_location=rss
-
-Production company Bandai Namco Filmworks opened an official website for an anime adaptation of Cheongdam s Doom Breaker webtoon on Friday, revealing the main staff, a super teaser visual (pictured), and super teaser promotional video. The anime will premiere under the Japanese title Toushin Tenseiki in 2027. Staff Director: Gou Kurosaki (Shikizakura) Series Composition: Toshiya Oono (86) Music: Yuki Kajiura (Sword Art Online) Studio: Sublimation Cheongdam began serializing the action fanta...
-
 ## Otaku USA
 
 _Nothing in the last 48 hours._
 
 ## Anime UK News
+
+### Scotland Loves Anime 2026
+Sun, 06 Dec 2026 10:00:17 +0000 — https://animeuknews.net/2026/12/scotland-loves-anime-2026/
+
+This November, Scotland Loves Anime returned to Glasgow, Edinburgh and London to enthral audiences with a new batch of anime films. We were there to check out what was hot and what was not, and to give you a rundown on the films you should be keeping an eye on next year!
 
 ### “Deiji” Meets Girl Review
 Sat, 05 Dec 2026 14:00:20 +0000 — https://animeuknews.net/2026/12/deiji-meets-girl-review/
@@ -185,9 +175,4 @@ Anime Limited bring the short form fantasy adventure anime to UK Blu-ray.
 Sat, 05 Dec 2026 10:00:43 +0000 — https://animeuknews.net/2026/12/tower-dungeon-volumes-5-and-6-review/
 
 Volumes 5 and 6 of Tower Dungeon provide greater character focus amongst the ever-dangerous threats lurking within the Dragon's Tower.
-
-### The Art Of Osamu Tezuka God Of Manga Review
-Fri, 04 Dec 2026 10:00:07 +0000 — https://animeuknews.net/2026/12/the-art-of-osamu-tezuka-god-of-manga-review/
-
-Everything you ever wanted to know about Osamu Tezuka, the God of Manga, in one epic book.
 

@@ -1,4 +1,4 @@
-# AI — harvested 2026-12-05T21:32:26.633Z
+# AI — harvested 2026-12-06T13:56:53.030Z
 
 ## OpenAI
 
@@ -12,18 +12,10 @@ Fri, 04 Dec 2026 16:00:00 GMT — https://openai.com/index/expanding-ai-access-c
 
 Eligible California state and local agencies can get ChatGPT Enterprise with no monthly platform fee per user and 50% off usage. Learn how to request a quote.
 
-### Sierra completes 3 months of work in 2 days with Codex
-Fri, 04 Dec 2026 00:00:00 GMT — https://openai.com/business/customer-stories/sierra-internal-ai-codex
-
-Sierra uses Codex to build and scale an internal AI platform that helps employees find answers, prepare for meetings, ship code, and more.
-
 ## Hugging Face
 
 ### Ash: a leading Physical AI model built for the edge
 Fri, 04 Dec 2026 15:30:06 GMT — https://huggingface.co/blog/MultiverseComputingCAI/ash-a-compact-robot-model
-
-### Welcome Qwen 4: Cutting-edge intelligence on-device
-Fri, 04 Dec 2026 00:00:00 GMT — https://huggingface.co/blog/qwen4
 
 ## Google DeepMind
 

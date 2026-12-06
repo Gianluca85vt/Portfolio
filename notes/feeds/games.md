@@ -1,6 +1,11 @@
-# Games — harvested 2026-12-05T21:32:26.633Z
+# Games — harvested 2026-12-06T13:56:53.030Z
 
 ## Eurogamer
+
+### Rockstar's past is key to understanding GTA 6's present: its message on America is more clear than ever
+Sun, 06 Dec 2026 12:14:50 +0000 — https://www.eurogamer.net/rockstars-past-gta-6-present-message-on-america
+
+For the last 10 years, it's been my job to watch what Rockstar has been saying about America. As someone who researches historical video games and their marketing, I'm professionally fascinated with its brand, the way the studio speaks (and until recently, very much doesn't speak) about its games, and how it's been engaging with American culture, past and present, in the process. Read more
 
 ### From Umurangi Generation to Penguin Colony: the small indigenous developer tackling the world's biggest issues
 Sat, 05 Dec 2026 11:40:40 +0000 — https://www.eurogamer.net/umurangi-generation-penguin-colony-origame-digital-interview
@@ -47,21 +52,6 @@ Fri, 04 Dec 2026 14:12:10 +0000 — https://www.eurogamer.net/dressmaker-review
 
 I've been fussing in the moonlight over my silk flowers. I'd like to trail their prosecco petals down the neck of my newest dress, but I don't know if Marie would find the style too lachrymose for what's meant to be a romantic Spring Fete. I'm always facing these issues of time and taste as I play the made-to-order fashion sim Dressmaker, but they never deter me. Actually, they're part of the Christmas gift euphoria Dressmaker makes me feel - I haven't experienced this since my nightly routine of playing browser dress-up games in the early 00s. But, even then, no other game has quite captured the creative tension and subsequent eureka moment of meticulously putting an outfit together like Dressmaker. Read more
 
-### Guilty Gear Strive takes a leaf out of Street Fighter 6's book, reintroduces its own version of Capcom's controversial 'Modern Controls'
-Fri, 04 Dec 2026 13:07:40 +0000 — https://www.eurogamer.net/guilty-gear-strive-modern-controls-nexus-simplified
-
-Arc System Works has announced 'Nexus Controls' for Guilty Gear Strive , the brilliant fighting game that launched in 2021 and has been consistently and thoughtfully updated ever since. These new controls are similar to Street Fighter 6's controversial 'Modern Controls' : the new method sits alongside a 'Classic' input layout, but everything is simplified and much easier to pull off in the new-fangled setup. Read more
-
-### No Man's Sky boss assures eager fans planet sim Light No Fire is still on the way, but the studio isn't showing "anything new just yet"
-Fri, 04 Dec 2026 12:58:10 +0000 — https://www.eurogamer.net/no-mans-sky-light-no-fire-hello-games-sean-murray-its-coming
-
-It's been close to three years since No Man's Sky follow-up Light No Fire made its intriguing Game Awards debut, and we've seen nothing more of the promising planet simulator since then. In a new interview, Hello Games boss Sean Murray has suggested that isn't likely to change in the immediate term, although he assured eager fans "it's coming". Read more
-
-### UK government: games industry "must strengthen protections around loot boxes" because it's not been protecting children
-Fri, 04 Dec 2026 12:03:50 +0000 — https://www.eurogamer.net/uk-government-loot-boxes-report
-
-The campaign against loot boxes is gathering momentum, it seems. The UK government has just announced the results of independent research into loot boxes - paid-for packs or containers containing randomised items - in games, concluding that the industry "must strengthen protections" because the current measures "have not been fully effective in protecting children". Read more
-
 ## GamesIndustry.biz
 
 ### "They're making entertainment in a factory, not a studio" – veteran execs Bing Gordon and Danny Bilson on AI tools, education, and the benefits of the Hollywood model
@@ -79,36 +69,21 @@ Fri, 04 Dec 2026 14:15:50 +0000 — https://www.gamesindustry.biz/activision-acq
 
 Activision has acquired Raleigh-based Methodical Games for an undisclosed sum to lead development of the next Halo title. Read more
 
-### Playtika reduces headcount by 15% for second time this year, around 375 jobs at risk
-Fri, 04 Dec 2026 12:15:50 +0000 — https://www.gamesindustry.biz/playtika-reduces-headcount-by-15-for-second-time-this-year-around-375-jobs-at-risk
-
-Mobile developer Playtika has announced further layoffs, putting an estimated 375 jobs at risk. Read more
-
-### Godot partner firm W4 Games donates commercial console porting technology to Godot Foundation
-Fri, 04 Dec 2026 11:14:00 +0000 — https://www.gamesindustry.biz/godot-partner-firm-w4-games-donates-commercial-console-porting-technology-to-godot-foundation
-
-W4 Games, a partner of the open-source Godot game engine, has donated its commercial console porting technology to the Godot Foundation. Read more
-
-### Steam's slop problem won't be solved by an algorithm | Opinion
-Fri, 04 Dec 2026 11:10:00 +0000 — https://www.gamesindustry.biz/steams-slop-problem-wont-be-solved-by-an-algorithm-opinion
-
-Back in October, I wrote about the "slop grenade" problem facing digital storefronts &ndash; the flood of AI-generated games that was overwhelming the input channels of platforms like Steam, which had shown little sign of having a workable plan to actually deal with all of it. The trigger for that column was criticism of the recent Steam Next Fest, which had turned out to be riddled with lazily churned out titles stuffed with AI assets. This week, the grenade went off; Valve has cancelled February's Next Fest entirely . Read more
-
-### Jobs roundup: December 2026 | Twin Harbour Interactive appoints Philip Brook as CEO
-Fri, 04 Dec 2026 08:51:30 +0000 — https://www.gamesindustry.biz/jobs-roundup-december-2026-twin-harbour-interactive-appoints-philip-brook-as-ceo
-
-It can be difficult keeping track of the various comings and goings in the games industry, which is why we compile them in semi-regular round-ups. Read more
-
 ## VG247
 
 _Nothing in the last 48 hours._
 
 ## Push Square
 
-### Fortnite Goes First-Person in New Infinite Season on PS5
-Sat, 05 Dec 2026 20:15:00 GMT — https://www.pushsquare.com/news/2026/12/fortnite-goes-first-person-in-new-infinite-season-on-ps5
+### These 15+ PS5 Games Will Be Delisted in December 2026
+Sun, 06 Dec 2026 01:00:00 GMT — https://www.pushsquare.com/news/2026/12/these-15plus-ps5-games-will-be-delisted-in-december-2026
 
-Temporary timed mode joins new gimmicks. Fortnite is adding a time limited first-person Battle Royale mode to its stable of established third-person playlists. The mode – which will be available temporarily, presumably as a testing ground – is part of the live service’s highly anticipated new Infinite arc, which begins later today, on 5th December. Read the full article on pushsquare.com
+Going offline. The end of the year is always a prime time for PS5 game delistings and server closures, but fortunately we’re being spared a large list this year. That said, there are about 15 titles with impending changes you need to be aware of, so here’s the full list: Read the full article on pushsquare.com
+
+### Fortnite Live Event Breaks Concurrent Player Record, Adds FPS Mode in New Infinite Season
+Sun, 06 Dec 2026 00:30:00 GMT — https://www.pushsquare.com/news/2026/12/fortnite-live-event-breaks-concurrent-player-record-adds-fps-mode-in-new-infinite-season
+
+Tops over 19 million players. Fortnite is adding a time limited first-person Battle Royale mode to its stable of established third-person playlists. The mode – which will be available temporarily, presumably as a testing ground – is part of the live service’s highly anticipated new Infinite arc, which begins later today, on 5th December. Read the full article on pushsquare.com
 
 ### Gran Turismo 7 s Free PS5 Update Adds Family Mode for Parents
 Sat, 05 Dec 2026 19:45:00 GMT — https://www.pushsquare.com/news/2026/12/gran-turismo-7s-free-ps5-update-adds-family-mode-for-parents
@@ -159,11 +134,6 @@ Finger on the Pulse. The new PlayStation Pulse Wireless Headset is a sequel of s
 Fri, 04 Dec 2026 17:00:00 GMT — https://www.pushsquare.com/features/poll-vote-for-your-ps5-game-of-the-year-2026
 
 Help decide Push Square's GOTY. Our Game of the Year coverage on Push Square begins right here, right now, with one of the most important parts of the whole thing: the community poll. Longtime readers will know that this is where you get to have your say in our official Game of the Year rankings. Your votes really do matter, as they're counted alongside our own. Read the full article on pushsquare.com
-
-### New Wolverine PS5 Patch Adds Suit, More Combat Trials, and Permadeath Mode for Free
-Fri, 04 Dec 2026 16:30:00 GMT — https://www.pushsquare.com/news/2026/12/new-wolverine-ps5-patch-adds-suit-more-combat-trials-and-permadeath-mode-for-free
-
-Update available to download now. Insomniac has revealed that a new Marvel's Wolverine update goes live on PS5 today that adds an additional suit, more Nightmare Trials, new abilities, and a permadeath mode to the game. Patch 1.003.000 is available to download now, weighing in at 1.721GB. Read the full article on pushsquare.com
 
 ## Game Developer
 
@@ -224,64 +194,79 @@ Fri, 04 Dec 2026 14:03:19 +0000 — https://www.videogameschronicle.com/news/ama
 
 Amazon Prime subscribers can claim the games to keep via its Luna service… Source
 
-### GTA 6: Full Giant Crab mission walkthrough, secret Unique Animal
-Fri, 04 Dec 2026 12:55:50 +0000 — https://www.videogameschronicle.com/guide/gta-6-giant-karkinos-crab-walkthrough-secret-unique-animal/
-
-Every code and puzzle solution to find and hunt the Giant Mutant Karkinos Crab in Grand Theft Auto 6… Source
-
 ## Polygon
 
-### Hunger Games: Sunrise on The Reaping Release Date: Streaming, VOD and Blu-ray Predictions
-Sat, 05 Dec 2026 21:00:18 GMT — https://www.polygon.com/hunger-games-sunrise-on-reaping-streaming-release-vod/
+### All 8 Dungeon Crawler Carl Books Ranked (by Their Goodreads Score)
+Sun, 06 Dec 2026 13:08:18 GMT — https://www.polygon.com/dungeon-crawler-carl-best-books-ranked-by-their-goodreads-score/
 
-The Hunger Games: Sunrise on the Reaping hit theaters the weekend before Thanksgiving. While many expected a decent box office performance, it surpassed expectations. As of this writing, the film has dominated the late fall box office , sitting just outside the top 10 biggest movies of the year. Sunrise on the Reaping is a prequel to the original Jennifer Lawrence-led franchise and a sequel to The Ballad of Songbirds & Snakes. It stars Joseph Zada as Haymitch Abernathy, with the story exploring his experience in the titular Hunger Games 24 years before the original storyline. The film’s performance showed studios that even though the franchise is over a decade old, audiences still want to return to Panem.
+Matt Dinniman's Dungeon Crawler Carl takes one of fantasy's oldest setups and throws it into a blender with reality television, apocalyptic horror, and video game logic, creating a series that has evolved into one of the biggest breakout hits in modern speculative fiction. The premise is fairly simple, starting with a fight for survival inside an alien-dominated game show that escalates into a sprawling saga of bizarre monsters, convoluted mechanics, and a talking cat with an ego to match.
 
-### Game of Thrones Officially Returns in 2029 With Aegon's Conquest
-Sat, 05 Dec 2026 20:17:18 GMT — https://www.polygon.com/game-of-thrones-aegons-conquest-movie-release-date-2029/
+### Forgotten Realms Creator’s New D&D Book Is a Return to Form
+Sun, 06 Dec 2026 12:00:18 GMT — https://www.polygon.com/dnd-forgotten-realms-guide-to-the-dalelands-ed-greenwood-review-interview/
 
-Ten years after the fantasy series' finale, HBO's Game of Thrones is officially coming to movie theaters. Warner Bros. has confirmed that the first feature film in the George R.R. Martin-created franchise, Game of Thrones: Aegon's Conquest , will hit cinemas in spring 2029.
+If you have played Dungeons & Dragons before, there is a good chance that you have ventured into the Forgotten Realms at least once. The setting created by Ed Greenwood is without a doubt the most popular among the many worlds in the D&D multiverse. In it, countless players have explored popular locations like Baldur’s Gate, Waterdeep, and the Dalelands.
 
-### Prime Video's Spider-Noir Replacement Will Officially Adapt a Controversial Spider-Man Saga
-Sat, 05 Dec 2026 19:17:19 GMT — https://www.polygon.com/spider-man-clone-saga-amazon-prime-video-tv-show/
+### 6 Perfect Star Trek Episodes That Prove Patrick Stewart Was Born to Play Picard
+Sun, 06 Dec 2026 11:06:17 GMT — https://www.polygon.com/star-trek-best-patrick-stewart-picard-episodes/
 
-Despite positive reviews, Amazon MGM canceled the Nic Cage-led Spider-Noir Prime Video series earlier this year. However, at the time, Deadline reported that Amazon and Sony — which holds the screen rights to Spider-Man characters — were still ideating and developing additional Spider-verse projects. Now, we know which one is on deck next.
+Even more significant than the amount of Star Trek in which Stewart appeared was the quality. Kirk is in many ways a classic pulp action hero. He faces conflicts head-on , never afraid to throw a punch or flirt with a sexy alien. Picard represents a different form of masculinity, valuing compassion, knowledge, and communication above all else. He is an endlessly patient father figure to his crew and to generations of Star Trek viewers, embodying one of the most beautiful visions of what the future could look like.
 
-### Netflix's 5-Part Crime Thriller Series Is So Good, Even Its Weakest Episode Is a Masterpiece
-Sat, 05 Dec 2026 19:00:18 GMT — https://www.polygon.com/even-the-worst-episode-of-breaking-bad-was-still-a-masterpiece/
+### 9 Best Books From the 21st Century That Hooked Me From the Opening Chapter
+Sun, 06 Dec 2026 11:00:17 GMT — https://www.polygon.com/best-books-21st-century-hooked-me-opening-chapter/
 
-Even the very best TV shows have their weak episodes and plotlines. I love The Sopranos , but I’ll admit that some stories can drag on a bit more than others (like, for example, anything with Carmela and that insufferable preacher character). For The Wire , while incredible overall, pretty much all of Season 2 is a drag.
+Some books take a while to find their footing, asking you to settle into their worlds before the story really gets going. Others grab you by the collar almost immediately, dropping you into a murder mystery, a desperate fight for survival, or a strange environment that makes you question reality itself . I'm always drawn to the latter. There's something special about a novel that can pull you into its story almost immediately and make you forget about everything else within its first few chapters.
 
-### 7 Sports Video Games With Perfect Chill Vibes
-Sat, 05 Dec 2026 18:50:38 GMT — https://www.polygon.com/best-cozy-sports-games/
+### 11 Classic 'Calvin and Hobbes' Christmas Comics That Still Capture the Magic of the Holidays
+Sun, 06 Dec 2026 10:00:17 GMT — https://www.polygon.com/calvin-and-hobbes-best-christmas-comics/
 
-Cozy video games offer a variety of experiences, all coupled with gentle vibes that encourage you to relax. For some players, a large part of the appeal is that a proper cozy game is just about as far as you can get from something tense like Grand Theft Auto 6 or Call of Duty: Modern Warfare 4 . Not every game needs a ball or gun.
+If you want to get that warm Christmas feeling from a newspaper comic strip , Peanuts is probably your best bet. Even apart from the TV special A Charlie Brown Christmas , Charles Schulz used his daily comic strip to make the most of the holiday for 50 years straight. After that, I’d say Garfield is the way to go. A Garfield Christmas is also a nostalgic TV special, and Jim Davis usually puts a bit of Garfield’s cynicism aside for the holiday. Plus, Garfield’s vast array of merchandise includes a number of ornaments and other Christmas decor.
 
-### 15 RPG Masterpieces You Need To Play At Least Once Before You Die
-Sat, 05 Dec 2026 18:40:04 GMT — https://www.polygon.com/best-must-play-rpgs-ever/
+### Calvin and Hobbes' Best Babysitter Quote Is Still Among the Funniest in Comic Strip History
+Sun, 06 Dec 2026 09:00:18 GMT — https://www.polygon.com/calvin-and-hobbes-best-rosalyn-quote-babysitter/
 
-Trying to narrow down the best RPGs of all time is a nearly impossible task. Role-playing games encompass everything from dice-driven fantasy adventures and turn-based Japanese classics to sprawling open worlds, interstellar soap operas, as well as whatever Disco Elysium is doing. And while everyone has their personal favorites, certain games have earned their place among the genre's essential experiences.
+Batman has the Joker, Superman has Lex Luthor, Captain America has the Red Skull, and 6-year-old Calvin’s avowed arch-nemesis is Rosalyn, the diabolical babysitter who makes him go to bed at 6:30.
 
-### Prime Video's Lord of the Rings Series Just Crossed an Unforgivable Line
-Sat, 05 Dec 2026 18:00:18 GMT — https://www.polygon.com/lotr-lord-of-the-rings-the-rings-of-power-season-3-finale-gandalf-resurrection/
+### When Will 'Godzilla Minus Zero' Come to Streaming, Blu-ray, and DVD?
+Sun, 06 Dec 2026 09:00:18 GMT — https://www.polygon.com/godzilla-minus-zero-movie-streaming-release-date-vod-netflix/
 
-I’m particularly easy to please when the thing you’re reminding me of is Peter Jackson’s Lord of the Rings trilogy. So when The Rings of Power borrows liberally from those movies, as it does throughout season 3, I’m usually willing to enjoy the reference and move on. The season 3 finale , however, has an Easter egg that stuck with me precisely because I wish it weren’t there at all.
+Takashi Yamazaki updated the 1954 film Godzilla with his 2023 masterpiece Godzilla Minus One , returning the monster to his roots as a metaphor for America’s atomic bombings of Japan during World War II. Yamazaki continues his deeply emotional tale of disgraced kamikaze pilot Kōichi Shikishima (Ryunosuke Kamiki) and Japan’s attempts to recover from war with Godzilla Minus Zero , where Godzilla returns to challenge the dragon-like monster Ghidorah. The spectacle is extremely impressive on a big screen, but if your local theater doesn’t show many international releases, you may be wondering when you’ll be able to see Godzilla Minus Zero at home. Here’s our best estimate of when the kaiju will rampage into your living room.
 
-### 10 Cozy Indie Gems From Wholesome Snack Showcase 2026 That Deserve Your Wishlist
-Sat, 05 Dec 2026 17:30:19 GMT — https://www.polygon.com/10-best-games-wholesome-snack-showcase-2026/
+### Liam Neeson’s Tense Airplane Thriller Is Now Free to Watch on YouTube
+Sun, 06 Dec 2026 05:00:18 GMT — https://www.polygon.com/non-stop-free-youtube/
 
-If there’s one thing you can rely on at the Wholesome Snack digital showcase, it’s the Wholesome Games team, who will ensure you leave with a handful of new games added to your Steam wishlist.
+Part of my annual Christmas tradition is keeping a list of movies that I can use to keep a specific relative entertained for a couple of hours at a time. Ideally, these are action movies, ideally set in or near World War II, with a high degree of gunplay and a few funny one-liners. If the protagonist can also be a cranky older gentleman who beats the living hell out of some rude younger folks, that's worth extra credit.
 
-### 8 Side Activities Better Than the Main Game They Live In
-Sat, 05 Dec 2026 17:00:18 GMT — https://www.polygon.com/best-minigames-ever-retrospective/
+### Overwatch's Daddy Detective Hudson Might Be Its Most Stylish Hero Yet
+Sun, 06 Dec 2026 04:30:17 GMT — https://www.polygon.com/overwatch-hudson-preview/
 
-The minigame is one of the best things to ever happen to the medium, and not just in competitive titles like Mario Party . Some of the most memorable ones appear out of the blue in single-player adventures. One minute, you’re exploring a world you enjoy. The next thing you know, you’re trying something completely different. You spend a little time with the new attraction, have your fun, and then return to what you were doing a moment earlier.
+Hudson the Omnic detective is Overwatch 's newest hero, set to round off the game's big relaunch year when he debuts in Season 6 on Dec. 8, and he's intensely daddy-coded. The latter part was, so I'm told, entirely a coincidence.
 
-### Rockstar Just Preserved GTA 6's Development In An Unprecedented Way
-Sat, 05 Dec 2026 15:53:48 GMT — https://www.polygon.com/gta-6-national-library-of-france-archive/
+### All new sprites in Fortnite Infinite Season 1
+Sun, 06 Dec 2026 02:11:21 GMT — https://www.polygon.com/fortnite-infinite-season-1-sprites-list-abilities-variants/
 
-It's undeniable that Grand Theft Auto 6 will be one of the most important games of the decade, so efforts to preserve it are certainly appreciated. According to a new report, Rockstar has ensured that the game and its development process will be preserved at the national library of France.
+Sprites have made their way into Fortnite Infinite Season 1 , allowing you to collect unique buffs that carry on from match-to-match, as long as you can extract them before you're eliminated. Just like previous seasons, you can find them from chests around the island as you play.
 
 ## PC Gamer
+
+### Tabletop Simulator creator declares the game uses 'zero AI assets', after its massive 2.0 update arouses suspicion from the community
+Sun, 06 Dec 2026 13:03:57 +0000 — https://www.pcgamer.com/gaming-industry/game-development/tabletop-simulator-creator-declares-the-game-uses-zero-ai-assets-after-its-massive-2-0-update-arouses-suspicion-from-the-community/
+
+Back in January, Berserk Games announced a massive update for its digital boardgame platform Tabletop Simulator, one that overhauls the game with a massive array of new features. Dubbed Tabletop Simulator 2.0, the update completely replaces the interface with more modern, customisable menus, adds a new object editor, introduces support for 16 players, improves support for VR, refreshes the physics engine, and does significantly more. Last week, that update was finally released into public beta. But the response from the community has not been as wildly enthusiastic as you might expect. The Steam discussions for the 2.0 update's announcement post are riddled with accusations that the update has been created using AI. "I have a lot of concerns with the new UI and potential undisclosed AI usage," writes one user. "Don't force your AI slop down everyone's throats," writes another. Yesterday, Tabletop Simulator's creator took to Reddit to address the community's suspicions, refuting categorically the notion that Tabletop Simulator features AI assets. "Tabletop simulator has zero AI assets in the game or outside it," wrote Jason Henry, who goes by the online handle Knils. "That's why you won't see an AI disclosure on our Steam store page. Everything you see, touch and play with was made by talented human hands." As explained in Berserk Games' Steam post, Tabletop Simulator's 2.0 update does facilitate "AI-powered modding," which may be where some of these accusations have stemmed f
+
+### Widow's Bay actor Stephen Root says he recorded 15,000 lines of incidental dialogue for Grand Theft Auto 6's Brian: 'It's lots and lots of different scenarios'
+Sun, 06 Dec 2026 11:39:09 +0000 — https://www.pcgamer.com/games/grand-theft-auto/widows-bay-actor-stephen-root-says-he-recorded-15-000-lines-of-incidental-dialogue-for-grand-theft-auto-6s-brian-its-lots-and-lots-of-different-scenarios/
+
+IGN I've just finished Chapter 1 of Grand Theft Auto 6 , and one of my favourite things about it was the regular appearance of Stephen Root, the Emmy award-winning actor seen in shows like Barry and Widow's Bay. In GTA 6, Root plays Brian Heder, Jason's boss and landlord who keeps him supplied with drug runs and other petty crime jobs during the game's opening act. Brian features heavily in the main storyline, but players can also have a lot of incidental interactions with him in bars and on the phone as well as during missions. To make all this possible, Root says that he recorded thousands of lines of ADR—Additional Dialogue Replacement—for these alternative and optional scenarios. In an interview on The Today Show (via IGN ) Root was asked by one of the hosts "Knowing how this game works, there are a thousand different ways a storyline can play out. How do you account for that?" To this, Root quickly responded "15,000 lines of ADR." Going into slightly more detail, Root said, "it's lots and lots of different scenarios. You can walk up to me and have a drink with me at the bar, or you can walk up to me and say, 'Nah, I don't wanna see you today, I'll see you tomorrow'. And you have to have different iterations for all that stuff." Given Root specifically mentions ADR, this number presumably doesn't include his main voice lines for the actual story. Root also mentions that he hasn't played GTA 6 himself yet, though he plans to jump in with his son once his current media tour
+
+### Stardew Valley players are theorizing next year's 1.7 update will expand the soulless corporate JojaMart route
+Sun, 06 Dec 2026 02:39:00 +0000 — https://www.pcgamer.com/games/life-sim/stardew-valley-players-are-theorizing-next-years-1-7-update-will-expand-the-soulless-corporate-jojamart-route/
+
+Stardew Valley creator Eric 'ConcernedApe' Barone recently tweeted out a screenshot of Pierre's General Store with hardly any stock on the shelves and garbage all over the floor. A group of players are present, one of them turning green with disgust. Things don't look good for Pierre. https://t.co/GcIAsp6Owj December 1, 2026 Players have suggested this was not an arch comment about Black Friday, but actually a hint about the upcoming 1.7 update. Specifically, that it'll add to the alternate route through the game if you side with JojaMart, Pierre's big-box corporate competitor on the other side of Pelican Town. Most players side with the Community Center, rehabilitating the run-down building and the town as a whole by fulfilling tasks for the cute Ghibli-esque forest beings called Junimos who live there. However, you can fork out 5,000 dollarydoos for a JojaMart membership, and instead of completing quests for adorable rosy-cheeked little guys just buy the community upgrades with regular payments of cold hard cash. On Steam, 22.8% of Stardew Valley players have the achievement for completely restoring the Community Center, while only 6.9% have the achievement for joining Joja Co. and winning at capitalism instead. It's seen as a less fulfilling route, something for completionists on repeat runs that mainly has value because it adds context to your choice not to do it. It's like the Dark Side decisions in Knights of the Old Republic, or the option not to pat the dog in Baldur'
+
+### Jensen Huang said 'I don't know' and 'I do not recall' a total of 260 times during closed-door testimony
+Sun, 06 Dec 2026 00:14:51 +0000 — https://www.pcgamer.com/software/ai/jensen-huang-said-i-dont-know-and-i-do-not-recall-a-total-of-260-times-during-closed-door-testimony/
+
+The full transcript of Jensen Huang's private testimony during a closed-door interview on December 1 has now been released for everyone to pore over . If you watched clips of his subsequent public hearing like the one where Senator Kennedy slammed him for coming off naive , responding to the question "Did you have your security services vet [Alice Huang]?" with "I don't know if anybody vetted her, sir," it turns out that was just the tip of the iceberg when it comes to things Jensen Huang has said he doesn't know. Among the 260 things Jensen Huang said he does not know or does not recall during the private interview with members of the Select Committees on China and Foreign Affairs are: What level of national security clearance he holds Whether that level of clearance came with training about how intelligence is gathered and his responsibilities with said clearance Whether he disclosed to the US government that he was in communication with Alice Huang from 2023 to 2026 Which one of them first expressed romantic interest in the other Whether Alice Huang stepped down as Megaspeed's director but stayed on as chairperson and CEO Whether he ever discussed the structure or history of Megaspeed with her How many CPUs Megaspeed has purchased from Nvidia Whether he discussed Megaspeed being approved as Nvidia's preferred cloud partner with anyone at Nvidia When he first learned about evidence of chip diversion to China Whether Nvidia employed any method other than site visits to verif
 
 ### Thief: The Tarnished Mirror co-director says continuing the series is 'a privilege words can't describe'
 Sat, 05 Dec 2026 21:02:14 +0000 — https://www.pcgamer.com/games/sim/thief-the-tarnished-mirror-co-director-says-continuing-the-series-is-a-privilege-words-cant-describe/
@@ -322,26 +307,6 @@ Dungeon Master (Image credit: Future) Welcome to Dungeon Master , PC Gamer's reg
 Sat, 05 Dec 2026 15:36:54 +0000 — https://www.pcgamer.com/games/fighting/power-rangers-fighting-game-battle-for-the-grid-is-being-pulled-from-steam-while-online-services-will-end-later-this-month/
 
 Power Rangers: Battle for the Grid , nWay Inc's fighting game based on Saban's superhero TV show, is being pulled from Steam, while online services will end later this month. NWay shared the announcement on the game's website . "After more than 7 years of battles, we're sharing some difficult news. Power Rangers: Battle from the Grid will be removed from digital storefronts, and online services will be shut down." No reason was given for the shutdown, though licensing issues are the most likely cause. According to the announcement, the game was to be removed from Steam (as well as the Microsoft Store, Nintendo eShop, and PlayStation store) yesterday, while online services will end on New Year's Eve. At the time of writing, Battle for the Grid is still available to purchase on Steam, though nWay noted that the timing of removal "may vary per platform." Alongside the base game, all DLC is scheduled to be pulled from storefronts. Released on PC in 2019, Battle for the Grid let players duke it out as Power Rangers from across the series 25-year history, as well as various villains from the series, in 3 v 3 tag battles. Battle for the Grid, carried a 'Very Positive' rating on Steam, with players praising the depth of its fighting systems and surprisingly challenging story mode. Judging by the fact that Battle for the Grid was announced and (theoretically) pulled from stores at the same time, all of this has happened rather suddenly. In 2020, nWay was purchased by Hong Kong-based c
-
-### Nightdive Studios wanted to integrate Thief's best mod into its superb remaster, but was stopped by Silent Hill sound effects: 'It was immediately not very feasible for us'
-Sat, 05 Dec 2026 13:53:04 +0000 — https://www.pcgamer.com/games/sim/nightdive-studios-wanted-to-integrate-thiefs-best-mod-into-its-superb-remaster-but-was-stopped-by-silent-hill-sound-effects-it-was-immediately-not-very-feasible-for-us/
-
-Original Story: Thief: The Dark Project Remastered snuck onto Steam earlier this week, and it's an excellent overhaul of what remains the best stealth game ever made. One of the highlights of the remaster is its new expansion The Tarnished Mirror, which adds four massive missions designed by the creators of Thief's most ambitious mod, The Black Parade . Famed for its huge, elaborately designed levels, The Black Parade is as close as we've come to a sequel to Thief since 2014's controversial reboot. And it turns out the remaster's developer Nightdive Studios was very much aware of The Black Parade's reputation. In fact, the remaster specialists originally planned to include The Black Parade inside the remaster itself. But this plan was eventually nixed due to a possible copyright entanglement with Silent Hill . Speaking to RPS , Nightdive producer Daniel Grayshon outlined the company's initial plans to integrate The Black Parade. "When I was given the opportunity to work on this remaster, one of the first things I was immediately thinking was about The Black Parade," he said. "If you're a fan of Thief, you'll most likely have heard about The Black Parade, which is a fantastic collection of levels from a very talented team." Yet while playing through the fan campaign, Grayshon spotted, or rather heard , a potential problem. "Just making my way through it, I was thinking to myself, these guys know Thief—these guys know the classic gameplay, and they know how to do it," he explai
-
-### Crusader Kings 3 game director admits to using AI in writing its latest DLC, but claims the bigger problem is he didn't let anyone check the results: 'A portion of the events have writing that is significantly below our quality standards'
-Sat, 05 Dec 2026 12:39:45 +0000 — https://www.pcgamer.com/games/strategy/crusader-kings-3-game-director-admits-to-using-ai-in-writing-its-latest-dlc-but-claims-the-bigger-problem-is-he-didnt-let-anyone-check-the-results-a-portion-of-the-events-have-writing-that-is-significantly-below-our-quality-standards/
-
-Crusader Kings 3 's Silk & Silver DLC set sail on Steam last month, letting players assume control of a medieval mercantile operation. But purchasers of the DLC soon began reporting something off about the writing for the expansion, suspecting that significant portions of it had been generated with AI. Players noticed that many of the DLC's events have bizarre intonation or use phrase structures routinely deployed by LLM chatbots. Yesterday, these suspicions were confirmed by CK3's game director Alexander Oltner, who confessed to personally using AI tools to write events for the addon. On the Paradox forum (via Kotaku ) Oltner started a thread to "address" AI usage in Silk & Silver. But not before first discussing what he viewed as "the bigger problem", namely that "a portion of the events have writing that is significantly below our quality standards, which is an issue we're going to take action on regardless of why the writing is bad." Oltner writes that, typically, Paradox will internally review any bit of art or writing that goes into one of its products, and that most of the writing in CK3 is done by other people. For Silk & Silver, however, Oltner wrote some scenes himself, and for some reason decided to both use AI to help him do this while also skipping Paradox's verification process. "I used AI along the way to help with ideation and to suggest phrasings. As game director, my sign-off is final, so once I'd approved the events, they were treated as reviewed." Oltner a
-
-### A new technology 'that will literally change your future' will be revealed at The Game Awards, says Geoff Keighley
-Sat, 05 Dec 2026 00:41:02 +0000 — https://www.pcgamer.com/gaming-industry/events-conferences/a-new-technology-that-will-literally-change-your-future-will-be-revealed-at-the-game-awards-says-geoff-keighley/
-
-The Game Awards host and producer Geoff Keighley has announced that a new technology will be revealed at next week's Game Awards ceremony, which airs Thursday, December 10. The technology will "literally change your future," according to Keighley. The accompanying graphic features a logo for something called "Soul" atop a celestial egg. The only other clue in the image is a little "c" logo at the top, which looks suspiciously like the Coinbase logo, but could also just be a stylized "c" with no connection to the cryptocurrency exchange. Alright, place your bets. Is this a crypto thing? An AI thing? Something else entirely? The Game Awards is one of the games industry's premier hype-building venues, but it doesn't always go as hoped: Recall last year when the 'one more thing' reveal was Highguard, a multiplayer shooter that is now most remembered for the skeptical reaction it received after being hyped up as the next great thing from former Apex Legends and Titanfall developers. Highguard came out not long after the awards and was fine , but as also demonstrated by Concord, today's gaming landscape has very little tolerance for big budget live service games that require a large audience to sustain. Either they're hits, or they're flops. Highguard closed in March . (Image credit: Geoff Keighley) It seems clear that Soul isn't a game, though: "a new technology" suggests that it's a platform or tool. My money is on it being a generative AI something-or-other, given the suggestive
-
-### Twitch's new CEO donated more than $160,000 to MAGA-aligned politicians and PACs over the past 4 years
-Fri, 04 Dec 2026 23:38:18 +0000 — https://www.pcgamer.com/hardware/streaming/twitchs-new-ceo-donated-more-than-usd160-000-to-maga-aligned-politicians-and-pacs-over-the-past-4-years/
-
-Twitch announced yesterday that its new CEO is Stephen Gillett , currently chair of the board at Discord and chief executive of Verily Health, and also a long-time gamer—important for a streaming platform that centers gaming so prominently. But as more of Gillett's background comes to light, including his active support for right-wing politicians and political movements, some Twitch users are questioning his selection. Shortly after the announcement, Zach Bussey, who covers content creators, streamers, and platforms, revealed that Gillett had "recently" chatted in seven Twitch channels, most notably zackrawrr, a channel belonging to notorious streamer Asmongold. The channel was suspended for 14 days in 2024 following Asmongold's racist rant about Palestinians amidst the ongoing genocide in Gaza. (Image credit: Zach Bussey (Twitter)) Gillett is also a supporter of numerous right-wing and MAGA-aligned political causes. The US Federal Election Commission website reveals that in August alone, Gillett made the following donations: Brandon Gill Victory Fund : $50,000 (Gill is a staunch MAGA supporter who supports mass deportation and circulated a petition calling for Democrat representative Ilhan Omar to be removed from the country. He is also anti-abortion, opposed to gender-affirmed health care, believes "our educational institutions have been hijacked by radical ideologies," and has publicly shared virulently racist beliefs .) National Republican Congressional Committee : $40,00
 
 ## GameSpot
 
@@ -385,22 +350,17 @@ Fri, 04 Dec 2026 14:14:40 +0000 — https://www.gamespot.com/articles/more-than-
 
 More games than ever are being released on Steam, and barely anyone is playing them. According to a new report by Alinea Analytics head of market analysis Rhys Elliott, the last five years have seen Steam releases skyrocket from around 1,900 titles--including demos and DLC--per month, with last month alone seeing 11,127 new games released. "The yearly discoverability picture is grimmer. Steam has already had over 74K releases this year and will hit 80K by year’s end (up from 47K in 2025)," Elliott wrote . "Of the 11,127 games, demos, and DLC that launched on Steam last month, only 1,925 (around 17%) managed to get over 10 players at the same time (concurrent players, or CCUs). The other 83% couldn’t get over 10 CCUs." https://www.youtube.com/watch?v=sLGD_Wb07uA As Elliott noted, these numbers suggest players know slop when they see it and will gravitate toward higher-quality games rather than waste their money on low-effort releases. But while slop games aren't directly depriving proper releases of revenue, they are indirectly affecting developers' fortunes. More AI-coded games mean studios are fighting for discoverability, and if no one knows about your game, no one is going to buy it. The other major problem is getting those games out the door, as developers have said they've been stuck in Steam’s mandatory QA review line, waiting for certification . Because of a glut of submissions, several games have missed their scheduled release date, with Australia Did It: End-of-the-W
 
-### Sony Selling Preorders For Refurbished PS5 Consoles Is Proof We Live In Hell
-Fri, 04 Dec 2026 12:24:11 +0000 — https://www.gamespot.com/articles/sony-selling-preorders-for-refurbished-ps5-consoles-is-proof-we-live-in-hell/
-
-If you're looking for a PlayStation 5 this holiday season, your best bet might be to preorder a refurbished console directly through Sony. With all new consoles completely sold out, the stock situation is apparently so dire that Sony is now offering preorders on used hardware. Since the staggeringly huge release of GTA 6 , it's been nearly impossible to buy any PS5 console, with standard, slim, and pro models sold out at all retailers. Sony has just two purchase options available at the moment--a refurbished digital edition slim console , and a refurbished disc edition slim console . The digital edition comes with a red DualSense controller, while the disc edition comes with a black one--both refurbished consoles come without the PS5 vertical stand, and Sony warns they may have "minor cosmetic imperfections." https://www.youtube.com/watch?v=4FatSqS3VYY&t=19s The refurbished consoles are, at least, $100 cheaper than their brand-new counterparts. The digital edition is retailing for $499, while the disc edition is $549. Despite the caveats that come with buying a secondhand console, even these options are unlikely to last long, so get in quick if you're looking for a PS5 ahead of the holiday season. This batch of less-than-new consoles will release on December 18. GTA 6's console-only release has compounded existing hardware shortages, making the PS5 just as hard to buy as it was when it first launched. Online stock trackers show PS5 restocks and preorders selling out within mi
-
-### With Steam Skipping February s Next Fest, Here Are The Many Alternatives Popping Up
-Thu, 03 Dec 2026 21:52:38 +0000 — https://www.gamespot.com/articles/with-steam-skipping-februarys-next-fest-here-are-the-many-alternatives-popping-up/
-
-Indie game developers have been reeling from the cancellation of Valve's February 2027 Steam Next Fest , but plenty of groups are taking the initiative to fill that void. Game makers are understandably distraught over the situation , as many of them have planned their marketing and development plans around the upcoming Next Fest, which was originally scheduled for February 22 to March 1. Steam Next Fest is seen as a pivotal platform for developers to get their game demos in front of consumers, though most would agree that the influx of games and clones made with generative AI , along with an inflating backlog of titles for Steam to approve , has made game discovery difficult. Luckily, other organizations and indie developers have already been developing plans for their own Steam Next Fest alternatives. Most of these are events that will take place during the same period of time the February Next Fest was meant to occupy and are actively seeking submissions for demos. Though these planned showcases have a lot of overlap, some events take a hard stance against any games in which generative AI was used for development, while others do not. Some of these Next Fest alternatives also have a cap on how many demos they can showcase. It's heartening to see others step in for the indie game scene, though the one inadvertent issue that may arise is that there are too many events to choose from. Below are just seven initiatives we've spotted that have promise. Demo Derby Crowbar , a grou
-
-### Mouse: P.I. For Hire DLC Releasing Early 2027
-Thu, 03 Dec 2026 21:48:38 +0000 — https://www.gamespot.com/articles/mouse-p-i-for-hire-invincible-trio-dlc/
-
-In an un-brie-lievable update, Fumi Games and Playside Studios are releasing DLC for Mouse: P.I. For Hire in February 2027. Originally released in April 2026, Mouse: P.I. made its inky splash with lovingly hand-drawn 1930’s rubber-hose animation, fluid shooter mechanics, and plenty of fittingly cheesy one liners. It’s as if Steamboat Willie and Itchy and Scratchy had a baby, shoring up the game’s status as one of the most novel titles to come out this year. Troy Baker voices private investigator Jack Pepper, slinging grizzled cheese puns and a hard-boiled detective attitude among femme fatales and other shady characters. The Invincible Trio DLC will serve as a prequel to the events of Mouse: P.I. For Hire, focusing on Jack Pepper and his time in the war as the grate-est generation with familiar comrades Cornelius Stilton and Steve Bandel. Players will be able to jump into the perspectives of each of the three characters–each with their own unique skills and mechanics–in a three-stage military operation to breach Fort Gertrude and nab enemy intel. Accompanying this first-person player campaign will be a new arsenal of weapons, power-ups, and an original soundtrack. https://youtu.be/jHqT7LFSTWk In our review , we praised its combination of moody film-noir themes with nostalgic, black-and-white animation that culminated in satisfying fast-paced first-person shootouts reminiscent of 2016’s Doom. It might be easy to compare it to the likes of Cuphead because of its similar old tim
-
 ## Rock Paper Shotgun
+
+### Delving through databases has never been as fascinating as in TR-49, Inkle's evocative codebreaking puzzler
+Sun, 06 Dec 2026 12:00:00 +0000 — https://www.rockpapershotgun.com/delving-through-databases-has-never-been-as-fascinating-as-in-tr-49-inkles-evocative-codebreaking-puzzler
+
+C , at' b t r. W -- w ye . B hi oda''''s o0r a uz - ra e g me a i3 ng t th rooo x ar v s y d uc an n ng i c d s. [click click click click] A...V...0...6. [click] [vrrrrrrrrrrrrr] Cor, that's better. What was- oh, yes. Behind today&rsquo;s door is a puzzle-narrative game about piecing together broken text archives by deducing and punching in codes. It&rsquo;s TR-49 ! Read more
+
+### The Sunday Papers
+Sun, 06 Dec 2026 10:00:00 +0000 — https://www.rockpapershotgun.com/the-sunday-papers-839
+
+Sundays are for chopping up and responsibly disposing of the company credit card that you&rsquo;ve had for two years but never actually used, because some of us are independent spirits who can pay for our own continental breakfasts, thank you very much. Also the expenses system is very complicated and frightening. While I do some googling to find out of credit card negligence is at all considered a form of credit card fraud, why don&rsquo;t you entertain yourselves with some game- and not-game-related readables from this past week? Read more
 
 ### Thousand Hells is this year's most charming storyteller, with a bottomless bag of twists
 Sat, 05 Dec 2026 12:00:00 +0000 — https://www.rockpapershotgun.com/thousand-hells-is-this-years-most-charming-storyteller-with-a-bottomless-bag-of-twists
@@ -431,34 +391,4 @@ Fri, 04 Dec 2026 14:55:00 +0000 — https://www.rockpapershotgun.com/dispatch-se
 Fri, 04 Dec 2026 14:21:40 +0000 — https://www.rockpapershotgun.com/how-a-keen-ear-helped-save-thief-the-dark-project-remastered-from-a-potential-copyright-showdown-with-silent-hill
 
 When I described the light gem as the "heart" of Thief: The Dark Project in our Tarnished Mirror campaign write-up , I was peddling half-truths. Another vital element of Thief's stealth simulation is, of course, the positional 3D sound simulation, which was unique back in 1998 and is still rather extraordinary today. In Thief, different surfaces produce different footstep noises, affected by distance and orientation. Sentries also cough, whistle and mutter somewhat farcically to themselves as they patrol, allowing you to trace them around corners. Nightdive were naturally keen to do all that justice in Thief: The Dark Project Remastered , which launched this week. In a nice flourish, their sensitivity to Thief's sound design also helped them avoid some angry letters from lawyers, while considering whether to bundle a famous Thief mod campaign with the remaster. Read more
-
-### After being handed Halo amid Xbox's mass cuts, Activision acquire a relatively new studio to work on the shooter series' next entry
-Fri, 04 Dec 2026 12:42:20 +0000 — https://www.rockpapershotgun.com/after-being-handed-halo-amid-xboxs-mass-cuts-activision-acquire-a-relatively-new-studio-to-work-on-the-shooter-series-next-entry
-
-Activision have brought a new studio aboard to develop new Halo entries, after being handed the shooter series by corporate overlords Xbox amid mass cuts which saw Halo Studios reduced to a support studio for existing Halo games. The new custodians of the series about Master Chief and co are Methodical Games, relatively fresh kids on the block, but with some veteran devs who've worked on the likes of Titanfall , Fortnite, and, er, Halo. Read more
-
-### Deltarune: Chapter 5 delivers a final goofy misadventure before its endgame, and it's well worth the jaunt
-Fri, 04 Dec 2026 12:00:30 +0000 — https://www.rockpapershotgun.com/deltarune-chapter-5-delivers-a-final-goofy-misadventure-before-its-endgame-and-its-well-worth-the-jaunt
-
-Christmas is a time of togetherness. For tightening bonds with your peculiar mates, enjoying the good times even as darkness dawns, and for teaming up to fight a sentient flower given stupid, sexy human form. The game behind today&rsquo;s door knows a little something about all three. It's Deltarune : Chapter 5! Read more
-
-### Gaggles of Geralts can grapple in a PvP arena thanks to The Witcher 3 multiplayer mod's latest update, which also syncs quests for co-op parties
-Fri, 04 Dec 2026 10:34:20 +0000 — https://www.rockpapershotgun.com/gaggles-of-geralts-can-grapple-in-a-pvp-arena-thanks-to-the-witcher-3-multiplayer-mods-latest-update-which-also-syncs-quests-for-co-op-parties
-
-The Witcher 3 online multiplayer mod , which first emerged in January and was soon home to towers of stacked Gerries from the River, is finishing out the year strong. Its latest update not only offers the chance to batter your fellow Geralts in arena battles and 1v1 duels, but syncs up quests and fights so co-oppers who want to take on the world with a party of mates can do just that without interruption. Read more
-
-### Honking geese aren’t the only danger in North Shore, an "atmospheric coming-of-age adventure" about ice skating through rural Canada
-Thu, 03 Dec 2026 23:00:00 +0000 — https://www.rockpapershotgun.com/honking-geese-arent-the-only-danger-in-north-shore-an-atmospheric-coming-of-age-adventure-about-ice-skating-through-rural-canada
-
-My pick of this evening&rsquo;s Devolver Direct showcase was North Shore, a chillily atmospheric, "momentum-based" ice skating game set amid the frozen rivers of a mystical Canadian wilderness. While that seems to produce many of the expected scenes of gorgeous snow-smothered forests and gleaming solidified lakes, there&rsquo;s also something darker afoot, with creepily unmoving horsemen, scythe-wielding attackers, and at least one ice-cold corpse threatening to spoil the journey. Read more
-
-### "That's going to hit you any minute now": Larian tease the big multiplayer Divinity world changes you can make that muck up whatever your friends are doing
-Thu, 03 Dec 2026 22:53:30 +0000 — https://www.rockpapershotgun.com/thats-going-to-hit-you-any-minute-now-larian-tease-the-big-multiplayer-divinity-world-changes-you-can-make-that-muck-up-whatever-your-friends-are-doing
-
-Last year at The Geoffies , Larian announced that their followup to their widely beloved Baldur's Gate 3 would be a new entry in the Divinity series called&hellip; uh, Divinity . They haven't shown anything of it yet, only a cinematic trailer which in my eyes is as good as sending an email, but during this evening's PC Gaming Show, a little documentary was shown off interviewing a number of developers at the studio. Read more
-
-### "We carve, we crave": Roadwarden developer Moral Anxiety announces Roadless, a new party-based fantasy RPG set in the same world
-Thu, 03 Dec 2026 22:00:00 +0000 — https://www.rockpapershotgun.com/we-carve-we-crave-roadwarden-developer-moral-anxiety-announces-roadless-a-new-party-based-fantasy-rpg-set-in-the-same-world
-
-Good news, spoilt brats &ndash; one of the best RPGs of the past few years is getting a sequel of sorts. Roadwarden developer Moral Anxiety has announced Roadless, a text-based "spiritual successor" set in the same narrative universe, in which you control a party of three characters roving an overgrown pixelart landscape. Read more
 

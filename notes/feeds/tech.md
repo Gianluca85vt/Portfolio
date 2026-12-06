@@ -1,6 +1,11 @@
-# Tech — harvested 2026-12-05T21:32:26.633Z
+# Tech — harvested 2026-12-06T13:56:53.030Z
 
 ## Ars Technica
+
+### Steam s canceled Next Fest leaves indie developers scrambling to survive
+Sun, 06 Dec 2026 12:15:42 +0000 — https://arstechnica.com/gaming/2026/12/steams-canceled-next-fest-leaves-indie-developers-scrambling-to-survive/
+
+After years of work on Encave , the four-person Lithuanian development studio Imagination Port was counting on Steam’s Next Fest to provide the final visibility boost ahead of an Early Access release in May. The team had already decided against putting together a demo for October’s Next Fest to spend more time polishing the game. But just last week they committed to the February Next Fest and spent the last of their available marketing budget on a Reddit advertising campaign around it. Days after Imagination Port made that ad commitment, Valve announced it was canceling the February Next Fest , citing an inability to handle “the volume of demos seeking review in time to participate.” Now, Imagination Port is one of many indie developers scrambling as the sudden cancellation of February's Next Fest throws their developmental, promotional, and financial calendars into chaos. “We are currently exploring every possible way to keep the project alive,” <em>Encave</em> developer Lukas Kleiza told Ars. “We have now effectively exhausted our financial runway,” Imagination Port developer Lukas Kleiza told Ars. “Our commercial launch strategy was built around the February Steam Next Fest … We will have to fire all the additional people that we are hiring, because the revenue won't be there when we will need it. Read full article Comments ]]>
 
 ### US official: China tested a new kind of space weapon nobody else has
 Sat, 05 Dec 2026 20:24:32 +0000 — https://arstechnica.com/space/2026/12/chinas-military-conducted-the-first-ever-test-of-a-new-kind-of-space-weapon/
@@ -57,12 +62,17 @@ Fri, 04 Dec 2026 17:37:42 +0000 — https://arstechnica.com/science/2026/12/robo
 
 The finals of the DARPA Triage Challenge saw human medics supported by robots working in a scenario where a tornado had just ripped through an open-air market, leaving 54 casualties behind. Some were trapped in collapsed buildings and basements, some were slumped in cars, some were lying out in the open, and some were walking around asking for help. The challenge asked teams to build drones and ground robots that could find casualties, assess their injuries, and help human medics decide who to save first. The $1.5 million grand prize went to RoboScout, a University of Maryland team that paired custom drones with three Boston Dynamics Spot robot dogs. Disasters on demand Triage is a standard part of emergency response, but improving it is a challenge, since real disasters can't be studied like lab experiments. “All mass casualty or disaster scenarios are unique because you can't predict them,” said Jeremy Pamplin, a physician, retired US Army colonel, and the DARPA program manager who ran the challenge. Read full article Comments ]]>
 
-### Research roundup: 6 cool science stories we almost missed
-Fri, 04 Dec 2026 17:10:18 +0000 — https://arstechnica.com/science/2026/12/research-roundup-6-cool-science-stories-we-almost-missed-8/
-
-It’s a regrettable reality that there is never enough time to cover all the interesting scientific stories we come across. So every month, we highlight a handful of the best stories that nearly slipped through the cracks. November’s list includes making a xylophone from 3D-printed metamaterial blocks, the unlikely love between a bull and a male donkey, an Iron Age king who was probably really a queen, and the mystery of why cats meow more at humans than at other cats. Metamaterial xylophone Credit: King Mongkut's Institute of Technology Ladkrabang (Thailand) Credit: King Mongkut's Institute of Technology Ladkrabang (Thailand) Many people no doubt recall playing with simple toy xylophones as children or encountering them in grade school classrooms. It's an ancient instrument with many variations, but the basic form consists of wooden bars of varying lengths—which determine the pitch—arranged in a musical scale, played by striking the bars with a wooden mallet. Some versions incorporate built-in resonators to enhance and sustain the tone. Scientists at King Mongkut's Institute of Technology Ladkrabang in Thailand have figured out how to build a simple xylophone made up entirely of blocks of the same length. The secret, according to a paper published in the journal Physical Review Applied, is that the blocks are made of 3D-printed metamaterials whose internal design determines the different pitches. You can watch a video (above) of the researchers testing their prototype xylopho
-
 ## The Verge
+
+### There are too many yearly app recaps
+2026-12-06T08:00:00-05:00 — https://www.theverge.com/column/1050556/year-recaps-spotify-apple-dunkin-too-many
+
+This is The Stepback , a weekly newsletter breaking down one essential story from the tech world. For more on tech trends, follow Emma Roth . The Stepback arrives in our subscribers' inboxes at 8AM ET. Opt in for The Stepback here . How it started Although many people associate year-end app recaps with Spotify, the trend didn't exactly start there. The music streaming platform may have popularized it, but it made its first mainstream appearance - albeit a rocky one - with Facebook. In 2012, Facebook launched Year in Review , which not only highlighted the trending topics, events, and public figures on its platform but also provided a custom l … Read the full story at The Verge. ]]>
+
+### Brooklyn art space faces backlash after hosting Palantir holiday party
+2026-12-05T17:46:47-05:00 — https://www.theverge.com/ai-artificial-intelligence/1050956/brooklyn-art-space-faces-backlash-after-hosting-palantir-holiday-party
+
+Pioneer Works, a non-profit arts venue in Red Hook, Brooklyn, is facing intense backlash and has been forced to apologize after hosting Palantir's holiday party. Dozens of artists, including residents like DJ Haram, have spoken out against Pioneer Works. And it was forced to cancel its Press Play literary arts festival, and a security guard was arrested for assaulting a Hell Gate reporter covering protests outside the event. According to reports, most staff only found out who was renting the space as Palantir began loadout for its party, prompting the resignation of at least one employee . Artists began canceling appearances almost immediate … Read the full story at The Verge. ]]>
 
 ### Yo, one of the most pointless apps ever, is back
 2026-12-05T15:55:57-05:00 — https://www.theverge.com/tech/1050940/yo-social-app-back
@@ -104,17 +114,32 @@ At the same time that I've been immersed in the most realistic virtual world eve
 
 Hi, friends! Welcome to Installer No. 154, your guide to the best and Verge -iest stuff in the world. (If you're new here, welcome, happy Wrapped Week , and also you can read all the old editions at the Installer homepage .) This week, I've been reading about Warren Buffett and Sarah Guo and Aaron Rodgers and Blade Runner 2099 , watching Blade Runner 2099 and a bunch of old Bond movies during late-night baby feedings, using Claude Code to finally hack Workflowy into my perfect outlining app, playing Little Wordy every morning, reading a fascinating history of the telephone , fighting with John Gruber about social media on The Talk Show, finally … Read the full story at The Verge. ]]>
 
-### Chamberlain is giving itself a permanent license to your data and may use it to train AI
-2026-12-04T18:32:35-05:00 — https://www.theverge.com/tech/1050757/chamberlain-garage-door-smart-home-camera-tos-terms-service-train-ai-license
-
-Chamberlain Group, the company behind the vast majority of garage door openers in the United States through its LiftMaster, MyQ, and Chamberlain brands, seems to be giving itself the right to reach into your home and do anything it likes with what it sees. On January 6th, 2027, it's overhauling its Terms of Service to seemingly give itself full, unfettered, permanent access to any data - including video - that its MyQ smart home devices touch. What's more, the document suggests that Chamberlain will begin using your video to train AI, and that it will launch a new feature that "uses AI and machine learning to attempt to recognize patterns … Read the full story at The Verge. ]]>
-
-### TSMC breaks ground on fifth Arizona chipmaking plant
-2026-12-04T17:57:28-05:00 — https://www.theverge.com/gadgets/1050784/tsmc-us-chipmaking-groundbreaking-3nm
-
-President Donald Trump and TSMC CEO C.C. Wei during the groundbreaking ceremony in Phoenix. | Photo by Alex Wong/Getty Images Taiwan Semiconductor Manufacturing Company (TSMC) broke ground on its fifth chipmaking facility in Arizona on Friday, CNBC and the Associated Press report. President Donald Trump joined major tech leaders, including former Apple CEO Tim Cook, AMD CEO Lisa Su, Broadcom CEO Hock Tan, and Qualcomm CEO Cristiano Amon, at the groundbreaking ceremony in Phoenix. The groundbreaking comes as TSMC prepares to start producing chips using the more efficient 3-nanometer process for the first time in the US. "We're proud to be TSMC Arizona's first and largest customer," Cook said following the ceremony, adding that the company's US facilities will produ … Read the full story at The Verge. ]]>
-
 ## Tom's Hardware
+
+### Homemade Pentium Pro-class PC released for Xilinx FPGA users
+Sun, 06 Dec 2026 13:05:00 +0000 — https://www.tomshardware.com/video-games/retro-gaming/homemade-pentium-pro-class-pc-released-for-xilinx-fpga-users-z86-pc-platform-demonstrated-running-windows-95-nt-4-and-quake
+
+An entire late-90s Pentium Pro -class PC platform has been built for users of Xilinx UltraScale+ FPGA boards. If you have a board like the $250 Kria KV260, or the (much more expensive) ZCU104, you can now realize your retro computing hardware dreams on these SBCs thanks to developer nand2mario. z86_pc is free and open source released under the Apache license, and is built around the same developer’s z86 - superscalar out-of-order 32-bit x86 CPU project. Introducing z86 and z86_pc🚀 - an open-source out-of-order Pentium Pro-class CPU and PC on FPGA.Full i686 + 80-bit x87 + open microcode, booting MS-DOS, Win 95/98/NT 4.0, and Linux on Xilinx ZCU104 and $250 Kria KV260.https://t.co/Y1RJnBT8Dwhttps://t.co/WtUPukc7wD https://t.co/I2yrcKIKIC December 1, 2026 nand2mario’s Tweet shows legendary 3D PC title Quake running on a ZCU104 board. Gallery images also show the board running the classic Windows 95, Windows NT 4.0 , and Linux 6.18. DOS system info tool SpeedSys reveals some of the underlying hardware that the z86_pc ‘sees’ including the Intel Pentium Pro 150, Tseng Labs ET4000 VESA graphics, and 16MB of RAM. nand2mario’s project also furnishes the FPGA board retro computing enthusiast with Sound Blaster 16 / OPL3 audio, IDE HDD, PS/2 keyboard & mouse and an integrated hardware debugger. nand2mario nand2mario nand2mario Since the z86_pc 0.1 release earlier this week, nand2mario has already updated to version 0.2. This comes with both IPC and input peripheral responsiveness impro
+
+### Enthusiast showcases their lavish 100+ graphics card collection
+Sun, 06 Dec 2026 12:44:33 +0000 — https://www.tomshardware.com/pc-components/gpus/enthusiast-showcases-their-lavish-100-graphics-card-collection-shelves-of-gpus-span-every-era-with-3dfx-ati-amd-intel-and-nvidia-samples
+
+Graphics card collector Ornstein6990 has an enviable collection of boards, and doesn’t shy away from showcasing them. The avid collector’s latest video showcase shows over 100 graphics cards (from our counting) “spanning from the 1980s to the present day.” They are indeed a sight to behold, and enjoyable to see each design the camera pauses upon. The collection is ordered starting from ATi , then AMD, followed by Intel, and 3dfx , with the majority of shelves stuffed with Nvidia graphics cards. It is enjoyable to watch through the whole video, charting the march of time, and seeing cards get bigger, bulkier, and more dominated by their onboard cooling solutions. I got the feeling peak graphics card design, in terms of visual appeal, was in the early to mid-noughties. However, with nearly all tiers of graphics cards packing sizable triple fan cooling shrouds in 2026, at least things are probably quieter now. (Image credit: Ornstein6990 ) As you watch through the video, do you see some of the graphics cards you’ve previously owned? Well, I didn’t. That’s likely because this is a “high-end GPU collection” and I’ve always been a mid to low-ranging penny pincher. Thus my ATi All-in-Wonder Pro, Voodoo 3 2000, Radeon X1650 passive, GeForce GTX 660, RTX 2060 12GB, and Radeon 9070 GRE are all absent from Ornstein6990’s prestigious shelves. It seems the only time I had a ‘high-end’ model was when I got a cheap Radeon RX 580 between the two big crypto crises. While we’re talking about t
+
+### Windows is getting the open-source Nvidia GPU driver that unlocks huge performance gains and locked features in Linux
+Sun, 06 Dec 2026 12:00:00 +0000 — https://www.tomshardware.com/pc-components/gpu-drivers/windows-is-getting-the-open-source-nvidia-gpu-driver-that-unlocks-huge-performance-gains-and-locked-features-in-linux-targets-desktop-and-gaming-use-while-unlocking-software-limitations
+
+nvdriver , the open-source Nvidia GPU driver on Linux, is coming to Windows; the custom driver unlocks more VRAM bandwidth, removes NVENC restrictions, allows PCIe Peer-to-Peer communication, and much more. The Linux version already showed great performance improvements in AI and GPU compute workloads and could deliver the same benefits to Windows. We recently covered the original nvdriver on Linux, “a clean-room, open-source Rust Linux kernel driver for NVIDIA GPUs,” as the developer describes it. The driver unlocked a massive 26% of VRAM bandwidth on Tesla V100 GPUs, boosting the VRAM clock from 877.5 MHz to 1,107 MHz. While the Tesla V100 is an enterprise AI and GPU computing GPU, the driver also supports consumer GPUs from the GTX 745 to the RTX 50-series—potentially giving old GPUs new life and modern GPUs more potential. This Linux version doesn’t have a display output yet, limiting it to AI processing and GPU computing like heavy parallel number crunching and data analysis. However, nvdriver-windows aims to be used for “Desktop & Gaming,” potentially receiving a display output sooner than the Linux version, targeting “smooth Desktop Window Manager (DWM) composition, multi-monitor output, HDR, high refresh rates, and VRR/G-Sync. The GitHub repository shows a GPU support table listing GPU architectures from Maxwell 1 to Rubin, but none have a status yet. However, the legend says that blank means it's a supported target but hasn't been started. It was only created two day
+
+### Researcher exposes how Hisense smart TVs fingerprint what you watch every 2.7 seconds, from PS5 games to Google TV
+Sun, 06 Dec 2026 11:30:00 +0000 — https://www.tomshardware.com/service-providers/tv-providers/researcher-exposes-how-hisense-smart-tvs-fingerprint-what-you-watch-every-2-7-seconds-from-ps5-games-to-google-tv-even-with-personalized-ads-disabled-units-send-72-bit-audio-codes-and-permanent-device-ids-to-nexxen
+
+Gabriel Werneck has deconstructed how Hisense smart TVs identify what’s on screen and send that data to an ad company. The research indicates the TV records a short audio clip from its speakers and converts it into a 72-bit code. It then forwards the data, including a permanent device ID tied to your TV, to an ad company called Nexxen, transmitting the information every 2.7 seconds. More concerning, turning off the “Personalized Ads” option did not stop the tracking—the owner said they had to turn off “Agree to Enhanced Viewing Service” to stop it. Hisense TV owner looked at the data the TV was sending online. He found that the TV sends a short sound code (an audio fingerprint) of whatever is playing on the screen to an Israeli advertising company called Nexxen. (It does this about every 2.7 seconds) from r/tech_x Note that this affects everything that's routed through the TV's audio and video inputs, not just content that's shown directly through its apps. This means that even the shows you watch on your Google TV or the games that you play on your PlayStation 5 will be sent to the ad agency. It also only needs a few seconds of audio to figure out what’s being displayed on your screen. Unfortunately, this setting is reportedly on by default for every new Hisense TV, so privacy-conscious customers would have to disable it manually. To do so, they have to go to Settings > Support > Disclaimer and Privacy > Data Sharing, Privacy, and EULA. From there, they have to find and unti
+
+### Taiwan flag in a GTA 6 auto shop angers Chinese gamers
+Sun, 06 Dec 2026 11:00:00 +0000 — https://www.tomshardware.com/video-games/console-gaming/taiwan-flag-in-a-gta-6-auto-shop-angers-chinese-gamers-state-media-outlet-global-times-criticizes-a-game-thats-illegal-to-purchase-or-play-in-china
+
+GTA VI has been thrust into tensions over international geopolitics after gamers discovered an auto shop in Vice City that featured a Taiwanese flag alongside the flags of other countries, leading the country's state mouthpiece Global Times to run a story about the complaints. The GTA franchise is known for the various controversies it has been through, including the egregious amounts of violence in the game, as well as hidden sexual content that modders were able to unlock. GTA VI, its latest and biggest release, is no stranger to this, with some people complaining about GTA VI’s relationship mechanics, among other things. But the flag of Taiwan has raised another type of issue in China, where the game can't even be legally purchased or played. Post by @oliverwongcomedy View on Threads Players can see Taiwan’s flag in Emilio’s Auto Center in Rockridge, northwest of Downtown Vice City, alongside the flags of other nations including Cuba, Italy, Costa Rica, Argentina, Colombia, Austria, France, Venezuela, Brazil, Canada, and a couple more that don’t seem to be national flags. This raised the ire of some Chinese gamers, saying that a “regional” flag should not be placed among other national flags. On the other hand, some Taiwanese gamers celebrated being represented in the game. The shop itself is not a major plot point in the title — aside from letting Jason or Lucia gas up their vehicle, the only other special thing about it is that Emilio’s Lectro, a Standout Race Bike, coul
 
 ### Best Buy accused of taking 4TB Samsung SSD during laptop warranty repair
 Sat, 05 Dec 2026 21:00:00 +0000 — https://www.tomshardware.com/pc-components/ssds/best-buy-accused-of-taking-4tb-samsung-ssd-during-laptop-warranty-repair-customer-files-police-report-over-missing-hardware
@@ -151,37 +176,42 @@ Sat, 05 Dec 2026 12:42:33 +0000 — https://www.tomshardware.com/tech-industry/a
 
 An enterprising car owner noticed a weird sound coming from their vehicle, so they used Claude to figure out what was wrong. But instead of just asking the AI LLM what was wrong, u/poetry_in_shm said on the r/ClaudeAI subreddit that they recorded a two-minute audio while driving at 20 mph. They then uploaded the recording to Claude to identify the source of the “low throbbing sound,” and the AI tool completed a full spectrogram analysis of the audio. It took Claude about 18 minutes to analyze it using Opus 5.5 Max, after which it said that the problem was with a rear wheel bearing. The Reddit user then brought their car to a mechanic the next day, who confirmed through an independent diagnosis that the issue was indeed a rear wheel bearing. Experienced mechanics have used the sounds they hear in a car to diagnose problems for years, so many Redditors agreed that using a sound recording and AI to diagnose the issue was an interesting use case. So, instead of having to scroll through hundreds of videos on YouTube to find another car enthusiast dealing with a similar issue, a person who’s not into cars could just record what’s wrong and feed it into an AI LLM. Others pointed out that you’d still need an expert to confirm what Claude said (which is exactly what the Redditor did), because AI’s prone to being confidently wrong on many subjects. This is one of the more unique use cases we’ve seen with Claude, especially as it is most often used for programming, engineering, or scien
 
-### Go ad-free with Tom's Hardware Premium and unlock this week's bonus stories
-Sat, 05 Dec 2026 12:30:00 +0000 — https://www.tomshardware.com/tech-industry/policy/go-ad-free-with-toms-hardware-premium-and-unlock-this-weeks-bonus-stories-nvidias-next-steps-in-the-ai-race-ualink-under-threat-enterprise-ssd-roadmaps-and-the-global-cybersecurity-panic
-
-If you're reeling from the Black Friday period and want some fresh stories to sink your teeth into on Tom's Hardware , you're in luck. With Tom's Hardware Premium , we don't simply offer ad-free reading across the entire website, but you can also feast upon our wealth of bonus stories ranging from exclusive local AI benchmarking and faceoffs to news analysis from the biggest topics of the week, and access Bench, our browsable database of granular benchmarks across a range of product categories. To read any of the articles we feature in this week's roundup, be sure to arm yourself with a subscription. Supporting us with a subscription allows us to continue to deliver best-in-class coverage you won't find anywhere else. Subscribe to Tom's Hardware Premium from $7/month, or $29/year This week's chunky roadmap article centers around the race to build petabyte-class enterprise SSDs, and we've put our resident enterprise SSD tester Shane Downing on the case to analyze every facet of what's coming next. As AI accelerators continue to demand higher classes of flash, the infrastructure supporting these devices is also yet to be built: PCIe 7.0 remains a bottleneck for these ultra-high-capacity drives to make it onto the market; meanwhile, today, we're already seeing 245 TB capacities land in the market. This detailed breakdown of where the segment is at and where it'll go next will clue you into the next generation of data center-grade NAND storage. Enterprise SSD roadmaps examined — 
-
-### Pipeline feeding xAI’s Colossus 2 data center vents 219 tonnes of natural gas to the atmosphere in 20 minutes
-Sat, 05 Dec 2026 12:00:00 +0000 — https://www.tomshardware.com/tech-industry/data-centers/pipeline-feeding-xais-colossus-2-data-center-vents-219-tons-of-natural-gas-to-the-atmosphere-loss-of-air-pressure-in-safety-systems-triggered-emergency-discharge
-
-The sheer size and rapid development of xAI's Colossus 2 datacenter are breathtaking, but a recent event in the gas pipeline feeding it turned that adjective a little too literal. On Oct. 5 there was a significant gas release from the compressor station at Lake Cormorant, a few miles from the facility. The volume was an estimated 219 tonnes (12 million ft³) of natural gas, presumably 95% methane, which is equivalent to the emissions of 3,900 cars. Go deeper with TH Premium: AI and data centers (Image credit: Microsoft) The data center cooling state of play The custom AI ASIC state of play America’s AI chip rules keep changing — and the rest of the world is paying the price GTC 2026: Ian Buck press Q&A transcript — VP of Hyperscale and HPC speaks out on shelving CPX and shipping LPU decode this year Demand for data center CPUs has surged, and AI agents are responsible To be clear, the leak itself is only indirectly related to Colossus 2 and any xAI facilities. The compressor is operated by Texas Gas Transmission (TGT) and is part of the pipeline pouring gas into Colossus 2's temporary truck-mounted turbines. According to Data Desk, citing data and satellite images from the Space Research Organization Netherlands, the plume measured 3.4 miles long at one point and passed over a high school that wasn't having classes that day. Although it was of significant dimension, the leak thankfully only lasted 20 minutes. The reported reason was that it was an emergency vent, triggered by 
-
-### Micron exits mobile NAND storage business for smartphones after dropping its Crucial retail sales
-Sat, 05 Dec 2026 11:30:00 +0000 — https://www.tomshardware.com/pc-components/ssds/micron-exits-mobile-nand-after-dropping-its-crucial-retail-business-ceo-shifts-3d-nand-output-to-high-margin-data-center-ssds-keeps-lpddr5x-and-lpddr6
-
-In an attempt to maximize its earnings and profitability, Micron has been gradually pivoting production of 3D NAND from consumer- and mobile-oriented flash memory devices to high-capacity 3D NAND devices aimed at data center applications, and now the company has almost entirely shifted its output to data center SSDs. "Last year we de-emphasized mobile NAND, and we are pretty much out of mobile NAND at this time," said Sanjay Mehrotra, chief executive of Micron Technology, at the 30 th Annual UBS Global Technology and AI Conference. "[…] Our execution [is] on data center SSD […], which is the area of focus for us, has been really strong. We have continued to gain share in data center SSD. This is the high-growth, high-profit-margin part of the NAND industry. This is where our focus is." The claim follows Micron's December 2025 decision to abandon its branded Crucial retail client DRAM and SSD business and reallocate limited wafer capacity to large strategic AI and data center customers. Yet, truth be told, the disclosure is not exactly surprising. Micron began winding down smartphone NAND in mid-2025, wound down dedicated mobile/embedded flash engineering teams (there were reports about layoffs at application and engineering teams in China back then), and has halted future mobile flash development to a degree that it shelved the launch of UFS 5.0 storage devices. Existing smartphone storage trends have largely proceeded their course, which means that Micron has largely lost it
-
-### Russian overclocker pushes Ryzen CPU to 5.4 GHz on a PC inside an inflatable kiddie pool on a balcony in -8.5C weather
-Sat, 05 Dec 2026 11:00:00 +0000 — https://www.tomshardware.com/pc-components/overclocking/russian-overclocker-pushes-ryzen-5-5600-to-5-4-ghz-on-a-pc-inside-an-inflatable-kiddie-pool-on-a-balcony-in-8-5c-weather-chip-reaches-number-four-slot-on-cinebench-r23-leaderboard-in-its-class
-
-There's no shortage of wacky overclocking setups , but this one certainly stands out. A Russian overclocker who goes by ilyakuz33 on HWBot shared a few photos of a Ryzen 5 5600 setup that reached the fourth position on the Cinebench R23 leaderboard for the CPU. The machine was run on a balcony during -8.5 °C weather inside a kiddie pool, with the HDMI and power cables routed inside through a kitchen window. as well OC on russian balcony in winter #4 hwbot on ryzen 5 5600 -8.5C from r/overclocking You can see the photos above shared on Reddit. Although ilyakuz33 says they were able to reach 5.4 GHz, the overclock wasn't stable. Instead, it reached 5.3 GHz in single-core benches and between 5.15 and 5.2 GHz in multi-core tests. The third image in the series shows the clock speeds for each test. 5.3 GHz is nothing special among more modern CPUs, but it's important to remember that the Ryzen 5 5600 officially tops out at just 4.4 GHz. A 900 MHz jump is massive. ilyakuz33 used a Gigabyte Aorus Elite B550M motherboard, an RTX 3060 Ti (it appears to be a Gigabyte Eagle model), and 32GB of DDR4 memory running at 3,800 MT/s CL16. It looks to be Crucial Ballistix memory. ilyakuz33 didn't share what cooler they were using, but it looks like a DeepCool LE240, fitted with third-party fans. A third fan is situated over the middle of the AIO's tubing to keep the coolant chilly as it runs between the CPU and radiator. The overclocker says they pushed to 1.5V with the 5.4 GHz all-core overclo
-
-### Intel’s Nova Lake processors will not require new CPU cooler
-Fri, 04 Dec 2026 21:30:00 +0000 — https://www.tomshardware.com/pc-components/cooling/intels-nova-lake-processors-will-not-require-new-cpu-cooler-chips-require-new-motherboard-but-existing-lga-1851-hardware-gets-compatibility-support
-
-Intel’s Core Ultra Series 4 has been officially confirmed and will launch January at CES 2027. Based on the Nova Lake architecture, the upcoming lineup is set to introduce the new LGA 1954 socket. This means that upgrading to the next generation will require investing in a new 900-series motherboard . Thankfully, several manufacturers have confirmed that their existing LGA 1851-compatible cooling products will be supported. Essentially, users can reuse their current cooling hardware without having to invest in a new CPU cooler. Go deeper with TH Premium: CPU (Image credit: Tom's Hardware) Intel VP Robert Hallock sets Nova Lake expectations, teases return to Raptor Lake for DDR4 platforms CPU scaling with DLSS Intel's one-two punch plan in desktop CPUs is taking shape Benchmarking AMD's BC-250, offering Steam Machine-like performance at half the price AMD splits Zen 7 into three EPYC families for 2028 and starts selling server CPUs by the agent Noctua was one of the first manufacturers to address LGA 1954 compatibility, as it confirmed support last year . The company said that all its CPU coolers compatible with LGA 1851 and LGA 1700 will also work with Intel’s upcoming socket. The company also confirmed that users won’t need additional mounting hardware, and the installation process will be identical to installing its coolers on current platforms. Soon after Intel’s teaser for the arrival of Nova Lake, MSI confirmed that its existing LGA 1851 mounting brackets and screws are 
-
 ## Phoronix
+
+### Linux 7.5 Finally Updating Zlib DEFLATE Code From The Late 1990s
+Sun, 06 Dec 2026 07:37:16 -0500 — https://www.phoronix.com/news/Linux-7.5-Zlib-Update
+
+The Linux kernel's in-tree ZlibDEFLATE code is used by various file-systems like Btrfs and F2FS for offering compression, the Crypto API, crash/panic diagnostics compression, and other areas. Yet that lib/zlib_deflate code within the kernel to now has been based on Zlib version 1.1.3. Zlib 1.1.3 debuted back in July of 1998. Finally for Linux 7.5 that in-kernel Zlib code is being updated against the latest upstream Zlib code...
+
+### Android NDK Finally Supporting ARM64 Linux Hosts
+Sun, 06 Dec 2026 06:44:41 -0500 — https://www.phoronix.com/news/Android-NDK-ARM64-Linux-Host
+
+A surprisingly long overdue change to Android's Native Development Kit (NDK) for the upcoming r31 version is finally supporting ARM64 Linux hosts alongside x86_64...
+
+### Linux 7.4-rc6 Bringing Workaround For Micron 2100 and UMIS AM6B0 SSDs
+Sun, 06 Dec 2026 06:28:10 -0500 — https://www.phoronix.com/news/Linux-7.4-rc6-NVMe-Fixes
+
+The Linux 7.4-rc6 kernel release due out later today is heavy on NVMe fixes...In the AI era and with quirky hardware still coming to market...
+
+### GNOME-Focused Moose Local AI App Reaches v1.0
+Sun, 06 Dec 2026 06:05:53 -0500 — https://www.phoronix.com/news/GNOME-Moose-1.0
+
+Moose is one of the applications working on local AI integration for the GNOME desktop. The third-party project built around GTK/libadwaita and leveraging Ollama for the heavy lifting is now at version 1.0...
+
+### FreeBSD 15.2 Release Delayed Due To AI-Driven Security Advisories & Other Fixes
+Sat, 05 Dec 2026 20:52:49 -0500 — https://www.phoronix.com/news/FreeBSD-15.2-RC2
+
+FreeBSD 15.2-RC1 that released last week was expected to be the final test candidate before declaring FreeBSD 15.2-RELEASE on 8 December. But last minute security advisories and other fixes have now pushed back that release with FreeBSD 15.2-RC2 being issued today for another week worth of testing...
+
+### D7VK 2.5 Adds Glide Compatibility Mode To Fake A "3dfx Voodoo 4 4500" For Old Games
+Sat, 05 Dec 2026 20:36:18 -0500 — https://www.phoronix.com/news/D7VK-2.5-Released
+
+D7VK, the open-source project forked from DXVK for providing Direct3D 7 / 6 /5 / 3 APIs implemented atop the Vulkan API continues to find new ways of enhancing old game support under Linux. D7VK back in its v2.3 release reported reaching maturity for its old graphics APIs atop Vulkan but continues to find new ways of enhancing the code...
 
 ### Open-Source Developer Stands Up Against Synaptics Legal Threats For DisplayLink Driver
 Sat, 05 Dec 2026 15:36:28 -0500 — https://www.phoronix.com/news/Vino-Driver-Redacted-Back
 
-Debuting earlier this year was an open-source, reverse-engineered and AI-assisted Rust driver for modern DisplayLink hardware. This "Vino" driver was intended to be an open-source kernel driver for modern DisplayLink USB docks with hopes of eventually going to the mainline kernel. But Synaptics ultimately issued legal threats to take the driver down. In a surprising twist, the open-source Vino driver is now back up albeit with some code redacted while attempting to challenge Syanptics claims over patent infringement...
+Debuting earlier this year was an open-source, reverse-engineered and AI-assisted Rust driver for modern DisplayLink hardware. This "Vino" driver was intended to be an open-source kernel driver for modern DisplayLink USB docks with hopes of eventually going to the mainline kernel. But Synaptics ultimately issued legal threats to take the driver down. In a surprising twist, the open-source Vino driver is now back up albeit with some code redacted while attempting to challenge Synaptics claims over patent infringement...
 
 ### Opinion: Why So Many Open-Source Projects Burn Out
 Sat, 05 Dec 2026 14:10:00 -0500 — https://www.phoronix.com/news/Open-Source-Burn-Out
@@ -208,37 +238,12 @@ Sat, 05 Dec 2026 06:29:42 -0500 — https://www.phoronix.com/news/Llamafile-0.10
 
 One of Mozilla's AI open-source software initiatives has been Llamafile as a means of distributing and running LLMs as a single file that works nicely across hardware and software platforms. It's convenient in making LLMs more accessible to end users, especially new users in an easy execution process, and also for developers. Llamafile releases have become more sporadic over the past year or two, but out this week is now Llamafile 0.10.7...
 
-### FEX 2612 Brings More JIT Improvements For Running x86_64 Games/Apps On ARM64 Linux
-Sat, 05 Dec 2026 06:09:11 -0500 — https://www.phoronix.com/news/FEX-2612-Released
-
-FEX 2612 released on Friday as the newest monthly feature release for this open-source emulator software used by the Steam Frame and elsewhere for running x86_64 games and applications in AArch64 (ARM64) Linux environments...
-
-### KDE Plasma 6.9 Will Finally Let You Re-Arrange System Tray Icons
-Sat, 05 Dec 2026 06:00:29 -0500 — https://www.phoronix.com/news/KDE-Plasma-6.9-System-Tray
-
-It's been another busy week in the KDE Plasma development world in working toward the official Plasma 6.9 desktop release in late February...
-
-### NVIDIA 621.73.03 Linux Driver Released For Testing Latest Vulkan Capabilities
-Fri, 04 Dec 2026 20:38:50 -0500 — https://www.phoronix.com/news/NVIDIA-621.73.03-Linux-Driver
-
-While the current, latest NVIDIA driver series on Linux is the NVIDIA 620 release branch, a NVIDIA 621.73.03 driver surfaced today in their Vulkan beta channel for helping to test their latest Vulkan API capabilities...
-
-### Wine 12.0-rc1 Released Following Last Minute Changes
-Fri, 04 Dec 2026 16:43:55 -0500 — https://www.phoronix.com/news/Wine-12.0-rc1-Released
-
-Like usual for early December, the Wine project is kicking off the feature freeze and release candidate process in working toward their next annual stable release. The release dance is now on toward the Wine 12.0 release that should occur in January...
-
-### systemd 263-rc2 Comes With A Useful Change For Thunderbolt/USB4 Peripherals
-Fri, 04 Dec 2026 14:55:22 -0500 — https://www.phoronix.com/news/systemd-263-rc2
-
-Following the release of systemd 263-rc1 in late November that brought initial support for Rust programs, the new experimental pseudo TTY broker, the systemd-manifest tool, and more, out today is systemd 263-rc2...
-
-### TLMI: Lenovo Preps New Linux Driver Ahead Of 2027 ThinkPads, ThinkStations, ThinkCenters
-Fri, 04 Dec 2026 14:03:06 -0500 — https://www.phoronix.com/news/Lenovo-TLMI-Linux-Driver
-
-Lenovo is rolling out a new, open-source and upstream-intended Linux kernel driver ahead of next year's ThinkPad, ThinkStation, and ThinkCenter systems...
-
 ## The Register
+
+### Lisp machines refuse to stay consigned to the parentheses of history
+Sun, 06 Dec 2026 11:45:00 +0000 — https://www.theregister.com/os-platforms/2026/12/06/lisp-machines-refuse-to-stay-consigned-to-the-parentheses-of-history/5314377
+
+Lisp machines are enjoying a revival, with emulators bringing old software to modern hardware as Symbolics resumes development of its Genera environment. On November 19, the Computer Conservation Society organized and hosted a talk by Dr Stephen Kaisler , called Lisp Machines: Hardware and Software Architecture Influence . Kaisler's talk was recorded and it's available on YouTube . It's worth a watch. The talk covered the evolution and development of the original Lisp Machines, which evolved into graphical single-user workstations from the same roots as the seminal Xerox Alto , whose windowing Smalltalk interface famously inspired the Apple Lisa's pioneering GUI. In the 1970s and 1980s, multiple companies made Lisp Machines: very expensive, high-powered machines designed and built to run Lisp right from the CPU microcode upward. Kaisler talked about the different families of Lisp Machine, from Xerox, Tektronix, Texas Instruments, and perhaps most famously, from Symbolics. This company had the very first dotcom domain on the internet, and we wrote at length about their OS and its profound differences from the Unix world later in 2023 in the War of the Workstations. Kaisler dissected the different companies' microcode approaches, what the differences mean, and more besides. This year's talk had two main themes. One was the very different development model that Lisp machines enable, far from the Unix model most people know today. Conventional development on Unix and Windows gene
 
 ### Excel world title changes hands with less than a minute on the clock
 Sat, 05 Dec 2026 14:00:00 +0000 — https://www.theregister.com/offbeat/2026/12/05/excel-world-title-changes-hands-with-less-than-a-minute-on-the-clock/5314686
@@ -295,72 +300,67 @@ Fri, 04 Dec 2026 15:42:11 +0000 — https://www.theregister.com/os-platforms/202
 
 The real news here is that Epic Games gets its anti-cheating tools working… with serious requirements in terms of Secure Boot, a digitally signed kernel, and much more. Epic Games titles its announcement that the Windows version of Fortnite is on its way to Linux to lead with the tech that enabled this: EAC Linux v2 Brings Fortnite to Linux in Beta . In other words, this isn't really about video games at all. It's really about the background tools that make sure you're not up to anything naughty – everyday reality on Windows, but coming soon to the OS that was once considered the hackers' playground. "EAC" stands for Easy Anti-Cheat, and that was the real bottleneck there. Back in mid-October, Epic Games announced that it was working on upgrading EAC for Windows games on Linux , and it started showing results earlier this week with a beta of Fortnite on Linux. We know, The Register says it's an enterprise tech news publication , and you might be wondering what Fornite is and how it's relevant – but it genuinely is. Fortnite is a free-to-play game, so it doesn't show up in the bestseller charts, but even so, it's pretty big: DemandSage reckons it's number seven in the top ten most-played games. CBR (which formerly stood for Comic Book Resources ) puts it at number six . As we write, 1.6 million people are online playing . Fortnite may be free, but it is big business. (If you're wondering who or what Epic Games is, it's the company behind the infamous Unreal games engine; in 20
 
-### AI-wielding crooks help themselves to DoorDash user data
-Fri, 04 Dec 2026 14:46:00 +0000 — https://www.theregister.com/cyber-crime/2026/12/04/ai-wielding-crooks-help-themselves-to-doordash-user-data/5314694
-
-Food delivery giant DoorDash says hackers armed with AI tools helped themselves to users' personal information in a cyberattack discovered last month. The US company disclosed the breach on Thursday, confirming that the attackers got their hands on names, email addresses, phone numbers, and delivery locations. DoorDash says its investigation points to the use of "automated AI tools" by the intruders, though the company hasn't said which tools the miscreants used or how much of the attack was automated. For some of the company's delivery drivers, known as Dashers, the crooks may also have accessed information about their delivery history and referral bonuses. DoorDash says the intruders didn't get hold of passwords, payment card details, or full bank account information, and that drivers' government-issued ID numbers and driving license details weren't exposed either. The company has plugged the security hole, brought in an outside cybersecurity firm, and alerted law enforcement. It hasn't disclosed how many people were affected, nor has it identified the perpetrators or established what they were after. As for how DoorDash plans to fend off future AI-assisted attacks, the answer is apparently more AI. The delivery giant said it was already using the technology to hunt for security flaws in its own systems and intends to expand those efforts following the intrusion. DoorDash says it has notified those affected and has no evidence their information has been used to cause harm. 
-
 ## Engadget
 
-### Why you probably shouldn't put your laptop in airplane seat pockets
-Sat, 05 Dec 2026 21:30:00 +0000 — https://www.engadget.com/2332330/why-not-put-laptop-in-airplane-seat-pocket/
+### How to stop Outlook from syncing your personal data to Microsoft Cloud
+Sun, 06 Dec 2026 13:45:00 +0000 — https://www.engadget.com/2333475/stop-outlook-from-syncing-to-microsoft-cloud/
 
-There are better places to store your laptop on a plane than the seatback pocket. A bit more effort will keep it clean and safe.
+Keeping your information off of Microsoft Cloud servers when you use Outlook is doable, for the most part. Here's how.
 
-### Why iPhones hold their value better than most Android phones
-Sat, 05 Dec 2026 21:15:00 +0000 — https://www.engadget.com/2332119/iphones-hold-value-better-than-most-android-phones-why/
+### How to cast any device to your Google TV
+Sun, 06 Dec 2026 13:30:00 +0000 — https://www.engadget.com/2333320/how-to-cast-devices-google-tv/
 
-Thanks to a combination of tech and branding, iPhones usually beat Android phones when it comes to resale value. And it's not particularly close.
+Use this guide to cast from Android, iPhone, iPad or Chrome to a Google TV. It covers Wi-Fi requirements, app casting, screen mirroring and Cast settings.
 
-### Stop accidentally triggering Siri by changing these accessibility settings
-Sat, 05 Dec 2026 21:00:00 +0000 — https://www.engadget.com/2332136/reduce-siri-accidental-triggers-accessibility-settings/
+### 11 iOS features that will help you get the most out of your iPhone
+Sun, 06 Dec 2026 13:15:00 +0000 — https://www.engadget.com/2330836/ios-features-get-most-out-of-iphone/
 
-Siri can be over-eager to help, but there are ways to make sure it only wakes up when you say the right phrase.
+iOS hides so many tips and little features that it's easy to lose track of them all. These are some every iPhone owner should know about.
 
-### Why the Raspberry Pi 5 now costs three times its launch price
-Sat, 05 Dec 2026 20:45:00 +0000 — https://www.engadget.com/2332116/raspberry-pi-5-price-increase/
+### How to use portable solar panels to charge your laptop and other devices
+Sun, 06 Dec 2026 13:15:00 +0000 — https://www.engadget.com/2333012/how-to-charge-laptop-devices-with-portable-solar-panels/
 
-Why the 16GB Raspberry Pi 5 costs over 3x its launch price after a year of rises driven by AI-fueled memory shortages that haven't eased.
+Heading off the grid with a laptop in tow? Portable solar panels can help keep it powered, though there's more to it than plugging in and hoping for sun.
 
-### 5 iPhone 18 Pro Max features that can come in handy while traveling
-Sat, 05 Dec 2026 20:30:00 +0000 — https://www.engadget.com/2331687/travel-handy-features-iphone-18-pro-max/
+### How to rename a Bluetooth device on your iPhone, iPad and Mac
+Sun, 06 Dec 2026 01:30:00 +0000 — https://www.engadget.com/2333440/how-to-rename-bluetooth-device-on-iphone-ipad-mac/
 
-There's more here than just a bigger battery.
+Long and confusing Bluetooth device names don't help anyone. Rename your devices on Apple hardware to keep track of what's connected.
 
-### VRM is not VRAM, but both are crucial for your computer
-Sat, 05 Dec 2026 20:15:00 +0000 — https://www.engadget.com/2332068/vrm-vs-vram-crucial-computer-parts/
+### How long do solar batteries usually last?
+Sun, 06 Dec 2026 01:00:00 +0000 — https://www.engadget.com/2332945/how-long-solar-batteries-last/
 
-Computing is full of acronyms, some of which are close enough to cause confusion. But VRM and VRAM, despite their similar names, are very different.
+How many years can you really expect from a solar battery? Get the lowdown on lifespan, warranties and the signs it's time for a replacement.
 
-### How is the Amazon Echo Time different from the rest of the lineup?
-Sat, 05 Dec 2026 20:00:00 +0000 — https://www.engadget.com/2332037/what-makes-amazon-echo-time-different/
+### Common problems with Fitbit devices and how to fix them
+Sun, 06 Dec 2026 00:45:00 +0000 — https://www.engadget.com/2333051/fitbit-common-problems-how-to-fix-them/
 
-Amazon's Echo Time wants to wake you up at the right moment. Here's what sets it apart from other Echo devices and who should think about buying one.
+Your Fitbit can hit snags at the worst possible moment. Learn about the most common trouble spots and what to try before you call it quits for good.
 
-### 4 easy ways to reduce your daily screen time
-Sat, 05 Dec 2026 19:45:00 +0000 — https://www.engadget.com/2332017/easy-ways-reduce-daily-screen-time/
+### 5 Android phones that outlast the iPhone 18 Pro on battery life
+Sun, 06 Dec 2026 00:30:00 +0000 — https://www.engadget.com/2332127/androids-with-better-battery-life-than-iphone-18-pro/
 
-Your devices have a lot of ways to waste your time, but there are settings and practical changes you can use to get this under control.
+Apple's latest Pro iPhone is no slouch when it comes to battery life, but it's still no match for some Chinese flagships and one budget Motorola.
 
-### OpenAI and Anthropic confirm their models found weaknesses in the internet's encryption
-Sat, 05 Dec 2026 19:44:38 +0000 — https://www.engadget.com/2337128/openai-and-anthropic-confirm-their-models-found-weaknesses-in-the-internets-encryption/
+### 10 fun tiny gadgets you've probably never heard of
+Sun, 06 Dec 2026 00:15:00 +0000 — https://www.engadget.com/2330826/tiny-gadgets-you-never-heard-of/
 
-US security agencies sounded the alarm earlier this week about threats to current cryptographic systems.
+Tiny tech is great for saving space, and it's amazing what companies can pack into such small packages.
 
-### 3 smart home gadgets that can make winter a bit easier
-Sat, 05 Dec 2026 19:30:00 +0000 — https://www.engadget.com/2331752/smart-home-gadgets-for-winter-ease/
+### What is a solar inverter and how does it work?
+Sun, 06 Dec 2026 00:00:00 +0000 — https://www.engadget.com/2332825/what-is-solar-inverter-how-works/
 
-Remote controls and energy efficiency help take the edge off the winter chill.
+Your solar panels can't power your home on their own. Learn what a solar inverter does and why it matters for your system's output and safety.
 
-### This Nintendo Switch 2 controller is a treat for Pokémon Pokopia fans
-Sat, 05 Dec 2026 19:15:00 +0000 — https://www.engadget.com/2331701/nintendo-switch-2-new-controller-pokemon-pokopia-fans/
+### How to resize and annotate an image on Mac Preview
+Sat, 05 Dec 2026 23:45:00 +0000 — https://www.engadget.com/2332637/resize-and-annotate-image-on-mac-preview/
 
-If you've ever wanted your Switch controller to look like the shapeshifting protagonist of Pokémon Pokopia, this PowerA gamepad is available now.
+If you're using a Mac and need to do some basic image editing, it's likely that you can accomplish it right in the Preview app.
 
-### What you should look for when buying workout headphones
-Sat, 05 Dec 2026 19:00:00 +0000 — https://www.engadget.com/2331684/workout-headphones-buying-guide/
+### Clear cache vs. clear storage on Android: What's the difference?
+Sat, 05 Dec 2026 23:30:00 +0000 — https://www.engadget.com/2332531/clear-cache-vs-clear-storage-android/
 
-AirPods may not be the most secure choice for your daily run.
+You can clear data for Android apps in two different ways, but be sure you understand what you're erasing before you do.
 
 ## TechCrunch
 
