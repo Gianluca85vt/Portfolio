@@ -35,7 +35,6 @@ artistView:
   misses:
     - "Character pipeline: a silent player-created Scout standing in authored canon scenes is a staging problem, and reviewers describe exactly that — cutscenes framed for known bodies, with an unknown one dropped into them."
     - "Environment: reviewers report texture pop-in across the open field, which is what a streaming budget looks like when traversal speed outruns the loader."
-draft: true
 ---
 
 Steam's store page says advance access opened today, 6 December. The game
