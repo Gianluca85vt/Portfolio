@@ -19,7 +19,6 @@ artistView:
   misses:
     - "Environment art: reviewers and footage both describe terrain, trees and weather and almost no landmarks, so there is nothing to navigate by and every kilometre reads like the last one."
     - "Pipeline: a generator this good needs an art team layering handmade work on top of it, and a 25-person studio splitting itself between an engine and a survival game was never going to staff that."
-draft: true
 ---
 
 A Dutch court declared PlayerUnknown Productions bankrupt on **18 August
