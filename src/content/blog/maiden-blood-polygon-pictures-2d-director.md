@@ -19,7 +19,6 @@ artistView:
   misses:
     - "Character design: an illustrator credited with original character design means somebody else has to turn those drawings into turnaround sheets a modeller can build from, and that credit has not been announced. It is the gate where a CG show usually loses the face."
     - "Direction: Kishi's catalogue is limited 2D television, where a held cel, an impact frame and a slow pan across one piece of artwork are all cheap. None of those are cheap with models, and boards drawn out of 2D habit get expensive in the shoot."
-draft: true
 ---
 
 The staff list for *Maiden Blood* arrived in pieces, the way they always do, and by 6 December 2026 it read like this. Seiji Kishi directing. Makoto Uezu on series composition. Original character design by the illustrator LAM. Keiichi Okabe and Kuniyuki Takahashi on music. Animation production by Polygon Pictures. April 2027, on the Animeism slot, with a first full trailer and a key visual to go with the date.
