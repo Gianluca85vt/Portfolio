@@ -1,72 +1,107 @@
-# Manga — harvested 2026-12-06T22:56:26.850Z
+# Manga — harvested 2026-12-07T16:16:46.901Z
 
 ## Anime News Network
 
-### Because I, the True Saint, was Banished, that Country is Done For! Volumes 1-6 Manga Review
-Sun, 06 Dec 2026 12:00:00 -0500 — https://www.animenewsnetwork.com/review/because-i-the-true-saint-was-banished-that-country-is-done-for/volumes-1-6/.244409
+### Devils' Crest ‒ Episodes 5-6
+Mon, 07 Dec 2026 10:30:00 -0500 — https://www.animenewsnetwork.com/review/devils-crest/episodes-5-6/.244539
 
-It probably won’t charm jaded fans who have had it up to <i>here</i> with saints and their storylines, but it’s a remarkably comfortable story.
+These two episodes lay out the four major threats facing our heroes.
 
-### Undead Unluck Anime Season 2 to Air in 2028
-Sun, 06 Dec 2026 10:18:12 -0500 — https://www.animenewsnetwork.com/news/2026-12-06/undead-unluck-anime-season-2-to-air-in-2028/.244524
+### Japan's Video Game Rankings, November 23-29
+Mon, 07 Dec 2026 10:15:00 -0500 — https://www.animenewsnetwork.com/news/2026-12-07/japan-video-game-rankings-november-23-29/.244520
 
-The official website for the television anime of Yoshifumi Tozuka's Undead Unluck manga posted an early teaser visual for the second anime season on Monday....
+<cite>Grand Theft Auto VI</cite> stays at #1 for 2nd week; <cite>Expelled From Paradise: The Stellar Angel</cite> for Switch debuts at #6
 
-### Cover Corporation Invests in Korean Virtual Idol Agency VRECORD
-Sun, 06 Dec 2026 09:15:00 -0500 — https://www.animenewsnetwork.com/news/2026-12-06/cover-corporation-invests-in-korean-virtual-idol-agency-vrecord/.244465
+### Romelia War Chronicle ‒ Episode 10
+Mon, 07 Dec 2026 09:30:00 -0500 — https://www.animenewsnetwork.com/review/romelia-war-chronicle/episode-10/.244531
 
-VRECORD's virtual idol group MW:MEU has 200,000+ subscribers on YouTube
+It's rare for an anime to convey so well the dramatic satisfaction of watching an entire company of troops grow, learn, and eventually rise to the occasion.
 
-### The Fledgling Demon Lord's Starter Shop Anime Reveals More Cast, Theme Songs, January 4 Debut
-Sun, 06 Dec 2026 07:48:15 -0500 — https://www.animenewsnetwork.com/news/2026-12-06/the-fledgling-demon-lord-starter-shop-anime-reveals-more-cast-theme-songs-january-4-debut/.244523
+### Korean Police Make Arrests in Crackdown on Illegal Webtoon Sites Linked to Gambling
+Mon, 07 Dec 2026 09:15:00 -0500 — https://www.animenewsnetwork.com/news/2026-12-07/korean-police-make-arrests-in-crackdown-on-illegal-webtoon-sites-linked-to-gambling/.244395
 
-Satoshi Hino voices demon Jabara with songs by Mega Shinnosuke, Subaru Ōzora
+Investigators found illegal webtoon sites were being used to attract visitors before directing them to gambling websites via ads
 
-### Darkroom Streams The Piano Forest Anime Film
-Sun, 06 Dec 2026 07:15:00 -0500 — https://www.animenewsnetwork.com/news/2026-12-06/darkroom-streams-the-piano-forest-anime-film/.244518
+### Cherry & Virgin Anime Director Is Inspired by Classic American Rom-Coms
+Mon, 07 Dec 2026 09:00:00 -0500 — https://www.animenewsnetwork.com/interview/2026-12-07/cherry-and-virgin-anime-director-is-inspired-by-classic-american-rom-coms/.244086
 
-Film adaptation of Makoto Isshiki's manga premiered in Japan in 2007
+His recommendations included <i>Before Sunrise</i>, <i>Punch-Drunk Love</i>, <i>When Harry Met Sally</i>, and <i>Chasing Amy</i>.
 
-### The Guy She Was Interested In Wasn't A Guy at All Anime Unveils Main Video, Ending Song Artist
-Sun, 06 Dec 2026 06:59:10 -0500 — https://www.animenewsnetwork.com/news/2026-12-06/the-guy-she-was-interested-in-wasnt-a-guy-at-all-anime-unveils-main-video-ending-song-artist/.244522
+### WEBTOON Expands CANVAS Translation Beta to 7 Regions
+Mon, 07 Dec 2026 08:45:00 -0500 — https://www.animenewsnetwork.com/news/2026-12-07/webtoon-expands-canvas-translation-beta-to-7-regions/.244544
 
-Otoha performs "NO DOUBT" ending song for anime debuting on January 8
+Program allows eligible creators to make their series available in English, Spanish, French, German, Indonesian, Thai, Traditional Chinese
 
-### Hollywood Reporter: Ichi the Killer Has AI-Animated Adaptation in Development
-Sun, 06 Dec 2026 05:15:00 -0500 — https://www.animenewsnetwork.com/news/2026-12-06/hollywood-reporter-ichi-the-killer-has-ai-animated-adaptation-in-development/.244505
+### Black Clover Season 2 ‒ Episode 180
+Mon, 07 Dec 2026 08:30:00 -0500 — https://www.animenewsnetwork.com/review/black-clover-season-2/episode-180/.244514
 
-Staff plan to use AI tools at every step of production
+A giant mecha-house fights a giant blob monster? In my shonen anime? Now we’re talkin’.
 
-### Kemono Jihen Manga Ends in 2 Chapters
-Sun, 06 Dec 2026 03:15:00 -0500 — https://www.animenewsnetwork.com/news/2026-12-06/kemono-jihen-manga-ends-in-2-chapters/.244508
+### 2026 World Webtoon Festival Draws More Than 30,000 Visitors
+Mon, 07 Dec 2026 08:15:00 -0500 — https://www.animenewsnetwork.com/news/2026-12-07/2026-world-webtoon-festival-draws-more-than-30000-visitors/.244542
 
-Series debuted in December 2016
+3rd annual event featured 67 companies, organizations; showcased 200+ webtoon titles through exhibitions, pop-up stores, interactive programs
 
-### Digimon Story: Time Stranger, Resident Evil Requiem, More Games Win 2026 PlayStation Partner Awards
-Sun, 06 Dec 2026 01:15:00 -0500 — https://www.animenewsnetwork.com/news/2026-12-06/digimon-story-time-stranger-resident-evil-requiem-more-games-win-2026-playstation-partner-awards/.244509
+### Web Novel, Webtoon The Wicked Queen Gets Live-Action Adaptation
+Mon, 07 Dec 2026 07:15:00 -0500 — https://www.animenewsnetwork.com/news/2026-12-07/web-novel-webtoon-the-wicked-queen-gets-live-action-adaptation/.244545
 
-<cite>Crimson Desert</cite>, <cite>Nioh 3</cite>, <cite>Onimusha: Way of the Sword</cite>, more also win awards
+Story follows romance shaped by love, hatred within imperial court
 
-### One Piece Spinoff Mini-Anime Chopper's Gets 2nd Season
-Sun, 06 Dec 2026 00:50:59 -0500 — https://www.animenewsnetwork.com/news/2026-12-06/one-piece-spinoff-mini-anime-chopper-gets-2nd-season/.244517
+### 'Because I, the True Saint, was Banished, that Country is Done For!' Anime Reveals More Cast, Staff, Theme Song Artists, January 10 Debut in Main Trailer
+Mon, 07 Dec 2026 06:52:07 -0500 — https://www.animenewsnetwork.com/news/2026-12-07/because-i-the-true-saint-was-banished-that-country-is-done-for-anime-reveals-more-cast-staff-theme-/.244549
 
-1st season debuted on January 5
+Daisuke Ono, Yō Taichi, Makoto Furukawa, more join anime's cast
 
-### Look Stylish in Sailor Moon's New Global Apparel Brand
-Sat, 05 Dec 2026 23:59:00 -0500 — https://www.animenewsnetwork.com/interest/2026-12-05/look-stylish-in-sailor-moon-new-global-apparel-brand/.244482
+### 2027 Doraemon Film Reveals back number's Theme Song in Trailer
+Mon, 07 Dec 2026 05:38:59 -0500 — https://www.animenewsnetwork.com/news/2026-12-07/2027-doraemon-film-reveals-back-number-theme-song-in-trailer/.244550
 
-It's time to “moon prism power makeup!”
+New poster visual also revealed
 
-### Free Fire: Daybreak Anime Will Stream Worldwide for Free on YouTube
-Sat, 05 Dec 2026 23:30:59 -0500 — https://www.animenewsnetwork.com/news/2026-12-05/free-fire-daybreak-anime-will-stream-worldwide-for-free-on-youtube/.244516
+### Crunchyroll to Stream Spy×Family Season 4, I Got a Cheat Skill in Another World Season 2, More in 2027
+Mon, 07 Dec 2026 05:19:46 -0500 — https://www.animenewsnetwork.com/news/2026-12-07/crunchyroll-to-stream-spy-family-season-4-i-got-a-cheat-skill-in-another-world-season-2-more-in-2027/.244543
 
-Series debuts in April 2027
+Service to also stream new anime <cite>Make It an Eternity</cite>, <cite>Tenkaichi: The Greatest Warrior Under the Rising Sun</cite>
 
 ## Crunchyroll News
 
 _Nothing in the last 48 hours._
 
 ## Anime Corner
+
+### Blue Box Reveals Special Visual Celebrating Taiki and Chinatsu Becoming a Couple
+Mon, 07 Dec 2026 15:21:17 GMT — https://animecorner.me/blue-box-reveals-special-visual-celebrating-taiki-and-chinatsu-becoming-a-couple/
+
+Blue Box Season 2 revealed a special visual commemorating the beginning of Taiki Inomata and Chinatsu Kano's romantic relationship in the anime.
+
+### Atari Gamestation Go Handheld With Over 200 Licensed Games Now Shipping in UK and Europe
+Mon, 07 Dec 2026 14:44:04 GMT — https://animecorner.me/atari-gamestation-go-handheld-with-over-200-licensed-games-now-shipping-in-uk-and-europe/
+
+My Arcade announced on December 7 that its Atari Gamestation Go handheld gaming console&hellip;
+
+### Attack on Titan 3 Game Previews New Opening Animation by MAPPA in Sneak Peek Teaser, Reveals Making-of Video
+Mon, 07 Dec 2026 11:35:55 GMT — https://animecorner.me/attack-on-titan-3-game-previews-new-opening-animation-by-mappa-in-sneak-peek-teaser-reveals-making-of-video/
+
+Attack on Titan 3 game revealed a sneak peek preview of its newly produced opening animation by studio MAPPA ahead of its December 10 launch.
+
+### Because I, the True Saint, was Banished, that Country is Done For Anime Reveals Key Visual, Main Trailer, Additional Cast, Theme Songs
+Mon, 07 Dec 2026 10:06:05 GMT — https://animecorner.me/because-i-the-true-saint-was-banished-that-country-is-done-for-anime-reveals-key-visual-main-trailer-additional-cast-theme-songs/
+
+Because I, the True Saint, was Banished, that Country is Done For anime revealed&hellip;
+
+### CARDFIGHT!! VANGUARD VeilLift Anime Reveals Key Visual, Trailer, Cast, Theme Songs
+Mon, 07 Dec 2026 08:27:16 GMT — https://animecorner.me/cardfight-vanguard-veillift-anime-reveals-key-visual-trailer-cast-theme-songs/
+
+CARDFIGHT!! VANGUARD VeilLift anime revealed a key visual and trailer along with the voice&hellip;
+
+### Captains Join the Fight in Black Clover Season 2 Episode 11 Preview
+Mon, 07 Dec 2026 03:09:28 GMT — https://animecorner.me/captains-join-the-fight-in-black-clover-season-2-episode-11-preview/
+
+Black Clover Season 2 has released preview images and synopsis for Episode 11 (Episode 181 overall) ahead of its December 12 premiere.
+
+### Frieren Manga Creator Draws Maomao Illustration for The Apothecary Diaries Film Ahead of Premiere
+Mon, 07 Dec 2026 03:04:01 GMT — https://animecorner.me/frieren-manga-creator-draws-maomao-illustration-for-the-apothecary-diaries-film-ahead-of-premiere/
+
+Frieren: Beyond the Journey's End creator Tsukasa Abe drew a special support illustration of Maomao for The Apothecary Diaries: The Late Lady’s Treasure.
 
 ### Manga Mavericks Books Announces Two New Manga Licenses at Anime Frontier 2026
 Sun, 06 Dec 2026 20:30:58 GMT — https://animecorner.me/manga-mavericks-books-announces-two-new-manga-licenses-at-anime-frontier-2026/
@@ -93,42 +128,27 @@ Sun, 06 Dec 2026 19:36:59 GMT — https://animecorner.me/demon-slayer-infinity-c
 
 Demon Slayer Infinity Castle I is set to receive Deluxe and Standard Edition Blu-ray releases on February 23, 2027, in North America.
 
-### Crunchyroll to Stream SPY x FAMILY Season 4 in 2027, Reveals Teaser Trailer
-Sun, 06 Dec 2026 18:42:52 GMT — https://animecorner.me/crunchyroll-to-stream-spy-x-family-season-4-in-2027-reveals-teaser-trailer/
-
-Crunchyroll has confirmed that SPY x FAMILY Season 4 will stream on its platform in 2027, releasing an official teaser trailer alongside the announcement.
-
-### The Fledgling Demon Lord’s Starter Shop Reveals Main Trailer, Theme Songs and January 4 Premiere
-Sun, 06 Dec 2026 15:33:57 GMT — https://animecorner.me/the-fledgling-demon-lords-starter-shop-reveals-main-trailer-theme-songs-and-january-4-premiere/
-
-The Fledgling Demon Lord’s Starter Shop anime has revealed its main trailer, additional voice cast, and theme songs ahead of its January 4, 2027 premiere
-
-### Undead Unluck Season 2 Reveals Teaser Visual, Confirms 2028 Release Date
-Sun, 06 Dec 2026 15:09:29 GMT — https://animecorner.me/undead-unluck-season-2-reveals-teaser-visual-confirms-2028-release-date/
-
-Undead Unluck Season 2 anime series has revealed its first teaser visual and confirmed a 2028 release date window.
-
-### The Guy She Was Interested In Wasn't a Guy At All Reveals Trailer and Ending Song
-Sun, 06 Dec 2026 10:23:07 GMT — https://animecorner.me/the-guy-she-was-interested-in-wasnt-a-guy-at-all-reveals-trailer-and-ending-song/
-
-The Guy She Was Interested In Wasn’t a Guy At All anime revealed a new trailer and ending theme song by 音羽-otoha-.
-
-### Original Anime Maiden Blood Reveals First Trailer, Key Visual, Additional Cast and April 2027 Premiere
-Sun, 06 Dec 2026 03:50:56 GMT — https://animecorner.me/original-anime-maiden-blood-reveals-first-trailer-key-visual-additional-cast-and-april-2027-premiere/
-
-Maiden Blood original anime revealed its first full trailer and key visual, along with three new voice cast members and an April 2027 release.
-
-### Toilet-Bound Hanako-kun Creator Draws Maomao and Jinshi Illustration for The Apothecary Diaries Movie
-Sun, 06 Dec 2026 03:12:01 GMT — https://animecorner.me/toilet-bound-hanako-kun-creator-draws-maomao-and-jinshi-illustration-for-the-apothecary-diaries-movie/
-
-Toilet-Bound Hanako-kun creator AidaIro drew a special Maomao & Jinshi illustration for The Apothecary Diaries: The Late Lady’s Treasure.
-
-### Nao Toyama Celebrates 10-Year Singing Career with Greatest Hits Album
-Sun, 06 Dec 2026 00:37:21 GMT — https://animecorner.me/nao-toyama-celebrates-10-year-singing-career-with-greatest-hits-album/
-
-Voice actress and singer Nao Toyama will celebrate her 10-year singing career in 2027.&hellip;
-
 ## MyAnimeList News
+
+### Toumei Otoko to Ningen Onna Creator Begins New Manga
+Mon, 07 Dec 2026 03:36:12 -0800 — https://myanimelist.net/news/75029998?_location=rss
+
+Iwatobineko, the creator of Toumei Otoko to Ningen Onna: Sonouchi Fuufu ni Naru Futari (The Invisible Man and His Soon-to-Be Wife) began serializing a new manga titled Ookami Onii-san to Issho on LULUVE on Monday. Iwatobineko began posting Toumei Otoko to Ningen Onna manga as a webcomic on his Twitter (now X) in March 2021. Futabasha acquired the manga in September of the same year and published the first volume in November 2021. The tenth volume was shipped on October 30. Seven Seas Entertainme...
+
+### Shin no Seijo de Aru Watashi wa Tsuihou saremashita. Dakara Kono Kuni wa Mou Owari desu Reveals Additional Cast, Staff, Theme Songs, First Promo
+Mon, 07 Dec 2026 01:58:47 -0800 — https://myanimelist.net/news/75029778?_location=rss
+
+The official website of the Shin no Seijo de Aru Watashi wa Tsuihou saremashita. Dakara Kono Kuni wa Mou Owari desu (Because I, the True Saint, Was Banished, That Country Is Done For!) television anime revealed additional cast, staff, a key visual (pictured), the theme songs, and first promotional video on Monday. The anime series adapting Shikiso Utsuzawa s fantasy romance light novel is scheduled to premiere on January 10 at 11:00 p.m. on Tokyo MX, followed by Kansai TV and BS NTV. Cast D...
+
+### Manga Hinekure Kishi to Fuwafuwa Himesama Receives TV Anime Adaptation
+Sun, 06 Dec 2026 19:00:03 -0800 — https://myanimelist.net/news/75028454?_location=rss
+
+Publishing company Kadokawa announced a television anime adaptation of Umetarou Aoi s Hinekure Kishi to Fuwafuwa Himesama: Kojougurashi to Chiisana Ouchi (The Cynical Knight and Gentle Princess: Building Fairy Homes and a Life Together) manga on Monday, revealing a commemorative illustration drawn by the original creator (pictured). Aoi began serializing the slice of life fantasy manga in Monthly Shounen Gangan in November 2023. Square Enix published the fourth volume on March 12, with the...
+
+### Hirayasumi Unveils Additional Staff, First Promo
+Sun, 06 Dec 2026 17:06:48 -0800 — https://myanimelist.net/news/75028247?_location=rss
+
+The official website for the television anime adaptation of Keigo Shinzou s Hirayasumi manga revealed additional staff members and the main promotional video on Monday. The anime is scheduled to premiere on January 9 at 11:45 p.m. on NHK General TV. Staff Color Design: niko＊miko (Dark Machine: The Animation), Kanako Hayakawa CG Director: Satoi Inami (Dead Dead Demons Dededede Destruction) Director of Photography: Teppei Satou (Yubisaki to Renren) Editing: Masayuki Kurosawa (Seihantai na Kim...
 
 ### Kininatteru Hito ga Otoko ja Nakatta Reveals Additional Staff, Ending Theme, Main Promo
 Sun, 06 Dec 2026 03:29:31 -0800 — https://myanimelist.net/news/75025679?_location=rss
@@ -145,21 +165,16 @@ Sat, 05 Dec 2026 10:30:02 -0800 — https://myanimelist.net/news/75022603?_locat
 
 The official website of the Murci&eacute;lago television anime revealed two supporting cast, a key visual (pictured), the main promo, and opening theme on Sunday. The anime series adapting Kana Yoshimura s girls love manga will air on January 9, 2027 at 10:30 p.m. on Tokyo MX and BS11, followed by Kansai TV. Voice actresses Nichika Oomori (Jashin-chan Dropkick) and You Taichi (Princess Principal) are joining the cast as Rinko Asagi and Reiko Kuchiba, respectively. Jazz funk band ALI (Dr. St...
 
-### Akazukin, Tabi no Tochuu de Shitai to Deau. Reveals Additional Cast, Theme Songs, Second Promo
-Sat, 05 Dec 2026 03:20:00 -0800 — https://myanimelist.net/news/75021593?_location=rss
-
-The livestream event for the television anime adaptation of Aito Aoyagi s Akazukin, Tabi no Tochuu de Shitai to Deau. (Red Riding Hood: A Detective Story) novel revealed additional cast, theme songs, a second key visual (pictured), and a second promotional video on Saturday. The anime is scheduled to premiere on Tokyo MX and BS-NTV on January 11 at 11 p.m., followed by Yomiuri TV. Cast Hilde Hilde: Youko Hikasa (Super no Ura de Yani Suu Futari) Snow White: Reina Ueda (Mao) Hansel: Sumire M...
-
-### Tougen Anki: Nikko Kegon no Taki-hen Announces Supporting Cast Pair
-Sat, 05 Dec 2026 01:45:45 -0800 — https://myanimelist.net/news/75021462?_location=rss
-
-The official website for the Tougen Anki: Nikko Kegon no Taki-hen (Tougen Anki: Nikko Kegon Falls Arc) television anime announced supporting cast pair on Saturday. The first part of the second season adapting Yura Urushibara s action fantasy manga premiered on October 2 at 11.30 p.m. on Nippon Television s Friday Anime Night programming block, followed by BS Nippon Television. Voice actors Shinnosuke Tokudome (Youkoso Jitsuryoku Shijou Shugi no Kyoushitsu e 4th Season: 2-nensei-hen 1 G...
-
 ## Otaku USA
 
 _Nothing in the last 48 hours._
 
 ## Anime UK News
+
+### Sailor Moon Season 2 Blu-Ray Steelbook Review
+Mon, 07 Dec 2026 10:00:34 +0000 — https://animeuknews.net/2026/12/sailor-moon-season-2-blu-ray-steelbook-review/
+
+The second season of the magical girl anime has pacing issues and a plot point still hated by the fans to this day, but its character-centric episodes, well written villains and emotional moments make up for them.
 
 ### ChaO Review
 Sun, 06 Dec 2026 17:00:56 +0000 — https://animeuknews.net/2026/12/chao-review/
@@ -170,14 +185,4 @@ ChaO has been seven years in the making, and with luscious visuals that mix hand
 Sun, 06 Dec 2026 10:00:17 +0000 — https://animeuknews.net/2026/12/scotland-loves-anime-2026/
 
 This November, Scotland Loves Anime returned to Glasgow, Edinburgh and London to enthral audiences with a new batch of anime films. We were there to check out what was hot and what was not, and to give you a rundown on the films you should be keeping an eye on next year!
-
-### “Deiji” Meets Girl Review
-Sat, 05 Dec 2026 14:00:20 +0000 — https://animeuknews.net/2026/12/deiji-meets-girl-review/
-
-Anime Limited bring the short form fantasy adventure anime to UK Blu-ray.
-
-### Tower Dungeon Volumes 5 and 6 Review
-Sat, 05 Dec 2026 10:00:43 +0000 — https://animeuknews.net/2026/12/tower-dungeon-volumes-5-and-6-review/
-
-Volumes 5 and 6 of Tower Dungeon provide greater character focus amongst the ever-dangerous threats lurking within the Dragon's Tower.
 
