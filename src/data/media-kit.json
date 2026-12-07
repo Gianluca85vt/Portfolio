@@ -1,47 +1,47 @@
 {
-  "updated": "2026-11-30",
+  "updated": "2026-12-07",
   "search": {
-    "from": "2026-10-31",
-    "to": "2026-11-27",
-    "impressions": 15746,
-    "clicks": 154,
-    "position": 8.4,
+    "from": "2026-11-07",
+    "to": "2026-12-04",
+    "impressions": 16573,
+    "clicks": 144,
+    "position": 9.5,
     "queries": [
       "blender vs websocket",
-      "phasmophobia unity 6",
       "dlss 5 price",
-      "immersion blender for photographers",
       "duke nukem 3d dlss 5",
-      "blender 5.3 dispersion",
-      "blender painterly shadows",
-      "paintbridge krita",
       "3ds max vibe coded",
-      "downtown generator blender",
-      "blender krita bridge",
-      "is tripo's p2.0 model worth it for quad character retopology?",
-      "dlss 5 pass count",
-      "alien isolation 2 unreal engine 5",
+      "blender painterly shadows",
       "dlss 5 cost",
-      "phasmo unity 6",
-      "blender 3ds max interface",
+      "immersion blender for photographers",
+      "blender 5.3 dispersion",
+      "blender krita bridge",
+      "dlss 5 pass count",
+      "downtown generator blender",
+      "alien isolation 2 unreal engine 5",
+      "how much dlss 5",
+      "3ds max blender",
       "blender for photographers 2024",
-      "blender krita link",
       "blender krita plugin",
       "blender spectral rendering",
-      "mari 8",
-      "metro 2039 path tracing",
-      "phasmophobia unreal engine 6",
-      "procedural city generator blender",
+      "dawn of war 4 frame generation",
+      "dlss 5 improvements",
+      "dlss 5 proce",
       "how many frames per second is wildwood",
       "how long was wildwood in production",
-      "is the painted soul ai",
       "pawbay review",
-      "clayface makeup"
+      "the painted soul ai",
+      "how many frames per second in wildwood",
+      "how long did it take to film wildwood",
+      "how long did it take to make wildwood",
+      "how many frames per second was wildwood",
+      "clayface makeup",
+      "dawn of war 4 review"
     ],
     "countries": [
       {
         "name": "United States",
-        "share": 25
+        "share": 23
       },
       {
         "name": "Germany",
@@ -66,9 +66,9 @@
     ]
   },
   "archive": {
-    "articles": 325,
-    "craft": 127,
-    "reviews": 51
+    "articles": 338,
+    "craft": 128,
+    "reviews": 56
   },
   "newsletter": {
     "subscribers": 3,
