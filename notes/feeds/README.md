@@ -1,4 +1,4 @@
-# Source feeds — harvested 2026-12-07T16:16:46.901Z
+# Source feeds — harvested 2026-12-08T05:25:38.253Z
 
 Fetched by GitHub Actions, which is not behind the writer's egress proxy.
 One file per category. Each item is what the publisher syndicates in its
@@ -15,13 +15,8 @@ own feed: headline, link, date, and their summary.
 stream embedded, then the round-up an hour after it ends. See
 notes/event-coverage.md.
 
-- **Push Square** — Guide: When Is The Game Awards 2026?
-  https://www.pushsquare.com/guides/when-is-the-game-awards-2026
-
-Already aired, so a round-up rather than a preview:
-
-- Push Square — Rumour: Spyro s at The Game Awards with Release in Early 2027
-- Push Square — Geoff Keighley Focuses on Family and Love with His Annual The Game Awards Hype Trailer
+- **Push Square** — Persona 6 Reveal Rumour Gains Momentum as Special Music Show Is Confirmed for The Game Awards
+  https://www.pushsquare.com/news/2026/12/persona-6-reveal-rumour-gains-momentum-as-special-music-show-is-confirmed-for-the-game-awards
 
 > **A dated showcase gets two articles, not one.** A preview before it
 > airs, carrying the stream link and the start time in Italian time, and a
@@ -43,13 +38,13 @@ silently skipping it.
 
 ## Feeds
 
-- [Games](games.md) — 70 items
-- [Tech](tech.md) — 79 items
-- [3D](3d.md) — 17 items
+- [Games](games.md) — 84 items
+- [Tech](tech.md) — 82 items
+- [3D](3d.md) — 18 items
 - [AI](ai.md) — 1 items
-- [Manga](manga.md) — 34 items
-- [Film & TV](film-tv.md) — 65 items
+- [Manga](manga.md) — 35 items
+- [Film & TV](film-tv.md) — 67 items
 
-Total: 266 items.
+Total: 287 items.
 
 Feeds that did not answer: VentureBeat AI (HTTP 429).

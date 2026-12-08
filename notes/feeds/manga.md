@@ -1,72 +1,87 @@
-# Manga — harvested 2026-12-07T16:16:46.901Z
+# Manga — harvested 2026-12-08T05:25:38.253Z
 
 ## Anime News Network
 
-### Devils' Crest ‒ Episodes 5-6
-Mon, 07 Dec 2026 10:30:00 -0500 — https://www.animenewsnetwork.com/review/devils-crest/episodes-5-6/.244539
+### Magical Buffs Anime's Video Unveils More Cast, Ending Song, Early Netflix Debut Details
+Mon, 07 Dec 2026 22:20:15 -0500 — https://www.animenewsnetwork.com/news/2026-12-07/magical-buffs-anime-video-unveils-more-cast-ending-song-early-netflix-debut-details/.244576
 
-These two episodes lay out the four major threats facing our heroes.
+Iori Noguchi, Asuna Tomari, Aimi Ozawa join cast; Mori Calliope performs ending song "revive"
 
-### Japan's Video Game Rankings, November 23-29
-Mon, 07 Dec 2026 10:15:00 -0500 — https://www.animenewsnetwork.com/news/2026-12-07/japan-video-game-rankings-november-23-29/.244520
+### Gachiakuta Anime's New Season 2 Video Confirms 2027 Debut
+Mon, 07 Dec 2026 21:42:40 -0500 — https://www.animenewsnetwork.com/news/2026-12-07/gachiakuta-anime-new-season-2-video-confirms-2027-debut/.244574
 
-<cite>Grand Theft Auto VI</cite> stays at #1 for 2nd week; <cite>Expelled From Paradise: The Stellar Angel</cite> for Switch debuts at #6
+Anime's 1st season debuted in July 2025
 
-### Romelia War Chronicle ‒ Episode 10
-Mon, 07 Dec 2026 09:30:00 -0500 — https://www.animenewsnetwork.com/review/romelia-war-chronicle/episode-10/.244531
+### Live-Action My Noisy Roommate Series Reveals Main Cast, January 24 Debut
+Mon, 07 Dec 2026 21:39:09 -0500 — https://www.animenewsnetwork.com/news/2026-12-07/live-action-my-noisy-roommate-series-reveals-main-cast-january-24-debut/.244572
 
-It's rare for an anime to convey so well the dramatic satisfaction of watching an entire company of troops grow, learn, and eventually rise to the occasion.
+Sōsuke Ogata, ICEx's Ryūto Yamamoto play Nijio Yūki, Osuke Kuroe
 
-### Korean Police Make Arrests in Crackdown on Illegal Webtoon Sites Linked to Gambling
-Mon, 07 Dec 2026 09:15:00 -0500 — https://www.animenewsnetwork.com/news/2026-12-07/korean-police-make-arrests-in-crackdown-on-illegal-webtoon-sites-linked-to-gambling/.244395
+### Musicians Hiroyuki Sawano, Kohta Yamamoto to Play Greatest Hits from Attack on Titan Live on YouTube
+Mon, 07 Dec 2026 21:00:00 -0500 — https://www.animenewsnetwork.com/interest/2026-12-07/musicians-hiroyuki-sawano-kohta-yamamoto-to-play-greatest-hits-from-attack-on-titan-live-on-youtube/.244554
 
-Investigators found illegal webtoon sites were being used to attract visitors before directing them to gambling websites via ads
+1st of 6 live videos debuts on Tuesday
 
-### Cherry & Virgin Anime Director Is Inspired by Classic American Rom-Coms
-Mon, 07 Dec 2026 09:00:00 -0500 — https://www.animenewsnetwork.com/interview/2026-12-07/cherry-and-virgin-anime-director-is-inspired-by-classic-american-rom-coms/.244086
+### Maya Miyazaki's Not a Serious Relationship Manga Gets Live-Action Series
+Mon, 07 Dec 2026 20:19:42 -0500 — https://www.animenewsnetwork.com/news/2026-12-07/maya-miyazaki-not-a-serious-relationship-manga-gets-live-action-series/.244571
 
-His recommendations included <i>Before Sunrise</i>, <i>Punch-Drunk Love</i>, <i>When Harry Met Sally</i>, and <i>Chasing Amy</i>.
+Kanna Takeuchi, EXILE's Naoto star in January 6 show about woman dating man who is actually scum
 
-### WEBTOON Expands CANVAS Translation Beta to 7 Regions
-Mon, 07 Dec 2026 08:45:00 -0500 — https://www.animenewsnetwork.com/news/2026-12-07/webtoon-expands-canvas-translation-beta-to-7-regions/.244544
+### Bless TV Anime's 2nd Promo Video Reveals Opening Theme Song by tuki.
+Mon, 07 Dec 2026 18:30:00 -0500 — https://www.animenewsnetwork.com/news/2026-12-07/bless-tv-anime-2nd-promo-video-reveals-opening-theme-song-by-tuki/.244563
 
-Program allows eligible creators to make their series available in English, Spanish, French, German, Indonesian, Thai, Traditional Chinese
+Anime premieres on January 8
 
-### Black Clover Season 2 ‒ Episode 180
-Mon, 07 Dec 2026 08:30:00 -0500 — https://www.animenewsnetwork.com/review/black-clover-season-2/episode-180/.244514
+### Stranger Than Heaven Game Reveals Final Story Trailer, Teases Major Announcement on December 17
+Mon, 07 Dec 2026 18:00:00 -0500 — https://www.animenewsnetwork.com/news/2026-12-07/stranger-than-heaven-game-reveals-final-story-trailer-teases-major-announcement-on-december-17/.244564
 
-A giant mecha-house fights a giant blob monster? In my shonen anime? Now we’re talkin’.
+Game launches on January 15 for Xbox Series X|S, PlayStation 5, PC via Steam
 
-### 2026 World Webtoon Festival Draws More Than 30,000 Visitors
-Mon, 07 Dec 2026 08:15:00 -0500 — https://www.animenewsnetwork.com/news/2026-12-07/2026-world-webtoon-festival-draws-more-than-30000-visitors/.244542
+### Mapollo 3 Launches New Romantic Comedy Manga on December 14
+Mon, 07 Dec 2026 17:00:00 -0500 — https://www.animenewsnetwork.com/news/2026-12-07/mapollo-3-launches-new-romantic-comedy-manga-on-december-14/.244562
 
-3rd annual event featured 67 companies, organizations; showcased 200+ webtoon titles through exhibitions, pop-up stores, interactive programs
+Series to debut on <cite>Shonen Jump+</cite>
 
-### Web Novel, Webtoon The Wicked Queen Gets Live-Action Adaptation
-Mon, 07 Dec 2026 07:15:00 -0500 — https://www.animenewsnetwork.com/news/2026-12-07/web-novel-webtoon-the-wicked-queen-gets-live-action-adaptation/.244545
+### Japan Times: Japanese Government Confirms Dissolution of Cool Japan Fund by 2028
+Mon, 07 Dec 2026 16:00:00 -0500 — https://www.animenewsnetwork.com/news/2026-12-07/japan-times-japanese-government-confirms-dissolution-of-cool-japan-fund-by-2028/.244533
 
-Story follows romance shaped by love, hatred within imperial court
+Fund to promote Japanese culture abroad amassed 54 billion yen in losses since 2013
 
-### 'Because I, the True Saint, was Banished, that Country is Done For!' Anime Reveals More Cast, Staff, Theme Song Artists, January 10 Debut in Main Trailer
-Mon, 07 Dec 2026 06:52:07 -0500 — https://www.animenewsnetwork.com/news/2026-12-07/because-i-the-true-saint-was-banished-that-country-is-done-for-anime-reveals-more-cast-staff-theme-/.244549
+### Ranma ½ Season 3 ‒ Episode 10
+Mon, 07 Dec 2026 15:30:00 -0500 — https://www.animenewsnetwork.com/review/ranma-season-3/episode-10/.244557
 
-Daisuke Ono, Yō Taichi, Makoto Furukawa, more join anime's cast
+Cultured fans unite in joy, for the purple-haired goddess Shampoo has returned!
 
-### 2027 Doraemon Film Reveals back number's Theme Song in Trailer
-Mon, 07 Dec 2026 05:38:59 -0500 — https://www.animenewsnetwork.com/news/2026-12-07/2027-doraemon-film-reveals-back-number-theme-song-in-trailer/.244550
+### From Far Away ‒ Episode 10
+Mon, 07 Dec 2026 14:30:00 -0500 — https://www.animenewsnetwork.com/review/from-far-away/episode-10/.244555
 
-New poster visual also revealed
+Without Gaya, Izark really might have killed Noriko back in the forest.
 
-### Crunchyroll to Stream Spy×Family Season 4, I Got a Cheat Skill in Another World Season 2, More in 2027
-Mon, 07 Dec 2026 05:19:46 -0500 — https://www.animenewsnetwork.com/news/2026-12-07/crunchyroll-to-stream-spy-family-season-4-i-got-a-cheat-skill-in-another-world-season-2-more-in-2027/.244543
+### Godzilla Minus Zero, All of a Sudden Films Receive Golden Globes Nominations
+Mon, 07 Dec 2026 14:02:48 -0500 — https://www.animenewsnetwork.com/news/2026-12-07/godzilla-minus-zero-all-of-a-sudden-films-receive-golden-globes-nominations/.244558
 
-Service to also stream new anime <cite>Make It an Eternity</cite>, <cite>Tenkaichi: The Greatest Warrior Under the Rising Sun</cite>
+No anime nominated for Golden Globes this year
 
 ## Crunchyroll News
 
 _Nothing in the last 48 hours._
 
 ## Anime Corner
+
+### The One-Eyed, One-Armed, One-Legged Sorcerer Gets Anime Adaptation
+Tue, 08 Dec 2026 03:27:04 GMT — https://animecorner.me/the-one-eyed-one-armed-one-legged-sorcerer-gets-anime-adaptation/
+
+The One-Eyed, One-Armed, One-Legged Sorcerer light novel series by Suzusuke and Sumihei is officially getting an anime adaptation
+
+### The Apothecary Diaries Xiaolan Spin-Off Manga Artist Draws New Illustration Ahead of Movie
+Tue, 08 Dec 2026 03:04:59 GMT — https://animecorner.me/the-apothecary-diaries-xiaolan-spin-off-manga-artist-draws-new-illustration-ahead-of-movie/
+
+The Apothecary Diaries: Xiaolan's Story artist Itsuki Nanao drew a special support illustration for The Apothecary Diaries: The Late Lady’s Treasure.
+
+### Gachiakuta Season 2 Reveals New Trailer and 2027 Release Date
+Tue, 08 Dec 2026 01:28:37 GMT — https://animecorner.me/gachiakuta-season-2-reveals-new-trailer-and-2027-release-date/
+
+Gachiakuta Season 2 has revealed its second trailer, showing new footage from the upcoming sequel along with a 2027 release date.
 
 ### Blue Box Reveals Special Visual Celebrating Taiki and Chinatsu Becoming a Couple
 Mon, 07 Dec 2026 15:21:17 GMT — https://animecorner.me/blue-box-reveals-special-visual-celebrating-taiki-and-chinatsu-becoming-a-couple/
@@ -113,22 +128,22 @@ Sun, 06 Dec 2026 20:13:53 GMT — https://animecorner.me/independent-manga-allia
 
 The Independent Manga Alliance (IMA) announced at Anime Frontier 2026 that it plans to&hellip;
 
-### Lord of Mysteries Season 2: Faceless Arc Reveals New Trailer, January 2027 Release on Crunchyroll
-Sun, 06 Dec 2026 19:58:23 GMT — https://animecorner.me/lord-of-mysteries-season-2-faceless-arc-reveals-new-trailer-january-2027-release-on-crunchyroll/
-
-Lord of Mysteries Season 2 revealed a new trailer, with Crunchyroll confirming that the Chinese animated series (donghua) will return in January 2027.
-
-### New Yuri Manga Publisher Prism Shell Launches With Three Licenses for Spring 2027
-Sun, 06 Dec 2026 19:44:02 GMT — https://animecorner.me/new-yuri-manga-publisher-prism-shell-launches-with-three-licenses-for-spring-2027/
-
-Prism Shell has announced its launch as a new North American English-language manga publisher&hellip;
-
-### Demon Slayer: Infinity Castle Gets Deluxe Edition Blu-ray With New Artwork, 80-Track Soundtrack in February 2027
-Sun, 06 Dec 2026 19:36:59 GMT — https://animecorner.me/demon-slayer-infinity-castle-gets-deluxe-edition-blu-ray-with-new-artwork-80-track-soundtrack-in-february-2027/
-
-Demon Slayer Infinity Castle I is set to receive Deluxe and Standard Edition Blu-ray releases on February 23, 2027, in North America.
-
 ## MyAnimeList News
+
+### Light Novel Sekigan Sekiwan Sekkyaku no Majutsushi Receives Anime Adaptation
+Mon, 07 Dec 2026 19:59:29 -0800 — https://myanimelist.net/news/75032944?_location=rss
+
+Publishing company TO Books announced an anime adaptation of Suzusuke s Sekigan Sekiwan Sekkyaku no Majutsushi: Mori no Koya ni Komotteitara Haya 2000-nen. Kizukeba Majin to Yobareteita. Boku wa Tada Majutsu no Tankyuu wo Shitai dake nanoni (The One-Eyed, One-Armed, One-Legged Sorcerer) light novel on Tuesday, revealing an announcement visual (pictured above). Suzusuke originally began writing the fantasy novel on the Shousetsuka ni Narou website in October 2021, with the series also publi...
+
+### Zatsuyou Fuyo Jutsushi ga Jibun no Saikyou ni Kizuku made Reveals Additional Cast, Ending Theme, Third Promo
+Mon, 07 Dec 2026 18:22:01 -0800 — https://myanimelist.net/news/75032712?_location=rss
+
+The official website of the Zatsuyou Fuyo Jutsushi ga Jibun no Saikyou ni Kizuku made (Magical Buffs: The Support Caster Is Stronger Than He Realized!) television anime revealed additional cast, the ending theme, and a third promotional video on Tuesday. The anime series adapting Haka Tokura and Shin Arakawa s action fantasy manga is scheduled to premiere on January 4 at 10:00 p.m. on Tokyo MX, followed by BS11, Hokkaido Broadcasting, and other stations. Cast Laura: Iori Noguchi (=LOVE) (Y...
+
+### Wanpaku! Touken Ranbu Unveils Cast Members, First Promo
+Mon, 07 Dec 2026 16:55:44 -0800 — https://myanimelist.net/news/75032533?_location=rss
+
+The official X account for the Wanpaku! Touken Ranbu television anime unveiled the cast members, a key visual (pictured), and the first promotional video on Monday. The anime series, based on the character project designed and produced by Sanrio for the Touken Ranbu Online game, will premiere on January 6 at 9:54 p.m. on Tokyo MX. Cast Munechika Mikazuki: Kousuke Toriumi (Yowamushi Pedal) Kogitsunemaru: Takashi Kondou (Katekyou Hitman Reborn!) Taikogane Sadamune: Kouji Takahashi (Seikoku no Drag...
 
 ### Toumei Otoko to Ningen Onna Creator Begins New Manga
 Mon, 07 Dec 2026 03:36:12 -0800 — https://myanimelist.net/news/75029998?_location=rss
@@ -154,16 +169,6 @@ The official website for the television anime adaptation of Keigo Shinzou s Hira
 Sun, 06 Dec 2026 03:29:31 -0800 — https://myanimelist.net/news/75025679?_location=rss
 
 The livestream event for the television anime adaptation of Sumiko Arai s Kininatteru Hito ga Otoko ja Nakatta (The Guy She Was Interested in Wasn t a Guy at All) manga revealed additional staff, ending theme, and the main promotional video on Sunday. The anime is scheduled to premiere on January 8 at 11:00 p.m. on NTV s Friday Anime Night timeslot. Staff Design Works: Ukia, Akane Idota (Mahou Shoujo Lyrical Nanoha EXCEEDS: Gun Blaze Vengeance sub-character design), Natsumi Yamash...
-
-### Maiden Blood Reveals Additional Cast, First Promo for Spring 2027
-Sat, 05 Dec 2026 20:09:58 -0800 — https://myanimelist.net/news/75024872?_location=rss
-
-The official website of the original television anime Maiden Blood revealed additional cast, a key visual (pictured), and the first promotional video on Saturday. The anime is scheduled to premiere on the Animeism programming block in April 2027. Cast Taya: Hina Kino (Kusuriya no Hitorigoto) Sabine: Ami Koshimizu (Danganronpa 3: The End of Kibougamine Gakuen - Zetsubou-hen) David: Kenta Miyake (Berserk) Seiji Kishi (Angel Beats!) is directing the anime at Polygon Pictures. Makoto Uezu (Akame ga...
-
-### Murciélago Unveils Supporting Cast, Main Promo, Opening Theme
-Sat, 05 Dec 2026 10:30:02 -0800 — https://myanimelist.net/news/75022603?_location=rss
-
-The official website of the Murci&eacute;lago television anime revealed two supporting cast, a key visual (pictured), the main promo, and opening theme on Sunday. The anime series adapting Kana Yoshimura s girls love manga will air on January 9, 2027 at 10:30 p.m. on Tokyo MX and BS11, followed by Kansai TV. Voice actresses Nichika Oomori (Jashin-chan Dropkick) and You Taichi (Princess Principal) are joining the cast as Rinko Asagi and Reiko Kuchiba, respectively. Jazz funk band ALI (Dr. St...
 
 ## Otaku USA
 
