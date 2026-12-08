@@ -1,72 +1,107 @@
-# Manga — harvested 2026-12-08T05:25:38.253Z
+# Manga — harvested 2026-12-08T19:46:25.494Z
 
 ## Anime News Network
 
-### Magical Buffs Anime's Video Unveils More Cast, Ending Song, Early Netflix Debut Details
-Mon, 07 Dec 2026 22:20:15 -0500 — https://www.animenewsnetwork.com/news/2026-12-07/magical-buffs-anime-video-unveils-more-cast-ending-song-early-netflix-debut-details/.244576
+### Live-Action One Piece Series Season 2 Nominated for Multiple Awards at Children's & Family Emmys
+Tue, 08 Dec 2026 14:00:00 -0500 — https://www.animenewsnetwork.com/news/2026-12-08/live-action-one-piece-series-season-2-nominated-for-multiple-awards-at-children-and-family-emmys/.244596
 
-Iori Noguchi, Asuna Tomari, Aimi Ozawa join cast; Mori Calliope performs ending song "revive"
+Iñaki Godoy, "Am I Enough (Tony Tony Chopper)" song also earn nominations for series' 2nd season
 
-### Gachiakuta Anime's New Season 2 Video Confirms 2027 Debut
-Mon, 07 Dec 2026 21:42:40 -0500 — https://www.animenewsnetwork.com/news/2026-12-07/gachiakuta-anime-new-season-2-video-confirms-2027-debut/.244574
+### GKIDS Acquires ghost – end of night Anime Film
+Tue, 08 Dec 2026 13:30:16 -0500 — https://www.animenewsnetwork.com/news/2026-12-08/gkids-acquires-ghost-end-of-night-anime-film/.244599
 
-Anime's 1st season debuted in July 2025
+Shingo Natsume, Madhouse's film opens in Japan on February 11
 
-### Live-Action My Noisy Roommate Series Reveals Main Cast, January 24 Debut
-Mon, 07 Dec 2026 21:39:09 -0500 — https://www.animenewsnetwork.com/news/2026-12-07/live-action-my-noisy-roommate-series-reveals-main-cast-january-24-debut/.244572
+### The Guy She Was Interested In Wasn't a Guy at All Volumes 1-4 Manga Review
+Tue, 08 Dec 2026 12:00:00 -0500 — https://www.animenewsnetwork.com/review/the-guy-she-was-interested-in-wasnt-a-guy-at-all/volumes-1-4/.244503
 
-Sōsuke Ogata, ICEx's Ryūto Yamamoto play Nijio Yūki, Osuke Kuroe
+This is simply rockin’ good stuff.
 
-### Musicians Hiroyuki Sawano, Kohta Yamamoto to Play Greatest Hits from Attack on Titan Live on YouTube
-Mon, 07 Dec 2026 21:00:00 -0500 — https://www.animenewsnetwork.com/interest/2026-12-07/musicians-hiroyuki-sawano-kohta-yamamoto-to-play-greatest-hits-from-attack-on-titan-live-on-youtube/.244554
+### P.A. Works Animates Crunchyroll's In-Flight Video for Delta
+Tue, 08 Dec 2026 11:42:11 -0500 — https://www.animenewsnetwork.com/news/2026-12-08/p.a-works-animates-crunchyroll-in-flight-video-for-delta/.244595
 
-1st of 6 live videos debuts on Tuesday
+Video features Crunchyroll's original character Hime
 
-### Maya Miyazaki's Not a Serious Relationship Manga Gets Live-Action Series
-Mon, 07 Dec 2026 20:19:42 -0500 — https://www.animenewsnetwork.com/news/2026-12-07/maya-miyazaki-not-a-serious-relationship-manga-gets-live-action-series/.244571
+### Firefly Wedding ‒ Episode 9
+Tue, 08 Dec 2026 11:30:00 -0500 — https://www.animenewsnetwork.com/review/firefly-wedding/episode-9/.244581
 
-Kanna Takeuchi, EXILE's Naoto star in January 6 show about woman dating man who is actually scum
+If this were the kind of story where people made smart, rational decisions, this would be the end of it. Thank heavens this isn’t that kind of story!
 
-### Bless TV Anime's 2nd Promo Video Reveals Opening Theme Song by tuki.
-Mon, 07 Dec 2026 18:30:00 -0500 — https://www.animenewsnetwork.com/news/2026-12-07/bless-tv-anime-2nd-promo-video-reveals-opening-theme-song-by-tuki/.244563
+### Live-Action Sonic the Hedgehog 4 Film's Video Clip Teases Upcoming Trailer on December 9
+Tue, 08 Dec 2026 11:01:09 -0500 — https://www.animenewsnetwork.com/news/2026-12-08/live-action-sonic-the-hedgehog-4-film-video-clip-teases-upcoming-trailer-on-december-9/.244594
 
-Anime premieres on January 8
+Video features scene between Lee Majdoub (Agent Stone), new cast member Nick Offerman
 
-### Stranger Than Heaven Game Reveals Final Story Trailer, Teases Major Announcement on December 17
-Mon, 07 Dec 2026 18:00:00 -0500 — https://www.animenewsnetwork.com/news/2026-12-07/stranger-than-heaven-game-reveals-final-story-trailer-teases-major-announcement-on-december-17/.244564
+### Psyren ‒ Episode 7
+Tue, 08 Dec 2026 10:30:00 -0500 — https://www.animenewsnetwork.com/review/psyren/episode-7/.244577
 
-Game launches on January 15 for Xbox Series X|S, PlayStation 5, PC via Steam
+What we have is technically still preferable to a blazing dumpster fire, but I’d rather feel the warmth of that fire than be left standing here cold at everything this adaptation is doing.
 
-### Mapollo 3 Launches New Romantic Comedy Manga on December 14
-Mon, 07 Dec 2026 17:00:00 -0500 — https://www.animenewsnetwork.com/news/2026-12-07/mapollo-3-launches-new-romantic-comedy-manga-on-december-14/.244562
+### This Week in Anime - R You Feeling Super or SuperS?
+Tue, 08 Dec 2026 10:00:00 -0500 — https://www.animenewsnetwork.com/this-week-in-anime/2026-12-08/.244548
 
-Series to debut on <cite>Shonen Jump+</cite>
+Sylvia and Jairus revisit the 1990s <i>Sailor Moon</i> films. Remember when Mamoru almost fell for a beautiful alien boy and Luna fell in love with a human scientist?
 
-### Japan Times: Japanese Government Confirms Dissolution of Cool Japan Fund by 2028
-Mon, 07 Dec 2026 16:00:00 -0500 — https://www.animenewsnetwork.com/news/2026-12-07/japan-times-japanese-government-confirms-dissolution-of-cool-japan-fund-by-2028/.244533
+### Magical Girl Raising Project restart ‒ Episodes 9-10
+Tue, 08 Dec 2026 09:30:00 -0500 — https://www.animenewsnetwork.com/review/magical-girl-raising-project-restart/episodes-9-10/.244575
 
-Fund to promote Japanese culture abroad amassed 54 billion yen in losses since 2013
+The villain's biggest mistake? Underestimating the weakest among them: Pechka.
 
-### Ranma ½ Season 3 ‒ Episode 10
-Mon, 07 Dec 2026 15:30:00 -0500 — https://www.animenewsnetwork.com/review/ranma-season-3/episode-10/.244557
+### #I'm Looking For a Zombie ‒ Episode 9
+Tue, 08 Dec 2026 08:30:00 -0500 — https://www.animenewsnetwork.com/review/im-looking-for-a-zombie/episode-9/.244567
 
-Cultured fans unite in joy, for the purple-haired goddess Shampoo has returned!
+Despite the fact that this is an episode that is finally moving the plot along, I'm still ultimately unimpressed with how the show is telling its story.
 
-### From Far Away ‒ Episode 10
-Mon, 07 Dec 2026 14:30:00 -0500 — https://www.animenewsnetwork.com/review/from-far-away/episode-10/.244555
+### Hello, I Am a Witch and My Crush Wants Me to Make a Love Potion! ‒ Episode 10
+Tue, 08 Dec 2026 07:34:17 -0500 — https://www.animenewsnetwork.com/review/hello-i-am-a-witch-and-my-crush-wants-me-to-make-a-love-potion/episode-10/.244556
 
-Without Gaya, Izark really might have killed Noriko back in the forest.
+Suddenly, being alone all the time doesn’t feel quite so safe anymore.
 
-### Godzilla Minus Zero, All of a Sudden Films Receive Golden Globes Nominations
-Mon, 07 Dec 2026 14:02:48 -0500 — https://www.animenewsnetwork.com/news/2026-12-07/godzilla-minus-zero-all-of-a-sudden-films-receive-golden-globes-nominations/.244558
+### Pokémon: Wild Card Anime Film's 2nd Teaser Confirms Real World Setting, Summer 2027 Opening
+Tue, 08 Dec 2026 07:11:52 -0500 — https://www.animenewsnetwork.com/news/2026-12-08/pokemon-wild-card-anime-film-2nd-teaser-confirms-real-world-setting-summer-2027-opening/.244589
 
-No anime nominated for Golden Globes this year
+CloverWorks animates 24th anime film following Pokémon player's journey via card battles
 
 ## Crunchyroll News
 
 _Nothing in the last 48 hours._
 
 ## Anime Corner
+
+### Ghost of Tsushima: Legends Anime Reveals First Look Teaser Trailer Ahead of 2028 Release
+Tue, 08 Dec 2026 17:10:49 GMT — https://animecorner.me/ghost-of-tsushima-legends-anime-reveals-first-look-teaser-trailer-ahead-of-2028-release/
+
+Ghost of Tsushima: Legends anime has revealed a new teaser trailer featuring its first publicly released animated footage.
+
+### MARRIAGETOXIN Season 2 Reveals Mission Visual and Trailer
+Tue, 08 Dec 2026 14:02:22 GMT — https://animecorner.me/marriagetoxin-season-2-reveals-mission-visual-and-trailer/
+
+MARRIAGETOXIN Season 2 anime revealed a mission visual and trailer for the upcoming The&hellip;
+
+### Pokémon: Wild Card Movie by CloverWorks Reveals Second Teaser Trailer, Summer 2027 Release
+Tue, 08 Dec 2026 11:07:46 GMT — https://animecorner.me/pokemon-wild-card-movie-by-cloverworks-reveals-second-teaser-trailer-summer-2027-release/
+
+Pokémon: Wild Card anime movie by studio CloverWorks revealed its second teaser trailer, confirming a Summer 2027 theatrical release in Japan.
+
+### Shangri-La Frontier Season 3 Reveals Main Trailer Featuring Opening Theme
+Tue, 08 Dec 2026 10:36:03 GMT — https://animecorner.me/shangri-la-frontier-season-3-reveals-main-trailer-featuring-opening-theme/
+
+Shangri-La Frontier Season 3 has revealed its main trailer featuring the opening theme song “THE WAY OF THE WOLF” by PornoGraffitti.
+
+### Spirit Circle Anime Reveals New Trailer, Visual and Cast, Will Have 3-Hour Premiere of First 7 Episodes on December 27
+Tue, 08 Dec 2026 09:44:18 GMT — https://animecorner.me/spirit-circle-anime-reveals-new-trailer-visual-and-cast-will-have-3-hour-premiere-of-first-7-episodes-on-december-27/
+
+Spirit Circle anime revealed its main visual and second trailer, along with announcing a 3-hour premiere for December 27.
+
+### Creator Jun Maeda Dies at 51
+Tue, 08 Dec 2026 09:16:48 GMT — https://animecorner.me/creator-jun-maeda-dies-at-51/
+
+Jun Maeda, creator, writer, composer and co-founder of the visual novel studio Key under&hellip;
+
+### Magical Buffs: The Support Caster is Stronger Than He Realized Anime New Trailer Features Ending Song by Mori Calliope
+Tue, 08 Dec 2026 08:00:54 GMT — https://animecorner.me/magical-buffs-the-support-caster-is-stronger-than-he-realized-anime-new-trailer-features-ending-song-by-mori-calliope/
+
+The upcoming Magical Buffs: The Support Caster is Stronger Than He Realized anime released&hellip;
 
 ### The One-Eyed, One-Armed, One-Legged Sorcerer Gets Anime Adaptation
 Tue, 08 Dec 2026 03:27:04 GMT — https://animecorner.me/the-one-eyed-one-armed-one-legged-sorcerer-gets-anime-adaptation/
@@ -93,52 +128,27 @@ Mon, 07 Dec 2026 14:44:04 GMT — https://animecorner.me/atari-gamestation-go-ha
 
 My Arcade announced on December 7 that its Atari Gamestation Go handheld gaming console&hellip;
 
-### Attack on Titan 3 Game Previews New Opening Animation by MAPPA in Sneak Peek Teaser, Reveals Making-of Video
-Mon, 07 Dec 2026 11:35:55 GMT — https://animecorner.me/attack-on-titan-3-game-previews-new-opening-animation-by-mappa-in-sneak-peek-teaser-reveals-making-of-video/
-
-Attack on Titan 3 game revealed a sneak peek preview of its newly produced opening animation by studio MAPPA ahead of its December 10 launch.
-
-### Because I, the True Saint, was Banished, that Country is Done For Anime Reveals Key Visual, Main Trailer, Additional Cast, Theme Songs
-Mon, 07 Dec 2026 10:06:05 GMT — https://animecorner.me/because-i-the-true-saint-was-banished-that-country-is-done-for-anime-reveals-key-visual-main-trailer-additional-cast-theme-songs/
-
-Because I, the True Saint, was Banished, that Country is Done For anime revealed&hellip;
-
-### CARDFIGHT!! VANGUARD VeilLift Anime Reveals Key Visual, Trailer, Cast, Theme Songs
-Mon, 07 Dec 2026 08:27:16 GMT — https://animecorner.me/cardfight-vanguard-veillift-anime-reveals-key-visual-trailer-cast-theme-songs/
-
-CARDFIGHT!! VANGUARD VeilLift anime revealed a key visual and trailer along with the voice&hellip;
-
-### Captains Join the Fight in Black Clover Season 2 Episode 11 Preview
-Mon, 07 Dec 2026 03:09:28 GMT — https://animecorner.me/captains-join-the-fight-in-black-clover-season-2-episode-11-preview/
-
-Black Clover Season 2 has released preview images and synopsis for Episode 11 (Episode 181 overall) ahead of its December 12 premiere.
-
-### Frieren Manga Creator Draws Maomao Illustration for The Apothecary Diaries Film Ahead of Premiere
-Mon, 07 Dec 2026 03:04:01 GMT — https://animecorner.me/frieren-manga-creator-draws-maomao-illustration-for-the-apothecary-diaries-film-ahead-of-premiere/
-
-Frieren: Beyond the Journey's End creator Tsukasa Abe drew a special support illustration of Maomao for The Apothecary Diaries: The Late Lady’s Treasure.
-
-### Manga Mavericks Books Announces Two New Manga Licenses at Anime Frontier 2026
-Sun, 06 Dec 2026 20:30:58 GMT — https://animecorner.me/manga-mavericks-books-announces-two-new-manga-licenses-at-anime-frontier-2026/
-
-North American manga publisher Manga Mavericks Books announced two new manga licenses during its&hellip;
-
-### Independent Manga Alliance Announces Give My Regards to Black Jack Print Release Plans, Two Distribution Deals
-Sun, 06 Dec 2026 20:13:53 GMT — https://animecorner.me/independent-manga-alliance-announces-give-my-regards-to-black-jack-print-release-plans-two-distribution-deals/
-
-The Independent Manga Alliance (IMA) announced at Anime Frontier 2026 that it plans to&hellip;
-
 ## MyAnimeList News
+
+### Jun Maeda, Creator of Kanon and Clannad , Dies at 51
+Tue, 08 Dec 2026 02:10:19 -0800 — https://myanimelist.net/news/75033704?_location=rss
+
+Jun Maeda, the acclaimed writer, lyricist, and composer best known for his work on visual novels such as Kanon, Air, Clannad, and Little Busters!, died on November 28 due to pharyngeal cancer. He was 51. Visual Arts announced the news on Tuesday, stating that Maeda had been receiving treatment for a pharyngeal cancer. According to the announcement, his funeral was held privately with only close relatives in attendance, while a memorial service is planned for a later date. "All of us at Visu...
+
+### Spirit Circle Reveals Additional Cast, Staff, Opening Theme, Second Promo
+Tue, 08 Dec 2026 01:44:42 -0800 — https://myanimelist.net/news/75033653?_location=rss
+
+The official website for the television anime adaptation of Satoshi Mizukami s Spirit Circle manga revealed the additional cast, staff, main visual (pictured), opening theme, and second promotional video on Tuesday. The anime is scheduled to premiere on Tokyo MX on December 27 at 6 p.m., with a total of 18 episodes. The first seven episodes will air consecutively as a three-hour special, followed by broadcasts on BS12, Sun TV, and other stations. Episodes 8 onward will begin airing and stre...
 
 ### Light Novel Sekigan Sekiwan Sekkyaku no Majutsushi Receives Anime Adaptation
 Mon, 07 Dec 2026 19:59:29 -0800 — https://myanimelist.net/news/75032944?_location=rss
 
 Publishing company TO Books announced an anime adaptation of Suzusuke s Sekigan Sekiwan Sekkyaku no Majutsushi: Mori no Koya ni Komotteitara Haya 2000-nen. Kizukeba Majin to Yobareteita. Boku wa Tada Majutsu no Tankyuu wo Shitai dake nanoni (The One-Eyed, One-Armed, One-Legged Sorcerer) light novel on Tuesday, revealing an announcement visual (pictured above). Suzusuke originally began writing the fantasy novel on the Shousetsuka ni Narou website in October 2021, with the series also publi...
 
-### Zatsuyou Fuyo Jutsushi ga Jibun no Saikyou ni Kizuku made Reveals Additional Cast, Ending Theme, Third Promo
+### Zatsuyou Fuyo Jutsushi ga Jibun no Saikyou ni Kizuku made Reveals Additional Cast, Staff, Ending Theme, Third Promo
 Mon, 07 Dec 2026 18:22:01 -0800 — https://myanimelist.net/news/75032712?_location=rss
 
-The official website of the Zatsuyou Fuyo Jutsushi ga Jibun no Saikyou ni Kizuku made (Magical Buffs: The Support Caster Is Stronger Than He Realized!) television anime revealed additional cast, the ending theme, and a third promotional video on Tuesday. The anime series adapting Haka Tokura and Shin Arakawa s action fantasy manga is scheduled to premiere on January 4 at 10:00 p.m. on Tokyo MX, followed by BS11, Hokkaido Broadcasting, and other stations. Cast Laura: Iori Noguchi (=LOVE) (Y...
+The official website of the Zatsuyou Fuyo Jutsushi ga Jibun no Saikyou ni Kizuku made (Magical Buffs: The Support Caster Is Stronger Than He Realized!) television anime revealed additional cast, staff, the ending theme, and a third promotional video on Tuesday. The anime series adapting Haka Tokura and Shin Arakawa s action fantasy manga is scheduled to premiere on January 4 at 10:00 p.m. on Tokyo MX, followed by BS11, Hokkaido Broadcasting, and other stations. Cast Laura: Iori Noguchi (=L...
 
 ### Wanpaku! Touken Ranbu Unveils Cast Members, First Promo
 Mon, 07 Dec 2026 16:55:44 -0800 — https://myanimelist.net/news/75032533?_location=rss
@@ -165,29 +175,19 @@ Sun, 06 Dec 2026 17:06:48 -0800 — https://myanimelist.net/news/75028247?_locat
 
 The official website for the television anime adaptation of Keigo Shinzou s Hirayasumi manga revealed additional staff members and the main promotional video on Monday. The anime is scheduled to premiere on January 9 at 11:45 p.m. on NHK General TV. Staff Color Design: niko＊miko (Dark Machine: The Animation), Kanako Hayakawa CG Director: Satoi Inami (Dead Dead Demons Dededede Destruction) Director of Photography: Teppei Satou (Yubisaki to Renren) Editing: Masayuki Kurosawa (Seihantai na Kim...
 
-### Kininatteru Hito ga Otoko ja Nakatta Reveals Additional Staff, Ending Theme, Main Promo
-Sun, 06 Dec 2026 03:29:31 -0800 — https://myanimelist.net/news/75025679?_location=rss
-
-The livestream event for the television anime adaptation of Sumiko Arai s Kininatteru Hito ga Otoko ja Nakatta (The Guy She Was Interested in Wasn t a Guy at All) manga revealed additional staff, ending theme, and the main promotional video on Sunday. The anime is scheduled to premiere on January 8 at 11:00 p.m. on NTV s Friday Anime Night timeslot. Staff Design Works: Ukia, Akane Idota (Mahou Shoujo Lyrical Nanoha EXCEEDS: Gun Blaze Vengeance sub-character design), Natsumi Yamash...
-
 ## Otaku USA
 
 _Nothing in the last 48 hours._
 
 ## Anime UK News
 
+### Violence Voyager Review
+Tue, 08 Dec 2026 10:00:54 +0000 — https://animeuknews.net/2026/12/violence-voyager-review/
+
+This isn't just animation. This is Ujicha's concept of Geki-mation.
+
 ### Sailor Moon Season 2 Blu-Ray Steelbook Review
 Mon, 07 Dec 2026 10:00:34 +0000 — https://animeuknews.net/2026/12/sailor-moon-season-2-blu-ray-steelbook-review/
 
 The second season of the magical girl anime has pacing issues and a plot point still hated by the fans to this day, but its character-centric episodes, well written villains and emotional moments make up for them.
-
-### ChaO Review
-Sun, 06 Dec 2026 17:00:56 +0000 — https://animeuknews.net/2026/12/chao-review/
-
-ChaO has been seven years in the making, and with luscious visuals that mix hand-drawn and computer assisted imagery in a really dazzling way, I’m glad they took the time, but what about the actual story?
-
-### Scotland Loves Anime 2026
-Sun, 06 Dec 2026 10:00:17 +0000 — https://animeuknews.net/2026/12/scotland-loves-anime-2026/
-
-This November, Scotland Loves Anime returned to Glasgow, Edinburgh and London to enthral audiences with a new batch of anime films. We were there to check out what was hot and what was not, and to give you a rundown on the films you should be keeping an eye on next year!
 
