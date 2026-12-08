@@ -1,0 +1,34 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1200 900" width="1200" height="900" role="img" aria-label="RuneScape's Vulkan beta has to leave the look alone">
+  <defs>
+    <linearGradient id="bg" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0%" stop-color="#18011F"/>
+      <stop offset="55%" stop-color="#1E2547"/>
+      <stop offset="100%" stop-color="#2E6BA8"/>
+    </linearGradient>
+    <linearGradient id="accent" x1="0" y1="0" x2="1" y2="0">
+      <stop offset="0%" stop-color="#5FA8FF"/>
+      <stop offset="100%" stop-color="#A6D8FF"/>
+    </linearGradient>
+  </defs>
+
+  <rect width="1200" height="900" fill="url(#bg)"/>
+
+  <g stroke="#FFFFFF" stroke-opacity="0.06" stroke-width="1">
+    <path d="M0 640H1200M0 700H1200M0 760H1200M0 820H1200M0 880H1200"/>
+    <path d="M120 620V900M320 620V900M520 620V900M720 620V900M920 620V900"/>
+  </g>
+
+  <g font-family="Arial, Helvetica, sans-serif" text-anchor="start">
+    <text x="80" y="145" font-size="28" letter-spacing="6" fill="#FFFFFF" fill-opacity="0.6" font-weight="bold">RUNESCAPE ENGINE BETA</text>
+
+    <text x="80" y="325" font-size="150" font-weight="900" fill="#FFFFFF">OpenGL</text>
+    <text x="80" y="470" font-size="150" font-weight="900" fill="url(#accent)">to Vulkan</text>
+
+    <text x="80" y="548" font-size="40" fill="#FFFFFF" fill-opacity="0.85">and Gielinor has to look the same</text>
+  </g>
+
+  <g stroke="#FFFFFF" stroke-width="4" fill="none" stroke-opacity="0.5">
+    <path d="M880 700 L960 655 L1040 700 L1040 790 L960 835 L880 790 Z"/>
+    <path d="M960 655 L960 745 M960 745 L880 790 M960 745 L1040 790"/>
+  </g>
+</svg>
