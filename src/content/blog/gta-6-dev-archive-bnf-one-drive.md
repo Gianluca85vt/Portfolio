@@ -43,6 +43,11 @@ French newspaper, and the rest of us are reading a press line.
 
 ## The library already had the game
 
+<figure>
+  <img src="/img/blog/gta-6-dev-archive-bnf-one-drive/shot-01.jpg" loading="lazy" width="1440" height="810" alt="" />
+  <figcaption>Bibliothèque nationale de France, site François-Mitterrand. Photo Arthur Weidmann, CC BY-SA, via Wikimedia Commons</figcaption>
+</figure>
+
 This is the part that got lost in a week of "GTA next to Voltaire" headlines.
 The BnF has been collecting video games since 1992, when French legal deposit
 was extended to electronic documents, and the figure the French book trade
