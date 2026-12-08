@@ -1,0 +1,27 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1200 900" width="1200" height="900" role="img" aria-label="Professor Layton and the New World of Steam adds a new puzzle every day until December 2027">
+  <defs>
+    <linearGradient id="bg" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0%" stop-color="#18011F"/>
+      <stop offset="55%" stop-color="#3A0F1E"/>
+      <stop offset="100%" stop-color="#D6294E"/>
+    </linearGradient>
+  </defs>
+
+  <rect width="1200" height="900" fill="url(#bg)"/>
+
+  <g stroke="#FFFFFF" stroke-opacity="0.05" stroke-width="2">
+    <path d="M0 170H1200M0 230H1200M0 290H1200"/>
+  </g>
+
+  <g font-family="Arial, Helvetica, sans-serif" text-anchor="middle">
+    <text x="600" y="150" font-size="26" letter-spacing="6" fill="#FFFFFF" fill-opacity="0.55"
+          font-weight="bold">PROFESSOR LAYTON</text>
+
+    <text x="600" y="300" font-size="150" font-weight="900" fill="#FFFFFF">1 A DAY</text>
+    <text x="600" y="375" font-size="44" font-weight="900" fill="#FFFFFF" fill-opacity="0.92">UNTIL DECEMBER 2027</text>
+
+    <text x="600" y="440" font-size="26" fill="#FFFFFF" fill-opacity="0.55" font-weight="bold">
+      SWITCH / SWITCH 2 / PS5 / PC &#183; 9 DECEMBER 2026
+    </text>
+  </g>
+</svg>
