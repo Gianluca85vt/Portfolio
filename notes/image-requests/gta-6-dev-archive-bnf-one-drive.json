@@ -1,0 +1,10 @@
+{
+  "slug": "gta-6-dev-archive-bnf-one-drive",
+  "urls": [
+    "https://commons.wikimedia.org/wiki/Special:FilePath/Biblioth%C3%A8que_Mitterrand_Mai_2022.jpg",
+    "https://commons.wikimedia.org/wiki/Special:FilePath/Biblioth%C3%A8que_nationale_de_France_site_Fran%C3%A7ois-Mitterrand.jpg"
+  ],
+  "credit": "Bibliothèque nationale de France, site François-Mitterrand. Photo Arthur Weidmann, CC BY-SA, via Wikimedia Commons",
+  "comparison": false,
+  "notes": "No official Steam page exists for GTA 6 (the listing found by search, app 2869070, is a confirmed fake and was pulled), so there is no steamAppId. Rockstar publishes no press assets for the BnF deposit and the BnF's own building photography is credited to the architect with unclear reuse terms, so the cover is a free-licence Commons photograph of the François-Mitterrand site that now holds the drive. Special:FilePath is used rather than a guessed upload.wikimedia.org hash path. Second URL is a fallback and may not resolve. No video: searched for BnF and mk2 Bibliothèque exhibition footage and for Rockstar archive coverage, and the only GTA 6 videos available are the 2023 trailer and the August 2026 Extended Look, neither of which relates to this deposit."
+}
