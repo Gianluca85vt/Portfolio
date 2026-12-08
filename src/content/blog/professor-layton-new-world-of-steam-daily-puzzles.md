@@ -3,7 +3,7 @@ title: "Layton's New World of Steam: a puzzle a day"
 date: 2026-12-08
 category: Games
 excerpt: Level-5 ships the series' biggest puzzle count on 9 December, then one new puzzle a day until December 2027. Someone has to author all of them.
-cover: /img/blog/professor-layton-new-world-of-steam-daily-puzzles/cover.svg
+cover: /img/blog/professor-layton-new-world-of-steam-daily-puzzles/shot-01.jpg
 sources:
   - outlet: Steam (LEVEL5 store page)
     url: https://store.steampowered.com/app/3384600/Professor_Layton_and_the_New_World_of_Steam/
