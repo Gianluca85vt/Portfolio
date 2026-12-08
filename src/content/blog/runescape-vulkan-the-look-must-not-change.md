@@ -33,6 +33,11 @@ gets no trailer.
 
 ## What OpenGL was doing to the frame times
 
+<figure>
+  <img src="/img/blog/runescape-vulkan-the-look-must-not-change/shot-02.jpg" loading="lazy" width="1440" height="810" alt="" />
+  <figcaption>Jagex, via the official RuneScape Steam page</figcaption>
+</figure>
+
 Jagex's own explanation, in the TekTalk post that trailed the beta, is
 blunter than most studios manage: the stuttering players have complained
 about for years comes down to OpenGL's threading model not being up to the
