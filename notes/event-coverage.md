@@ -95,7 +95,7 @@ it once the round-up is published.
 
 | Event | Starts (Italian time) | Round-up due | Preview | Round-up |
 |---|---|---|---|---|
-| _(nothing scheduled)_ | | | | |
+| The Game Awards 2026 | Thu 10 Dec, 01:30 (Fri 11 Dec, Italian time) | Fri 11 Dec, 06:00 | [done](/blog/game-awards-2026-preview/) | owed |
 
 The 8 September Zelda 40th Anniversary Direct was covered by a round-up only.
 The preview never ran, which is the gap this file exists to close.
