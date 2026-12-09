@@ -32,6 +32,11 @@ Anyone who has built an asset pipeline knows that shape. Master, derivative, del
 
 ## The part of the pitch that holds
 
+<figure>
+  <img src="/img/blog/kodak-microfilm-restart-3d-archive/shot-02.jpg" loading="lazy" width="1440" height="810" alt="" />
+  <figcaption>University of Illinois History, Philosophy and Newspaper Library, and Wroclaw University Library, via Wikimedia Commons</figcaption>
+</figure>
+
 Kodak's argument is that film cannot be altered or deleted and needs no software updates, hardware migrations or constant power. That last clause is the one worth sitting with. A digital archive is a recurring bill and a recurring chore: it lives exactly as long as somebody keeps paying for the storage and keeps moving the bytes forward, one LTO generation to the next, one filesystem to the next, one cloud contract to the next. Film in a box in a cold room costs nothing to not read. That asymmetry is real, and it is the strongest thing on the sheet.
 
 The rest is softer. "Cyber-attack proof" describes any medium with no network interface, which is true and tells you little. The 500-year figure is a manufacturer number — properly stored silver-gelatin film is genuinely long-lived, and preservation practice accepts only silver-gelatin for archival work, but five centuries is an extrapolation from accelerated ageing tests. Nobody has a 500-year-old reel to check it against.
