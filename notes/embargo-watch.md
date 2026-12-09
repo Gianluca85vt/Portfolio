@@ -1,4 +1,4 @@
-# Review radar — updated 2026-12-08
+# Review radar — updated 2026-12-09
 
 Built by `scripts/harvest-embargoes.mjs` from Steam's upcoming releases,
 sorted by date and filtered to titles priced at €25 or more. That price line is
@@ -20,10 +20,8 @@ Games only. Film and television still come from `notes/feeds/film-tv.md`.
 
 | Title | Publisher | Release | Away | Reviews from | Price |
 |---|---|---|---|---|---|
-| A-Train 9 PRIME LINE | ARTDINK, KOMODO | 2026-12-09 | 1d | 2026-12-08 | €69.99 |
-| Attack on Titan 3 / A.O.T. 3 | KOEI TECMO GAMES CO., LTD. | 2026-12-09 | 1d | 2026-12-08 | €69.99 |
-| Professor Layton and the New World of Steam | LEVEL5 Inc. | 2026-12-09 | 1d | 2026-12-08 | €64.99 |
-| STAGE TOUR | RedOctane Games | 2026-12-10 | 2d | 2026-12-09 | €39.99 |
+| Attack on Titan 3 / A.O.T. 3 | KOEI TECMO GAMES CO., LTD. | 2026-12-09 | today | 2026-12-08 | €69.99 |
+| STAGE TOUR | RedOctane Games | 2026-12-10 | 1d | 2026-12-09 | €39.99 |
 
 ## Further out, within 14 days
 
@@ -31,7 +29,7 @@ _Nothing else dated in the window._
 
 ---
 
-*1350 upcoming titles scanned, 1269 with a firm date inside
-14 days, 4 above the price line. Titles showing
+*1300 upcoming titles scanned, 1200 with a firm date inside
+14 days, 2 above the price line. Titles showing
 "Q4 2026" or "To be announced" are dropped: a quarter says nothing about when
 reviews arrive.*

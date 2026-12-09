@@ -1,4 +1,4 @@
-# Source feeds — harvested 2026-12-08T19:46:25.494Z
+# Source feeds — harvested 2026-12-09T18:26:18.946Z
 
 Fetched by GitHub Actions, which is not behind the writer's egress proxy.
 One file per category. Each item is what the publisher syndicates in its
@@ -16,7 +16,7 @@ Already aired, so a round-up rather than a preview:
 - Eurogamer — Leaked Star Wars KOTOR remake screenshots appear ahead of rumoured Game Awards reveal
 - Eurogamer — Despite being mostly overlooked at The Game Awards, Capcom has just announced Onimusha: Way of the Sword has passed 2 million sales
 - GamesIndustry.biz — BAFTA Game Awards longlist includes Horses, Mixtape, Big Walk and Galactic Racer alongside GTA 6 and Ocarina of Time
-- Push Square — Feature: 15 PS5 Predictions for The Game Awards 2026
+- Push Square — Hideo Kojima s OD Locked for The Game Awards, But Will It Come to PS5?
 
 > **A dated showcase gets two articles, not one.** A preview before it
 > airs, carrying the stream link and the start time in Italian time, and a
@@ -38,13 +38,13 @@ silently skipping it.
 
 ## Feeds
 
-- [Games](games.md) — 95 items
+- [Games](games.md) — 97 items
 - [Tech](tech.md) — 82 items
 - [3D](3d.md) — 18 items
-- [AI](ai.md) — 5 items
-- [Manga](manga.md) — 35 items
+- [AI](ai.md) — 9 items
+- [Manga](manga.md) — 36 items
 - [Film & TV](film-tv.md) — 68 items
 
-Total: 303 items.
+Total: 310 items.
 
-Feeds that did not answer: VentureBeat AI (HTTP 429).
+Feeds that did not answer: CGChannel (The operation was aborted due to timeout), VentureBeat AI (HTTP 429).

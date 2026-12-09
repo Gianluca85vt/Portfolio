@@ -1,6 +1,16 @@
-# AI — harvested 2026-12-08T19:46:25.494Z
+# AI — harvested 2026-12-09T18:26:18.946Z
 
 ## OpenAI
+
+### How Mazda and OpenAI are rethinking automotive design with Astra
+Wed, 09 Dec 2026 16:00:00 GMT — https://openai.com/index/mazda-openai-automotive-design-astra
+
+Mazda and OpenAI explore AI agents for automotive design, using simulations to test crash components, improve aerodynamics, and inform future research.
+
+### Scaling a coordinated response to critical vulnerabilities
+Tue, 08 Dec 2026 18:00:00 GMT — https://openai.com/index/vulnerability-response-with-ai
+
+Learn how OpenAI uses Codex to coordinate vulnerability response, assess risks across software products, and test defenses before patches are available.
 
 ### Perplexity builds and secures AI search with Codex and Daybreak
 Tue, 08 Dec 2026 08:00:00 GMT — https://openai.com/business/customer-stories/perplexity-builds-and-secures-codex
@@ -14,11 +24,17 @@ Millennium is expanding access to ChatGPT and Codex under a multiyear agreement.
 
 ## Hugging Face
 
+### Agents That Wake Up: How CUGA Listens, Acts and Reports Back
+Wed, 09 Dec 2026 17:04:49 GMT — https://huggingface.co/blog/ibm-research/cuga-agents-that-wake-up
+
+### Can Your Agent's Memory Find the Answer? Introducing recall-eval
+Wed, 09 Dec 2026 00:00:00 GMT — https://huggingface.co/blog/recall-eval
+
+### SPECTER3: Embeddings for scientific search and patent retrieval
+Tue, 08 Dec 2026 20:06:21 GMT — https://huggingface.co/blog/allenai/specter3
+
 ### Post-quantum SSH on the Hub
 Tue, 08 Dec 2026 00:00:00 GMT — https://huggingface.co/blog/ssh-post-quantum
-
-### Harness Adapters for All, Now!
-Mon, 07 Dec 2026 00:00:00 GMT — https://huggingface.co/blog/harness-adapters-for-all
 
 ## Google DeepMind
 
