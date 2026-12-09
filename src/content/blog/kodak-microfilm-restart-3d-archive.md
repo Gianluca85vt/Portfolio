@@ -51,7 +51,7 @@ Nothing a 3D department makes works like that.
 
 A .max from 2009 is a set of instructions for a program you can no longer install. A Substance graph is pinned to a version whose licence server has moved on. A Houdini setup can rest on a plugin whose author stopped answering email in 2017. A face rig built against a DCC's constraint system stops meaning much two majors after that system was rewritten. The bytes are fine. The thing that could read them is gone. GIMP came round to a version of this eventually: [a project format only one program can open](/blog/gimp-retiring-xcf-new-project-file-format/) is a dependency with an expiry date.
 
-It is also why [Rockstar's development archive arriving at the Bibliothèque nationale de France as a single drive](/blog/gta-6-dev-archive-bnf-one-drive/) is half a solution. The library has legal deposit, a preservation mandate and a cold room. What it cannot promise is that the formats on that drive still open in 2076.
+The decomp scene is this problem turned into a hobby. It took six and a half years of reverse engineering to get [C source that rebuilds the 1997 GoldenEye 007 ROM byte for byte](/blog/goldeneye-007-decompiled-what-it-reveals/), because the shipped cartridge outlived the toolchain that made it. The artefact survived. Everything upstream of it had to be reconstructed by hand.
 
 ## The formats that survive are the stupid ones
 
