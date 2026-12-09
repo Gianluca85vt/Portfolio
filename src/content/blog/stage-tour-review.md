@@ -37,9 +37,10 @@ draft: true
 ---
 
 RedOctane's name was on the first two Guitar Hero games. Activision bought the
-company in 2006, the plastic-instrument business burned itself out over the
-five years that followed, and the genre has been waiting ever since for someone
-to pick the guitars back up. A studio trading under that name ships *Stage
+company in 2006, the plastic-instrument boom burned itself out by the end of
+that decade, and the last two serious attempts at it — Rock Band 4 and Guitar
+Hero Live — both arrived in October 2015 and found the audience gone. A studio
+trading under that name ships *Stage
 Tour* on **10 December 2026** — PS5, Xbox Series, Switch 2, and PC on both
 Steam and Epic, at €39.99. More than ninety licensed songs at launch. Gibson,
 Epiphone and Kramer guitars on the title screen, which is a licensing
