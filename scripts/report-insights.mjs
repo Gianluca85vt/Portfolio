@@ -385,7 +385,7 @@ export function insights(d, { today = new Date() } = {}) {
     if (missing > 0) {
       findings.push({
         title: 'Articoli non arrivati sui social',
-        body: `${num(missing)} dei pezzi usciti in questa finestra non risultano pubblicati su Facebook e Instagram.`,
+        body: `${num(missing)} dei pezzi usciti in questa finestra non risultano pubblicati sui social (Facebook e Bluesky).`,
       });
     }
 

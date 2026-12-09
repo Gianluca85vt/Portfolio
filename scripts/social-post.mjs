@@ -1,22 +1,16 @@
 /**
- * Posts a published article to the Facebook Page and to Instagram.
+ * Posts a published article to the Facebook Page and to Bluesky.
  *
  *   node scripts/social-post.mjs <slug> [<slug>...]
  *
- * Needs META_PAGE_ID, META_IG_USER_ID and META_PAGE_TOKEN in the environment.
- * The token is a Page token derived from a long-lived user token, so it does
- * not expire; nothing here ever prints it.
+ * Needs META_PAGE_ID and META_PAGE_TOKEN in the environment. The token is a
+ * Page token derived from a long-lived user token, so it does not expire;
+ * nothing here ever prints it.
  *
- * Instagram briefly got a single daily carousel instead of a post per article.
- * The engagement argument for that was sound and the feed it produced was not:
- * every carousel opened on the same template with the day's headlines set in
- * the same places, so the grid became a column of near-identical cards. Article
- * covers vary; a digest layout does not.
- *
- * So the feed goes back to one post per article, where the artwork is different
- * every time, and the digest moves to Stories — see scripts/social-digest.mjs.
- * A story expires in a day, which is the right home for something that looks
- * the same every evening on purpose.
+ * Articles no longer go to Instagram: Gianluca asked for that on 9 December
+ * 2026. The Instagram leg and the portrait card drawn for it are gone; older
+ * entries in the ledger keep their `instagram` ids as a record. What reaches
+ * Instagram now is what he posts there himself, the weekly Reel included.
  */
 import { readFile, writeFile } from 'node:fs/promises';
 import { join } from 'node:path';
@@ -25,13 +19,11 @@ import { tagged } from '../src/lib/utm.ts';
 import { blueskyConfigured, postToBluesky } from './bluesky.mjs';
 
 const GRAPH = 'https://graph.facebook.com/v26.0';
-const REPO = 'Gianluca85vt/Portfolio';
 const SITE = 'https://www.gianlucascattarella.it';
 const LEDGER = 'notes/social-posted.json';
 
-// Modest and specific. A wall of thirty tags reads as a bot, and since December
-// 2025 Instagram refuses more than five on a post or a Reel anyway. Kept in one
-// file because the evening Reel caption, written on the site, uses the same set.
+// Modest and specific: a wall of thirty tags reads as a bot. Kept in one file
+// because the Reel captions, written elsewhere, use the same set.
 const TAGS = JSON.parse(await readFile(new URL('../src/data/social-tags.json', import.meta.url), 'utf8'));
 
 function frontmatter(text) {
@@ -65,16 +57,6 @@ async function graph(path, body) {
   return json;
 }
 
-async function graphGet(path, params = {}) {
-  const qs = new URLSearchParams({ ...params, access_token: process.env.META_PAGE_TOKEN });
-  const res = await fetch(`${GRAPH}/${path}?${qs}`);
-  const json = await res.json().catch(() => ({}));
-  if (!res.ok || json.error) throw new Error(`${path} -> ${json.error?.message ?? res.status}`);
-  return json;
-}
-
-const sleep = (ms) => new Promise((r) => setTimeout(r, ms));
-
 async function postToFacebook(article) {
   const tags = (TAGS[article.category] ?? []).join(' ');
   // Facebook shows the whole thing and its links are clickable, so the summary
@@ -92,39 +74,6 @@ async function postToFacebook(article) {
   });
 }
 
-async function postToInstagram(article) {
-  const tags = (TAGS[article.category] ?? []).join(' ');
-  // The card already carries the headline and the summary, so the caption does
-  // not repeat them — it points at the blog (Instagram makes no link
-  // clickable, hence "link in bio") and carries the hashtags.
-  const caption = [
-    article.title,
-    '',
-    'Read the full piece on the blog — link in bio.',
-    '',
-    tags,
-  ].join('\n');
-
-  const container = await graph(`${process.env.META_IG_USER_ID}/media`, {
-    image_url: article.cardUrl,
-    caption,
-  });
-
-  // Instagram fetches and transcodes the image before it can be published. For
-  // a single JPEG this is usually done on the first check, but publishing a
-  // container that is still IN_PROGRESS fails, so wait for it to say so.
-  for (let i = 0; i < 12; i += 1) {
-    const { status_code: status } = await graphGet(container.id, { fields: 'status_code' });
-    if (status === 'FINISHED') break;
-    if (status === 'ERROR' || status === 'EXPIRED') {
-      throw new Error(`Instagram rejected the container: ${status}`);
-    }
-    await sleep(2500);
-  }
-
-  return graph(`${process.env.META_IG_USER_ID}/media_publish`, { creation_id: container.id });
-}
-
 async function readLedger(root) {
   try {
     return JSON.parse(await readFile(join(root, LEDGER), 'utf8'));
@@ -137,7 +86,7 @@ async function main() {
   const root = process.cwd();
   const slugs = process.argv.slice(2);
 
-  for (const name of ['META_PAGE_ID', 'META_IG_USER_ID', 'META_PAGE_TOKEN']) {
+  for (const name of ['META_PAGE_ID', 'META_PAGE_TOKEN']) {
     if (!process.env[name]) {
       console.error(`${name} is not set — nothing posted.`);
       process.exit(1);
@@ -156,7 +105,7 @@ async function main() {
     const source = await readFile(join(root, 'src/content/blog', `${slug}.md`), 'utf8');
 
     // A second guard behind the workflow's own filter. Posting an unapproved
-    // draft to two networks is not something to leave to one grep.
+    // draft is not something to leave to one grep.
     if (/^draft:\s*true/m.test(source)) {
       console.log(`skip ${slug} — still a draft`);
       continue;
@@ -174,7 +123,6 @@ async function main() {
       category: data.category ?? 'Games',
       slug,
       url: `${SITE}/blog/${slug}/`,
-      cardUrl: `https://raw.githubusercontent.com/${REPO}/main/public/img/blog/${slug}/social.jpg`,
     };
 
     const record = { at: new Date().toISOString() };
@@ -188,17 +136,8 @@ async function main() {
       console.log(`::warning::facebook failed for ${slug}: ${err.message}`);
     }
 
-    try {
-      const ig = await postToInstagram(article);
-      record.instagram = ig.id;
-      console.log(`instagram ${slug} -> ${ig.id}`);
-    } catch (err) {
-      record.instagramError = String(err.message);
-      console.log(`::warning::instagram failed for ${slug}: ${err.message}`);
-    }
-
-    // Bluesky last, and on its own: a bad day there must not cost the other
-    // two. Skipped quietly until its handle and app password are set.
+    // Bluesky on its own: a bad day there must not cost Facebook, or the other
+    // way round. Skipped quietly until its handle and app password are set.
     if (blueskyConfigured()) {
       try {
         const cover = data.cover && !data.cover.endsWith('.svg') ? join(root, 'public', data.cover) : null;
@@ -212,7 +151,7 @@ async function main() {
 
     // Only a slug that reached at least one network is written down, so a run
     // where every network failed can be retried.
-    if (record.facebook || record.instagram || record.bluesky) {
+    if (record.facebook || record.bluesky) {
       ledger[slug] = record;
       changed = true;
     }

@@ -1,4 +1,4 @@
-name: Published articles — post to Facebook and Instagram
+name: Published articles — post to Facebook and Bluesky
 
 # Fires on the same push that publishes an article, not on the schedule that
 # writes them. The daily routine only ever produces `draft: true`; an article
@@ -96,12 +96,12 @@ jobs:
 
             slug=$(basename "$file" .md)
 
-            # And skip anything already posted, here rather than four steps
-            # later inside the poster. An edit to old articles — a title
-            # rewrite, a typo fix — changes dozens of published files at once,
-            # and without this the job installs a browser, redraws dozens of
-            # cards and commits them, all to discover the ledger had every slug
-            # already. One SEO pass over the archive did exactly that.
+            # And skip anything already posted, here rather than later inside
+            # the poster. An edit to old articles — a title rewrite, a typo
+            # fix — changes dozens of published files at once, and without
+            # this the job would redraw the preview and commit it, all to
+            # discover the ledger had every slug already. One SEO pass over
+            # the archive did exactly that.
             if [ -f notes/social-posted.json ] && \
                grep -q "\"$slug\"[[:space:]]*:" notes/social-posted.json; then
               echo "skip $slug — already posted"
@@ -118,15 +118,9 @@ jobs:
         if: steps.pick.outputs.slugs != ''
         run: npm install sharp --no-save
 
-      - name: Draw the portrait cards
-        if: steps.pick.outputs.slugs != ''
-        env:
-          SLUGS: ${{ steps.pick.outputs.slugs }}
-        run: |
-          set -euo pipefail
-          for slug in $SLUGS; do
-            node scripts/social-card.mjs "$slug"
-          done
+      # No portrait card any more: it was the Instagram post, and articles
+      # stopped going to Instagram on 9 December 2026. Facebook reads its
+      # preview from the page and Bluesky uploads the cover.
 
       # The link preview for /blog/ itself, redrawn here because this is the
       # step that knows something just went live. It carries the three newest
@@ -137,7 +131,7 @@ jobs:
         if: steps.pick.outputs.slugs != ''
         run: node scripts/social-card.mjs --blog
 
-      - name: Commit the cards
+      - name: Commit the blog's link preview
         if: steps.pick.outputs.slugs != ''
         run: |
           set -euo pipefail
@@ -146,9 +140,9 @@ jobs:
 
           git add public/img/blog
           if git diff --cached --quiet; then
-            echo "no new cards"
+            echo "preview unchanged"
           else
-            git commit -m "Draw the social cards and the blog's link preview"
+            git commit -m "Redraw the blog's link preview"
             # Every push to main makes Vercel fetch the repository, even for a
             # commit its ignore step then skips. On 12 October the publish, this
             # commit and the ledger after it landed within a minute of each
@@ -163,7 +157,7 @@ jobs:
             # was not enough: this commit also redraws one shared picture, the
             # blog's link preview, and when two articles go live minutes apart
             # both runs redraw it. On 5 October the second rebase stopped on
-            # that file and the editorial never reached Facebook or Instagram.
+            # that file and the editorial never reached the networks.
             #
             # The preview shows the newest covers, and this run started from
             # the newer commit, so on a clash its copy wins: -X theirs, since
@@ -180,17 +174,9 @@ jobs:
               echo "push did not land, retrying ($attempt)"
               sleep $((RANDOM % 6 + 3))
             done
-            [ "$pushed" = 1 ] || { echo "::error::could not push the cards after four attempts"; exit 1; }
+            [ "$pushed" = 1 ] || { echo "::error::could not push the link preview after four attempts"; exit 1; }
             date +%s > "$RUNNER_TEMP/cards-pushed-at"
           fi
-
-      # Instagram fetches the image from a URL rather than accepting an upload,
-      # so the card has to be readable on the public internet before the post
-      # is created. Pushing first is what makes the raw.githubusercontent URL
-      # resolve; this pause is for GitHub's own CDN to catch up with the push.
-      - name: Let the raw URLs settle
-        if: steps.pick.outputs.slugs != ''
-        run: sleep 20
 
       # The post links to the article, and Facebook reads its preview from the
       # page at the moment the post is made. This job starts on the same push
@@ -234,7 +220,6 @@ jobs:
         if: steps.pick.outputs.slugs != ''
         env:
           META_PAGE_ID: ${{ secrets.META_PAGE_ID }}
-          META_IG_USER_ID: ${{ secrets.META_IG_USER_ID }}
           META_PAGE_TOKEN: ${{ secrets.META_PAGE_TOKEN }}
           # Bluesky is skipped until both are set (an app password, never the
           # account password).
@@ -262,8 +247,8 @@ jobs:
             # as lines. The posts have already gone out by now, so losing this
             # record would mean posting them a second time.
             cp notes/social-posted.json "$RUNNER_TEMP/ledger-ours.json"
-            git commit -m "Record the articles posted to Facebook and Instagram"
-            # Spaced from the cards push for the same reason as that one.
+            git commit -m "Record the articles posted to Facebook and Bluesky"
+            # Spaced from the preview push for the same reason as that one.
             since=$(cat "$RUNNER_TEMP/cards-pushed-at" 2>/dev/null || echo 0)
             left=$(( since + 75 - $(date +%s) ))
             if [ "$left" -gt 0 ]; then echo "spacing the push: waiting ${left}s"; sleep "$left"; fi
@@ -278,7 +263,7 @@ jobs:
               git reset -q --hard origin/main
               node scripts/merge-ledger.mjs "$RUNNER_TEMP/ledger-ours.json" notes/social-posted.json $SLUGS
               git add notes/social-posted.json
-              git commit -q -m "Record the articles posted to Facebook and Instagram" || true
+              git commit -q -m "Record the articles posted to Facebook and Bluesky" || true
               echo "ledger merged onto main, retrying ($attempt)"
               sleep $((RANDOM % 6 + 3))
             done

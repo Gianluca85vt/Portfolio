@@ -339,7 +339,7 @@ ${
     <div>
       <p style="margin:0 0 8px">
         <b>${ed.published}</b> articles published, <b>${ed.drafts}</b> waiting in drafts.
-        <b>${ed.inWindow.length}</b> went out in this window, of which <b>${ed.socialPosted}</b> reached Facebook and Instagram.
+        <b>${ed.inWindow.length}</b> went out in this window, of which <b>${ed.socialPosted}</b> reached Facebook or Bluesky.
         <b>${ed.svgCovers}</b> of ${ed.published} still carry a drawn cover rather than a photograph.
       </p>
       ${table(
