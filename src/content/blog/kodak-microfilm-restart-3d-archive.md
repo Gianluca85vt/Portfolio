@@ -33,8 +33,8 @@ Anyone who has built an asset pipeline knows that shape. Master, derivative, del
 ## The part of the pitch that holds
 
 <figure>
-  <img src="/img/blog/kodak-microfilm-restart-3d-archive/shot-02.jpg" loading="lazy" width="1440" height="810" alt="" />
-  <figcaption>University of Illinois History, Philosophy and Newspaper Library, and Wroclaw University Library, via Wikimedia Commons</figcaption>
+  <img src="/img/blog/kodak-microfilm-restart-3d-archive/shot-02.jpg" loading="lazy" width="1440" height="1080" alt="A Canon Microprinter 90 microfilm reader-printer in a library carrel, with an office chair pulled up to it" />
+  <figcaption>A Canon Microprinter 90 in a library reading room. The reel is the archive and this is the interpreter, which is the half that stops being manufactured. University of Illinois History, Philosophy and Newspaper Library, via Wikimedia Commons.</figcaption>
 </figure>
 
 Kodak's argument is that film cannot be altered or deleted and needs no software updates, hardware migrations or constant power. That last clause is the one worth sitting with. A digital archive is a recurring bill and a recurring chore: it lives exactly as long as somebody keeps paying for the storage and keeps moving the bytes forward, one LTO generation to the next, one filesystem to the next, one cloud contract to the next. Film in a box in a cold room costs nothing to not read. That asymmetry is real, and it is the strongest thing on the sheet.
