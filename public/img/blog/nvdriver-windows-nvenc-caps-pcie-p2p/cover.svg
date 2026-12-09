@@ -1,0 +1,37 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1200 900" width="1200" height="900" role="img" aria-label="nvdriver for Windows targets NVENC session caps and PCIe peer-to-peer, with no installable builds yet">
+  <defs>
+    <linearGradient id="bg" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0%" stop-color="#18011F"/>
+      <stop offset="55%" stop-color="#2C1247"/>
+      <stop offset="100%" stop-color="#7621B0"/>
+    </linearGradient>
+    <linearGradient id="accent" x1="0" y1="0" x2="1" y2="0">
+      <stop offset="0%" stop-color="#B600A8"/>
+      <stop offset="100%" stop-color="#7621B0"/>
+    </linearGradient>
+  </defs>
+
+  <rect width="1200" height="900" fill="url(#bg)"/>
+
+  <!-- faint PCIe lane grid -->
+  <g stroke="#FFFFFF" stroke-opacity="0.05" stroke-width="2">
+    <path d="M0 180H1200M0 360H1200M0 540H1200"/>
+    <path d="M200 0V900M400 0V900M600 0V900M800 0V900M1000 0V900"/>
+  </g>
+
+  <text x="80" y="140" font-family="Inter, Helvetica, Arial, sans-serif" font-size="30" font-weight="600" fill="#C9A6E8" letter-spacing="4">OPEN-SOURCE NVIDIA DRIVER</text>
+
+  <text x="80" y="300" font-family="Inter, Helvetica, Arial, sans-serif" font-size="150" font-weight="800" fill="#FFFFFF">NVENC</text>
+  <text x="80" y="440" font-family="Inter, Helvetica, Arial, sans-serif" font-size="150" font-weight="800" fill="#FFFFFF">+ PCIe P2P</text>
+
+  <rect x="80" y="486" width="420" height="8" fill="url(#accent)"/>
+
+  <text x="80" y="580" font-family="Inter, Helvetica, Arial, sans-serif" font-size="44" font-weight="500" fill="#E6D6F5">the two locks on the roadmap</text>
+
+  <g font-family="Inter, Helvetica, Arial, sans-serif" fill="#C9A6E8">
+    <text x="80" y="690" font-size="32" font-weight="600">0 installable builds &#183; support table blank, Maxwell to Rubin</text>
+    <text x="80" y="746" font-size="32" font-weight="600">display output: Phase 3 &#183; NVENC/NVDEC: Phase 4</text>
+  </g>
+
+  <text x="80" y="840" font-family="Inter, Helvetica, Arial, sans-serif" font-size="28" font-weight="500" fill="#8E6BAE">Backdrop &#183; 7 December 2026</text>
+</svg>

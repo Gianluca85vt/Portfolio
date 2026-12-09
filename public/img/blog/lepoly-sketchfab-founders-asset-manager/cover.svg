@@ -1,0 +1,22 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1200 900" width="1200" height="900" role="img" aria-label="lepoly: versioned 3D asset storage">
+  <defs>
+    <linearGradient id="bg" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0" stop-color="#18011F"/>
+      <stop offset="0.62" stop-color="#4A2000"/>
+      <stop offset="1" stop-color="#BE4C00"/>
+    </linearGradient>
+  </defs>
+  <rect width="1200" height="900" fill="url(#bg)"/>
+  <g font-family="Helvetica, Arial, sans-serif" fill="#FFD79A">
+    <text x="90" y="150" font-size="34" letter-spacing="6" opacity="0.85">3D · PIPELINE</text>
+    <text x="90" y="300" font-size="150" font-weight="700" fill="#FFFFFF">lepoly</text>
+    <text x="90" y="392" font-size="52" fill="#FFFFFF" opacity="0.95">versioned 3D files,</text>
+    <text x="90" y="462" font-size="52" fill="#FFFFFF" opacity="0.95">with a visual diff</text>
+  </g>
+  <g font-family="monospace" font-size="30" fill="#FFD79A" opacity="0.55">
+    <text x="92" y="600">tree_final_v3.blend</text>
+    <text x="92" y="650">tree_final_v3b.blend</text>
+    <text x="92" y="700">tree_final_USE-THIS.blend</text>
+  </g>
+  <rect x="90" y="520" width="150" height="4" fill="#BE4C00"/>
+</svg>

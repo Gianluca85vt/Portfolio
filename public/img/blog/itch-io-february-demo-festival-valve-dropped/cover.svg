@@ -1,0 +1,16 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1200" height="900" viewBox="0 0 1200 900" role="img" aria-label="itch.io will run a demo festival in late February after Valve cancelled Next Fest">
+  <defs>
+    <linearGradient id="bg" x1="0" y1="0" x2="0.55" y2="1">
+      <stop offset="0" stop-color="#18011F"/>
+      <stop offset="1" stop-color="#D6294E"/>
+    </linearGradient>
+  </defs>
+  <rect width="1200" height="900" fill="url(#bg)"/>
+  <text x="80" y="150" font-family="Helvetica, Arial, sans-serif" font-size="34" fill="#FFFFFF" opacity="0.72" letter-spacing="3">ITCH.IO · LATE FEBRUARY 2027</text>
+  <text x="80" y="340" font-family="Helvetica, Arial, sans-serif" font-size="180" font-weight="700" fill="#FFFFFF">15 FEB</text>
+  <text x="80" y="420" font-family="Helvetica, Arial, sans-serif" font-size="46" fill="#FFFFFF" opacity="0.92">submissions close on the demo</text>
+  <text x="80" y="480" font-family="Helvetica, Arial, sans-serif" font-size="46" fill="#FFFFFF" opacity="0.92">festival Valve dropped.</text>
+  <rect x="80" y="530" width="440" height="5" fill="#FFFFFF" opacity="0.55"/>
+  <text x="80" y="610" font-family="Helvetica, Arial, sans-serif" font-size="40" fill="#FFFFFF" opacity="0.8">No build review, so no queue.</text>
+  <text x="80" y="662" font-family="Helvetica, Arial, sans-serif" font-size="40" fill="#FFFFFF" opacity="0.8">Also no wishlist to inherit.</text>
+</svg>

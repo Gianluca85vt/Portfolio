@@ -1,0 +1,19 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1200 900" width="1200" height="900" role="img" aria-label="GTA 6 development archive deposited at the BnF on one hard drive">
+  <defs>
+    <linearGradient id="bg" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0%" stop-color="#18011F"/>
+      <stop offset="62%" stop-color="#6B1430"/>
+      <stop offset="100%" stop-color="#D6294E"/>
+    </linearGradient>
+  </defs>
+  <rect width="1200" height="900" fill="url(#bg)"/>
+  <g fill="none" stroke="#ffffff" stroke-opacity="0.09" stroke-width="2">
+    <path d="M90 250 H1110"/>
+    <path d="M90 470 H1110"/>
+  </g>
+  <text x="90" y="150" fill="#ffffff" fill-opacity="0.62" font-family="Helvetica,Arial,sans-serif" font-size="31" letter-spacing="7">GTA 6 · ARCHIVE · BnF</text>
+  <text x="90" y="350" fill="#ffffff" font-family="Helvetica,Arial,sans-serif" font-size="186" font-weight="700">ONE DRIVE</text>
+  <text x="90" y="432" fill="#ffffff" fill-opacity="0.9" font-family="Helvetica,Arial,sans-serif" font-size="52" font-weight="600">in a national library</text>
+  <text x="90" y="560" fill="#ffffff" fill-opacity="0.78" font-family="Helvetica,Arial,sans-serif" font-size="38">Deposited 3 December 2026 · researchers from 2027</text>
+  <text x="90" y="618" fill="#ffffff" fill-opacity="0.6" font-family="Helvetica,Arial,sans-serif" font-size="33">The sketches outlive the project files</text>
+</svg>

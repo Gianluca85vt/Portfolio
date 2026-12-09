@@ -1,0 +1,40 @@
+[
+  { "id": "who-i-am", "kind": "lower",
+    "name": "Gianluca Scattarella",
+    "role": "3D Environment & Technical Artist",
+    "handle": "gianlucascattarella.it — Backdrop, every Monday" },
+
+  { "id": "the-chain", "kind": "beats", "title": "Three games, one asset lineage",
+    "items": ["Ragtag killed", "Orca inherits", "Orca binned", "Viking dead"],
+    "note": "Visceral's Ragtag was cancelled for being too linear. EA Vancouver was handed its assets to build an open world. Orca was binned for a faster Battlefront spin-off, codenamed Viking, which was cancelled as well." },
+
+  { "id": "where-they-ended", "kind": "timeline", "title": "The stage nobody budgets for",
+    "stages": ["Concept", "Block out", "Model", "Texture", "Rig", "Light", "Cancelled"],
+    "markAt": 6, "markLabel": "Where all three of them stopped",
+    "note": "A generic pipeline order, not EA's. The point is that the work was finished enough to leak." },
+
+  { "id": "three-hands", "kind": "beats", "title": "Every item pickup in GTA 6",
+    "items": ["Both hands free", "Right hand free", "Left hand free"],
+    "note": "Rockstar's animation director, posting on Bluesky: three versions of every item interaction. Reported by PC Gamer, 29 November 2026." },
+
+  { "id": "what-ports", "kind": "compare", "title": "Portable on paper",
+    "left": "What a spreadsheet moves", "right": "What has to be made again",
+    "rows": [
+      ["Meshes and textures", "Rebuilt against a new scale"],
+      ["Rigs", "Dead at a bone rename"],
+      ["Lightmaps", "Rebaked, the geometry moved"],
+      ["Animation curves", "Retuned to new proportions"]
+    ],
+    "note": "Generic to the job, not specific to any of these projects." },
+
+  { "id": "what-you-can-open", "kind": "bars", "title": "What the public can open",
+    "rows": [
+      { "label": "Blender 5.3 splash .blend", "value": 321.4, "display": "321.4 MB, CC-BY" },
+      { "label": "EA's Orca production files", "value": 0, "display": "nothing official" }
+    ],
+    "note": "Size and licence from Blender Studio's own 5.3 splash screen study. Orca is known only from a three-minute clip posted to Reddit." },
+
+  { "id": "the-line", "kind": "statement",
+    "text": "Work nobody is allowed to show stops being a career and becomes a rumour.",
+    "attribution": "Architectures of the Void — the Monday editorial" }
+]

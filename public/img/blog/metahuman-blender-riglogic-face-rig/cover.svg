@@ -1,0 +1,27 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1200" height="900" viewBox="0 0 1200 900" role="img" aria-label="Epic open-sourced RigLogic under MIT and MetaHuman face rigs now run live in Blender">
+  <defs>
+    <linearGradient id="bg" x1="0" y1="0" x2="0.6" y2="1">
+      <stop offset="0" stop-color="#18011F"/>
+      <stop offset="0.5" stop-color="#2A1133"/>
+      <stop offset="1" stop-color="#E87D0D"/>
+    </linearGradient>
+  </defs>
+  <rect width="1200" height="900" fill="url(#bg)"/>
+  <g stroke="#E87D0D" stroke-opacity="0.55" fill="none" stroke-width="2">
+    <rect x="884" y="110" width="212" height="212" rx="6"/>
+    <line x1="990" y1="110" x2="990" y2="322"/>
+    <line x1="884" y1="216" x2="1096" y2="216"/>
+  </g>
+  <g fill="#E87D0D">
+    <circle cx="1034" cy="168" r="9"/>
+    <circle cx="946" cy="188" r="9"/>
+    <circle cx="990" cy="258" r="9"/>
+    <circle cx="1062" cy="286" r="9"/>
+    <circle cx="912" cy="294" r="9"/>
+  </g>
+  <text x="90" y="178" font-family="Helvetica, Arial, sans-serif" font-size="34" fill="#E8D8F0" fill-opacity="0.75" letter-spacing="6">OPENRIGLOGIC — MIT LICENCE</text>
+  <text x="90" y="320" font-family="Helvetica, Arial, sans-serif" font-size="118" font-weight="700" fill="#FFFFFF">The solver</text>
+  <text x="90" y="432" font-family="Helvetica, Arial, sans-serif" font-size="98" font-weight="700" fill="#E87D0D">is open now</text>
+  <text x="90" y="536" font-family="Helvetica, Arial, sans-serif" font-size="40" fill="#E8D8F0" fill-opacity="0.9">Live MetaHuman face board in Blender 4.2+</text>
+  <text x="90" y="600" font-family="Helvetica, Arial, sans-serif" font-size="40" fill="#E8D8F0" fill-opacity="0.65">DNA back out to Unreal Engine 5.6</text>
+</svg>

@@ -1,0 +1,17 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1200 900" width="1200" height="900" role="img" aria-label="Dragon Quest Monsters: The Withered World review, average 8 from ten verdicts, range 6 to 10">
+  <defs>
+    <linearGradient id="bg" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0" stop-color="#18011F"/>
+      <stop offset="0.62" stop-color="#4A0A26"/>
+      <stop offset="1" stop-color="#D6294E"/>
+    </linearGradient>
+  </defs>
+  <rect width="1200" height="900" fill="url(#bg)"/>
+  <g font-family="Inter, Helvetica Neue, Arial, sans-serif">
+    <text x="90" y="150" fill="#D6294E" font-size="28" font-weight="700" letter-spacing="4">DQ MONSTERS: THE WITHERED WORLD</text>
+    <text x="90" y="345" fill="#FFFFFF" font-size="230" font-weight="800" letter-spacing="-6">8</text>
+    <text x="90" y="420" fill="rgba(255,255,255,0.92)" font-size="44" font-weight="600">from 10 verdicts</text>
+    <text x="90" y="495" fill="rgba(255,255,255,0.62)" font-size="34" font-weight="500">range 6 to 10</text>
+    <rect x="90" y="545" width="130" height="4" fill="#D6294E"/>
+  </g>
+</svg>

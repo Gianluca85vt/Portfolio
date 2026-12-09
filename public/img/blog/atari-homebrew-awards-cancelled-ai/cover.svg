@@ -1,0 +1,13 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1200 900" width="1200" height="900">
+  <defs>
+    <linearGradient id="bg" x1="0" y1="0" x2="0.6" y2="1">
+      <stop offset="0" stop-color="#18011F"/>
+      <stop offset="1" stop-color="#2C6E63"/>
+    </linearGradient>
+  </defs>
+  <rect width="1200" height="900" fill="url(#bg)"/>
+  <text x="80" y="150" fill="#9FE8D8" font-family="Helvetica, Arial, sans-serif" font-size="34" letter-spacing="6">ATARI HOMEBREW AWARDS</text>
+  <text x="80" y="330" fill="#FFFFFF" font-family="Helvetica, Arial, sans-serif" font-size="190" font-weight="700">CANCELLED</text>
+  <text x="80" y="430" fill="#FFFFFF" font-family="Helvetica, Arial, sans-serif" font-size="56" font-weight="700">Ninth edition suspended over AI entries</text>
+  <text x="80" y="520" fill="#9FE8D8" font-family="Helvetica, Arial, sans-serif" font-size="40">128 bytes of RAM. Several games a week.</text>
+</svg>

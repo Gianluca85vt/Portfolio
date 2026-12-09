@@ -1,0 +1,15 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1200 900" width="1200" height="900" role="img" aria-label="Maiden Blood: a 2D director at Polygon Pictures">
+  <defs>
+    <linearGradient id="bg" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0" stop-color="#18011F"/>
+      <stop offset="0.6" stop-color="#4A2A14"/>
+      <stop offset="1" stop-color="#C8891B"/>
+    </linearGradient>
+  </defs>
+  <rect width="1200" height="900" fill="url(#bg)"/>
+  <text x="80" y="140" font-family="Helvetica, Arial, sans-serif" font-size="34" letter-spacing="6" fill="#C8891B" opacity="0.95">MANGA</text>
+  <text x="80" y="300" font-family="Helvetica, Arial, sans-serif" font-size="140" font-weight="700" fill="#FFFFFF">A 2D</text>
+  <text x="80" y="430" font-family="Helvetica, Arial, sans-serif" font-size="140" font-weight="700" fill="#FFFFFF">director,</text>
+  <text x="80" y="520" font-family="Helvetica, Arial, sans-serif" font-size="58" font-weight="400" fill="#F3E6D8" opacity="0.92">a 3DCG studio</text>
+  <text x="80" y="610" font-family="Helvetica, Arial, sans-serif" font-size="34" fill="#F3E6D8" opacity="0.7">Maiden Blood — Polygon Pictures, April 2027</text>
+</svg>

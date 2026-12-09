@@ -1,311 +1,356 @@
-# Film & TV — harvested 2026-11-23T15:21:40.409Z
+# Film & TV — harvested 2026-12-08T19:46:25.494Z
 
 ## Variety
 
-### Samantha Morton to Receive BFI Fellowship
-Mon, 23 Nov 2026 15:00:00 +0000 — https://variety.com/2026/film/global/samantha-morton-receive-bfi-fellowship-1236955791/
+### New York Times Sues Elon Musk’s SpaceX Over Grok AI, Alleging Copyright Infringement
+Tue, 08 Dec 2026 18:39:25 +0000 — https://variety.com/2026/digital/news/new-york-times-sues-elon-musk-spacex-grok-ai-1236968962/
 
-Samantha Morton, long considered one of the U.K. s finest actors working today and with a body of work going back more than three decades, is set to receive the British Film Institute s highest honor, the BFI Fellowship. From her breakout role in Iris Kelly s 1997 feature Under the Skin, Morton has displayed her talent for [ ]
+The New York Times Company sued the AI division of Elon Musk s SpaceX, alleging the unit s Grok AI chatbot infringed upon its copyright by pilfering scores of its news stories to train the model and then reproduce such work to users. In a 41-page complaint, filed Monday in the U.S. District Court in the Northern [ ]
 
-### The Grand Tour Renewed for Season 2 With Hosts Francis Bourgeois, Thomas Holland and James Engelsman
-Mon, 23 Nov 2026 15:00:00 +0000 — https://variety.com/2026/tv/global/the-grand-tour-season-2-renewed-1236955860/
+### Skydance s David Ellison Says One of Warner Bros. Mistakes Was Not Matching Movie Budgets to Addressable Audience
+Tue, 08 Dec 2026 18:37:25 +0000 — https://variety.com/2026/film/news/skydance-david-ellison-warner-bros-mistakes-budget-1236968697/
 
-“The Grand Tour” has been given a second season order by Prime Video. Hosted by Francis Bourgeois, James Engelsman and Thomas Holland, the motoring show is set to return for six more episodes with “new stories and exploring far flung locations all with a healthy side of competition,” according to Prime Video. “The second series [ ]
+Skydance is poised to spend some $30 billion on content in 2027 but with respect to movies, the newly merged company will be writing checks with more discipline, chairman and CEO David Ellison said. I don t want to speak about ill of anyone that was there previously, but I think some of the mistakes [ ]
 
-### UTA to Bring U.K. Businesses Under One Roof With Opening of New London Headquarters
-Mon, 23 Nov 2026 15:00:00 +0000 — https://variety.com/2026/film/global/uta-opening-new-london-headquarters-1236955720/
+### Alden Ehrenreich Joins Meryl Streep, Kevin Kline in The Corrections at Netflix
+Tue, 08 Dec 2026 18:36:49 +0000 — https://variety.com/2026/tv/news/alden-ehrenreich-the-corrections-netflix-1236969009/
 
-The U.K. s position as one of the world s biggest entertainment hubs is being given a boost by UTA, which is relocating its London headquarters to a new purpose-built space and bring with it all its local businesses. According to the agency, the move — set to take place in early 2027 — shows its unwavering commitment to [ ]
+Alden Ehrenreich has joined the cast of the upcoming Netflix series adaptation of The Corrections. Ehrenreich will star opposite previously announced leads Meryl Streep and Kevin Kline. Based on the novel of the same name by Jonathan Franzen, the series was originally announced with Streep attached back in April. The logline describes the show as [ ]
 
-### Tyson Fury Reveals Schizophrenia Diagnosis in Netflix Documentary: ‘I Thought I’d End Up in a Padded Room’
-Mon, 23 Nov 2026 14:37:00 +0000 — https://variety.com/2026/tv/global/tyson-fury-schizophrenia-diagnosis-netflix-documentary-1236955855/
+### Outlander: Blood of My Blood Renewed for Season 3 at Starz
+Tue, 08 Dec 2026 18:24:21 +0000 — https://variety.com/2026/tv/news/outlander-blood-of-my-blood-renewed-season-3-starz-1236968987/
 
-Netflix’s feature-length documentary “Tyson Fury,” which follows the two-time heavyweight champion of the world’s journey from childhood to the pinnacle of his sport, reveals that the boxer has been diagnosed with schizophrenia. The film, which is directed by Lucy Wilcox, will debut on Nov. 27, just two weeks before Fury’s live Netflix bout against Anthony [ ]
+Outlander: Blood of My Blood has been renewed for Season 3 at Starz. The second season of the prequel series originally debuted in September, with the finale airing on Nov. 27. Production on the third season is slated to begin in 2027 in the Scottish Highlands. “We have loved exploring the stories of these two [ ]
 
-### Avengers: Doomsday Final Trailer: Captain America s Son Revealed, Fantastic Four Rescues Steve Rogers, Cyclops Assembles X-Men
-Mon, 23 Nov 2026 14:09:57 +0000 — https://variety.com/2026/film/news/avengers-doomsday-trailer-captain-america-son-cyclops-x-men-1236893948/
+### Neon Acquires Julius Onah s Jean-Michel Basquiat Biopic Samo Lives
+Tue, 08 Dec 2026 18:15:04 +0000 — https://variety.com/2026/film/news/neon-acquires-jean-michel-basquiat-biopic-samo-lives-1236968951/
 
-Marvel has dropped the final trailer for Avengers: Doomsday ahead of its Dec. 18 release. The new trailer picks up after the new scene featuring Steve Rogers and Peggy Carter that was added to Avengers: Endgame Encore, which reveals the couple s teenaged son. The Fantastic Four somehow travel back in time to pick up Steve [ ]
+Neon has acquired worldwide rights to Julius Onah’s “Samo Lives,” which chronicles the life and career of artist Jean-Michel Basquiat. Onah directed the film and co-wrote the script with Peter Glanz. According to an official logline, “’Samo Lives’ is a celebration of Basquiat’s extraordinary journey from unknown street artist to global fame, revisiting the friendships, [ ]
 
-### Fjord Director Cristian Mungiu Says It s Up to Audiences to Make Up Their Own Minds About Polarizing Palme d Or Winner: The Film Is Not Divisive. Society Is Divided
-Mon, 23 Nov 2026 14:07:52 +0000 — https://variety.com/2026/film/news/fjord-director-cristian-mungiu-polarizing-palme-dor-winner-1236955722/
+### Vevo Shutting Down: Music Video Hosting Service to End Operations After 17 Years
+Tue, 08 Dec 2026 18:08:32 +0000 — https://variety.com/2026/music/news/vevo-shutting-down-music-video-platform-closing-1236968966/
 
-Fjord director Cristian Mungiu insists that audiences should make up their own minds about his polarizing Palme d Or winner, which divided critics as much as it united the jury at this year s Cannes Film Festival. The film, which pits a conservative Christian couple against a progressive social system, has become something of a Rorschach test [ ]
+Vevo, a company that provided music videos and live performances to YouTube, announced that it is ceasing operations in 2027. The announcement came from a press release from Vevo’s Board of Directors on Dec. 8. “Vevo will wind down operations, with a phased transition of sales and video operations taking place through the first quarter [ ]
 
-### Jensen Huang Reinstated as Nvidia CEO After Series of Affairs
-Mon, 23 Nov 2026 14:06:20 +0000 — https://variety.com/2026/digital/news/jensen-huang-reinstated-as-nvidia-ceo-1236955837/
+### ‘You Can See Everything’ and ‘Musk’ Among Producers Guild Awards Documentary Nominees
+Tue, 08 Dec 2026 18:00:00 +0000 — https://variety.com/2026/film/awards/producers-guild-award-documentary-nominees-1236968927/
 
-Nvidia has reinstated Jensen Huang as CEO and president of the company, a surprise twist in the weekslong saga that revealed affairs with an alleged spy and multiple company employees, prompted Huang s resignation and upheaved the AI boom. Huang will also rejoin the company’s board, the company said in a statement Monday. “The Board of [ ]
+The Producers Guild of America announced on Tuesday the 2027 Documentary Motion Picture nominees for the 38th annual Producers Guild Awards. The awards honor achievement in documentary filmmaking and significant accomplishments in the application of emerging technology. Winners will be revealed at the awards ceremony on Feb. 27 at the Fairmont Century Plaza in Los [ ]
 
-### Rian Johnson, a Vocal AI Critic, Warns Against Totally Demonizing’ AI and Says His ‘Poker Face’ Revival With Peter Dinklage Is Dead
-Mon, 23 Nov 2026 14:00:31 +0000 — https://variety.com/2026/film/news/rian-johnson-demonizing-ai-peter-dinklage-poker-face-dead-1236955765/
+### One Tree Hill Cast to Reunite at ATX TV Festival
+Tue, 08 Dec 2026 18:00:00 +0000 — https://variety.com/2026/tv/news/one-tree-hill-reunion-atx-tv-festival-1236968145/
 
-Rian Johnson has been one of Hollywood s most outspoken critics of artificial intelligence, but the filmmaker is cautioning against demonizing the technology. “When something is incredibly technical and is technically using a form of generative AI, is that off limits?” Johnson asked Variety at the Marrakech International Film Festival, citing visual effects and digital film-processing [ ]
+For the first time since the One Tree Hill finale aired on The CW in 2012 after nine seasons, the cast will be back together on stage for a retrospective panel at the ATX TV Festival. Marking the 15th anniversary of the series finale, the reunion will include cast members Sophia Bush, Bethany Joy Lenz, [ ]
 
-### Tallinn Takeaways: Buzz Titles, the Baltics’ Build and Freedom of Speach Under Pressure
-Mon, 23 Nov 2026 14:00:16 +0000 — https://variety.com/2026/film/global/tallinn-takeaways-buzz-titles-the-baltics-build-censorship-1236955760/
+### ‘GTA 6’: Jason and Lucia Actors Manni Perez, Dylan Rourke Sign With UTA (EXCLUSIVE)
+Tue, 08 Dec 2026 18:00:00 +0000 — https://variety.com/2026/gaming/news/gta-6-jason-lucia-actors-uta-manni-perez-dylan-rourke-1236967857/
 
-Under the aegis of charismatic festival founder and director Tiina Look, and new artistic director Triin Tramberg, the 30th Tallinn Black Nights Festival, one of the fastest-growing fllm events in northern Europe, held its closing ceremony on Friday with a flurry of film accolades and tributes. About 40 in film and 17 industry nods. Beyond [ ]
+Everyone s new favorite crime duo is reuniting outside Vice City: Manni L. Perez and Dylan Rourke, who star as Lucia Caminos and Jason Duval, in Rockstar Games’ “Grand Theft Auto VI” have both signed with talent agency UTA. UTA will represent the actors, who did the voice and motion-capture acting for the Bonnie-and-Clyde-style pair at [ ]
 
-### ‘Dig’ Review: Amy Poehler’s Archeology Comedy Is Shockingly Unfunny
-Mon, 23 Nov 2026 14:00:00 +0000 — https://variety.com/2026/tv/reviews/dig-review-amy-poehler-peacock-1236952005/
+### Dig Pilot to Get Special Airing on NBC
+Tue, 08 Dec 2026 18:00:00 +0000 — https://variety.com/2026/tv/news/dig-pilot-airing-on-nbc-1236968847/
 
-Based on Kate Myers’ 2023 novel, “Excavations,” and adapted for television by “A Man on the Inside” and The Good Place creator Michael Schur and Amy Poehler, Peacock’s “Dig” centers on a group of archaeologists working an excavation site during a sweltering summer in Greece. Helmed by the beloved Dr. Neville Wycombe (Hugh Laurie) and [ ]
+NBC will air the pilot of the new Peacock comedy Dig in the coming week. The first episode of the series will air on the broadcast network on Dec. 17 at 9:15 p.m. ET/PT immediately after the Rudolph the Red-Nosed Reindeer telecast, which begins at 8 p.m. ET/PT. All 10 episodes of Dig are currently [ ]
 
 ## The Hollywood Reporter
 
-### The Odyssey Star Samantha Morton Honored With BFI Fellowship
-Mon, 23 Nov 2026 15:00:00 +0000 — https://www.hollywoodreporter.com/movies/movie-news/samantha-morton-bfi-fellowship-the-odyssey-film-award-oscar-1236761014/
+### Patrick Wilson Joins Denzel Washington in Crime Thriller for at Amazon MGM, United Artists (Exclusive)
+Tue, 08 Dec 2026 19:45:51 +0000 — https://www.hollywoodreporter.com/movies/movie-news/patrick-wilson-joins-denzel-washington-in-crime-thriller-1236772179/
 
-"To have female working-class voices amongst past esteemed recipients means I can reach and hopefully teach and inspire a whole new generation," said the actress.
+Christopher McQuarrie is directing the feature that will be granted a theatrical release in 2027.
 
-### DOC NYC Reveals U.S., International Competition and Audience Award Winners (Exclusive)
-Mon, 23 Nov 2026 15:00:00 +0000 — https://www.hollywoodreporter.com/movies/movie-news/2026-doc-nyc-award-winners-1236760812/
+### Cameron Diaz on How She s Approaching Her Hollywood Comeback and the New Look of Shrek 5
+Tue, 08 Dec 2026 19:40:43 +0000 — https://www.hollywoodreporter.com/movies/movie-news/cameron-diaz-hollywood-comeback-new-look-shrek-5-1236772125/
 
-The Oscar-qualifying short jury award went to 'Memories of a Window' as the nonfiction festival recognized three short films in awards contention with The Louies, a $100,000 cash fund named after TV and media pioneer Louis Wolfson.
+Diaz stars in new Netflix comedy 'Bad Day,' followed by returning to the 'Shrek' world next summer.
 
-### The Dinosaurs, Ocean With David Attenborough Producer Silverback Films Gets New Top Execs
-Mon, 23 Nov 2026 15:00:00 +0000 — https://www.hollywoodreporter.com/tv/tv-news/the-dinosaurs-banijay-producer-silverback-films-new-leaders-1236761056/
+### The Rebirth of Sofia Wylie: How The Body Helped the Actress Leave Child Stardom Behind
+Tue, 08 Dec 2026 19:29:01 +0000 — https://www.hollywoodreporter.com/tv/tv-features/sofia-wylie-feature-interview-the-body-1236771691/
 
-The Banijay natural history banner says founders Keith Scholey and Alastair Fothergill will leave day-to-day management to CEO Jane Hamlin, creative chief Huw Cordey and COO Elly Salisbury.
+The 22-year-old stars as Grace in Netflix's latest coming-of-age hit, which was just renewed for another season: "Going into hopeful season two, I'm so ready. I'm so ready to be up and awake for whatever Grace has in store."
 
-### UTA to Unite Businesses at New London Headquarters in 2027
-Mon, 23 Nov 2026 15:00:00 +0000 — https://www.hollywoodreporter.com/business/business-news/uta-new-london-headquarters-one-rathbone-square-2027-1236760955/
+### Outlander: Blood of My Blood Renewed for Season 3 at Starz
+Tue, 08 Dec 2026 19:28:52 +0000 — https://www.hollywoodreporter.com/tv/tv-news/outlander-blood-of-my-blood-renewed-season-3-starz-1236772151/
 
-Bringing UTA, Curtis Brown and ROOF together at a new location "represents our commitment to our U.K. presence," says Darnell Strom, head of UTA’s U.K. office.
+The prequel to the wildly popular historical romance series finished its second season at the end of November.
 
-### Justin Timberlake Documentary Trailer: He s Not Who I Thought He Was
-Mon, 23 Nov 2026 14:56:49 +0000 — https://www.hollywoodreporter.com/tv/tv-news/justin-timberlake-documentary-trailer-apple-1236761080/
+### Streaming Users Are Really Settling Into Their Subscription Choices
+Tue, 08 Dec 2026 19:19:38 +0000 — https://www.hollywoodreporter.com/business/business-news/streaming-subscription-signups-churn-fall-2026-data-update-1236771905/
 
-A "raw, reflective and revealing portrait" of Timberlake is coming to Apple TV.
+New data from Antenna finds that premium-streaming signups are down 9 percent this fall, when churn has hit a three-year low.
 
-### Avengers: Doomsday Final Trailer Shows Major X-Men Moment
-Mon, 23 Nov 2026 14:43:49 +0000 — https://www.hollywoodreporter.com/movies/movie-news/avengers-doomsday-final-trailer-x-men-1236761061/
+### Rockford Files Trailer Gets Jim Rockford Out of Prison and Into Trouble
+Tue, 08 Dec 2026 19:04:55 +0000 — https://www.hollywoodreporter.com/tv/tv-news/rockford-files-trailer-david-boreanaz-nbc-1236772101/
 
-The final trailer for the Marvel superhero mashup is the best look yet at the upcoming blockbuster.
+David Boreanaz stars in the remake of the classic private eye show.
 
-### Ben Petrie, Juliette Gariépy, Chris Locke, Romina D’Ugo to Star in ‘Man Vs Truck’ Dark Comedy (Exclusive)
-Mon, 23 Nov 2026 14:30:00 +0000 — https://www.hollywoodreporter.com/movies/movie-news/man-vs-truck-dark-comedy-ben-petrie-chris-locke-1236760057/
+### Broadway Box Office: Other Desert Cities Hits $2.7M As Others Face Post-Thanksgiving Dip
+Tue, 08 Dec 2026 19:01:48 +0000 — https://www.hollywoodreporter.com/lifestyle/arts/broadway-box-office-other-desert-cities-2-1236772123/
 
-Director Ted Stenson’s Canadian indie puts the classic American pickup truck at the intersection of politics, ego and masculinity.
+Most of Broadway fell from holiday week highs with shows such as 'Wanted,' 'Downstate' as exceptions.
 
-### Canada s Crave Orders Season 2 of Yaga, Starring Carrie-Anne Moss, Hudson Williams
-Mon, 23 Nov 2026 14:00:00 +0000 — https://www.hollywoodreporter.com/tv/tv-news/crave-second-season-yaga-1236761048/
+### The Vengeful Woman Is Back on TV. This Time It’s Impersonal
+Tue, 08 Dec 2026 19:00:00 +0000 — https://www.hollywoodreporter.com/tv/tv-features/vengeful-women-tv-critics-take-1236766417/
 
-Clark Backo and Noah Reid also star in Kat Sandler's adaptation for AMC+ in the U.S., set for a finale on Nov. 27.
+Unlike ‘Killing Eve,’ the archetype in shows like ‘Furious,’ ‘Industry’ and ‘East of Eden’ is forged of a new cynical age — and she has nothing to lose.
 
-### Blade Runner 2099 Review: Michelle Yeoh and Hunter Schafer Lead Amazon s Visually Rich, Emotionally Deficient Sci-Fi Sequel
-Mon, 23 Nov 2026 14:00:00 +0000 — https://www.hollywoodreporter.com/tv/tv-reviews/blade-runner-2099-review-michelle-yeoh-hunter-schafer-amazon-1236760567/
+### Ynon Kreiz Says Skydance Can Compete With YouTube in Viewers
+Tue, 08 Dec 2026 18:58:15 +0000 — https://www.hollywoodreporter.com/business/business-news/ynon-kreiz-skydance-vs-youtube-david-ellison-talks-ai-1236772112/
 
-Set eight decades after Ridley Scott's 1982 classic, in a post-revolutionary world now ruled by replicants, the eight-part miniseries follows a dying police officer and her human partner.
+And David Ellison declares: "AI enhances the value of IP."
 
-### Monét X Change s Monét Talks Podcast Added to Libsyn s Hosting, Ad Roster (Exclusive)
-Mon, 23 Nov 2026 14:00:00 +0000 — https://www.hollywoodreporter.com/business/digital/monet-x-change-libsyn-monet-talks-podcast-1236760443/
+### Jean-Michel Basquiat Biopic Samo Lives Lands at Neon
+Tue, 08 Dec 2026 18:50:33 +0000 — https://www.hollywoodreporter.com/movies/movie-news/jean-michel-basquiat-biopic-samo-lives-neon-1236772108/
 
-The agreement builds upon the 'RuPaul's Drag Race' star's relationship with Libsyn after she and Bob the Drag Queen signed a multiyear partnership tied to their 'Sibling Rivalry' podcast earlier this year.
+Julius Onah’s film captures the famed painter, played by Kelvin Harrison Jr., rising through the 1980s New York City art scene from street artist to global fame.
 
 ## Deadline
 
-### ITV Issues Statement Amid Outcry Over AJ Odudu Experiencing Microaggressions On I m A Celebrity Get Me Out Of Here!
-Mon, 23 Nov 2026 15:08:41 +0000 — https://deadline.com/2026/11/itv-statement-aj-odudu-mariella-frostrup-im-a-celeb-1237231538/
+### Broadway Box Office Takes Breather Following Thanksgiving Bloat; Galileo Slips, Here There Are Blueberries Tops $1M
+Tue, 08 Dec 2026 19:45:55 +0000 — https://deadline.com/2026/12/broadway-box-office-galileo-1237244155/
 
-ITV has said its duty of care to I m A Celebrity… Get Me Out Of Here! contestants is of the utmost importance amid concern over an incident between campmates AJ Odudu and Mariella Frostrup. On Sunday evening, ITV broadcast footage of tensions between Big Brother host Odudu and broadcaster Frostrup over camp cooking duties (see [ ]
+Broadway fell back to earth last following the previous week s lucrative Thanksgiving weekend business, with box office for the 36 shows dropping 13% to $42,477,193 (a figure roughly even with last year at this time). Attendance for the week ending December 6 was 302,184, down about 4% both from the previous week and year to [ ]
 
-### UTA Moving To New London HQ With Curtis Brown Soccer Agency ROOF For First Time
-Mon, 23 Nov 2026 15:00:00 +0000 — https://deadline.com/2026/11/uta-new-london-hq-curtis-brown-roof-rathbone-square-1237231504/
+### The Rockford Files Trailer: Jim Rockford Is Out Of Prison And Back In Action
+Tue, 08 Dec 2026 19:42:24 +0000 — https://deadline.com/2026/12/the-rockford-files-trailer-david-boreanaz-reboot-1237244421/
 
-UTA is moving to a new London HQ alongside Curtis Brown and soccer agency ROOF for the first time. The agency is bringing all of its London businesses together in a 70,000 square foot HQ in New Rathbone Square, which is round the corner from its current Newman Street HQ, where it has been for [ ]
+NBC has released the official trailer for The Rockford Files, its upcoming reboot of the 1970s series, starring David Boreanaz as PI Jim Rockford. A man can truly make some bad decisions, a voiceover is heard over footage of Boreanaz s Rockford leaving the prison gates. And it appears Rockford won t stay out of trouble for [ ]
 
-### The Grand Tour s New Hosts Get Season 2 Renewal At Amazon Prime Video
-Mon, 23 Nov 2026 15:00:00 +0000 — https://deadline.com/2026/11/the-grand-tour-season-2-renewal-amazon-prime-video-1237231574/
+### New York Times Uniquely Positioned To Drive Letterboxd Growth, CEO Says, After $330 Million Acquisition
+Tue, 08 Dec 2026 19:37:03 +0000 — https://deadline.com/2026/12/new-york-times-letterboxd-growth-1237244187/
 
-Francis Bourgeois, James Engelsman, and Thomas Holland are revving their engines for a second lap. Amazon Prime Video has renewed The Grand Tour s reincarnation for a second season, with Studio Lambert set to begin production next year. Bourgeois, Engelsman, and Holland followed in the footsteps of Jeremy Clarkson, James May, and Richard Hammond, who hosted [ ]
+New York Times president and chief executive Meredith Kopit Levien sees the company’s deal for popular cinephile social platform Letterboxd driving subscribers, revenue and profit as its newest “quality” vertical after great success with sports, games, recipes and shopping. “Our essential subscription strategy is about building products that are so good, so differentiated that people [ ]
 
-### Allison Janae Hamilton Launches Production Outfit Swampwife Pictures Sets ‘Holler’ Starring Valerie June As First Project
-Mon, 23 Nov 2026 15:00:00 +0000 — https://deadline.com/2026/11/allison-janae-hamilton-swampwife-pictures-holler-1237228932/
+### White House Communications Director Steven Cheung To Depart
+Tue, 08 Dec 2026 19:30:29 +0000 — https://deadline.com/2026/12/steven-cheung-to-depart-trump-communications-director-1237244454/
 
-EXCLUSIVE: Artist and filmmaker Allison Janae Hamilton has set her next project, a narrative short titled Holler, starring musician Valerie June. The film will be produced under Hamilton’s newly minted production company, Swampwife Pictures. Set against the rural landscape of West Tennessee, the film follows a hard-living Memphis nightclub owner who returns to her family’s [ ]
+Steven Cheung said that he will depart as White House communications director at the start of the new year. Cheung wrote on X, After two wonderful years at the White House, and 10 years with President Trump, I have decided at the beginning of the new year to leave the White House for the private [ ]
 
-### Samantha Morton To Receive BFI Fellowship
-Mon, 23 Nov 2026 15:00:00 +0000 — https://deadline.com/2026/11/samantha-morton-bfi-fellowship-2026-1237231480/
+### Skydance’s Ynon Kreiz Says Despite All The Cost Cutting Talk, “Ultimately This Is A Growth Story” As Co-CEOs Outline Strategy
+Tue, 08 Dec 2026 19:26:11 +0000 — https://deadline.com/2026/12/skydance-david-ellison-ynon-kreiz-cost-cutting-growth-1237244203/
 
-The UK’s leading film organization, the British Film Institute, is honouring actor Samantha Morton with its highest accolade: a BFI Fellowship. The BFI said the honor recognizes Morton’s “extraordinary talent for bringing empathetic, raw and complex performances to her work.” The BFI Fellowship will be presented to Morton at the BFI Chair’s Dinner on January [ ]
+Skydance brass wasn’t asked and didn’t comment on looming layoffs during a media conference Q A Tuesday but said they’re on track for $6 billion of cost savings in three years. “With so much conversation about integration and cost cutting, which is an important part of the strategy, ultimately this is a growth story,” said co-CEO [ ]
 
-### Keith Scholey Alastair Fothergill Stepping Back From CEO Duties At Our Planet Producer Silverback
-Mon, 23 Nov 2026 15:00:00 +0000 — https://deadline.com/2026/11/silverback-films-scholey-fothergill-stepping-back-ceo-1237231539/
+### New App Promises To Give Actors Feedback On Their Work From Casting Directors
+Tue, 08 Dec 2026 19:25:19 +0000 — https://deadline.com/2026/12/new-app-give-actors-feedback-from-casting-directors-1237244358/
 
-Keith Scholey and Alastair Fothergill are stepping back from the day-to-day running of Our Planet maker Silverback Films after 14 years. The pair of storied natural history makers will be replaced by a new team following a revamp at Silverback, which is now owned by Banijay. Jane Hamlin, currently Chief Operating Officer, will become Chief [ ]
+A new mobile app is promising a solution for actors hungry for feedback from casting directors in the this age of self-tapes and limited human interaction. Founded by Jay Boyer, Castability allows subscribers who pay $35 a month to film original scenes on their phone that will be reviewed by casting directors who are on [ ]
 
-### Democratic National Committee Plans 12 Presidential Primary Debates Starting In June
-Mon, 23 Nov 2026 14:34:46 +0000 — https://deadline.com/2026/11/democratic-primary-debates-2028-1237231530/
+### Wicker : Read The Screenplay That Weaves An Unconventional Love Story Into A Satire On Sex And Marriage
+Tue, 08 Dec 2026 19:15:00 +0000 — https://deadline.com/2026/12/wicker-script-read-the-screenplay-1237244398/
 
-The 2028 presidential race will be in full swing likely by early next year, and on Monday, the Democratic National Committee announced its plans for a dozen primary debates, starting in June. No TV or streaming partner has been announced, but hosting the first debate, or any other, is the source of much competition between [ ]
+Deadline’s Read the Screenplay series spotlighting the year’s most talked-about scripts continues with Wicker, Black Bear’s satirical period fable from writer-directors Alex Huston Fischer and Eleanor Wilson, adapted from Ursula Wills-Jones’ short story The Wicker Husband. Set in a medieval-esque seaside village, a social outcast known as the Fisherwoman (Olivia Colman), tired of her solitary [ ]
 
-### Final Avengers: Doomsday Trailer Has Fantastic Four Pulling Steve Rogers Out Of His Quiet Life
-Mon, 23 Nov 2026 14:19:52 +0000 — https://deadline.com/2026/11/avengers-doomsday-final-trailer-1237231535/
+### Sarah Goldberg To Star In Supernatural Horror Film Contact From Obsession Producers
+Tue, 08 Dec 2026 19:00:00 +0000 — https://deadline.com/2026/12/sarah-goldberg-to-star-contact-obsession-producers-1237243669/
 
-No, Steve Rogers, you won t travel into that quiet, dad, country life. Not if the Fantastic Four has anything to do with it. The supes of four show up in the final trailer for Disney/Marvel Studios Avengers: Doomsday to tell the man who was Captain America about a greater evil that s prevailing in the world. [ ]
+EXCLUSIVE: Sarah Goldberg, the Emmy-nominated star of HBO s Barry, has signed on to star in Contact, a new supernatural horror film from the producers who brought you Obsession. Marking the feature directorial debut of Ethan Evans, who co-wrote the script with his Terror Arcade partner Jess Bartlett, Contact is billed as an audio-driven, liminal-space nightmare. [ ]
 
-### Nvidia Reinstates Jensen Huang As CEO
-Mon, 23 Nov 2026 14:17:50 +0000 — https://deadline.com/2026/11/nvidia-reinstates-jensen-huang-ceo-1237231532/
+### Vevo Music Video Service To Shut Down In Early 2027 After 17 Years
+Tue, 08 Dec 2026 18:54:50 +0000 — https://deadline.com/2026/12/vevo-music-video-service-shutting-down-1237244369/
 
-In a remarkable about face, Nvidia has announced that, effective immediately, Jensen Huang has been reinstated as president and chief executive officer and as a member of the Board of Directors. The board said it voted unanimously to reinstate Huang following a series of discussions and meetings with the founder of the tech giant “after [ ]
+Digital music video company Vevo will be ceasing operations early next year, its board of directors said Tuesday. Vevo will wind down operations, with a phased transition of sales and video operations taking place through the first quarter of 2027, it said. “Sony Music and Universal Music Group will each work separately with Vevo and [ ]
 
-### Make-Up Artists Hair Stylists Guild Sets Ronnie Specter Lola Kemp As 2027 Career Honorees
-Mon, 23 Nov 2026 14:00:00 +0000 — https://deadline.com/2026/11/make-up-artists-hair-stylists-guild-2027-honorees-1237230773/
+### Stephanie Hsu Joins Blumhouse Atomic Universal New Year s Horror Pic Resolution
+Tue, 08 Dec 2026 18:47:27 +0000 — https://deadline.com/2026/12/stephanie-hsu-resolution-1237244350/
 
-The Make-Up Artists Hair Stylists Guild has its 2027 career award recipients. Emmy-winning and Oscar-nominated makeup artist Ronnie Specter and Emmy-nommed hairstylist Lola Kemp will be honored February 20 during the 14th annual MUAHS Awards at the Westin Bonaventure in Los Angeles. The MUAHS Lifetime Achievement Awards honor a makeup artist and a hairstylist [ ]
+EXCLUSIVE: That Christopher Landon-directed New Year s horror movie, Resolution, which we told you about Monday, has added Everything Everywhere All at Once Oscar nominee Stephanie Hsu. Hsu joins Dave Franco, Alison Brie and Jessica Rothe in the Blumhouse Atomic and Universal feature, which looks to slay in theaters on January 28, 2028. The Landon-written screenplay [ ]
 
-### Crave Renews Yaga For Season 2 With Carrie-Anne Moss Returning
-Mon, 23 Nov 2026 14:00:00 +0000 — https://deadline.com/2026/11/crave-renews-yaga-season-2-carrie-anne-moss-returning-1237231510/
+### Prologue Entertainment Lands YA Romance Spec ‘Cadets’ By Jordana Lewis Jaffe
+Tue, 08 Dec 2026 18:30:00 +0000 — https://deadline.com/2026/12/prologue-ya-romance-spec-cadets-jordana-lewis-jaffe-1237243716/
 
-Carrie-Anne Moss will return for a second season of Crave s mystery thriller series Yaga. Canadian streaming service Crave greenlit Season 2 after the first run debuted on October 23 as its top series on the launch weekend and good performances on the likes of AMC+, where it was the number one series launch for the [ ]
+EXCLUSIVE: Jordana Lewis Jaffe has written and co-exec produced series including High Potential, CSI: Vegas and NCIS: Los Angeles. The former New York Times journalist is now hoping to create her own television universe after scoring a spec deal for her YA romance script Cadets. In a highly competitive situation, Prologue Entertainment, the company behind [ ]
 
-### The Dark Side Of Surfing : BAFTA Winner Investigating Allegations Of Sexual Abuse In Global Surf Industry
-Mon, 23 Nov 2026 13:47:00 +0000 — https://deadline.com/2026/11/sexual-abuse-allegations-surf-industry-investigated-film-1237231517/
+### Alden Ehrenreich Joins Meryl Streep In The Corrections At Netflix
+Tue, 08 Dec 2026 18:30:00 +0000 — https://deadline.com/2026/12/alden-ehrenreich-meryl-streep-the-corrections-1237243831/
 
-EXCLUSIVE: BAFTA-winning documentarian Sarah Macdonald and leading women s rights lawyer Ann Olivarius are part of the team behind new documentary The Dark Side Of Surfing, which is investigating allegations of sexual abuse and harassment in the international and U.S. surfing industries. The project is led by Macdonald, CEO of Make Waves Films, who has previously [ ]
+EXCLUSIVE: Alden Ehrenreich is joining the Netflix series The Corrections, Netflix s series adaptation of Jonathan Franzen’s National Book Award winner from Paramount Television Studios. He joins previously announced cast members Meryl Streep and Kevin Kline. The Corrections is a comic portrait of a Midwestern family whose three unmoored adult siblings desperately resist their mother’s wish [ ]
 
 ## befores & afters
 
-### A visual journey through the miniatures of ‘Digger’
-Mon, 23 Nov 2026 10:48:48 +0000 — https://beforesandafters.com/2026/11/23/a-visual-journey-through-the-miniatures-of-digger/
+### Behind the VFX of Spielberg s latest film
+Tue, 08 Dec 2026 10:27:52 +0000 — https://beforesandafters.com/2026/12/08/behind-the-vfx-of-spielbergs-latest-film/
 
-Miniature supervisor Simon Weisse breaks down the model builds for the film. In director Alejandro G. Iñárritu’s Digger , Tom Cruise stars as Digger Rockwell, a powerful oil magnate whose reckless pursuit of fossil fuels unleashes an environmental catastrophe that threatens to devastate the planet. As the disaster unfolds, Digger embarks on a frantic mission to convince the world that he is humanity’s saviour. Well, that’s what the film appears to be about. Without going into too many spoilers here, one of the ways the film’s distinctive, deliberately artificial visual world was brought to life was through an extensive combination of physical miniatures and dioramas—which become story points themselves—that were augmented with practical special effects and digital visual effects, blending traditional filmmaking techniques with contemporary VFX. Miniature supervisor Simon Weisse oversaw a diverse array of miniatures for the film which were built in his Berlin studio and transported to Pinewood Studios in the UK for filming. Here he talks to befores & afters about how the miniatures work came together. How miniatures became part of the film Weisse recounts the call he received from Digger producer Michael Sharp, who relayed that ‘Alejandro wants miniatures’. “Michael and I had worked together previously and said, ‘Could you come to London next week?’ I went there to Leavesden Studios where they have made some test setups. They had very simple miniatures made by the art departme
+Issue #74 of befores & afters magazine covers the visual effects of Disclosure Day. DIGITAL MAGAZINE members can download the issue right now from the shop post. In Disclosure Day , Steven Spielberg returns to the subject of extraterrestrial life with a science-fiction thriller that explores what might happen if humanity were finally presented with definitive proof that we are not alone. Starring Emily Blunt and Josh O’Connor, the film follows television meteorologist Margaret Fairchild (Blunt) and government whistleblower Dr. Daniel Kellner (O’Connor), who become caught up in a conspiracy involving decades of secret evidence of alien activity on Earth. Visual effects were used in the film to help create a number of major set-pieces, including an action sequence involving a car and a moving train, which blended location photography, stunt performances, backlot work, practical effects and computer-generated train imagery. Other practical and digital visual effects were relied upon for animals, aliens and signs of extraterrestrial activity. Heading up the visual effects team were production visual effects supervisor Matthew Butler and production visual effects producer Lauren Ritchie. They oversaw a group of visual effects vendors that included Digital Domain, Storm Studios and Wētā FX. Meanwhile, Legacy Effects took on a range of practical alien creations, and FX WRX delivered practically and optically-generated look development for key scenes. In this special issue of befor
+
+### New featurette on the VFX of The Odyssey
+Tue, 08 Dec 2026 02:27:31 +0000 — https://beforesandafters.com/2026/12/08/new-featurette-on-the-vfx-of-the-odyssey/
+
+This official featurette concentrates on the Cyclops, and other visual effects. Don t forget to also check out befores & afters deep dive into the VFX of the film. The post New featurette on the VFX of The Odyssey appeared first on befores & afters .
+
+### Reallusion Launches Voice Performer: Evolving Audio2Face into Expressive Facial Performance
+Mon, 07 Dec 2026 21:28:30 +0000 — https://beforesandafters.com/2026/12/08/reallusion-launches-voice-performer-evolving-audio2face-into-expressive-facial-performance/
+
+Reallusion announced the launch of Voice Performer , a director-level audio-to-animation engine built into iClone that generates expressive, multi-emotion 3D facial acting from text scripts and recorded voice tracks. Expanding upon NVIDIA Audio2Face s foundational technology and integrating ElevenLabs voice generation service alongside custom audio file support, Voice Performer gives creators flexible emotion tagging, mood shifts, and fine-tuned facial controls inside iClone. It offers a versatile option across facial animation and motion capture workflows, helping creators move quickly from script to performance while scaling easily for rapid and batch production such as multi-character and NPC dialogue. Key Highlights of Voice Performer for iClone Cost-Effective Facial Mocap Alternative : Generate expressive brow movements, eye darts, head motion, and accurate lip-sync directly from a script or audio recording without mocap rigs, webcams, or capture stages, enabling fast iteration on lines and emotions instead of costly re-shoots. Flexible Audio Input & Integrated ElevenLabs TTS : Load recorded dialogue from voice actors, podcasts, or vocal takes, or generate speech inside iClone using integrated ElevenLabs text-to-speech with access to 18,000+ voices across 30+ languages and voice cloning from an audio reference. Multi-Emotion Transitions & 12 Performance Profiles : Embed 7 built-in emotion tags or custom emotion tags in scripts, shift emotions mid-line or mid-sentence acr
+
+### 134 pages on the VFX of Backrooms
+Sun, 06 Dec 2026 21:32:58 +0000 — https://beforesandafters.com/2026/12/07/134-pages-on-the-vfx-of-backrooms/
+
+Issue #73 of befores & afters magazine covers the visual effects of Backrooms. DIGITAL MAGAZINE members can download the issue right now from the shop post. In 2022, 16-year-old filmmaker Kane Parsons began uploading his own vision of ‘The Backrooms’ to YouTube. In the process, he transformed the internet’s eerie liminal space phenomenon into an increasingly elaborate series of found-footage shorts. Created largely with Blender, Parsons’ videos quickly attracted millions of viewers and established a distinctive mythology around the seemingly endless yellow corridors, what lay within them and where they came from. Cut to four years later and Parsons made the leap from YouTube creator to horror feature film director with A24’s Backrooms . The film follows Clark (Chiwetel Ejiofor), a struggling furniture store owner who discovers a doorway into the seemingly infinite Backrooms. When Clark disappears, his therapist, Dr. Mary Kline (Renate Reinsve), enters the strange dimension in an attempt to find him. In this special issue of befores & afters magazine, we take an in-depth look at the making of Backrooms. We start with an exclusive interview with director Kane Parsons, reflecting on his earliest use of Blender on the YouTube series and continuing his ‘on-the-box’ approach on the feature. Then we explore the worlds and characters created for the film with visual effects supervisor Edward Douglas, associate visual effects supervisor Calvin Romeyn, in-house compositor Solène Kerhar
 
 ## IndieWire
 
-### Blade Runner 2099 Review: Michelle Yeoh and Hunter Schafer Are a Fine Pair in an Awesome World
-Mon, 23 Nov 2026 14:00:00 +0000 — https://www.indiewire.com/criticism/shows/blade-runner-2099-review-amazon-series-michelle-yeoh-1235229717/
+### Lukas Dhont on Making Love from War in Coward, Gay Sex Scenes, and Life on the Oscars Circuit
+Tue, 08 Dec 2026 18:30:00 +0000 — https://www.indiewire.com/awards/consider-this/lukas-dhont-coward-gay-sex-scenes-oscars-1235234169/
 
-Creator and showrunner Silka Luisa's sequel series carves its own breathtaking path forward in a future where Replicants have seized power over humans, and the line between the two is thinner than ever.
+The Belgian Oscar nominee, back in the mix this year with his Cannes-winning World War I romance, talks "La Bola Negra," growing up gay in Catholic school, and taking on his first-ever love story.
 
-### Paul Thomas Anderson s Cameron Winter at Carnegie Hall Getting Nationwide Release in January
-Mon, 23 Nov 2026 14:00:00 +0000 — https://www.indiewire.com/news/general-news/paul-thomas-anderson-cameron-winter-carnegie-hall-nationwide-release-1235230026/
+### Scott Caan Has Looked Forward to Making a Movie Like Cliff Booth His Whole Life — but Clarifies Fincher s AI Claim
+Tue, 08 Dec 2026 18:05:00 +0000 — https://www.indiewire.com/features/interviews/scott-caan-making-cliff-booth-fincher-ai-claim-1235234103/
 
-Exclusive: The concert film starring the Geese frontman is in the middle of a successful 35mm roadshow.
+In David Fincher's "Once Upon a Time in Hollywood" spin-off, the actor plays another actor. He tells IndieWire about going "nuts" to get the details right, meta nods to his dad, and why "there was nothing that I saw that we didn't film."
 
-### Rian Johnson Leaves the Door Open to Star Wars Return: It s a World I Deeply Love
-Sun, 22 Nov 2026 21:00:00 +0000 — https://www.indiewire.com/news/breaking-news/rian-johnson-star-wars-return-update-1235229946/
+### PGA Awards Reveal Documentary Nominees: You Can See Everything, Everest, Musk, and More
+Tue, 08 Dec 2026 18:00:00 +0000 — https://www.indiewire.com/awards/results/2027-pga-awards-documentary-motion-picture-nominees-1235234279/
 
-"The Last Jedi" director tells IndieWire he loves the franchise "more now than I ever have," just as projects set after "The Rise of Skywalker" move forward under new Lucasfilm chief Dave Filoni.
+"The AI Doc," "American Doctor," "Closure," and "Nuisance Bear" are also among the first wave of 2027 Producers Guild nominees.
 
-### Box Office: Hunger Games: Sunrise on the Reaping Debuts to Mighty $120 Million, Reviving Lionsgate s Most Important Franchise
-Sun, 22 Nov 2026 16:18:16 +0000 — https://www.indiewire.com/news/box-office/hunger-games-sunrise-on-the-reaping-revives-franchise-1235229881/
+### Tender Loving Care Review: Kate O Flynn Astonishes in Mike Leigh s Simple but Profoundly Moving Final Film
+Tue, 08 Dec 2026 16:29:43 +0000 — https://www.indiewire.com/criticism/movies/tender-loving-care-review-mike-leigh-1235214666/
 
-"I Play Rocky" expands with $9.3 million, while Paul Thomas Anderson's "Cameron Winter at Carnegie Hall" grosses $162,000 from three locations.
+A drama about a week in the life of two social workers, Leigh's supposed swan song pierces with the directness of a closing statement.
 
-### Box Office: A24 s You Can See Everything Crosses $100 Million Globally
-Sun, 22 Nov 2026 15:45:54 +0000 — https://www.indiewire.com/news/box-office/box-office-you-can-see-everything-crosses-100-million-globally-1235229888/
+### Billie Piper on What No One Tells You: You Have to Be Delusional When Making an Indie Film
+Tue, 08 Dec 2026 16:00:00 +0000 — https://www.indiewire.com/features/interviews/indie-film-101-billie-piper-low-budget-filmmaking-1235232334/
 
-Lance Oppenheim and Nathan Fielder's look at Elizabeth Holmes is the third-highest-grossing domestic release in A24's history.
+The “Elsinore” star says filmmakers must believe in their indie film “to the point of mental illness, because it's that delusion that's going to carry you through.”
 
-### If There s Generative AI in The Further Mis-Adventures of Cliff Booth, It s Not the First Time David Fincher s Used It
-Sat, 21 Nov 2026 23:45:00 +0000 — https://www.indiewire.com/features/craft/generative-ai-tools-david-fincher-cliff-booth-1235229866/
+### Why the Cinematography of ‘You Can See Everything’ Looks Like ‘A Strange, Surrealist Dream’
+Tue, 08 Dec 2026 15:00:00 +0000 — https://www.indiewire.com/features/craft/you-can-see-everything-cinematography-david-bolen-1235233887/
 
-It was also used in the 4K Remaster of "Se7en" to bring the film as close as possible to the original print.
+Cinematographer David Bolen didn't See Everything until he saw the film.
+
+### The ‘Obsession’ Sound Team Played with Negative Space to Avoid Horror Movie Clichés
+Tue, 08 Dec 2026 14:15:13 +0000 — https://www.indiewire.com/features/craft/obsession-sound-design-david-kitchens-ben-zarai-interview-1235234163/
+
+Sound supervisor David Kitchens and supervising sound editor and re-recording mixer Ben Zarai tell IndieWire how they crafted the film's most frightening — and funny — moments.
+
+### The Creators of Wildwood Built a Gorgeous Epic One Frame at a Time
+Tue, 08 Dec 2026 00:32:09 +0000 — https://www.indiewire.com/features/craft/wildwood-production-design-cinematography-1235233483/
+
+Watch cinematographer Caleb Deschanel and production designer Nelson Lowry talk about bringing the magical world of Laika's stop-motion masterpiece to life.
+
+### No One Makes Films the Way Mike Leigh Does — They’re Kinder and Better for It
+Mon, 07 Dec 2026 22:17:26 +0000 — https://www.indiewire.com/features/interviews/tender-loving-care-mike-leigh-directing-interview-1235233868/
+
+The legendary director tells IndieWire about how his radically collaborative approach to acting also impacts storytelling behind the camera.
+
+### Black List 2026: Javier Bardem, Will Ferrell, and Reese Witherspoon Among Presenters Unveiling the Hot Screenplays
+Mon, 07 Dec 2026 21:30:00 +0000 — https://www.indiewire.com/news/general-news/how-to-watch-black-list-2026-screenplays-1235234175/
+
+The group will unveil the 72 unproduced scripts that are the most liked among 376 balloted executives.
+
+### What Even Is a Box Office Achievement? The Golden Globes’ Eligibility Rules Seem Flimsier Than Ever
+Mon, 07 Dec 2026 20:03:54 +0000 — https://www.indiewire.com/awards/industry/golden-globes-box-office-category-wont-explain-rules-1235233761/
+
+"You Can See Everything" and "Godzilla Minus Zero" were both theatrical victories, but the Globes are citing undisclosed digital viewership projections as what qualifies each for the award.
+
+### After Silent Friend, Tony Leung Now Sees Plants as Sentient Beings, the Same as Human Beings
+Mon, 07 Dec 2026 19:47:00 +0000 — https://www.indiewire.com/features/interviews/tony-leung-silent-friend-interview-1235192843/
+
+Leung plays a neuroscientist studying the electromagnetic activity inside a ginkgo tree in Ildikó Enyedi's tender, mystical mind-bender; he and his filmmaker talk to IndieWire about their intentions with Leung's first European movie, which is also Hungary's Oscar contender.
 
 ## The Wrap
 
-### Trump Backs Jensen Huang’s Nvidia Return: ‘No Reason to Believe’ There’s a National Security Risk
-Mon, 23 Nov 2026 15:15:07 +0000 — https://www.thewrap.com/industry-news/tech/trump-backs-jensen-huang-nvidia-ceo-return/
+### Rachel Maddow Delights in Trump Eating His Words Over Maine Court Case: ‘Turns Out It Wasn’t a Real Easy One’
+Tue, 08 Dec 2026 19:10:10 +0000 — https://www.thewrap.com/media-platforms/politics/rachel-maddow-trump-maine-governor-transgender-athletes-court-case-video/
 
-President Donald Trump praised Nvidia s decision to reinstate Jensen Huang as CEO on Monday, saying the chipmaker s co-founder poses no national security risk and that the federal government has no evidence he engaged in unlawful conduct. The NVIDIA Board of Directors has made the correct and proper decision to return Jensen Huang to the position of CEO, Trump wrote on Truth Social . Calling Huang a Great Patriot and National Treasure, Trump said Attorney General Todd Blanche had confirmed the government possessed no evidence of illegal conduct. He also urged Nvidia to continue investigating its compliance with U.S. export controls. Trump s endorsement comes after he publicly pushed for Huang s return, despite Nvidia s board declaring last Tuesday that it had no intention of reinstating him. The company reversed course Monday , saying it received input from senior U.S. government officials before concluding his reinstatement posed no national security risk. A separate independent board investigation into reports that Huang was targeted by a foreign intelligence operation remains ongoing. The post Trump Backs Jensen Huang’s Nvidia Return: ‘No Reason to Believe’ There’s a National Security Risk appeared first on TheWrap .
+Rachel Maddow relished Monday night in Donald Trump being forced to eat his own words about a court case in Maine regarding transgender athletes state rights, jokingly remarking that, despite what the president believed, it turns out it wasn t a real easy one. Maddow began the segment by looking back on an interaction last year between Trump and Maine Governor Janet Mills, which the MS NOW host called one of her favorite moments from Trump s second term. I do not have many favorite moments from the Trump White House, particularly from this term. But this little moment? I do have to say I like this one, Maddow told her viewers. [Mills] says to Donald Trump in the White House, Okay, yeah, I ll see you in court. And he says, Yeah, see you in court. That should be a real easy one. Friends, it turns out it wasn t a real easy one for him. Janet Mills, Democratic governor of Maine, did see Donald Trump in court on this issue, and Maine won. Trump s Justice Department lost. [The case] was thrown out by a federal judge, Maddow continued. Limited time &ndash; 75% off Cyber Sale Get unlimited access to TheWrap. $ 1 /week $52 billed annually &middot; Ends Dec. 31 Subscribe now Already a subscriber? Sign in The verdict was announced in early December with a federal court dismissing the Trump administration s lawsuit seeking to force the state of Maine to comply with his executive orders banning transgender student athletes from competing in girls and women s sports. What can Trump do to t
 
-### Nvidia Stock Surges Over 32% on Jensen Huang s Reinstatement as CEO
-Mon, 23 Nov 2026 14:55:24 +0000 — https://www.thewrap.com/industry-news/business/nvidia-jensen-huang-return-stock-reaction/
+### Skydance CEO David Ellison Says Combined Company Will Be Disciplined With Content Spend
+Tue, 08 Dec 2026 19:00:44 +0000 — https://www.thewrap.com/industry-news/business/skydance-paramount-warner-bros-discovery-content-spending-david-ellison-ynon-kreiz/
 
-Shares of Nvidia surged over 32% on Monday after the chipmaker reinstated Jensen Huang as president, CEO and a member of the board of directors. Nvidia s board voted unanimously to reinstate Huang after a series of discussions and meetings with him. On Monday, the board said it was satisfied with respect to Mr. Huang’s candor and ability to lead NVIDIA and expressed confidence that his reinstatement poses no national security risk after receiving input from senior levels of the United States government. The stunning pivot comes after Huang resigned following scrutiny over multiple extramarital affairs, including one with a woman suspected of spying for China . Following his ouster, Nvidia Chief Financial Officer Colette Kress stepped in as interim CEO. “The Board believes Jensen is the right person to lead NVIDIA, and that his reinstatement is in the best interests of our stockholders, employees, partners and customers,” Nvidia Board Chair Harvey C. Jones said in a statement. “We have every confidence in Jensen and look forward to working with him as he resumes his leadership of the Company. We are grateful to Colette Kress for her outstanding service as interim CEO, in addition to her continuing responsibilities as NVIDIA’s Chief Financial Officer.” In response to concerns about Huang being a potential target of a foreign intelligence operation, Nvidia s board formed a committee of independent directors and retained independent counsel to investigate. The board reiterated th
+Skydance co-CEOs David Ellison and Ynon Kreiz signaled that the combined Paramount-Warner Bros. Discovery will aim to be more disciplined than the two studios previous management around content spending. I don t want to speak about ill of anyone that was there previously, but I think some of the mistakes that were made at Warner s — and they were also made at Paramount — was addressing the budget to the addressable audience. That’s a discipline that you have to have, Ellison told a UBS investor conference on Tuesday. We applied that discipline at Paramount, dramatically grew profitability. We will now apply that discipline at the combined company and yield the same result. Ellison and Kreiz have promised that Skydance will spend $30 billion on content annually. However, they re also balancing that spending with servicing nearly $80 billion in net debt and finding at least $6 billion in cost savings over the next three years in areas including tech, real estate, marketing and procurement, as well as layoffs. Kreiz noted that Skydance is in full execution mode and very confident in achieving the $6 billion cost savings target, which he said does not include content. Ellison specifically touted the benefit of using AI to bring down the cost of content and enhance the value of its IP, calling the technology one of the greatest unlocks for creativity in modern history. When James Cameron made the first Terminator movie in 1983, it was made for $4 million and change. If you want to
 
-### Who Gets to Question the President?
-Mon, 23 Nov 2026 14:22:08 +0000 — https://www.thewrap.com/media-platforms/journalism/trump-press-questions/
+### Michael Hair and Makeup: How Bill Corso and Carla Joi Farmer Transformed Jaafar Jackson and Colman Domingo How I Did It
+Tue, 08 Dec 2026 19:00:00 +0000 — https://www.thewrap.com/industry-news/awards/michael-hair-makeup-transformation-interview-colman-domingo-jaafar-jackson/
 
-Welcome back to The Media Front. A Bloomberg TV reporter asked President Donald Trump a question during his visit to China on Thursday. When the president later met with Xi Jinping and Vladimir Putin, she wasn t allowed in the room. Chinese officials barred correspondent Annmarie Hordern from the trilateral meeting in Shenzhen after she questioned Trump during an earlier appearance. The White House tried to restore her access, but Chinese authorities refused. The incident highlighted China s restrictions on foreign journalists. But it also raised a question closer to home, where Trump s administration is fighting a legal battle over press access: Who decides which reporters can question the president, and what happens when officials don t like those questions? Hordern had asked Trump whether Jensen Huang, the former Nvidia CEO who resigned amid scrutiny over an affair with a woman suspected of being a Chinese spy, had been “disloyal to the United States,” according to The New York Times . Trump didn t respond. The White House s efforts to reinstate Hordern were notable, given its dispute with CNN, MS NOW and Politico. Jacqui Heinrich, Fox News correspondent and president of the White House Correspondents Association, praised the intervention as “commendable.” The three organizations sued the administration in September after Trump barred their reporters from White House grounds. A federal judge ordered their credentials restored, but the dispute continues. In an amended compl
+For Oscar-winning makeup artist Bill Corso, there could not have been a better job than “Michael,” Antoine Fuqua’s biopic about the first 20-odd years in Michael Jackson’s career. Corso, after all, was inspired to take up his career by watching Michael on screen – so the idea that he could be the one who would transform actor Jaafar Jackson into the King of Pop, and to do so in a scene that depicted the making of Jackson’s iconic “Thriller” video, was beyond a dream. “I was a little kid who wanted to one day grow up and be Rick Baker, and be a makeup artist,” Corso said. “I was in high school when ‘Thriller’ came out, and the ‘Making of Thriller’ video was a huge moment for me in my life.” Corso joined Michael stars Jaafar Jackson, Colman Domingo and hair department head Carla Farmer for TheWrap s latest installment of How I Did It . Colman Domingo as Joe Jackson in Michael. (Credit: Lionsgate) For Corso, the job began with looking at a photo of Jaafar, the son of Michael’s brother Jermaine, and playing around in Photoshop to see if he could turn him into Michael. “I did a sketch of him and presented it to (producer) Graham (King), and he was like, ‘Can you make him look like this? Is this possible?’” Limited time &ndash; 75% off Cyber Sale Get unlimited access to TheWrap. $ 1 /week $52 billed annually &middot; Ends Dec. 31 Subscribe now Already a subscriber? Sign in It turned out to be possible to a degree that Corso said brought tears to the eyes of the crew. It also helped
 
-### Gen Z Wants to Take Its Fandom Offline And Into the Real World
-Mon, 23 Nov 2026 14:17:45 +0000 — https://www.thewrap.com/creative-content/tv-shows/gen-z-entertainment-fandom-in-person-experiences/
+### Vevo to Shut Down Operations After 17 Years
+Tue, 08 Dec 2026 18:30:33 +0000 — https://www.thewrap.com/industry-news/business/vevo-shutting-down-operations/
 
-Second in a series exploring the fastest-growing audience for entertainment . Welcome to Decoding Gen Z. For Gen Z, much of their formative years were spent in masks or in isolation during the pandemic. The generation took midterms online, skipped homecoming dances and proms and communicated more in Snapchat groups than in-person classrooms or bars during the early 2020s. “I spent most of my last two months of my sophomore year and a weird on and off junior year talking to my classmates over Zoom,” Ty Wellemeyer, a 22-year-old education reporter for The Villages Daily Sun who lives in Oxford, Fla., told TheWrap. “I feel like some people still never recovered from that.” Now, they re making up for lost time. Six years after the pandemic, the zoomers are well into their high school and twenty-something years making decisions about the kinds of content they like and how they consume it. Key to their passions are live gatherings that offer a communal aspect and reinforces their fandom — a stark contrast from the early lonely years spent siloed into internet forums. Streamers and studios are starting to take note. An NRG study conducted in collaboration with TheWrap found that Gen Z is on par with millennials and Gen X for preferring real-world over digital experiences. Entertainment companies have capitalized on this opportunity, marketing their television and film projects tied to in-person experiences. Nearly 70 percent of Gen Zers said they like to attend in-person events or p
+Vevo, the music video network known for distributing music videos to YouTube, is set to shutter its operations at the start of 2027. The company s board of directors shared the news on Tuesday, noting that Vevo would wind down operations, with a phased transition of sales and video operations taking place through the first quarter of 2027. “Sony Music and Universal Music Group will each work separately with Vevo and YouTube throughout the process to ensure a smooth transition for artists, fans, advertisers and labels,” the board of directors statement added. Vevo, which was founded in 2009 and is located in New York City, confirmed that previously released videos will still be made available on official YouTube channels. Limited time &ndash; 75% off Cyber Sale Get unlimited access to TheWrap. $ 1 /week $52 billed annually &middot; Ends Dec. 31 Subscribe now Already a subscriber? Sign in “Vevo was created when the digital music video landscape was just beginning to take shape,” CEO Alan Price said on Tuesday. “We helped establish a premium, accessible home for music videos and showed the value of investing in the format and its global audience. We are proud of what Vevo has built alongside artists, labels, partners and fans. The Board and I are grateful to everyone who contributed to that work over the past 17 years. We are committed to supporting Vevo’s employees and all of our partners through this transition.” Vevo previously overcame a number of business hurdles before com
 
-### Final Avengers: Doomsday Trailer Explains Chris Evans Return, Endgame Fallout and More
-Mon, 23 Nov 2026 14:17:15 +0000 — https://www.thewrap.com/creative-content/movies/avengers-doomsday-final-trailer/
+### Jean-Michel Basquiat Biopic ‘Samo Lives’ Lands at Neon
+Tue, 08 Dec 2026 18:15:00 +0000 — https://www.thewrap.com/creative-content/movies/jean-michel-basquiat-biopic-samo-lives-neon-acquisition/
 
-The final trailer for Avengers: Doomsday is here, giving fans the deepest look at the next Marvel team-up yet. And, according to the footage, they aren t necessarily the Avengers this time around. Obviously, they ll always be the Avengers. And the first half of the trailer goes a long way to explaining some of the fallout from Avengers: Endgame. The footage opens on Steve Rogers (Chris Evans) and Peggy (Hayley Atwell), who he returned to after returning the Infinity Stones to their respective timelines. We made a choice that we knew was right, Steve says solemnly. Why does it feel so wrong to lie to him? The him in question is Steve and Peggy s son, who apparently has no knowledge that his father was Captain America, or even part of the Avengers. But, Steve has to explain as much when the Fantastic Four show up at his and Peggy s home. They ve come to whatever year they re living in because by the looks of the wardrobe and hair on the Rogers family, it s far later than the 60s or 70s, so that s a question that needs answering to bring Steve back to their present in an effort to defeat Doom. Fans are treated to the briefest of Steve and Bucky hugs, and as Steve is prone to do, he delivers a rousing speech to the new team in an effort to get them to work together. It would appear that the different groups of heroes aren t getting along just yet. It seems to work though, as the final minutes of the trailer see them unite on the battlefield, spurred by James Marsden s Cyclops utt
+Neon has acquired worldwide rights to “Samo Lives,” a Jean-Michel Basquiat biopic starring Kelvin Harrison Jr. as the pioneering painter. Directed by Julius Onah (“Luce,” “Captain America: Brave New World”), who co-wrote the screenplay with Peter Glanz, the film traces Basquiat’s rise from an unknown street artist to international fame, exploring the friendships, creative partnerships and complicated relationship with his father that shaped his life and legacy. The ensemble cast includes Antony Starr as artist Andy Warhol; Jeffrey Wright as Basquiat’s father, Danny Ramirez; Dane DeHaan, Kathryn Newton and Chase Sui Wonders. Wright previously portrayed Basquiat in Julian Schnabel’s 1996 film “Basquiat.” “Samo Lives” marks Onah’s second collaboration with Neon following “Luce,” which also starred Harrison Jr. The film was produced and financed by Fifth Season and Macro Film Studios, alongside Ossetra Films, Onah, John Baker, Rob Feng, Eric Ro and James Lopez. Charles King, Christopher Slager, Graham Taylor, Harrison Jr. , and “Steelo” Brim and D.C. Wade served as executive producers on behalf of Ossetra. Limited time &ndash; 75% off Cyber Sale Get unlimited access to TheWrap. $ 1 /week $52 billed annually &middot; Ends Dec. 31 Subscribe now Already a subscriber? Sign in The deal was negotiated by Jeff Deutchman for Neon and Bala Firm on behalf of the filmmakers. No release date was announced. The acquisition adds to Neon s slate following a busy year for the distributor, which 
 
-### Jensen Huang Returns as Nvidia CEO After Scandal-Plagued Exit
-Mon, 23 Nov 2026 14:08:38 +0000 — https://www.thewrap.com/industry-news/tech/jensen-huang-returns-nvidia-ceo/
+### Former Golden Globes Foundation CEO Claims HFPA Lawsuit Got Him Fired in Dismissal Request
+Tue, 08 Dec 2026 18:01:18 +0000 — https://www.thewrap.com/industry-news/awards/golden-globes-hfpa-lawsuit-dismissal-request/
 
-Jensen Huang is returning as Nvidia CEO, staging a dramatic comeback at the artificial intelligence chip giant just 11 days after resigning amid a scandal involving extramarital affairs and national security concerns. The company s board unanimously voted to reinstate Huang as president, CEO and a director, effective immediately, Nvidia announced Monday . The decision marks a striking reversal from last Tuesday, when board chairman Harvey Jones told investors the company had no intention of bringing its co-founder back. Nvidia said the reversal followed discussions with Huang that satisfied directors about his candor and ability to lead the company, along with input from senior U.S. government officials that reassured the board his return posed no national security risk. The about-face returns Huang to the helm of the world s leading AI chipmaker at a critical moment for the industry, even as questions surrounding his personal conduct and potential exposure to Chinese intelligence remain unresolved. The Board believes Jensen is the right person to lead NVIDIA, and that his reinstatement is in the best interests of our stockholders, employees, partners and customers, Jones said in a statement. Huang resigned Nov. 12 following revelations of extramarital affairs, including one with a Chinese businesswoman suspected by U.S. intelligence officials of having ties to Beijing s intelligence services. He also faced scrutiny over relationships with Nvidia employees, including a senior
+Former Golden Globes Foundation CEO Gregory Goeckner has filed a motion to dismiss the lawsuit filed by the Hollywood Foreign Press Association against him, the Penske Media Corporation and its owner, Jay Penske. The motion claims that the lawsuit was intended to oust Goeckner from the Golden Globes Foundation and damage his career, and that the HFPA sought a settlement from the foundation to pay for its legal fees related to the lawsuit. The Hollywood Foreign Press Association s First Amended Complaint falsely accuses our client, Gregory Goeckner, of purported misconduct. Those allegations attempt to slander our client to justify the actions of the HFPA’s rump board. Mr. Goeckner has had a distinguished legal career for more than four decades and has always acted with scrupulous integrity and honesty, Goeckner s attorney, Jordan Matthews, said in a statement. We firmly believe these allegations against him were manufactured by the HFPA s counsel and certain members of the HFPA and the Golden Globe Foundation solely as a cover for the illegal recovery of money from the Golden Globes Foundation, the statement continued. Each of these outrageous claims nevertheless fails as a matter of law, and should be rejected by the court–they should be thrown out without hesitation. In the lawsuit filed this past July, the HFPA accused Goeckner, Penske, the Golden Globes Foundation and Penske Media of of violating federal and state antitrust laws in an effort to dismantle the organization 
 
-### ‘Blade Runner 2099’ Review: Michelle Yeoh and Hunter Schafer Are a Seamless Pair in Ambitious Prime Video Limited Series
-Mon, 23 Nov 2026 14:00:00 +0000 — https://www.thewrap.com/creative-content/reviews/blade-runner-2099-review-amazon-michelle-yeoh-hunter-schafer/
+### You Can See Everything, Musk Nominated for Producers Guild Documentary Awards
+Tue, 08 Dec 2026 18:00:01 +0000 — https://www.thewrap.com/industry-news/awards/you-can-see-everything-musk-producers-guild-documentary-awards/
 
-In the raging against the machines, we lost. “Blade Runner 2099,” the Prime Video limited series continuation of the beloved Ridley Scott and Denis Villeneuve films, quickly establishes that in the 50 years since “Blade Runner 2049,” the battle between humans and the humanoid robots known as replicants has resulted in the creations victory over their creators. It shouldn’t surprise anyone; the increasingly harsh realities of the theatrical installments all but confirmed the human race was doomed — it was all over but the crying. Now, the hunted become the hunters. On their ninth iteration, the replicants reclaim and refashion the title of Blade Runners for their own purposes as they hunt down rogue humans who try to fight back against the status quo. That’s how we’re introduced to Cora (Hunter Schafer), as she attempts to run from the LAPD’s elite Blade Runner squad, led by the steely Olwen (Michelle Yeoh). Out of options to hide from the Runners and to ensure her brother Elias (Lewis Gribben) is safe, Cora assumes the identity of a replicant and embeds herself undercover with the LAPD until she can find a piece of information needed to sell in order to punch her ticket out of the city. Replicants are hailed as “more human than human” across the franchise, but “Blade Runner 2099” is inherently focused on exploring humanity (or lack thereof) across its entire cast —machine or otherwise. Pushed to the edge with nowhere else to go, Cora is told she’s perfect to assimilate hersel
+The Producers Guild of America has nominated seven nonfiction films for its Outstanding Producer of Documentary Motion Picture award, with the finalists including Alex Gibney s four-hour Elon Musk film, Musk, and Nathan Fielder and Lance Oppenheim s wild look at Elizabeth Holmes, You Can See Everything. Other nominees in the category include The AI Doc: Or How I Became an Apocaloptimist, American Doctor, Closure, Everest: The Other Side and Nuisance Bear. The winner will be announced at the Producers Guild Awards on Saturday, Feb. 27, 2027. Typically, fewer than half the PGA documentary nominees go on to receive Oscar nominations in the Best Documentary Feature category. Last year, the seven Producers Guild nominees included three that would be nominated by the Academy, among them the eventual winner, Mr. Nobody Against Putin. Limited time &ndash; 75% off Cyber Sale Get unlimited access to TheWrap. $ 1 /week $52 billed annually &middot; Ends Dec. 31 Subscribe now Already a subscriber? Sign in The Producers Guild also announced the finalists for the PGA Innovation Award. They are Dear Upstairs Neighbors, Friday Night Baseball Live in Apple Immersive on Apple TV, Less Than 5gr of Saffron, The Old Stories: Moses and Theodore Roosevelt Presidential Library: Immersive Visitor Experience. The guild will announce nominees in the sports, children s and short form TV categories on Friday, Dec. 11, and in the theatrical motion picture and television series categories on Jan. 8, 2027. T
 
-### ‘The Gilded Age’ Star Louisa Jacobson Unpacks Episode 4’s Big Reveal and Fan Frustrations With Marian
-Mon, 23 Nov 2026 03:00:00 +0000 — https://www.thewrap.com/creative-content/tv-shows/the-gilded-age-season-4-episode-4-marian-pregnant-louisa-jacobson-interview/
+### ‘The View’: Alyssa Farah Griffin Says AOC’s Senate Run Is a ‘Seismic Announcement’ That’s ‘Very Politically Wise’
+Tue, 08 Dec 2026 17:41:28 +0000 — https://www.thewrap.com/creative-content/tv-shows/the-view-aoc-senate-run-reaction-seismic/
 
-Note: This story contains spoilers from “The Gilded Age” Season 4, Episode 4. “The Gilded Age” star Louisa Jacobson is just as frustrated with her character’s storyline as viewers, but she hopes the latest shocker in Marian Brook’s life is met with empathy rather than strife. In episode 4 of the HBO period drama, Marian found herself caught in the middle of her aunt Agnes’ (Christine Baranski) battle to organize the special dinner for President Grover Cleveland, which she was originally set to host at her home before a takedown news article led to it moving across the street to the home of Bertha Russell (Carrie Coon). The looming drama happened in unison with Marian’s own troubles — as she continued to pull away her ex-fiancé Larry Russell (Harry Richardson) after spending the night together in the Season 4 premiere, which left her overwhelmed with shame. By the end of the episode her worst fears were realized, when a sobering conversation with settlement house nurse Virginia Saville (Elizabeth Marvel) helped Marian realize she was pregnant. “We see a woman who’s so determined to make her own way, to hold on to her independence … Someone who is presented as so strong just becomes a child in front of our eyes,” Jacobson told TheWrap of the episode’s final moments. “I hope that it will help people feel empathy for her. Women had no resources, no education, no concept of how to get themselves out of a tricky situation. I hope they see the history in that moment.” Fans have been
+Rep. Alexandria Ocasio-Cortez formally announced on Tuesday morning that she ll be running to replace Chuck Schumer in the Senate in 2028, and according to The View host Alyssa Farah Griffin, the declaration was seismic in the political world. It s also a politically wise move, in her opinion. The congresswoman s decision led the day s Hot Topics, with the ABC hosts largely agreeing that running for senate in 2028 instead of running for president is good strategy. That said, it still came as a surprise, at least to Farah Griffin and the people she regularly talks to. I m a total political nerd, and this was a seismic announcement in political world this morning, because people have thought she would run for president, she said. Some of the polls had her pretty far ahead of the Democratic field, and she was seen as the person who would fill the progressive lane. Farah Griffin then noted that Ocasio-Cortez stands a much better chance of pulling off the win in the senate, according to most recent polling, and now has a chance to prove herself. I personally think it was a very politically wise move of hers, Farah Griffin argued. We re the same age. She s made huge ground since she s been in the house, but she needs to beef up her foreign policy chops. She needs some time in the Senate to show that she could be somebody who actually competes to lead the entire nation. Host Sunny Hostin agreed, calling the move a masterful tactic by the congresswoman. I also think it s smart becaus
 
-### Marvel Studios Confirms Hailee Steinfeld s Return as Hawkeye in Avengers: Doomsday
-Mon, 23 Nov 2026 01:47:31 +0000 — https://www.thewrap.com/creative-content/movies/hailee-steinfeld-will-be-in-avengers-doomsday/
+### Fox News Ratings Declines Aren t Structural, CFO Says: Just Getting Through a Blip
+Tue, 08 Dec 2026 17:30:10 +0000 — https://www.thewrap.com/media-platforms/tv/fox-news-ratings-declines-roku-deal-steve-tomsic-comments/
 
-Hailee Steinfeld is officially returning to the Marvel Cinematic Universe as Kate Bishop in Avengers: Doomsday. The actress revealed the news on Disney and Marvel s Instagram accounts while promoting her new film Hexed, teasing that she had received a director’s chair for the junket with her name on it for Avengers: Doomsday, instead of the one for the Disney animated film. Hey, so I am here with my movie Hex, but it looks like they delivered a chair from different movie? she says in the Instagram Reel. The surprise delivery confirms Steinfeld’s involvement in the highly anticipated Marvel crossover, which is set to hit theaters Dec. 18. Steinfeld first joined the MCU as Bishop in the 2021 Disney+ series Hawkeye, starring opposite Jeremy Renner as Clint Barton. The series introduced Bishop as a skilled young archer who idolizes Barton and eventually teams up with him to take organized crime. By the end of the series, Bishop had emerged as a potential successor to the original Hawkeye. Her return will also further fuel speculation among Marvel fans about whether “Avengers: Doomsday” could finally bring together the Young Avengers. Steinfeld’s Kate Bishop was last seen in a post-credits scene in 2023’s The Marvels, when Kamala Khan (Iman Vellani) showed up at her apartment to recruit her for a new superhero team. Other potential members of the group include America Chavez (Xochitl Gomez), Billy Maximoff (Joe Locke), Eli Bradley (Elijah Richardson), Riri Williams (Dominique Thor
+Fox Chief Financial Officer Steve Tomsic shrugged off concerns about Fox News ratings declines on Tuesday, calling October s 27% year-over-year drop in viewership a blip. We certainly don t think it s structural. We ve seen ratings blips before, Tomsic told an investor conference hosted by UBS on Tuesday. A couple of years ago, I was here and there were some talent changes and people were concerned about whether that was permanent or a blip. We think it s a blip. During its third-quarter earnings call last month, Fox CEO Lachlan Murdoch blamed the declines on viewership fatigue. But Tomsic argued that Fox News has been the leading cable news channel for 99 consecutive quarters and that it made up 79 of the top 100 news telecasts in November. Our Fox News audience is taking a breather. But the station is in real health, Tomsic added. As we get into the formation of the new Congress in the new year and what that brings in terms of news flow, and then that becomes the preview to what should be an unbelievably absorbing primary season, we think the ratings will come back over time. For us, it s just getting through a blip. Despite the viewership challenges, Tomsic said that Fox News continues to see a ton of upside capacity to go for ad pricing, known as cost per thousand impressions (CPMs). In fiscal 2026, Fox added 400 new advertisers to its portfolio across national and political. What advertisers are recognizing is you get a similar audience scale to what you get at broadcast
 
-### Adam Driver and Steven Soderbergh Worked for Free on Scrapped Star Wars Ben Solo Movie
-Mon, 23 Nov 2026 01:06:15 +0000 — https://www.thewrap.com/creative-content/movies/adam-driver-steven-soderbergh-worked-for-free-ben-solo-star-wars-movie/
+### ‘Harry Potter’: Final HBO Series Trailer Showcases Troll Attack, Quidditch and Paapa Essiedu’s Snape
+Tue, 08 Dec 2026 16:34:46 +0000 — https://www.thewrap.com/creative-content/tv-shows/harry-potter-hbo-final-trailer/
 
-Adam Driver and Steven Soderbergh were so passionate about their proposed Star Wars movie centered on Ben Solo that, according to the actor, they were willing to work on it for free. The two-time Oscar nominee opened up about the scrapped project during an appearance on Sunday on Sam Fragoso’s Talk Easy podcast while promoting his latest film, James Gray s Paper Tiger. During the conversation, Fragoso asked him about projects that came close to happening but ultimately fell apart, Driver immediately pointed to the planned Ben Solo film as one that left him particularly disappointed. We were going to do a Ben Solo movie, and that didn’t happen, and we worked on it for a long time, Driver said. The actor also revealed that Soderbergh, who was attached to direct the film, worked on the project without any compensation because of the confidence they had received from Lucasfilm leadership. Soderbergh did that for nothing because we were given a lot of confidence, Driver said. “Kathy’s [Kathleen Kennedy] was like, We have a 100% approval rate. We worked on it, and no one was paying us to work on it. The only reason why we re working on it is because we f ing loved the idea, how we wanted to do it. And I loved that character, and that was it. Driver said their enthusiasm for the story was the project s guiding principle, with financial considerations coming later as they tried to figure out how to make the film on a smaller budget. That was our guiding principle. All the money stuff
+Two weeks ahead of the series premiere, HBO has unveiled a new, official trailer for Harry Potter and the Philosopher s Stone teasing more of the show s Quidditch matches, its pivotal troll attack and Paapa Essiedu s Professor Snape. Dominic McLaughlin s Harry is at the center of the new trailer, which teases the Boy Who Lived s life-changing first journey to Hogwarts , as well as the commotion his arrival creates among his fellow witches and wizards. The trailer also unsurprisingly spotlights the beginnings of Harry s important friendships with two other Hogwarts classmates, Ron Weasley (Alastair Stout) and Hermione Granger (Arabella Stanton). Your love for them is not a weakness, Hogwarts headmaster Albus Dumbledore (John Lithgow) tells Harry late in the trailer, regarding his bonds with Hermione and Ron. But a source of immense strength. With the HBO adaptation closer now than it has ever been before, Monday s Harry Potter trailer showcases more of the series visual effects and literal magical moments than any past teasers. Transfiguration professor Minerva McGonagall (Janet McTeer) transforms her desk into a pig with a simple flick of her wand at one point in the teaser, while Lithgow s Dumbledore performs private magical experiments in his office. Limited time &ndash; 75% off Cyber Sale Get unlimited access to TheWrap. $ 1 /week $52 billed annually &middot; Ends Dec. 31 Subscribe now Already a subscriber? Sign in Today s Harry Potter look also teases some of the most mem
 
 ## Collider
 
-### Tom Holland Officially Returns as Spider-Man in Stunning New Look
-Mon, 23 Nov 2026 15:19:02 GMT — https://collider.com/spider-man-brand-new-day-screenx-exclusive-variant-posters/
+### All 4 Episodes of Netflix’s Sci-Fi Mystery Masterpiece Are Perfect From Start to Finish
+Tue, 08 Dec 2026 19:44:12 GMT — https://collider.com/netflix-best-sci-fi-mystery-series-the-signal-2024/
 
-Tom Holland has been playing Spider-Man for a decade now, and while Peter Parker has already found himself caught up in some of the Marvel Cinematic Universe's biggest adventures , his latest solo movie has given him another chance to take center stage. Spider-Man: Brand New Day brought the character back to theaters earlier this year, with Destin Daniel Cretton taking over directing duties and a cast that includes several familiar Marvel faces. Now, with the movie preparing to return to the big screen for the holidays, fans are getting another opportunity to see Spider-Man in a format that offers a rather different perspective on his adventures.
+Netflix has transcended being just a streaming service – it has become a worldwide phenomenon that has pushed the boundaries of entertainment towards new horizons. With said phenomenon taking over the world – and studios from the Golden Age, apparently – Netflix has also brought multicultural productions into the spotlight for its viewers. In the last few years, shows like Squid Game from South Korea or Who Killed Sara? from Mexico have boasted impressive numbers. The first still holds the top three spots on Netflix’s all-time non-English TV chart, while the latter was watched by 55 million households in less than a month after its release.
 
-### Kevin Hart's Animated Comedy Officially Reveals Star-Studded Season 2 in New Trailer
-Mon, 23 Nov 2026 15:00:12 GMT — https://collider.com/lil-kev-season-2-trailer-kevin-hart-guest-stars/
+### ‘Fire Country’ and Spin-Off Officially Set Final Episodes of 2026
+Tue, 08 Dec 2026 19:31:13 GMT — https://collider.com/fire-country-sheriff-country-fall-finales-release-dates-2026/
 
-Kevin Hart is as omnipresent as ever as 2026 winds down. The comedian, known for everything from the rom-com About Last Night to the buddy action flick Central Intelligence with Dwayne Johnson , has done it all this year, from being roasted by a series of celebrities hosted by Shane Gillis to helming his own stand-up competition in Funny AF with Kevin Hart , and, of course, starring in movies like 72 Hours . This Christmas, he's also getting back in the game with Jumanji: Open World , wrapping up the trilogy of live-action Jumanji reboot movies with a chaotic final act that brings the jungle to the real world. Before that, though, he's heading back to the 1990s once more to explore more stories based on his childhood.
+With just a few weeks left in the year, networks are already winding down scripted programming ahead of the holidays. Many shows on NBC , ABC , and CBS have aired their fall finales, with some, like R.J. Decker , signing off early because of a shortened season. Some CBS shows have also had a shorter season, and while that's not what fans are used to, it's better than the seven-episode second season of R.J. Decker . The network has staggered out episodes for shows like NCIS: Origins and Fire Country to ensure that fans have something to watch in the new year.
 
-### 'Avengers: Doomsday's Final Trailer Signals the End of an Era for the MCU
-Mon, 23 Nov 2026 14:16:18 GMT — https://collider.com/avengers-doomsday-new-trailer-robert-downey-jr-doctor-doom/
+### Colin Farrell’s ‘Miami Vice’ Officially Emerges as the Perfect ‘GTA VI’ Replacement
+Tue, 08 Dec 2026 19:16:12 GMT — https://collider.com/colin-farrell-miami-vice-streaming-starz-december-2026/
 
-For more than a decade, Robert Downey Jr. was the face of the Marvel Cinematic Universe, saving the world as Tony Stark and eventually sacrificing himself to defeat Thanos in Avengers: Endgame . Seven years later, he's back in the franchise, although this time, the Avengers have a very different reason to be worried about seeing his face. The actor's return as Doctor Doom has been one of Marvel's biggest talking points since it was first announced, particularly with so many familiar superheroes preparing to face him. Now, with the next Avengers movie less than a month away, it's almost time to see what all that secrecy has been building toward.
+Colin Farrell has had a relatively quiet 2026. Following his pair of feature-length releases last year — A Big Bold Beautiful Journey and Ballad of a Small Player — and ahead of his return as Oz Cobb in The Batman: Part II , Farrell slowed down this year, with his biggest release being the second season of a critically acclaimed Apple TV hit . The 2024 series Sugar was a big hit upon debut, and the second installment certainly didn't disappoint.
 
-### ‘Dungeon Crawler Carl’ Is Officially Changing Fantasy TV’s Winning Formula
-Mon, 23 Nov 2026 14:12:12 GMT — https://collider.com/dungeon-crawler-carl-litrpg-fantasy-tv-genre/
+### The 65 Greatest Christmas Movies of All Time, Ranked
+Tue, 08 Dec 2026 18:52:12 GMT — https://collider.com/best-christmas-movies-ranked/
 
-Fantasy is a major staple for television, whether it's Xena: Warrior Princess leading a wave of syndicated action/adventure shows in the 90s or Game of Thrones spearheading the "Peak TV" era. Most streaming services also have one big fantasy series in their libraries—see Percy Jackson and the Olympians on Disney+ or The Lord of the Rings : The Rings of Power on Prime Video. Peacock is about to get in on the fantasy genre with its upcoming adaptation of a beloved book series, and it might revolutionize the genre by bringing a different flavor of fantasy to the table .
+There are plenty of yearly holidays celebrated throughout the world, and many of the biggest ones have movies attached to them. There are movies that capture the spirit of Valentine's Day ; there are movies that are best watched around Easter; the horror genre is intrinsically tied to Halloween ; and 2023 even graced cinema with a noteworthy Thanksgiving film, appropriately titled Thanksgiving . But no time of the year gets represented quite as often in cinema as Christmastime, perhaps because it's a holiday which — alongside New Year's Eve — concludes every single year.
 
-### Apple TV Officially Scores a Worldwide No. 1 With Its New Crime Thriller
-Mon, 23 Nov 2026 13:00:12 GMT — https://collider.com/12-12-12-apple-tv-streaming-success-november-2026/
+### The Decade’s Best Fantasy Spin-Off Is Officially Returning For Another Season
+Tue, 08 Dec 2026 18:36:25 GMT — https://collider.com/outlander-blood-of-my-blood-season-3-renewed/
 
-The year may be drawing to a close in a few weeks, and while traditional networks wind down scripted programming in anticipation of the holidays, streaming services like Apple TV continue to keep subscribers entertained. The final weeks of the year should be relatively quiet, but Apple TV has several movies and TV shows airing or set to begin before the world ushers in 2027. The streamer recently launched two crime thrillers that have taken the world by storm, but one has overtaken the other to become the most-watched show globally.
+The rise of the fantasy genre in recent years can largely be attributed to the success of Game of Thrones , the HBO fantasy show that was on the air for seven seasons between 2011 and 2019. Not every fantasy show is necessarily inspired by Game of Thrones , but the success of George R.R. Martin 's HBO series helped pave the way for other streaming services and studios to greenlight shows aiming to tap into a similar market. One show that thrived for the 12 years it was on the air is Outlander , which is led by Sam Heughan and Caitríona Balfe — Heughan has also been tapped to star in the new Lord of the Rings movie coming to theaters in 2027. He will star as Berric opposite Jamie Dornan as Aragorn.
 
-### 7 Western Movies That Hooked Me From the First 10 Minutes
-Mon, 23 Nov 2026 12:51:12 GMT — https://collider.com/western-movies-hooked-me-first-10-minutes/
+### ‘The Sopranos’ Officially Returns to HBO Max With a Major Upgrade
+Tue, 08 Dec 2026 18:31:12 GMT — https://collider.com/the-sopranos-hbo-max-4k-remaster-streaming-release/
 
-Although there are more phenomenal Westerns out there than one could probably count (or have time to watch), some just catch the eye from the very beginning. Whether it's a breathtaking shootout or robbery sequence, or maybe just the understated nature of the impending threat at hand, plenty of horse operas out there rope in the audience from their opening moments — not to mention the first 10 minutes. If you're looking for a Western that will do just that, look no further.
+For those of us who thought there was something wrong with our television when Tony Soprano went out for dinner with his family in June 2007, there's a certain irony in HBO now inviting us to watch that very scene in 4K. We're not going to find out what became of James Gandolfini 's Tony by investing in a better television, although there are plenty of other moments from the previous 85 episodes that we'd quite happily revisit in higher resolution. And perhaps the most reassuring thing about the work HBO has been doing on the series is that the man responsible for that ending has been involved in it.
 
-### 6 Most Unwatchable Miniseries of All Time, Ranked
-Mon, 23 Nov 2026 12:21:12 GMT — https://collider.com/most-unwatchable-miniseries-all-time/
+### ‘Bones’ Star David Boreanaz Revives an Iconic Detective in NBC’s New Trailer
+Tue, 08 Dec 2026 18:30:45 GMT — https://collider.com/the-rockford-files-david-boreanaz-official-trailer-nbc/
 
-While the standard method of releasing episodic television series is to follow a seasonal format that expands and grows the story and characters throughout varying storylines in batches of episodes and seasons, the miniseries condenses this down to only a single season's worth of episodes. Designed from the ground-up to be a single-season experience, this makes for the best of both worlds in terms of finding the most out of the episodic format while telling a concise story that doesn't have the obligation to continue with subsequent seasons.
+Jim Rockford is back on the case starting next month. David Boreanaz stars in the first trailer for The Rockford Files , the reboot of the 1970s detective series. The series will debut on NBC in the New Year.
 
-### 6 Thrillers From the '90s That Are 10/10 Masterpieces
-Mon, 23 Nov 2026 12:20:12 GMT — https://collider.com/thrillers-90s-perfect-masterpieces/
+### Jason Statham’s ‘Home Alone’ Meets ‘Die Hard’ Thriller Officially Sets Prime Video Release Date
+Tue, 08 Dec 2026 18:15:12 GMT — https://collider.com/jason-statham-shelter-prime-video-release-date-december-2026/
 
-The 1990s were the time to be the biggest movie fans, truly. Seriously, can we name a more inspiring, action-packed, and thrilling decade for cinema than this one? From the biggest summer blockbusters to the most profound Best Picture winners, this epic decade delivered some of our most cherished movie memories. It defined cinema in the 20th century and provided us with nonstop excitement in every genre. Yet, despite all genres shining this decade, no one can deny it was a time dominated by thrillers.
+After an uneven 2026, Jason Statham is lining up a major comeback with The Beekeeper 2 in a month. He will follow it up with the meta-action comedy Jason Statham Stole My Bike and his first-ever streaming original, directed by his regular collaborator Guy Ritchie .
 
-### ‘Final Destination’ Director Officially Returns to ‘9-1-1’ for Season 10
-Mon, 23 Nov 2026 12:00:12 GMT — https://collider.com/james-wong-final-destination-9-1-1season-10-directing/
+### 'Band of Brothers' and 'Saving Private Ryan' Veteran Officially Joins New WWII Movie
+Tue, 08 Dec 2026 18:00:12 GMT — https://collider.com/band-of-brothers-dale-dye-ill-get-by-ww2-movie-casting/
 
-9-1-1 Season 10 has been a rollercoaster. From an unexpected volcanic eruption in Los Angeles to deeply personal arcs for characters like Buck ( Oliver Stark ), Athena ( Angela Bassett ), and Hen ( Aisha Hinds ), the season is leaving it all on the table. It has already aired a third of its 18 episodes and goes on break Thursday, November 19. The fall finale concluded on a high note with a reconciliation between Buck and Eddie ( Ryan Guzman ), and Hen finally confronting some trauma. It wouldn't be 9-1-1 without a life-threatening cliffhanger, and this time, Athena's life is in danger. The season resumes early next year on January 7, picking up the existing arcs while introducing new ones.
+There were two ranks Dale Dye held during the making of Band of Brothers . In front of the camera, he was Colonel Robert Sink, but to the actors who'd spent weeks being put through their paces by him before filming began, he was Captain Dye. What's remarkable about the career Dye has forged for himself in Hollywood since retiring from the Marine Corps is that, even in projects where he barely appears, you can see his work in almost every scene. Having helped Steven Spielberg and Tom Hanks bring the experiences of American soldiers in Normandy to life on screen, Dye is heading back to that part of history.
 
-### 9 Classic Fantasy Books Perfect To Read More Than Once
-Mon, 23 Nov 2026 11:11:12 GMT — https://collider.com/classic-fantasy-books-perfect-read-more-than-once/
+### 8 Best Thriller Movies Where the Bad Guys Win
+Tue, 08 Dec 2026 17:34:12 GMT — https://collider.com/best-thriller-movies-bad-guys-win/
 
-There are certain books that stay with you throughout your life. Others, you come back to, perhaps unexpectedly, and they provide a new meaning. This is especially true of genres like fantasy , which tend to attract readers of all ages, with very different understandings of the world. As a child or teenager, one may be enthralled by a book’s plot, reading as fast as possible. For an older reader, or a person who has read the book before, the story serves another purpose. The act of reading becomes about the joys of the journey : breaking down the worldbuilding, looking for clues for a plot twist, or understanding lessons that went over one’s head the first time around.
+Some (very good) movies feature an anti-hero as the protagonist ; a figure who resides in a morally gray area — and who often acts out of their own self-interest. And then, there are films that elect to put the actual villain in the starring role . Does this evil incarnate individual need to have a redemption arc to save the soul of the film? That remains up for debate, but some masterful movies simply have the villain come out victorious in the end…and here they are.
 

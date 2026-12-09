@@ -1,0 +1,51 @@
+[
+  { "id": "who-i-am", "kind": "lower",
+    "name": "Gianluca Scattarella",
+    "role": "3D Environment & Technical Artist",
+    "handle": "gianlucascattarella.it — Backdrop, every Monday" },
+
+  { "id": "the-skipped-step", "kind": "timeline", "title": "How a paid text asset ships",
+    "stages": ["Brief", "Draft", "Edit", "Peer review", "Sign-off", "Localise", "Ship"],
+    "markAt": 3, "markLabel": "Skipped. The author signed it off",
+    "note": "A generic text pipeline, not Paradox's own. The 1.21.2 fix adds the reviewing step back." },
+
+  { "id": "what-the-form-asks", "kind": "compare", "title": "Two different questions",
+    "left": "What Steam's form asks", "right": "What a production runs on",
+    "rows": [
+      ["Which tool touched the content", "Who read it before sign-off"],
+      ["Player-facing or behind the scenes", "Which lead owns the discipline"],
+      ["Filled in by the developer", "Logged in the review, by someone else"],
+      ["Shown on the store page", "Never shown anywhere"]
+    ],
+    "note": "Steam's disclosure was rewritten in January 2026 to cover content a player consumes, explicitly not pipeline tools." },
+
+  { "id": "where-it-touches", "kind": "beats", "title": "Where a model already sits",
+    "items": ["Denoise", "Upscale", "Retopo", "Mocap cleanup", "Texture upres", "UV packing"],
+    "note": "Standard stages in a current game or film pipeline. None of these is what players mean when they say AI, and all of them end up in the frame." },
+
+  { "id": "the-numbers", "kind": "bars", "title": "WHAT THE DISCLOSURE COVERS",
+    "rows": [
+      { "label": "New Steam games disclosing AI", "value": 48, "display": "about half" },
+      { "label": "Of those, AI artwork", "value": 63, "display": "63%" },
+      { "label": "Fields asking who reviewed it", "value": 0, "display": "none" }
+    ],
+    "note": "Prevalence figures are third-party analyses of public Steam data and are disputed; the third row is the one that is certain." },
+
+  { "id": "same-store-page", "kind": "compare", "title": "Same store page, either way",
+    "left": "Paradox — Silk & Silver", "right": "Berserk — Tabletop Sim 2.0",
+    "rows": [
+      ["AI used in player-facing text", "Zero AI assets, by their account"],
+      ["No disclosure on the page", "No disclosure on the page"],
+      ["Exposed in the Steam reviews", "Accused in the Steam discussions"],
+      ["Rewrite promised for 1.21.2", "Denial posted on Reddit"]
+    ],
+    "note": "The Tabletop Simulator accusation and denial are reported by PC Gamer, 6 December 2026, and by them alone so far." },
+
+  { "id": "youtube-built-it", "kind": "beats", "title": "YouTube asked nobody to declare",
+    "items": ["Detector built", "Voices covered", "Tracks labelled", "Payouts cut"],
+    "note": "Subscription payouts only. Ad revenue on AI music is untouched, which is where the policy stops." },
+
+  { "id": "the-line", "kind": "statement",
+    "text": "A disclosure says what you reached for. It never says whether anyone looked.",
+    "attribution": "Architectures of the Void — the Monday editorial" }
+]

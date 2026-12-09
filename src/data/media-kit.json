@@ -1,55 +1,55 @@
 {
-  "updated": "2026-11-23",
+  "updated": "2026-12-07",
   "search": {
-    "from": "2026-10-24",
-    "to": "2026-11-20",
-    "impressions": 17121,
-    "clicks": 160,
-    "position": 8.2,
+    "from": "2026-11-07",
+    "to": "2026-12-04",
+    "impressions": 16573,
+    "clicks": 144,
+    "position": 9.5,
     "queries": [
       "blender vs websocket",
-      "immersion blender for photographers",
-      "unreal engine 6",
-      "paintbridge krita",
-      "duke nukem 3d dlss 5",
-      "blender 5.3 dispersion",
-      "blender painterly shadows",
-      "downtown generator blender",
-      "unity 50k",
-      "3ds max vibe coded",
-      "dlss 5 pass count",
-      "is tripo's p2.0 model worth it for quad character retopology?",
       "dlss 5 price",
-      "substance painter cage",
-      "alien isolation 2 unreal engine 5",
-      "blender krita bridge",
-      "rizomuv mcp",
-      "blender 3ds max interface",
-      "blender krita link",
-      "blender krita texture paint",
-      "blender spectral rendering",
+      "duke nukem 3d dlss 5",
+      "3ds max vibe coded",
+      "blender painterly shadows",
       "dlss 5 cost",
-      "fsr 4.1 xbox series x",
-      "is fsr 4 ai",
-      "mari 8",
-      "true depth blender addon",
-      "tyflow vehicle",
-      "unity bought synty",
-      "unity fellowship",
-      "wildwood frames per second"
+      "immersion blender for photographers",
+      "blender 5.3 dispersion",
+      "blender krita bridge",
+      "dlss 5 pass count",
+      "downtown generator blender",
+      "alien isolation 2 unreal engine 5",
+      "how much dlss 5",
+      "3ds max blender",
+      "blender for photographers 2024",
+      "blender krita plugin",
+      "blender spectral rendering",
+      "dawn of war 4 frame generation",
+      "dlss 5 improvements",
+      "dlss 5 proce",
+      "how many frames per second is wildwood",
+      "how long was wildwood in production",
+      "pawbay review",
+      "the painted soul ai",
+      "how many frames per second in wildwood",
+      "how long did it take to film wildwood",
+      "how long did it take to make wildwood",
+      "how many frames per second was wildwood",
+      "clayface makeup",
+      "dawn of war 4 review"
     ],
     "countries": [
       {
         "name": "United States",
-        "share": 27
-      },
-      {
-        "name": "United Kingdom",
-        "share": 10
+        "share": 23
       },
       {
         "name": "Germany",
-        "share": 7
+        "share": 9
+      },
+      {
+        "name": "United Kingdom",
+        "share": 8
       },
       {
         "name": "Canada",
@@ -66,13 +66,13 @@
     ]
   },
   "archive": {
-    "articles": 318,
-    "craft": 123,
-    "reviews": 49
+    "articles": 338,
+    "craft": 128,
+    "reviews": 56
   },
   "newsletter": {
     "subscribers": 3,
     "openRate": 0
   },
-  "bluesky": 50
+  "bluesky": 54
 }

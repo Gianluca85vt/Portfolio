@@ -1,0 +1,22 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1200 900" width="1200" height="900" role="img" aria-label="PlayerUnknown Productions declared bankrupt on 18 August 2026">
+  <defs>
+    <linearGradient id="bg" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0" stop-color="#18011F"/>
+      <stop offset="0.62" stop-color="#4A0A2A"/>
+      <stop offset="1" stop-color="#D6294E"/>
+    </linearGradient>
+  </defs>
+  <rect width="1200" height="900" fill="url(#bg)"/>
+  <g fill="#FFFFFF" font-family="Helvetica Neue, Helvetica, Arial, sans-serif">
+    <text x="80" y="150" font-size="34" letter-spacing="7" opacity="0.72">BANKRUPT SINCE</text>
+    <text x="80" y="340" font-size="196" font-weight="700">18 AUG</text>
+    <text x="80" y="450" font-size="104" font-weight="700" opacity="0.88">2026</text>
+    <text x="80" y="548" font-size="40" opacity="0.8">Reported 5 December. Four months later.</text>
+  </g>
+  <g opacity="0.35" stroke="#FFFFFF" fill="none" stroke-width="2">
+    <path d="M0 700 Q 300 620 600 700 T 1200 700"/>
+    <path d="M0 760 Q 300 690 600 760 T 1200 760"/>
+    <path d="M0 820 Q 300 755 600 820 T 1200 820"/>
+  </g>
+  <text x="80" y="868" fill="#FFFFFF" opacity="0.6" font-size="28" font-family="Helvetica Neue, Helvetica, Arial, sans-serif">PLAYERUNKNOWN Productions · Melba engine in the estate</text>
+</svg>

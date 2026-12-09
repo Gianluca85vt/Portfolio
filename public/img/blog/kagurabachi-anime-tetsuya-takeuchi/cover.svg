@@ -1,0 +1,14 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1200" height="900" viewBox="0 0 1200 900" role="img" aria-label="Kagurabachi anime, April 2027, directed by Tetsuya Takeuchi">
+  <defs>
+    <linearGradient id="bg" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0" stop-color="#18011F"/>
+      <stop offset="1" stop-color="#C8891B"/>
+    </linearGradient>
+  </defs>
+  <rect width="1200" height="900" fill="url(#bg)"/>
+  <text x="80" y="140" font-family="Helvetica, Arial, sans-serif" font-size="32" fill="#F3E6D2" opacity="0.85" letter-spacing="6">KAGURABACHI</text>
+  <text x="80" y="300" font-family="Helvetica, Arial, sans-serif" font-size="140" font-weight="700" fill="#FFFFFF">APRIL 2027</text>
+  <text x="80" y="376" font-family="Helvetica, Arial, sans-serif" font-size="44" fill="#F3E6D2" opacity="0.92">Directed by Tetsuya Takeuchi</text>
+  <text x="80" y="432" font-family="Helvetica, Arial, sans-serif" font-size="44" fill="#F3E6D2" opacity="0.92">A character animator takes the sword show</text>
+  <text x="80" y="820" font-family="Helvetica, Arial, sans-serif" font-size="28" fill="#F3E6D2" opacity="0.7">Cypic &#183; 20 minutes screened at AFA Singapore, 29 November 2026</text>
+</svg>
