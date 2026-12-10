@@ -3,7 +3,7 @@ title: "Switch 2 NDSR upscaler: one frame, no motion data"
 date: 2026-12-10
 category: Tech
 excerpt: A dataminer found Nintendo's own upscaler running in ten Switch 2 games. It gets a single frame and no motion vectors, and that choice shapes the art.
-cover: /img/blog/switch-2-ndsr-upscaler-one-frame/cover.svg
+cover: /img/blog/switch-2-ndsr-upscaler-one-frame/shot-01.jpg
 sources:
   - outlet: Eurogamer
     url: https://www.eurogamer.net/nintendo-switch-2-ndsr-tech-revealed-games-list
