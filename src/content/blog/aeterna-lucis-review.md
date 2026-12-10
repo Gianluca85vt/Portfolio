@@ -37,7 +37,6 @@ artistView:
   misses:
     - "Readability: more than one reviewer reports visual clutter. In a game that kills you for a mistimed jump, that comes down to value separation — foreground paint and standable geometry sitting in the same contrast band."
     - "Pacing: a slow opening is what you get when the move library is the content and the first hour has almost none of it unlocked."
-draft: true
 ---
 
 Aeterna Lucis has been out since **3 December 2026**, and the numbers have had a
