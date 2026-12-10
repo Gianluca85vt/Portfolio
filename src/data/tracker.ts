@@ -57,6 +57,31 @@ export const tracker: TrackedRelease[] = [
     ],
   },
   {
+    tool: 'Bento UV',
+    maker: 'AlexAGC Tools',
+    version: 'Open Beta',
+    status: 'beta',
+    date: '2026-12-08',
+    changed: [
+      'A standalone native C++20 UV unwrapper and packer that runs the solve on the GPU: Live SLIM and ARAP relax, a Live Wire tool for drawing seams, and Rectify for straightening trim strips.',
+      'The packer works to concave island outlines rather than their bounding boxes.',
+      'One-click live bridges send geometry to and from Blender 3.0 and up, Maya, 3ds Max and ZBrush over GoZ, which skips the FBX round trip on dense meshes.',
+      'Aimed at heavy geometry — dense scans, raw sculpts and Nanite assets — with a stress test quoted at 20 million triangles.',
+    ],
+    watch: [
+      'Every performance figure, including the 20 million triangle stress test, is the developer\'s own; no independent benchmark had been published as of 10 December 2026.',
+      'Free for personal and commercial work only until 15 January 2027, when the beta expires and v1.0 becomes a paid product on terms not yet announced.',
+      'The build is unsigned, so Windows SmartScreen flags it as an unrecognised app.',
+      'Otherwise offline-first, but it needs a brief internet connection every few days to check the beta expiry date.',
+      'The site lists Windows and Linux; the announced beta download is the Windows build.',
+    ],
+    piece: '/blog/bento-uv-gpu-unwrapper-beta/',
+    sources: [
+      { label: 'BlenderNation', url: 'https://www.blendernation.com/2026/12/08/bento-uv-standalone-gpu-uv-unwrapper-packer-with-a-1-click-blender-bridge-free-open-beta/' },
+      { label: 'Polycount', url: 'https://polycount.com/discussion/239616/open-beta-bento-uv-standalone-gpu-uv-unwrapper-packer-live-bridges-blender-maya-3ds-max-zbrush' },
+    ],
+  },
+  {
     tool: 'RizomUV',
     maker: 'Rizom-Lab',
     version: '2027.0',
