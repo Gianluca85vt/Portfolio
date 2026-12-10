@@ -33,7 +33,6 @@ artistView:
   misses:
     - "Performance: Press Start describes large frame drops, stuttering and crashes. In a genre where the note's screen position is clocked by the renderer and the scoring window by the audio, variable frame time becomes a scoring error rather than a cosmetic one."
     - "Peripheral support: legacy instrument compatibility differs by platform, which reads less like neglect than like the edge of console peripheral certification. It still lands on the player as a guitar that works on PC and not on console."
-draft: true
 ---
 
 RedOctane's name was on the first two Guitar Hero games. Activision bought the
