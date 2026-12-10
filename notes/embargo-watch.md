@@ -1,4 +1,4 @@
-# Review radar — updated 2026-12-09
+# Review radar — updated 2026-12-10
 
 Built by `scripts/harvest-embargoes.mjs` from Steam's upcoming releases,
 sorted by date and filtered to titles priced at €25 or more. That price line is
@@ -18,10 +18,7 @@ Games only. Film and television still come from `notes/feeds/film-tv.md`.
 
 ## Reviews expected within three days
 
-| Title | Publisher | Release | Away | Reviews from | Price |
-|---|---|---|---|---|---|
-| Attack on Titan 3 / A.O.T. 3 | KOEI TECMO GAMES CO., LTD. | 2026-12-09 | today | 2026-12-08 | €69.99 |
-| STAGE TOUR | RedOctane Games | 2026-12-10 | 1d | 2026-12-09 | €39.99 |
+_Nothing inside three days._
 
 ## Further out, within 14 days
 
@@ -29,7 +26,7 @@ _Nothing else dated in the window._
 
 ---
 
-*1300 upcoming titles scanned, 1200 with a firm date inside
-14 days, 2 above the price line. Titles showing
+*1200 upcoming titles scanned, 1106 with a firm date inside
+14 days, 0 above the price line. Titles showing
 "Q4 2026" or "To be announced" are dropped: a quarter says nothing about when
 reviews arrive.*

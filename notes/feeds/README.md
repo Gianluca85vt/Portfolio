@@ -1,4 +1,4 @@
-# Source feeds — harvested 2026-12-09T18:26:18.946Z
+# Source feeds — harvested 2026-12-10T20:13:01.092Z
 
 Fetched by GitHub Actions, which is not behind the writer's egress proxy.
 One file per category. Each item is what the publisher syndicates in its
@@ -11,12 +11,23 @@ own feed: headline, link, date, and their summary.
 
 ## Broadcasts in the feeds
 
+**A preview is owed on these.** Write it before the show airs, with the start time in Italian time and the
+stream embedded, then the round-up an hour after it ends. See
+notes/event-coverage.md.
+
+- **Push Square** — Guide: What Time Is The Game Awards 2026?
+  https://www.pushsquare.com/guides/what-time-is-the-game-awards-2026
+- **VGC** — The Game Awards 2026: Here s where to watch tonight s big presentation
+  https://www.videogameschronicle.com/news/the-game-awards-2026-heres-where-to-watch-tonights-big-presentation/
+- **GameSpot** — The Game Awards 2026: How To Watch, Start Times, And What To Expect
+  https://www.gamespot.com/articles/the-game-awards-2026-how-to-watch-start-times-and-what-to-expect/
+
 Already aired, so a round-up rather than a preview:
 
-- Eurogamer — Leaked Star Wars KOTOR remake screenshots appear ahead of rumoured Game Awards reveal
-- Eurogamer — Despite being mostly overlooked at The Game Awards, Capcom has just announced Onimusha: Way of the Sword has passed 2 million sales
-- GamesIndustry.biz — BAFTA Game Awards longlist includes Horses, Mixtape, Big Walk and Galactic Racer alongside GTA 6 and Ocarina of Time
-- Push Square — Hideo Kojima s OD Locked for The Game Awards, But Will It Come to PS5?
+- Eurogamer — Marvel Rivals fans are convinced the game's next hero Dracula is an elaborate ruse to hide Doctor Doom's arrival at The Game Awards
+- Push Square — Feature: 20+ PS5 Games to Buy in PS Store s Game Awards Sale
+- VGC — Star Wars KOTOR remake trailer leaks ahead of The Game Awards, appears to be coming to Xbox Game Pass
+- Engadget — The Game Awards 2026: Live updates on winners and whether GTA 6 will nab GOTY
 
 > **A dated showcase gets two articles, not one.** A preview before it
 > airs, carrying the stream link and the start time in Italian time, and a
@@ -28,8 +39,8 @@ Already aired, so a round-up rather than a preview:
 
 Both quotas are being met. Write whatever the day deserves.
 
-- **Film & TV** — on track. 3 articles since the last one; quota is one in 8, never worse than one in 10. 35 in the archive of 338.
-- **Manga and anime** — on track. 1 article since the last one; quota is one in 6. 28 in the archive of 338.
+- **Manga and anime** — on track. 4 articles since the last one; quota is one in 6. 28 in the archive of 341.
+- **Film & TV** — on track. 6 articles since the last one; quota is one in 8, never worse than one in 10. 35 in the archive of 341.
 
 The run is what counts, not the percentage: a burst last month does not
 excuse thirty in a row without one. If a category is owed and the feeds
@@ -38,13 +49,13 @@ silently skipping it.
 
 ## Feeds
 
-- [Games](games.md) — 97 items
-- [Tech](tech.md) — 82 items
-- [3D](3d.md) — 18 items
-- [AI](ai.md) — 9 items
-- [Manga](manga.md) — 36 items
-- [Film & TV](film-tv.md) — 68 items
+- [Games](games.md) — 96 items
+- [Tech](tech.md) — 70 items
+- [3D](3d.md) — 17 items
+- [AI](ai.md) — 16 items
+- [Manga](manga.md) — 37 items
+- [Film & TV](film-tv.md) — 66 items
 
-Total: 310 items.
+Total: 302 items.
 
-Feeds that did not answer: CGChannel (The operation was aborted due to timeout), VentureBeat AI (HTTP 429).
+Feeds that did not answer: The Register (HTTP 403), VentureBeat AI (HTTP 429).

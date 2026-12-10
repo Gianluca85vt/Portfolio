@@ -1,356 +1,346 @@
-# Film & TV — harvested 2026-12-09T18:26:18.946Z
+# Film & TV — harvested 2026-12-10T20:13:01.092Z
 
 ## Variety
 
-### China s Tencent to Invest $487 Million More Into Ubisoft, Upping Ownership Stake in Studio Behind Assassin s Creed, Rainbow Six and Far Cry
-Wed, 09 Dec 2026 18:18:29 +0000 — https://variety.com/2026/gaming/news/tencent-investment-ubisoft-ownership-vantage-studios-1236970150/
+### Jaafar Jackson on His Three Years of Preparation for ‘Michael’ and ‘Exhausting’ Two-Day ‘Thriller’ Shoot
+Thu, 10 Dec 2026 20:00:00 +0000 — https://variety.com/2026/film/news/jaafar-jackson-preparation-michael-1236970206/
 
-Ubisoft, as it continues to try to right its financial ship, signed a binding agreement with Tencent for an additional investment of €448 million (about $487 million). The investment comes after Chinese gaming giant Tencent made a $1.25 billion investment (€1.16 billion) into France-based Ubisoft s new Vantage Studios subsidiary in 2025. The Vantage Studios portfolio [ ]
+Before diving into the character of a lifetime by playing global superstar Michael Jackson, Jaafar Jackson had to learn how to act because the film marked his debut role. The singer s nephew worked for three years learning to navigate all the moving parts of a film set and how to remain vulnerable on camera, while [ ]
 
-### Twin Peaks Video Game Made in Partnership With David Lynch Estate in Development at PM Studios, Paramount
-Wed, 09 Dec 2026 18:11:01 +0000 — https://variety.com/2026/gaming/news/twin-peaks-video-game-david-lynch-estate-1236969375/
+### What to Expect on NBC100: The Live Celebration : A Friends Surprise, Emotional This Is Us Moment and the First Office Reunion Since Its Finale
+Thu, 10 Dec 2026 19:47:27 +0000 — https://variety.com/2026/tv/news/nbc100-live-celebration-what-expect-friends-office-reunion-1236971594/
 
-A Twin Peaks video game is in the works at PM Studios with an assist from the David Lynch estate and Paramount Games Studio. Developed by Observer Interactive and Radical Forge, the project is described as a retro inspired isometric detective game. Twin Peaks The Game will allow the player to step into the shoes [ ]
+NBC likes a good anniversary. Last year, it celebrated the 50th year of “Saturday Night Live”; on Thursday, it has an even bigger responsibility: summing up the first century of NBC via its most memorable stars and TV shows in a three-hour special. That’s the plan for “NBC100: The Live Celebration,” which airs Thursday from [ ]
 
-### Marshals Is Fall s No. 1 Show as CBS Leads 35-Day Viewership; ABC s Abbott Elementary Is Tops With Adults 18-49
-Wed, 09 Dec 2026 18:00:00 +0000 — https://variety.com/2026/tv/news/fall-tv-ratings-marshals-cbs-abbott-elementary-streaming-1236969660/
+### Hou Hsiao-hsien Cinematographer Mark Lee Ping-bing on the Director s Alzheimer s, His Own Goodbye South, Goodbye Regrade and a Possible 2027 Ang Lee Shoot
+Thu, 10 Dec 2026 19:43:34 +0000 — https://variety.com/2026/film/festivals/hou-hsiao-hsien-dp-directors-alzheimers-next-ang-lee-film-1236971621/
 
-The 35-day multiplatform ratings are in for the first month of the 2026-2027 TV season, and broadcast has a good story to tell — especially CBS. According to Nielsen data from the Sept. 13 to Oct. 18 time frame, the Eye network boasts 11 of the top 20 series (and five of the top six) [ ]
+Revered cinematographer Mark Lee Ping-bing often checks on Hou Hsiao-hsien, his longtime collaborator and lifelong friend. The Taiwanese auteur behind A City of Sadness and The Assassin retired after his family announced in 2023 that he had been diagnosed with Alzheimer s disease. Of course, [we know] he s not going to get better – we re always [ ]
 
-### 20 Best TV Performances of 2026: Hunter Schafer, David Harbour, Anya Taylor-Joy and More
-Wed, 09 Dec 2026 18:00:00 +0000 — https://variety.com/lists/best-tv-performances-2026/
+### Oscar Predictions: Makeup and Hairstyling — Tom Cruise’s Digger, Alexander Skarsgård’s Wicker and the Transformations Could Make the Shortlist
+Thu, 10 Dec 2026 19:40:20 +0000 — https://variety.com/feature/2027-oscars-best-makeup-and-hairstyling-predictions-1236878518/
 
-The saying goes that movies need stars, but TV makes them — and 2026 was a case in point. (Even in this new world where Oscar winners happily slum it on the small screen. You’ll see at least one listed below!) From new takes on classics like Netflix’s “Pride and Prejudice” and Prime Video’s “Carrie” [ ]
+Variety Awards Circuit section is the home for all awards news and related content throughout the year, featuring the following: the official predictions for the upcoming Oscars, Emmys, Grammys and Tony Awards ceremonies, curated by Variety chief awards editor Clayton Davis. The prediction pages reflect the current standings in the race and do not reflect [ ]
 
-### ‘70 Up’ Gets U.S. Theatrical Release From Neon as Final Installment of Beloved Brit Documentary Series Lands Sundance Slot (EXCLUSIVE)
-Wed, 09 Dec 2026 18:00:00 +0000 — https://variety.com/2026/film/global/70-up-gets-us-release-from-neon-and-sundance-premiere-1236969832/
+### ‘The Way Home’ Team Set to Adapt ‘The Summer We Met’ Novel for Hallmark+ (EXCLUSIVE)
+Thu, 10 Dec 2026 19:30:00 +0000 — https://variety.com/2026/tv/news/the-way-home-team-adapt-the-summer-we-met-hallmark-plus-1236970919/
 
-70 Up, the final and deeply moving installment of the groundbreaking U.K. documentary film series that has been running for more than six decades, has already reduced British TV audiences to tears. But now the film is heading to both a major festival and cinemas in the U.S. Directed by Oscar winner Asif Kapadia ( Amy, Senna ), [ ]
+The mother-daughter producing team behind The Way Home has found their next project. Heather Conkie and Alex Clarke will showrun and executive produce The Summer We Met, a multigenerational drama based on Hope Holloway and Cecilia Scott s novel of the same name, for Hallmark+. Production on the 10-episode drama is set to start in the [ ]
 
-### CBS’ Amy Reisenbach on Surprise ‘Sheriff Country’ Success, What’s Changed Under the New Skydance and a Season 40 Renewal for ‘The Amazing Race’
-Wed, 09 Dec 2026 18:00:00 +0000 — https://variety.com/2026/tv/news/cbs-amy-reisenbach-sheriff-country-skydance-amazing-race-1236969668/
+### Taylor Swift Salutes Randy Newman at Society of Composers Lyricists Event: Every New Generation Born Creates Randy Newman Fans — Like Me
+Thu, 10 Dec 2026 19:03:27 +0000 — https://variety.com/2026/music/news/taylor-swift-speech-randy-newman-society-composers-lyricists-1236971546/
 
-It s been a busy week for CBS Entertainment president Amy Reisenbach and her team. CBS just renewed freshman hits “NCIS: New York” and “Cupertino” for Season 2 next year. The network also announced two new scripted dramas for next season: “Edgewater Medical” (a spinoff of the “Fire Country”/“Sheriff Country” franchise) and “Strike Force.” Plus, “Cupertino” [ ]
+The iconic American singer-songwriter-composer Randy Newman was honored with a Lifetime Achievement Award by the Society of Composers Lyricists Wednesday night including a surprise introduction by Taylor Swift. Swift, who wrote and sings I Knew It, I Knew You at the end of Toy Story 5, which Newman scored, is an unabashed fan of [ ]
 
-### Shudder Acquires Boy Harsher s Directorial Debut The Lonely Woman Starring Chloë Sevigny and FKA Twigs (EXCLUSIVE)
-Wed, 09 Dec 2026 18:00:00 +0000 — https://variety.com/2026/film/news/shudder-acquires-the-lonely-woman-chloe-sevigny-boy-harsher-1236970153/
+### Colin Farrell to Star in Prime Video’s A24 Adaptation of Hit Novel ‘We Begin at the End’ (EXCLUSIVE)
+Thu, 10 Dec 2026 19:00:00 +0000 — https://variety.com/2026/tv/news/colin-farrell-prime-video-we-begin-at-the-end-adaptation-1236971066/
 
-Shudder has acquired U.S. rights to “The Lonely Woman,” the directorial debut of music duo Jae Matthews and Augustus Muller, better known as Boy Harsher. The acquisition comes ahead of the film’s world premiere at the 2027 Sundance Film Festival s Midnight section. Matthews and Muller co-directed and co-wrote “The Lonely Woman.” Producers include Craig Butta [ ]
+Colin Farrell has signed on to star in “We Begin at the End,” a new drama from A24 that has landed at Prime Video, which won a competitive bidding war for the property. The series is based on the novel by Chris Whitaker, and comes from David E. Kelley and Boo Killebrew, who co-wrote the [ ]
 
-### Fox Comedy Series Mammoth Casts Tony Kleckner in Lead Role
-Wed, 09 Dec 2026 17:46:47 +0000 — https://variety.com/2026/tv/news/fox-comedy-series-mammoth-cast-tony-kleckner-1236970162/
+### Wild Horse Nine Cinematographer Ben Davis Breaks Down the Film s Intimate and Emotional Ending
+Thu, 10 Dec 2026 18:45:40 +0000 — https://variety.com/2026/artisans/news/wild-horse-nine-cinematographer-breaks-down-ending-1236971424/
 
-Chris Kleckner is set to play the title role in the upcoming Fox comedy series Mammoth, Variety has confirmed. The series was greenlit at the broadcaster back in September. It hails from the Modern Family duo Chris Lloyd and Danny Zuker. The show, which is based on the original BBC Studios U.K. production of the [ ]
+SPOILER ALERT: This story discusses major plot points, including the ending for “Wild Horse Nine,” currently playing in theaters. Martin McDonagh’s “Wild Horse Nine” is a film about isolation and regret. Shortly before the 1973 Chilean coup, CIA agents Chris (John Malkovich) and Lee (Sam Rockwell) are dispatched from Santiago to Easter Island by their [ ]
 
-### Role-Playing Game Platform Hidden Door Launches New Narrative World Model to Ease Entertainment Studios IP Integrations (EXCLUSIVE)
-Wed, 09 Dec 2026 17:46:03 +0000 — https://variety.com/2026/gaming/news/role-playing-game-hidden-door-new-model-studios-ip-1236969372/
+### Brandi Carlile on Winning an LA Press Club Honor for Her Philanthropic Work, Capping a Best-Ever Year That Stretched From the Super Bowl to an All-Requests Tour
+Thu, 10 Dec 2026 18:44:38 +0000 — https://variety.com/2026/music/news/brandi-carlile-interview-2026-recap-looking-out-foundation-1236971562/
 
-AI-powered interactive role-playing gaming platform Hidden Door has launched a new narrative world model intended to give entertainment studios and IP holders an easier path to world-building on the owner’s terms. Hidden Door says its new narrative world model differs from the frontier models currently being used by the gaming and tech industries in three [ ]
+For Brandi Carlile, being outer-directed comes naturally. The title of her most recent album, Returning to Myself, is, in fact, a bit of a misdirect, since the title track ends up being about how she d ultimately rather be reaching out to others than reaching within although she s hardly been fearful of a little introspection. This [ ]
 
-### Leonardo DiCaprio s Appian Way Signs Expansive First-Look Film and TV Deal at Paramount
-Wed, 09 Dec 2026 17:31:40 +0000 — https://variety.com/2026/film/news/leonardo-dicaprio-appian-way-paramount-deal-film-tv-1236970123/
+### Love Story Star Sarah Pidgeon Joins The Corrections Series at Netflix
+Thu, 10 Dec 2026 18:30:00 +0000 — https://variety.com/2026/tv/news/love-story-sarah-pidgeon-the-corrections-series-netflix-1236970738/
 
-Appian Way, the premium film and TV production company founded by Oscar winner Leonardo DiCaprio, is moving to the Paramount Pictures lot. Specifically, to the former offices of Hollywood kingpin Robert Evans as DiCaprio and Appian Way leader Jennifer Davisson have inked an expansive first-look deal with the studio for film and TV projects. While [ ]
+Sarah Pidgeon has joined The Corrections series adaptation at Netflix, Variety has learned. Pidgeon will star in the series alongside previously announced cast members Meryl Streep, Kevin Kline, Alden Ehrenreich, and Ebon Moss-Bachrach. The Corrections is based on the book of the same name by Jonathan Franzen. The logline describes the show as “a sharply [ ]
 
 ## The Hollywood Reporter
 
-### Maxton Hall Stars Harriet Herbig-Matten, Damian Hardung Unpack That Painful Season 3 Premiere
-Wed, 09 Dec 2026 18:23:05 +0000 — https://www.hollywoodreporter.com/tv/tv-features/maxton-hall-season-3-harriet-herbig-matten-interview-1236772017/
+### Colin Farrell to Topline We Begin at the End Series From Prime Video, A24 and David E. Kelley
+Thu, 10 Dec 2026 19:57:10 +0000 — https://www.hollywoodreporter.com/tv/tv-news/colin-farrell-we-begin-at-the-end-series-prime-video-a24-1236774172/
 
-After James hit rock bottom last season, the tables turn as Ruby loses everything. The stars discuss the final season's opening crisis, James' break from his father and why the couple's biggest obstacles now come from the outside world.
+The drama is based on a best-selling novel by Chris Whitaker.
 
-### TV Ratings: Marshals Rides to No. 1 in Early Season Cross-Platform Numbers
-Wed, 09 Dec 2026 18:00:22 +0000 — https://www.hollywoodreporter.com/tv/tv-news/marshals-cross-platform-ratings-early-2026-27-season-1236772889/
+### Samuel Braslow, Investigative Journalist Who Wrote for The Hollywood Reporter, Dies at 33
+Thu, 10 Dec 2026 19:48:15 +0000 — https://www.hollywoodreporter.com/news/general-news/samuel-braslow-dead-investigative-journalist-thr-1236774168/
 
-CBS has 11 of the 20 most watched shows in the first set of publicly released long-tail data.
+His feature about writer-producer Eric Weinberg, who continued to work in show business despite being accused of sexual misconduct, won an L.A. Press Club prize.
 
-### ‘Spider-Man: Brand New Day’ Team Spent a Year Figuring Out How to Beat the Hulk
-Wed, 09 Dec 2026 17:45:00 +0000 — https://www.hollywoodreporter.com/movies/movie-features/spider-man-loki-spear-fight-hulk-brand-new-day-1236772260/
+### Why Newsletter Subscriptions Could Become a Legal Headache for Hollywood and Media
+Thu, 10 Dec 2026 19:28:35 +0000 — https://www.hollywoodreporter.com/business/business-news/newsletter-subscriptions-legal-issues-media-1236774109/
 
-Marvel VFX supervisor Jerome Chen on how the ‘Brand New Day’ team cracked the film’s biggest challenges.
+A unanimous Supreme Court ruling against Paramount may have opened the door to a flood of litigation over sharing what videos viewers watch with advertisers.
 
-### Tell Me Lies Creator Meaghan Oppenheimer Lands New Series at Hulu
-Wed, 09 Dec 2026 17:30:00 +0000 — https://www.hollywoodreporter.com/tv/tv-news/tell-me-lies-meaghan-oppenheimer-new-hulu-series-1236772941/
+### Ben Whishaw Joins Zendaya in Alex Garland s New Sci-Fi Movie for A24 (Exclusive)
+Thu, 10 Dec 2026 19:05:37 +0000 — https://www.hollywoodreporter.com/movies/movie-news/ben-whishaw-zendaya-alex-garland-a24-sci-fi-movie-1236774066/
 
-The drama will center on the adult children of a scandal-plagued artist.
+Emma D'Arcy also stars in the untitled feature that is aiming to launch production next year.
 
-### Russo Brothers Urge Fans Not to Spoil ‘Avengers: Doomsday’: “Doom Demands Your Silence”
-Wed, 09 Dec 2026 17:12:00 +0000 — https://www.hollywoodreporter.com/movies/movie-news/avengers-doomsday-russo-brothers-ask-fans-not-spoil-movie-1236772876/
+### Lena Dunham Exits ‘10 Things I Hate About You Broadway Musical Creative Team
+Thu, 10 Dec 2026 19:01:57 +0000 — https://www.hollywoodreporter.com/lifestyle/arts/lena-dunham-exits-10-things-i-hate-about-you-broadway-1236774120/
 
-In a letter shared on Instagram, the directors referenced their 'Avengers: Endgame' anti-spoiler campaign seven years ago as they asked audiences to keep the new film's secrets.
+Dunham was set to co-write the book, but will now act as a producer due to scheduling conflicts.
 
-### Zohran Mamdani Documentary About His Bid to Become Mayor of New York Selected for Sundance
-Wed, 09 Dec 2026 17:05:00 +0000 — https://www.hollywoodreporter.com/movies/movie-news/zohran-mamdani-documentary-new-york-mayor-sundance-1236772711/
+### ‘Club Kid,’ ‘Late Fame,’ ‘The Only Living Pickpocket in New York’ and ‘The Devil Wears Prada 2’ Costumes Are Love Letters to The Big Apple
+Thu, 10 Dec 2026 19:00:00 +0000 — https://www.hollywoodreporter.com/lifestyle/style/club-kid-devil-wears-prada-2-nyc-costumes-1236773347/
 
-'Ground Game: The Election of Zohran Mamdani,' a feature documentary from Brazilian filmmaker Julia Bacha will have its world premiere in Boulder, Colorado.
+Costume designers for the four films discuss how their choices reflected the city’s cultural vibrancy.
 
-### From Heated Rivalry to Sundance: Connor Storrie Books Trip to Boulder With Turpentine
-Wed, 09 Dec 2026 17:03:00 +0000 — https://www.hollywoodreporter.com/movies/movie-news/connor-storrie-sundance-festival-turpentine-melissa-mccarthy-1236772681/
+### Edward Burns Backs Federal Film Tax Credit Push: “Every U.S.-Based Filmmaker Would Love the Idea”
+Thu, 10 Dec 2026 18:51:47 +0000 — https://www.hollywoodreporter.com/movies/movie-news/edward-burns-backs-federal-film-tax-credit-1236774093/
 
-Craig Zobel's Melissa McCarthy-starrer is set to have a world premiere at the 2027 Sundance Film Festival, the first edition in its new Colorado home.
+‘The Brothers McMullan’ director is at the Tribeca Lisboa Festival to screen his latest movie, ‘Finnegan’s Foursome.’
 
-### Born of the Tide Filmmakers on Making a Hybrid AI Animated Feature About China s Tanka Boat Dwellers
-Wed, 09 Dec 2026 17:00:00 +0000 — https://www.hollywoodreporter.com/movies/movie-news/born-of-the-tide-filmmakers-ai-film-china-tanka-boat-dwellers-1236771330/
+### ‘Digger’: Transforming Tom Cruise Into an Oil Tycoon Using Forehead and Cheek Pieces, False Teeth and a Silicone Belly
+Thu, 10 Dec 2026 18:50:00 +0000 — https://www.hollywoodreporter.com/movies/movie-features/transforming-tom-cruise-prosthetic-digger-1236773408/
 
-Co-directors Cao Han and Zhang Yumeng discuss the field research among the boat-dwelling community that shaped the animated feature, which hit Chinese streaming platforms Dec. 5.
+Kazu Hiro had to keep up with director Alejandro G. Inarritu’s evolving vision for how the titular character should look.
 
-### Sienna Spiro to Perform at BRIT Awards
-Wed, 09 Dec 2026 17:00:00 +0000 — https://www.hollywoodreporter.com/music/music-news/sienna-spiro-2027-brit-awards-performer-manchester-1236772847/
+### Sarah Pidgeon Boards The Corrections at Netflix
+Thu, 10 Dec 2026 18:30:00 +0000 — https://www.hollywoodreporter.com/tv/tv-news/sarah-pidgeon-the-corrections-series-netflix-1236774018/
 
-After featuring on the 2026 BRITs Critics’ Choice shortlist, she will make her on-stage musical debut at the biggest night in British music.
+The 'Love Story' star will play one of three siblings in the series based on Jonathan Franzen's novel.
 
-### Michael Wins Best Picture at African American Film Critics Association Awards
-Wed, 09 Dec 2026 17:00:00 +0000 — https://www.hollywoodreporter.com/movies/movie-news/michael-best-picture-aafca-awards-1236772570/
+### ‘Dune: Part Three’ Cinematographer Linus Sandgren on Shooting With Different Formats, From Film to Imax
+Thu, 10 Dec 2026 18:30:00 +0000 — https://www.hollywoodreporter.com/movies/movie-features/dune-3-cinematography-film-imax-1236773351/
 
-The biopic also won five other awards including best supporting actor for Colman Domingo.
+Sandgren replaced Greig Fraser, who was the director of photography on parts one and two.
 
 ## Deadline
 
-### Jeff Barry Mahmoud Youssef Promoted To Managing Partners At Range
-Wed, 09 Dec 2026 18:25:00 +0000 — https://deadline.com/2026/12/range-media-partners-promotions-jeff-barry-mahmoud-youssef-1237244628/
+### Mediawan Lionsgate In Talks Over Possible Merger
+Thu, 10 Dec 2026 20:06:19 +0000 — https://deadline.com/2026/12/lionsgate-mediwan-merger-talks-1237247050/
 
-EXCLUSIVE: Range Media Partners has promoted Jeff Barry (Head of International Television) and Mahmoud Youssef (Head of Corporate Development Ventures) to Managing Partner. Peter Micell, Jack Whigham and Rich Cook, three of Range s founding partners, commented: On behalf of all the founding partners, we are beyond thrilled to recognize the tremendous accomplishments of Jeff [ ]
+French entertainment company Mediawan is reportedly in talks with Lionsgate to acquire The Hunger Games $4.05 billion entertainment conglomerate. We re out to Mediawan for comment and will update once we hear back. Lionsgate had no comment on the news which Reuters broke. The proposal per Reuters is a merger than an all-cash bid, so that [ ]
 
-### CAA Signs Buddy Filmmaker Casper Kelly
-Wed, 09 Dec 2026 18:03:36 +0000 — https://deadline.com/2026/12/casper-kelly-signs-caa-1237245771/
+### After House Hearing, Advocates Of Film Tax Credit Still Hold Out Hope For Passage This Year, But Also Look To Next Congress
+Thu, 10 Dec 2026 19:57:00 +0000 — https://deadline.com/2026/12/film-incentive-hearing-ron-howard-jeremy-renner-1237246274/
 
-EXCLUSIVE: CAA has signed Casper Kelly, the writer, director and showrunner behind the recent sleeper hit horror film Buddy. Kelly co-wrote and directed Buddy, which premiered at the 2026 Sundance Film Festival and was released theatrically by Roadside Attractions and Saban Films in August. Revolving around a children s TV host in the mold of Barney [ ]
+Advocates of a film and television tax credit are still holding out hope for passage this year, even as the lame duck session of Congress is likely coming to a close next week and the means of getting federal film TV tax incentive bill to the floor are in doubt. Sometimes miraculous things happen, [ ]
 
-### Marshals Tracker Lead Fall L+35 Multi-Platform Viewership: Amy Reisenbach On CBS Placing 11 Series In Top 20 How Remaining Shows Did
-Wed, 09 Dec 2026 18:00:00 +0000 — https://deadline.com/2026/12/marshals-tracker-cbs-fall-l-35-multi-platform-viewership-1237244731/
+### Colin Farrell To Headline We Begin At The End Drama Series At Prime Video
+Thu, 10 Dec 2026 19:46:16 +0000 — https://deadline.com/2026/12/colin-farrell-we-begin-at-the-end-drama-series-prime-video-1237247016/
 
-A day after Skydance co-CEO Ynon Kreiz called CBS the crown jewel of broadcast television in the world at the UBS conference, the network is looking to justify the praise with strong viewership numbers. CBS has released Top 20 combined rankings (broadcast and streaming) for the first four weeks of the 2026-27 season (9/13-10/18) based [ ]
+In a highly competitive situation, Prime Video has landed We Begin at the End, a drama series based on Chris Whitaker s critically acclaimed novel of the same name, with Colin Farrell attached to star and executive produce. The series hails from David E. Kelley, Boo Killebrew and A24, reuniting the team behind the Emmy-winning Margo s [ ]
 
-### SK Global Sets Thriller This Will Be The End Of Me Based On Upcoming Jared Young Novel
-Wed, 09 Dec 2026 18:00:00 +0000 — https://deadline.com/2026/12/sk-global-this-will-be-the-end-of-me-film-1237245665/
+### Tim Roth-Voiced Sundance-Bound Animation ‘Unknownia’ Sets International Sales
+Thu, 10 Dec 2026 19:40:03 +0000 — https://deadline.com/2026/12/tim-roth-unknownia-sales-match-factory-1237247022/
 
-EXCLUSIVE: SK Global will finance and produce This Will Be the End of Me, a feature adaptation of the upcoming second novel from Jared Young, who will pen the script. They secured an option in a competitive situation, ahead of the book s unveiling with Crown Publishing and Penguin Canada on January 19. Elizabeth Haggard and [ ]
+The Match Factory has boarded international sales on American filmmaker and graphic novelist Dash Shaw’s animated feature Unknownia ahead of its world premiere in Sundance. The picture follows youthful heroine Rory who sets off on a mission to rescue her father when he disappears on a perilous treasure-hunting quest. Along the way, she learns about [ ]
 
-### CBS Amy Reisenbach On Pilots Development Slate, Matlock Reset, Supersizing Survivor Being Part Of Skydance, Late-Night Culinary Cup
-Wed, 09 Dec 2026 18:00:00 +0000 — https://deadline.com/2026/12/cbs-amy-reisenbach-pilots-development-matlock-interview-1237245163/
+### ‘Tuner’: Read The Screenplay That Strikes A Chord Between Music And Crime
+Thu, 10 Dec 2026 19:30:00 +0000 — https://deadline.com/2026/12/tuner-script-daniel-roher-robert-ramsay-read-the-screenplay-1237246328/
 
-CBS kicked off pickups for the 2027-28 broadcast season this weeks with series orders for Fire Country/Sheriff Country offshoot Edgewater Medical, starring Noah Reid, and Strike Force, headlined by Jesse Lee Soffer. As part of CBS longterm development strategy, the network has several other projects in advanced stages, led by off-cycle comedy pilot Hilda! (In [ ]
+Deadline’s Read the Screenplay series spotlighting the year’s most talked-about scripts continues with Tuner, Black Bear’s crime thriller from Oscar-winning filmmaker Daniel Roher, who co-wrote the screenplay with Robert Ramsey. The movie, which world premiered at the Telluride Film Festival and stars Leo Woodall, Dustin Hoffman and Havana Rose Liu, marks the narrative feature debut [ ]
 
-### General Hospital Brings Back Scott Clifton To Reprise Role as Dillon Quartermaine
-Wed, 09 Dec 2026 18:00:00 +0000 — https://deadline.com/2026/12/general-hospital-scott-clifton-returns-dillon-quartermaine-1237245120/
+### Rotterdam Unveils Opening Closing Films As Well As Raft Of High-Profile Returnees
+Thu, 10 Dec 2026 19:06:21 +0000 — https://deadline.com/2026/12/rotterdam-2027-opening-closing-film-returnees-1237246943/
 
-EXCLUSIVE: Scott Clifton is going home. The Emmy-winning soap star who has spent the last 17 years playing Liam on CBS The Bold the Beautiful is set to reprise his role as Dillon Quartermaine on ABC s General Hospital, a role he first originated in 2003. Clifton will begin appearing on GH in [ ]
+Danish director Ulaa Salim’s quirky father and son drama Candy Kings has been unveiled as the opening film of the 56th Rotterdam International Film Festival (IFFR) this January. Besir Zeciri (Girl with the Needle) stars as a small-time crook who is attempting to break into the lucrative black market for smuggled candy while caring for [ ]
 
-### Kristen Wiig To Lead CIA Comedy ‘Cover’ For Netflix
-Wed, 09 Dec 2026 17:57:08 +0000 — https://deadline.com/2026/12/kristen-wiig-cia-comedy-series-cover-netflix-1237245757/
+### Sony Reuniting With JT Mollner As TriStar Pictures Snaps Up Spec Green Eyes ; Glen Powell Producing
+Thu, 10 Dec 2026 19:00:00 +0000 — https://deadline.com/2026/12/glen-powell-producing-green-eyes-jt-mollner-1237246942/
 
-Netflix has handed a straight-to-series order for a new comedy starring Kristen Wiig. The streamer has greenlit Cover, which comes from Westworld writer Karrie Crouse, who recently joined the second season of Widow’s Bay, and I, Tonya director Craig Gillespie. Bleeding from the head and suffering from amnesia, a seemingly unremarkable wife, mother and CIA [ ]
+EXCLUSIVE: TriStar Pictures has acquired Green Eyes, a spec script from Strange Darling s JT Mollner, who is attached to direct, with Roy Lee s Vertigo, Steven Schneider s Room 101 and Glen Powell s Barnstorm producing. Plot details are under wraps. While unconfirmed, sources have described the project to Deadline as an elevated revenge thriller with supernatural elements. [ ]
 
-### HBO Developing Hasidic Family Drama Loupe From Liba Vaynberg, Berlanti Productions
-Wed, 09 Dec 2026 17:46:01 +0000 — https://deadline.com/2026/12/greg-berlanti-to-produce-loupe-hbo-liba-vaynberg-1237245710/
+### Linden Entertainment Signs The Mummy: Book Of The Dead s Tara Emad
+Thu, 10 Dec 2026 18:58:23 +0000 — https://deadline.com/2026/12/tara-emad-signs-linden-entertainment-1237246952/
 
-EXCLUSIVE: In a competitive situation, HBO has landed Loupe, a drama spec pilot from Liba Vaynberg, who will write and exec produce. Sources said Netflix and Amazon also bid on the spec. Greg Berlanti, Sarah Schechter and Leigh London Redman will exec produce via Berlanti Productions and its overall deal with WBTV, which will serve [ ]
+EXCLUSIVE: Linden Entertainment has signed Tara Emad, the Egyptian-Montenegrin actress who s set to make her Hollywood debut in Matt Bettinelli and Olpin Tyler Gillett s The Mummy: Book of The Dead, starring alongside Academy Award winners Brendan Fraser and Rachel Weisz. Plot and character details for the film have been kept under wraps. The first film [ ]
 
-### Prime Video Cooks Up Bangkok-Set Food Competition Series ‘30 Dishes From Creator-Led Tentpole Studios
-Wed, 09 Dec 2026 17:30:58 +0000 — https://deadline.com/2026/12/prime-video-30-dishes-mark-wiens-nigel-ng-trevor-james-1237245373/
+### Sarah Pidgeon Joins Meryl Streep Netflix Series ‘The Corrections’
+Thu, 10 Dec 2026 18:45:00 +0000 — https://deadline.com/2026/12/sarah-pidgeon-the-corrections-the-corrections-neryl-streep-1237246948/
 
-EXCLUSIVE: Here s one to tantalize the tastebuds. Prime Video has licensed 30 Dishes, a Bangkok-set food competition series featuring creators Mark Wiens, Nigel Ng (Uncle Roger) and Trevor James (The Food Ranger). The show launches in all English-speaking Prime Video territories and comes from Tentpole Studios, a new label set up by Wiens, Ng, and [ ]
+Netflix‘s The Corrections has rounded out its core cast with another high-profile hire. Sarah Pidgeon, coming off an Emmy nomination for her breakout role in FX s Love Story: John F. Kennedy Jr. Carolyn Bessette, is set to star opposite Meryl Streep, Kevin Kline, Ebon Moss-Bachrach and Alden Ehrenreich in the limited drama from Paramount [ ]
 
-### Hulu Orders New Meaghan Oppenheimer Drama To Series
-Wed, 09 Dec 2026 17:30:00 +0000 — https://deadline.com/2026/12/hulu-series-order-meaghan-oppenheimer-drama-1237245260/
+### Comedian Feraz Ozel Sets Comedy Dynamics Release For Debut Special Open. Now.
+Thu, 10 Dec 2026 18:26:50 +0000 — https://deadline.com/2026/12/feraz-ozel-comedy-special-where-to-watch-1237246915/
 
-Hulu is reteaming with Tell Me Lies creator Meaghan Oppenheimer on a new as-yet-untitled drama that has been ordered to series. Oppenheimer will serve as the show s creator, writer and executive producer, with Dani Gorin and Natalie Berkus of LuckyChap also exec producing. 20th Television, where Oppenheimer is under an overall deal, is the studio. The show s [ ]
+EXCLUSIVE: Comedy Dynamics will release Open. Now., the debut stand-up comedy special from comedian, actor and television writer Feraz Ozel, on Prime Video, Apple TV and more on Tuesday, December 15. The special blends observational comedy, personal storytelling and musical accompaniment to explore the complexities of growing up Afghan-Pakistani in America. With his guitar in [ ]
 
-### Leonardo DiCaprio s Appian Way Signs First Look Deal With Paramount Pictures
-Wed, 09 Dec 2026 17:30:00 +0000 — https://deadline.com/2026/12/leonardo-dicaprio-appian-paramount-pictures-1237245638/
+### Lena Dunham Exits Broadway s ‘10 Things I Hate About You Musical As Book Writer Citing Schedule Conflicts
+Thu, 10 Dec 2026 18:21:37 +0000 — https://deadline.com/2026/12/lena-dunham-broadways-10-things-i-hate-about-you-1237246865/
 
-Paramount Pictures is signing Leonardo DiCaprio his Appian Way banner to a first look deal with plans to move their offices to the Paramount lot.. The deal extends a longtime partnership includes Academy Award-winning films, such as The Wolf of Wall Street, The Departed, Shutter Island, Titanic, and One Battle After Another. Leonardo DiCaprio is [ ]
+Lena Dunham will no longer be writing the book for the upcoming Broadway musical adaptation of 10 Things I Hate About You, producers announced today, citing scheduling conflicts. Dunham, described in the announcement as one of the driving forces behind the creation of the project, will segue into a producer role for the musical, scheduled [ ]
 
-### Hulu Sets Calvin Klein Docuseries From Andrew Rossi Ryan Murphy After Sundance Reveal
-Wed, 09 Dec 2026 17:25:38 +0000 — https://deadline.com/2026/12/hulu-calvin-klein-docuseries-andrew-rossi-ryan-murphy-1237245682/
+### James Cameron Lightstorm Land Film TV Pact At Skydance
+Thu, 10 Dec 2026 18:19:22 +0000 — https://deadline.com/2026/12/james-cameron-skydance-deal-1237246896/
 
-Hulu is fashioning a Calvin Klein docuseries. The streamer has ordered Calvin Klein: Inside Out, which comes from director Andrew Rossi and exec producer Ryan Murphy. It comes after the project was unveiled as part of the Sundance Film Festival’s 2027 lineup. The first three episodes of four will stream at the festival. The doc [ ]
+Skydance Chairman and Co-CEO David Ellison took to social on Thursday to welcome 3x Oscar winner James Cameron and his Lighstorm Entertainment to the family with a film and TV deal. We are told this is an exclusive deal for Cameron at Skydance. Under the agreement, Cameron will develop, write and produce original stories across [ ]
 
 ## befores & afters
+
+### Here s a bunch of shots in Project Hail Mary you might not have realized involved digital visual effects artistry
+Wed, 09 Dec 2026 21:27:19 +0000 — https://beforesandafters.com/2026/12/10/heres-a-bunch-of-shots-in-project-hail-mary-you-might-not-have-realized-involved-digital-visual-effects-artistry/
+
+Watch the VFX breakdown reel from Wylie Co. The post Here s a bunch of shots in Project Hail Mary you might not have realized involved digital visual effects artistry appeared first on befores & afters .
 
 ### Making directly 3D printed prosthetics make-up effects for ‘Wicker’
 Wed, 09 Dec 2026 09:28:56 +0000 — https://beforesandafters.com/2026/12/09/making-directly-3d-printed-prosthetics-make-up-effects-for-wicker/
 
-Behind Wētā Workshop’s 3D printed weaving for Wicker Husband. Set in a quaint seaside village governed by strange traditions and rigid social conventions, Alex Huston Fischer and Eleanor Wilson’s Wicker follows an ostracised fisherwoman (Olivia Colman) who, tired of being ridiculed for remaining unmarried, commissions the local Basketmaker (Peter Dinklage) to create her a husband. The resulting Wicker Husband (Alexander Skarsgård) proves to be everything she could have wished for, but his arrival and devotion to his new wife soon spark jealousy, fascination and outrage among the villagers, particularly the influential Tailor’s Wife (Elizabeth Debicki). Wētā Workshop developed novel directly 3D printed facial appliances using TPU (thermoplastic polyurethane) for Wicker Husband. Here, members of the Workshop team—art director Rebekah Tisch, head of 3D Petteri Makinen and lead weaver Jasmin Van Lith—tell befores & afters how the suit and prosthetics worn by Skarsgård were crafted. Where do you start with a wicker suit anyway: the brief Wētā Workshop’s brief at the outset was, shares Tisch, “that Wicker Husband carries this film in a lot of ways. So, if he in any way didn t feel or look desirable, it would undermine the narrative. That made it really important right at the start that we created something that people would lust after, essentially. It was narratively important for him to be beautiful.” The Workshop’s first task was generating some concepts. “It was very much a 2D p
-
-### Behind the VFX of Spielberg s latest film
-Tue, 08 Dec 2026 10:27:52 +0000 — https://beforesandafters.com/2026/12/08/behind-the-vfx-of-spielbergs-latest-film/
-
-Issue #74 of befores & afters magazine covers the visual effects of Disclosure Day. DIGITAL MAGAZINE members can download the issue right now from the shop post. In Disclosure Day , Steven Spielberg returns to the subject of extraterrestrial life with a science-fiction thriller that explores what might happen if humanity were finally presented with definitive proof that we are not alone. Starring Emily Blunt and Josh O’Connor, the film follows television meteorologist Margaret Fairchild (Blunt) and government whistleblower Dr. Daniel Kellner (O’Connor), who become caught up in a conspiracy involving decades of secret evidence of alien activity on Earth. Visual effects were used in the film to help create a number of major set-pieces, including an action sequence involving a car and a moving train, which blended location photography, stunt performances, backlot work, practical effects and computer-generated train imagery. Other practical and digital visual effects were relied upon for animals, aliens and signs of extraterrestrial activity. Heading up the visual effects team were production visual effects supervisor Matthew Butler and production visual effects producer Lauren Ritchie. They oversaw a group of visual effects vendors that included Digital Domain, Storm Studios and Wētā FX. Meanwhile, Legacy Effects took on a range of practical alien creations, and FX WRX delivered practically and optically-generated look development for key scenes. In this special issue of befor
-
-### New featurette on the VFX of The Odyssey
-Tue, 08 Dec 2026 02:27:31 +0000 — https://beforesandafters.com/2026/12/08/new-featurette-on-the-vfx-of-the-odyssey/
-
-This official featurette concentrates on the Cyclops, and other visual effects. Don t forget to also check out befores & afters deep dive into the VFX of the film. The post New featurette on the VFX of The Odyssey appeared first on befores & afters .
-
-### Reallusion Launches Voice Performer: Evolving Audio2Face into Expressive Facial Performance
-Mon, 07 Dec 2026 21:28:30 +0000 — https://beforesandafters.com/2026/12/08/reallusion-launches-voice-performer-evolving-audio2face-into-expressive-facial-performance/
-
-Reallusion announced the launch of Voice Performer , a director-level audio-to-animation engine built into iClone that generates expressive, multi-emotion 3D facial acting from text scripts and recorded voice tracks. Expanding upon NVIDIA Audio2Face s foundational technology and integrating ElevenLabs voice generation service alongside custom audio file support, Voice Performer gives creators flexible emotion tagging, mood shifts, and fine-tuned facial controls inside iClone. It offers a versatile option across facial animation and motion capture workflows, helping creators move quickly from script to performance while scaling easily for rapid and batch production such as multi-character and NPC dialogue. Key Highlights of Voice Performer for iClone Cost-Effective Facial Mocap Alternative : Generate expressive brow movements, eye darts, head motion, and accurate lip-sync directly from a script or audio recording without mocap rigs, webcams, or capture stages, enabling fast iteration on lines and emotions instead of costly re-shoots. Flexible Audio Input & Integrated ElevenLabs TTS : Load recorded dialogue from voice actors, podcasts, or vocal takes, or generate speech inside iClone using integrated ElevenLabs text-to-speech with access to 18,000+ voices across 30+ languages and voice cloning from an audio reference. Multi-Emotion Transitions & 12 Performance Profiles : Embed 7 built-in emotion tags or custom emotion tags in scripts, shift emotions mid-line or mid-sentence acr
+Behind Wētā Workshop’s 3D printed weaving for Wicker Husband. Set in a quaint seaside village governed by strange traditions and rigid social conventions, Alex Huston Fischer and Eleanor Wilson’s Wicker follows an ostracised fisherwoman (Olivia Colman) who, tired of being ridiculed for remaining unmarried, commissions the local Basketmaker (Peter Dinklage) to create her a husband. The resulting Wicker Husband (Alexander Skarsgård) proves to be everything she could have wished for, but his arrival and devotion to his new wife soon spark jealousy, fascination and outrage among the villagers, particularly the influential Tailor’s Wife (Elizabeth Debicki). Wētā Workshop developed novel directly 3D printed facial appliances using TPU (thermoplastic polyurethane) for Wicker Husband. Here, members of the Workshop team—art director Rebekah Tisch, head of 3D Petteri Makinen and lead weaver Jasmin Van Lith—tell befores & afters how the suit and prosthetics worn by Skarsgård were crafted. Where do you start with a wicker suit anyway: the brief Wētā Workshop’s brief at the outset was, shares Tisch, “that Wicker Husband carries this film in a lot of ways. So, if he in any way didn t feel or look desirable, it would undermine the narrative. That made it really important right at the start that we created something that people would lust after, essentially. It was narratively important for him to be beautiful.” The Workshop’s first task was generating some concepts. “Our initial task was to
 
 ## IndieWire
 
-### Leonardo DiCaprio s Appian Way Signs First-Look Deal with David Ellison s Paramount
-Wed, 09 Dec 2026 17:34:07 +0000 — https://www.indiewire.com/news/breaking-news/leonardo-dicaprio-appian-signs-first-look-deal-david-ellison-paramount-1235234226/
+### The 90-Year-Old Nashville Screenwriter on Why Robert Altman s Classic Pissed Audiences Off — and How Digger Is Doing the Same Thing
+Thu, 10 Dec 2026 19:15:00 +0000 — https://www.indiewire.com/features/interviews/nashville-screenwriter-altman-1975-movie-pissed-people-off-1235235226/
 
-The Oscar-winning actor has returned to the studio that previously housed his company.
+Exclusive: As "Nashville" hits Criterion in 4K, Joan Tewkesbury looks back with IndieWire on choreographing Altman's complex, overlapping dialogue for the 1975 musical satire — and why the maligned "Digger" is like "what Altman used to do best."
 
-### Sundance Festival Leaders Break Down a 2027 Boulder Lineup Filled with Romance, Comedy, and Movies Looking for Distribution
-Wed, 09 Dec 2026 17:15:00 +0000 — https://www.indiewire.com/features/interviews/sundance-2027-boulder-lineup-explained-programmers-1235234655/
+### James Cameron Teams with David Ellison’s Skydance After Criticizing Netflix’s Planned Warner Bros. Acquisition
+Thu, 10 Dec 2026 18:44:22 +0000 — https://www.indiewire.com/news/breaking-news/james-cameron-skydance-big-film-tv-deal-1235235486/
 
-Sundance Film Festival director Eugene Hernandez and program director Kim Yutani walk IndieWire through hot titles for sale and multiple non-fiction entries, from biodocs on Winnie and Nelson Mandela and Julie Andrews to a dark comedy starring Melissa McCarthy and Connor Storrie as mother and son.
+The "Avatar" director will develop, write, and produce two original theatrical films under the deal.
 
-### Michael Dominates AAFCA Awards 2027 Winners List
-Wed, 09 Dec 2026 17:00:00 +0000 — https://www.indiewire.com/awards/results/michael-aafca-awards-2027-winners-list-1235234649/
+### Laura Poitras and Rachel Lauren Mueller s ICE Documentary Short They re Here Isn t a Horror Movie, but It Was Made to Feel Like One
+Thu, 10 Dec 2026 18:00:00 +0000 — https://www.indiewire.com/awards/consider-this/laura-poitras-ice-short-theyre-here-horror-movie-1235235254/
 
-"Michael" earned six awards from the African American Film Critics Association, including Best Picture and Best Director, plus an honorary award its costume designer Marci Rodgers.
+Poitras and Mueller integrate dashcam, drone footage, and crowdsourced images to immerse audiences in ICE's paramilitary occupation of Minneapolis in January 2026. Headed for HBO and HBO Max this month, it's one of this season's most searing Best Live Action Documentary Short Oscar candidates.
 
-### Sundance 2027 Lineup Includes New Films from Lin-Manuel Miranda, Werner Herzog, India Donaldson, Emily Mortimer, and More
-Wed, 09 Dec 2026 17:00:00 +0000 — https://www.indiewire.com/news/festivals/sundance-film-festival-2027-lineup-new-films-boulder-1235234392/
+### Alex Gibney Doesn t Buy Elon Musk s Claims He Was Never MAGA and Rejects the Message of You Can See Everything
+Thu, 10 Dec 2026 17:30:00 +0000 — https://www.indiewire.com/features/interviews/alex-gibney-elon-musk-maga-you-can-see-everything-1235235045/
 
-As the festival moves to Boulder for its inaugural edition, its lineup is packed with big names, returning stars, and plenty of documentary options.
+The "Musk" director talks about the Elizabeth Holmes doc and America's growing distrust of Silicon Valley.
 
-### Jasmin Tenucci to Receive 2026 Lynn Shelton of a Certain Age Grant
-Wed, 09 Dec 2026 16:00:00 +0000 — https://www.indiewire.com/news/general-news/jasmin-tenucci-2026-lynn-shelton-of-a-certain-age-grant-1235234247/
+### American Cinematheque Crafts Tribute to Honor Digger, The Odyssey, Dune: Part Three
+Thu, 10 Dec 2026 17:00:00 +0000 — https://www.indiewire.com/awards/results/american-cinematheques-tribute-to-crafts-2027-full-list-1235235137/
 
-Exclusive: The filmmaker will receive a grant of $25,000 to support the making of her debut narrative feature film, "Purple Cotton."
+The American Cinematheque will honor "Primetime" for the best trailer of the year and "The Further Mis-Adventures of Cliff Booth" for being made in Los Angeles.
 
-### Melissa McCarthy to Receive Carol Burnett Award, Joins Sylvester Stallone as 2027 Golden Eve Honoree
-Wed, 09 Dec 2026 15:00:00 +0000 — https://www.indiewire.com/awards/results/melissa-mccarthy-carol-burnett-award-2027-golden-eve-1235234637/
+### Read the Screenplay for Mouse, This Year s Most Tender and Heartbreaking Awards Contender
+Thu, 10 Dec 2026 17:00:00 +0000 — https://www.indiewire.com/features/general/read-mouse-screenplay-kelly-osullivan-awards-contender-1235235107/
 
-McCarthy and Stallone are the 2027 recipients of the Golden Globes' Carol Burnett Award and DeMille Award, respectively. Their “Golden Eve” ceremony will air on CBS on Tuesday, January 5, 2027.
+Exclusive: Kelly O'Sullivan's delicate script (which she co-directed alongside partner Alex Thompson) builds the framework for one of this season's most edifying contenders.
 
-### Slayground Trailer: Cory Michael Smith Battles Haunted House Amnesia in Jeremy Saulnier s Latest for A24
-Wed, 09 Dec 2026 14:06:04 +0000 — https://www.indiewire.com/news/trailers/slayground-trailer-jeremy-saulnier-a24-1235234643/
+### Rose Review: A Gender-Bending Sandra Hüller Astounds in a 17th-Century Historical Fiction Knockout of Devastating Power
+Thu, 10 Dec 2026 16:15:57 +0000 — https://www.indiewire.com/criticism/movies/rose-review-sandra-huller-markus-schleinzer-1235179192/
 
-The A24 film from the "Green Room" director opens on Friday, January 29.
+Is Markus Schleinzer's rigorously controlled tale of a German woman who disguises herself as a male soldier the year's first full-out masterpiece? Maybe, baby.
 
-### Meet the ‘Cliff Booth’ Verdusco Brothers, Whose Secret Audition with a ‘Pulp Fiction’ Scene Led to Hundreds of Takes with David Fincher
-Wed, 09 Dec 2026 14:00:00 +0000 — https://www.indiewire.com/features/interviews/cliff-booth-verdusco-brothers-matt-groove-jb-tadena-1235234463/
+### The Disclosure Day Crafts Team Breaks Down Steven Spielberg s Ending, from Alien Found Footage to a Newsroom Close Encounter
+Thu, 10 Dec 2026 16:00:00 +0000 — https://www.indiewire.com/features/craft/disclosure-day-team-breaks-down-ending-scene-vfx-1235234652/
 
-The villains of Quentin Tarantino and David Fincher's "Once Upon a Time in Hollywood" sequel, actors Matt Groove and JB Tadena tell IndieWire how they worked together to create two of 2026's most memorable bad guys.
+Cinematographer Janusz Kaminski, visual effects supervisor Matt Butler, sound editor Andy Nelson, editor Sarah Broshar, and supervising sound editor, sound designer, and re-recording mixer Gary Rydstrom talk about crafting the revelatory final sequence of Spielberg's latest foray into the world of alien visitors.
 
-### Casting John Malkovich in Wild Horse Nine Required a Lifetime s Worth of Research — Watch
-Wed, 09 Dec 2026 01:00:00 +0000 — https://www.indiewire.com/features/craft/wild-horse-nine-casting-director-craft-roundtables-1235234217/
+### Gods Don t Give Gifts Review: The First Fully AI-Generated Movie Released in U.S. Theaters Is as Hideous and Miserable as You Might Expect
+Thu, 10 Dec 2026 15:30:00 +0000 — https://www.indiewire.com/criticism/movies/gods-dont-give-gifts-ai-movie-review-1235234403/
 
-At IndieWire's Craft Roundtables, casting director Sarah Finn broke down the process that led her to the film's leading man.
+The internet content studio Gossip Goblin goes feature-length with a vomitous sci-fi anthology that's braindead enough to believe owning up to ugliness counts as profundity.
 
-### Matt Reeves Signs Multi-Year First-Look Film Deal with Warner Bros.
-Wed, 09 Dec 2026 00:19:36 +0000 — https://www.indiewire.com/news/general-news/matt-reeves-warner-bros-production-deal-1235234625/
+### Werwulf First Reactions: Robert Eggers Unholy, Filthy, Truly Evil, and Hyper-Grim Mood Piece
+Thu, 10 Dec 2026 15:09:18 +0000 — https://www.indiewire.com/news/general-news/werwulf-first-reactions-robert-eggers-1235235161/
 
-The deal keeps Reeves at his "The Batman" studio for the foreseeable future.
+The "Nosferatu" and "The Witch" director's Middle English fable has been called relentlessly gruesome and grim by the first wave of press who've seen it.
 
-### How Elsinore Built a National Theatre Stage for Andrew Scott to Play Hamlet
-Tue, 08 Dec 2026 22:08:38 +0000 — https://www.indiewire.com/features/craft/elsinore-national-theatre-production-design-1235233476/
+### Steven Soderbergh s Long-Awaited, 7-Film Box Set Arrives, Featuring Remastered Kafka, Full Frontal, And More
+Thu, 10 Dec 2026 15:00:00 +0000 — https://www.indiewire.com/news/general-news/steven-soderbergh-7-film-box-set-kafka-full-frontal-1235235037/
 
-Production designer Helen Scott tells IndieWire about constructing a 3D puzzle to bring the 1989 production of "Hamlet" to life in "Elsinore."
+"SODERBERGH’S 7*" also includes films like "Schizopolis," "The Girlfriend Experience," and "And Everything is Going Fine."
 
-### The Black List Announces Hollywood s Favorite Unproduced Screenplays of 2026 — Read the Full List
-Tue, 08 Dec 2026 20:00:00 +0000 — https://www.indiewire.com/news/general-news/the-black-list-2026-screenplays-1235234349/
+### The Skinamarink Director Is Back for Another Waking Nightmare with A24 s The Land of Nod — Watch the Teaser
+Thu, 10 Dec 2026 14:00:43 +0000 — https://www.indiewire.com/news/trailers/the-land-of-nod-a24-teaser-skinamarink-director-1235235093/
 
-This year's Black List was unveiled live Tuesday morning by a star-studded lineup of actors and filmmakers.
+Kyle Edward Ball's first feature at A24 counts Josh Safdie, Ronald Bronstein, Eli Bush, and Elijah Wood among its producers. It's about strangers experiencing the same night terrors during an Arctic storm, and it's appropriately headed to wintry Sundance.
 
 ## The Wrap
 
-### ‘Cupertino’ Production Designer on Deliberately Building Sets on the Fly for CBS Legal Drama
-Wed, 09 Dec 2026 18:15:00 +0000 — https://www.thewrap.com/industry-news/awards/cupertino-production-design-interview-ola-maslik-robert-king/
+### Robert Pattinson Reveals Exactly How Long He Kept His Bond Casting Secret: It Was Fine
+Thu, 10 Dec 2026 20:06:24 +0000 — https://www.thewrap.com/creative-content/movies/robert-pattinson-bond-casting-secret-timeline/
 
-“Cupertino” is bringing the complexities of Silicon Valley and AI to broadcast TV, and it’s doing so in true startup style. The CBS legal drama “Cupertino” follows two recently laid off lawyers who start a firm to go after the megacompanies that are invading every aspect of our lives. As Michael Price (Mike Colter) and Olivia Siffre (Rachel Keller) win cases and secure meaty settlements from the tech giants, Price, Siffre & Associates build out the office space they inherited from a failed start-up. In the first episode, it’s nothing more than an impressively designed lobby. Construction unfolds little by little so that by midseason, the firm has a conference room, a grand hallway and the beginnings of Michael and Olivia’s joint office. Ella Stiller, Rachel Keller, Mike Colter and Busy Philipps in Cupertino. (Elizabeth Fisher/CBS) “One of the joys of this show is mimicking how you build TV shows,” series co-creator Robert King told TheWrap. “Our sets are built in a Potemkin village kind of way.” They erect sets on an empty soundstage for characters whose offices are a corporate version of that soundstage. “When you walk through the door, you’re off the set, just as (Michael and Olivia do in) our law firm.” For production designer Ola Maslik, bringing the world of “Cupertino” to life was an opportunity to play with light. As she designed Price, Siffre & Associates, she emulated the glass windows of an elevated Silicon Valley conference room and used minimal colors outside of t
+Robert Pattinson shared how long he had to keep news of his Bond casting under wraps, which, according to the actor, was surprisingly not very long. The actor discussed his casting on the red carpet at the London premiere of “Dune: Part Three” on Wednesday. The news was made public on Nov. 16 , with Pattinson taking up the mantle previously held by Sean Connery, George Lazenby, Roger Moore, Timothy Dalton, Pierce Brosnan and, most recently, Daniel Craig. Casting for Amazon MGM and Denis Villeneuve s upcoming version was kept so close to the chest that Pattinson himself barely knew before the public was let in. “I only had to keep a secret about 20 minutes, like, it was fine,” he shared with British outlet Sky News on Wednesday s London Dune: Part Three premiere. He added that the role became real to him later, when he was driving through London. ‘I drove down past Piccadilly Circus and it’s on the billboard. I’m like, “Oh! OK, it’s happening.”’ Limited time &ndash; 75% off Cyber Sale Get unlimited access to TheWrap. $ 1 /week $52 billed annually &middot; Ends Dec. 31 Subscribe now Already a subscriber? Sign in When asked about plot details for the new 007 film, Pattinson said he couldn t reveal anything but that working again with his “Dune: Part Three” director, Villeneuve, was “extraordinarily exciting.” “It’s extraordinarily exciting, making a Bond movie at all. But to do it with Denis, I just can’t wait,” he said. Villeneuve felt the same way. Speaking to Sky News, the di
 
-### Warner Bros. TV Drama Development Head Parul Agrawal Exits Ahead of Paramount TV Studios Merger
-Wed, 09 Dec 2026 18:03:48 +0000 — https://www.thewrap.com/industry-news/business/warner-bros-tv-drama-development-head-parul-agrawal-exit/
+### NBC Boss Talks Harnessing Power of Live Events as Network Gears Up for NBC100
+Thu, 10 Dec 2026 20:00:00 +0000 — https://www.thewrap.com/media-platforms/tv/nbc100-jen-neal-live-events-interview/
 
-Warner Bros. Television head of drama development Parul Agrawal is exiting the studio after 16 years. Since joining in 2010, Agrawal has risen through the studio’s ranks and worked on numerous series, including HBO’s “The Pitt,” “It: Welcome to Derry” and “The Penguin”; Netflix’s “Maid”; Apple TV’s “Bad Monkey”; and Peacock’s “Mrs. Davis.” Upcoming projects developed during Agrawal’s tenure include “Unaccustomed Earth,” “Scooby-Doo: Origins” and Zack Snyder’s “300” prequel “Sparta” for Netflix; “Afterlife with Archie” for Disney+; “The Probability of Miracles,” “Stillwater” and the untitled Karen Read project starring Elizabeth Banks for Prime Video; and “Crazy Rich Asians,” “How to Survive Without Me” and DC’s “The People V. Gorilla Grodd” for HBO Max. She has also worked closely with producers and production companies like Alloy Entertainment, Bad Robot Productions, Berlanti Productions, Roberto Aguirre-Sacasa, Elizabeth Banks, Ava DuVernay, Mindy Kaling, Bill Lawrence and Nkechi Okoro Carroll. “Parul has been an invaluable member of our team and has elevated our drama department to unprecedented heights, WBTV Chair Channing Dungey said in a statement. She pairs an exceptional creative sensibility and a deep passion for storytelling with a gift for nurturing talent and a keen instinct for projects that resonate with audiences. She has made meaningful contributions to the studio and played a key role in bringing a wide range of distinctive and successful series to life. We a
+It s been a year full of anniversaries for NBC, from the 250th anniversary of the United States on July 4 to the 100th annual Macy s Thanksgiving Day parade to Thursday s NBC100 celebration. Through it all, NBC head of live events Jen Neal has remained bullish on the power of live events to capture the festivities. The power of live is magical — there s something about the traditions and holiday or big spectacles that can bring millions of people together to watch and to share, Neal told TheWrap s Office With a View , noting that while live events have been baked into NBC s DNA, they re more relevant than ever today. For the network s own 100th anniversary, NBC will mark the occasion with a star-studded three-hour variety show airing live from the Dolby Theater in Los Angeles on Thursday, reuniting the casts of iconic network shows from The Office, Saturday Night Live, This Is Us and 30 Rock, to name a few while performers from Raye to Lainey Wilson take the stage. You only turn 100 once — we re going to throw a party, Neal said. We want it to be fun and celebratory through the years, not self-congratulatory it s really going to be an atmosphere where it s a celebration and people are having fun and enjoying themselves and being on the journey. Neal and her team have honed in on creating something for everyone, saying the variety show is a perfect encapsulation of being able to see some of your favorite casts that we ve announced, some great spontaneity and surprises and mome
 
-### CBS Boss Talks Network’s Impressive Fall Ratings, ‘Matlock’ Season 3 and Matthew Gray Gubler’s ‘Einstein’
-Wed, 09 Dec 2026 18:00:00 +0000 — https://www.thewrap.com/media-platforms/tv/cbs-fall-ratings-wins-marshals-ncis-origins-einstein-amy-reisenbach-interview/
+### Colin Farrell and David E. Kelley TV Adaptation of We Begin at the End Lands at Prime Video
+Thu, 10 Dec 2026 19:30:50 +0000 — https://www.thewrap.com/creative-content/tv-shows/prime-video-we-begin-at-the-end-tv-adaptation-colin-farrell-david-e-kelley/
 
-Broadcast television is having a rebounding fall, and CBS is ready to shout it from the rooftops. The Skydance-owned broadcast network, a crown jewel among the debt-ridden megacompany’s linear channels that typically dominates its competitors in average viewership, is sitting pretty with 11 of the top 20 series across broadcast and streaming, according to Nielsen live-plus-35 data for the 2026-27 season to date, which includes viewing on Paramount+ and other platforms. That list is led by “Yellowstone” spinoff series “Marshals” at No. 1 with 16.8 million viewers, followed by “Tracker” starring Justin Hartley with 16.5 million. “It’s early in the season, but thus far we have truly exceeded our expectations,” CBS Entertainment President Amy Reisenbach told TheWrap. “We feel like we are firing on all cylinders. These CBS shows, they’re hits on broadcast, but they are streaming hits as well.” Scott Caan and LL CooL J in NCIS: New York. (Cara Howe/CBS) New shows are debuting strong too, with “NCIS: New York” — an extension of the global franchise pairing up LL Cool J’s Sam Hanna with a new partner played by Scott Caan and a team based in the titular city — landing as the No. 5 series overall and the top new show of the season so far with 11.9 million viewers; and Silicon Valley legal drama “Cupertino” with 9.6 million. The performance of “Cupertino” is especially notable since it grew 216% from its live-plus-same-day viewership in delayed viewership. It’s why both new dramas have 
+Colin Farrell and David E. Kelley will helm the TV adaptation of Chris Whitaker s We Begin at the End, which has landed at Prime Video. After scoring the rights to the critically acclaimed novel in a highly competitive situation, Prime Video handed a series order to the A24-produced drama series, the streamer revealed Thursday. The project will be created, co-showrun and executive produced by Kelley and Boo Killebrew, with Farrell executive producing and starring. The official logline for We Begin at the End is as follows: When his childhood best friend returns home after thirty years in prison, a small-town police chief (Farrell) and a self-proclaimed teenage outlaw named Duchess become unlikely allies, unraveling a mystery that tests their deepest loyalties and forces them to confront the past in their pursuit of redemption. The series will reunite Kelley, Killebrew and A24 after collaborating on Margo s Got Money Troubles at Apple TV. “We re thrilled to be collaborating again with our exceptionally talented friends David and Boo and the extraordinary Colin Farrell,” A24 head of U.S. scripted TV Sam French said. “We can’t wait to get going with our partners at Prime Video and share Chris’ breathtaking story with audiences.” “Chris Whitaker wrote a story about the wounds a community carries for decades and the fierce love it takes to face them. We think it s one of the most powerful novels of the past several years,” Amazon MGM Studios head of global TV Peter Friedlander sai
 
-### Jeremy Leven, The Notebook Screenwriter, Dies at 85
-Wed, 09 Dec 2026 17:56:08 +0000 — https://www.thewrap.com/creative-content/movies/jeremy-leven-dead-the-notebook-screenwriter/
+### ‘The Murder of JonBenét Ramsey’ Fact vs. Fiction: What Does the Netflix Series Get Right and What Does It Change?
+Thu, 10 Dec 2026 19:30:00 +0000 — https://www.thewrap.com/creative-content/tv-shows/the-murder-of-jonbenet-ramsey-what-was-true/
 
-Jeremy Leven, the screenwriter famous for adapting The Notebook, has died. He was 85. The filmmaker passed away in his sleep on Tuesday in New York City due to prostate cancer, his family tells TheWrap. Although he is best known as the screenwriter of “The Notebook,” what many people in the industry may not know about Jeremy is that he was well into a career in psychology and neuroscience before becoming a filmmaker, his stepson shared. For all his accomplishments in academia, Jeremy ultimately considered writing for the movies the best job in the world. His fascination with the human mind remained central to his work throughout his filmmaking career, perhaps most explicitly in his directorial debut, Don Juan DeMarco, in which Marlon Brando plays a psychiatrist whose own life and marriage are transformed by a young patient, played by Johnny Depp, who believes himself to be the world’s greatest lover, his biography further noted. Among his other screenwriting credits were The Legend of Bagger Vance, directed by Robert Redford and starring Matt Damon and Will Smith; My Sister’s Keeper, directed by Nick Cassavetes and starring Cameron Diaz and Alec Baldwin; and Alex & Emma, directed by Rob Reiner and starring Kate Hudson and Luke Wilson. Born in South Bend, Indiana, on Aug. 16, 1941, Leven became a research associate in child psychology at Harvard University, eventually co-founding “The Proposition,” a political and satirical improvisational revue that ran from 1968 to 1978 in C
+Thirty years ago, America brushed off the daze of the 1996 Christmas holiday season and seized on its next fixation: the murder of 6-year-old JonBenét Ramsey. For months after her death in the early morning hours of Dec. 26, nightly newscasts — the best source of new developments before the endless digital newscycle took over — led with daily stories about the stalled investigation by the Boulder Police Department, the frustration from the family over a lack of suspects, and the intense suspicion placed on those same relatives by the media and the court of public opinion. Pretty soon, JonBenét was more than just a little girl lost. The pictures of her dolled up for beauty pageants emblazoned her in the minds of Americans as their own daughter who deserved justice — something she has never received. In the intervening three decades, fascination with her case, the continued scrutiny around her parents and the lack of answers has never dissipated. “The Murder of JonBenét Ramsey,” a new Netflix limited series, aims to wrap its arms around 30 years of tragedy, from the family’s life, to the haphazard investigation, to the lasting impact it had on everyone involved. Melissa McCarthy and Clive Owen star as Patsy and John Ramsey, the parents who not only lost a child but weathered suspicions from all sides — and, in many ways, still remain guilty of s omething in the eyes of many who closely followed the case. But how truthful is the new six-episode series to the real case, the inves
 
-### Leonardo DiCaprio s Appian Way Enters Longterm Partnership With Paramount
-Wed, 09 Dec 2026 17:48:23 +0000 — https://www.thewrap.com/creative-content/movies/leonardo-dicaprio-appian-way-paramount-partnership/
+### How Lionsgate Courted Women Viewers on All Sides With The Hunting Wives, Hunger Games Sequel Exclusive
+Thu, 10 Dec 2026 19:30:00 +0000 — https://www.thewrap.com/creative-content/tv-shows/lionsgate-the-hunting-wives-hunger-games-sequel-female-audiences/
 
-Leonardo DiCaprio s production company Appian Way has entered a longterm film and television production partnership with Paramount Pictures, deepening the studio s list of partnerships under Skydance ownership. The deal will span the studio s motion picture and television divisions and will include multiple films starring the Oscar winner, who most recently worked with Paramount when it was the theatrical distributor of Martin Scorsese s Apple-produced Killers of the Flower Moon in 2023. “Leonardo DiCaprio is a singular artist whose work has resonated across generations with beloved characters and celebrated films, including ‘The Wolf of Wall Street,’ ‘Shutter Island,’ and ‘Titanic,’’ said Skydance film chairs Josh Greenstein and Dana Goldberg. “We look forward to giving Appian the platform and the canvas to pursue their most ambitious ideas. This deal is exactly the future we envision for the studio: aligning with the very best talent and giving them room to dream bigger.” Appian Way will continue to be run by longtime president Jennifer Davisson and will move into the Paramount lot offices once held by legendary studio chief Robert Evans. “We started Appian Way to champion complex storytelling and give artists a voice. Paramount shares that belief, and the ambition to match it. We re excited to create opportunities for artists and to partner with Paramount in bringing exceptional stories to the screen, big and small, said Davisson and DiCaprio in a statement. The post Leona
+It s a pretty good time to be at Lionsgate. Sunrise on the Reaping, the Haymitch Abernathy-centered prequel of The Hunger Games, just crossed $500 million globally — making it the eighth Lionsgate film to do so; and Season 2 of guilty pleasure Netflix thriller The Hunting Wives hit No. 1 in the U.S. on Netflix s viewing charts, as well as No. 3 globally behind Trinity and Pride and Prejudice. While both hits sit on very different sides of the IP scale — Sunrise on the Reaping as a nostalgia pull and The Hunting Wives as what the Lionsgate s TV head Kevin Beggs calls a premium soap — they ve both secured an eager fan base of women, an audience segment Lionsgate has been courting deliberately for some time. In fact, women made up 61% of the opening weekend turnout for Sunrise on the Reaping as well as 58% of the second weekend audience for “Michael, continuing the studio s success after the female-driven thriller The Housemaid made noise last holiday season. There always has been a significant female audience that wants to come, often in groups, to have a communal experience in the theater, Lionsgate film chair Adam Fogelson told TheWrap in an exclusive interview. We have, across all ends of our company, executives who know how to spot a great idea and a marketing and distribution team who know how to how to make sure that the desired audience is aware of and excited by what we re offering. Lionsgate s victories on both the small and big screen are a broader reminder of the suc
 
-### ‘The View’: Sunny Hostin Literally Boos Ted Cruz Clip on Jensen Huang
-Wed, 09 Dec 2026 17:40:42 +0000 — https://www.thewrap.com/culture-lifestyle/culture/the-view-sunny-hostin-boos-ted-cruz-clip/
+### Lena Dunham Steps Down as ‘10 Things I Hate About You’ Musical Book Writer
+Thu, 10 Dec 2026 19:07:49 +0000 — https://www.thewrap.com/creative-content/theater/lena-dunham-exits-10-things-i-hate-about-you-musical-book-writer/
 
-Texas senator Ted Cruz staunchly defended Nvidia CEO Jensen Huang this week and, watching the clip of it on The View on Wednesday, host Sunny Hostin couldn t help but boo it on-air. As part of the day s Hot Topics, the ABC hosts discussed the latest revelations in the scandal surrounding Huang, and how those discoveries have caused even some Republicans to criticize the man. Of course, Cruz is not among those Republicans, as moderator Whoopi Goldberg pointed out that he is sticking by his man. In a recent interview with TMZ DC, Cruz argued that everyone who is beating up on Huang are doing a lot of harm, and removing him as CEO hampers America in the international AI race. Cruz also compared Huang to Elon Musk, who is transformational. Booooo, Hostin said into the dead silence of The View audience as the footage ended. You mean the guy giving the chips to China? Sara Haines piled on. And yet, we re the risk? The ABC host also stressed that, if Nvidia and Huang are as important as Cruz says, they should earn more scrutiny and monitoring, not less. But, Haines was more confused by Cruz s apparent anger over the response to Huang s hearings in front of congress. Since when [is] questioning someone in an oversight committee harassing him? she asked. That s where you re looking for information! [Cruz] also said Nothing s been proven yet. I don t know how you deduce that from [Huang s] 300 I don t recalls . That doesn t exactly prove innocence! I don t know what he means by it. The
+Lena Dunham will no longer write the book for Broadway s 10 Things I Hate About You musical, with scheduling conflicts being cited as the reason for her departure. Producers for the highly anticipated stage adaptation of the 1999 film revealed Thursday that Dunham, who was originally slated to co-write the book alongside Jessica Huang, will now serve solely as a producer on the project. The musical sees Carly Rae Jepsen and Ethan Gruska as composers, Tom Kett as director and Christopher Wheeldon as choreographer. “Lena was and remains one of the driving forces behind the creation of 10 Things I Hate About You, ” producer Mike Bosner told People on Thursday. “While other projects prevent her from being in the room with us as the show develops moving forward, her creative vision remains throughout the DNA of this musical and I’m thrilled she’s continuing on in this new capacity.” While Bosner didn t clarify what projects kept Dunham from penning the upcoming musical, the Girls creator is slated to go into production for the limited five-episode reboot of her award-winning HBO series in summer 2027. Limited time &ndash; 75% off Cyber Sale Get unlimited access to TheWrap. $ 1 /week $52 billed annually &middot; Ends Dec. 31 Subscribe now Already a subscriber? Sign in “We always said we would only return to ‘Girls’ if there was a specific story we were burning to tell. I’ve missed these characters, but for a long time I couldn’t quite picture them in the present day,” Dunham wrote 
 
-### NBC News Takes Editing System Offline Following Cybersecurity Incident
-Wed, 09 Dec 2026 17:35:23 +0000 — https://www.thewrap.com/media-platforms/journalism/nbc-news-cybersecurity-incident-takes-editing-system-offline/
+### Lionsgate in Merger Talks With Mediawan
+Thu, 10 Dec 2026 19:02:04 +0000 — https://www.thewrap.com/industry-news/deals-ma/lionsgate-mediawan-merger-talks/
 
-NBC News is relying on a workaround after a cybersecurity incident last week prompted parent company NBCUniversal to take an editing system offline, a company source told TheWrap on Wednesday. While the network has been able to maintain its broadcasts, the affected system has yet to be restored. The disruption comes as NBCUniversal has stepped up its cybersecurity training amid an increase in cyber activity. “Like many companies, we have seen a recent uptick in cyber activity and have increased our cybersecurity training over the past several weeks,” the individual with knowledge of the matter told TheWrap. “Last week, our security measures enabled us to identify and quickly contain a cyber event within an isolated News editing environment. We took the environment offline and implemented a workaround with no impact on our broadcasts. We are completing security checks before restoring the environment.” The incident was first reported Tuesday evening by Status , which detailed how the outage complicated production of last Thursday’s edition of “NBC Nightly News” with Tom Llamas, even as the newscast went off without any apparent technical issues. The outlet also reported that there were suspicions within NBC that outside hackers were responsible for the outage. NBCUniversal has not disclosed the nature of the cybersecurity incident or whether an outside party gained access to its systems. It remains unclear whether any employee or company data was compromised or whether the out
+Mediawan is considering submitting a takeover offer for Lionsgate Studios as the two companies have been holding talks about a potential merger, TheWrap has learned. Reuters reports the two sides are discussing a merger structure rather than an all-cash bid and looking to keep the combined company listed so that Mediawan shareholders would be able to buy and sell their shares. There is no guarantee a deal will be reached. The KKR-backed studio s offer would reportedly include a cash component of about $2 billion, which would be financed by outside investors, including other private equity firms or sovereign wealth funds. A Lionsgate spokesperson declined to comment. Representatives for Mediawan did not immediately return TheWrap s request for comment. The discussions come amid a wave of consolidation in the media industry, including the $110 billion Paramount-Warner Bros. Discovery merger and Fox s $22 billion acquisition of Roku. Limited time &ndash; 75% off Cyber Sale Get unlimited access to TheWrap. $ 1 /week $52 billed annually &middot; Ends Dec. 31 Subscribe now Already a subscriber? Sign in Mediawan has also been active on the dealmaking front in 2026, acquiring Peter Chernin s The North Road Company and helping Reese Witherspoon buy back a majority stake in Hello Sunshine from Candle Media for low to mid-eight figures. In addition to Mediawan, Lionsgate has attracted interest from Legendary Entertainment, which submitted a takeover offer for the Hunger Games studio in 
 
-### How ‘Blade Runner 2099’ Visual Effects Supervisors Captured That ‘Sunshine Noir’ Look
-Wed, 09 Dec 2026 17:34:33 +0000 — https://www.thewrap.com/industry-news/awards/blade-runner-2099-visual-effects-supervisors-interview/
+### James Cameron and Skydance Ink Exclusive Film, TV Deal
+Thu, 10 Dec 2026 18:21:42 +0000 — https://www.thewrap.com/media-platforms/film-studios/james-cameron-skydance-film-tv-deal/
 
-Part of what makes “Blade Runner 2099” memorable is its ability to replicate the experience of watching Ridley Scott’s original “Blade Runner”or Denis Villeneuve’s “Blade Runner 2049.” The new Prime Video limited series feels of a piece with that sci-fi world — smoke-choked, industrialized, labyrinthine — even though the narrative sets it in a very different era. (Replicants have overtaken humanity and are attempting to reverse course on widespread ecological ruin.) According to Viktor Müller, the visual-effects supervisor during physical production and prep, that was all part of the plan. “When we started this project, we were really talking about how to get as much as possible of the analog approach, because we all love the original ‘Blade Runner.’ And our showrunner [Silka Luisa], she loves ‘Blade Runner,’” he said. During his first interview with Luisa, Müller suggested doing as much in-camera as possible, using miniatures for the “spinners” (the name for the series’ iconic flying cars) “so that you don’t have a contamination of modern technologies.” But they realized that this approach wasn’t possible. “In one moment, all my dreams about the miniatures, which we tried to do, start to disappear,” he said. Because models and miniatures take such an extensive amount of time in preproduction and physical construction, it was unfeasible, particularly with television’s tight turnarounds and slimmer budgets. They had to turn to digital technology, “which is easier in that momen
+Skydance just added another major filmmaker to its ranks. David Ellison took to social media on Thursday to announce that Titanic and Avatar filmmaker James Cameron has boarded the merged Warner Bros.-Paramount studio in an exclusive partnership. Incredibly excited to welcome my good friend and visionary filmmaker James Cameron to the Skydance family, the Skydance CEO said on X. Holidays came early. Incredibly excited to welcome my good friend and visionary filmmaker James Cameron to the Skydance family. Holidays came early. pic.twitter.com/zoMmsf2tEK &mdash; David Ellison (@davidellison) December 10, 2026 The exclusive partnership will pair Skydance with Cameron and Lightstorm, his group of production and tech companies. Cameron will write, direct and produce both film and television projects under the deal, including two theatrical tentpole events. Cameron had historically been a proponent of the Warner-Paramount merger , speaking against the concerns of his scores of peers at the time. Back in April, Cameron insisted that Ellison was the right man for the job to run a major studio, stating that the concept of the studios merging under the executive didn t bother [him] at all. “I know David quite well. And I know that he really cares about movies,” Cameron told the Associated Press . “And he’s a natural born storyteller and thinks like almost an old school entrepreneurial producer that was a storyteller that loves storytelling and loved putting on spectacular shows. The new
 
-### Hillary Clinton Slams Trump Attorney General s Absolutely Pathetic Conduct During Jensen Huang Scandal
-Wed, 09 Dec 2026 17:31:57 +0000 — https://www.thewrap.com/media-platforms/politics/hillary-clinton-kara-swisher-interview-todd-blanche-jensen-huang-hearing/
+### Chris Hayes Torches Natalie Harp s Letter to the Federal Reserve: That s Where We Are, America
+Thu, 10 Dec 2026 18:02:31 +0000 — https://www.thewrap.com/media-platforms/journalism/chris-hayes-natalie-harp-trump-federal-reserve-interest-rates/
 
-In a new interview shared Wednesday, Hillary Clinton completely lambasted U.S. Attorney General Todd Blanche , calling his behavior during the ongoing scandal surrounding Nvidia CEO Jensen Huang absolutely pathetic. I personally find it absolutely pathetic that the attorney general of the United States behaves the way Todd Blanche behaves, Clinton told Kara Swisher during her appearance on latest episode of the latter s podcast. I don’t know how he can abase himself more than he has. The former secretary of state went on to call out not only Blanche but also Vice President JD Vance and multiple other Trump administration officials for trying to skip over necessary questions regarding Huang s conduct as Nvidia CEO. Her comments come just a week after Huang was at the center of a Senate hearing, during which he was questioned about his affair with Alice Huang, a woman suspected of being a Chinese spy. In addition to her affair with the Nvidia CEO, Alice Huang worked as the director of the Singaporean company Megaspeed in 2023. Megaspeed has been under investigation by U.S. intelligence officials over concerns that the company was used to help China get around U.S. export restrictions and acquire Nvidia chips. I think that the investigations [into Nvidia] need to get into being very disciplined and focused and just going down these questions one after the other, Clinton told Swisher. What is so pathetic as well is when you have Vance and Blanche and others saying, Oh yeah, there
+All In host Chris Hayes ripped President Trump and his controversial executive assistant, Natalie Harp , over the latter s decision to send a letter to the Federal Reserve Board on behalf of the president, which prompted Hayes to dryly remark Wednesday night, That s where we are, America. Where does Donald Trump go when he needs a thing done that nobody wants to do for him? Who does he turn to when he can t find any takers? Well, he turns to Natalie, Hayes said at the top of the Wednesday night segment, adding of Harp, She really is a special assistant. Limited time &ndash; 75% off Cyber Sale Get unlimited access to TheWrap. $ 1 /week $52 billed annually &middot; Ends Dec. 31 Subscribe now Already a subscriber? Sign in This week, she really did try to bring Trump joy by doing something that apparently no one else was willing to do for him, Hayes continued. She sent an email on Trump s behalf to, of all places, members of the Federal Reserve Board demanding they lower interest rates. Yes, that s where we are, America. Hayes noted that Harp sent her demanding letter despite herself having no experience in economics or finance or central banking. The MS NOW anchor also pointed to reports that members of the Secret Service have privately expressed concerns about Harp s relationship with Trump, who has allegedly described her as the only one who loves him as much as his wife and children. She is Trump s No. 1 fixer, Hayes observed. Hayes contextualized Harp s letter as the latest 
 
-### Avengers: Doomsday Hype Jumps Another Level With Opening Around the Corner Chart
-Wed, 09 Dec 2026 17:30:00 +0000 — https://www.thewrap.com/commentary-analysis/data-analysis/avengers-doomsday-hype-jumps-another-level-with-opening-around-the-corner-chart/
+### ‘Emily in Paris’ Star Ashley Park Tears Up Discussing the Killing of Chef Jacky: ‘Acts of Hate Need to Stop’
+Thu, 10 Dec 2026 17:58:35 +0000 — https://www.thewrap.com/media-platforms/tv/emily-in-paris-ashley-park-tears-up-chef-jacky-killing/
 
-What are the entertainment offerings that consumers are most excited about? It’s a question that marketers, distributors, advertisers and media publications are always asking. ScreenShare , a data partnership between Screen Engine and TheWrap, tracks the Top 10 most-mentioned entertainment options every week and whether each has gained or lost momentum compared to the prior week. The chart lives on the Data & Analysis page of the WrapPRO Members Hub. For the week of Nov. 28-Dec. 4, Avengers: Doomsday held the top spot in entertainment mentions at 11.4%, with two weeks to go until its Dec. 18 release. Grand Theft Auto VI followed in second at 8%, as interest continued to settle following the game s Nov. 19 launch. NFL Football rose to third at 4.3% as the regular season continues. The Hunger Games: Sunrise on the Reaping landed in fourth at 3.9% headed into its third weekend in theaters. Dune: Part Three rounded out the Top 5 at 3.7%, up from the prior week, as the trilogy closer heads for the same Dec. 18 date as Doomsday. HBO s Harry Potter climbed to sixth at 2.8% ahead of the series Dec. 25 premiere. Spider-Man: Brand New Day landed in seventh at 2%, coinciding with the Dec. 4 theatrical debut of the extended cut, which adds 10 minutes of new footage. Ebenezer rose to eighth at 1.8% as Ti West s A Christmas Carol adaptation played into the holiday season. The Odyssey re-entered the Top 10 at 1.5% ahead of Universal s Dec. 11 nationwide re-release of Christopher Nolan s epi
+Emily in Paris star Ashley Park got incredibly emotional during her appearance on The View on Thursday morning, tearing up as she discussed the killing of Chef Jacky. The tears began as she discussed the sixth season of the Netflix hit, as well as her two magazine covers this month: Vogue Germany with Lily Collins and Marie Claire Greece. Reflecting on all the good things going on in her life, Park recalled how the last time she saw her mom was when the women heard the news of Liang Jie Cai, better known as Chef Jacky. I think the reason Uh oh, here we go, she said, fighting her tears. But we ve been celebrating this warm, beautiful show that brings so much laughter and love into people s homes, and it feels wrong not to acknowledge the fact that I would not be here, I would not be doing this show, I would not be with you incredible women on The View, if it was not for my grandfather was an immigrant, who came here from Korea, and he worked tirelessly. Park applauded her departed grandfather for how hard he worked for their family, and mourned the fact that Jacky s family was stripped of that. To know that these kind of brutal, horrific murders and things happen every day, it feels wrong for me, as I m celebrating so much happiness, not to acknowledge the deep amount of pain that comes along with that, Park continued through her tears. I just have to say, these kinds of acts of hate need to stop, she finished. Season 6 of Emily in Paris premieres on Netflix on Christmas Eve. 
 
 ## Collider
 
-### Taylor Sheridan’s ‘Marshals’ Network Officially Crowned No. 1 TV Channel
-Wed, 09 Dec 2026 18:20:19 GMT — https://collider.com/marshals-number-1-series-on-tv-nielsen-ratings-fall-2026/
+### Now That It’s Returning for Season 2, You Need To Watch HBO’s Wild Mystery Thriller
+Thu, 10 Dec 2026 19:58:12 GMT — https://collider.com/hbo-best-mystery-thriller-the-chair-company-series-season-2/
 
-CBS released the top 20 combined rankings for the first four weeks of the 2026-2027 viewership season, which showed that Taylor Sheridan 's Marshals was the top-rated show on TV with 16.81 million viewers. It narrowly beat Sheriff Country , which held strong with 16.5 million viewers. CBS also had 11 of the top 20 shows in the world, more than any other network, pulling more viewers than any of its competitors.
+As a sketch writer and performer, Tim Robinson 's comedic talents are unimpeachable. However, even the most ardent fans of I Think You Should Leave were likely dubious of his ability to expand his distinct style in feature film or serialized television forms. With the 2025 double-billing of Friendship and The Chair Company , Robinson's evolution as a writer and actor has been revelatory. The A24 film and HBO series have complemented his volatile and unhinged comedic stylings into a mode that earnestly taps into the emotional core of his signature brand of troubled and erratic characters.
 
-### HBO’s ‘Harry Potter’ Is Officially Expanding a Fan-Favorite Role
-Wed, 09 Dec 2026 18:07:46 GMT — https://collider.com/harry-potter-hbo-nick-frost-hagrid-more-screentime/
+### ‘The Lincoln Lawyer’ Creator Officially Leaves Netflix Series Behind for New Prime Video Adaptation
+Thu, 10 Dec 2026 19:57:16 GMT — https://collider.com/the-lincoln-lawyer-creator-officially-leaves-netflix-series-behind-for-new-prime-video-adaptation/
 
-The first person we ever hear express any affection for Harry Potter in J.K. Rowling 's books is Rubeus Hagrid. He's also the person responsible for leaving Harry with a family who'll show him precious little affection over the course of the next 10 years, and you do wonder how often Hagrid thought about that little boy in the intervening years. Much of what we loved about the late Robbie Coltrane 's performance was that there was never any doubt about how much Hagrid adored Harry, even when he was inadvertently getting him into trouble. Nick Frost is now getting the opportunity to explore where that affection came from.
+For all the time David E. Kelley has spent in fictional courtrooms over the course of his career, some of the most interesting television he's made has involved characters who'd rather not find themselves in one. Having given us four seasons of Manuel Garcia-Rulfo 's Mickey Haller on Netflix , Kelley is also responsible for one of the more interesting literary adaptations Apple TV has given us in recent years with Presumed Innocent . And while we're preparing to say goodbye to Haller next year, Kelley is already working on an adaptation of another acclaimed crime novel, this time with one of the stars of True Detective .
 
-### Most Likely To...? The Cast of Percy Jackson and the Olympians | Superlatives
-Wed, 09 Dec 2026 18:01:33 GMT — https://collider.com/video/most-likely-to-the-cast-of-percy-jackson-and-the-olympians-superlatives/
+### ‘Dune: Part Three’ Is Officially Being Removed From Select Screens to Make Room for ‘Avengers: Doomsday’
+Thu, 10 Dec 2026 19:51:13 GMT — https://collider.com/dune-part-three-removed-theaters-avengers-doomsday/
 
-The group chat is blowing up, the side quests are sidequesting and Leah Jeffries (Annabeth), Aryan Simhadri (Grover) and Charlie Bushnell (Luke) are telling us all about their castmates.
+One of the things that worked in Christopher Nolan 's favor when Oppenheimer opened opposite Barbie three years ago was that anybody who wanted to see a movie in IMAX that weekend was going to be seeing his. Denis Villeneuve will have much the same advantage next weekend, although there are considerably more people who'll want to see both of the movies involved in this particular box office showdown in a premium format. For the theaters themselves, there's the rather enviable problem of having to accommodate two of the most anticipated movies of the year on the same weekend. And we're already starting to see some adjustments being made to those schedules.
 
-### 40 Years Later, ‘Spaceballs’ Officially Brings Back Rick Moranis’ Dark Helmet in First Trailer
-Wed, 09 Dec 2026 18:00:36 GMT — https://collider.com/spaceballs-the-new-one-trailer/
+### ‘Constantine 2’ Director Reveals Why Keanu Reeves’ Long-Awaited Sequel Still Hasn’t Happened Yet
+Thu, 10 Dec 2026 19:30:15 GMT — https://collider.com/constantine-2-update-dc-keanu-reeves-francis-lawrence/
 
-Mel Brooks made fun of Star Wars merchandising in 1987 by having Yogurt show off a flamethrower with the Spaceballs logo on it. Forty years later, the people making the sequel have a whole new way to charge for the Schwartz . It’s a premium subscription now, which seems about right for a galaxy where even a villain who’s already been defeated can come back if enough people remember buying his action figure.
+Of all the characters we've seen Keanu Reeves play over the course of his career, there are few who seem quite as thoroughly fed up with their own existence as John Constantine . There's something particularly amusing about watching Reeves' Constantine interact with Peter Stormare 's Lucifer in the final act of Francis Lawrence 's directorial debut, given that Constantine seems more irritated by the Devil than he is frightened of him. While we've spent much of the past decade watching Reeves return to some of his most recognizable roles, from Neo to Ted Logan, the actor has been trying to get back into Constantine's trench coat for considerably longer. With a new regime taking over at DC Studios, Lawrence is hoping that some of the obstacles that have prevented him from doing so might finally be out of the way.
 
-### Marvel’s ‘X-Men’ Reboot Star Reveals How He’s Preparing To Play Angel
-Wed, 09 Dec 2026 17:24:22 GMT — https://collider.com/new-x-men-asa-germann-angel-comics-chris-claremont-grant-morrison/
+### Hunger Games Director Confirms Netflix’s ‘BioShock’ Movie Is Officially Moving Forward
+Thu, 10 Dec 2026 19:30:05 GMT — https://collider.com/bioshock-netflix-movie-update-francis-lawrence/
 
-Ask two X-Men fans where to start with the comics, and there’s a good chance one will hand you a Chris Claremont story while the other reaches for Grant Morrison ’s New X-Men . Both are reasonable answers, and both could send you down a rabbit hole for the rest of the weekend. For an actor getting ready to play one of Marvel’s mutants, that leaves a lot of ground to cover before even getting into content like the animated series.
+Of all the video games that have been earmarked for the Hollywood treatment over the past two decades, there are few whose opening sequences lend themselves quite as well to a cinematic adaptation as that of BioShock . There's something quite extraordinary about descending into the depths of the Atlantic Ocean in a bathysphere and laying eyes on the underwater city of Rapture for the first time, particularly given what we subsequently discover about the people who inhabit it. Netflix announced back in 2022 that Francis Lawrence would be taking us to Rapture, although the director has spent much of the intervening period in another dystopian world. Now that Lawrence is finished with The Hunger Games: Sunrise on the Reaping , we've had an encouraging update on the project .
 
-### Forget ‘Interview With the Vampire,’ AMC+ Debuts a New 4-Part Romance This Month
-Wed, 09 Dec 2026 17:00:12 GMT — https://collider.com/mix-tape-preview-clip-amc-plus/
+### 10 Essential Graphic Novels for Beginners
+Thu, 10 Dec 2026 19:09:13 GMT — https://collider.com/essential-graphic-novels-beginners/
 
-Teresa Palmer and Jim Sturgess are long-lost lovers in the romantic miniseries Mix Tape . The series premiered in Australia last year, and now it's finally coming to North American shores this week, courtesy of AMC+. Before its debut, Collider is proud to exclusively present a preview clip of the series.
+Graphic novels are a medium of storytelling that is actually fairly new. They function similarly to comics , telling their story through visual artwork rather than just words, but there are a few distinct differences. Namely, graphic novels are generally considered to have more depth than comics , and are usually much longer. Basically, they tackle all the themes a novel would, but tell the story in a comic format.
 
-### ‘Saw’ Meets ‘The Hunger Games’ in a Brutal New Hollywood Thriller
-Wed, 09 Dec 2026 17:00:12 GMT — https://collider.com/fatal-fest-idw-dark-hannah-rose-may-preview/
+### ‘Blue Bloods’ Spin-Off Gets New Look Before 4 Week Hiatus
+Thu, 10 Dec 2026 19:00:12 GMT — https://collider.com/boston-blue-season-2-episode-7-sneak-peek/
 
-Getting into a film festival run by your favorite horror director sounds like a pretty good way to get your career started. That’s the opportunity six up-and-coming filmmakers think they’re getting when Frank Finch, the reclusive head of Fatal Films, invites them to compete. Finch has one rule about making a movie that actually scares people: first, you have to know what it feels like to be afraid . By the time the filmmakers realize how literally he means it, winning the festival could mean killing for it .
+There aren’t many TV fans as passionate about their franchise as Blue Bloods fans, who watched the many chapters of the Reagan family for years as they navigated the complexities of being a police family in New York. A few years ago, fans were stunned when CBS announced that Blue Bloods had been cancelled, with some going as far as to start petitions and demand the show be brought back, be it in its original or a new form. It certainly didn’t take CBS long to make good on this, either, as only one year after the cancellation of Blue Bloods , the franchise returned with its first spin-off, Boston Blue , led by Donnie Wahlberg as Danny Reagan. It was announced earlier this week that CBS is the most popular network on TV right now, and Boston Blue is one of its most coveted properties.
 
-### ‘Yellowjackets’ Brings Two Horror Favorites Together in New Season 4 Sneak Peek
-Wed, 09 Dec 2026 17:00:12 GMT — https://collider.com/yellowjackets-season-4-episode-4-clip/
+### 12 Most Shocking ‘Law & Order: SVU' Plot Twists of All Time, Ranked
+Thu, 10 Dec 2026 18:18:12 GMT — https://collider.com/law-and-order-svu-most-shocking-plot-twists-all-time-ranked/
 
-Natalie Scatorccio spent most of Yellowjackets ’ wilderness timeline being useful in ways that would be hard to explain to anybody back home. She knew how to hunt, and eventually, she was the one who got through to someone on the other end of a radio. The final season finally gets to spend time with the girl who did those things after she’s back in Wiskayok , where making it through an ordinary day comes with a different set of expectations.
+Law & Order: Special Victims Unit has delivered shocking plot twists to NBC audiences for nearly 30 years. The show, which is now the longest-running live-action crime drama in the US, has shown no signs of slowing down after airing 600 episodes. The series began in 1999 with Detective Olivia Benson ( Mariska Hargitay ) working with Detective Elliot Stabler ( Christopher Meloni ) under Captain Donald Cragen ( Dann Florek ). Now, Olivia is captain, and she leads her team to solve "especially heinous" sex crimes.
 
-### Forget ‘The Diplomat,’ Netflix’s 6-Part Spy Thriller Is a Perfect One-Night Binge
-Wed, 09 Dec 2026 16:52:13 GMT — https://collider.com/the-diplomat-replacement-series-the-asset/
+### The 9 Best Dystopian Book Masterpieces of the 20th Century, Ranked
+Thu, 10 Dec 2026 18:08:13 GMT — https://collider.com/best-dystopian-book-masterpieces-20th-century-ranked/
 
-Netflix’s Danish thriller The Asset quietly became a global hit, topping the platform’s non-English TV chart just days after its October 27, 2025, premiere. The six-part first season drew 11.3 million views in its first week . It was a surprise win for a show that arrived with virtually no promotion — and an even bigger win for fans craving an intelligent, morally complicated espionage story.
+The 20th century perfected the dystopian novel . Perhaps because it was a century marked by two global wars and the fear of nuclear destruction, it created authors who became increasingly concerned about the dangers of a government having too much power. At the same time, new technologies allowed them to imagine creative ways in which totalitarian regimes could exert control . In their inventive universes, they discuss some of the 20th century's great fears, from climate change to extreme censorship and the rise of androids.
 
-### ’La Bola Negra’s Breakout Star Thought He Was Auditioning To Be an Extra
-Wed, 09 Dec 2026 16:39:08 GMT — https://collider.com/la-bola-negra-carlos-gonzalez-milo-quifes-interview/
+### Ewan McGregor’s New 8-Part Psychological Thriller Gets Twisted First Trailer
+Thu, 10 Dec 2026 17:31:12 GMT — https://collider.com/the-spot-trailer-ewan-mcgregor-claire-danes-hulu/
 
-In Javier Calvo and Javier Ambrossi ’s sweeping LGBTQ+ epic, La Bola Negra , the award-winning directing duo piece together an almost three-hour tale of love, longing, and struggle that spans nearly a century, all based on four pages of an unfinished play. With the film gaining momentum in the race to the Oscars, and heading to Netflix in December , Collider’s Steve Weintraub had the opportunity to chat with stars Milo Quifes , who plays a gay man facing discrimination in 1932 Granada, and Carlos González , who plays Alberto, a 2017 historian.
+After 20 years of marriage, Damon Shadwick has a question for his wife that he probably never thought he’d have to ask . A child has been killed in a hit-and-run along the route Lou takes to work, and there’s evidence she may have been involved. Damon is a school teacher, while Lou is a neurosurgeon. They’ve spent two decades coming home from their respective jobs and telling each other about their days, and now they have to go back over the details of one of hers .
 

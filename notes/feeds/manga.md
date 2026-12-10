@@ -1,66 +1,66 @@
-# Manga — harvested 2026-12-09T18:26:18.946Z
+# Manga — harvested 2026-12-10T20:13:01.092Z
 
 ## Anime News Network
 
-### Magic Knight Rayearth Anime's 2nd Part Airs on January 6
-Wed, 09 Dec 2026 12:01:38 -0500 — https://www.animenewsnetwork.com/news/2026-12-09/magic-knight-rayearth-anime-2nd-part-airs-on-january-6/.244626
+### Cygames to Migrate 5 Games to Amazon Web Services After Unauthorized Access Incident at Current Server Provider NHN Techorus
+Thu, 10 Dec 2026 15:00:00 -0500 — https://www.animenewsnetwork.com/news/2026-12-10/cygames-to-migrate-5-games-to-amazon-web-services-after-unauthorized-access-incident-at-current-/.244657
 
-1st part ended with 10th episode on Wednesday
+Affected games include <cite>Granblue Fantasy</cite>, Japanese version of <cite>Uma Musume Pretty Derby</cite>
 
-### Hirayasumi Volumes 1-3 Manga Review
-Wed, 09 Dec 2026 12:00:00 -0500 — https://www.animenewsnetwork.com/review/hirayasumi/volumes-1-3/.244212
+### Yaiba: Samurai Legend Omnibus Volume 2 Manga Review
+Thu, 10 Dec 2026 12:00:00 -0500 — https://www.animenewsnetwork.com/review/yaiba/samurai-legend/omnibus-volume-2/.244068
 
-Life is often best appreciated in moments when we stop to slow down, and <i>Hirayasumi</i> is a story all about taking it as it comes.
+Onimaru will stop at nothing to accomplish his goal of being the strongest, and that means getting rid of Yaiba, even if he’ll need to dig up a long-dead samurai to do it!
 
-### The Fable Season 2 Anime's Main Trailer Reveals Opening Theme Song
-Wed, 09 Dec 2026 10:02:59 -0500 — https://www.animenewsnetwork.com/news/2026-12-09/the-fable-season-2-anime-main-trailer-reveals-opening-theme-song/.244616
+### Netflix Streams Grotesqqque Anime Film Worldwide on December 25
+Thu, 10 Dec 2026 10:35:08 -0500 — https://www.animenewsnetwork.com/news/2026-12-10/netflix-streams-grotesqqque-anime-film-worldwide-on-december-25/.244654
 
-Reol performs "NOIR" for January 9 series
+English-subbed trailer streamed for omnibus film with 3 stories
 
-### Live-Action Sonic the Hedgehog 4 Film's Trailer Introduces Amy, Metal Sonic
-Wed, 09 Dec 2026 09:59:41 -0500 — https://www.animenewsnetwork.com/news/2026-12-09/live-action-sonic-the-hedgehog-4-film-trailer-introduces-amy-metal-sonic/.244623
+### This Week in Anime - A (Visual) Novel Idea
+Thu, 10 Dec 2026 10:00:00 -0500 — https://www.animenewsnetwork.com/this-week-in-anime/2026-12-10/.244617
 
-Film opens on March 19
+Before every anime season included Narou-originating titles, anime had a different source: visual novels!
 
-### The Apothecary Diaries: The Late Lady's Treasure Film Screens in N. America on March 26
-Wed, 09 Dec 2026 09:49:10 -0500 — https://www.animenewsnetwork.com/news/2026-12-09/the-apothecary-diaries-the-late-lady-treasure-film-screens-in-n-america-on-march-26/.244624
+### The World's Strongest Witch ‒ Episode 10
+Thu, 10 Dec 2026 08:30:00 -0500 — https://www.animenewsnetwork.com/review/the-world-strongest-witch/episode-10/.244644
 
-English-subbed trailer streamed
+Lorna may have cheated the game, but she is thriving while she does so and it remains a lot of fun to watch this adorable forum lurker continue to live her best life.
 
-### Nia Liston: The Merciless Maiden ‒ Episode 10
-Wed, 09 Dec 2026 08:30:00 -0500 — https://www.animenewsnetwork.com/review/nia-liston-the-merciless-maiden/episode-10/.244609
+### Godzilla Minus Zero Falls to #3, Chiikawa Anime Film to #4 in Japan
+Thu, 10 Dec 2026 08:15:00 -0500 — https://www.animenewsnetwork.com/news/2026-12-10/godzilla-minus-zero-falls-to-no.3-chiikawa-anime-film-to-no.4-in-japan/.244590
 
-Even if this episode had adult characters being just a little too sexually verbose around children for my liking, it’s still setting up some really interesting television.
+Live-action <cite>My Sister's Boyfriend</cite> film opens at #5
 
-### Anime World Offers Condolences After Kanon, Air, Clannad Writer Jun Maeda's Death, Part I
-Wed, 09 Dec 2026 08:00:00 -0500 — https://www.animenewsnetwork.com/interest/2026-12-09/anime-world-offers-condolences-after-kanon-air-clannad-writer-jun-maeda-death-part-i/.244622
+### Reincarnated as a Sword Season 2 ‒ Episode 11
+Thu, 10 Dec 2026 07:33:40 -0500 — https://www.animenewsnetwork.com/review/reincarnated-as-a-sword-season-2/episode-11/.244642
 
-Creators, artists, & fans came together for their farewells
+Placement-wise, this is the same Big Fight song and dance we've seen before; it's just that the evenly matched nature of the engagement forces everyone to up their game.
 
-### Golden Kamuy Anime's Final Arc to Play in Japanese Theaters on March 26 Before TV Airing
-Wed, 09 Dec 2026 07:08:31 -0500 — https://www.animenewsnetwork.com/news/2026-12-09/golden-kamuy-anime-final-arc-to-play-in-japanese-theaters-on-march-26-before-tv-airing/.244621
+### Though I Am an Inept Villainess TV Anime Reveals New Opening Theme, More Cast, January 10 Debut for 2nd Part
+Thu, 10 Dec 2026 07:14:01 -0500 — https://www.animenewsnetwork.com/news/2026-12-10/though-i-am-an-inept-villainess-tv-anime-reveals-new-opening-theme-more-cast-january-10-debut-for-/.244653
 
-Also: Hirofumi Nojima temporarily replaces Kentarō Itō as Yoshitake Shiraishi
+Kōsuke Toriumi, Kenichirō Matsuda, Toshiya Miyata join cast; 2nd part debuts on January 10
 
-### 'Are You a Landmine, Chihara-san?' Anime Unveils New Video, More Cast, Theme Songs
-Wed, 09 Dec 2026 05:35:28 -0500 — https://www.animenewsnetwork.com/news/2026-12-09/are-you-a-landmine-chihara-san-anime-unveils-new-video-more-cast-theme-songs/.244620
+### Seven Sleeping Beauties Anime Casts Toshiki Kumagai
+Thu, 10 Dec 2026 06:46:39 -0500 — https://www.animenewsnetwork.com/news/2026-12-10/seven-sleeping-beauties-anime-casts-toshiki-kumagai/.244652
 
-Azusa Tachibana, Hiroki Yasumoto, Atsumi Tanezaki join cast of January 7 anime
+Kumagai stars as prince Alec in 2027 anime
 
-### Live-Action I'm Kodama Kawashiri Series Unveils Theme Song Artist
-Wed, 09 Dec 2026 05:16:33 -0500 — https://www.animenewsnetwork.com/news/2026-12-09/live-action-im-kodama-kawashiri-series-unveils-theme-song-artist/.244618
+### Nabe ni Tama wo Ukenagara Anime's New Video Reveals More Cast & Staff, Theme Songs, January 5 Debut
+Thu, 10 Dec 2026 06:22:57 -0500 — https://www.animenewsnetwork.com/news/2026-12-10/nabe-ni-tama-wo-ukenagara-anime-new-video-reveals-more-cast-and-staff-theme-songs-january-5-debut/.244651
 
-Protagonist Kanna Hashimoto also performs theme song "Hare Tokidoki Nonbiri"
+Misaki Kuno, Hibiku Yamamura, Yume Matsumura, Yurika Hirayama join anime's cast
 
-### SSS-Class Revival Hunter Anime's New Video Unveils More Staff, Opening Song, January 6 Debut
-Wed, 09 Dec 2026 04:53:11 -0500 — https://www.animenewsnetwork.com/news/2026-12-09/sss-class-revival-hunter-anime-new-video-unveils-more-staff-opening-song-january-6-debut/.244619
+### Pole Princess!!: Croix du Nord CG Theatrical Anime Reveals Trailer, More Cast
+Thu, 10 Dec 2026 05:11:09 -0500 — https://www.animenewsnetwork.com/news/2026-12-10/pole-princess-croix-du-nord-cg-theatrical-anime-reveals-trailer-more-cast/.244650
 
-THE JET BOY BANGERZ perform "FEEL ALIVE" opening
+Ruriko Noguchi voices new character Luchika Himeori
 
-### P.A. Works' Shirobako Anime Gets Live-Action Film Next Spring
-Wed, 09 Dec 2026 01:56:53 -0500 — https://www.animenewsnetwork.com/news/2026-12-09/p.a-works-shirobako-anime-gets-live-action-film-next-spring/.244615
+### Koma-Dori Mofmof Parade Stop-Motion Anime Reveals Promo Video, More Staff, January 10 Debut
+Thu, 10 Dec 2026 04:12:10 -0500 — https://www.animenewsnetwork.com/news/2026-12-10/koma-dori-mofmof-parade-stop-motion-anime-reveals-promo-video-more-staff-january-10-debut/.244648
 
-Anime's Michiko Yokote pens film's script, Atsuhiro Yamada helms film
+Anime to run for 2 consecutive cours
 
 ## Crunchyroll News
 
@@ -68,67 +68,97 @@ _Nothing in the last 48 hours._
 
 ## Anime Corner
 
-### Magic Knight Rayearth 2026 Reveals Cour 2 Visual, January 6 Premiere
-Wed, 09 Dec 2026 15:33:52 GMT — https://animecorner.me/magic-knight-rayearth-2026-reveals-cour-2-visual-january-6-premiere/
+### Wandance Stage Play Reveals Trailer, Key Visual and Main Cast Featuring Professional Dancers
+Thu, 10 Dec 2026 17:28:08 GMT — https://animecorner.me/wandance-stage-play-reveals-trailer-key-visual-and-main-cast-featuring-professional-dancers/
 
-Magic Knight Rayearth 2026 revealed a new visual featuring the main characters for its&hellip;
+WANDANCE on STAGE stage play revealed its first trailer and key visual, along with five additional cast members who are professional dancers.
 
-### Golden Kamuy: Runaway Train (Final Arc) Reveals Teaser Trailer, Two Key Visuals and March 2027 Theatrical Release
-Wed, 09 Dec 2026 15:07:27 GMT — https://animecorner.me/golden-kamuy-runaway-train-final-arc-reveals-teaser-trailer-two-key-visuals-and-march-2027-theatrical-release/
+### GROTESQQQUE Original Anime Movie by CloverWorks Reveals Netflix Trailer, December 25 Worldwide Release
+Thu, 10 Dec 2026 16:39:55 GMT — https://animecorner.me/grotesqqque-original-anime-movie-by-cloverworks-reveals-netflix-trailer-december-25-worldwide-release/
 
-Golden Kamuy: Runaway Train Arc (Final Arc) has revealed a teaser trailer and two key visuals, along with a March 26, 2027 premiere in Japan.
+Netflix will stream GROTESQQQUE, the original anime anthology movie by director Atsushi Nishigori and studio CloverWorks, exclusively worldwide on December 25, 2026.
 
-### The Apothecary Diaries: The Late Lady’s Treasure Movie Reveals International Release Dates, North America on March 26, 2027
-Wed, 09 Dec 2026 14:18:24 GMT — https://animecorner.me/the-apothecary-diaries-the-late-ladys-treasure-movie-reveals-international-release-dates/
+### Seven Sleeping Beauties Anime Reveals Teaser Visual Awake Version
+Thu, 10 Dec 2026 13:21:30 GMT — https://animecorner.me/seven-sleeping-beauties-anime-reveals-teaser-visual-awake-version/
 
-The Apothecary Diaries: The Late Lady’s Treasure anime movie has officially announced international release dates starting in March 2027.
+The previously announced Seven Sleeping Beauties anime revealed the awake version of the teaser&hellip;
 
-### MyGO Releases "Candle" Music Video
-Wed, 09 Dec 2026 12:56:33 GMT — https://animecorner.me/mygo-releases-candle-music-video/
+### Pole Princess Anime Movie Reveals Key Visual, Main Trailer
+Thu, 10 Dec 2026 12:53:05 GMT — https://animecorner.me/pole-princess-anime-movie-reveals-key-visual-main-trailer/
 
-MyGO released a music video for their newest song "Candle" on Wednesday. The song&hellip;
+The upcoming Pole Princess anime movie titled, Pole Princess!!: Croix du Nord revealed a&hellip;
 
-### Vinland Saga Creator Declares December 9 as Thorkell's Birthday in Heartwarming Fan Interaction
-Wed, 09 Dec 2026 12:45:34 GMT — https://animecorner.me/vinland-saga-creator-declares-december-9-as-thorkells-birthday-in-heartwarming-fan-interaction/
+### Getting Shots on a Frying Pan Anime Reveals New Visual, Trailer, Additional Cast
+Thu, 10 Dec 2026 12:28:54 GMT — https://animecorner.me/getting-shots-on-a-frying-pan-anime-reveals-new-visual-trailer-additional-cast/
 
-Vinland Saga manga creator Makoto Yukimura has officially given Thorkell a birthday following a&hellip;
+Getting Shots on a Frying Pan anime revealed a new visual and trailer, along&hellip;
 
-### Are You a Landmine, Chihara-san? Reveals Main Trailer, Theme Songs and New Voice Cast Members
-Wed, 09 Dec 2026 09:43:42 GMT — https://animecorner.me/are-you-a-landmine-chihara-san-reveals-main-trailer-theme-songs-and-new-voice-cast-members/
+### Though I Am an Inept Villainess Cour 2 Reveals Main Trailer, January 10 Premiere Date
+Thu, 10 Dec 2026 10:01:05 GMT — https://animecorner.me/though-i-am-an-inept-villainess-cour-2-reveals-main-trailer-january-10-premiere-date/
 
-Are You a Landmine, Chihara-san? anime has revealed its main trailer, along with the theme songs and three additional voice cast members.
+Though I Am an Inept Villainess: Tale of the Butterfly-Rat Body Swap in the&hellip;
 
-### SSS-Class Revival Hunter Reveals Main Trailer, Key Visual and January 6 Premiere Date
-Wed, 09 Dec 2026 09:26:46 GMT — https://animecorner.me/sss-class-revival-hunter-reveals-main-trailer-key-visual-and-january-6-premiere-date/
+### Dengeki Daisy Anime Releases Teru Kurebayashi Character Trailer
+Thu, 10 Dec 2026 09:18:57 GMT — https://animecorner.me/dengeki-daisy-anime-releases-teru-kurebayashi-character-trailer/
 
-SSS-Class Revival Hunter anime has revealed its main trailer and key visual, along with a January 6, 2027 premiere date.
+The upcoming Dengeki Daisy anime released a trailer mainly showing the main character Teru&hellip;
 
-### Berserk of Gluttony Reveals Season 1 Recap Video Ahead of Season 2 Premiere in April 2027
-Wed, 09 Dec 2026 09:00:37 GMT — https://animecorner.me/berserk-of-gluttony-reveals-season-1-recap-video-ahead-of-season-2-premiere-in-april-2027/
+### Kenshi Yonezu Personally Draws Maomao for His The Apothecary Diaries Movie Theme Song
+Thu, 10 Dec 2026 08:46:10 GMT — https://animecorner.me/kenshi-yonezu-personally-draws-maomao-for-his-the-apothecary-diaries-movie-theme-song/
 
-Berserk of Gluttony has revealed the first part of its Season 1 recap video ahead of the second season's premiere in April 2027.
+Kenshi Yonezu personally illustrated Maomao for the cover of the song he wrote and performs for The Apothecary Diaries: The Late Lady’s Treasure anime film.
 
-### P.A. Works Original Anime Shirobako Gets Live-Action Movie Adaptation
-Wed, 09 Dec 2026 06:57:53 GMT — https://animecorner.me/p-a-works-original-anime-shirobako-gets-live-action-movie-adaptation/
+### One Punch Man Season 3 Reveals Sneak Peek at New Original OVA Written Based on Story by ONE
+Thu, 10 Dec 2026 05:50:31 GMT — https://animecorner.me/one-punch-man-season-3-reveals-sneak-peek-at-new-original-ova-written-based-on-story-by-one/
 
-P.A. Works' original anime Shirobako is getting a live-action movie adaptation set to release&hellip;
+One Punch Man Season 3 revealed a sneak peek at its first OVA episode, featuring an entirely original anime story based on a concept by manga creator ONE.
 
-### The Apothecary Diaries: Maomao's Notes on the Inner Palace Manga Artist Draws Special Illustration Ahead of Movie Premiere
-Wed, 09 Dec 2026 03:26:06 GMT — https://animecorner.me/the-apothecary-diaries-maomaos-notes-on-the-inner-palace-manga-artist-draws-special-illustration-ahead-of-movie-premiere/
+### The Apothecary Diaries Manga Artist Nekokurage Draws Special Illustration Ahead of Movie Premiere
+Thu, 10 Dec 2026 03:11:28 GMT — https://animecorner.me/the-apothecary-diaries-manga-artist-nekokurage-draws-special-illustration-ahead-of-movie-premiere/
 
-The Apothecary Diaries: Maomao’s Notes on the Inner Palace manga artist Minoji Kurata drew a special support illustration for upcoming film.
+The Apothecary Diaries manga artist Nekokurage drew a special support illustration for The Apothecary Diaries: The Late Lady’s Treasure film.
 
-### GKIDS Licenses Shingo Natsume and MADHOUSE’s Original Anime Movie ghost for 2027 Release in North America
-Tue, 08 Dec 2026 23:36:33 GMT — https://animecorner.me/gkids-licenses-shingo-natsume-and-madhouses-original-anime-movie-ghost-for-2027-release-in-north-america/
+### Attack on Titan 3 Game Reveals Full New Opening Animation by MAPPA With Reanimated Scenes
+Thu, 10 Dec 2026 02:28:23 GMT — https://animecorner.me/attack-on-titan-3-game-reveals-full-new-opening-animation-by-mappa-with-reanimated-scenes/
 
-GKIDS acquired the North American distribution rights to ghost, the first original feature-length anime movie directed by Shingo Natsume
+Koei Tecmo released the full opening animation by studio MAPPA for Attack on Titan 3 game, which officially launched worldwide on December 10, 2026.
 
-### Ghost of Tsushima: Legends Anime Reveals First Look Teaser Trailer Ahead of 2028 Release
-Tue, 08 Dec 2026 17:10:49 GMT — https://animecorner.me/ghost-of-tsushima-legends-anime-reveals-first-look-teaser-trailer-ahead-of-2028-release/
+### Anjo the Mischievous Gal Manga Gets Anime Adaptation
+Thu, 10 Dec 2026 01:46:11 GMT — https://animecorner.me/anjo-the-mischievous-gal-manga-gets-anime-adaptation/
 
-Ghost of Tsushima: Legends anime has revealed a new teaser trailer featuring its first publicly released animated footage.
+Yuichi Kato’s romantic comedy manga Anjo the Mischievous Gal, aka Mischievous Gal Anjo-san, is officially getting an anime adaptation.
 
 ## MyAnimeList News
+
+### Futsutsuka na Akujo dewa Gozaimasu ga Part 2 Reveals Additional Cast, Opening Theme, Main Promo
+Thu, 10 Dec 2026 02:47:17 -0800 — https://myanimelist.net/news/75040837?_location=rss
+
+The official website for Futsutsuka na Akujo dewa Gozaimasu ga: Suuguu Chouso Torikae Den (Though I Am an Inept Villainess) television anime revealed additional cast, opening theme song, and the main promotional video for the Part 2 on Thursday. The second part, adapting Satsuki Nakamura s fantasy romance light novel, is scheduled to premiere on the TV Tokyo network on January 10 at 11.45 p.m., followed by AT-X. Cast Rinki Ran: Kousuke Toriumi (Champignon no Majo) Eisen Kin: Kenichirou Mats...
+
+### Nabe ni Tama wo Ukenagara Reveals Additional Cast, Staff, Theme Songs, Main Promo
+Thu, 10 Dec 2026 01:33:54 -0800 — https://myanimelist.net/news/75040710?_location=rss
+
+The official website for the television anime adaptation of Juntarou Aoki and Shin Moriyama s Nabe ni Tama wo Ukenagara (Getting Shots on Frying Pan) manga revealed the additional cast, staff, theme songs, a key visual (pictured right), and the main promotional video on Thursday. The anime is scheduled to premiere on Nippon TV on January 6 at 1.29 a.m., followed by Yomiuri TV, BS Nippon TV, and AT-X. Cast Rob: Misaki Kuno (Black Torch) Rodrigo: Hibiku Yamamura (Otome Kaijuu Caram&eacute;li...
+
+### 30-sai made Doutei dato Mahoutsukai ni Nareru Rashii Creator Begins New Manga in January 2027
+Wed, 09 Dec 2026 21:12:31 -0800 — https://myanimelist.net/news/75040348?_location=rss
+
+Yuu Toyota, the creator of 30-sai made Doutei dato Mahoutsukai ni Nareru Rashii (Cherry Magic! Thirty Years of Virginity Can Make You a Wizard?!), announced on X (formerly Twitter) on November 30 that their new manga, titled 40-sai de Motokare to Junai Suru Koto ni Nattan Da Ga (I m 40, and I ve Ended Up in a Pure Romance with My Ex-Boyfriend), will begin serialization on Gangan Online on January 1, 2027. The series will be available early on Comic Cmoa. Toyota originally posted the bo...
+
+### Light Novel Maydare Tensei Monogatari Receives Anime Adaptation
+Wed, 09 Dec 2026 20:00:39 -0800 — https://myanimelist.net/news/75040162?_location=rss
+
+Production company Kadokawa announced an anime adaptation of Midori Yuuma s Maydare Tensei Monogatari (Tales of Reincarnation in Maydare: This World s Worst Witch) light novel on Thursday, revealing a commemorative visual drawn by light novel illustrator Esora Amaichi (pictured above). Yuuma (Kakuriyo no Yadomeshi) began publishing the fantasy romance light novel series under the Fujimi L Bunko imprint, featuring illustrations by Amaichi in October 2019. Kadokawa published seventh vol...
+
+### Manga Ogami Tsumiki to Kinichijou. Receives TV Anime Adaptation in 2027
+Wed, 09 Dec 2026 15:23:36 -0800 — https://myanimelist.net/news/75039391?_location=rss
+
+Production company Aniplex opened an official website for a television anime adaptation of Miyu Morishita s Ogami Tsumiki to Kinichijou. (Tsumiki Ogami s Not-So-Ordinary Life) manga on Thursday, revealing the main cast, main staff, a teaser visual (pictured), a commemorative illustration by the author (pictured right), and a teaser promotional video. The anime series will premiere in 2027. Voice actors May Tachibana (Tetsuryou! Meet with Tetsudou Musume) and Shuuichirou Umeda (Make He...
+
+### Manga Yancha Gal no Anjou-san Gets Anime Adaptation
+Wed, 09 Dec 2026 12:38:43 -0800 — https://myanimelist.net/news/75038780?_location=rss
+
+Mangaka Yuuichi Katou s official X announced on Thursday that an anime adaptation of the Yancha Gal no Anjou-san (Anjo the Mischievous Gal) manga is in production. Katou began serializing the school romcom manga in Young King magazine in August 2017. Shounen Gahosha published the 17th volume on April 27, with the 18th volume releasing digitally on Thursday and physically on December 14. Orange Inc. licensed the manga in English in September 2024 and publishes the volumes through the emaqi m...
 
 ### Shishite Ikiru SSS-kyuu Hunter Unveils Additional Staff, Opening Theme, Third Promo
 Wed, 09 Dec 2026 02:13:40 -0800 — https://myanimelist.net/news/75037333?_location=rss
@@ -150,36 +180,16 @@ Tue, 08 Dec 2026 23:10:41 -0800 — https://myanimelist.net/news/75037045?_locat
 
 The official X account of the Tsuihou sareta Cheat Fuyo Majutsushi wa Kimama na Second Life wo Ouka suru. Ore wa Buki dake ja Naku, Arayuru Mono ni "Kyouka Point" wo Fuyo Dekiru shi, Ore no Ishi de Itsudemo Kouka wo Kaijo Dekiru kedo, Nokotta Hitotachi Daijoubu? (The Laid-Off Cheat-Granting Mage Enjoys a New Life: I Can Add "Enhancement Points" Not Just to Weapons but to Anything, and I Can Cancel the Effects Whenever I Want, but Are the People Left Behind Going to Be Okay?)...
 
-### Jun Maeda, Creator of Kanon and Clannad , Dies at 51
-Tue, 08 Dec 2026 02:10:19 -0800 — https://myanimelist.net/news/75033704?_location=rss
-
-Jun Maeda, the acclaimed writer, lyricist, and composer best known for his work on visual novels such as Kanon, Air, Clannad, and Little Busters!, died on November 28 due to pharyngeal cancer. He was 51. Visual Arts announced the news on Tuesday, stating that Maeda had been receiving treatment for a pharyngeal cancer. According to the announcement, his funeral was held privately with only close relatives in attendance, while a memorial service is planned for a later date. "All of us at Visu...
-
-### Spirit Circle Reveals Additional Cast, Staff, Opening Theme, Second Promo
-Tue, 08 Dec 2026 01:44:42 -0800 — https://myanimelist.net/news/75033653?_location=rss
-
-The official website for the television anime adaptation of Satoshi Mizukami s Spirit Circle manga revealed the additional cast, staff, main visual (pictured), opening theme, and second promotional video on Tuesday. The anime is scheduled to premiere on Tokyo MX on December 27 at 6 p.m., with a total of 18 episodes. The first seven episodes will air consecutively as a three-hour special, followed by broadcasts on BS12, Sun TV, and other stations. Episodes 8 onward will begin airing and stre...
-
-### Light Novel Sekigan Sekiwan Sekkyaku no Majutsushi Receives Anime Adaptation
-Mon, 07 Dec 2026 19:59:29 -0800 — https://myanimelist.net/news/75032944?_location=rss
-
-Publishing company TO Books announced an anime adaptation of Suzusuke s Sekigan Sekiwan Sekkyaku no Majutsushi: Mori no Koya ni Komotteitara Haya 2000-nen. Kizukeba Majin to Yobareteita. Boku wa Tada Majutsu no Tankyuu wo Shitai dake nanoni (The One-Eyed, One-Armed, One-Legged Sorcerer) light novel on Tuesday, revealing an announcement visual (pictured above). Suzusuke originally began writing the fantasy novel on the Shousetsuka ni Narou website in October 2021, with the series also publi...
-
-### Zatsuyou Fuyo Jutsushi ga Jibun no Saikyou ni Kizuku made Reveals Additional Cast, Staff, Ending Theme, Third Promo
-Mon, 07 Dec 2026 18:22:01 -0800 — https://myanimelist.net/news/75032712?_location=rss
-
-The official website of the Zatsuyou Fuyo Jutsushi ga Jibun no Saikyou ni Kizuku made (Magical Buffs: The Support Caster Is Stronger Than He Realized!) television anime revealed additional cast, staff, the ending theme, and a third promotional video on Tuesday. The anime series adapting Haka Tokura and Shin Arakawa s action fantasy manga is scheduled to premiere on January 4 at 10:00 p.m. on Tokyo MX, followed by BS11, Hokkaido Broadcasting, and other stations. Cast Laura: Iori Noguchi (=L...
-
-### Wanpaku! Touken Ranbu Unveils Cast Members, First Promo
-Mon, 07 Dec 2026 16:55:44 -0800 — https://myanimelist.net/news/75032533?_location=rss
-
-The official X account for the Wanpaku! Touken Ranbu television anime unveiled the cast members, a key visual (pictured), and the first promotional video on Monday. The anime series, based on the character project designed and produced by Sanrio for the Touken Ranbu Online game, will premiere on January 6 at 9:54 p.m. on Tokyo MX. Cast Munechika Mikazuki: Kousuke Toriumi (Yowamushi Pedal) Kogitsunemaru: Takashi Kondou (Katekyou Hitman Reborn!) Taikogane Sadamune: Kouji Takahashi (Seikoku no Drag...
-
 ## Otaku USA
 
 _Nothing in the last 48 hours._
 
 ## Anime UK News
+
+### Familiar of Zero F Season 4 Review
+Thu, 10 Dec 2026 10:00:05 +0000 — https://animeuknews.net/2026/12/familiar-of-zero-f-season-4-review/
+
+Louise and Saito face their toughest challenges yet in Familiar of Zero F: a royal psychopath, marauding elves, a giant dragon, and moving in together.
 
 ### Crunchyroll Announce UK Theatrical Release for The APOTHECARY DIARIES: THE LATE LADY’S TREASURE
 Wed, 09 Dec 2026 14:50:52 +0000 — https://animeuknews.net/2026/12/crunchyroll-announce-uk-theatrical-release-for-the-apothecary-diaries-the-late-ladys-treasure/
@@ -190,9 +200,4 @@ Crunchyroll and Sony Pictures Entertainment unveiled new stills from the all-new
 Wed, 09 Dec 2026 10:00:16 +0000 — https://animeuknews.net/2026/12/erin-the-beast-player-volume-1-review/
 
 Young Erin’s life falls apart when her beast doctor mother is blamed for the sudden deaths of the warrior drakes in her care. Erin must now build a new life for herself in the first volume of the manga version of Nahoko Uehashi’s acclaimed YA fantasy novel series.
-
-### Violence Voyager Review
-Tue, 08 Dec 2026 10:00:54 +0000 — https://animeuknews.net/2026/12/violence-voyager-review/
-
-This isn't just animation. This is Ujicha's concept of Geki-mation.
 
