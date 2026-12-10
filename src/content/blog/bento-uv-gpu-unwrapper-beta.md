@@ -19,7 +19,6 @@ artistView:
     - "Verification: every performance claim here is the developer's own, measured on the developer's own hardware. As of 10 December nobody outside the project has benchmarked it against RizomUV or Blender's own unwrap."
     - "Risk: an unsigned build from a single developer, which phones home every few days to check a beta expiry date and becomes a paid product at v1.0 on terms nobody has seen yet. That is three separate things a studio's IT department will want to talk about."
     - "Platforms: Windows and Linux, and the beta download that has actually been announced is the Windows one. A Mac-based texturing artist is not in this conversation."
-draft: true
 ---
 
 Only BlenderNation has covered this so far; the specifics below come from the
