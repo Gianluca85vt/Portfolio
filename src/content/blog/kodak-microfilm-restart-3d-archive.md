@@ -21,7 +21,6 @@ artistView:
   misses:
     - "Scope: film captures flat images, so it covers documents and plates and nothing time-based or procedural. No scenes, no rigs, no node graphs."
     - "Claim: the 500-year shelf life is extrapolated from accelerated ageing, and 'cyber-attack proof' describes any medium without a network port."
-draft: true
 ---
 
 Kodak said on 8 December that it is going back into microfilm manufacturing, with three products due in 2027: camera negative film, duplicating film, and document archiving film. They go on sale worldwide through Genus, a UK microfilm and digitisation specialist. The customers named in the announcement are government agencies, universities and libraries.
