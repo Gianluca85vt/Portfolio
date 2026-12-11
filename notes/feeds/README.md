@@ -1,4 +1,4 @@
-# Source feeds — harvested 2026-12-10T20:13:01.092Z
+# Source feeds — harvested 2026-12-11T21:24:50.960Z
 
 Fetched by GitHub Actions, which is not behind the writer's egress proxy.
 One file per category. Each item is what the publisher syndicates in its
@@ -11,23 +11,12 @@ own feed: headline, link, date, and their summary.
 
 ## Broadcasts in the feeds
 
-**A preview is owed on these.** Write it before the show airs, with the start time in Italian time and the
-stream embedded, then the round-up an hour after it ends. See
-notes/event-coverage.md.
-
-- **Push Square** — Guide: What Time Is The Game Awards 2026?
-  https://www.pushsquare.com/guides/what-time-is-the-game-awards-2026
-- **VGC** — The Game Awards 2026: Here s where to watch tonight s big presentation
-  https://www.videogameschronicle.com/news/the-game-awards-2026-heres-where-to-watch-tonights-big-presentation/
-- **GameSpot** — The Game Awards 2026: How To Watch, Start Times, And What To Expect
-  https://www.gamespot.com/articles/the-game-awards-2026-how-to-watch-start-times-and-what-to-expect/
-
 Already aired, so a round-up rather than a preview:
 
-- Eurogamer — Marvel Rivals fans are convinced the game's next hero Dracula is an elaborate ruse to hide Doctor Doom's arrival at The Game Awards
-- Push Square — Feature: 20+ PS5 Games to Buy in PS Store s Game Awards Sale
-- VGC — Star Wars KOTOR remake trailer leaks ahead of The Game Awards, appears to be coming to Xbox Game Pass
-- Engadget — The Game Awards 2026: Live updates on winners and whether GTA 6 will nab GOTY
+- Eurogamer — With the results in, GTA 6 is the big winner of this year's The Game Awards, and it's technically the show's biggest winner yet
+- Eurogamer — Untitled Goose Game and Big Walk developer calls for an Xbox boycott on stage at The Game Awards: "Free Palestine"
+- Eurogamer — Persona 6 appeared at The Game Awards 2026, but it's more a treat for the ears than for the eyes
+- Eurogamer — Resident Evil Veronica gets autumn 2027 release date at The Game Awards 2026
 
 > **A dated showcase gets two articles, not one.** A preview before it
 > airs, carrying the stream link and the start time in Italian time, and a
@@ -37,10 +26,10 @@ Already aired, so a round-up rather than a preview:
 
 ## Editorial mix — what the archive owes
 
-Both quotas are being met. Write whatever the day deserves.
+**Write Manga and anime next.** 5 articles have gone out since the last one.
 
-- **Manga and anime** — on track. 4 articles since the last one; quota is one in 6. 28 in the archive of 341.
-- **Film & TV** — on track. 6 articles since the last one; quota is one in 8, never worse than one in 10. 35 in the archive of 341.
+- **Manga and anime** — BROKEN. 5 articles since the last one; quota is one in 6. 28 in the archive of 342.
+- **Film & TV** — owed now. 7 articles since the last one; quota is one in 8, never worse than one in 10. 35 in the archive of 342.
 
 The run is what counts, not the percentage: a burst last month does not
 excuse thirty in a row without one. If a category is owed and the feeds
@@ -49,13 +38,13 @@ silently skipping it.
 
 ## Feeds
 
-- [Games](games.md) — 96 items
-- [Tech](tech.md) — 70 items
-- [3D](3d.md) — 17 items
-- [AI](ai.md) — 16 items
-- [Manga](manga.md) — 37 items
-- [Film & TV](film-tv.md) — 66 items
+- [Manga](manga.md) **owed** — 36 items
+- [Film & TV](film-tv.md) **owed** — 67 items
+- [Games](games.md) — 97 items
+- [Tech](tech.md) — 82 items
+- [3D](3d.md) — 24 items
+- [AI](ai.md) — 17 items
 
-Total: 302 items.
+Total: 323 items.
 
-Feeds that did not answer: The Register (HTTP 403), VentureBeat AI (HTTP 429).
+Feeds that did not answer: VentureBeat AI (HTTP 429).
