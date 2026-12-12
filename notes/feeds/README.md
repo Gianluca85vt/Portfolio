@@ -1,4 +1,4 @@
-# Source feeds — harvested 2026-12-11T21:24:50.960Z
+# Source feeds — harvested 2026-12-12T20:06:08.456Z
 
 Fetched by GitHub Actions, which is not behind the writer's egress proxy.
 One file per category. Each item is what the publisher syndicates in its
@@ -15,8 +15,8 @@ Already aired, so a round-up rather than a preview:
 
 - Eurogamer — With the results in, GTA 6 is the big winner of this year's The Game Awards, and it's technically the show's biggest winner yet
 - Eurogamer — Untitled Goose Game and Big Walk developer calls for an Xbox boycott on stage at The Game Awards: "Free Palestine"
-- Eurogamer — Persona 6 appeared at The Game Awards 2026, but it's more a treat for the ears than for the eyes
-- Eurogamer — Resident Evil Veronica gets autumn 2027 release date at The Game Awards 2026
+- GamesIndustry.biz — The Game Awards showcased an industry taking no risks | Opinion
+- GamesIndustry.biz — GTA 6 wins eight of nine nominations at The Game Awards 2026, including GOTY
 
 > **A dated showcase gets two articles, not one.** A preview before it
 > airs, carrying the stream link and the start time in Italian time, and a
@@ -40,11 +40,11 @@ silently skipping it.
 
 - [Manga](manga.md) **owed** — 36 items
 - [Film & TV](film-tv.md) **owed** — 67 items
-- [Games](games.md) — 97 items
+- [Games](games.md) — 90 items
 - [Tech](tech.md) — 82 items
-- [3D](3d.md) — 24 items
-- [AI](ai.md) — 17 items
+- [3D](3d.md) — 18 items
+- [AI](ai.md) — 5 items
 
-Total: 323 items.
+Total: 298 items.
 
 Feeds that did not answer: VentureBeat AI (HTTP 429).
