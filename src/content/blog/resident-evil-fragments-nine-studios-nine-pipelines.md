@@ -21,7 +21,6 @@ artistView:
     - "Amortisation: a normal production builds its characters once and spreads that cost over every episode. Here the setup cost is paid nine times — nine Leons, nine Umbrella logos, nine answers to what infected skin does under a light — and none of it carries forward."
     - "Scheduling: nine independent crews across at least six countries means nine calendars, and the three episodes promised inside the Requiem Anniversary Edition on 19 March 2027 are the ones with a hard date. The other six have a year and nothing else."
     - "Distribution: no platform has been named for episodes 3 to 8. An anthology with no home is a set of shorts people have to go hunting for, which is how the format usually gets buried."
-draft: true
 ---
 
 Capcom announced a nine-episode animated anthology at The Game Awards on 10 December 2026, with its own press release following on 11 December in Japan. *Resident Evil Fragments*. Nine stories drawn from the mainline games, *Resident Evil 0* through *Village*, arriving some time in 2027.
