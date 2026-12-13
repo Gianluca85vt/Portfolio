@@ -1939,5 +1939,10 @@
     "at": "2026-12-13T16:33:56.072Z",
     "facebookError": "1098893486828059/feed -> HTTP 400 Error validating access token: The session has been invalidated because the user changed their password or Facebook has changed the session for security reasons.",
     "bluesky": "at://did:plc:jphedra6dqvi3ylpnenvbsch/app.bsky.feed.post/3n4ktyyccmv2y"
+  },
+  "witch-on-the-holy-night-sequel-part-two": {
+    "at": "2026-12-13T19:58:23.593Z",
+    "facebookError": "1098893486828059/feed -> HTTP 400 Error validating access token: The session has been invalidated because the user changed their password or Facebook has changed the session for security reasons.",
+    "bluesky": "at://did:plc:jphedra6dqvi3ylpnenvbsch/app.bsky.feed.post/3n4l7glbagf2u"
   }
 }
