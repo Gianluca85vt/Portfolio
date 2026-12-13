@@ -42,6 +42,11 @@ Read the studios rather than the titles and the shape of the thing comes out.
 
 ## Six countries, four disciplines, no shared anything
 
+<figure>
+  <img src="/img/blog/resident-evil-fragments-nine-studios-nine-pipelines/shot-02.jpg" loading="lazy" width="1440" height="810" alt="" />
+  <figcaption>Capcom, via the official Resident Evil Requiem Steam page</figcaption>
+</figure>
+
 Platige is a Warsaw VFX and CG house, the one games people know from pre-rendered cinematics. Sun Creature works in hand-drawn 2D out of Copenhagen. MAPPA and WIT are Japanese 2D television studios. Orange is Japanese CG that has spent years teaching models to pass as cels. Squeeze is a CG studio in Quebec. Big Firebird is Chinese. ShadowMachine is American and made Guillermo del Toro's *Pinocchio*, which is to say it is the one name on the list that owns armatures and a stage, and coverage of the reveal trailer describes stop-motion footage in the cut.
 
 Quebico is the outlier in the other direction. A small Tokyo 3DCG studio founded in 2017 by Kei Miyamoto, who had produced *Resident Evil: Vendetta*, and the studio that handled the full 3DCG animation on *Resident Evil: Infinite Darkness* for Netflix. Of the nine, it is the only one that has built this franchise's characters before.
