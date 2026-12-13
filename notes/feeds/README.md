@@ -1,4 +1,4 @@
-# Source feeds — harvested 2026-12-12T20:06:08.456Z
+# Source feeds — harvested 2026-12-13T19:30:27.918Z
 
 Fetched by GitHub Actions, which is not behind the writer's egress proxy.
 One file per category. Each item is what the publisher syndicates in its
@@ -13,10 +13,9 @@ own feed: headline, link, date, and their summary.
 
 Already aired, so a round-up rather than a preview:
 
-- Eurogamer — With the results in, GTA 6 is the big winner of this year's The Game Awards, and it's technically the show's biggest winner yet
-- Eurogamer — Untitled Goose Game and Big Walk developer calls for an Xbox boycott on stage at The Game Awards: "Free Palestine"
-- GamesIndustry.biz — The Game Awards showcased an industry taking no risks | Opinion
-- GamesIndustry.biz — GTA 6 wins eight of nine nominations at The Game Awards 2026, including GOTY
+- Game Developer — Multiple devs call for free Palestine at Game Awards, bucking years-long trend
+- 80.lv — Best New Game Reveals From The Game Awards 2026
+- Anime Corner — Persona 6 Reveals First Character Teaser and Music During 30th Anniversary Performance at The Game Awards
 
 > **A dated showcase gets two articles, not one.** A preview before it
 > airs, carrying the stream link and the start time in Italian time, and a
@@ -26,10 +25,10 @@ Already aired, so a round-up rather than a preview:
 
 ## Editorial mix — what the archive owes
 
-**Write Manga and anime next.** 5 articles have gone out since the last one.
+**Write Film & TV next.** 8 articles have gone out since the last one.
 
-- **Manga and anime** — BROKEN. 5 articles since the last one; quota is one in 6. 28 in the archive of 342.
-- **Film & TV** — owed now. 7 articles since the last one; quota is one in 8, never worse than one in 10. 35 in the archive of 342.
+- **Film & TV** — owed now. 8 articles since the last one; quota is one in 8, never worse than one in 10. 35 in the archive of 343.
+- **Manga and anime** — on track. 0 articles since the last one; quota is one in 6. 29 in the archive of 343.
 
 The run is what counts, not the percentage: a burst last month does not
 excuse thirty in a row without one. If a category is owed and the feeds
@@ -38,13 +37,13 @@ silently skipping it.
 
 ## Feeds
 
-- [Manga](manga.md) **owed** — 36 items
-- [Film & TV](film-tv.md) **owed** — 67 items
-- [Games](games.md) — 90 items
-- [Tech](tech.md) — 82 items
-- [3D](3d.md) — 18 items
-- [AI](ai.md) — 5 items
+- [Film & TV](film-tv.md) **owed** — 61 items
+- [Games](games.md) — 56 items
+- [Tech](tech.md) — 72 items
+- [3D](3d.md) — 11 items
+- [AI](ai.md) — 0 items
+- [Manga](manga.md) — 34 items
 
-Total: 298 items.
+Total: 234 items.
 
 Feeds that did not answer: VentureBeat AI (HTTP 429).

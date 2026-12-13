@@ -1,6 +1,56 @@
-# Manga — harvested 2026-12-12T20:06:08.456Z
+# Manga — harvested 2026-12-13T19:30:27.918Z
 
 ## Anime News Network
+
+### Aoashi Omnibus Volume 2 Manga Review
+Sun, 13 Dec 2026 12:00:00 -0500 — https://www.animenewsnetwork.com/review/aoashi-omnibus-volume-2/manga/.243885
+
+<i>Aoashi</i> is a delicious slice of sports manga comfort food, undercut by a disastrous English release.
+
+### Red Cat Ramen Anime Season 2 Casts Show Hayami, Shiori Izawa
+Sun, 13 Dec 2026 10:05:11 -0500 — https://www.animenewsnetwork.com/news/2026-12-13/red-cat-ramen-anime-season-2-casts-show-hayami-shiori-izawa/.244743
+
+Hayami voices Ushimitsumaru, Izawa voices Tetra in January 10 anime
+
+### Shoichi Usui's Ultimate Exorcist Kiyoshi Manga Gets TV Anime
+Sun, 13 Dec 2026 10:03:39 -0500 — https://www.animenewsnetwork.com/news/2026-12-13/shoichi-usui-ultimate-exorcist-kiyoshi-manga-gets-tv-anime/.244733
+
+Manga about strongest exorcist who is afraid of fighting demons launched in June 2024
+
+### Asato Asato's Yaebuki Kikan Novels Get Manga Adaptation
+Sun, 13 Dec 2026 06:15:00 -0500 — https://www.animenewsnetwork.com/news/2026-12-13/asato-asato-yaebuki-kikan-novels-get-manga-adaptation/.244739
+
+Monaga Iwazu draws manga launching on December 25
+
+### A Girl & Her Guard Dog Manga Resumes on January 13
+Sun, 13 Dec 2026 04:15:00 -0500 — https://www.animenewsnetwork.com/news/2026-12-13/a-girl-and-her-guard-dog-manga-resumes-on-january-13/.244736
+
+Manga went on hiatus in December 2023
+
+### Isshiki-san Wants to Know About Love Anime Reveals Ending Theme Artist, January 7 Debut
+Sun, 13 Dec 2026 01:39:41 -0500 — https://www.animenewsnetwork.com/news/2026-12-13/isshiki-san-wants-to-know-about-love-anime-reveals-ending-theme-artist-january-7-debut/.244730
+
+Asaka performs ending theme
+
+### Matsurika Kanriden TV Anime Reveals More Cast, January 5 Debut in 2nd Main Promo Video
+Sun, 13 Dec 2026 01:04:59 -0500 — https://www.animenewsnetwork.com/news/2026-12-13/matsurika-kanriden-tv-anime-reveals-more-cast-january-5-debut-in-2nd-main-promo-video/.244738
+
+Ending theme song artist, new visual also revealed
+
+### Experience the World of Detective Conan at Universal Studios Japan in 2027
+Sat, 12 Dec 2026 23:59:00 -0500 — https://www.animenewsnetwork.com/interest/2026-12-12/experience-the-world-of-detective-conan-at-universal-studios-japan-in-2027/.244719
+
+And solve 3 mysteries taking place within the theme park
+
+### Avocado House Imprint Licenses Caring for a Corpse, Laplace's Movement, 2 More Novels
+Sat, 12 Dec 2026 22:04:25 -0500 — https://www.animenewsnetwork.com/news/2026-12-12/avocado-house-imprint-licenses-caring-for-a-corpse-laplace-movement-2-more-novels/.244727
+
+Also announced: <cite>Love unto Sickness</cite>, <cite>Tenancy Requirement: Befriend What Resides Next Door</cite>
+
+### Titan Manga Replaces Its Initial Five Star Stories Run With Retranslated Edition Next Fall
+Sat, 12 Dec 2026 20:20:00 -0500 — https://www.animenewsnetwork.com/news/2026-12-12/titan-manga-replaces-its-initial-five-star-stories-run-with-retranslated-edition-next-fall/.244726
+
+Initial print run canceled following concerns around translation
 
 ### In a World Full of Zombies I'm the Only One Who Doesn't Get Attacked Chapters 1-8 Manga Review
 Sat, 12 Dec 2026 12:00:00 -0500 — https://www.animenewsnetwork.com/review/in-a-world-full-of-zombies-im-the-only-one-who-doesnt-get-attacked/chapters-1-8/.244565
@@ -12,61 +62,21 @@ Sat, 12 Dec 2026 10:01:00 -0500 — https://www.animenewsnetwork.com/news/2026-1
 
 A-1 Pictures, Psyde Kick Studio produce anime of Kuwahali, Tetsuo Ideuchi's manga
 
-### The Apothecary Diaries Season 3 ‒ Episode 59
-Sat, 12 Dec 2026 09:30:00 -0500 — https://www.animenewsnetwork.com/review/the-apothecary-diaries-season-3/episode-59/.244724
-
-Who is more dangerous, Jinshi or a lion?
-
-### Fool Night Anime Series Review
-Sat, 12 Dec 2026 09:00:00 -0500 — https://www.animenewsnetwork.com/review/fool-night/anime-series/.244709
-
-<i>Fool Night</i>'s world is one of the most well-realized that I have seen in any recent anime, and it is a delightfully horrific pleasure to simply exist within such an abattoir of wretched misery.
-
-### The Cat and the Dragon Season 2's 2nd Video Unveils More Cast, January 9 TV Debut
-Sat, 12 Dec 2026 06:34:05 -0500 — https://www.animenewsnetwork.com/news/2026-12-12/the-cat-and-the-dragon-season-2-2nd-video-unveils-more-cast-january-9-tv-debut/.244718
-
-Miharu Hanai, Anji Iwata, Kujira, Rikako Aikawa, Ken Narita join cast
-
-### 2027 Crayon Shin-chan Film's Teaser Reveals Title, Magical World Setting, Summer Debut
-Sat, 12 Dec 2026 05:33:48 -0500 — https://www.animenewsnetwork.com/news/2026-12-12/2027-crayon-shin-chan-film-teaser-reveals-title-magical-world-setting-summer-debut/.244717
-
-Shinobu Sasaki helms 34th 2D anime feature
-
-### The Unwanted Undead Adventurer TV Anime's 2nd Season Debuts in April 2027
-Sat, 12 Dec 2026 04:00:00 -0500 — https://www.animenewsnetwork.com/news/2026-12-12/the-unwanted-undead-adventurer-tv-anime-2nd-season-debuts-in-april-2027/.244706
-
-Visual, recap video unveiled
-
-### Yaiba: Samurai Legend Season 2 Anime Reveals Main Promo Video, Ending Theme Artists
-Sat, 12 Dec 2026 02:58:10 -0500 — https://www.animenewsnetwork.com/news/2026-12-12/yaiba-samurai-legend-season-2-anime-reveals-main-promo-video-ending-theme-artists/.244716
-
-HoneyWorks meets Pekora Usada performs ending theme for series debuting on January 9
-
-### Final Fantasy VII Remake Joins Fortnite in January
-Fri, 11 Dec 2026 23:59:00 -0500 — https://www.animenewsnetwork.com/interest/2026-12-11/final-fantasy-vii-remake-joins-fortnite-in-january/.244693
-
-The One-Winged Angel himself will descend on the new Fortnite island
-
-### North American Anime, Manga Releases, December 6-12
-Fri, 11 Dec 2026 17:30:00 -0500 — https://www.animenewsnetwork.com/news/2026-12-11/north-american-anime-manga-releases-december-6-12/.244568
-
-<cite>Hero Without a Class: Who Even Needs Skills?!, Campfire Cooking in Another World with My Absurd Skill Season 2</cite> anime; <cite>Break Blade, Yakuza vs. Cat</cite> manga ship
-
-### Magic Knight Rayearth ‒ Episode 10
-Fri, 11 Dec 2026 16:30:00 -0500 — https://www.animenewsnetwork.com/review/magic-knight-rayearth/episode-10/.244708
-
-The Magic Knights feel less like unlikely heroes, and more like strange interlopers in an unknown land, unsure of what they’re doing or why.
-
-### Madoka Magica -Walpurgisnacht: Rising- Anime Film Screens U.S. Premiere at Los Angeles on January 9
-Fri, 11 Dec 2026 15:00:00 -0500 — https://www.animenewsnetwork.com/news/2026-12-11/madoka-magica-walpurgisnacht-rising-anime-film-screens-u.s-premiere-at-los-angeles-on-january-9/.244705
-
-Film opens in N. America on January 16-19
-
 ## Crunchyroll News
 
 _Nothing in the last 48 hours._
 
 ## Anime Corner
+
+### Ultimate Exorcist Kiyoshi TV Anime Announced, Trailer Scheduled for December 19
+Sun, 13 Dec 2026 15:09:21 GMT — https://animecorner.me/ultimate-exorcist-kiyoshi-tv-anime-announced-trailer-scheduled-for-december-19/
+
+Shoichi Usui's Ultimate Exorcist Kiyoshi manga is officially getting a TV anime adaptation, with a teaser trailer scheduled for December 19.
+
+### Tales of Matsurika Anime Reveals New Visual, Trailer, January 5 Premiere
+Sun, 13 Dec 2026 05:43:48 GMT — https://animecorner.me/tales-of-matsurika-anime-reveals-new-visual-trailer-january-5-premiere/
+
+Tales of Matsurika: The Girl Who Never Forgets (Matsurika Kanriden) anime revealed a new&hellip;
 
 ### Witch on the Holy Night Reveals English Dub Cast and Trailer, Confirmed as Two-Part Movie Series
 Sat, 12 Dec 2026 18:32:48 GMT — https://animecorner.me/witch-on-the-holy-night-reveals-english-dub-cast-and-trailer-confirmed-as-two-part-movie-series/
@@ -113,22 +123,27 @@ Fri, 11 Dec 2026 23:58:23 GMT — https://animecorner.me/persona-6-reveals-first
 
 ATLUS revealed a new teaser for Persona 6 during The Game Awards 2026, giving&hellip;
 
-### Tales of the Abyss Remake Announced for 2027, Reveals First Trailer
-Fri, 11 Dec 2026 14:38:45 GMT — https://animecorner.me/tales-of-the-abyss-remake-announced-for-2027-reveals-first-trailer/
-
-Bandai Namco Entertainment officially announced Tales of the Abyss Reprise, a remake of the original 2005 action RPG.
-
-### VALORANT Gets Animated Short Film OPERATION NIGHTFALL by Arcane Studio Fortiche, Reveals Trailer
-Fri, 11 Dec 2026 14:28:17 GMT — https://animecorner.me/valorant-gets-animated-short-film-operation-nightfall-by-arcane-studio-fortiche-reveals-trailer/
-
-Riot Games announced OPERATION NIGHTFALL, a new animated short film based on its tactical&hellip;
-
-### Honkai: Star Rail Version 4.8 "Traveler from the Film Reel" Launches on December 23
-Fri, 11 Dec 2026 13:26:12 GMT — https://animecorner.me/honkai-star-rail-version-4-8-traveler-from-the-film-reel-launches-on-december-23/
-
-Honkai: Star Rail Version 4.8, "Traveler from the Film Reel," will officially launch on&hellip;
-
 ## MyAnimeList News
+
+### Zeikin de Katta Hon Reveals Main Cast, Staff, Teaser Promo, Spring 2027 Debut
+Sun, 13 Dec 2026 07:28:49 -0800 — https://myanimelist.net/news/75052059?_location=rss
+
+Production company NBCUniversal Entertainment Japan opened an official website for the Zeikin de Katta Hon (Books Bought with Tax) television anime on Monday, revealing the main cast, staff, teaser visual (pictured), and teaser promotional video. The anime series adapting Zuino and Kei Keiyama s slice of life workplace manga is scheduled to premiere on TV Tokyo and BS Nippon in April 2027. It will also be streamed on Netflix and other platforms. Cast Kiichi Ishidaira: KENN (Cyberpunk: Edger...
+
+### Manga Exorcist no Kiyoshi-kun Gets TV Anime
+Sun, 13 Dec 2026 07:21:20 -0800 — https://myanimelist.net/news/75052038?_location=rss
+
+Production company TOHO animation announced a television anime adaptation of Shouichi Usui s Exorcist no Kiyoshi-kun (Ultimate Exorcist Kiyoshi) manga on Monday, revealing an announcement visual (pictured). Usui initially drew the action fantasy manga as a one shot in Weekly Shounen Jump in March 2022. A full serialization began in the same magazine in June 2024. Shueisha published the tenth volume on October 2. The series is simulpublished in English through both the Manga Plus and VIZ Med...
+
+### Ramen Akaneko 2nd Season Reveals Additional Cast Pair
+Sun, 13 Dec 2026 01:58:26 -0800 — https://myanimelist.net/news/75051511?_location=rss
+
+The official website for the Ramen Akaneko (Red Cat Ramen) anime revealed additional cast pair for the 2nd Season on Sunday. The second season adapting Angyaman s comdey manga will premiere on January 10 at 5.30 p.m. on TV Tokyo Network, followed by BS11, AT-X, IBC Iwate Broadcasting, and TV Kochi. Voice actors Show Hayami (Otome Game Sekai wa Mob ni Kibishii Sekai) and Shiori Izawa (Yani Neko) are joining the cast as Ushimitsumaru and Tetra, respectively. Hisatoshi Shimizu (Taisou Zamurai...
+
+### Matsurika Kanriden Reveals Supporting Cast Pair, Ending Theme, Second Promo
+Sun, 13 Dec 2026 00:50:15 -0800 — https://myanimelist.net/news/75051384?_location=rss
+
+The official website for the television anime adaptation of Rinne Ishida s Matsurika Kanriden (The Legend of Bureaucrat Matsurika) light novel announced the supporting cast pair, key visual (pictured), ending theme, and second promotional video on Sunday. The anime series is scheduled to premiere on Tokyo MX on January 5 at 11 p.m., followed by MBS, TV Aichi, AT-X, and BS11. Voice actors Atsushi Tamaru (Nippon Sangoku) and Youko Hikasa (Super no Ura de Yani Suu Futari) are joining in the an...
 
 ### Marronnier Oukoku no Shichinin no Kishi Unveils Supporting Cast
 Sat, 12 Dec 2026 09:41:11 -0800 — https://myanimelist.net/news/75048919?_location=rss
@@ -155,44 +170,19 @@ Fri, 11 Dec 2026 18:38:07 -0800 — https://myanimelist.net/news/75046665?_locat
 
 Video game company Capcom announced at The Game Awards 2026 a new anthology series titled Biohazard: Fragments (Resident Evil: Fragments) on Thursday, revealing an announcement visual (pictured above) and announcement promo. The anime will premiere in 2027. Staff Episode 0: Genesis Director: Jakub Jablonski Studio: Platige Episode 1: Bravo Team Director: Philippe Guyenne, Aymeric Kevin (Ping Pong the Animation art director) Studio: Sun Creature Episode 2: Two To Tango Director: Ryoutarou Makiha...
 
-### Arcanadea Announces Supporting Cast, Staff, Theme Songs
-Fri, 11 Dec 2026 08:34:00 -0800 — https://myanimelist.net/news/75044831?_location=rss
-
-The official website for a television anime adaptation of Arcanadea model series announced supporting cast and theme songs on Friday. The anime series will premiere on January 10 at 1.30 a.m. on TV Asahi s NUMAnimation programming block, followed by BS Asahi. Cast Stella: Youko Hikasa (Shangri-La Frontier: Kusoge Hunter, Kamige ni Idoman to su) Nova: Ryoutarou Okiayu (Kaoru Hana wa Rin to Saku) Chiba: Tomokazu Sugita (Re:Zero kara Hajimeru Isekai Seikatsu 4th Season) Staff Sub-character De...
-
-### Ore to Yuu-nii! Reveals Additional Cast, Staff, Opening Theme, Main Promo
-Fri, 11 Dec 2026 01:41:49 -0800 — https://myanimelist.net/news/75043911?_location=rss
-
-The official website for the television anime adaptation of Miyuki Nakayama s Shota Oni boys love manga revealed additional cast, staff, main visual (pictured), opening theme song, and the main promotional video on Friday. The anime series will premiere on Tokyo MX on January 10 at 10 p.m., followed by BS Nippon TV and AT-X. Cast Tetsuya Higa: Yuuki Sakakihara (Arne no Jikenbo) Anzai: Yurina Amami (Yani Neko) Taguchi: Gen Satou (Kill Ao) Tamura: Sae Hiratsuka (Eris no Seihai) Staff Sub‑Char...
-
-### Manga Black Night Parade Gets TV Anime in 2027
-Fri, 11 Dec 2026 01:20:14 -0800 — https://myanimelist.net/news/75043889?_location=rss
-
-Production company Good Smile Company announced a television anime adaptation of Hikaru Nakamura s Black Night Parade manga on Friday, revealing the main cast, staff, a teaser visual (pictured), and teaser promotional video. The anime series will premiere in 2027. Voice actors Kazuki Ura (Blue Lock) and Yuuichi Nakamura (Jujutsu Kaisen) are starring as Miharu Hino and Knecht, respectively. Staff Director: Takayuki Hamana (Majo to Yajuu) Series Composition, Script: Fumihiko Shimo (Clannad) C...
-
-### Manga Tensei Majo wa Horobi wo Tsugeru Receives TV Anime Adaptation in 2027
-Fri, 11 Dec 2026 01:00:03 -0800 — https://myanimelist.net/news/75043506?_location=rss
-
-Production company Kadokawa opened an official website for a television anime adaptation of Tail Yuzuhara and sora s Tensei Majo wa Horobi wo Tsugeru (A Reincarnated Witch Spells Doom) manga on Friday, revealing the main staff, a teaser visual (pictured), and its 2027 premiere. Staff Director: Michihiro Satou (Boku to Roboco assistant director) Series Composition: Shouji Yonemura (Nami yo Kiitekure) Character Design: Taichi Komaba (Uruwashi no Yoi no Tsuki animation director) Studio: Atelie...
-
-### Yami Shibai 18th Season Announced for Winter 2027
-Fri, 11 Dec 2026 00:41:56 -0800 — https://myanimelist.net/news/75043839?_location=rss
-
-Television station TV Tokyo announced a 18th season for the Yami Shibai short horror anime series on Friday. The official website also revealed the staff, cast, key visual (pictured), and the theme song. The new season, centered on the theme of "Gaku" (Learning), will begin airing on January 10 on TV Tokyo. Cast Storyteller: Kanji Tsuda (Redline) Tomoko Ooishi Saeko Tsuchiya Ryou Shinoda Miu Miyake (Love Live! Hasunosora Jogakuin School Idol Club Movie: Bloom Garden Party) Ryo Hirano S...
-
 ## Otaku USA
 
 _Nothing in the last 48 hours._
 
 ## Anime UK News
 
+### Doujincon 2026: Indie Artist Con Returns
+Sun, 13 Dec 2026 10:00:34 +0000 — https://animeuknews.net/2026/12/doujincon-2026-indie-artist-con-returns/
+
+Doujincon returns for its second year, bringing the independent artist-driven convention back to London. Read all about the con and what it's like to exhibit as an artist.
+
 ### Meiji-Era Master-and-Servant Tungsten Volume 1 Review
 Sat, 12 Dec 2026 10:00:08 +0000 — https://animeuknews.net/2026/12/meiji-era-master-and-servant-tungsten-volume-1-review/
 
 It’s the end of the Meiji era and engineer Ryouji Saeki is charged with constructing a hydroelectric power plant. But can he overcome the many challenges the project presents? Fortunately, his faithful servant Edward is there to help…
-
-### Yakuza vs. Cat Volume 1 Review
-Fri, 11 Dec 2026 10:00:09 +0000 — https://animeuknews.net/2026/12/yakuza-vs-cat-volume-1-review/
-
-An ex-yakuza leader meets his match when a stray cat starts causing all kinds of chaos everyday!
 
