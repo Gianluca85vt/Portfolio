@@ -17,7 +17,6 @@ artistView:
   misses:
     - "Photography: diffusion, glow and grade are authored per cut at this studio. None of that carries over, so the signature look costs the same the second time for a film people will compare directly to the first."
     - "Structure: the 2012 novel runs as one continuous story, so a two-film split has to end part one on a beat nobody wrote as an ending. That is a storyboard problem, and no asset library helps with it."
-draft: true
 ---
 
 Crunchyroll put out the English dub trailer for ufotable's *Witch on the Holy
