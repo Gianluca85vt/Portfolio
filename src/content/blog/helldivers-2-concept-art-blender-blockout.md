@@ -18,7 +18,6 @@ artistView:
     - "Pipeline: pushing the blockout into Stingray to judge it in real time puts the shipping lighting and camera in charge of the form, instead of a presentation render nobody opens twice."
   misses:
     - "Tooling: a fast path built on one artist's personal hotkeys and Python scripts leaves the studio owning the output and not the method."
-draft: true
 ---
 
 Christian Forsgren is a concept artist at Arrowhead Game Studios, and he mostly
