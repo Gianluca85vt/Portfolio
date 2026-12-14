@@ -16,7 +16,6 @@ artistView:
     - "Pipeline: giving a composer an edited stand-in version to write against is standard in animation and rare in drama, and it means the music arrives shaped to a cut rather than laid over one."
   misses:
     - "Scalability: this works because the writer, the director and the editor are two brothers in a room, and it does not transfer to a show where previz is a contracted deliverable with review gates."
-draft: true
 ---
 
 Before *Behemoth!* had a cinematographer pointing a real camera at Pedro
