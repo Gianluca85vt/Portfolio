@@ -20,7 +20,6 @@ artistView:
   misses:
     - "Lighting: the trailer material keeps the statues wide and daylit, which is what agreed camera positions and a restriction on lighting sacred objects will give you. They stay landscape rather than becoming anything the frame can shape."
     - "Pipeline: a six-week island window with fixed positions means there are no pickups. Whatever the Santiago and Utah units have to match, they match blind."
-draft: true
 ---
 
 A carpet was printed to order in Santiago and flown three and a half thousand
