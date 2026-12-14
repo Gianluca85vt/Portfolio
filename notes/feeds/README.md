@@ -1,4 +1,4 @@
-# Source feeds — harvested 2026-12-13T19:30:27.918Z
+# Source feeds — harvested 2026-12-14T21:37:44.138Z
 
 Fetched by GitHub Actions, which is not behind the writer's egress proxy.
 One file per category. Each item is what the publisher syndicates in its
@@ -13,9 +13,8 @@ own feed: headline, link, date, and their summary.
 
 Already aired, so a round-up rather than a preview:
 
-- Game Developer — Multiple devs call for free Palestine at Game Awards, bucking years-long trend
-- 80.lv — Best New Game Reveals From The Game Awards 2026
-- Anime Corner — Persona 6 Reveals First Character Teaser and Music During 30th Anniversary Performance at The Game Awards
+- Push Square — Feature: The 10 Best PS5 Announcements at The Game Awards 2026
+- Push Square — Feature: Last Chance to Buy These 20+ PS5 Games in PS Store s Game Awards Sale
 
 > **A dated showcase gets two articles, not one.** A preview before it
 > airs, carrying the stream link and the start time in Italian time, and a
@@ -25,10 +24,10 @@ Already aired, so a round-up rather than a preview:
 
 ## Editorial mix — what the archive owes
 
-**Write Film & TV next.** 8 articles have gone out since the last one.
+Both quotas are being met. Write whatever the day deserves.
 
-- **Film & TV** — owed now. 8 articles since the last one; quota is one in 8, never worse than one in 10. 35 in the archive of 343.
-- **Manga and anime** — on track. 0 articles since the last one; quota is one in 6. 29 in the archive of 343.
+- **Manga and anime** — on track. 3 articles since the last one; quota is one in 6. 30 in the archive of 347.
+- **Film & TV** — on track. 0 articles since the last one; quota is one in 8, never worse than one in 10. 37 in the archive of 347.
 
 The run is what counts, not the percentage: a burst last month does not
 excuse thirty in a row without one. If a category is owed and the feeds
@@ -37,13 +36,13 @@ silently skipping it.
 
 ## Feeds
 
-- [Film & TV](film-tv.md) **owed** — 61 items
-- [Games](games.md) — 56 items
-- [Tech](tech.md) — 72 items
-- [3D](3d.md) — 11 items
-- [AI](ai.md) — 0 items
-- [Manga](manga.md) — 34 items
+- [Games](games.md) — 88 items
+- [Tech](tech.md) — 82 items
+- [3D](3d.md) — 19 items
+- [AI](ai.md) — 3 items
+- [Manga](manga.md) — 31 items
+- [Film & TV](film-tv.md) — 63 items
 
-Total: 234 items.
+Total: 286 items.
 
 Feeds that did not answer: VentureBeat AI (HTTP 429).

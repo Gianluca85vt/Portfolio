@@ -1,179 +1,219 @@
-# Film & TV — harvested 2026-12-13T19:30:27.918Z
+# Film & TV — harvested 2026-12-14T21:37:44.138Z
 
 ## Variety
 
-### How Wild Horse Nine Captured the Essence and Spirit of Rapa Nui, One of the World s Most Isolated Islands
-Sun, 13 Dec 2026 19:13:37 +0000 — https://variety.com/2026/film/global/wild-horse-nine-rapa-nui-1236973500/
+### Idris Elba’s Psychological Thriller ‘Bola,’ Co-Starring Wunmi Mosaku and Charlie Cox, Set for February Release from Apple Original Films (EXCLUSIVE)
+Mon, 14 Dec 2026 21:30:00 +0000 — https://variety.com/2026/film/news/idris-elba-bola-wunmi-mosaku-charlie-cox-apple-release-date-1236974213/
 
-For director Martin McDonagh, shooting Wild Horse Nine on Easter Island, known locally as Rapa Nui, was “non-negotiable.” Easter Island, which is in the middle of the Pacific Ocean, is one of the world s most isolated inhabited islands. Its closest inhabited neighbor is Pitcairn Island, 1,200 miles to the west, and it is 2,200 miles [ ]
+Idris Elba’s latest directorial effort, the psychological thriller “Bola,” is coming to theaters next February courtesy of Apple Original Films. “Bola” will make its global launch on Feb. 26, 2027, debuting in select U.K. theaters and on Apple TV, following a limited U.S. theatrical release on Feb. 19. Variety has an exclusive first look at [ ]
 
-### JonBenét Ramsey’s Family Says No One Ever Contacted Us About Netflix Series: ‘When We Asked to See It First, Netflix Said No’
-Sun, 13 Dec 2026 18:59:19 +0000 — https://variety.com/2026/tv/news/jonbenet-ramsey-family-reacts-netflix-series-1236973522/
+### John Leguizamo Says ‘I Was Joking’ About Throwing Real Puppies on ‘The Odyssey’ Set: ‘They Were Plastic and Then Made With CG’ (EXCLUSIVE)
+Mon, 14 Dec 2026 21:26:23 +0000 — https://variety.com/2026/film/news/john-leguizamo-no-puppies-harmed-odyssey-actors-on-actors-1236974247/
 
-The family of JonBenét Ramsey revealed they were never contacted about Netflix’s true crime series that dramatizes the family in light of the pageant winner’s 1996 murder that still remains unsolved. Following the release of “The Murder of JonBenét Ramsey” on Thursday, the late 6-year-old’s brother Burke Ramsey told NBC that “no one involved ever [ ]
+John Leguizamo wants you to know that no puppies were harmed during the filming of Christopher Nolan s The Odyssey. The decorated actor and former comedian reached out to Variety on Monday to clarify some comments he made during this weekend s airing of Variety and CNN s Actors on Actors, in which the star appeared in conversation [ ]
 
-### Robert Pattinson’s James Bond Casting Is a ‘Real Win for the Ladies’ Because ‘He’s the Least Misogynistic Man I Could Imagine,’ Says Christina Ricci
-Sun, 13 Dec 2026 18:49:17 +0000 — https://variety.com/2026/film/news/robert-pattinson-james-bond-christina-ricci-misogynistic-1236973531/
+### Star Trek Boss Alex Kurtzman to Exit CBS Studios Overall Deal at End of 2026
+Mon, 14 Dec 2026 21:00:00 +0000 — https://variety.com/2026/tv/news/star-trek-alex-kurtzman-exit-cbs-studios-deal-end-2026-1236974074/
 
-Turns out, Christina Ricci isn’t the biggest fan of James Bond. The “Yellowjackets” actress attributed her indifference to the franchise to its “misogyny,” though she’s still thrilled for Robert Pattinson, who’ll take over as 007 in Denis Villeneuve’s forthcoming film. On a recent episode of the “Shut Up Evan” podcast, host Evan Ross Katz asked [ ]
+Alex Kurtzman is exiting his longtime home at CBS Studios and his position as the head of the Star Trek franchise on TV, Variety has learned. Kurtzman and his Secret Hideout production banner s current overall deal with CBS Studios runs until the end of 2026. Upon the conclusion of the deal, he will be free [ ]
 
-### Journey Drummer Deen Castronovo Dies at 62
-Sun, 13 Dec 2026 17:15:29 +0000 — https://variety.com/2026/music/news/deen-castronovo-dead-journey-drummer-1236973416/
+### Tammy Golihew Exits as Amazon MGM Studios’ Head of Corporate and Series Communications
+Mon, 14 Dec 2026 20:57:45 +0000 — https://variety.com/2026/biz/news/tammy-golihew-amazon-mgm-studios-communications-exit-1236954394/
 
-Deen Castronovo, who had been the drummer for Journey off and on since 1998 before his retirement was announced in November, died Saturday at age 62. News reports out of Scottsdale, Arizona were confirmed by case records in Maricopa County, before the family issued a statement Sunday morning. On Facebook, a post on his account [ ]
+Tammy Golihew has exited her role as head of global content and communications for Amazon MGM Studios. Golihew has been on medical leave for the past few months, and her departure had been expected. It was confirmed Monday by Dan Berger, Amazon’s PR chief. “Tammy has been an invaluable resource and partner for me since [ ]
 
-### Mick Jagger Gyrates, Bruce Springsteen Sings From the Balcony at Smith Watt s Star-Studded New York Show: Concert Review
-Sun, 13 Dec 2026 16:28:36 +0000 — https://variety.com/2026/music/reviews/mick-jagger-bruce-springsteen-all-star-concert-1236973402/
+### Oscars Shortlist Predictions: The Odyssey and La Bola Negra Poised to Lead as Taylor Swift and Saoirse Ronan Vie for Spots
+Mon, 14 Dec 2026 20:43:10 +0000 — https://variety.com/2026/film/awards/oscars-shortlist-predictions-2027-odyssey-la-bola-negra-1236974028/
 
-On Saturday night, Mick Jagger, Bruce Springsteen, Patti Smith, R.E.M. singer Michael Stipe, Phish’s Trey Anastasio and other luminaries stunned a star-studded audience at New York’s 1,200-capacity Irving Plaza with a classic-rock-heaven concert worthy of a Rock and Roll Hall of Fame finale, all under the auspices of a band called Smith and Watt’s Steakhouse. [ ]
+Studios and awards strategists are about to get the season’s first progress report. On Tuesday, Dec. 15, the Academy unveils its shortlists in 12 categories, offering the earliest hard evidence of how campaigns and their films are landing with Oscar voters. More than a dozen critics groups have already handed out prizes, and televised precursors [ ]
 
-### Universal Crosses $2 Billion at the Domestic Box Office, Becoming First Studio to Reach Milestone in 2026
-Sun, 13 Dec 2026 16:00:00 +0000 — https://variety.com/2026/film/box-office/universal-domestic-box-office-odyssey-super-mario-obsession-1236973337/
+### How to Train Your Dragon 2 Moves Up 2027 Release Date, Emma Stone Rom-Com The Catch Removed From Universal s Schedule
+Mon, 14 Dec 2026 20:19:00 +0000 — https://variety.com/2026/film/box-office/how-to-train-your-dragon-2-new-release-date-emma-stone-the-catch-removed-1236974229/
 
-Universal has officially surpassed $2 billion at the domestic box office, becoming the first studio to reach the milestone in 2026 with less than a month until the new year. This is the second time the studio has hit that number; the first came in 2015, thanks to a slate bolstered by titles like “Jurassic [ ]
+Universal s How to Train Your Dragon 2 will land in theaters a few weeks earlier than expected. The live-action sequel was set for June 11, 2027 and will now premiere on May 21. How to Train Your Dragon 2 is taking the place of Emma Stone s romantic comedy The Catch, which has been removed from [ ]
 
-### Box Office: Zero A. D.: The Birth of Christ Beats Hunger Games: Sunrise on the Reaping With $14 Million Debut
-Sun, 13 Dec 2026 15:57:55 +0000 — https://variety.com/2026/film/box-office/zero-ad-the-birth-of-christ-box-office-beats-hunger-games-sunrise-on-the-reaping-1236973381/
+### High Potential Sets Judy Greer, Duff Goldman, Esai Morales and More as Season 3 Guest Stars
+Mon, 14 Dec 2026 20:00:00 +0000 — https://variety.com/2026/tv/news/high-potential-judy-greer-duff-goldman-esai-morales-1236974108/
 
-In a box office twist, the Angel Studios biblical drama Zero A. D.: The Birth of Christ opened to $14 million from 3,400 theaters and narrowly triumphed over Lionsgate s The Hunger Games: Sunrise on the Reaping to claim the No. 1 spot in North America. Sunrise on the Reaping, now in its fourth weekend of [ ]
+High Potential has added 10 guest stars to the cast of its third season: Judy Greer, Joshua Malina, Esai Morales, Dascha Polanco, Daniel Gillies, Duff Goldman, Sam Daly, Tone Bell, Beth Grant and Michael O’Neill. Kaitlin Olson stars in High Potential as Morgan Gillory, a single mom with an exceptional mind, whose unconventional knack for [ ]
 
-### Lee Majors, Six Million Dollar Man Star, Dies at 87
-Sun, 13 Dec 2026 14:14:04 +0000 — https://variety.com/2026/tv/news/lee-majors-dead-six-million-dollar-man-1236973375/
+### Skydance Hires Alex Okuliar, Morrison Foerster s Antitrust Co-Chair and Former Trump DOJ Official, as Head of Litigation
+Mon, 14 Dec 2026 19:49:53 +0000 — https://variety.com/2026/biz/news/skydance-alex-okuliar-head-of-litigation-1236974184/
 
-Lee Majors, who starred in TV phenomenon The Six Million Dollar Man as well other series including The Fall Guy and, early on, The Big Valley, has died. He was 87. Faith Majors, his wife, confirmed his death in a statement to Variety. It is with great sadness that I share that my beloved husband, [ ]
+Skydance, formed through the merger of Paramount and Warner Bros. Discovery, named Alex Okuliar executive vice president, deputy general counsel and head of litigation. Okuliar reports to Makan Delrahim, Skydance s chief legal officer. In the role, Okuliar will oversee the company’s global litigation, including matters involving intellectual property, employment law and competition. Okuliar joins Skydance [ ]
 
-### Jordan Firstman and Guitarricadelafuente on Coming Out as Gay, ‘Club Kid’ Conservative Claims and Queer Cinema’s ‘Monumental Year
-Sun, 13 Dec 2026 14:00:00 +0000 — https://variety.com/2026/film/features/jordan-firstman-guitarricadelafuente-gay-club-kid-conservative-la-bola-negra-1236965954/
+### The Best Overlooked Movies of 2026
+Mon, 14 Dec 2026 19:30:00 +0000 — https://variety.com/lists/best-overlooked-movies-2026/
 
-This interview is part of Variety and CNN’s Actors on Actors series. Watch the full video interview now at CNN.com/Watch (or on the CNN app) and on Variety’s YouTube channel, starting at 4 p.m. ET. “You really think you have right-chair energy?” Jordan Firstman teases Guitarricadelafuente as the Spanish singer-turned-actor prepares to sit in the [ ]
+Everyone has a different definition of what constitutes an overlooked film. Some contend that even if a film made more than $100 million at the box office but didn t really become part of the cultural conversation, it s still overlooked. Others feel that films that get an Indie Spirit nomination or a film critics group mention [ ]
 
-### Amelie Star Audrey Tautou Writing Animated Feature, Eyes Chinese Collaborators
-Sun, 13 Dec 2026 12:42:26 +0000 — https://variety.com/2026/film/festivals/amelie-star-audrey-tautou-animated-feature-china-1236973362/
+### ‘Avengers: Doomsday’ Cast React to Kai Cenat’s Livestream: Sebastian Stan Says It Felt Like a ‘Party or a Funeral’ as Anthony Mackie Admits He ‘Didn’t Know What the Hell Was Going On’
+Mon, 14 Dec 2026 19:07:18 +0000 — https://variety.com/2026/film/news/avengers-doomsday-cast-kai-cenat-livestream-backlash-1236974082/
 
-Audrey Tautou is writing the screenplay for an animated feature and is open to working with Chinese producers and directors, the Amelie star said at a masterclass at the 8th Hainan Island International Film Festival in Sanya. Tautou, the festival s ambassador and on her first trip to Hainan, said she had only just started the [ ]
+The cast of Avengers: Doomsday shared their thoughts about joining Kai Cenat s livestream on Saturday during a recent conversation with Pop Base. When asked if it was the most unique stop on their global press tour, Wyatt Russell, who plays John Walker, described the stream as the most unique stop of my life. You know [ ]
 
 ## The Hollywood Reporter
 
-### Terrence Howard Apologizes for Blaming Parents of Teens Accused of Killing Jacky Liang on NYC Subway: I Was Wrong
-Sun, 13 Dec 2026 19:23:00 +0000 — https://www.hollywoodreporter.com/news/general-news/terrence-howard-apologizes-blaming-parents-teens-jacky-liang-killing-1236775667/
+### Jaime Ray Newman s Wild Ride to The Hunting Wives
+Mon, 14 Dec 2026 21:30:08 +0000 — https://www.hollywoodreporter.com/tv/tv-features/jaime-ray-newman-the-hunting-wives-interview-1236776135/
 
-"Yesterday in my anger over just seeing those tragic events that led to his death I said that the parents of those children should stand trial for murder. I was wrong to say that," the 'Empire' actor said on Instagram.
+After two decades in the business, the actress has finally landed herself a hit TV show: "Stay on the ride and you'll carve out a career for yourself. Even if it takes 90 years like June Squibb."
 
-### Deen Castronovo, Journey Drummer, Dies at 62
-Sun, 13 Dec 2026 17:33:58 +0000 — https://www.hollywoodreporter.com/music/music-news/deen-castronovo-dead-journey-drummer-1236775631/
+### Star Trek Captain Alex Kurtzman Leaving CBS Studios After 15 Years
+Mon, 14 Dec 2026 21:25:16 +0000 — https://www.hollywoodreporter.com/tv/tv-news/star-trek-alex-kurtzman-leaving-cbs-studios-1236776312/
 
-Castronovo served as the rock band's drummer across two stints, from 1998 to 2015 and 2021 to December 2026.
+Kurtzman has guided the sci-fi franchise in the streaming era.
 
-### Why the Second Oscar Is Often Better Than the First
-Sun, 13 Dec 2026 17:30:00 +0000 — https://www.hollywoodreporter.com/movies/movie-features/julianne-moore-second-timers-oscars-club-1236775223/
+### Gerry Cardinale and RedBird Have Been Snapping Up Millions More Skydance Shares in the Open Market
+Mon, 14 Dec 2026 21:19:08 +0000 — https://www.hollywoodreporter.com/business/business-news/gerry-cardinale-redbird-buying-more-skydance-stock-1236776176/
 
-‘The Debut’ star Julianne Moore is a favorite for a repeat best actress prize. It would come in a familiar tradition of sophomore strength.
+The investor and his firm have quietly acquired nearly $30 million in Skydance shares over the past month, filings show, on top of the billions they have already poured into the David Ellison-led company.
 
-### Zero A. D.: The Birth of Christ Delivers $14M for Angel s First Box Office No. 1
-Sun, 13 Dec 2026 16:50:06 +0000 — https://www.hollywoodreporter.com/movies/movie-news/zero-ad-box-office-opening-hunger-games-dunesday-1236775588/
+### Alex Okuliar Named Skydance s Head of Litigation
+Mon, 14 Dec 2026 21:15:23 +0000 — https://www.hollywoodreporter.com/business/business-news/alex-okuliar-named-skydances-head-litigation-1236776278/
 
-'Hunger Games: Sunrise on the Reaping' ended its three-week stretch on top as the industry awaits next weekend's "Dunesday."
+The lawyer worked with Skydance legal chief Makan Delrahim at the Justice Department.
 
-### Universal Becomes First Studio to Cross $2B at 2026 Domestic Box Office
-Sun, 13 Dec 2026 16:00:00 +0000 — https://www.hollywoodreporter.com/movies/movie-news/universal-first-studio-2-billion-2026-domestic-box-office-1236775592/
+### Survivor 51 Castaway Blames Survivor Paralysis for Failed Attempt to Shake Up the Game
+Mon, 14 Dec 2026 21:08:59 +0000 — https://www.hollywoodreporter.com/tv/tv-features/survivor-51-thien-an-exit-interview-1236773527/
 
-The studio reached the threshold for just the second time in its history, thanks to hits like 'The Odyssey,' 'The Super Mario Galaxy Movie' and 'Obsession.'
+The latest castaway voted out also reveals a secret alliance, a fake idol they considered playing and a tribal divide viewers never saw.
 
-### Theaters Brace for Dunesday Box Office Chaos: We ve Never Seen Anything Like This
-Sun, 13 Dec 2026 14:46:30 +0000 — https://www.hollywoodreporter.com/movies/movie-news/dunesday-box-office-avengers-dune-theaters-1236774843/
+### Walking Dead: Dead City Not Returning for Season 4 — But a Negan Spinoff Is in the Works
+Mon, 14 Dec 2026 21:04:59 +0000 — https://www.hollywoodreporter.com/tv/tv-news/walking-dead-dead-city-no-season-4-negan-spinoff-1236776222/
 
-Cinema chains are manning battle stations as they prepare for record-setting crowds twice as big as Barbenheimer: "It will be the biggest weekend, effectively, ever."
+The AMC series is ending after three seasons, with Jeffrey Dean Morgan set to lead a new show in development.
 
-### Lee Majors, Star of The Six Million Dollar Man, Dies at 87
-Sun, 13 Dec 2026 13:23:45 +0000 — https://www.hollywoodreporter.com/tv/tv-news/lee-majors-dead-six-million-dollar-man-fall-guy-1236775554/
+### Emma Stone s The Catch Removed From Universal Calendar as How to Train Your Dragon 2 Takes Slot
+Mon, 14 Dec 2026 20:56:44 +0000 — https://www.hollywoodreporter.com/movies/movie-news/emma-stone-the-catch-universal-removed-train-your-dragon-2-1236776260/
 
-The onetime husband of Farrah Fawcett also played Heath Barkley on 'The Big Valley' and stuntman Colt Seavers on 'The Fall Guy.'
+Dean DeBlois' live-action remake of his 2014 animated sequel will now hit theaters in early summer 2027.
 
-### Mick Jagger Joins Robert De Niro on SNL for Virgin Mary Sketch
-Sun, 13 Dec 2026 06:25:48 +0000 — https://www.hollywoodreporter.com/tv/tv-news/mick-jagger-robert-de-niro-snl-virgin-mary-sketch-1236775535/
+### Rob Reiner s Son Says There Was No Argument at Conan O Brien Party Before Killings
+Mon, 14 Dec 2026 20:42:34 +0000 — https://www.hollywoodreporter.com/news/general-news/rob-reiner-jake-reiner-no-argument-conan-obrien-party-1236776250/
 
-The Grammy winner portrayed Mary's mother.
+In an NBC News interview, the couple's eldest son said, “My dad and my mom would not have a public argument with my brother. They knew better. It wouldn’t happen.”
 
-### Robert De Niro Embodies Taxi Driver for Method Acting SNL Monologue
-Sun, 13 Dec 2026 04:58:50 +0000 — https://www.hollywoodreporter.com/tv/tv-news/robert-de-niro-snl-method-acting-monologue-slayyyter-1236775477/
+### Ghosts Star Danielle Pinnock Brings Viral Mrs. Claus Series to YouTube
+Mon, 14 Dec 2026 20:33:28 +0000 — https://www.hollywoodreporter.com/tv/tv-news/ghosts-cbs-danielle-pinnock-mrs-claus-series-youtube-1236770195/
 
-Mick Jagger also popped up for a surprise cameo in a Virgin Mary sketch.
+Pinnock has booked some guest stars to join her, like Chlöe Bailey, Gabourey Sidibe, Danielle Brooks, Jenifer Lewis, Bevy Smith, Dulce Sloan, Tareasa "Reesa Teesa" Johnson, Gail Bean, X Mayo and more.
 
-### J.K. Rowling Says She s Not Attending Harry Potter HBO Premiere Due to Family Stuff
-Sun, 13 Dec 2026 04:32:17 +0000 — https://www.hollywoodreporter.com/tv/tv-news/jk-rowling-not-attending-harry-potter-premiere-family-stuff-1236775504/
+### Spider-Verse Star Shameik Moore Signs with IAG, Untitled (Exclusive)
+Mon, 14 Dec 2026 20:31:49 +0000 — https://www.hollywoodreporter.com/movies/movie-news/spider-verse-star-shameik-moore-signs-with-iag-untitled-1236776220/
 
-"Don't despair of the backlash, though. My ruin and total capitulation are surely right around the corner," the author wrote on X.
+He'll wrap the role of Mile Morales with next year's 'Beyond the Spider-Verse.'
 
 ## Deadline
 
-### The Body Cast Confirms t.A.T.u. Song Was Changed Because Of Heated Rivalry : We Were Still In The Heat Of Filming
-Sun, 13 Dec 2026 19:03:52 +0000 — https://deadline.com/2026/12/the-body-tatu-song-was-changed-because-heated-rivalry-1237249177/
+### Tammy Golihew Leaving Amazon MGM Studios As Head Of Series Corporate Communications
+Mon, 14 Dec 2026 21:02:57 +0000 — https://deadline.com/2026/12/tammy-golihew-leaving-amazon-mgm-studios-communications-1237249355/
 
-After Heated Rivalry had a 2002 bop running through our heads again, The Body had to come up with another regionals-worthy track. The cast of the Netflix series recently confirmed that they originally performed the dance team s routine to t.A.T.u. s All the Things She Said before the aughts anthem was thrust back into the charts [ ]
+Tammy Golihew is departing Amazon MGM Studios where she served as a top PR executive, for eight years, most recently Head of Corporate Communications, Series, AI studios and Prime Video U.S. brand. Golihew had been on leave since May and opted not to return to the streamer. The news was shared internally by Dan Berger, [ ]
 
-### Doomsday Dune 3 Bound For Combined $1B+ WW Opening Weekend; Hunger Games At $554M+ Cume Global Box Office Update
-Sun, 13 Dec 2026 18:39:45 +0000 — https://deadline.com/2026/12/box-office-global-doomsday-dune-3-hunger-games-1237249142/
+### Alex Kurtzman Leaving CBS Studios After 15 Years 8 Star Trek Series As He Eyes Next Chapter
+Mon, 14 Dec 2026 21:00:00 +0000 — https://deadline.com/2026/12/alex-kurtzman-leaving-cbs-studios-star-trek-whats-next-1237248890/
 
-It was a very quiet frame at the global box office, the calm before Disney s Avengers: Doomsday and Warner Bros/Legendary s Dune: Part 3 ring up a combined $1.07B at next weekend s global box office. That s according to sources, and not per updated Disney and Warner Bros estimates. Broken out that s factoring a global forecast on [ ]
+Alex Kurtzman will be leaving CBS Studios when his most recent nine-figure overall deal with the studio concludes at the end of the year. This ends a collaboration that spanned a decade and a half, with Kurtzman spearheading the studio s Star Trek universe on Paramount+. He is expected to segue into a new film and [ ]
 
-### Jean Smart On Being The Outsider On The Family Stone Sequel Set: A Big Fat Love Fest
-Sun, 13 Dec 2026 18:22:27 +0000 — https://deadline.com/2026/12/jean-smart-outsider-the-family-stone-sequel-set-1237249170/
+### Meg Cabot s Kissing Cowboys Series Adaptation In Works At Hulu With Erin Sara Foster Producing
+Mon, 14 Dec 2026 21:00:00 +0000 — https://deadline.com/2026/12/kissing-cowboys-ya-series-adaptation-hulu-erin-sara-foster-1237249673/
 
-More than 20 years later, the cast of The Family Stone has welcomed a new member into their onscreen brood. Discussing her role in the upcoming sequel The Families Stone, Jean Smart praised her co-stars as all exceptional performers and people, noting the experience has been really fun joining them for the followup to their [ ]
+EXCLUSIVE: Nobody Wants This creator/executive producer Erin Foster and executive producer Sara Foster are expanding their romantic comedy brand into the YA arena with Kissing Cowboys. The duo have acquired the book by The Princess Diaries author Meg Cabot for a TV series adaptation, which has been set up for development at Hulu. Search is [ ]
 
-### Deen Castronovo Dies: Journey Drummer Who Worked With Ozzy Osbourne Was 62
-Sun, 13 Dec 2026 17:24:49 +0000 — https://deadline.com/2026/12/deen-castronovo-dies-journey-drummer-1237249137/
+### UFC And Zuffa Boxing To Hold First Matches In Kazakhstan
+Mon, 14 Dec 2026 20:59:22 +0000 — https://deadline.com/2026/12/ufc-zuffa-boxing-tko-kazakhstan-1237249883/
 
-Deen Castronovo, a drummer for Journey, Ozzy Osbourne and other rock acts, has died. He was 62. On Saturday at around 8:55pm, police and fire crews responded to a call at Scottsdale Stadium in Arizona for a medical emergency involving Castronovo, Scottsdale Police Sgt. Allison Sempsis told local outlet KTAR News. Firefighters initiated aid at [ ]
+The UFC and Zuffa Boxing will hold their first matches in the Republic of Kazakhstan in 2027 under a new partnership forged by corporate parent TKO Group Holdings. TKO and tourism officials from the Central Asian country announced the multi-year agreement Monday. They promised to lay out more details about what s planned in Almaty, Kazakhstan s [ ]
 
-### Jesse Eisenberg s ‘The Debut’ Bows To Best Limited Opening Of 2026 Specialty Box Office
-Sun, 13 Dec 2026 17:24:17 +0000 — https://deadline.com/2026/12/indie-film-box-office-the-debut-best-limited-opening-2026-1237249119/
+### Alex Okuliar To Join Skydance As Head Of Litigation
+Mon, 14 Dec 2026 20:32:04 +0000 — https://deadline.com/2026/12/alex-okuliar-skydance-litigation-1237249881/
 
-Jesse Eisenberg s The Debut from A24 opened to a hefty $539k on just five screens in New York and LA for a super $108K per screen average, the biggest of 2026 by a long shot and among the decade’s top. It’s the indie studio’s second best limited opening since Marty Supreme hit $864k on six [ ]
+Alex Okuliar has been named the executive vice president, deputy general counsel and head of litigation for Skydance Corp., where he will oversee litigation, including that involving intellectual property, employment law and competition. Okuliar previously served under Skydance’s chief legal officer, Makan Delrahim, when Delrahim led the Justice Department’s Antitrust Division in President Donald Trump’s [ ]
 
-### Lee Majors Dies: The Six Million Dollar Man The Fall Guy Star Was 87
-Sun, 13 Dec 2026 16:15:55 +0000 — https://deadline.com/2026/12/lee-majors-dead-the-six-million-dollar-man-the-fall-guy-1237249099/
+### Wild Horse Nine , I Play Rocky , Obsession , Elsinore , Tarantino s Cliff Booth Among Screenplays Ineligible For WGA Awards
+Mon, 14 Dec 2026 20:30:00 +0000 — https://deadline.com/2026/12/wga-ineligible-screenplays-wild-horse-nine-i-play-rocky-1237249835/
 
-Actor Lee Majors, a TV star of several decades known for his roles in the The Big Valley, The Six Million Dollar Man and The Fall Guy, died December 12. He was 87. In a statement, Majors wife Faith said that he passed away peacefully, surrounded by love. Born Harvey Lee Yeary on April 23, [ ]
+EXCLUSIVE: Major Oscar contenders including Wild Horse Nine, Elsinore, I Play Rocky, Obsession, Possible Love, La Bola Negra and The Further Mis-Adventures of Cliff Booth should not go looking for their invites to the Writers Guild Awards this year. They aren t eligible in the WGA s Original Screenplay or Adapted Screenplay categories. This is nothing new, [ ]
 
-### Universal First Studio To Cross $2B At 2026 Domestic Box Office
-Sun, 13 Dec 2026 16:10:00 +0000 — https://deadline.com/2026/12/box-office-universal-2026-1237249106/
+### How To Train Your Dragon 2 To Fly Earlier In Summer; Emma Stone Chris Pine Rom-Com The Catch Undated
+Mon, 14 Dec 2026 20:25:32 +0000 — https://deadline.com/2026/12/how-to-train-your-dragon-2-the-catch-release-date-change-1237249885/
 
-Universal Film is the first major studio to cross $2 billion at the North American box office in 2026. This is all before Disney dominates the holiday season with Marvel Studio s Avengers: Doomsday. The milestone marks the second time in Universal s history that the Studio has crossed the $2 billion threshold domestically in a single [ ]
+Universal has moved up its release of its live-action How to Train Your Dragon 2 to May 21, 2027, from June 11 next year. The movie is taking over another Uni title vacating that spot, the Emma Stone-Chris Pine romantic comedy The Catch, which for the time being is now undated. Rather than go two [ ]
 
-### Zero A.D.: The Birth Of Christ $14M Opening Raises Angel Studios To First No. 1 Opening Weekend Update
-Sun, 13 Dec 2026 15:50:00 +0000 — https://deadline.com/2026/12/box-office-zero-a-d-birth-of-christ-hunger-games-1237248222/
+### ‘The Odyssey’: Read The Screenplay By Christopher Nolan That Brings Homer’s Timeless Epic To Life
+Mon, 14 Dec 2026 20:15:00 +0000 — https://deadline.com/2026/12/the-odyssey-read-christopher-nolan-screenplay-1237249507/
 
-SUNDAY AM WRITETHRU: After Saturday update . Bravo to Angel Studios for seizing an opportunity this weekend with an open spot on the calendar as their Zero A.D.: The Birth of Christ is heading to a $14M opening. Previously, Sony was scheduled to open Jumanji: Open World this weekend, but decided they didn t want to be [ ]
+Deadline’s Read the Screenplay series spotlighting the year’s most talked-about scripts continues with Universal Pictures The Odyssey, from writer-director Christopher Nolan, adapted from Homer’s ancient Greek epic poem. Nolan’s adaptation of the timeless epic, released July 17, 2026, grossed $1.8 billion at the global box office and features a star-studded cast with Matt Damon in [ ]
 
-### BBC Boss Desperate For Clarity On Funding As He Rues Chaos Over UK Broadcaster s Future
-Sun, 13 Dec 2026 11:19:05 +0000 — https://deadline.com/2026/12/bbc-boss-rues-chaos-over-funding-ahead-of-crunch-week-1237249086/
+### Gris Jordana Talks Shooting La Bola Negra On 35mm, The Challenges Of Creating Three Distinct Visual Worlds Collaborating With Los Javis
+Mon, 14 Dec 2026 20:10:35 +0000 — https://deadline.com/2026/12/gris-jordana-la-bola-negra-los-javis-penelope-cruz-1237242798/
 
-BBC director-general Matt Brittin has said he is desperate for government answers about how the UK s national broadcaster will be funded beyond next year. Brittin appeared on BBC politics show Sunday with Laura Kuenssberg to make the case for the corporation ahead of a Labour government decision about reforming the £180 ($233) licence fee as [ ]
+Spanish cinematographer Gris Jordana knew she was signing up for something ambitious when filmmakers Javier Calvo and Javier Ambrossi, collectively known as Los Javis, first told her about La Bola Negra. The trio were still working together on acclaimed Spanish miniseries La Mesías when the directors began laying the groundwork for what would be their [ ]
 
-### J.K. Rowling Missing Harry Potter Premiere For Family Reasons — Not Because Of Trans Rights Views: There Was No Banishment!
-Sun, 13 Dec 2026 09:18:53 +0000 — https://deadline.com/2026/12/jk-rowling-missing-harry-potter-premiere-family-trans-1237249082/
+### Caroline Hirsch On 40+ Years Of Comedy: Inflated Ticket Prices, Memories Of Late Icons The Special Every Young Comic Should Watch Comedy Means Business Podcast
+Mon, 14 Dec 2026 20:00:00 +0000 — https://deadline.com/2026/12/caroline-hirsch-interview-comedy-means-business-podcast-1237249818/
 
-J.K. Rowling has said her views on transgender rights aren t why she is skipping the world premiere of HBO series Harry Potter and the Philosopher’s Stone. In a series of posts on X/Twitter, the author explained why she will not be attending the Leicester Square premiere on December 16 after Deadline first reported that she [ ]
+In a career spanning more than four decades, Caroline Hirsch has made an impact on the New York comedy scene that no one could match through the formation of two institutions. First, there was Carolines, an iconic comedy club that provided an early platform to generations of iconic stand-ups — everyone from Jay Leno and [ ]
 
-### SNL Pays Tribute To Stephen DeMaria, Show s 50-Year Carpenter Foreman
-Sun, 13 Dec 2026 06:24:41 +0000 — https://deadline.com/2026/12/snl-pays-tribute-50-year-carpenter-foreman-stephen-demaria-1237249064/
+### Les Arcs Industry Village Winners: Mikko Myllylahti’s ‘Mystery Of The Autumn Killer’ Scoops Top Development Prize
+Mon, 14 Dec 2026 20:00:00 +0000 — https://deadline.com/2026/12/les-arcs-industry-village-2026-winners-mikko-myllylahti-1237249737/
 
-This weekend, the Saturday Night Live family is mourning the death of a day-one member of the NBC sketch comedy show s crew. Saturday s episode featured a title card in tribute to Stephen Demo DeMaria, the show s carpenter and foreman since it premiered in 1975. He died at age 88 on Tuesday after retiring from the [ ]
+Finnish director Mikko Myllylahti’s upcoming thriller Mystery Of The Autumn Killer has clinched one of the top prizes at the Les Arcs Industry Village, the €20,000 Eurimages Coproduction Development Award. The film, which is Myllylahti’s second feature after 2022 Cannes Critics’ Week-selected The Woodcutter Story, is billed as a thriller about the power of love [ ]
 
-### Colin Jost Loses Weekend Update Audience With Joke About Child Sex Toys: Guys, It s Christmas
-Sun, 13 Dec 2026 06:08:23 +0000 — https://deadline.com/2026/12/colin-jost-weekend-update-joke-child-sex-toys-1237249056/
+### Artists Equity Partners With Luis Gerardo And Gerardo Gatica’s Cine Vaquero To Develop Two Original Films
+Mon, 14 Dec 2026 20:00:00 +0000 — https://deadline.com/2026/12/artists-equity-partnership-cine-vaquero-films-1237249821/
 
-While Colin Jost and Michael Che have been known to get controversial on Saturday Night Live s Weekend Update, one of the news sketch s latest jokes definitely didn t land. During tonight s segment, Jost elicited groans from the Studio 8H audience as he cracked a joke that included a graphic of a Rabbit vibrator with a purple [ ]
+EXCLUSIVE: Ben Affleck and Matt Damon s independent studio Artists Equity has partnered with Cine Vaquero — the production company led by Mexican actor, director and producer Luis Gerardo Méndez and Mexican producer Gerardo Gatica — to develop two original films. The films are an Untitled Project to be written and directed by Gaz Alazraki (Father [ ]
 
 ## befores & afters
 
-### All the Godzilla Minus Zero VFX breakdowns in one place
-Fri, 11 Dec 2026 21:53:20 +0000 — https://beforesandafters.com/2026/12/12/all-the-godzilla-minus-zero-vfx-breakdowns-in-one-place/
+### How the hugely ambitious visual effects for ‘Ramayana: Part One’ were achieved
+Mon, 14 Dec 2026 11:47:13 +0000 — https://beforesandafters.com/2026/12/14/how-the-hugely-ambitious-visual-effects-for-ramayana-part-one-were-achieved/
 
-See the breakdowns here. And don t forget the befores afters magazine on the film. █『ゴジラ-0.0』𝐕𝐅𝐗 𝐌𝐀𝐊𝐈𝐍𝐆 #𝟑 █ 舞い上がる家屋 #ゴジラマイナスゼロ 大ヒット上映中 https://t.co/2YvZsw0QKs &mdash; 『ゴジラ-0.0』【公式】 (@g_minus_zero) December 11, 2026 █『ゴジラ-0.0』𝐕𝐅𝐗 𝐌𝐀𝐊𝐈𝐍𝐆 #𝟐 █ #ゴジラ × 二式大艇 #ゴジラマイナスゼロ 大ヒット上映中 https://t.co/nnKfmgfnEC &mdash; 『ゴジラ-0.0』【公式】 (@g_minus_zero) December 10, 2026 █『ゴジラ-0.0』𝐕𝐅𝐗 𝐌𝐀𝐊𝐈𝐍𝐆 #𝟏 █ 鳴神作戦 #ゴジラマイナスゼロ 大ヒット上映中 https://t.co/iDlycmoX4b &mdash; 『ゴジラ-0.0』【公式】 (@g_minus_zero) December 9, 2026 View this post on Instagram A post shared by 『ゴジラ-0.0』【公式】 (@godzilla_minus_zero) The post All the Godzilla Minus Zero VFX breakdowns in one place appeared first on befores & afters .
+Go behind the scenes with VFX supervisor Dan Glass. In Nitesh Tiwari’s Ramayana: Part One , one of the most enduring stories in Indian mythology is brought to the big screen on an enormous cinematic scale. The film traces the origins of the demon king Ravana and the rise of Prince Rama, an incarnation of the god Vishnu. After marrying Sita, Rama is forced into a 14-year exile from the kingdom of Ayodhya, accompanied by Sita and his brother Lakshmana. Their journey ultimately brings them into conflict with Ravana, who abducts Sita and sets in motion an epic confrontation that will continue in the film s second instalment. Bringing this extraordinary mythological world to life required an equally ambitious visual effects undertaking. The world of the film is full of ancient kingdoms, fantastical environments, supernatural characters and creatures and spectacular action sequences. Led by Ramayana filmmaker and producer Namit Malhotra and director Nitesh Tiwari, DNEG played a central role in bringing Ramayana: Part One to the screen. Here, production visual effects supervisor Dan Glass breaks down his experience on Ramayana: Part One. This is just a taste of the extensive visual effects coverage of the film coming to befores & afters , which includes a full dedicated print and digital magazine. You can subscribe to the digital magazine here to get the issue as soon as it s out. b&a: Tell me about how you got started on Ramayana, Dan? Dan Glass : I was asked by Namit if I could co
+
+### On The Set Pic: Dune: Part Three
+Sun, 13 Dec 2026 21:26:39 +0000 — https://beforesandafters.com/2026/12/14/on-the-set-pic-dune-part-three-3/
+
+Director Denis Villeneuve. © 2026 Warner Bros. Ent. All Rights Reserved. Photo Credit: Photo by Niko Tavernise The post On The Set Pic: Dune: Part Three appeared first on befores & afters .
 
 ## IndieWire
+
+### How Martin McDonagh Seeks Human Moments, from Six Shooter to Oscar Contender Wild Horse Nine
+Mon, 14 Dec 2026 20:32:21 +0000 — https://www.indiewire.com/awards/consider-this/martin-mcdonagh-wild-horse-nine-interview-1235236174/
+
+Known for his often violent and transgressive dark comedies, McDonagh explains to IndieWire how the emotional beats make his heart sing.
+
+### 2026 Critics Survey: The Best Movies of the Year, According to 94 Critics from Around the World
+Mon, 14 Dec 2026 19:30:00 +0000 — https://www.indiewire.com/features/best-of/best-movies-of-2026-critics-poll-best-films-performances-1235235627/
+
+Our quorum of experts hails from five continents, and they saw everything .
+
+### Even Before The Iron Giant and The Incredibles, Brad Bird Dreamed of Making Ray Gunn
+Mon, 14 Dec 2026 19:00:00 +0000 — https://www.indiewire.com/features/interviews/brad-bird-making-ray-gunn-before-iron-giant-the-incredibles-netflix-1235236208/
+
+The two-time Oscar winner once expected his retro-futurist detective noir story to be his first feature film. The filmmaker tells IndieWire how, almost thirty years later, the out-of-this-world adventure has finally arrived.
+
+### ‘Avengers: Doomsday’ May Be a Foreordained Hit, but Do Superheroes Fit in a Post-Pandemic World?
+Mon, 14 Dec 2026 18:30:00 +0000 — https://www.indiewire.com/news/analysis/avengers-doomsday-may-box-office-do-superheroes-matter-covid-1235236129/
+
+The unquenchable appetite audiences once had for comic book movies is a post-9/11 phenomenon, but after COVID, they may no longer meet the moment.
+
+### The Hunt for Gollum Trailer: Andy Serkis Directs Kate Winslet and Anya Taylor-Joy in the Latest Lord of the Rings Movie
+Mon, 14 Dec 2026 18:02:13 +0000 — https://www.indiewire.com/news/trailers/the-hunt-for-gollum-trailer-andy-serkis-lord-of-the-rings-1235236227/
+
+The missing episode, of sorts, inside "The Lord of the Rings" will soon storm into theaters with wise hobbit Kate Winslet and elf warrior Anya Taylor-Joy.
+
+### Slamdance Unveils 2027 Lineup; Half of Films from Female and LGBTQ+ Directors
+Mon, 14 Dec 2026 16:42:24 +0000 — https://www.indiewire.com/news/festivals/slamdance-2027-lineup-films-female-lgbtq-directors-1235236209/
+
+The festival takes place in Los Angeles in February and will feature films that include an "It" cast reunion and movies featuring Michael Shannon, Veronika Slowikowska, and more.
+
+### Avengers: Doomsday and Dune 3 Already Sold $100 Million in Advance Tickets at AMC. How Massive Will Dunesday Be?
+Mon, 14 Dec 2026 11:55:00 +0000 — https://www.indiewire.com/news/breaking-news/avengers-doomsday-dune-3-sold-100-million-amc-tickets-1235236163/
+
+The two blockbuster hopefuls are facing off in an epic box office battle.
 
 ### Box Office: Zero A.D.: The Birth of Christ Topples Hunger Games with $14 Million Debut, Extending Angel Studios Hot Streak
 Sun, 13 Dec 2026 16:01:54 +0000 — https://www.indiewire.com/news/box-office/box-office-zero-ad-birth-of-christ-beats-hunger-games-angel-studios-1235236132/
@@ -185,137 +225,107 @@ Sun, 13 Dec 2026 15:45:59 +0000 — https://www.indiewire.com/news/box-office/th
 
 Jesse Eisenberg's salute to community theater opened stronger than "Uncut Gems" and just behind "Marty Supreme." Can it keep up the momentum?
 
-### My Body Had to Do Some Unthinkable Things : Aaron Taylor-Johnson on the Hypothermia, Full-Frontal Nudity, and Starvation Required to Make Werwulf
-Sat, 12 Dec 2026 16:00:00 +0000 — https://www.indiewire.com/features/interviews/aaron-taylor-johnson-interview-werwulf-nudity-1235236004/
-
-When even Robert Eggers warns you that his script might be too dark for you, it's a sign that you're getting into something serious.
-
-### Is Artificial More Nail-Biting Thriller Than Sam Altman Biopic? Los Angeles Premiere Leaves Audiences Unsettled
-Fri, 11 Dec 2026 21:49:04 +0000 — https://www.indiewire.com/awards/consider-this/luca-guadagnino-artificial-premiere-oscar-chances-1235235967/
-
-Luca Guadagnino's portrait of the AI bubble's origins couldn't be more timely. Reactions at the LA premiere were surprising.
-
-### IndieWire s Awards Experts Debate the Globes and the State of the Race — Watch
-Fri, 11 Dec 2026 20:45:00 +0000 — https://www.indiewire.com/features/podcast/golden-globes-nominations-screen-talk-1235235601/
-
-"Screen Talk" hosts Anne Thompson and Ryan Lattanzio, along with Awards Editor Marcus Jones, break down the snubs, surprises, and also-rans of the Golden Globes nominations and what they mean for the months ahead.
-
-### Ludwig Göransson Put Up Walls Inside The Odyssey Score So It Would Sound Like Something We ve Never Heard Before
-Fri, 11 Dec 2026 20:35:33 +0000 — https://www.indiewire.com/features/craft/ludwig-goransson-the-odyssey-score-interview-1235235658/
-
-The composer tells IndieWire about going on his own musical odyssey to find ancient, resonant sounds.
-
-### ‘Behemoth’: Why Tony Gilroy First Shoots and Edits His Films on an iPhone
-Fri, 11 Dec 2026 20:30:00 +0000 — https://www.indiewire.com/features/podcast/behemoth-tony-gilroy-first-shoots-iphone-1235232976/
-
-"I don’t want to make a movie that you can look at your phone," Gilroy said on IndieWire's Filmmaker Toolkit podcast, referring to potentially losing audiences by weaving backward and forward in time.
-
-### Lily Tomlin and George Schlatter on the Legacy of Laugh-In, SNL, and Donald Trump
-Fri, 11 Dec 2026 20:05:54 +0000 — https://www.indiewire.com/features/interviews/lily-tomlin-george-schlatter-laugh-in-snl-donald-trump-1235235821/
-
-"Sock It to Me" explores a sketch comedy show that revolutionized comedy.
-
 ## The Wrap
 
-### Deen Castronovo, Journey Drummer, Dies at 62
-Sun, 13 Dec 2026 19:16:22 +0000 — https://www.thewrap.com/creative-content/music/deen-castronovo-journey-drummer-dies-62/
+### Timothée Chalamet Ribs Robert Pattinson’s ‘Ego’ After Incorrectly Guessing His Favorite ‘Batman’ Movie
+Mon, 14 Dec 2026 21:37:26 +0000 — https://www.thewrap.com/creative-content/movies/timothee-chalamet-ribs-robert-pattinson-favorite-batman-movie/
 
-Deen Castronovo, the longtime drummer and vocalist for Journey, has died. He was 62. Castronovo died Saturday following a medical emergency at Scottsdale Stadium in Arizona, according to local police. Emergency responders administered lifesaving measures before transporting him to a nearby hospital, where he was pronounced dead. An exact cause of death has not been announced, but authorities said an initial investigation found no indication of foul play. His family confirmed the news Sunday in a statement shared on the musician s social media accounts, remembering him for his musical talent, generosity and devotion to those closest to him. To the world, Deen was an extraordinarily gifted drummer and vocalist whose music touched millions of lives, the family wrote. To those who knew and loved him, he was so much more. The announcement comes just days after Castronovo revealed he was permanently stepping away from Journey. In a message to fans on Wednesday on social media, he said he had decided to leave the band to focus on himself and his family, while expressing gratitude for the years he spent performing with the group. Castronovo s exit followed a period of health challenges that had interrupted his Journey touring schedule. The musician had experienced a medical emergency during an Oct. 8 concert in Tulsa, Okla., and subsequently missed portions of the band s performances before taking a leave of absence. Journey co-founder and guitarist Neal Schon paid tribute to his lon
+Timothée Chalamet let Robert Pattinson have it after he improperly guessed his favorite Batman movie. During an interview with Vanity Fair, published Monday, to promote Dune: Part Three, one of Chalamet s questions to his panel of co-stars including Pattinson, Zendaya, Florence Pugh, Anya Taylor-Joy and Jason Momoa was what his favorite Batman movie was. Pattinson jumped in extremely fast with what he thought was the obvious winner. The Batman, obviously, Pattinson said. The Batman! The Batman, The Batman, The Batman! I won. Everyone else was guessing The Dark Knight Rises and Batman Begins while Pattinson screamed for the one Caped Crusader film he is in. Chalamet was baffled that no one was able to immediately get the answer right. Wow, I m stunned, Chalamet said. She said The Dark Knight Rises. Rob s ego has exploded and is referencing The Batman. C mon this is like the second greatest Batman film. Chalamet gave a funny nod to it being the second best film compared to his co-star s but admitted his favorite Batman movie was 2008 s The Dark Knight. The Christopher Nolan film often tops many fan lists for best superhero film and as one of the best films from the acclaimed director. The Dune star has worked with Nolan in the past in his sci-fi epic Interstellar back in 2014. He also got to interview the director about his process and if he ever let actors off the leash when working with them – especially with performances like Heath Ledger s in The Dark Knight. “Do you find w
 
-### Piers Morgan to Address Report That Milwaukee Mosque Shooter Named Him as Inspiration
-Sun, 13 Dec 2026 18:15:58 +0000 — https://www.thewrap.com/media-platforms/journalism/piers-morgan-milwaukee-mosque-shooting-manifesto/
+### Amazon Head of Series and Corporate Communications Tammy Golihew Exits After 8 Years
+Mon, 14 Dec 2026 21:30:21 +0000 — https://www.thewrap.com/industry-news/business/amazon-tammy-golihew-exits-head-series-corporate-communications/
 
-Piers Morgan plans to address reports that a man accused of carrying out a deadly attack outside a Milwaukee Islamic center identified the broadcaster as a source of inspiration in a purported manifesto. Morgan acknowledged the reports Saturday in a post on X , saying he would discuss the matter on Monday s episode of Piers Morgan Uncensored. He offered no further comment. I’ll respond to this on Monday’s @PiersUncensored . https://t.co/d1fJMuUBR2 &mdash; Piers Morgan (@piersmorgan) December 12, 2026 The reference surfaced in a 14-page document reportedly written by the 19-year-old suspect and first obtained by Newsweek . According to excerpts published by the outlet, the document described Morgan as a primary source of information and inspiration and claimed the attack was dedicated to him. Piers Morgan has been my main source of info and inspiration. In fact, this attack is actually dedicated to him, Newsweek reports the document said. The document, which Newsweek obtained, does not identify any specific comments or interviews by Morgan that influenced the writer, nor does it provide evidence of any interaction between the two, the outlet added. The writing s authenticity has not been independently established, and Milwaukee police have not publicly confirmed that the document was written by the suspect. The attack took place Friday outside Milwaukee s Islamic Dawah Center, where authorities say the suspect targeted the Muslim community. David Alston, a 21-year-old voluntee
+Amazon head of series and corporate communications Tammy Golihew is exiting the company after eight years, TheWrap has learned. The executive s departure was expected after she spent several months on medical leave and opted not to return to her post. The news was shared internally by Dan Berger, Amazon’s VP of global media and entertainment communications. She first joined the company in 2018. “Tammy has been an invaluable resource and partner for me since I got here nearly three years ago, but that time frame doesn’t do justice to her contributions to this group over a tenure of more than eight years at Prime Video,” Berger said in a memo to staff. “She’s led multiple divisions within our comms org and — as I’ve said previously — is a foundational member of this team. Her work has been reflected in too many campaigns to mention and her leadership has resulted in the build-up of this team, nearly from scratch. She hired many of you and drove growth opportunities for many others. I’m extremely grateful for her time here and I’m excited to see what she does next.” More to come The post Amazon Head of Series and Corporate Communications Tammy Golihew Exits After 8 Years appeared first on TheWrap .
 
-### Zero A.D. Gives Angel Its First Box Office No. 1 With $14 Million Opening
-Sun, 13 Dec 2026 16:19:16 +0000 — https://www.thewrap.com/creative-content/movies/zero-a-d-gives-angel-its-first-box-office-no-1-with-14-million-opening/
+### ‘Star Trek’ Head Alex Kurtzman to Exit CBS Studios Overall Deal at Year’s End
+Mon, 14 Dec 2026 21:14:10 +0000 — https://www.thewrap.com/media-platforms/tv/star-trek-head-alex-kurtzman-exits-cbs-studios/
 
-For the first time since its founding, the Provo-based indie studio Angel has earned a No. 1 at the box office, sliding into a largely abandoned pre- Avengers release slot with Alejandro Monteverde s Zero A.D.: The Birth of Christ, which has earned a $14 million opening weekend from 3,355 locations. That just tops the $13.1 million fourth weekend of Lionsgate s The Hunger Games: Sunrise on the Reaping, which made $13.1 million this frame to bring its domestic total to $289 million and its global total to $554 million. Zero A.D. now stands among Angel s top 5 highest grossing films of all time, joining a list that includes two other films that have come out in the past 12 months: the animated musical David, which holds the company record with $22 million, and the historical drama Young Washington, which opened to $19.6 million this past July. As it passes $175 million in studio grosses for 2026, Angel continues to establish itself as a significant presence in the indie market. The one big bit of bad news is that Zero A.D. has earned audience reception that is surprisingly below the baseline for faith-based films. While films in the genre almost always get an A or A+ from CinemaScore polls, this film that retells the Nativity story with a focus on King Herod s Massacre of the Innocents got a B+ along with a 66% Rotten Tomatoes audience score. That could combine with the heavy competition from the major studio holiday titles to come to leave Zero A.D. with a very frontloaded run
+Alex Kurtzman, the Star Trek head honcho, will end his run at CBS Studios after 15 years. His Secret Hideout production company s overall deal will run until the end of 2026. Kurtzman was responsible for bringing back the Star Trek franchise for a streaming audience. Outside of Star Trek, he also produced and created other shows, including “Hawaii Five-O,” “Scorpion,” “Salvation and The Man Who Fell to Earth. Partnership is a word that looks great in a press release. It’s when things get hard, and they always do, that you find out who meant it, Kurtzman said in a statement. Everyone at CBS Studios meant it, every time. They work harder than anyone will ever know at finding the line between protecting a writer s voice and getting a series on the air. They found the balance on every show, every time. That s a real partnership. Every filmmaker deserves one. “Most will never get it, he added. I got 15 years. I will never be able to thank them enough.” For his role in the Star Trek franchise, Kurtzman shepherded Star Trek: Discovery, Star Trek: Strange New Worlds, Star Trek: Picard, Star Trek: Short Treks, Star Trek: Starfleet Academy, Star Trek: Lower Decks, Star Trek: Section 31 and Star Trek: Prodigy. There was speculation that Kurtzman s deal would not be renewed this summer around Comic-Con. Though two more seasons of Trek shows were set to release next year, there are no new announced projects. Alex is one of those rare, creative talents who has always understood both the ar
 
-### Lee Majors, Star of The Fall Guy and The Six Million Dollar Man, Dies at 87
-Sun, 13 Dec 2026 15:48:05 +0000 — https://www.thewrap.com/creative-content/tv-shows/lee-majors-dead-the-fall-guy-the-six-million-dollar-man-star/
+### 5 New Shows to Stream This Week on Netflix, Paramount+ and More
+Mon, 14 Dec 2026 21:05:37 +0000 — https://www.thewrap.com/creative-content/tv-shows/new-shows-streaming-this-week-netflix-paramount-december-14-20/
 
-Lee Majors, star of The Fall Guy and The Six Million Dollar Man, died Saturday at the age of 87. A cause of death was not made known. Majors wife Faith confirmed the actor s passing Sunday morning, sharing with People in a statement that he died peacefully while surrounded by love. “Lee and I shared nearly 32 years, she said, and I will always be grateful for our time together and all that we shared. I will cherish those years forever. “Lee’s children join me in thanking everyone who loved him throughout his remarkable life, as well as the generations of fans who supported and admired him throughout his extraordinary career,” she continued. “Plans for a celebration of Lee’s life will be announced in the new year.” Majors wife concluded her statement by noting that the family was deeply grateful for the outpouring of love, prayers and support, but asked that our privacy be respected during this difficult time.” Limited time &ndash; 75% off Cyber Sale Get unlimited access to TheWrap. $ 1 /week $52 billed annually &middot; Ends Dec. 31 Subscribe now Already a subscriber? Sign in Majors was born Harvey Lee Yeary in Wyandotte, Mich., on April 23, 1939, but was adopted by his aunt and uncle and relocated to Kentucky after his mother died in a car accident when he was only 1. His father had died before his birth. Majors originally had aspirations to become a professional football player, but a college injury derailed that dream. He eventually turned to acting, adopting the stage nam
+Despite the year coming to a close, there are still a number of solid TV shows coming out. This week s TV shows, dropping across a number of streamers, include a pair of franchise-expanding spinoffs, a new season of David Letterman s interview series for Netflix, and the next season of Mr. Beast s reality competition series for Prime Video. Whatever kind of show you re looking for, chances are this week will drop something to scratch the itch. Here are five shows to check out on streaming this week. David Letterman for My Next Guest Needs No Introduction (Credit: Netflix) My Next Guest Needs No Introduction Streaming On: Netflix David Letterman s post late-night interview show for Netflix enters its seventh season this Tuesday. Over four episodes, he ll once again sit down with some of the biggest names of the moment. The list this year includes Matt Damon, Julia Roberts, Jimmy Kimmel and Alex Honnold. If you still miss seeing Letterman clips nightly, this show continues to be the perfect way to get a dose of him. Image from Beast Games Season 3 (Photo Credit: Prime Video) Beast Games Streaming On: Prime Video The third season of Beast Games lands on Prime Video this Wednesday, bringing back the massive competition show with a more outlandish showing than ever. This season strives to be the very best as it was largely shot at Rome s Colosseum as people spread across 196 countries compete for the $5 million grand prize. iHeartRadio Y100’s Jingle Ball 2022. (Photo by Jason Koer
 
-### SNL : Pete Hegseth Bursts Into Tears Over Impeachment Fears in Cold Open: I’m Freaking Cooked!
-Sun, 13 Dec 2026 04:45:22 +0000 — https://www.thewrap.com/creative-content/tv-shows/snl-cold-open-colin-jost-pete-hegseth-aziz-ansari-kash-patel-video/
+### Piers Morgan Slams Milwaukee Mosque Shooter Who Named Him an Inspiration: Sniveling Coward
+Mon, 14 Dec 2026 20:51:38 +0000 — https://www.thewrap.com/media-platforms/journalism/piers-morgan-slams-milwaukee-mosque-shooter-manifesto-mention/
 
-Secretary of State Marco Rubio (Marcello Hernández) hosted a Trump-free holiday party at the White House in tonight s Saturday Night Live cold open, which saw Secretary of Defense Pete Hegseth (Colin Jost) burst into tears over fears of being impeached. I dare someone to try to fire me. Even if they put me on trial? No problem, Jost s Hegseth initially said Saturday night. He then pulled a bottle of whiskey out of his pocket, promising, I ll just plead the fifth! The Secretary of Defense went on to dump all of his whiskey into the nearest punch bowl, only to chug all of it to make sure no one drinks it by accident. With his chin stained by the punch s red coloring, Jost s Hegseth subsequently announced, The only DEI I believe in is Driving Everywhere Intoxicated! Moments later, the Trump administration official s macho facade completely crumbled as a round of arrogant laughter morphed into hysterical tears. I m freaking cooked! They re gonna impeach me! he sobbed. They re gonna send me back to Fox News! [On the] weekends! it’s the White House Christmas party pic.twitter.com/n4ctoTUZ9E &mdash; Saturday Night Live (@nbcsnl) December 13, 2026 Jost s Hegseth was not the only noteworthy figure from the Trump administration who made an appearance at Rubio s White House holiday party. HHS Secretary Robert F. Kennedy Jr. (James Austin Johnson) brought some of his world famous fried Grinch to the festivities, while Vice President JD Vance (Jeremy Culhane) was relegated to waiter dutie
+Piers Morgan addressed reports that a man accused of carrying out a deadly attack outside a Milwaukee Islamic center cited him as an inspiration in his manifesto, calling the deceased suspect a “sniveling coward.” On Monday s episode of Piers Morgan Uncensored, the host made good on his promise to address his inclusion in the attacker s manifesto directly. He offered his thoughts and prayers for the families of the victims of this sickening, gutless attack on their place of worship before defending himself from those who jumped on him for inspiring the shooter. “It’s clear from some of the abuse I immediately started receiving on social media that some people took this at face value, Morgan said. They’re assuming I’ve stirred up Muslim hatred or given him some kind of framework for his neo-Nazi, white supremacist hate. Anybody who actually watches or contributes to my show will know this is ridiculous and completely wrong.” “He was a sick, lost, delusional loner who was angered by many things… and died as a coward by attempting to claim many innocent lives.” Piers Morgan responds to the Milwaukee mosque shooter dedicating the horrific attack to him. @piersmorgan pic.twitter.com/TFICsNvk2p &mdash; Piers Morgan Uncensored (@PiersUncensored) December 14, 2026 He added: Not only do I utterly condemn his vile act of terrorism and cowardice, I’ve routinely called out anti-Muslim rhetoric, bigotry and misinformation by politicians, race-baiters and social media trolls on both sides 
 
-### Janet Jackson Defends Justin Timberlake Over 2004 Super Bowl Controversy in His New Documentary
-Sun, 13 Dec 2026 01:19:47 +0000 — https://www.thewrap.com/creative-content/music/janet-jackson-defends-justin-timberlake-super-bowl-documentary/
+### Gore Verbinski Returns to Studio Filmmaking With ‘The Saint’ Reboot at Paramount
+Mon, 14 Dec 2026 20:36:52 +0000 — https://www.thewrap.com/creative-content/movies/the-saint-gore-verbinski-paramount-announced/
 
-More than two decades after their infamous 2004 Super Bowl halftime performance became one of the most scrutinized moments in pop culture, Janet Jackson is making it clear that she believes neither her nor Justin Timberlake deserved the backlash that followed. In a new interview featured in Apple TV s four-part docuseries Timberlake, Jackson opened up on the fallout from the performance and expressed sympathy for Timberlake, who has continued to face criticism over his role in the incident. I feel that Justin was treated very unfairly, very unfair — so was I, Jackson said in the documentary. And you know, the media, as they always will do, they take a story and they run with it. And they ran with it, and it was unfair. He didn t deserve that. Neither did I. And he s still going through it. To this day, he s still going through it and it s not fair, she added. Jackson s comments on the controversy come from the person who experienced the most consequences from what was dubbed Nipplegate. During the Super Bowl XXXVIII halftime show in February 2004, Timberlake pulled away part of Jackson s bust cup from her costume during their performance of Rock Your Body, briefly exposing her breast in front of a massive television audience. The moment quickly became a national controversy, with the phrase wardrobe malfunction entering the cultural lexicon. The singer-actress faced immediate intense public scrutiny and professional repercussions, while Timberlake continued his career with li
+Gore Verbinski, who turned Disney’s “Pirates of the Caribbean” from a beloved theme park attraction into one of the studio’s crown jewels, is returning to big-budget studio filmmaking with an update of “The Saint” for Paramount and producer Lorenzo di Bonaventura. Patrick Aison, who recently wrote “Predator: Badlands,” will pen the script, which will once again be based on the work of British-Chinese writer Leslie Charteris and his character Simon Templar, aka the Saint. A Robin Hood-type figure, Templar was most famously portrayed by Roger Moore in a British television series that ran from 1962 to 1969. Verbinski brought the new pitch to the studio, but plot details are being kept under wraps. No cast is attached at this time, but the role of Simon Templar should be a juicy one. Limited time &ndash; 75% off Cyber Sale Get unlimited access to TheWrap. $ 1 /week $52 billed annually &middot; Ends Dec. 31 Subscribe now Already a subscriber? Sign in Mark Vahradian, and Brad Krevoy are also producing, with Kevin Higgins and Melissa Prophet executive producing. Beyond the British television series from the 1960s, the character appeared in eight films in the late 1930s and early 1940s, with British studio Hammer producing a film in 1953 called “The Saint’s Girl Friday.” In 1997, when every television show from the 1960s seemed to be getting a flashy feature film adaptation (“Mission: Impossible,” “The Addams Family,” “The Brady Bunch,” etc.), “The Saint” returned with Val Kilmer in 
 
-### James Ivory Is Open to a ‘Call Me by Your Name’ Sequel — But He Won’t Be Part of It
-Sun, 13 Dec 2026 00:01:57 +0000 — https://www.thewrap.com/creative-content/movies/james-ivory-call-me-by-your-name-sequel/
+### Christopher Nolan Defends Gen Z as ‘Very Sophisticated Viewers,’ Says Attention Span Concerns Are ‘BS’
+Mon, 14 Dec 2026 20:26:42 +0000 — https://www.thewrap.com/creative-content/movies/christopher-nolan-defends-gen-z-moviegoers/
 
-James Ivory isn t opposed to seeing Call Me by Your Name return to the big screen, however he wants the right filmmaker to take it on. The Oscar-winning screenwriter behind Luca Guadagnino s 2017 romantic coming-of-age drama says he hopes someone with a genuine appreciation for the material will eventually step forward to continue the story. Ivory, however, doesn t envision himself being involved in a potential sequel. I would always hope that somebody would come along who’s a very good director, and has real feeling for that material and for France, and would just jump in there and do it, Ivory told People in an interview published Saturday. If I liked it, if it was a good film, yeah, why not? he said when asked if he d watch a sequel even if he wasn t involved in it. The possibility of continuing the story has been around for years. André Aciman, whose 2007 novel served as the basis for the film, published a follow-up book, Find Me, in 2019. The book follows and adult Elio Perlman and takes place 10 years after Call Me By Your Name, before jumping to 15 and 20 years later. However, a film adaptation of the sequel novel has yet to move forward. Ivory s comments also come as Timothée Chalamet, who portrayed Elio opposite Armie Hammer s Oliver, has expressed reservations about returning to the story. Speaking to Vanity Fair in November, Chalamet acknowledged the difficulty of revisiting a project that holds such a special place in people s hearts. Never say never, but I’ve gro
+Christopher Nolan came to the defense of Gen Z moviegoers and slammed those who are worried about their attention spans. In a conversation with Rolling Stone, The Odyssey director was asked about getting people to come back to theaters – but he thinks they already are there. Nolan wasn t nearly as concerned as others, who think Gen Zers have a diminished attention span because of their phone and have no interest in going to the movie theaters. “I mean if you look at this year, you see tremendous strength in the theatrical experience at all levels of budget, at all different types of films, Nolan said. Young people have always been the largest group of people going to the movies. He added: So there’s always been B.S. of like, ‘Oh, people in their 20s don’t have attention spans, they don’t go to the movies.’ Whatever it is. They just want to look at things on their phone or whatever. But nobody’s looking at the data. Limited time &ndash; 75% off Cyber Sale Get unlimited access to TheWrap. $ 1 /week $52 billed annually &middot; Ends Dec. 31 Subscribe now Already a subscriber? Sign in As Nolan went on, he defended that the data’s always shown that people in their, you know, late teens and early 20s are the highest demographic going to the movies, adding, It’s just the whole business gets suppressed when the companies aren’t investing in that. Two massive movies made by Gen Z creators made major waves in the industry and at the box office in 2026. Kane Parsons, a 20-year-old creat
 
-### The 3 Best Movies to Watch on Hulu This Week
-Sat, 12 Dec 2026 22:00:00 +0000 — https://www.thewrap.com/creative-content/what-to-watch/best-movies-hulu-this-week-dec-13-20/
+### How to Train Your Dragon 2 Moves Up as Universal Pulls The Catch From Slate
+Mon, 14 Dec 2026 20:11:39 +0000 — https://www.thewrap.com/creative-content/movies/how-to-train-your-dragon-2-may-release-date/
 
-The Hulu movies to look into this week show that we re getting closer and closer to Christmas. If you want to get into the festive spirit, there are a growing number of Christmas movies landing on the streamer every day. But maybe you re already over the holidays and want to go back to the horror-tinged month of October or just want to revisit one of the best films from one of the best directors in the business. Whatever mood you re in, we ve got a recommendation for you. Here are the three movies on Hulu you should stream this week. New Line Cinema Home Alone Franchise A number of films in the Home Alone franchise are on Hulu and it s truly the season for it. While the original film gets all the accolades – as it should – more people really should be queuing up Home Alone 2: Lost in New York because it s almost as good and manages to recapture that exact magic while also playing out a young person s dream of traveling alone and being in a hotel room by themselves. No matter which one you try, its impossible to not appreciate the real joy of Christmas when watching these timeless classics. The Prestige (Buena Vista Pictures Distribution) The Prestige It s often Interstellar or The Dark Knight that emerge on top when it comes to discourse on the best Christopher Nolan movie. That just points to the embarrassing fact that not enough people have seen The Prestige. The film follows two rival magicians who go to exceedingly great lengths to one-up the other, to the point that both
+Universal has moved up the release of DreamWorks remake of How to Train Your Dragon 2 to May 21, 2027, taking a release slot ahead of Memorial Day weekend previously held by the Emma Stone/Chris Pine romcom The Catch, which is now undated. The move will put some distance between the live-action/CGI remake and Sony Pictures Animation s Spider-Man: Beyond the Spider-Verse, which is set for release on June 18. The first How to Train Your Dragon remake opened to $84.6 million in June 2025 and grossed $262.9 million domestically and $636 million worldwide, more than any of the animated HTTYD films before adjusting for inflation. Starring Mason Thames as Hiccup and Gerard Butler as Stoick, with Cate Blanchett reprising her role from the animated films as Valka, How to Train Your Dragon 2 will now go up against Warner Bros. original animated film Bad Fairies, starring Cynthia Erivo. It will also look to build family interest and earn a strong second weekend during the Memorial Day frame, when Disney/Lucasfilm s Star Wars: Starfighter opens. The Catch, directed by Dave McCary and starring Stone, Pine, Druski, Ashley Padilla, Tim Robbins and Sissy Spacek, filmed in New York this past summer, with plot details still under wraps. Studio insiders tell TheWrap that Universal is searching for a new release date for the film. The post How to Train Your Dragon 2 Moves Up as Universal Pulls The Catch From Slate appeared first on TheWrap .
 
-### Rosie O Donnell Returns to New York After Leaving US Following Trump s Reelection
-Sat, 12 Dec 2026 21:44:51 +0000 — https://www.thewrap.com/media-platforms/politics/rosie-odonnell-returns-to-us-after-ireland-move/
+### ‘Big Brother’ Secures Radford Studio Home Through 2028 After Netflix Sale Exclusive
+Mon, 14 Dec 2026 20:00:00 +0000 — https://www.thewrap.com/creative-content/tv-shows/big-brother-cbs-filming-location-radford-studios-netflix-sale/
 
-Rosie O’Donnell has moved back to the US, nearly two years after leaving for Ireland in the wake of President Donald Trump s return to the White House. The actress-comedian announced her return on Friday in a TikTok video , saying, “Well, everybody, made it back to New York City. Can you believe that?” O’Donnell also told her followers that she intended to stay. The move also brings her closer to her children and grandchildren, whom, when asked by a commenter, she identified as the reason behind her decision to leave Ireland. O’Donnell, who relocated overseas with her youngest child, Clay, in early 2025, said she was happy to be back among friends and family. She also acknowledged that readjusting to life in the United States was taking some time. The move marks a significant change for O’Donnell, who had previously suggested that returning to the United States would depend on the country s political direction and protections for its citizens. “When you know it is safe for all citizens to have equal rights there in America, that’s when we will consider coming back,” she said . O’Donnell first publicly confirmed her move to Ireland in March 2025, explaining that Trump s reelection had contributed to her decision to leave. Her concerns were also tied to Trump s longstanding public feud with the comedian, which dates back to her time on The View. O’Donnell has repeatedly criticized the president, while Trump has frequently singled her out in public comments and on Truth Social. 
+The “Big Brother” house is staying put at the Radford Studio lot, following the historic filming hub’s sale to Netflix. CBS reached an agreement to keep the long-running competition series in its Los Angeles home through Seasons 29 and 30, which are set to air in 2027 and 2028, TheWrap can reveal exclusively. Whether the show would remain at the studio loomed large as Radford went on sale and eventually into a foreclosure auction, where a group of lenders led by Goldman Sachs took back the 55-acre lot. Netflix closed its acquisition of the studio lot in November for $380 million — a fraction of the $1.85 billion paid by Hackman Capital Partners in 2021. The deal comes after “Big Brother” reached its 1,000th episode during Season 28 on CBS, gathering 14.8 billion minutes watched, a 9% increase from last summer, and averaging 5.1 million viewers in seven-day multiplatform viewing, up 8% year over year. The summertime series, hosted by Julie Chen Moonves, follows a group of sequestered strangers living together under constant video surveillance, competing for a life-changing cash prize in real time. Everything that happens inside the house streams live on Paramount+ and Pluto TV, with edited footage airing throughout the week. “Big Brother” also earned two Guinness World Record titles with Season 28: Most Episodes of a Primetime TV Series and Most Episodes of a Competitive Reality TV Series. Production has been based at the Radford Studio Center since the show’s premiere in 2000
 
-### Al Leong, ‘Die Hard’ and ‘Lethal Weapon’ Actor, Dies at 74
-Sat, 12 Dec 2026 20:31:46 +0000 — https://www.thewrap.com/creative-content/movies/al-leong-dies-die-hard-lethal-weapon-actor-was-74/
+### ‘RuPaul’s Drag Race’ Alum Willam Belli Calls Out ‘Homophobia’ After YouTube Removes Longtime Account
+Mon, 14 Dec 2026 19:42:18 +0000 — https://www.thewrap.com/culture-lifestyle/culture/willam-belli-youtube-account-removed-slams-homophobia/
 
-Al Leong, the martial artist and stunt performer whose memorable appearances as villains in some of Hollywood’s biggest action movies, has died. He was 74. Leong died on Thursday at a medical facility in Burbank, California, from complications related to a recent stroke, a family spokesperson confirmed to The Hollywood Reporter . Although he frequently appeared in supporting roles, Leong made a lasting impression on audiences throughout the 80s and ’90s, becoming a familiar face in action films led by some of Hollywood’s biggest stars. His distinctive appearance, martial arts expertise and knack for memorable fight sequences helped establish him as a go-to performer for filmmakers looking to bring their villains and henchmen to life. Among his best-known appearances was his portrayal of Uli, one of Hans Gruber’s henchmen in 1988’s Die Hard, and as Endo in Richard Donner’s Lethal Weapon, playing a henchman working for Gary Busey’s Mr. Joshua. Leong also took a comedic turn as Genghis Khan in 1989’s Bill & Ted’s Excellent Adventure, starring Keanu Reeves and Alex Winter. His other film credits included John Carpenter’s Big Trouble in Little China and They Live, as well as Death Warrant, Double Impact, Rapid Fire and Escape From L.A. Leong also worked as a stunt performer on movies including The Golden Child, Last Action Hero, Mortal Kombat, Godzilla and Daredevil. Born Albert Leong in St. Louis, Missouri, on Sept. 30, 1952, he moved to Los Angeles with his family when he was 10
+Willam Belli, the RuPaul s Drag Race alum and star of The Mob, claimed to be the target of homophobia after his YouTube account was banned over a “sex and nudity” claim. Anyone know somebody at @youtube who can use their power for good? the popular drag performer wrote on Instagram Monday, alongside a screenshot of the message from YouTube. I have been a YouTuber 17 years and I don’t put out anything that doesn’t go thru all the proper checks with the channel. He added: Homophobia is real and this past week I’d been getting flagged with 18+ warnings for content over a decade old. This is feels like a gut punch. DM me if anyone can help. Per the message from YouTube, Belli was told that his content had been “reviewed” and that “severe or repeated violations” of the company’s “sex and nudity policy” had been found. Limited time &ndash; 75% off Cyber Sale Get unlimited access to TheWrap. $ 1 /week $52 billed annually &middot; Ends Dec. 31 Subscribe now Already a subscriber? Sign in “Because of this, we have removed your channel from YouTube,” the statement continued. “We know this is probably upsetting news, but it’s our job to make sure that YouTube is a safe place for all. If we think a channel violates our policies, we take it down to protect other users on the platform – but if you believe we’ve made the wrong call, you can appeal this decision.” View this post on Instagram A post shared by WILLAM (@willam) Belli s channel was reinstated later Monday following a review by Yo
 
 ## Collider
 
-### The BBC’s New ‘Shrinking’ Replacement Officially Sets 2027 Release Date
-Sun, 13 Dec 2026 19:30:12 GMT — https://collider.com/better-later-bbc-release-date-january-2027/
+### Disney's Better Harry Potter Replacement Officially Scores 700M+ Minutes Watched in Just 1 Week
+Mon, 14 Dec 2026 21:34:59 GMT — https://collider.com/percy-jackson-season-3-711-million-minutes-watched-nielsen-numbers/
 
-Of all the acclaimed British comedies from this century, it's hard to find any as popular and influential as the iconic British sitcom Gavin and Stacey . From the first phone call between Gavin ( Mathew Horne ) and Stacey ( Joanna Page ) to the final snapshot of the wedding we'd all been waiting for, Gavin & Stacey defined an era of comedy across the pond and broke records in the process.
+Fans around the world are waiting for the debut of HBO ’s Harry Potter series on Christmas Day, but there’s been another show filling the gap ahead of its arrival. In the last few years, Disney has continued its run as one of the biggest entertainment conglomerates in the world, and not just because it owns popular IPs like Marvel and Star Wars. The studio also recently greenlit a Prison Break reboot, which leading star Emily Browning recently confirmed to Collider has already wrapped filming . There’s no word yet on when the show will be released, but a mid-to-late 2027 window seems likely. Closing out the year for Disney on streaming has been the third season of Percy Jackson and the Olympians , the YA series inspired by the beloved novels by Rick Riordan .
 
-### Johnny Depp’s New Fantasy Hit Officially Defeats His Sci-Fi Classic
-Sun, 13 Dec 2026 19:00:12 GMT — https://collider.com/johnny-depp-ebenezer-overtakes-edward-scissorhands-box-office-removed-from-800-theaters/
+### 29 Years Later, ‘Pirates of the Caribbean’ Director Revives a Forgotten Spy Franchise
+Mon, 14 Dec 2026 21:21:15 GMT — https://collider.com/the-saint-reboot-gore-verbinski-val-kilmer-paramount/
 
-Nearly a month into its theatrical release, Johnny Depp 's comeback vehicle, Ebenezer , has overtaken one of his earliest box-office hits. Depp, who spent nearly a decade on the sidelines of the mainstream industry due to his personal legal issues, has made a splashy return . Not only has Ebenezer emerged as a box-office hit, but it has also earned praise from general audiences. All of this seems to suggest that crowds aren't particularly bothered by the star's personal battles and that they had been looking forward to watching him in one of his trademark eccentric roles.
+A gentleman thief and spy who predates James Bond is headed back to the big screen, with the director who steered Pirates of the Caribbean out of dry dock over two decades ago. Gore Verbinski is taking the reins of a franchise that stretches back decades in a new reboot movie for Paramount.
 
-### Apple TV's 2-Season Sci-Fi Thriller Is the Perfect Holiday Escape
-Sun, 13 Dec 2026 18:58:12 GMT — https://collider.com/severance-apple-tv-sci-fi-thriller-perfect-holiday-escape/
+### Prime Video’s Very R-Rated Sci-Fi Series Is Officially IMDb’s Biggest Show of 2026
+Mon, 14 Dec 2026 21:15:12 GMT — https://collider.com/the-boys-biggest-series-of-2026-imdb/
 
-The holidays can be such an overwhelming time. There's so much pressure to buy the perfect presents, spend time with family and friends, and get in the festive spirit . One of the most challenging aspects of this time of year is the holiday cheer that can end up feeling pretty stifling, which might have you searching for a TV binge that will allow you to completely immerse yourself in another world . Luckily, there's one brilliant Apple TV hit that offers the perfect escape and is ideal for binge-watching this holiday season .
+Tales of superheroes have always found a way to succeed in the minds of its human audiences. From Perseus in ancient myths to Superman in the modern day , heroes always find a way to appeal to us. Superman's home, the DCU, might not have Marvel's glowing box office success rates, but it certainly does not lack in quality and competent heroes . As part of a revamp push, the DCU premiered the first season of its superhero series, Lanterns , earlier this year.
 
-### ‘Game of Thrones’ Star’s New War Movie Officially Removed From 1,100
-Sun, 13 Dec 2026 18:30:12 GMT — https://collider.com/drummer-boy-angel-studios-box-office-theater-loss-december-2026/
+### 'Bridgerton' Meets 'Reign' in Netflix’s New 8-Part Royal Romance
+Mon, 14 Dec 2026 21:12:12 GMT — https://collider.com/bridgerton-replacement-netflix-romance-the-palace-of-secrets/
 
-When Christian music duo for KING + COUNTRY recorded their own version of "The Little Drummer Boy," they probably didn't anticipate that they'd eventually end up making a movie set during the American Revolutionary War . The music video for the song, which incorporated elements of that particular period in American history, prompted quite a few people to ask whether there was a movie in the works.
+Since its record-breaking first season in 2020, Bridgerton has become a consistent streaming phenomenon on Netflix. With the perfect blend of romance, drama and sex set in the Regency era, Bridgerton has become one of Netflix's most beloved and successful franchises. And as Season 5 gets ready to release sometime in early 2027, a new Netflix series might be coming for the same audience.
 
-### 45 Years Later, William Shatner’s Most Beloved Star Trek Movie Returns to Theaters
-Sun, 13 Dec 2026 18:01:12 GMT — https://collider.com/star-trek-2-wrath-of-khan-directors-cut-theatrical-release-2027/
+### The 8 Most Exciting Thriller Movies of All Time, Ranked
+Mon, 14 Dec 2026 20:41:12 GMT — https://collider.com/thriller-movies-most-exciting-all-time-ranked/
 
-2026 was Star Trek 's 60th anniversary, and a number of the franchise's most popular cinematic entries returned to the big screen for the occasion. If you missed the most-acclaimed Star Trek movie of all in its big-screen encore, however, you're in luck: Fathom Entertainment doesn't believe in the no-win scenario. The movie that saved the franchise is coming back to theaters, and you won't have to go around the moons of Nibia, the Antares maelstrom, or Perdition's flames to see it again.
+What makes a thriller film truly exciting? As the history of filmmaking has proven time and again, some of the best thrillers ever made in cinema rely on high suspense, stakes, and a constant sense of anticipation to get the audience on the edge of their seats. Rather than sudden surprises and shocks (like most horror films do), well-made thriller films rely on raising dread, stretching the tension, and playing with the idea of what can happen next.
 
-### Paramount’s 2-Part Crime Masterpiece Officially Loses Top Streaming Spot
-Sun, 13 Dec 2026 17:30:12 GMT — https://collider.com/dexter-resurrection-season-2-pulled-from-paramount-plus-top-10/
+### Marvel’s ‘Daredevil: Born Again’ Returns With a First Look at Its Final Season
+Mon, 14 Dec 2026 20:40:18 GMT — https://collider.com/daredevil-born-again-season-3-first-look-charlie-cox-final-season/
 
-20 years ago, when Showtime debuted the first ever episode of Dexter starring Michael C. Hall , it was impossible to predict that the show would go on to become what it has today. After eight successful seasons over as many years, Dexter returned in 2021 with the controversial sequel series, Dexter: New Blood , which was canceled after only one season.
+2026 marks one of the MCU's biggest theatrical years in a while, between Spider-Man: Brand New Day breaking box office records and the first massive crossover event since Endgame in 2019, Avengers: Doomsday , releasing this week. However, Disney's superheroic efforts on the small screen have also thrived. The year kicked off with the breakout hit Wonder Man earning some of the highest praise for an MCU show in a while and eventually becoming the first series in the franchise since WandaVision to earn an acting Emmy nomination for Yahya Abdul-Mateen II 's starring role. Both X-Men '97 Season 2 and VisionQuest also dazzled critics and audiences, the former getting secured through Season 4 while the latter closed out the WandaVision trilogy. Not to be forgotten is the Man Without Fear, who not only returned for Daredevil: Born Again Season 2, but has also been preparing his next chapter in Hell's Kitchen.
 
-### The Hunger Games Prequel Overtakes Dune Sequel Despite Losing 600 Theaters
-Sun, 13 Dec 2026 17:15:12 GMT — https://collider.com/sunrise-on-the-reaping-dune-part-two-domestic-box-office/
+### 3 Best Movies on Netflix This Week (Dec 14-18)
+Mon, 14 Dec 2026 20:19:12 GMT — https://collider.com/best-netflix-movies-watch-week-december-14-2026/
 
-After a three-week reign atop the box-office charts, The Hunger Games: Sunrise on the Reaping surrendered the number-one spot to this week's new release, Zero A.D.: The Birth of Christ . The biblical drama will serve as counter-programming next week, when Avengers: Doomsday and Dune: Part Three dominate the market. The upcoming films are expected to drive domestic box-office business to record-breaking heights, perhaps past the $500 million mark.
+The biggest date on the movie calendar is upon us. This week, both Avengers: Doomsday and Denis Villeneuve 's Dune: Part Three will debut in theaters in a double feature lovingly dubbed Dunesday . Already, both films have made box office history, with Marvel's latest breaking the record for advance ticket sales and Dune: Part 3 breaking the London BFI IMAX's first-day ticket record. But although these two films are sure to dominate the conversation, there's still much more to be enjoyed on screens this week. With that in mind, here's a look at three movies you should stream on Netflix .
 
-### Jimmy Stewart Made His Directorial Debut With CBS’ Western Take on ‘A Christmas Carol’
-Sun, 13 Dec 2026 16:54:12 GMT — https://collider.com/jimmy-stewart-cbs-western-christmas-carol/
+### Ben Stiller’s ‘Focker In-Law’ Officially Removed From More Than 100 Theaters
+Mon, 14 Dec 2026 20:15:12 GMT — https://collider.com/ben-stiller-focker-in-law-removed-from-134-theaters/
 
-Not that we're complaining, but It’s a Wonderful Life has made it impossible to separate Jimmy Stewart from the holidays. Perhaps the only other annual tale that vies for dominance is A Christmas Carol . But what happens when you put them together? Well, General Electric Theater answered this question back in 1957 when the CBS program — hosted by none other than Ronald Reagan — gave Stewart the chance to not just star in an episode but to craft it himself. The result was “The Trail to Christmas,” a standalone, half-hour Western that doubled as the Hollywood legend's directorial debut. As the first of two television endeavors helmed by Jimmy Stewart, it's a piece of forgotten film history perfect for the holidays — that is, if you can find it.
+Robert De Niro was coming off the one-two punch of Goodfellas and Cape Fear when Ariana Grande was born. Together with Ben Stiller , their collective appeal has helped push their new movie, Focker In-Law , to three different generations of moviegoers. The legacy comedy sequel was released to mixed reviews but positive audience reception two weeks ago, which means that it will enter its third week of release with an adjusted theater count. Movies released during the holidays tend to have longer legs, which is why Focker In-Law will continue to serve as counter-programming in the coming weeks.
 
-### 'Ink's Jack O’Connell Has the Perfect Question for Rupert Murdoch: "Do You Like 'Succession'?"
-Sun, 13 Dec 2026 16:31:01 GMT — https://collider.com/jack-o-connell-guy-pearce-ink-rupert-murdock-netflix-danny-boyle/
+### Jeffrey Dean Morgan Officially Moves on From ‘Dead City’ With New ‘Walking Dead’ Series
+Mon, 14 Dec 2026 19:46:17 GMT — https://collider.com/the-walking-dead-negan-solo-spinoff-jeffrey-dean-morgan-western/
 
-After 28 Years Later and 28 Years Later: The Bone Temple , Oscar-winning filmmaker Danny Boyle reunites with Jack O’Connell for an adaptation of playwright James Graham ’s Ink for a sensational look at how media mogul Rupert Murdoch spun Britain’s worst-selling newspaper, The Sun, into its most lucrative.
+If you'd told anybody watching the seventh season premiere of The Walking Dead back in 2016 that we'd still be following Negan's story ten years later, they'd probably have been quite horrified at the prospect. What's been particularly interesting about watching Jeffrey Dean Morgan over the last few years is that, for all the good things Negan has done since his days with the Saviors, we're never allowed to forget what he's capable of . Putting him alongside Lauren Cohan 's Maggie in The Walking Dead: Dead City was a pretty smart way of ensuring that. Unfortunately, we've now seen the last of that particular show, but Morgan isn't done with Negan just yet.
 
-### Jim Caviezel’s New Biblical Epic Officially Dethrones ‘Sunrise on the Reaping’ in Box Office Debut
-Sun, 13 Dec 2026 16:15:12 GMT — https://collider.com/zero-ad-sunrise-on-the-reaping-box-office-debut/
+### AMC Finally Confirms the Fate of ‘The Walking Dead: Dead City’
+Mon, 14 Dec 2026 19:37:39 GMT — https://collider.com/the-walking-dead-dead-city-cancelled-season-4-amc/
 
-After spending three weeks at the top of the box office , The Hunger Games: Sunrise on the Reaping surrendered the number-one spot to Zero A.D.: The Birth of Christ . The biblical drama concludes an ambitious year for Angel Studios, the indie distributor specializing in faith-based films. This year, Angel attempted to expand into the mainstream with movies such as Runner and Angel and the Badman . But the studio is ending the year with its bread and butter, a religious counter-programmer that will likely continue performing even against the megawatt competition coming its way .
+From humble beginnings as Robert Kirkman , Tony Moore , and Charlie Adlard 's black-and-white comic book, The Walking Dead has evolved into a pop culture juggernaut, with the franchise's original TV adaptation spreading and mutating into a shambling horde of spin-offs. Currently, there are two series still walking: Daryl Dixon and Dead City . The former is set to take its final walk in 2027, but where does that leave Dead City ?
 
