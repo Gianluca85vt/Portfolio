@@ -32,6 +32,11 @@ the whole write-up.
 
 ## Why the sketch comes second
 
+<figure>
+  <img src="/img/blog/helldivers-2-concept-art-blender-blockout/shot-02.jpg" loading="lazy" width="1440" height="810" alt="" />
+  <figcaption>Arrowhead Game Studios, via the official Steam page</figcaption>
+</figure>
+
 Look at what Forsgren is deciding in that first pass: scale reference,
 materials, shape language. All three live in space. A drawing can be wrong about every one of them and still look terrific —
 that is most of what drawing *is*, a controlled lie about volume that reads
