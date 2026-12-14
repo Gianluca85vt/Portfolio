@@ -46,6 +46,11 @@ World Heritage site with a living community attached to it.
 
 ## The statues you agree not to light
 
+<figure>
+  <img src="/img/blog/wild-horse-nine-real-moai-rapa-nui/shot-02.jpg" loading="lazy" width="1440" height="810" alt="" />
+  <figcaption>Ahu Tongariki, Rapa Nui — photographs by Ian Sewell (2006, CC BY 2.5) and Chmouel (CC BY-SA 3.0), via Wikimedia Commons. Searchlight's own stills for the film are at press.searchlightpictures.com/wild-horse-nine; that host is not reachable from this session, so no studio asset was requested.</figcaption>
+</figure>
+
 Before anything was shot, the production sat down with Ma'u Henua and settled
 terms: timetables, which camera positions were available, which ground could and
 could not be crossed. Community representatives were present during filming.
