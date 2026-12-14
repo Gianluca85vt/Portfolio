@@ -1,0 +1,49 @@
+[
+  { "id": "who-i-am", "kind": "lower",
+    "name": "Gianluca Scattarella",
+    "role": "3D Environment & Technical Artist",
+    "handle": "gianlucascattarella.it — Backdrop, every Monday" },
+
+  { "id": "the-ledger", "kind": "bars", "title": "ONE WEEK, THREE NUMBERS",
+    "rows": [
+      { "label": "Witcher 4 wishlists, under 24h", "value": 1000000, "display": "1,000,000" },
+      { "label": "GTA 6 album units, week one", "value": 165000, "display": "165,000" },
+      { "label": "Modders added to credits", "value": 18, "display": "18" }
+    ],
+    "note": "Wishlists are CD Projekt's own figure, across every storefront at once, with no per-store breakdown. Album units via Billboard. The third bar is drawn at its real scale." },
+
+  { "id": "what-converts", "kind": "compare", "title": "WHAT CONVERTS, AND WHEN",
+    "left": "A cast reveal", "right": "A built world",
+    "rows": [
+      ["Shows before the game exists", "Pays only once it all runs"],
+      ["One contract, one session", "Four years, hundreds of people"],
+      ["Announced by whoever bought it", "Absorbed by whoever is downstream"]
+    ],
+    "note": "Both are real spends. On a schedule they behave nothing alike." },
+
+  { "id": "who-they-find", "kind": "beats", "title": "WHO THE INSTRUMENTS FIND",
+    "items": ["The publisher", "The famous", "Whoever shipped", "Nobody else"],
+    "note": "Awards track whoever shipped. Charts track whoever is famous. Neither was built to find the person who solved the problem." },
+
+  { "id": "the-last-stage", "kind": "timeline", "title": "WHERE THE NAMES GET DECIDED",
+    "stages": ["Concept", "Model", "Texture", "Rig", "Light", "Ship", "Credits"],
+    "markAt": 6, "markLabel": "Typed by hand",
+    "note": "Every stage before this one leaves a record in source control. This one is assembled from memory, late, by someone with four other jobs." },
+
+  { "id": "who-falls-out", "kind": "beats", "title": "WHO FALLS OUT OF THE ROLL",
+    "items": ["Contractors", "Early leavers", "Outsourcers", "Tool authors"],
+    "note": "Outsourcing partners get one line with a company name on it. Patch 2.51 is this week's exception, and it took somebody deciding." },
+
+  { "id": "two-routes", "kind": "compare", "title": "TWO WAYS TO GET NAMED",
+    "left": "MobyGames, September", "right": "Patch 2.51, December",
+    "rows": [
+      ["$14.99 a month to claim your own", "A line in a text file"],
+      ["You chase the credit", "The studio writes it"],
+      ["Sold to an industry shedding jobs", "Shipped with no announcement"]
+    ],
+    "note": "Three months apart. Same problem. One of them has a price list." },
+
+  { "id": "the-line", "kind": "statement",
+    "text": "A famous name arrives attached to an invoice, which is why it never gets forgotten.",
+    "attribution": "Architectures of the Void — the Monday editorial" }
+]
