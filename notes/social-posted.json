@@ -1959,5 +1959,10 @@
     "at": "2026-12-14T19:46:43.616Z",
     "facebookError": "1098893486828059/feed -> HTTP 400 Error validating access token: The session has been invalidated because the user changed their password or Facebook has changed the session for security reasons.",
     "bluesky": "at://did:plc:jphedra6dqvi3ylpnenvbsch/app.bsky.feed.post/3n4npanthsq2f"
+  },
+  "spyro-realm-beyond-two-year-open-world": {
+    "at": "2026-12-15T07:25:03.636Z",
+    "facebookError": "1098893486828059/feed -> HTTP 400 Error validating access token: The session has been invalidated because the user changed their password or Facebook has changed the session for security reasons.",
+    "bluesky": "at://did:plc:jphedra6dqvi3ylpnenvbsch/app.bsky.feed.post/3n4owbeaxzh2u"
   }
 }
