@@ -1,0 +1,24 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1200 900" width="1200" height="900">
+  <defs>
+    <linearGradient id="bg" x1="0" y1="0" x2="0.6" y2="1">
+      <stop offset="0%" stop-color="#18011F"/>
+      <stop offset="100%" stop-color="#1F6F8B"/>
+    </linearGradient>
+  </defs>
+  <rect width="1200" height="900" fill="url(#bg)"/>
+  <g fill="none" stroke="#7FD4E8" stroke-opacity="0.30" stroke-width="3">
+    <path d="M110 300 L250 268 L300 360 L180 400 Z"/>
+    <path d="M300 360 L440 322 L500 418 L370 462 Z"/>
+    <path d="M500 418 L640 378 L706 478 L568 520 Z"/>
+    <path d="M706 478 L848 436 L920 540 L774 580 Z"/>
+  </g>
+  <g fill="none" stroke="#FFD166" stroke-opacity="0.8" stroke-width="2">
+    <path d="M870 300 L950 282 L978 330 L900 350 Z"/>
+    <path d="M978 330 L1058 312 L1086 360 L1006 380 Z"/>
+  </g>
+  <text x="90" y="140" fill="#FFFFFF" font-family="Helvetica,Arial,sans-serif" font-size="38" font-weight="700" letter-spacing="6">ZIBRAGDS 1.0</text>
+  <text x="90" y="250" fill="#FFFFFF" font-family="Helvetica,Arial,sans-serif" font-size="150" font-weight="700">No export</text>
+  <text x="90" y="360" fill="#FFD166" font-family="Helvetica,Arial,sans-serif" font-size="56" font-weight="700">Houdini &#8594; Unreal</text>
+  <text x="90" y="432" fill="#FFFFFF" fill-opacity="0.78" font-family="Helvetica,Arial,sans-serif" font-size="34">Rigid bodies stored as transforms, not geometry</text>
+  <text x="90" y="830" fill="#FFFFFF" fill-opacity="0.55" font-family="Helvetica,Arial,sans-serif" font-size="28" letter-spacing="3">BACKDROP</text>
+</svg>

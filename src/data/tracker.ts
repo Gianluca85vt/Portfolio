@@ -35,6 +35,30 @@ export type TrackedRelease = {
 
 export const tracker: TrackedRelease[] = [
   {
+    tool: 'ZibraGDS',
+    maker: 'Zibra AI',
+    version: '1.0',
+    status: 'stable',
+    date: '2026-12-04',
+    changed: [
+      'Compress and Decompress nodes now run inside Houdini, reading and writing the .gdsm format, so a sequence compressed in the graph plays back in Unreal Engine without a separate export step.',
+      'Rigid-body pieces can be stored as transforms rather than as repeated geometry, which is how an RBD solve behaves in the first place and cuts what a destruction cache costs on disk.',
+      'Zibra quotes up to 5x faster compression and 3x faster decompression than version 0.7, and up to 92% off animated geometry.',
+    ],
+    watch: [
+      'Windows only, on both the Houdini and Unreal sides, which rules out Linux render farms.',
+      'The Unreal plugin covers 5.3 to 5.8 and the Houdini plugin covers Houdini 20 to 22; no UE6 path has been stated.',
+      'Licensing is per seat, and the speed and ratio figures are vendor-reported rather than independently measured.',
+      'Forward compatibility of .gdsm files is a vendor promise attached to the LTS badge, not a demonstrated property.',
+      'Sources disagree on the release date: CG Channel puts the Windows launch at 4 December 2026, while Zibra announced it on 11 December.',
+    ],
+    piece: '/blog/zibragds-1-0-houdini-unreal-no-export/',
+    sources: [
+      { label: '80 Level', url: 'https://80.lv/articles/zibragds-1-0-tackles-the-handoff-between-houdini-and-unreal-engine/' },
+      { label: 'CG Channel', url: 'https://www.cgchannel.com/2026/12/film-quality-simulation-in-real-time-zibragds-1-0-debuts-at-siggraph-asia/' },
+    ],
+  },
+  {
     tool: 'Substance 3D Painter',
     maker: 'Adobe',
     version: '12.2',
