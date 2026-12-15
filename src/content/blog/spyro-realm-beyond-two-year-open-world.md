@@ -38,6 +38,11 @@ this I find persuasive.
 
 ## What 2018 already paid for
 
+<figure>
+  <img src="/img/blog/spyro-realm-beyond-two-year-open-world/shot-02.jpg" loading="lazy" width="1440" height="810" alt="" />
+  <figcaption>Toys For Bob / Activision, via the official Steam page</figcaption>
+</figure>
+
 Toys For Bob shipped the Spyro Reignited Trilogy in 2018 — three games remade
 and packaged together. Remaking three games forces a studio to settle every
 question about what a modern Spyro looks like: how the proportions work when
