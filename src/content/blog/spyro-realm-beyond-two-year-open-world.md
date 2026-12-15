@@ -19,7 +19,6 @@ artistView:
   misses:
     - "Draw distance: free flight removes every cheap occluder, so the long shots in the trailer are exactly where an LOD swap or a pop-in will show first."
     - "Scale reads: the trailer keeps Spyro fairly large in frame and rarely shows him small against a full vista, which is the hardest case for a world this saturated."
-draft: true
 ---
 
 Two years and a bit. That is how long Toys For Bob says it spent building an
