@@ -36,6 +36,11 @@ it.
 
 ## What 1.0 puts in the graph
 
+<figure>
+  <img src="/img/blog/zibragds-1-0-houdini-unreal-no-export/shot-02.jpg" loading="lazy" width="1440" height="810" alt="" />
+  <figcaption>Creative Commons photographs of controlled demolition, via Wikimedia Commons</figcaption>
+</figure>
+
 Two new nodes, Compress and Decompress, reading and writing Zibra's `.gdsm`
 format. A sequence compressed in Houdini plays back in Unreal Engine without a
 separate export, which means the cache stops being a folder on a share and
