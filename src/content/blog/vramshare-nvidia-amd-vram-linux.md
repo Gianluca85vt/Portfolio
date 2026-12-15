@@ -3,7 +3,7 @@ title: "VRAMShare: Nvidia and AMD swap VRAM on Linux"
 date: 2026-12-15
 category: Tech
 excerpt: An RTX 3080 and a Radeon RX 6800 XT read each other's memory directly. The project's own notes list where that runs slower than system RAM.
-cover: /img/blog/vramshare-nvidia-amd-vram-linux/cover.svg
+cover: /img/blog/vramshare-nvidia-amd-vram-linux/shot-01.jpg
 sources:
   - outlet: Tom's Hardware
     url: https://www.tomshardware.com/pc-components/gpus/devs-open-source-program-lets-nvidia-and-amd-gpus-share-vram-directly-in-one-pc-rtx-3080-and-radeon-rx-6800-xt-train-an-ai-model-20-percent-faster-by-skipping-system-ram-using-vramshare
@@ -33,6 +33,11 @@ own README and its AMD page, which are unusually frank about where the thing
 loses.
 
 ## The mechanism is a dma-buf, and CUDA is not invited
+
+<figure>
+  <img src="/img/blog/vramshare-nvidia-amd-vram-linux/shot-02.jpg" loading="lazy" width="1440" height="810" alt="" />
+  <figcaption>ASUS ROG Strix GeForce RTX 3080, via Wikimedia Commons</figcaption>
+</figure>
 
 One opt-in option in `nvidia-drm` lets the Nvidia driver import another device's
 memory as a dma-buf. A small GPL-2 kernel module does the same job on the AMD
