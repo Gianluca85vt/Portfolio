@@ -1,0 +1,10 @@
+{
+  "slug": "vramshare-nvidia-amd-vram-linux",
+  "urls": [
+    "https://commons.wikimedia.org/wiki/Special:FilePath/ASUS_ROG_STRIX-RTX3080-O10G-Gundam_20210131.jpg",
+    "https://upload.wikimedia.org/wikipedia/commons/2/2e/ASUS_ROG_STRIX-RTX3080-O10G-Gundam_20210131.jpg"
+  ],
+  "credit": "ASUS ROG Strix GeForce RTX 3080, via Wikimedia Commons",
+  "comparison": false,
+  "notes": "No Steam page and no manufacturer press asset reachable from the writer's proxy: amd.com and techpowerup.com both failed to resolve, and the Commons API and upload.wikimedia.org are blocked here too. Both URLs point at the same Commons file, which a category page confirmed exists at 2800x1575. The Special:FilePath form is first because it redirects without needing the md5 path; the direct form is the computed fallback. No youtubeId: searches for a VRAMShare video found nothing, and the only GPU-memory-sharing demo on YouTube is for nvshare, a different project."
+}

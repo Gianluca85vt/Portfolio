@@ -1,0 +1,31 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1200 900" width="1200" height="900" role="img" aria-label="VRAMShare lets Nvidia and AMD cards read each other's memory on Linux, at 2.9 GB/s against 912 GB/s of local VRAM">
+  <defs>
+    <linearGradient id="bg" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0%" stop-color="#18011F"/>
+      <stop offset="55%" stop-color="#2C1247"/>
+      <stop offset="100%" stop-color="#7621B0"/>
+    </linearGradient>
+    <linearGradient id="accent" x1="0" y1="0" x2="1" y2="0">
+      <stop offset="0%" stop-color="#B600A8"/>
+      <stop offset="100%" stop-color="#7621B0"/>
+    </linearGradient>
+  </defs>
+
+  <rect width="1200" height="900" fill="url(#bg)"/>
+
+  <!-- faint PCIe lane grid -->
+  <g stroke="#FFFFFF" stroke-opacity="0.05" stroke-width="2">
+    <path d="M0 180H1200M0 360H1200M0 540H1200"/>
+    <path d="M240 0V900M480 0V900M720 0V900M960 0V900"/>
+  </g>
+
+  <text x="80" y="140" font-family="Inter, Helvetica, Arial, sans-serif" font-size="30" font-weight="600" fill="#C9A6E8" letter-spacing="4">VRAMSHARE &#183; NVIDIA + AMD, ONE PC</text>
+
+  <text x="80" y="320" font-family="Inter, Helvetica, Arial, sans-serif" font-size="168" font-weight="800" fill="#FFFFFF">912 GB/s</text>
+  <text x="80" y="450" font-family="Inter, Helvetica, Arial, sans-serif" font-size="96" font-weight="700" fill="#C9A6E8">vs 2.9 over PCIe</text>
+
+  <rect x="80" y="500" width="460" height="8" fill="url(#accent)"/>
+
+  <text x="80" y="596" font-family="Inter, Helvetica, Arial, sans-serif" font-size="44" font-weight="500" fill="#E6D6F5">what borrowed VRAM costs</text>
+  <text x="80" y="656" font-family="Inter, Helvetica, Arial, sans-serif" font-size="44" font-weight="500" fill="#E6D6F5">to read: about 314x</text>
+</svg>
