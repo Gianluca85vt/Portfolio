@@ -33,6 +33,11 @@ survives when a company does not publish the thing itself.
 
 ## What the document actually blocks
 
+<figure>
+  <img src="/img/blog/nintendo-eshop-rules-asset-reuse-january/shot-01.jpg" loading="lazy" width="1440" height="810" alt="" />
+  <figcaption>PantheraLeo1359531, CC BY 4.0, via Wikimedia Commons</figcaption>
+</figure>
+
 Nintendo frames it around users finding "quality content they expect" and avoiding
 "misunderstanding and confusion", which is boilerplate. The specific clauses are not. From
 January, the eShop will refuse content that:
