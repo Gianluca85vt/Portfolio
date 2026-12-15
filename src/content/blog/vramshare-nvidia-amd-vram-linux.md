@@ -17,7 +17,6 @@ artistView:
   misses:
     - "Failure mode: two cards behind the same chipset produce no data and no error. Silent is the worst thing a memory path can be, and the most common two-GPU desktop layout walks straight into it."
     - "Reach: Linux only, no WSL2, one tested kernel, and a module that hooks amdgpu functions by name. Nothing in a Windows DCC pipeline can touch this."
-draft: true
 ---
 
 A 27-billion-parameter model split across an RTX 3080 and a Radeon RX 6800 XT in
