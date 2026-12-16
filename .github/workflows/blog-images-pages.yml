@@ -1,0 +1,50 @@
+name: Blog images — publish to GitHub Pages
+
+# /img/blog/* on the site is a Vercel rewrite to this repository's GitHub Pages
+# site (vercel.json). The images stay out of the Vercel deployments, whose
+# storage quota is shared with four other projects
+# (scripts/strip-blog-images.mjs), and GitHub Pages serves them from here.
+#
+# Until 16 December 2026 jsDelivr served them straight out of the repository.
+# jsDelivr does not support GitHub repositories over 50 MB and this one is
+# past 250 MB: that day 22 of the 609 images in published articles answered
+# 403 ("Package size exceeded the configured limit of 50 MB"), a different
+# 22 on every pass.
+#
+# Pages limits that matter here: a published site may be at most 1 GB (the
+# folder was 207 MB on 16 December 2026 and grows by about 40 MB a month),
+# bandwidth has a soft limit of 100 GB a month, and a deployment must finish
+# within 10 minutes. Every run publishes the whole folder again; the newest
+# run wins.
+
+on:
+  push:
+    branches: [main]
+    paths: ['public/img/blog/**', '.github/workflows/blog-images-pages.yml']
+  workflow_dispatch:
+
+permissions:
+  contents: read
+  pages: write
+  id-token: write
+
+concurrency:
+  group: pages
+  cancel-in-progress: false
+
+jobs:
+  deploy:
+    runs-on: ubuntu-latest
+    environment:
+      name: github-pages
+      url: ${{ steps.deployment.outputs.page_url }}
+    steps:
+      - uses: actions/checkout@v5
+        with:
+          sparse-checkout: public/img/blog
+      - uses: actions/configure-pages@v6
+      - uses: actions/upload-pages-artifact@v5
+        with:
+          path: public/img/blog
+      - id: deployment
+        uses: actions/deploy-pages@v5
