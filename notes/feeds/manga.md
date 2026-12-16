@@ -1,72 +1,117 @@
-# Manga — harvested 2026-12-14T21:37:44.138Z
+# Manga — harvested 2026-12-16T00:45:00.860Z
 
 ## Anime News Network
 
-### Kono Manga ga Sugoi! Editors Unveil Full List of Top 2027 Manga
-Mon, 14 Dec 2026 16:00:00 -0500 — https://www.animenewsnetwork.com/news/2026-12-14/kono-manga-ga-sugoi-editors-unveil-full-list-of-top-2027-manga/.244728
+### Hello, I Am a Witch and My Crush Wants Me to Make a Love Potion! ‒ Episode 11
+Tue, 15 Dec 2026 19:30:00 -0500 — https://www.animenewsnetwork.com/review/hello-i-am-a-witch-and-my-crush-wants-me-to-make-a-love-potion/episode-11/.244821
 
-Top 20 include <cite>Hitoner</cite>, <cite>The Journey of a Dark Elf with Fading Powers</cite>, <cite>Not Quite Love</cite>, <cite>Oh My Panda!</cite>, more
+You pierce my soul.
 
-### Jujutsu Kaisen Manga Gets 6th Stage Play in April 2027
-Mon, 14 Dec 2026 15:00:00 -0500 — https://www.animenewsnetwork.com/news/2026-12-14/jujutsu-kaisen-manga-gets-6th-stage-play-in-april-2027/.244765
+### Viz Media Licenses Oreco Tachibana's The Warrior Maiden and the Thunder Emperor Manga
+Tue, 15 Dec 2026 19:00:00 -0500 — https://www.animenewsnetwork.com/news/2026-12-15/viz-media-licenses-oreco-tachibana-the-warrior-maiden-and-the-thunder-emperor-manga/.244787
 
-Sequel of "Shibuya Incident" arc stage play to run in Osaka, Tokyo
+First 2 chapters available in English
 
-### BRADIO Band Suspend Activities by End of 2027
-Mon, 14 Dec 2026 14:00:00 -0500 — https://www.animenewsnetwork.com/news/2026-12-14/bradio-band-suspend-activities-by-end-of-2027/.244764
+### From Far Away ‒ Episode 11
+Tue, 15 Dec 2026 18:30:00 -0500 — https://www.animenewsnetwork.com/review/from-far-away/episode-11/.244817
 
-Band performed theme songs for <cite>Yu-Gi-Oh! Go Rush!!, <cite>Death Parade</cite>, more anime
+The Sky Demon is feared as the dark, and for many, the Awakening is merely that which will make the darkness deeper. But the light can also drive away the darkness, so we see things for what they really are.
 
-### Man Arrested After Self-Inflicted Injury Incident at Tokyo's Comitia Convention
-Mon, 14 Dec 2026 13:15:00 -0500 — https://www.animenewsnetwork.com/news/2026-12-14/man-arrested-after-self-inflicted-injury-incident-at-tokyo-comitia-convention/.244745
+### OceanVeil Streams English Dub for My Girlfriend's Friend Anime
+Tue, 15 Dec 2026 18:00:00 -0500 — https://www.animenewsnetwork.com/news/2026-12-15/oceanveil-streams-english-dub-for-my-girlfriend-friend-anime/.244789
 
-Comitia reported no other individuals were injured in incident on Sunday
+Adam Curley, Alexandria Loverro, Sneha Kumar star in dub on December 18
 
-### Walking Home with You Anime Reveals Teaser Trailer, Main Cast, Staff
-Mon, 14 Dec 2026 12:36:40 -0500 — https://www.animenewsnetwork.com/news/2026-12-14/walking-home-with-you-anime-reveals-teaser-trailer-main-cast-staff/.244778
+### Devils' Crest ‒ Episode 7
+Tue, 15 Dec 2026 17:30:00 -0500 — https://www.animenewsnetwork.com/review/devils-crest/episode-7/.244797
 
-Anime stars Konomi Kohara as Naoki, Junya Enoki as Shun
+Shimizu has never had the chance to make major choices in her life before. Now, she's left with a big one.
 
-### KOCCA Survey Reveals 72.7% of Koreans Read Webtoons at Least Once a Week
-Mon, 14 Dec 2026 12:15:00 -0500 — https://www.animenewsnetwork.com/news/2026-12-14/kocca-survey-reveals-72.7-percent-of-koreans-read-webtoons-at-least-once-a-week/.244768
+### Jump Super Battle Manga Award Launches with Sakamoto Days, Bleach, My Hero Academia, Black Clover, Jujutsu Kaisen Creators
+Tue, 15 Dec 2026 17:00:00 -0500 — https://www.animenewsnetwork.com/news/2026-12-15/jump-super-battle-manga-award-launches-with-sakamoto-days-bleach-my-hero-academia-black-clover-/.244825
 
-Share of respondents who read print comics at least once a week also rose from last year to 38.3%
+Yūto Suzuki, Tite Kubo, Kohei Horikoshi, Yūki Tabata, Gege Akutami judge contest with publication/money as prizes
 
-### Bride of the Barrier Master Volumes 1-4 Novel Review
-Mon, 14 Dec 2026 12:00:00 -0500 — https://www.animenewsnetwork.com/review/bride-of-the-barrier-master/volumes-1-4/.244604
+### Psyren ‒ Episode 8
+Tue, 15 Dec 2026 16:30:00 -0500 — https://www.animenewsnetwork.com/review/psyren/episode-8/.244796
 
-<i>Bride of the Barrier Master</i> comes to us from Kureha, who also wrote <i>The Ogre's Bride</i>. But despite the title similarities, Kureha is no one-trick pony.
+While the strides this episode makes with the mystery of <i>Psyren</i> aren't anything revolutionary, they're at least a little more engaging than anything else the show has been doing.
 
-### Japan's Video Game Rankings, November 30-December 6
-Mon, 14 Dec 2026 11:15:00 -0500 — https://www.animenewsnetwork.com/news/2026-12-14/japan-video-game-rankings-november-30-december-6/.244737
+### Magical Girl Raising Project restart ‒ Episode 11
+Tue, 15 Dec 2026 15:30:00 -0500 — https://www.animenewsnetwork.com/review/magical-girl-raising-project-restart/episode-11/.244794
 
-<cite>Dragon Quest Monsters: The Withered World</cite> for Switch 2, Switch debut at #1, #2, respectively
+Both Pfle and Clantail seem to realize that the pieces aren’t fitting together right—wanting the other to admit that they are the culprit before hitting that fatal strike.
 
-### The World's Finest Assassin 2nd Season Anime Reveals New Video, Theme Songs, January 13 Debut
-Mon, 14 Dec 2026 11:05:58 -0500 — https://www.animenewsnetwork.com/news/2026-12-14/the-world-finest-assassin-2nd-season-anime-reveals-new-video-theme-songs-january-13-debut/.244774
+### Crunchyroll Announces Release Schedule for Winter 2027 Season
+Tue, 15 Dec 2026 14:38:37 -0500 — https://www.animenewsnetwork.com/news/2026-12-15/crunchyroll-announces-release-schedule-for-winter-2027-season/.244816
 
-majiko × Daoko perform opening song "TWIN FLAMES," Nowlu performs ending song "Kagami"
+<cite>The Guy She Was Interested In Wasn't a Guy at All</cite>, <cite>Sekiro: No Defeat</cite>, <cite>Mashle: Magic and Muscles Season 3</cite>, more anime
 
-### Spring Storm and Monster Manga Gets TV Anime
-Mon, 14 Dec 2026 10:35:23 -0500 — https://www.animenewsnetwork.com/news/2026-12-14/spring-storm-and-monster-manga-gets-tv-anime/.244777
+### Overgeared ‒ Episode 12
+Tue, 15 Dec 2026 14:30:00 -0500 — https://www.animenewsnetwork.com/review/overgeared/episode-12/.244793
 
-Anime of Mitsubachi Miyuki's manga reveals teaser video, visual, cast, staff, 2027 debut
+I wouldn't say I'm champing at the bit for more, but I am at least glad that <i>Overgeared</i> landed on the funnier end of the gamer fantasy spectrum
 
-### Japanese Animation TV Ranking, November 30-December 6
-Mon, 14 Dec 2026 10:15:00 -0500 — https://www.animenewsnetwork.com/news/2026-12-14/japanese-animation-tv-ranking-november-30-december-6/.244740
+### Ranma ½ Season 3 ‒ Episode 11
+Tue, 15 Dec 2026 13:30:00 -0500 — https://www.animenewsnetwork.com/review/ranma-season-3/episode-11/.244760
 
-<cite>Demon Slayer: Kimetsu no Yaiba's</cite> rebroadcast earns 3.0% rating
+This emotionally immature lunkhead is not remotely ready for any kind of emotional attachment, let alone a romantic relationship.
 
-### SPY×FAMILY Tops Oricon's Comic Ranking for November
-Mon, 14 Dec 2026 09:15:00 -0500 — https://www.animenewsnetwork.com/news/2026-12-14/spy-family-tops-oricon-comic-ranking-for-november/.244741
+### GKIDS to Screen Chiikawa Anime Film in N. America on April 9
+Tue, 15 Dec 2026 12:45:32 -0500 — https://www.animenewsnetwork.com/news/2026-12-15/gkids-to-screen-chiikawa-anime-film-in-n-america-on-april-9/.244815
 
-<cite>Kingdom</cite> volume 81 ranks at #2, <cite>Daemons of the Shadow Realm</cite> volume 14 ranks at #3
+English-subbed trailer streamed for <cite>Chiikawa the Movie: The Secret of the Mermaid Island</cite>
 
 ## Crunchyroll News
 
 _Nothing in the last 48 hours._
 
 ## Anime Corner
+
+### Heavily Armed High School Girls Reveals Main Trailer, Visual, Cast and April 2027 Premiere
+Tue, 15 Dec 2026 18:27:40 GMT — https://animecorner.me/heavily-armed-high-school-girls-reveals-main-trailer-visual-cast-and-april-2027-premiere/
+
+Heavily Armed High School Girls anime revealed its main trailer, visual, six voice cast members, opening song and an April 2027 release date.
+
+### Chiikawa the Movie: The Secret of the Mermaid Island Gets North American Release in April 2027
+Tue, 15 Dec 2026 17:53:56 GMT — https://animecorner.me/chiikawa-the-movie-the-secret-of-the-mermaid-island-gets-north-american-release-in-april-2027/
+
+GKIDS has acquired the North American distribution rights to Chiikawa the Movie: The Secret of the Mermaid Island, with the premiere set for April 9, 2027.
+
+### Crunchyroll Announces Winter 2027 Anime Lineup Featuring Over 50 New and Returning Titles
+Tue, 15 Dec 2026 17:33:13 GMT — https://animecorner.me/crunchyroll-announces-winter-2027-anime-lineup-featuring-over-50-new-and-returning-titles/
+
+Crunchyroll has announced its full Winter 2027 anime season lineup, featuring over 50 new and returning titles.
+
+### Sakamoto Days Creator Draws Ichigo, Deku, Asta and Yuji for New Shonen Jump Battle Manga Award
+Tue, 15 Dec 2026 15:29:47 GMT — https://animecorner.me/sakamoto-days-creator-draws-ichigo-deku-asta-and-yuji-for-new-shonen-jump-battle-manga-award/
+
+Shueisha announced a new battle manga competition featuring the creators of BLEACH, My Hero Academia, Black Clover, JUJUTSU KAISEN and SAKAMOTO DAYS as judges.
+
+### Love Live! Nijigasaki High School Idol Club Final Chapter Movie Reveals Main Trailer
+Tue, 15 Dec 2026 13:21:14 GMT — https://animecorner.me/love-live-nijigasaki-high-school-idol-club-final-chapter-movie-reveals-main-trailer/
+
+The upcoming Love Live! Nijigasaki High School Idol Club Final Chapter anime movie has&hellip;
+
+### Haikyu!! Movie 2 Reveals New Teaser Visual Featuring Karasuno and Kamomedai Ahead of Jump Festa 2027
+Tue, 15 Dec 2026 12:09:05 GMT — https://animecorner.me/haikyu-movie-2-reveals-new-teaser-visual-featuring-karasuno-and-kamomedai-ahead-of-jump-festa-2027/
+
+HAIKYU!! the Movie: VS The Little Giant (Movie 2) revealed a new teaser visual featuring the players of Karasuno and Kamomedai ahead of their match.
+
+### Demon Slayer Announces First Mobile Game for Spring 2027, Reveals Trailer and Gameplay
+Tue, 15 Dec 2026 11:35:28 GMT — https://animecorner.me/demon-slayer-announces-first-mobile-game-for-spring-2027-reveals-trailer-and-gameplay/
+
+Aniplex officially revealed Demon Slayer -Kimetsu no Yaiba- Mobile: Kengeki, the anime franchise's first original smartphone game releasing in Spring 2027.
+
+### New Digimon: Crest Azul Anime Reveals First Trailer, Visual, Staff, and Cast Ahead of April 2027 Premiere
+Tue, 15 Dec 2026 09:13:37 GMT — https://animecorner.me/new-digimon-anime-reveals-first-trailer-visual-staff-and-cast-ahead-of-april-2027-premiere/
+
+Toei Animation has officially revealed Digimon: Crest Azul, the 11th TV anime in the Digimon franchise, with an April 4, 2027 premiere date.
+
+### The Walking Dead Gets Anime Series Set in Tokyo, Two Seasons Ordered by AMC
+Tue, 15 Dec 2026 01:41:28 GMT — https://animecorner.me/the-walking-dead-gets-anime-series-set-in-tokyo-two-seasons-ordered-by-amc/
+
+AMC has ordered two seasons of an anime series based on The Walking Dead franchise, with production already underway in Japan.
 
 ### Toei Animation Teases New Digimon Anime Set at a School, Full Reveal on December 15
 Mon, 14 Dec 2026 17:08:37 GMT — https://animecorner.me/toei-animation-teases-new-digimon-anime-set-at-a-school-full-reveal-on-december-15/
@@ -83,32 +128,22 @@ Mon, 14 Dec 2026 15:14:02 GMT — https://animecorner.me/the-apothecary-diaries-
 
 The Apothecary Diaries: The Late Lady's Treasure anime movie revealed an anime music video for its theme song by Kenshi Yonezu.
 
-### Walking Home with You Reveals Teaser Visual, Trailer, Main Cast and Staff
-Mon, 14 Dec 2026 11:42:26 GMT — https://animecorner.me/walking-home-with-you-reveals-teaser-visual-trailer-main-cast-and-staff/
-
-The previously announced Walking Home with You anime revealed a teaser visual and trailer&hellip;
-
-### The World’s Finest Assassin Season 2 Unveils Key Visual, Trailer
-Mon, 14 Dec 2026 10:50:36 GMT — https://animecorner.me/the-worlds-finest-assassin-season-2-unveils-key-visual-trailer/
-
-The World’s Finest Assassin Gets Reincarnated in Another World as an Aristocrat Season 2 anime&hellip;
-
-### Ultimate Exorcist Kiyoshi TV Anime Announced, Trailer Scheduled for December 19
-Sun, 13 Dec 2026 15:09:21 GMT — https://animecorner.me/ultimate-exorcist-kiyoshi-tv-anime-announced-trailer-scheduled-for-december-19/
-
-Shoichi Usui's Ultimate Exorcist Kiyoshi manga is officially getting a TV anime adaptation, with a teaser trailer scheduled for December 19.
-
-### Tales of Matsurika Anime Reveals New Visual, Trailer, January 5 Premiere
-Sun, 13 Dec 2026 05:43:48 GMT — https://animecorner.me/tales-of-matsurika-anime-reveals-new-visual-trailer-january-5-premiere/
-
-Tales of Matsurika: The Girl Who Never Forgets (Matsurika Kanriden) anime revealed a new&hellip;
-
-### Jump Festa 2027: Full Stage Schedule, Anime Lineup and Where to Watch
-Sun, 13 Dec 2026 03:41:22 GMT — https://animecorner.me/jump-festa-2027-full-stage-schedule-anime-lineup-and-where-to-watch/
-
-Jump Festa 2027 is set to take place on December 19 and 20, 2026,&hellip;
-
 ## MyAnimeList News
+
+### Bai Ri Cheng Wang Unveils Additional Japanese Dub Cast, Theme Songs, Main Promo
+Tue, 15 Dec 2026 08:24:23 -0800 — https://myanimelist.net/news/75058888?_location=rss
+
+The official Japanese website for Chinese original web anime Bai Ri Cheng Wang (Crowned in a Hundred Days) unveiled additional Japanese dub cast, theme songs and main promotional video on Tuesday. The anime series will premiere under the Japanese title Ore ga 100-nichi de Ou ni Naru on January 7 at 1:15 a.m. on Fuji TV s B8station, followed by BS Fuji on January 13. Cast Wan Lei: Kenji Nojima (Dr. Stone: Science Future) Lan: Kana Ichinose (Medalist) Huang: Mao Ichimichi (Sakamoto Days) Sout...
+
+### Juuheisou-gata Joshikousei Reveals Main Cast, Staff, Opening Theme, Promo, Spring 2027 Debut
+Tue, 15 Dec 2026 03:18:18 -0800 — https://myanimelist.net/news/75058237?_location=rss
+
+The official website for the television anime adaptation of illustrator neco s Juuheisou-gata Joshikousei (Heavily Armed High School Girls) multimedia franchise revealed main cast, additional staff, opening theme, the main visual (pictured), and the main promotional video on Tuesday. The anime series is scheduled to premiere in April 2027. Cast Ichi: Inori Minase (5-toubun no Hanayome) Ni: Yuuri Fujishiro San: Hikaru Tono (Make Heroine ga Oosugiru!) Yon: Mariya Ise (Yakusoku no Neverland) G...
+
+### New Digimon TV Anime Digimon Ao no Akashi Reveals Main Cast, Staff, Main Promo, Spring 2027 Debut
+Tue, 15 Dec 2026 02:20:08 -0800 — https://myanimelist.net/news/75058168?_location=rss
+
+Toei Animation opened an official website for a new television anime adaptation of the Digimon anime franchise, titled Digimon Ao no Akashi (Digimon Crest Azul) on Tuesday, revealing the main cast, staff, the main visual (pictured), and promotional video. The new series is scheduled to air on Fuji TV and other stations on April 4 at 9 a.m. Cast Aochika Utsugi: Reiji Kawashima (Mashle) Doppelmon: Marina Inoue (Shingeki no Kyojin) Kasumi Shidare: Shion Wakayama (Marriagetoxin) Tobinemon: Saori Hay...
 
 ### Web Manga Fantasy Bishoujo Juniku Ojisan to Concludes Serialization
 Mon, 14 Dec 2026 09:08:27 -0800 — https://myanimelist.net/news/75055936?_location=rss
@@ -135,39 +170,19 @@ Sun, 13 Dec 2026 19:25:59 -0800 — https://myanimelist.net/news/75054200?_locat
 
 Funk rock trio BRADIO announced on Sunday that the band will enter a hiatus at the end of 2027. In a joint statement, the group&mdash;consiting of vocalist Takaaki Shingyouji, guitarist Souichi Ooyama, and bassist Ryousuke Sakai&mdash;noted that the pause follows extensive talks between the members and management. While the hiatus is slated for 2027, Sakai mentioned that the final wrap-up appearances could stretch into early 2028. "Standing at a major crossroads, I thought deeply about the...
 
-### Zeikin de Katta Hon Reveals Main Cast, Staff, Teaser Promo, Spring 2027 Debut
-Sun, 13 Dec 2026 07:28:49 -0800 — https://myanimelist.net/news/75052059?_location=rss
-
-Production company NBCUniversal Entertainment Japan opened an official website for the Zeikin de Katta Hon (Books Bought with Tax) television anime on Monday, revealing the main cast, staff, teaser visual (pictured), and teaser promotional video. The anime series adapting Zuino and Kei Keiyama s slice of life workplace manga is scheduled to premiere on TV Tokyo and BS Nippon in April 2027. It will also be streamed on Netflix and other platforms. Cast Kiichi Ishidaira: KENN (Cyberpunk: Edger...
-
-### Manga Exorcist no Kiyoshi-kun Gets TV Anime
-Sun, 13 Dec 2026 07:21:20 -0800 — https://myanimelist.net/news/75052038?_location=rss
-
-Production company TOHO animation announced a television anime adaptation of Shouichi Usui s Exorcist no Kiyoshi-kun (Ultimate Exorcist Kiyoshi) manga on Monday, revealing an announcement visual (pictured). Usui initially drew the action fantasy manga as a one shot in Weekly Shounen Jump in March 2022. A full serialization began in the same magazine in June 2024. Shueisha published the tenth volume on October 2. The series is simulpublished in English through both the Manga Plus and VIZ Med...
-
-### Ramen Akaneko 2nd Season Reveals Additional Cast Pair
-Sun, 13 Dec 2026 01:58:26 -0800 — https://myanimelist.net/news/75051511?_location=rss
-
-The official website for the Ramen Akaneko (Red Cat Ramen) anime revealed additional cast pair for the 2nd Season on Sunday. The second season adapting Angyaman s comdey manga will premiere on January 10 at 5.30 p.m. on TV Tokyo Network, followed by BS11, AT-X, IBC Iwate Broadcasting, and TV Kochi. Voice actors Show Hayami (Otome Game Sekai wa Mob ni Kibishii Sekai) and Shiori Izawa (Yani Neko) are joining the cast as Ushimitsumaru and Tetra, respectively. Hisatoshi Shimizu (Taisou Zamurai...
-
-### Matsurika Kanriden Reveals Supporting Cast Pair, Ending Theme, Second Promo
-Sun, 13 Dec 2026 00:50:15 -0800 — https://myanimelist.net/news/75051384?_location=rss
-
-The official website for the television anime adaptation of Rinne Ishida s Matsurika Kanriden (The Legend of Bureaucrat Matsurika) light novel announced the supporting cast pair, key visual (pictured), ending theme, and second promotional video on Sunday. The anime series is scheduled to premiere on Tokyo MX on January 5 at 11 p.m., followed by MBS, TV Aichi, AT-X, and BS11. Voice actors Atsushi Tamaru (Nippon Sangoku) and Youko Hikasa (Super no Ura de Yani Suu Futari) are joining in the an...
-
 ## Otaku USA
 
 _Nothing in the last 48 hours._
 
 ## Anime UK News
 
+### CHIIKAWA THE MOVIE: THE SECRET OF THE MERMAID ISLAND ONLY IN CINEMAS FROM FRIDAY 9TH APRIL 2027
+Tue, 15 Dec 2026 17:05:34 +0000 — https://animeuknews.net/2026/12/chiikawa-the-movie-the-secret-of-the-mermaid-island-only-in-cinemas-from-friday-9th-april-2027/
+
+Anime Limited announces the release of Chiikawa the Movie: The Secret of the Mermaid Island in the UK and Ireland from Friday 9th April 2027.
+
 ### One Piece Collection 33 Review
 Mon, 14 Dec 2026 10:00:56 +0000 — https://animeuknews.net/2026/12/one-piece-collection-33-review/
 
 Luffy goes up against Big Mom to save Sanji from a fate worse than death... marriage!
-
-### Doujincon 2026: Indie Artist Con Returns
-Sun, 13 Dec 2026 10:00:34 +0000 — https://animeuknews.net/2026/12/doujincon-2026-indie-artist-con-returns/
-
-Doujincon returns for its second year, bringing the independent artist-driven convention back to London. Read all about the con and what it's like to exhibit as an artist.
 
