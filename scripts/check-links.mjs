@@ -8,7 +8,7 @@
  * the image paths the home page's island carries as JSON. Each one has to be
  * a file in the build, a page, or an anchor on the page it links from.
  *
- * Article artwork is stripped from the deployment and served from jsDelivr
+ * Article artwork is stripped from the deployment and served from GitHub Pages
  * (vercel.json), so /img/blog/ only has to exist in public/. The server
  * routes (the API, /cms, /moderation) are listed, not checked.
  *

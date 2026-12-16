@@ -12,7 +12,7 @@
  *
  * Written to public/img/cards/, which is ignored by git: they are rebuilt from
  * the covers on every build, so there is nothing to keep in sync by hand. They
- * sit outside /img/blog on purpose — that path is rewritten to jsDelivr and
+ * sit outside /img/blog on purpose — that path is rewritten to GitHub Pages and
  * stripped from the deployment, while these are small enough to ship with it.
  *
  * It never fails the build. A cover that cannot be converted simply has no

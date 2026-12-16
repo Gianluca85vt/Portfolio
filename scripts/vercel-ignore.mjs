@@ -36,8 +36,9 @@ const INERT = [
   // Everything under the blog's image folder, since 20 September.
   //
   // scripts/strip-blog-images.mjs deletes img/blog from the build output, and
-  // vercel.json rewrites /img/blog/* to jsDelivr, which serves it straight out
-  // of this repository's main branch. A deployment does not contain a single
+  // vercel.json rewrites /img/blog/* to this repository's GitHub Pages site,
+  // which .github/workflows/blog-images-pages.yml publishes from main (jsDelivr
+  // served them until 16 December 2026). A deployment does not contain a single
   // one of these files, so a commit that only touches them changes nothing a
   // deployment could carry. The story frames, the social cards and the blog's
   // link preview (og-cover.jpg) all live here; on the first days of October
