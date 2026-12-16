@@ -1979,5 +1979,10 @@
     "at": "2026-12-16T08:08:31.481Z",
     "facebookError": "1098893486828059/feed -> HTTP 400 Error validating access token: The session has been invalidated because the user changed their password or Facebook has changed the session for security reasons.",
     "bluesky": "at://did:plc:jphedra6dqvi3ylpnenvbsch/app.bsky.feed.post/3n4rj5ywyoh2d"
+  },
+  "digimon-crest-azul-digimon-design-credit": {
+    "at": "2026-12-16T12:21:13.547Z",
+    "facebookError": "1098893486828059/feed -> HTTP 400 Error validating access token: The session has been invalidated because the user changed their password or Facebook has changed the session for security reasons.",
+    "bluesky": "at://did:plc:jphedra6dqvi3ylpnenvbsch/app.bsky.feed.post/3n4rxbuon6q2y"
   }
 }
