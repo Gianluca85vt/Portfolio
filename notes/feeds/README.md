@@ -1,4 +1,4 @@
-# Source feeds — harvested 2026-12-16T00:45:00.860Z
+# Source feeds — harvested 2026-12-16T15:38:10.639Z
 
 Fetched by GitHub Actions, which is not behind the writer's egress proxy.
 One file per category. Each item is what the publisher syndicates in its
@@ -13,7 +13,10 @@ own feed: headline, link, date, and their summary.
 
 Already aired, so a round-up rather than a preview:
 
-- VGC — A new Nintendo Direct focused on Metroid Ravenous is coming early next month
+- GamesIndustry.biz — GameDiscoverCo: Witcher 4, Star Wars: KOTOR, and other existing brands experienced most impact from The Game Awards
+- GamesIndustry.biz — Loot Box State of Play 2026: From mere disclosures to far stricter restrictions | Year in Review
+- GamesIndustry.biz — GTA 6 receives eight nominations across six categories for New York Game Awards 2027
+- Push Square — KOTOR s PS5 Remake Was Meant to Close The Game Awards, Xbox Leak Almost Led to Its Removal
 
 > **A dated showcase gets two articles, not one.** A preview before it
 > airs, carrying the stream link and the start time in Italian time, and a
@@ -23,10 +26,10 @@ Already aired, so a round-up rather than a preview:
 
 ## Editorial mix — what the archive owes
 
-**Write Manga and anime next.** 5 articles have gone out since the last one.
+Both quotas are being met. Write whatever the day deserves.
 
-- **Manga and anime** — BROKEN. 5 articles since the last one; quota is one in 6. 30 in the archive of 349.
-- **Film & TV** — on track. 2 articles since the last one; quota is one in 8, never worse than one in 10. 37 in the archive of 349.
+- **Film & TV** — on track. 2 articles since the last one; quota is one in 8, never worse than one in 10. 38 in the archive of 352.
+- **Manga and anime** — on track. 1 article since the last one; quota is one in 6. 31 in the archive of 352.
 
 The run is what counts, not the percentage: a burst last month does not
 excuse thirty in a row without one. If a category is owed and the feeds
@@ -35,11 +38,11 @@ silently skipping it.
 
 ## Feeds
 
-- [Manga](manga.md) **owed** — 34 items
-- [Games](games.md) — 98 items
+- [Games](games.md) — 97 items
 - [Tech](tech.md) — 82 items
 - [3D](3d.md) — 19 items
-- [AI](ai.md) — 16 items
+- [AI](ai.md) — 17 items
+- [Manga](manga.md) — 34 items
 - [Film & TV](film-tv.md) — 69 items
 
 Total: 318 items.

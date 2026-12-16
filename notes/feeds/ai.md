@@ -1,16 +1,21 @@
-# AI — harvested 2026-12-16T00:45:00.860Z
+# AI — harvested 2026-12-16T15:38:10.639Z
 
 ## OpenAI
 
-### The judgement bubble
-Tue, 15 Dec 2026 18:00:00 GMT — https://openai.com/index/the-judgement-bubble
+### How Deutsche Telekom turns conversation into connection
+Wed, 16 Dec 2026 00:00:00 GMT — https://openai.com/business/customer-stories/deutsche-telekom-iaw
 
-Hemanth Asirvatham and Elliott Mokski explore why the cost of taking advice leaves room for human judgement, even with superintelligent AI.
+Discover how Deutsche Telekom uses OpenAI models and Codex to build real-time AI translation into phone calls, breaking language barriers and accelerating innovation.
 
 ### Dynamic Weird Machine Programming
 Tue, 15 Dec 2026 18:00:00 GMT — https://openai.com/index/dynamic-weird-machine-programming
 
 OpenAI used GPT-6 Cyber and dynamic weird machine programming to assess an NGINX HTTP/2 vulnerability. Some flaws may be more reliably exploitable than previously thought.
+
+### The judgement bubble
+Tue, 15 Dec 2026 18:00:00 GMT — https://openai.com/index/the-judgement-bubble
+
+Hemanth Asirvatham and Elliott Mokski explore why the cost of taking advice leaves room for human judgement, even with superintelligent AI.
 
 ### AI use is accelerating. So is the gap between companies.
 Tue, 15 Dec 2026 06:00:00 GMT — https://openai.com/index/enterprise-ai-in-2027
@@ -32,17 +37,15 @@ Mon, 14 Dec 2026 18:00:00 GMT — https://openai.com/index/meet-skydive
 
 Skydive lets ChatGPT see and operate your Mac in real time. Give it typed or voice instructions and guide it while it works.
 
-### Preserving human understanding in the age of superintelligence
-Mon, 14 Dec 2026 12:00:00 GMT — https://openai.com/index/preserving-human-understanding
-
-OpenAI outlines how it plans to keep AI research under human direction and why it will not pursue full recursive self-improvement.
-
 ### Is insurance the answer?
 Mon, 14 Dec 2026 18:00:00 GMT — https://openai.com/index/is-insurance-the-answer
 
 Dean Ball explores how insurers could use independent assessments to price the risk of losing control of frontier AI agents inside research labs.
 
 ## Hugging Face
+
+### tokenizers v1.0.0: Faster. Correct. Everywhere.
+Wed, 16 Dec 2026 00:00:00 GMT — https://huggingface.co/blog/tokenizers-v1-release
 
 ### NVIDIA Kumo-Labs Tabular Language Prediction Model Brings Tabular In-Context Learning to LLMs
 Tue, 15 Dec 2026 18:00:53 GMT — https://huggingface.co/blog/nvidia/nvidia-kumo-labs-tabular-language-prediction-model
