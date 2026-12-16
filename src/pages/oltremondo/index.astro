@@ -83,6 +83,10 @@ button{font:inherit; color:inherit}
 .nav-link{display:flex; gap:26px}
 .nav-link a, .nav-destra a{font-family:var(--caps); font-size:12px; letter-spacing:.2em; text-transform:uppercase; text-decoration:none; color:var(--dim); transition:color .2s}
 .nav-link a:hover, .nav-destra a:hover{color:var(--gold-hi)}
+/* 16/12: con la voce Diario le sei voci vanno strette sotto i 1240 px; sotto i 1080 sparisce «La mappa», che è già il marchio */
+.nav-link a{white-space:nowrap}
+@media (max-width: 1240px){ .nav-link{gap:16px} .nav-link a{letter-spacing:.12em} }
+@media (max-width: 1080px){ .nav-link a:first-child{display:none} }
 .nav-destra{display:flex; gap:20px; align-items:center}
 .lingua{border:1px solid var(--line2); border-radius:999px; padding:4px 11px}
 .musica{display:inline-flex; align-items:center; gap:8px; background:none; border:1px solid var(--line2); border-radius:999px; padding:4px 11px;
@@ -194,6 +198,18 @@ button{font:inherit; color:inherit}
 .galleria img{width:100%; height:100%; object-fit:cover; transition:transform .6s ease, filter .3s}
 .galleria button:hover img{transform:scale(1.05); filter:brightness(1.1)}
 .galleria-nota{margin-top:14px; font-size:15px; color:var(--faint)}
+/* diario (16/12): gli articoli del blog sul gioco, letti da BLOG */
+.devlog{display:grid; grid-template-columns:repeat(2, 1fr); gap:24px; margin-top:44px}
+.voce{display:flex; flex-direction:column; border:1px solid var(--line); border-radius:6px; overflow:hidden; text-decoration:none; color:inherit;
+  background:linear-gradient(to bottom, var(--surface), var(--bg2)); transition:border-color .2s}
+.voce:hover, .voce:focus-visible{border-color:var(--gold); outline:none}
+.voce img{width:100%; height:auto; aspect-ratio:16/9; object-fit:cover; transition:filter .3s}
+.voce:hover img{filter:brightness(1.1)}
+.voce .testo{padding:22px 26px 26px; display:flex; flex-direction:column; gap:8px; flex:1}
+.voce time{font-family:var(--caps); font-size:11px; letter-spacing:.2em; text-transform:uppercase; color:var(--faint)}
+.voce h3{font-family:var(--caps); font-size:22px; line-height:1.25; color:var(--ink)}
+.voce p{color:var(--dim); font-size:17px}
+.voce .leggi{margin-top:auto; padding-top:8px; font-family:var(--caps); font-size:11px; letter-spacing:.2em; text-transform:uppercase; color:var(--gold-hi)}
 .cantiche{display:grid; grid-template-columns:repeat(3, 1fr); gap:22px; margin-top:44px}
 .cantica{border:1px solid var(--line); border-radius:6px; padding:30px 28px; background:linear-gradient(to bottom, var(--surface), var(--bg2))}
 .cantica.prima{border-color:var(--gold); box-shadow:0 0 0 1px rgba(201,164,92,.2), 0 20px 60px rgba(201,164,92,.06)}
@@ -201,7 +217,7 @@ button{font:inherit; color:inherit}
 .cantica h3{font-family:var(--caps); font-size:30px; color:var(--ink); margin:10px 0 8px}
 .cantica p{color:var(--dim); font-size:17px}
 .segui{display:flex; flex-wrap:wrap; gap:12px; margin-top:34px}
-.segui .steam{opacity:.85; cursor:default}
+.segui .steam{opacity:.7; cursor:default; border-style:dashed}  /* non è un link: la pagina Steam non è ancora pubblica */
 .stampa{margin-top:44px; color:var(--dim); font-size:17px}
 .stampa a{color:var(--gold-hi)}
 /* i tre regni (23/11): selettore, velo nero del passaggio sotto terra, verso che accompagna i passaggi */
@@ -269,7 +285,7 @@ footer a{color:var(--dim)}
   #tdc-stage.scheda .tdc-index{opacity:0; pointer-events:none}
   .tdc-regni{bottom:60px; padding:3px}
   .tdc-regni button{padding:6px 11px; font-size:10px; letter-spacing:.14em}
-  .due, .tratti, .personaggi, .cantiche{grid-template-columns:1fr}
+  .due, .tratti, .personaggi, .cantiche, .devlog{grid-template-columns:1fr}
   .galleria{grid-template-columns:repeat(2, 1fr)}
   .galleria button, .galleria button:nth-child(-n+3){grid-column:auto}
   .galleria button:first-child{grid-column:span 2}
@@ -282,7 +298,7 @@ footer a{color:var(--dim)}
 <body>
 <header class="nav">
   <a class="marchio" href="#tdc-stage">OLTREMONDO</a>
-  <nav class="nav-link" aria-label="The map"><a href="#tdc-stage">The map</a><a href="#gioco">The game</a><a href="#personaggi">Characters</a><a href="#galleria">Gallery</a><a href="#segui">Follow</a></nav>
+  <nav class="nav-link" aria-label="The map"><a href="#tdc-stage">The map</a><a href="#gioco">The game</a><a href="#personaggi">Characters</a><a href="#galleria">Gallery</a><a href="#devlog">Devlog</a><a href="#segui">Follow</a></nav>
   <div class="nav-destra"><button type="button" class="musica" aria-pressed="false" aria-label="Turn the music on" data-accendi="Turn the music on" data-spegni="Turn the music off" data-src="/oltremondo/audio/tema.mp3"><span class="barre" aria-hidden="true"><i></i><i></i><i></i></span><span class="musica-testo">Music</span></button><a class="lingua" href="/oltremondo/it/" hreflang="it" title="Italiano">IT</a><a href="/">Portfolio</a></div>
 </header>
 
@@ -417,8 +433,17 @@ footer a{color:var(--dim)}
     <div class="wrap">
       <p class="kicker">Gallery</p>
       <h2>From the game</h2>
-      <div class="galleria"><button type="button" data-grande="/oltremondo/img/g01.webp" data-alt="The lion on the forest path"><img src="/oltremondo/img/t01.webp" alt="The lion on the forest path" loading="lazy" width="640" height="360"></button><button type="button" data-grande="/oltremondo/img/g02.webp" data-alt="The inscription of the gate of Hell"><img src="/oltremondo/img/t02.webp" alt="The inscription of the gate of Hell" loading="lazy" width="640" height="360"></button><button type="button" data-grande="/oltremondo/img/g03.webp" data-alt="The lion rises in the clearing"><img src="/oltremondo/img/t03.webp" alt="The lion rises in the clearing" loading="lazy" width="640" height="360"></button><button type="button" data-grande="/oltremondo/img/g04.webp" data-alt="Crows over the dark wood"><img src="/oltremondo/img/t04.webp" alt="Crows over the dark wood" loading="lazy" width="640" height="360"></button><button type="button" data-grande="/oltremondo/img/g05.webp" data-alt="Into the lion&#x27;s clearing"><img src="/oltremondo/img/t05.webp" alt="Into the lion&#x27;s clearing" loading="lazy" width="640" height="360"></button><button type="button" data-grande="/oltremondo/img/g06.webp" data-alt="A damned soul and its chain"><img src="/oltremondo/img/t06.webp" alt="A damned soul and its chain" loading="lazy" width="640" height="360"></button><button type="button" data-grande="/oltremondo/img/g07.webp" data-alt="The door of Dante&#x27;s tower"><img src="/oltremondo/img/t07.webp" alt="The door of Dante&#x27;s tower" loading="lazy" width="640" height="360"></button></div>
-      <p class="galleria-nota">In-game captures from the vertical slice.</p>
+      <div class="galleria"><button type="button" data-grande="/oltremondo/img/g01.webp" data-alt="Dante before the pit of Hell"><img src="/oltremondo/img/t01.webp" alt="Dante before the pit of Hell" loading="lazy" width="640" height="360"></button><button type="button" data-grande="/oltremondo/img/g02.webp" data-alt="The poet and his guide"><img src="/oltremondo/img/t02.webp" alt="The poet and his guide" loading="lazy" width="640" height="360"></button><button type="button" data-grande="/oltremondo/img/g03.webp" data-alt="Dante at the altar of the Book"><img src="/oltremondo/img/t03.webp" alt="Dante at the altar of the Book" loading="lazy" width="640" height="360"></button><button type="button" data-grande="/oltremondo/img/g04.webp" data-alt="Virgil shows the way"><img src="/oltremondo/img/t04.webp" alt="Virgil shows the way" loading="lazy" width="640" height="360"></button><button type="button" data-grande="/oltremondo/img/g05.webp" data-alt="“And after he had laid his hand on mine” (Inferno III, 19)"><img src="/oltremondo/img/t05.webp" alt="“And after he had laid his hand on mine” (Inferno III, 19)" loading="lazy" width="640" height="360"></button><button type="button" data-grande="/oltremondo/img/g06.webp" data-alt="Dante&#x27;s fear"><img src="/oltremondo/img/t06.webp" alt="Dante&#x27;s fear" loading="lazy" width="640" height="360"></button><button type="button" data-grande="/oltremondo/img/g07.webp" data-alt="Virgil"><img src="/oltremondo/img/t07.webp" alt="Virgil" loading="lazy" width="640" height="360"></button><button type="button" data-grande="/oltremondo/img/g08.webp" data-alt="The souls in line before Minos"><img src="/oltremondo/img/t08.webp" alt="The souls in line before Minos" loading="lazy" width="640" height="360"></button><button type="button" data-grande="/oltremondo/img/g09.webp" data-alt="The lion on the forest path"><img src="/oltremondo/img/t09.webp" alt="The lion on the forest path" loading="lazy" width="640" height="360"></button><button type="button" data-grande="/oltremondo/img/g10.webp" data-alt="The inscription of the gate of Hell"><img src="/oltremondo/img/t10.webp" alt="The inscription of the gate of Hell" loading="lazy" width="640" height="360"></button><button type="button" data-grande="/oltremondo/img/g11.webp" data-alt="The lion rises in the clearing"><img src="/oltremondo/img/t11.webp" alt="The lion rises in the clearing" loading="lazy" width="640" height="360"></button><button type="button" data-grande="/oltremondo/img/g12.webp" data-alt="Crows over the dark wood"><img src="/oltremondo/img/t12.webp" alt="Crows over the dark wood" loading="lazy" width="640" height="360"></button><button type="button" data-grande="/oltremondo/img/g13.webp" data-alt="Into the lion&#x27;s clearing"><img src="/oltremondo/img/t13.webp" alt="Into the lion&#x27;s clearing" loading="lazy" width="640" height="360"></button><button type="button" data-grande="/oltremondo/img/g14.webp" data-alt="A damned soul and its chain"><img src="/oltremondo/img/t14.webp" alt="A damned soul and its chain" loading="lazy" width="640" height="360"></button><button type="button" data-grande="/oltremondo/img/g15.webp" data-alt="The door of Dante&#x27;s tower"><img src="/oltremondo/img/t15.webp" alt="The door of Dante&#x27;s tower" loading="lazy" width="640" height="360"></button></div>
+      <p class="galleria-nota">Promotional renders made in Unreal Engine inside the game&#x27;s levels, then captures from the playable demo.</p>
+    </div>
+  </section>
+  <div class="riga"></div>
+  <section class="sezione" id="devlog">
+    <div class="wrap">
+      <p class="kicker">Devlog</p>
+      <h2>How the work is going</h2>
+      <p class="intro">The long posts are on my blog: what changed and why.</p>
+      <div class="devlog"><a class="voce" href="/blog/oltremondo-devlog-public-demo-charon-limbo/"><img src="/img/blog/oltremondo-devlog-public-demo-charon-limbo/cover.jpg" alt="" loading="lazy" width="1600" height="900"><div class="testo"><time datetime="2026-12-16">16 December 2026</time><h3 lang="en">Oltremondo devlog: a public demo, Charon&#x27;s crossing and the Limbo castle</h3><p lang="en">Five weeks on Oltremondo - Iter Animae: a free demo on itch.io, Minos rebuilt from Canto V, a prologue in Florence and the second part of Hell in greybox.</p><span class="leggi">Read the post &rarr;</span></div></a><a class="voce" href="/blog/oltremondo-iter-animae-dante-fights-by-writing/"><img src="/img/blog/oltremondo-iter-animae-dante-fights-by-writing/cover.jpg" alt="" loading="lazy" width="1600" height="900"><div class="testo"><time datetime="2026-11-09">9 November 2026</time><h3 lang="en">Oltremondo - Iter Animae: Dante fights by writing</h3><p lang="en">I&#x27;m making Oltremondo - Iter Animae, an action RPG in Unreal Engine 5.8 where every attack is a verse Dante writes. First devlog: from blockout to Minos.</p><span class="leggi">Read the post &rarr;</span></div></a></div>
     </div>
   </section>
   <div class="riga"></div>
@@ -435,8 +460,8 @@ footer a{color:var(--dim)}
     <div class="wrap">
       <p class="kicker">Follow</p>
       <h2>Follow the journey</h2>
-      <p class="intro">A devlog post every few days: new places, creatures and verses as they are made.</p>
-      <div class="segui"><span class="bottone steam">Coming soon to Steam</span><a class="bottone vuoto" href="https://www.instagram.com/oltremondo_iter_animae/" target="_blank" rel="noopener">Instagram</a><a class="bottone vuoto" href="https://bsky.app/profile/gianlubackdrop.bsky.social" target="_blank" rel="noopener">Bluesky</a><a class="bottone vuoto" href="https://www.facebook.com/1425051710685362" target="_blank" rel="noopener">Facebook</a><a class="bottone vuoto" href="https://x.com/monk3y_85" target="_blank" rel="noopener">X</a></div>
+      <p class="intro">Play the free demo, then follow the journey: new places, creatures and verses as they are made.</p>
+      <div class="segui"><a class="bottone" href="https://monkeystudiovt.itch.io/oltremondo" target="_blank" rel="noopener">Play the free demo on itch.io</a><span class="bottone vuoto steam">Coming soon to Steam</span><a class="bottone vuoto" href="https://www.instagram.com/oltremondo_iter_animae/" target="_blank" rel="noopener">Instagram</a><a class="bottone vuoto" href="https://bsky.app/profile/gianlubackdrop.bsky.social" target="_blank" rel="noopener">Bluesky</a><a class="bottone vuoto" href="https://www.facebook.com/1425051710685362" target="_blank" rel="noopener">Facebook</a><a class="bottone vuoto" href="https://x.com/monk3y_85" target="_blank" rel="noopener">X</a></div>
       <p class="stampa">Press and business: <a href="mailto:gianlucascattarella@gmail.com">gianlucascattarella@gmail.com</a></p>
     </div>
   </section>
