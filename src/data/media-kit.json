@@ -1,74 +1,74 @@
 {
-  "updated": "2026-12-07",
+  "updated": "2026-12-14",
   "search": {
-    "from": "2026-11-07",
-    "to": "2026-12-04",
-    "impressions": 16573,
-    "clicks": 144,
-    "position": 9.5,
+    "from": "2026-11-14",
+    "to": "2026-12-11",
+    "impressions": 17340,
+    "clicks": 148,
+    "position": 10.4,
     "queries": [
       "blender vs websocket",
       "dlss 5 price",
+      "dlss 5 cost",
       "duke nukem 3d dlss 5",
       "3ds max vibe coded",
       "blender painterly shadows",
-      "dlss 5 cost",
-      "immersion blender for photographers",
-      "blender 5.3 dispersion",
       "blender krita bridge",
       "dlss 5 pass count",
-      "downtown generator blender",
-      "alien isolation 2 unreal engine 5",
-      "how much dlss 5",
-      "3ds max blender",
-      "blender for photographers 2024",
+      "3ds max in blender",
+      "3ds max interface for blender",
+      "blender 3ds max ui",
+      "blender 5.2 lts vs 5.3",
+      "blender 5.3 dispersion",
       "blender krita plugin",
+      "downtown generator blender",
+      "blender 3d max",
+      "blender 5.3 caustics",
+      "blender feather",
+      "blender for photographers 2024",
       "blender spectral rendering",
       "dawn of war 4 frame generation",
       "dlss 5 improvements",
+      "dlss 5 model",
       "dlss 5 proce",
-      "how many frames per second is wildwood",
-      "how long was wildwood in production",
+      "does dlss 5 reduce performance",
       "pawbay review",
       "the painted soul ai",
-      "how many frames per second in wildwood",
-      "how long did it take to film wildwood",
-      "how long did it take to make wildwood",
-      "how many frames per second was wildwood",
-      "clayface makeup",
+      "how long was wildwood in production",
+      "how many frames per second is wildwood",
       "dawn of war 4 review"
     ],
     "countries": [
       {
         "name": "United States",
-        "share": 23
-      },
-      {
-        "name": "Germany",
-        "share": 9
+        "share": 21
       },
       {
         "name": "United Kingdom",
         "share": 8
       },
       {
-        "name": "Canada",
-        "share": 6
+        "name": "Germany",
+        "share": 8
       },
       {
-        "name": "Australia",
+        "name": "Canada",
+        "share": 5
+      },
+      {
+        "name": "India",
         "share": 4
       },
       {
-        "name": "Netherlands",
+        "name": "Australia",
         "share": 4
       }
     ]
   },
   "archive": {
-    "articles": 338,
-    "craft": 128,
-    "reviews": 56
+    "articles": 347,
+    "craft": 131,
+    "reviews": 58
   },
   "newsletter": {
     "subscribers": 3,

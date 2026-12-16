@@ -1914,5 +1914,60 @@
     "facebookError": "1098893486828059/feed -> HTTP 400 Error validating access token: The session has been invalidated because the user changed their password or Facebook has changed the session for security reasons.",
     "instagramError": "17841448932903051/media -> HTTP 400 Error validating access token: The session has been invalidated because the user changed their password or Facebook has changed the session for security reasons.",
     "bluesky": "at://did:plc:jphedra6dqvi3ylpnenvbsch/app.bsky.feed.post/3n43c434pgh2v"
+  },
+  "kodak-microfilm-restart-3d-archive": {
+    "at": "2026-12-10T05:46:09.730Z",
+    "facebookError": "1098893486828059/feed -> HTTP 400 Error validating access token: The session has been invalidated because the user changed their password or Facebook has changed the session for security reasons.",
+    "bluesky": "at://did:plc:jphedra6dqvi3ylpnenvbsch/app.bsky.feed.post/3n4c6fw5uo626"
+  },
+  "stage-tour-review": {
+    "at": "2026-12-10T05:48:02.473Z",
+    "facebookError": "1098893486828059/feed -> HTTP 400 Error validating access token: The session has been invalidated because the user changed their password or Facebook has changed the session for security reasons.",
+    "bluesky": "at://did:plc:jphedra6dqvi3ylpnenvbsch/app.bsky.feed.post/3n4c6jbsbfx24"
+  },
+  "aeterna-lucis-review": {
+    "at": "2026-12-10T12:53:45.966Z",
+    "facebookError": "1098893486828059/feed -> HTTP 400 Error validating access token: The session has been invalidated because the user changed their password or Facebook has changed the session for security reasons.",
+    "bluesky": "at://did:plc:jphedra6dqvi3ylpnenvbsch/app.bsky.feed.post/3n4cwcjv5ah24"
+  },
+  "bento-uv-gpu-unwrapper-beta": {
+    "at": "2026-12-10T21:03:13.561Z",
+    "facebookError": "1098893486828059/feed -> HTTP 400 Error validating access token: The session has been invalidated because the user changed their password or Facebook has changed the session for security reasons.",
+    "bluesky": "at://did:plc:jphedra6dqvi3ylpnenvbsch/app.bsky.feed.post/3n4drnr6y2i2l"
+  },
+  "resident-evil-fragments-nine-studios-nine-pipelines": {
+    "at": "2026-12-13T16:33:56.072Z",
+    "facebookError": "1098893486828059/feed -> HTTP 400 Error validating access token: The session has been invalidated because the user changed their password or Facebook has changed the session for security reasons.",
+    "bluesky": "at://did:plc:jphedra6dqvi3ylpnenvbsch/app.bsky.feed.post/3n4ktyyccmv2y"
+  },
+  "witch-on-the-holy-night-sequel-part-two": {
+    "at": "2026-12-13T19:58:23.593Z",
+    "facebookError": "1098893486828059/feed -> HTTP 400 Error validating access token: The session has been invalidated because the user changed their password or Facebook has changed the session for security reasons.",
+    "bluesky": "at://did:plc:jphedra6dqvi3ylpnenvbsch/app.bsky.feed.post/3n4l7glbagf2u"
+  },
+  "wild-horse-nine-real-moai-rapa-nui": {
+    "at": "2026-12-14T09:48:42.572Z",
+    "facebookError": "1098893486828059/feed -> HTTP 400 Error validating access token: The session has been invalidated because the user changed their password or Facebook has changed the session for security reasons.",
+    "bluesky": "at://did:plc:jphedra6dqvi3ylpnenvbsch/app.bsky.feed.post/3n4mntcihmy2q"
+  },
+  "behemoth-tony-gilroy-iphone-previz": {
+    "at": "2026-12-14T15:44:09.727Z",
+    "facebookError": "1098893486828059/feed -> HTTP 400 Error validating access token: The session has been invalidated because the user changed their password or Facebook has changed the session for security reasons.",
+    "bluesky": "at://did:plc:jphedra6dqvi3ylpnenvbsch/app.bsky.feed.post/3n4nbovvfsm2h"
+  },
+  "helldivers-2-concept-art-blender-blockout": {
+    "at": "2026-12-14T19:46:43.616Z",
+    "facebookError": "1098893486828059/feed -> HTTP 400 Error validating access token: The session has been invalidated because the user changed their password or Facebook has changed the session for security reasons.",
+    "bluesky": "at://did:plc:jphedra6dqvi3ylpnenvbsch/app.bsky.feed.post/3n4npanthsq2f"
+  },
+  "spyro-realm-beyond-two-year-open-world": {
+    "at": "2026-12-15T07:25:03.636Z",
+    "facebookError": "1098893486828059/feed -> HTTP 400 Error validating access token: The session has been invalidated because the user changed their password or Facebook has changed the session for security reasons.",
+    "bluesky": "at://did:plc:jphedra6dqvi3ylpnenvbsch/app.bsky.feed.post/3n4owbeaxzh2u"
+  },
+  "vramshare-nvidia-amd-vram-linux": {
+    "at": "2026-12-15T21:27:11.246Z",
+    "facebookError": "1098893486828059/feed -> HTTP 400 Error validating access token: The session has been invalidated because the user changed their password or Facebook has changed the session for security reasons.",
+    "bluesky": "at://did:plc:jphedra6dqvi3ylpnenvbsch/app.bsky.feed.post/3n4qfd7d53v2e"
   }
 }

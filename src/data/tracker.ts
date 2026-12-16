@@ -35,6 +35,30 @@ export type TrackedRelease = {
 
 export const tracker: TrackedRelease[] = [
   {
+    tool: 'ZibraGDS',
+    maker: 'Zibra AI',
+    version: '1.0',
+    status: 'stable',
+    date: '2026-12-04',
+    changed: [
+      'Compress and Decompress nodes now run inside Houdini, reading and writing the .gdsm format, so a sequence compressed in the graph plays back in Unreal Engine without a separate export step.',
+      'Rigid-body pieces can be stored as transforms rather than as repeated geometry, which is how an RBD solve behaves in the first place and cuts what a destruction cache costs on disk.',
+      'Zibra quotes up to 5x faster compression and 3x faster decompression than version 0.7, and up to 92% off animated geometry.',
+    ],
+    watch: [
+      'Windows only, on both the Houdini and Unreal sides, which rules out Linux render farms.',
+      'The Unreal plugin covers 5.3 to 5.8 and the Houdini plugin covers Houdini 20 to 22; no UE6 path has been stated.',
+      'Licensing is per seat, and the speed and ratio figures are vendor-reported rather than independently measured.',
+      'Forward compatibility of .gdsm files is a vendor promise attached to the LTS badge, not a demonstrated property.',
+      'Sources disagree on the release date: CG Channel puts the Windows launch at 4 December 2026, while Zibra announced it on 11 December.',
+    ],
+    piece: '/blog/zibragds-1-0-houdini-unreal-no-export/',
+    sources: [
+      { label: '80 Level', url: 'https://80.lv/articles/zibragds-1-0-tackles-the-handoff-between-houdini-and-unreal-engine/' },
+      { label: 'CG Channel', url: 'https://www.cgchannel.com/2026/12/film-quality-simulation-in-real-time-zibragds-1-0-debuts-at-siggraph-asia/' },
+    ],
+  },
+  {
     tool: 'Substance 3D Painter',
     maker: 'Adobe',
     version: '12.2',
@@ -54,6 +78,31 @@ export const tracker: TrackedRelease[] = [
     sources: [
       { label: '80.lv', url: 'https://80.lv/articles/substance-3d-painter-12-2-lets-artists-paint-baking-cages-directly-on-models/' },
       { label: 'Adobe Experience League', url: 'https://experienceleague.adobe.com/en/docs/substance-3d-painter/using/release-notes/version-12-1' },
+    ],
+  },
+  {
+    tool: 'Bento UV',
+    maker: 'AlexAGC Tools',
+    version: 'Open Beta',
+    status: 'beta',
+    date: '2026-12-08',
+    changed: [
+      'A standalone native C++20 UV unwrapper and packer that runs the solve on the GPU: Live SLIM and ARAP relax, a Live Wire tool for drawing seams, and Rectify for straightening trim strips.',
+      'The packer works to concave island outlines rather than their bounding boxes.',
+      'One-click live bridges send geometry to and from Blender 3.0 and up, Maya, 3ds Max and ZBrush over GoZ, which skips the FBX round trip on dense meshes.',
+      'Aimed at heavy geometry — dense scans, raw sculpts and Nanite assets — with a stress test quoted at 20 million triangles.',
+    ],
+    watch: [
+      'Every performance figure, including the 20 million triangle stress test, is the developer\'s own; no independent benchmark had been published as of 10 December 2026.',
+      'Free for personal and commercial work only until 15 January 2027, when the beta expires and v1.0 becomes a paid product on terms not yet announced.',
+      'The build is unsigned, so Windows SmartScreen flags it as an unrecognised app.',
+      'Otherwise offline-first, but it needs a brief internet connection every few days to check the beta expiry date.',
+      'The site lists Windows and Linux; the announced beta download is the Windows build.',
+    ],
+    piece: '/blog/bento-uv-gpu-unwrapper-beta/',
+    sources: [
+      { label: 'BlenderNation', url: 'https://www.blendernation.com/2026/12/08/bento-uv-standalone-gpu-uv-unwrapper-packer-with-a-1-click-blender-bridge-free-open-beta/' },
+      { label: 'Polycount', url: 'https://polycount.com/discussion/239616/open-beta-bento-uv-standalone-gpu-uv-unwrapper-packer-live-bridges-blender-maya-3ds-max-zbrush' },
     ],
   },
   {

@@ -1,0 +1,26 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1200 900" width="1200" height="900">
+  <defs>
+    <linearGradient id="bg" x1="0" y1="0" x2="0.6" y2="1">
+      <stop offset="0%" stop-color="#18011F"/>
+      <stop offset="100%" stop-color="#8A1030"/>
+    </linearGradient>
+  </defs>
+  <rect width="1200" height="900" fill="url(#bg)"/>
+  <g fill="none" stroke="#FF8FA8" stroke-opacity="0.28" stroke-width="3">
+    <rect x="690" y="470" width="120" height="120"/>
+    <rect x="828" y="470" width="120" height="120"/>
+    <rect x="966" y="470" width="120" height="120"/>
+    <rect x="690" y="608" width="120" height="120"/>
+    <rect x="828" y="608" width="120" height="120"/>
+    <rect x="966" y="608" width="120" height="120"/>
+  </g>
+  <g fill="none" stroke="#FFD166" stroke-opacity="0.85" stroke-width="3">
+    <rect x="828" y="608" width="120" height="120"/>
+    <path d="M846 626 L930 710 M930 626 L846 710"/>
+  </g>
+  <text x="90" y="140" fill="#FFFFFF" font-family="Helvetica,Arial,sans-serif" font-size="38" font-weight="700" letter-spacing="6">NINTENDO ESHOP</text>
+  <text x="90" y="262" fill="#FFFFFF" font-family="Helvetica,Arial,sans-serif" font-size="150" font-weight="700">6 January</text>
+  <text x="90" y="356" fill="#FFD166" font-family="Helvetica,Arial,sans-serif" font-size="52" font-weight="700">&#8220;substantial asset repetition&#8221;</text>
+  <text x="90" y="428" fill="#FFFFFF" fill-opacity="0.78" font-family="Helvetica,Arial,sans-serif" font-size="34">Every title on sale that day, not just new ones</text>
+  <text x="90" y="830" fill="#FFFFFF" fill-opacity="0.55" font-family="Helvetica,Arial,sans-serif" font-size="28" letter-spacing="3">BACKDROP</text>
+</svg>

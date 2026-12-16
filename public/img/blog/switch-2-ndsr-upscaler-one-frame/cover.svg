@@ -1,0 +1,21 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1200" height="900" viewBox="0 0 1200 900" role="img" aria-label="Switch 2 NDSR upscaler: one frame, no motion data">
+  <defs>
+    <linearGradient id="bg" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0" stop-color="#18011F"/>
+      <stop offset="0.55" stop-color="#3B1060"/>
+      <stop offset="1" stop-color="#7621B0"/>
+    </linearGradient>
+  </defs>
+  <rect width="1200" height="900" fill="url(#bg)"/>
+  <text x="80" y="140" font-family="Helvetica, Arial, sans-serif" font-size="34" letter-spacing="6" fill="#C77DFF">NINTENDO SWITCH 2</text>
+  <text x="80" y="330" font-family="Helvetica, Arial, sans-serif" font-size="210" font-weight="700" fill="#FFFFFF">NDSR</text>
+  <text x="80" y="420" font-family="Helvetica, Arial, sans-serif" font-size="56" font-weight="700" fill="#EBD4FF">1 frame</text>
+  <text x="80" y="490" font-family="Helvetica, Arial, sans-serif" font-size="40" fill="#C9A8E0">no motion vectors, no history</text>
+  <g fill="none" stroke="#C77DFF" stroke-width="3" opacity="0.55">
+    <rect x="80" y="560" width="160" height="120"/>
+    <rect x="300" y="560" width="320" height="240"/>
+    <path d="M250 620 L290 620 M275 605 L290 620 L275 635"/>
+  </g>
+  <text x="84" y="716" font-family="Helvetica, Arial, sans-serif" font-size="24" fill="#C9A8E0">SMAA</text>
+  <text x="304" y="838" font-family="Helvetica, Arial, sans-serif" font-size="24" fill="#C9A8E0">tensor cores enlarge it</text>
+</svg>

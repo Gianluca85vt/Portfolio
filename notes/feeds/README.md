@@ -1,4 +1,4 @@
-# Source feeds — harvested 2026-12-08T19:46:25.494Z
+# Source feeds — harvested 2026-12-16T00:45:00.860Z
 
 Fetched by GitHub Actions, which is not behind the writer's egress proxy.
 One file per category. Each item is what the publisher syndicates in its
@@ -13,10 +13,7 @@ own feed: headline, link, date, and their summary.
 
 Already aired, so a round-up rather than a preview:
 
-- Eurogamer — Leaked Star Wars KOTOR remake screenshots appear ahead of rumoured Game Awards reveal
-- Eurogamer — Despite being mostly overlooked at The Game Awards, Capcom has just announced Onimusha: Way of the Sword has passed 2 million sales
-- GamesIndustry.biz — BAFTA Game Awards longlist includes Horses, Mixtape, Big Walk and Galactic Racer alongside GTA 6 and Ocarina of Time
-- Push Square — Feature: 15 PS5 Predictions for The Game Awards 2026
+- VGC — A new Nintendo Direct focused on Metroid Ravenous is coming early next month
 
 > **A dated showcase gets two articles, not one.** A preview before it
 > airs, carrying the stream link and the start time in Italian time, and a
@@ -26,10 +23,10 @@ Already aired, so a round-up rather than a preview:
 
 ## Editorial mix — what the archive owes
 
-Both quotas are being met. Write whatever the day deserves.
+**Write Manga and anime next.** 5 articles have gone out since the last one.
 
-- **Film & TV** — on track. 3 articles since the last one; quota is one in 8, never worse than one in 10. 35 in the archive of 338.
-- **Manga and anime** — on track. 1 article since the last one; quota is one in 6. 28 in the archive of 338.
+- **Manga and anime** — BROKEN. 5 articles since the last one; quota is one in 6. 30 in the archive of 349.
+- **Film & TV** — on track. 2 articles since the last one; quota is one in 8, never worse than one in 10. 37 in the archive of 349.
 
 The run is what counts, not the percentage: a burst last month does not
 excuse thirty in a row without one. If a category is owed and the feeds
@@ -38,13 +35,13 @@ silently skipping it.
 
 ## Feeds
 
-- [Games](games.md) — 95 items
+- [Manga](manga.md) **owed** — 34 items
+- [Games](games.md) — 98 items
 - [Tech](tech.md) — 82 items
-- [3D](3d.md) — 18 items
-- [AI](ai.md) — 5 items
-- [Manga](manga.md) — 35 items
-- [Film & TV](film-tv.md) — 68 items
+- [3D](3d.md) — 19 items
+- [AI](ai.md) — 16 items
+- [Film & TV](film-tv.md) — 69 items
 
-Total: 303 items.
+Total: 318 items.
 
 Feeds that did not answer: VentureBeat AI (HTTP 429).

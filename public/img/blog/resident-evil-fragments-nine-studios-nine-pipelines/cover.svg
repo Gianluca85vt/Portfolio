@@ -1,0 +1,18 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1200" height="900" viewBox="0 0 1200 900" role="img" aria-label="Resident Evil Fragments: nine studios, nine pipelines">
+  <defs>
+    <linearGradient id="bg" x1="0" y1="0" x2="0.65" y2="1">
+      <stop offset="0" stop-color="#18011F"/>
+      <stop offset="0.55" stop-color="#2E0A1C"/>
+      <stop offset="1" stop-color="#5C1020"/>
+    </linearGradient>
+  </defs>
+  <rect width="1200" height="900" fill="url(#bg)"/>
+  <text x="90" y="150" font-family="Helvetica, Arial, sans-serif" font-size="30" letter-spacing="7" fill="#D6294E">RESIDENT EVIL FRAGMENTS</text>
+  <text x="90" y="330" font-family="Helvetica, Arial, sans-serif" font-size="210" font-weight="700" fill="#FFFFFF">9</text>
+  <text x="250" y="330" font-family="Helvetica, Arial, sans-serif" font-size="78" font-weight="700" fill="#FFFFFF">studios</text>
+  <text x="90" y="440" font-family="Helvetica, Arial, sans-serif" font-size="210" font-weight="700" fill="#FFFFFF">9</text>
+  <text x="250" y="440" font-family="Helvetica, Arial, sans-serif" font-size="78" font-weight="700" fill="#F2A0B0">pipelines</text>
+  <text x="90" y="530" font-family="Helvetica, Arial, sans-serif" font-size="34" fill="#E8C9D2">Nine episodes, nine separate productions,</text>
+  <text x="90" y="578" font-family="Helvetica, Arial, sans-serif" font-size="34" fill="#E8C9D2">and no asset reuse at all.</text>
+  <rect x="90" y="630" width="420" height="3" fill="#D6294E"/>
+</svg>

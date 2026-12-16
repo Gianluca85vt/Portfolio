@@ -1,0 +1,15 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1200" height="900" viewBox="0 0 1200 900" role="img" aria-label="Spyro: A Realm Beyond — two years for one open world">
+  <defs>
+    <linearGradient id="g" x1="0" y1="0" x2="0.65" y2="1">
+      <stop offset="0" stop-color="#18011F"/>
+      <stop offset="0.62" stop-color="#55132C"/>
+      <stop offset="1" stop-color="#D6294E"/>
+    </linearGradient>
+  </defs>
+  <rect width="1200" height="900" fill="url(#g)"/>
+  <text x="90" y="150" font-family="Helvetica, Arial, sans-serif" font-size="34" letter-spacing="7" fill="#FFC9A8" opacity="0.85">TOYS FOR BOB</text>
+  <text x="90" y="330" font-family="Helvetica, Arial, sans-serif" font-size="210" font-weight="700" fill="#FFF2E6">2 YEARS</text>
+  <text x="90" y="420" font-family="Helvetica, Arial, sans-serif" font-size="58" font-weight="600" fill="#FFFFFF" opacity="0.95">for one open world</text>
+  <text x="90" y="500" font-family="Helvetica, Arial, sans-serif" font-size="40" fill="#FFC9A8" opacity="0.8">Spyro: A Realm Beyond — no generative AI</text>
+  <rect x="90" y="552" width="190" height="6" fill="#D6294E"/>
+</svg>

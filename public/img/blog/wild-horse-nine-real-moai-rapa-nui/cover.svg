@@ -1,0 +1,13 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1200 900" width="1200" height="900" role="img" aria-label="Wild Horse Nine filmed Easter Island's real moai">
+  <defs>
+    <linearGradient id="g" x1="0" y1="0" x2="0.65" y2="1">
+      <stop offset="0" stop-color="#18011F"/>
+      <stop offset="1" stop-color="#5B3FBF"/>
+    </linearGradient>
+  </defs>
+  <rect width="1200" height="900" fill="url(#g)"/>
+  <text x="80" y="150" font-family="Helvetica, Arial, sans-serif" font-size="34" fill="#C9B8F2" letter-spacing="3">FILM &amp; TV</text>
+  <text x="80" y="330" font-family="Helvetica, Arial, sans-serif" font-size="190" font-weight="700" fill="#FFFFFF">3,500km</text>
+  <text x="80" y="410" font-family="Helvetica, Arial, sans-serif" font-size="46" fill="#E6DCFA">from the mainland, for the real statues</text>
+  <text x="80" y="500" font-family="Helvetica, Arial, sans-serif" font-size="38" fill="#C9B8F2">Wild Horse Nine on Rapa Nui &#183; six weeks &#183; Alexa 35, graded as Ektachrome</text>
+</svg>

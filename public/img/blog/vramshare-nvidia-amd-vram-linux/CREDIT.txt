@@ -1,0 +1,4 @@
+ASUS ROG Strix GeForce RTX 3080, via Wikimedia Commons
+
+- /img/blog/vramshare-nvidia-amd-vram-linux/shot-01.jpg
+- /img/blog/vramshare-nvidia-amd-vram-linux/shot-02.jpg
