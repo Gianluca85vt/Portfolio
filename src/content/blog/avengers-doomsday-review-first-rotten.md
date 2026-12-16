@@ -43,7 +43,6 @@ artistView:
   misses:
     - "Staging: a roster this size forces group compositions where a dozen characters share one key light, and in the final trailer the back rank reads flat against the front."
     - "Environment art: reviewers describe the multiversal locations as interchangeable, which is the symptom of a sequence that had to seat thirty characters before it got to decide where it was."
-draft: true
 ---
 
 Gavin Bocquet, the production designer on *Avengers: Doomsday*, said before
