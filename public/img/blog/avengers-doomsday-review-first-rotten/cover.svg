@@ -1,0 +1,16 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1200" height="900" viewBox="0 0 1200 900" role="img" aria-label="Avengers: Doomsday review — average 5 out of 10 across a six-point spread">
+  <defs>
+    <linearGradient id="g" x1="0" y1="0" x2="0.65" y2="1">
+      <stop offset="0" stop-color="#18011F"/>
+      <stop offset="0.55" stop-color="#2B0A33"/>
+      <stop offset="1" stop-color="#7A2748"/>
+    </linearGradient>
+  </defs>
+  <rect width="1200" height="900" fill="url(#g)"/>
+  <text x="90" y="150" fill="#E3B7C8" font-family="Georgia, serif" font-size="34" letter-spacing="3">AVENGERS: DOOMSDAY</text>
+  <text x="90" y="330" fill="#FFFFFF" font-family="Georgia, serif" font-size="210" font-weight="bold">5</text>
+  <text x="250" y="330" fill="#C98FA8" font-family="Georgia, serif" font-size="80">/10</text>
+  <text x="90" y="410" fill="#FFFFFF" font-family="Georgia, serif" font-size="56">One star to four</text>
+  <text x="90" y="478" fill="#E3B7C8" font-family="Georgia, serif" font-size="38">Seven scored verdicts, a six-point spread</text>
+  <text x="90" y="540" fill="#C98FA8" font-family="Georgia, serif" font-size="32">51% on Rotten Tomatoes — the first Rotten Avengers</text>
+</svg>
