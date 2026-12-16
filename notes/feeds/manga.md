@@ -1,72 +1,82 @@
-# Manga — harvested 2026-12-16T15:38:10.639Z
+# Manga — harvested 2026-12-16T23:14:47.645Z
 
 ## Anime News Network
+
+### Taiyo Matsumoto Launches New Mukashi no Hanashi Manga
+Wed, 16 Dec 2026 18:00:00 -0500 — https://www.animenewsnetwork.com/news/2026-12-16/taiyo-matsumoto-launches-new-mukashi-no-hanashi-manga/.244872
+
+<cite>Mukashi no Hanashi Series: Ai no Eigatachi</cite> launched on December 11
+
+### Shield Hero Creator Yusagi Aneko Launches New Manga
+Wed, 16 Dec 2026 17:00:00 -0500 — https://www.animenewsnetwork.com/news/2026-12-16/shield-hero-creator-yusagi-aneko-launches-new-manga/.244849
+
+Artists Ena Shirakaba, Butakara work on <cite>Gacha kara Hajimeru Gendai Dungeon</cite> manga
+
+### Chama Launches New Manga Based on Shinkoshoto's Light Novels
+Wed, 16 Dec 2026 16:00:00 -0500 — https://www.animenewsnetwork.com/news/2026-12-16/chama-launches-new-manga-based-on-shinkoshoto-light-novels/.244871
+
+Manga adaptation of <cite>Tsuihōsareta Saikyō Kenja wa Jibun ga Saikyō da to Kizukanai</cite> launched on Tuesday
+
+### Koei Tecmo Announces Romance of the Three Kingdoms 15 Game
+Wed, 16 Dec 2026 15:00:00 -0500 — https://www.animenewsnetwork.com/news/2026-12-16/koei-tecmo-announces-romance-of-the-three-kingdoms-15-game/.244852
+
+Game announced to commemorate franchise's 40th anniversary
+
+### K Manga Adds Aging Villainess Seeks Precious Grandchild Manga
+Wed, 16 Dec 2026 14:30:00 -0500 — https://www.animenewsnetwork.com/news/2026-12-16/k-manga-adds-aging-villainess-seeks-precious-grandchild-manga/.244842
+
+Reach Asō's series debuted on April 3
+
+### Author Haruka Kaburagi Dies
+Wed, 16 Dec 2026 13:00:00 -0500 — https://www.animenewsnetwork.com/news/2026-12-16/author-haruka-kaburagi-dies/.244868
+
+Kaburagi's <cite>Majingoroshi no Kikan Yūsha, Gendai Dungeon demo Musō-suru</cite> novel series will end
+
+### Is It Wrong to Try to Pick Up Girls in a Dungeon? Volume 20 Novel Review
+Wed, 16 Dec 2026 12:00:00 -0500 — https://www.animenewsnetwork.com/review/is-it-wrong-to-try-to-pick-up-girls-in-a-dungeon/volume-20/.243525
+
+Throughout the series, the idea of a “hero” has been a recurring theme, and this volume is the one that truly brings it home.
+
+### Even the Student Council Has Its Holes! ‒ Episode 10
+Wed, 16 Dec 2026 11:30:00 -0500 — https://www.animenewsnetwork.com/review/even-the-student-council-has-its-holes/episode-10/.244867
+
+<i>Even the Student Council Has Its Holes!</i> extracts a cute series of character beats from the quotidian act of hitting up a ramen joint.
+
+### The Greatest Magicmaster's Retirement Plan Anime's 1st Trailer Reveals New Cast Member, April 2027 Debut
+Wed, 16 Dec 2026 11:25:29 -0500 — https://www.animenewsnetwork.com/news/2026-12-16/the-greatest-magicmaster-retirement-plan-anime-1st-trailer-reveals-new-cast-member-april-2027-debut/.244861
+
+Yūki Kuwahara joins anime's cast as Alice Tilake
+
+### Ochikobore Eishi Minarai no Shōnen. (Jitsu wa) Saikyō Saiaku no Ansatsusha. Light Novel Has Anime in the Works
+Wed, 16 Dec 2026 10:50:37 -0500 — https://www.animenewsnetwork.com/news/2026-12-16/ochikobore-eishi-minarai-no-shonen-saikyo-saiaku-no-ansatsusha-light-novel-has-anime-in-the-works/.244860
+
+Author Masai launched story in 2019; Yū Mitsukoe's manga adaptation launched in 2023
+
+### Midori no Makibao Gets New Anime Project in Spring 2027
+Wed, 16 Dec 2026 10:28:58 -0500 — https://www.animenewsnetwork.com/news/2026-12-16/midori-no-makibao-gets-new-anime-project-in-spring-2027/.244863
+
+New project commemorates anime's 30th anniversary
 
 ### Interview: Tank Chair is Pop-Punk Action with a Heart of Gold
 Wed, 16 Dec 2026 09:00:00 -0500 — https://www.animenewsnetwork.com/interview/2026-12-16/tank-chair-is-pop-punk-action-with-a-heart-of-gold/.244220
 
 We sat down with manga creator Manabu Yashiro and director-writer duo Tadahiro "Tady" Yoshihira and Hiroaki Ando to discuss how <cite>Tank Chair</cite> blends post-apocalyptic aesthetics with real heart.
 
-### Nia Liston: The Merciless Maiden ‒ Episode 11
-Wed, 16 Dec 2026 08:30:00 -0500 — https://www.animenewsnetwork.com/review/nia-liston-the-merciless-maiden/episode-11/.244846
-
-Even if this promised martial arts tournament doesn’t happen until a second season—which I’m confident this show will earn—this episode has a little bit of everything that makes it special.
-
-### New Code Geass Star Chaser Aspal Anime Reveals Teaser Trailer, More Cast, Premiere Dates
-Wed, 16 Dec 2026 04:00:00 -0500 — https://www.animenewsnetwork.com/news/2026-12-16/new-code-geass-star-chaser-aspal-anime-reveals-teaser-trailer-more-cast-premiere-dates/.244824
-
-Anime to screen in 4 parts in Japan on March 5, April 2, April 30, May 28
-
-### Kenshi Yonezu Posts Music Video for Apothecary Diaries Film's Theme
-Tue, 15 Dec 2026 23:59:00 -0500 — https://www.animenewsnetwork.com/interest/2026-12-15/kenshi-yonezu-posts-music-video-for-apothecary-diaries-film-theme/.244811
-
-Video features clips from The Apothecary Diaries: The Late Lady's Treasure film
-
-### Ado Reveals She's Married (Sorta)
-Tue, 15 Dec 2026 23:00:00 -0500 — https://www.animenewsnetwork.com/interest/2026-12-15/ado-reveals-she-married/.244809
-
-… On the Nintendo DSi program Flipnote Studio
-
-### Digimon Story Time Stranger Game Posts Story Trailer for 'A Hero's Eternal Legacy' DLC Expansion
-Tue, 15 Dec 2026 21:19:05 -0500 — https://www.animenewsnetwork.com/news/2026-12-15/digimon-story-time-stranger-game-posts-story-trailer-for-a-hero-eternal-legacy-dlc-expansion/.244826
-
-Major DLC expansion launches in 2027 with 50+ additional Digimon, 3-year time-skip
-
-### FUNA's I Shall Survive Using Potions! Light Novels to End in 14th Volume
-Tue, 15 Dec 2026 21:10:48 -0500 — https://www.animenewsnetwork.com/news/2026-12-15/funa-i-shall-survive-using-potions-light-novels-to-end-in-14th-volume/.244847
-
-14th volume to ship on December 25
-
-### Make a Girl Manga Ends, With Final Volume Offered Digital-Only
-Tue, 15 Dec 2026 21:03:48 -0500 — https://www.animenewsnetwork.com/news/2026-12-15/make-a-girl-manga-ends-with-final-volume-offered-digital-only/.244844
-
-Manga ended on September 25, with 3rd volume offered on December 24
-
-### Not a Serious Relationship Live-Action Series Reveals Main Visual, Additional Cast
-Tue, 15 Dec 2026 21:00:00 -0500 — https://www.animenewsnetwork.com/news/2026-12-15/not-a-serious-relationship-live-action-series-reveals-main-visual-additional-cast/.244804
-
-Marin, Ryota Nagano, Yasushi Fuchikami, more join cast of January 6 series
-
-### Nippon Sangoku Manga Resumes After 6-Month Hiatus
-Tue, 15 Dec 2026 20:42:48 -0500 — https://www.animenewsnetwork.com/news/2026-12-15/nippon-sangoku-manga-resumes-after-6-month-hiatus/.244843
-
-Manga creator Ikka Matsuki was recovering from steroid withdrawal syndrome
-
-### Crow Hill: Don't Be Shy BL Manga Gets Live-Action Series in February
-Tue, 15 Dec 2026 20:00:00 -0500 — https://www.animenewsnetwork.com/news/2026-12-15/crow-hill-dont-be-shy-bl-manga-gets-live-action-series-in-february/.244791
-
-Yūga, Kō Kurasu star in series
-
-### Hello, I Am a Witch and My Crush Wants Me to Make a Love Potion! ‒ Episode 11
-Tue, 15 Dec 2026 19:30:00 -0500 — https://www.animenewsnetwork.com/review/hello-i-am-a-witch-and-my-crush-wants-me-to-make-a-love-potion/episode-11/.244821
-
-You pierce my soul.
-
 ## Crunchyroll News
 
 _Nothing in the last 48 hours._
 
 ## Anime Corner
+
+### Cypic Announces 10th Anniversary Exhibition Featuring Kagurabachi, The Summer Hikaru Died, Umamusume and More
+Wed, 16 Dec 2026 16:56:53 GMT — https://animecorner.me/cypic-announces-10th-anniversary-exhibition-featuring-kagurabachi-the-summer-hikaru-died-umamusume-and-more/
+
+Animation studio Cypic (formerly CygamesPictures) has announced a special exhibition celebrating the 10th anniversary&hellip;
+
+### Code Geass Star Chaser Aspal Reveals New Trailer, Seven Additional Cast Members and March 5 Premiere
+Wed, 16 Dec 2026 16:32:41 GMT — https://animecorner.me/code-geass-star-chaser-aspal-reveals-new-trailer-seven-additional-cast-members-and-march-5-premiere/
+
+CODE GEASS Star Chaser Aspal anime revealed a new trailer and seven voice cast members, along with a four-part theatrical release schedule.
 
 ### My Hero Academia: Vigilantes Reveals New Aizawa School Days Arc Alternative Visual Mirroring His Past
 Wed, 16 Dec 2026 05:00:36 GMT — https://animecorner.me/my-hero-academia-vigilantes-reveals-new-aizawa-school-days-arc-alternative-visual-mirroring-his-past/
@@ -118,17 +128,12 @@ Tue, 15 Dec 2026 11:35:28 GMT — https://animecorner.me/demon-slayer-announces-
 
 Aniplex officially revealed Demon Slayer -Kimetsu no Yaiba- Mobile: Kengeki, the anime franchise's first original smartphone game releasing in Spring 2027.
 
-### New Digimon: Crest Azul Anime Reveals First Trailer, Visual, Staff, and Cast Ahead of April 2027 Premiere
-Tue, 15 Dec 2026 09:13:37 GMT — https://animecorner.me/new-digimon-anime-reveals-first-trailer-visual-staff-and-cast-ahead-of-april-2027-premiere/
-
-Toei Animation has officially revealed Digimon: Crest Azul, the 11th TV anime in the Digimon franchise, with an April 4, 2027 premiere date.
-
-### The Walking Dead Gets Anime Series Set in Tokyo, Two Seasons Ordered by AMC
-Tue, 15 Dec 2026 01:41:28 GMT — https://animecorner.me/the-walking-dead-gets-anime-series-set-in-tokyo-two-seasons-ordered-by-amc/
-
-AMC has ordered two seasons of an anime series based on The Walking Dead franchise, with production already underway in Japan.
-
 ## MyAnimeList News
+
+### Manga Midori no Makibao Gets New Anime for Spring 2027
+Wed, 16 Dec 2026 08:05:26 -0800 — https://myanimelist.net/news/75061644?_location=rss
+
+A new anime series for Tsunomaru s Midori no Makibao (Green Meadow King) was announced on Wednesday, revealing a 30th Anniversary visual. The new anime series is scheduled to premiere in Spring 2027. Tsunomaru serialized the comedy sports manga in Weekly Shounen Jump magazine from November 1994 to April 1997. Shueisha published the 16th and final volume in June 1998. Produced by Studio Pierrot, the television anime aired from March 1996 to July 1997 and ran for 61 episodes. Synopsis Midori...
 
 ### Manga Ochikobore Eishi Minarai no Shounen. (Jitsu wa) Saikyou Saiaku no Ansatsusha. Gets Anime Adaptation
 Wed, 16 Dec 2026 01:32:39 -0800 — https://myanimelist.net/news/75061030?_location=rss
@@ -138,7 +143,7 @@ An anime adaptation of Masai and Yuu Mitsukoe s Ochikobore Eishi Minarai no Shou
 ### Code Geass: Hoshi Oi no Aspal Reveals Additional Cast, First Promo
 Wed, 16 Dec 2026 01:31:16 -0800 — https://myanimelist.net/news/75061028?_location=rss
 
-The official website for the Code Geass: Hoshi Oi no Aspal (Code Geass: Star Chaser Aspal) new anime series revealed additional cast and the first promotional video on Wednesday. The anime is scheduled to premiere in 2027, with advance screenings beginning in March 2027. Cast Heracluis: Takuya Satou (Katsugeki/Touken Ranbu) Hilda: Minami Tanaka (Make Heroine ga Oosugiru!) Nestor: Taito Ban (Kowloon Generic Romance) Ilnarios: Kenyuu Horiuchi (Fate/strange Fake) Connon: Yuuya Uchida (Chainsaw Man)...
+The official website for the Code Geass: Hoshi Oi no Aspal (Code Geass: Star Chaser Aspal) new anime series revealed additional cast and the first promotional video on Wednesday. The anime is scheduled to screen episodes in theaters beginning from March 2027, with advance screenings beginning in January 2027. Cast Heracluis: Takuya Satou (Katsugeki/Touken Ranbu) Hilda: Minami Tanaka (Make Heroine ga Oosugiru!) Nestor: Taito Ban (Kowloon Generic Romance) Ilnarios: Kenyuu Horiuchi (Fate/strange Fa...
 
 ### Light Novel Potion-danomi de Ikinobimasu! Concludes With 14th Volume
 Tue, 15 Dec 2026 21:25:44 -0800 — https://myanimelist.net/news/75060551?_location=rss
@@ -159,11 +164,6 @@ The official website for the television anime adaptation of illustrator neco s J
 Tue, 15 Dec 2026 02:20:08 -0800 — https://myanimelist.net/news/75058168?_location=rss
 
 Toei Animation opened an official website for a new television anime adaptation of the Digimon anime franchise, titled Digimon Ao no Akashi (Digimon Crest Azul) on Tuesday, revealing the main cast, staff, the main visual (pictured), and promotional video. The new series is scheduled to air on Fuji TV and other stations on April 4 at 9 a.m. Cast Aochika Utsugi: Reiji Kawashima (Mashle) Doppelmon: Marina Inoue (Shingeki no Kyojin) Kasumi Shidare: Shion Wakayama (Marriagetoxin) Tobinemon: Saori Hay...
-
-### Web Manga Fantasy Bishoujo Juniku Ojisan to Concludes Serialization
-Mon, 14 Dec 2026 09:08:27 -0800 — https://myanimelist.net/news/75055936?_location=rss
-
-Yuu Tsurusaki and Chibimaru s Fantasy Bishoujo Juniku Ojisan to (Life with an Ordinary Guy Who Reincarnated into a Total Fantasy Knockout) manga ended its serialization on Monday. The 277th and final chapter marked the end of its over eighth-year run. Tsurusaki also revealed that an epilogue-like final chapter is scheduled to be released on December 21. The manga will conclude with its 20th volume. Tsurusaki and Chibimaru began serializing the adventure fantasy manga on the Cycomics platfo...
 
 ## Otaku USA
 

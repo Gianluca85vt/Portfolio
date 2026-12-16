@@ -1,4 +1,4 @@
-# Source feeds — harvested 2026-12-16T15:38:10.639Z
+# Source feeds — harvested 2026-12-16T23:14:47.645Z
 
 Fetched by GitHub Actions, which is not behind the writer's egress proxy.
 One file per category. Each item is what the publisher syndicates in its
@@ -13,10 +13,10 @@ own feed: headline, link, date, and their summary.
 
 Already aired, so a round-up rather than a preview:
 
+- Eurogamer — The Game Awards reportedly asked Star Wars: Knights of the Old Republic's publisher to pay for a trailer slot after the RPG remake leaked early
 - GamesIndustry.biz — GameDiscoverCo: Witcher 4, Star Wars: KOTOR, and other existing brands experienced most impact from The Game Awards
 - GamesIndustry.biz — Loot Box State of Play 2026: From mere disclosures to far stricter restrictions | Year in Review
 - GamesIndustry.biz — GTA 6 receives eight nominations across six categories for New York Game Awards 2027
-- Push Square — KOTOR s PS5 Remake Was Meant to Close The Game Awards, Xbox Leak Almost Led to Its Removal
 
 > **A dated showcase gets two articles, not one.** A preview before it
 > airs, carrying the stream link and the start time in Italian time, and a
@@ -38,13 +38,13 @@ silently skipping it.
 
 ## Feeds
 
-- [Games](games.md) — 97 items
+- [Games](games.md) — 101 items
 - [Tech](tech.md) — 82 items
-- [3D](3d.md) — 19 items
-- [AI](ai.md) — 17 items
+- [3D](3d.md) — 20 items
+- [AI](ai.md) — 18 items
 - [Manga](manga.md) — 34 items
-- [Film & TV](film-tv.md) — 69 items
+- [Film & TV](film-tv.md) — 68 items
 
-Total: 318 items.
+Total: 323 items.
 
 Feeds that did not answer: VentureBeat AI (HTTP 429).

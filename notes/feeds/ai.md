@@ -1,4 +1,4 @@
-# AI — harvested 2026-12-16T15:38:10.639Z
+# AI — harvested 2026-12-16T23:14:47.645Z
 
 ## OpenAI
 
@@ -6,6 +6,11 @@
 Wed, 16 Dec 2026 00:00:00 GMT — https://openai.com/business/customer-stories/deutsche-telekom-iaw
 
 Discover how Deutsche Telekom uses OpenAI models and Codex to build real-time AI translation into phone calls, breaking language barriers and accelerating innovation.
+
+### How Brex is testing Daybreak to speed up security reviews
+Wed, 16 Dec 2026 00:00:00 GMT — https://openai.com/business/customer-stories/brex-daybreak-security-reviews
+
+Brex is testing Daybreak in application security. Its Head of Trust shares what engineers learned about prioritizing alerts during early reviews.
 
 ### Dynamic Weird Machine Programming
 Tue, 15 Dec 2026 18:00:00 GMT — https://openai.com/index/dynamic-weird-machine-programming
@@ -27,22 +32,10 @@ Tue, 15 Dec 2026 08:00:00 GMT — https://openai.com/business/customer-stories/m
 
 Built with GPT‑6.1 Sol and the Codex SDK, Meesho’s code review system checks for proven bugs and flags higher-risk changes for human review.
 
-### OpenAI and NORAD bring more holiday magic to “NORAD Tracks Santa”
-Mon, 14 Dec 2026 20:00:00 GMT — https://openai.com/index/norad-tracks-santa-2026
-
-Explore three holiday activities from OpenAI and NORAD in the Holiday Workshop. Dress up an elf, design your own toy, or put your own spin on a classic holiday story.
-
-### Meet Skydive
-Mon, 14 Dec 2026 18:00:00 GMT — https://openai.com/index/meet-skydive
-
-Skydive lets ChatGPT see and operate your Mac in real time. Give it typed or voice instructions and guide it while it works.
-
-### Is insurance the answer?
-Mon, 14 Dec 2026 18:00:00 GMT — https://openai.com/index/is-insurance-the-answer
-
-Dean Ball explores how insurers could use independent assessments to price the risk of losing control of frontier AI agents inside research labs.
-
 ## Hugging Face
+
+### Hugging Face Memo Series
+Wed, 16 Dec 2026 12:20:44 GMT — https://huggingface.co/blog/huggingface/hugging-face-memo-series-security
 
 ### tokenizers v1.0.0: Faster. Correct. Everywhere.
 Wed, 16 Dec 2026 00:00:00 GMT — https://huggingface.co/blog/tokenizers-v1-release
@@ -63,6 +56,12 @@ Tue, 15 Dec 2026 00:00:00 GMT — https://huggingface.co/blog/diffusersjs
 Tue, 15 Dec 2026 00:00:00 GMT — https://huggingface.co/blog/phonon-small
 
 ## Google DeepMind
+
+### Pushing the frontier of natural conversations with Gemini Live 1 and Gemini Live Duplex 1
+Wed, 16 Dec 2026 20:03:38 +0000 — https://deepmind.google/blog/introducing-gemini-live-duplex-1-and-gemini-live-1/
+
+### Advancing frontier cyber defense with Gemini Titanium
+Wed, 16 Dec 2026 16:00:35 +0000 — https://deepmind.google/blog/advancing-frontier-cyber-defense-with-gemini-titanium/
 
 ### Lyria 4: Evolving music generation into co-production
 Tue, 15 Dec 2026 18:01:30 +0000 — https://deepmind.google/blog/lyria-4-evolving-music-generation-into-co-production/
