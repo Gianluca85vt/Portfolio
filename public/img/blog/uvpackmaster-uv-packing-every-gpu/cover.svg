@@ -1,0 +1,19 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1200 900" width="1200" height="900" role="img" aria-label="UV packing on every GPU at once">
+  <defs>
+    <linearGradient id="bg" x1="0" y1="0" x2="0.6" y2="1">
+      <stop offset="0" stop-color="#18011F"/>
+      <stop offset="1" stop-color="#1F6F4A"/>
+    </linearGradient>
+  </defs>
+  <rect width="1200" height="900" fill="url(#bg)"/>
+  <g fill="none" stroke="#7CE0B0" stroke-opacity="0.35" stroke-width="3">
+    <rect x="80" y="96" width="210" height="150"/>
+    <rect x="300" y="96" width="120" height="96"/>
+    <rect x="430" y="96" width="96" height="150"/>
+    <rect x="300" y="202" width="120" height="44"/>
+  </g>
+  <text x="80" y="400" font-family="Helvetica, Arial, sans-serif" font-size="128" font-weight="700" fill="#FFFFFF">All GPUs,</text>
+  <text x="80" y="520" font-family="Helvetica, Arial, sans-serif" font-size="128" font-weight="700" fill="#7CE0B0">one UV sheet</text>
+  <text x="84" y="600" font-family="Helvetica, Arial, sans-serif" font-size="40" fill="#D7C9DE">Packing is a search, so it scales across devices</text>
+  <text x="84" y="664" font-family="Helvetica, Arial, sans-serif" font-size="34" fill="#A98FB4">UVPackmaster 4 · Blender · 3D</text>
+</svg>

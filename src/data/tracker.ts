@@ -35,6 +35,28 @@ export type TrackedRelease = {
 
 export const tracker: TrackedRelease[] = [
   {
+    tool: 'UVPackmaster',
+    maker: 'glukoz',
+    version: '4.0',
+    status: 'stable',
+    date: '2026-01-19',
+    changed: [
+      'Dynamic Tiles lets the packer decide how many UV tiles the islands need, instead of being given a tile count up front.',
+      'A group layout mode aimed at texture atlases, and a set of texel density operations (Show TD, Set TD) inside the packing tool rather than as a separate measuring pass.',
+      'The codebase was refactored, which the developer frames as unblocking features the 3.x architecture could not carry; the heuristic search still runs across the CPU and all GPUs at once, over CUDA or Vulkan.',
+    ],
+    watch: [
+      'Sources disagree on price: CG Channel reported a single-user licence at $53, up $9 on version 3, while the storefront listings show $55 with studio tiers above it.',
+      'Supports Blender 2.83 and up on Windows, Linux and macOS; whether the GPU acceleration path is available on macOS is not something this coverage could confirm.',
+      'Packing efficiency figures are quoted without a stated margin or texture resolution, and margin is what decides whether a dense sheet survives mipping.',
+    ],
+    piece: '/blog/uvpackmaster-uv-packing-every-gpu/',
+    sources: [
+      { label: 'CG Channel', url: 'https://www.cgchannel.com/2026/01/uvpackmaster-4-for-blender-is-out/' },
+      { label: 'Digital Production', url: 'https://digitalproduction.com/2026/01/23/uvpackmaster-4-unwraps-a-smarter-way-to-pack/' },
+    ],
+  },
+  {
     tool: 'ZibraGDS',
     maker: 'Zibra AI',
     version: '1.0',
