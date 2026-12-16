@@ -89,8 +89,12 @@ la controlla `scripts/check-sources.mjs` prima che la bozza arrivi via email.
 
 Le foto degli articoli stanno in `public/img/blog/<slug>/` e restano nel repository, ma
 **non** vengono spedite a Vercel: `scripts/strip-blog-images.mjs` le toglie dal pacchetto
-dopo il build e una rewrite in `vercel.json` manda `/img/blog/...` a jsDelivr, che le
-serve dal repository. Motivo: lo spazio dei deployment del piano gratuito.
+dopo il build e una rewrite in `vercel.json` manda `/img/blog/...` al sito GitHub Pages
+del repository, che `.github/workflows/blog-images-pages.yml` ripubblica a ogni push che
+tocca la cartella. Motivo: lo spazio dei deployment del piano gratuito. Fino al 16 dicembre
+2026 le serviva jsDelivr, che non regge i repository GitHub sopra i 50 MB: una parte delle
+foto rispondeva 403. Limite da tenere d'occhio: un sito Pages arriva al massimo a 1 GB, e la
+cartella cresce di circa 40 MB al mese (207 MB a dicembre 2026).
 
 Le card delle liste usano invece miniature WebP da 800px, generate a ogni build da
 `scripts/card-thumbs.mjs` in `public/img/cards/` (ignorata da git) e spedite con il

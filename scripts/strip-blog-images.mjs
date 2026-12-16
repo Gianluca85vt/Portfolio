@@ -8,8 +8,10 @@
  * quaranta GB-mese: quattro volte il limite.
  *
  * Le immagini restano dove sono, in `public/img/blog`, e restano nel
- * repository: da li' le serve jsDelivr, e una riscrittura in `vercel.json`
- * manda gli stessi indirizzi a quel CDN. Per chi legge non cambia niente, gli
+ * repository: da li' le pubblica GitHub Pages (.github/workflows/blog-images-pages.yml),
+ * e una riscrittura in `vercel.json` manda gli stessi indirizzi a quel sito. Fino
+ * al 16 dicembre 2026 le serviva jsDelivr, che pero' non regge i repository
+ * GitHub sopra i 50 MB e ne rifiutava una parte con un 403. Per chi legge non cambia niente, gli
  * indirizzi `/img/blog/...` continuano a funzionare - comprese le foto delle
  * mail della sera, che sono gia' partite con quei link.
  *
@@ -34,7 +36,7 @@ async function peso(dir) {
 try {
   const byte = await peso(CARTELLA);
   await rm(CARTELLA, { recursive: true, force: true });
-  console.log(`Fuori dal pacchetto ${(byte / 1048576).toFixed(1)} MB di foto: le serve jsDelivr.`);
+  console.log(`Fuori dal pacchetto ${(byte / 1048576).toFixed(1)} MB di foto: le serve GitHub Pages.`);
 } catch (errore) {
   if (errore.code === 'ENOENT') {
     console.log(`Niente da togliere: ${CARTELLA} non esiste.`);

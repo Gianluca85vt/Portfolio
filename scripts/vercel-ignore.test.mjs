@@ -61,7 +61,7 @@ check('a feed harvest', at('cfddc99'), false);
 check('the social ledger', at('32ef392'), false);
 check('cards drawn for Instagram', at('0a98bdb'), false);
 
-// Article images are served by jsDelivr from main and are not in any
+// Article images are served by GitHub Pages from main and are not in any
 // deployment (scripts/strip-blog-images.mjs, since 20 September), so the
 // evening frames and the blog's link preview never need a build to be seen.
 check('the evening story frames', at('1fd8e0e'), false);
