@@ -1,0 +1,16 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1200 900" width="1200" height="900" role="img" aria-label="Digimon Crest Azul: two design credits">
+  <defs>
+    <linearGradient id="bg" x1="0" y1="0" x2="0.45" y2="1">
+      <stop offset="0" stop-color="#18011F"/>
+      <stop offset="0.55" stop-color="#2A0B3A"/>
+      <stop offset="1" stop-color="#E0457B"/>
+    </linearGradient>
+  </defs>
+  <rect width="1200" height="900" fill="url(#bg)"/>
+  <text x="80" y="140" font-family="Helvetica Neue, Arial, sans-serif" font-size="30" letter-spacing="7" fill="#E0457B" font-weight="700">DIGIMON CREST AZUL</text>
+  <text x="80" y="310" font-family="Helvetica Neue, Arial, sans-serif" font-size="210" fill="#ffffff" font-weight="800">TWO</text>
+  <text x="80" y="420" font-family="Helvetica Neue, Arial, sans-serif" font-size="78" fill="#ffffff" font-weight="700">design credits</text>
+  <text x="80" y="492" font-family="Helvetica Neue, Arial, sans-serif" font-size="34" fill="#C9B6D4">Characters and creatures, drawn by different people</text>
+  <line x1="80" y1="546" x2="520" y2="546" stroke="#E0457B" stroke-width="5"/>
+  <text x="80" y="606" font-family="Helvetica Neue, Arial, sans-serif" font-size="27" fill="#9D8AA8">Toei Animation / Fuji TV — 4 April 2027</text>
+</svg>
