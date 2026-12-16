@@ -18,7 +18,6 @@ artistView:
     - "Pipeline: a dedicated Digimon design credit beside a character design credit keeps the creature line answerable to Bandai's constraints without dragging the human cast into them. Two briefs, two people, no compromise animator has to absorb."
   misses:
     - "Character design: the humans standing next to the monsters are where this franchise has usually thinned out, and a credit list cannot tell me whether Aki Minamino's cast will hold up at weekly in-between counts. No footage of the humans acting has been shown."
-draft: true
 ---
 
 Toei Animation put a name on its next Digimon series on Monday 15 December
