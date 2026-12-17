@@ -1,0 +1,6 @@
+Blender Foundation, via the official Blender page on Steam
+
+- /img/blog/blender-5-3-light-nodes-per-light-ramp/shot-01.jpg
+- /img/blog/blender-5-3-light-nodes-per-light-ramp/shot-02.jpg
+- /img/blog/blender-5-3-light-nodes-per-light-ramp/shot-03.jpg
+- /img/blog/blender-5-3-light-nodes-per-light-ramp/shot-04.jpg
