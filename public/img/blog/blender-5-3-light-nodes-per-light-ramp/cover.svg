@@ -1,0 +1,24 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1200 900" width="1200" height="900" role="img" aria-label="Blender 5.3 light nodes: one ramp per light">
+  <defs>
+    <linearGradient id="bg" x1="0" y1="0" x2="0.65" y2="1">
+      <stop offset="0" stop-color="#18011F"/>
+      <stop offset="0.55" stop-color="#2A1038"/>
+      <stop offset="1" stop-color="#E87D0D"/>
+    </linearGradient>
+    <linearGradient id="ramp" x1="0" y1="0" x2="1" y2="0">
+      <stop offset="0" stop-color="#18011F"/>
+      <stop offset="1" stop-color="#E87D0D"/>
+    </linearGradient>
+  </defs>
+  <rect width="1200" height="900" fill="url(#bg)"/>
+  <text x="80" y="150" font-family="Helvetica, Arial, sans-serif" font-size="30" letter-spacing="6" fill="#E87D0D" opacity="0.95">BLENDER 5.3 · EEVEE</text>
+  <text x="80" y="290" font-family="Helvetica, Arial, sans-serif" font-size="128" font-weight="700" fill="#FFFFFF">ONE RAMP</text>
+  <text x="80" y="415" font-family="Helvetica, Arial, sans-serif" font-size="128" font-weight="700" fill="#FFFFFF">PER LIGHT</text>
+  <rect x="80" y="470" width="640" height="26" fill="url(#ramp)" opacity="0.9"/>
+  <rect x="80" y="470" width="160" height="26" fill="#18011F"/>
+  <rect x="240" y="470" width="160" height="26" fill="#5A2A50"/>
+  <rect x="400" y="470" width="160" height="26" fill="#9C5416"/>
+  <rect x="560" y="470" width="160" height="26" fill="#E87D0D"/>
+  <text x="80" y="575" font-family="Helvetica, Arial, sans-serif" font-size="34" fill="#FFFFFF" opacity="0.85">Light Accumulation runs the graph once for every lamp</text>
+  <text x="80" y="625" font-family="Helvetica, Arial, sans-serif" font-size="34" fill="#FFFFFF" opacity="0.6">Shader to RGB saw only the sum</text>
+</svg>
