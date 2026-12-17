@@ -1,0 +1,18 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1200 900" width="1200" height="900" role="img" aria-label="Professor Layton and the New World of Steam averages 7.0 across six verdicts, from 6 to 8">
+  <defs>
+    <linearGradient id="bg" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0" stop-color="#18011F"/>
+      <stop offset="0.6" stop-color="#4E1029"/>
+      <stop offset="1" stop-color="#D6294E"/>
+    </linearGradient>
+  </defs>
+  <rect width="1200" height="900" fill="url(#bg)"/>
+  <text x="90" y="150" font-family="Georgia, 'Times New Roman', serif" font-size="34" fill="#FFC9A8" letter-spacing="3">PROFESSOR LAYTON</text>
+  <text x="90" y="200" font-family="Georgia, 'Times New Roman', serif" font-size="34" fill="#FFC9A8" letter-spacing="3">NEW WORLD OF STEAM</text>
+  <text x="90" y="372" font-family="Georgia, 'Times New Roman', serif" font-size="210" font-weight="bold" fill="#FFF2E6">7.0</text>
+  <text x="420" y="372" font-family="Georgia, 'Times New Roman', serif" font-size="56" fill="#FFC9A8">from 6 verdicts</text>
+  <text x="420" y="432" font-family="Georgia, 'Times New Roman', serif" font-size="44" fill="#FFC9A8" opacity="0.85">range 6 to 8</text>
+  <rect x="90" y="470" width="620" height="4" fill="#FFC9A8" opacity="0.55"/>
+  <text x="90" y="550" font-family="Georgia, 'Times New Roman', serif" font-size="42" fill="#FFF2E6">The puzzles land.</text>
+  <text x="90" y="606" font-family="Georgia, 'Times New Roman', serif" font-size="42" fill="#FFF2E6">The wording is what reviewers fault.</text>
+</svg>
