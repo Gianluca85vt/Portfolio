@@ -1,6 +1,51 @@
-# Manga — harvested 2026-12-17T11:15:22.948Z
+# Manga — harvested 2026-12-17T18:38:21.055Z
 
 ## Anime News Network
+
+### Grand Blue Dreaming Season 3 Anime Series Review
+Thu, 17 Dec 2026 12:00:00 -0500 — https://www.animenewsnetwork.com/review/grand-blue-dreaming-season-3/anime-series/.243617
+
+If you thought this show was stupid and crass before, then, well, it still is. And, more or less, you’ve seen it twice over by now.
+
+### Giant Ojosama Anime Reveals Cast Member, Ending Theme Song
+Thu, 17 Dec 2026 11:18:31 -0500 — https://www.animenewsnetwork.com/news/2026-12-17/giant-ojosama-anime-reveals-cast-member-ending-theme-song/.244926
+
+Hiroki Tōchi plays Orihito Fujido in January 11 anime
+
+### The Fable Season 2 Anime's 2nd Promo Video Reveals Ending Theme Song
+Thu, 17 Dec 2026 10:35:33 -0500 — https://www.animenewsnetwork.com/news/2026-12-17/the-fable-season-2-anime-2nd-promo-video-reveals-ending-theme-song/.244929
+
+OKAMOTO'S perform ending theme song "DIAMOND"
+
+### This Week in Anime - Wizards 'n' Shit
+Thu, 17 Dec 2026 10:00:00 -0500 — https://www.animenewsnetwork.com/this-week-in-anime/2026-12-17/.244858
+
+Why watch that one boy wizard with the scar when you could watch anime?
+
+### Molotov Announces Dragon Ball Daima in French, Live and on Replay Through Gulli
+Thu, 17 Dec 2026 09:05:00 -0500 — https://www.animenewsnetwork.com/press-release/2026-12-17/molotov-announces-dragon-ball-daima-in-french-live-and-on-replay-through-gulli/.244448
+
+FOR IMMEDIATE RELEASEMolotov Announces Dragon Ball Daima in French, Live and on Replay Through GulliThe first French dub of the 20-episode Toei Animation...
+
+### Getting The Dub Cast Back Together For Gundam Seed FREEDOM ZERO
+Thu, 17 Dec 2026 09:00:00 -0500 — https://www.animenewsnetwork.com/convention/2026/all-the-news-and-reviews-from-new-york-comic-con/getting-the-dub-cast-back-together-for-gundam-seed-freedom-zero/.243537
+
+The newest Gundam installment, <cite>Gundam Seed FREEDOM ZERO</cite>, will bring back Matt Hill, Samuel Vincent, and Matthew Erickson. At NYCC, Anime News Network sat down with these industry veterans to talk about their past with the franchise and their excitement about returning.
+
+### The World's Strongest Witch ‒ Episode 11
+Thu, 17 Dec 2026 08:30:00 -0500 — https://www.animenewsnetwork.com/review/the-world-strongest-witch/episode-11/.244912
+
+The last thing I expected from a LitRPG anime in 2026 is an actually funny bikini armor joke that doesn’t just play into the sexism it’s claiming to critique.
+
+### Reincarnated as a Sword Season 2 ‒ Episode 12
+Thu, 17 Dec 2026 07:30:00 -0500 — https://www.animenewsnetwork.com/review/reincarnated-as-a-sword-season-2/episode-12/.244911
+
+In the end, the various visible growing pains in this anime and its story still make clear that it was, in fact, growing.
+
+### BanG Dream! It's MyGo!!!!! // Ave Mujica Anime Reveals Main Trailer
+Thu, 17 Dec 2026 06:40:52 -0500 — https://www.animenewsnetwork.com/news/2026-12-17/bang-dream-its-mygo-ave-mujica-anime-reveals-main-trailer/.244924
+
+Trailer previews both opening theme songs
 
 ### The Wrong Way to Use Healing Magic Season 2 Anime Unveils Teaser Trailer, Visual, July 2027 Premiere
 Thu, 17 Dec 2026 06:00:00 -0500 — https://www.animenewsnetwork.com/news/2026-12-17/the-wrong-way-to-use-healing-magic-season-2-anime-unveils-teaser-trailer-visual-july-2027-premiere/.244870
@@ -17,56 +62,21 @@ Thu, 17 Dec 2026 04:40:47 -0500 — https://www.animenewsnetwork.com/news/2026-1
 
 Megumi Han stars in series at studio Ajiado
 
-### Monogatari Off & Monster Season Anime's New Episode Previewed in Video
-Thu, 17 Dec 2026 04:06:11 -0500 — https://www.animenewsnetwork.com/news/2026-12-17/monogatari-off-and-monster-season-anime-new-episode-previewed-in-video/.244920
-
-Eri Kitamura performs opening theme for episode airing on December 31
-
-### Monster Strike Franchise's Mera×Death: Shinigami to Boku no Ijō na Koi TV Anime Reveals Ending Theme Song Artist
-Thu, 17 Dec 2026 04:00:00 -0500 — https://www.animenewsnetwork.com/news/2026-12-17/monster-strike-franchise-mera-death-shinigami-to-boku-no-ijo-na-koi-tv-anime-reveals-ending-theme-/.244859
-
-Kvi Baba performs "Shinu Kurai ni" ending song
-
-### Trails Beyond the Horizon II Game Debuts in 2027 for PS5, Switch 2, PC
-Thu, 17 Dec 2026 03:53:40 -0500 — https://www.animenewsnetwork.com/news/2026-12-17/trails-beyond-the-horizon-ii-game-debuts-in-2027-for-ps5-switch-2-pc/.244918
-
-<cite>Trails in the Sky the 3rd</cite>, <cite>Trails from Zero</cite> also get remakes following 1st 2 <cite>Trails in the Sky</cite> games
-
-### The Apothecary Diaries Anime Film Opens at #2, Godzilla Minus Zero Stays at #3
-Thu, 17 Dec 2026 02:58:58 -0500 — https://www.animenewsnetwork.com/news/2026-12-17/the-apothecary-diaries-anime-film-opens-at-no.2-godzilla-minus-zero-stays-at-no.3/.244810
-
-<cite>Chiikawa</cite> anime film stays at #4, <cite>The Witch on the Holy Night</cite> at #6, live-action <cite>My Sister's Boyfriend</cite> film drops to #8
-
-### Makoto Shinkai Reveals New Film 'Window between us' for 2027 Opening
-Thu, 17 Dec 2026 00:46:11 -0500 — https://www.animenewsnetwork.com/news/2026-12-17/makoto-shinkai-reveals-new-film-window-between-us-for-2027-opening/.244913
-
-Kurumi Inagaki stars in film as protagonist Inaho
-
-### Galaxy Express 999 Celebrated With Next Film's Visual & GODIEGO Rock Band's Cover
-Wed, 16 Dec 2026 23:59:00 -0500 — https://www.animenewsnetwork.com/interest/2026-12-16/galaxy-express-999-celebrated-with-next-film-visual-and-godiego-rock-band-cover/.244679
-
-They're taking you on a journey to the stars
-
-### Street Fighter 6's Chun-Li Dances With Star Detective Precure!'s Cure Answer
-Wed, 16 Dec 2026 23:30:00 -0500 — https://www.animenewsnetwork.com/interest/2026-12-16/street-fighter-6-chun-li-dances-with-star-detective-precure-s-cure-answer/.244862
-
-Cure Answer & Cure Mystique got to do <i>SF6</i> poses, so it's time for the <i>Street Fighter</i> cast to reciprocate
-
-### Sing "Yesterday" for Me's Kei Toume Launches New Aranagi-sama Manga
-Wed, 16 Dec 2026 22:41:30 -0500 — https://www.animenewsnetwork.com/news/2026-12-16/sing-yesterday-for-me-kei-toume-launches-new-aranagi-sama-manga/.244910
-
-Manga is serialization of earlier 1-shot published in 2016
-
-### Real Account's Okushō Launches Duel Masters Loop Manga
-Wed, 16 Dec 2026 22:37:24 -0500 — https://www.animenewsnetwork.com/news/2026-12-16/real-account-okusho-launches-duel-masters-loop-manga/.244907
-
-Story of boy who travels in time from 2027 to <cite>Duel Master's</cite> launch in 2002
-
 ## Crunchyroll News
 
 _Nothing in the last 48 hours._
 
 ## Anime Corner
+
+### Star Tripper Manga Gets Anime in 2027
+Thu, 17 Dec 2026 13:19:32 GMT — https://animecorner.me/star-tripper-manga-gets-anime-in-2027/
+
+Star Tripper manga by Sakana Sakatsuki is getting an anime adaptation. A teaser visual&hellip;
+
+### The Wrong Way to Use Healing Magic Season 2 Reveals Teaser Visual, Trailer, July 2027 Premiere Date
+Thu, 17 Dec 2026 12:18:54 GMT — https://animecorner.me/the-wrong-way-to-use-healing-magic-season-2/
+
+The previously announced The Wrong Way to Use Healing Magic Season 2 revealed a&hellip;
 
 ### MyGO and Ave Mujica Anime Sequel Reveals Main Trailer, Key Visual, Theme Songs
 Thu, 17 Dec 2026 09:20:53 GMT — https://animecorner.me/mygo-and-ave-mujica-anime-sequel-reveals-main-trailer-key-visual-theme-songs/
@@ -108,27 +118,17 @@ Wed, 16 Dec 2026 03:26:54 GMT — https://animecorner.me/cowboy-bebop-gets-offic
 
 London-based independent perfume house Tulpa Club has announced an official collaboration with the Cowboy&hellip;
 
-### Heavily Armed High School Girls Reveals Main Trailer, Visual, Cast and April 2027 Premiere
-Tue, 15 Dec 2026 18:27:40 GMT — https://animecorner.me/heavily-armed-high-school-girls-reveals-main-trailer-visual-cast-and-april-2027-premiere/
-
-Heavily Armed High School Girls anime revealed its main trailer, visual, six voice cast members, opening song and an April 2027 release date.
-
-### Chiikawa the Movie: The Secret of the Mermaid Island Gets North American Release in April 2027
-Tue, 15 Dec 2026 17:53:56 GMT — https://animecorner.me/chiikawa-the-movie-the-secret-of-the-mermaid-island-gets-north-american-release-in-april-2027/
-
-GKIDS has acquired the North American distribution rights to Chiikawa the Movie: The Secret of the Mermaid Island, with the premiere set for April 9, 2027.
-
-### Crunchyroll Announces Winter 2027 Anime Lineup Featuring Over 50 New and Returning Titles
-Tue, 15 Dec 2026 17:33:13 GMT — https://animecorner.me/crunchyroll-announces-winter-2027-anime-lineup-featuring-over-50-new-and-returning-titles/
-
-Crunchyroll has announced its full Winter 2027 anime season lineup, featuring over 50 new and returning titles.
-
-### Sakamoto Days Creator Draws Ichigo, Deku, Asta and Yuji for New Shonen Jump Battle Manga Award
-Tue, 15 Dec 2026 15:29:47 GMT — https://animecorner.me/sakamoto-days-creator-draws-ichigo-deku-asta-and-yuji-for-new-shonen-jump-battle-manga-award/
-
-Shueisha announced a new battle manga competition featuring the creators of BLEACH, My Hero Academia, Black Clover, JUJUTSU KAISEN and SAKAMOTO DAYS as judges.
-
 ## MyAnimeList News
+
+### Monogatari Series: Off & Monster Season - Wazamonogatari: Karen Ogre Reveals Production Staff, Opening Theme, Second Promo
+Thu, 17 Dec 2026 04:21:23 -0800 — https://myanimelist.net/news/75064057?_location=rss
+
+The official website for the Monogatari Series: Off &amp; Monster Season - Wazamonogatari: Karen Ogre revealed the production staff, opening theme, and second promotional video on Thursday. The anime is scheduled to premiere on December 31 at 9 p.m. on Tokyo MX, BS11, Gunma TV, and Tochigi TV. Staff Chief Director: Akiyuki Shinbou (Zoku Owarimonogatari) Director: Midori Yoshizawa (Monogatari Series: Off &amp; Monster Season) Series Composition: Akiyuki Shinbou, Fuyashi Tou (Bishounen Tanteidan)...
+
+### Chiyu Mahou no Machigatta Tsukaikata 2nd Season Reveals New Cast, Staff, Teaser Promo, Summer 2027
+Thu, 17 Dec 2026 03:45:17 -0800 — https://myanimelist.net/news/75063997?_location=rss
+
+The official website of the Chiyu Mahou no Machigatta Tsukaikata 2nd Season (The Wrong Way to Use Healing Magic Season 2) television anime revealed new cast, staff, a teaser visual (pictured) and a teaser promotional video on Thursday. The anime adapting Kurokata s adventure fantasy light novel is scheduled to premiere in July 2027. Cast Ken Usato: Shouga Sakata (Chainsaw Man) Suzune Inukami: Ayaka Nanase (Megami-ryou no Ryoubo-kun.) Kazuki Ryuusen: Kengo Takanashi (Dorohedoro) Amako: Saya...
 
 ### Manga Hoshi Tabi Shounen Gets TV Anime in 2027
 Thu, 17 Dec 2026 01:43:37 -0800 — https://myanimelist.net/news/75063822?_location=rss
@@ -165,16 +165,6 @@ Tue, 15 Dec 2026 21:25:44 -0800 — https://myanimelist.net/news/75060551?_locat
 
 The official X (formerly Twitter) account for the illustrator Sukima announced on December 10 that FUNA s Potion-danomi de Ikinobimasu! (I Shall Survive Using Potions!) light novel will end with its 14th volume on December 25, marking the conclusion of nearly 10 years of serialization. FUNA began writing the fantasy light novel on the Shousetsuka ni Narou website in November 2015. Kodansha acquired the novel and published the first volume in June 2017, featuring illustrations by Sukima. The...
 
-### Bai Ri Cheng Wang Unveils Additional Japanese Dub Cast, Theme Songs, Main Promo
-Tue, 15 Dec 2026 08:24:23 -0800 — https://myanimelist.net/news/75058888?_location=rss
-
-The official Japanese website for Chinese original web anime Bai Ri Cheng Wang (Crowned in a Hundred Days) unveiled additional Japanese dub cast, theme songs and main promotional video on Tuesday. The anime series will premiere under the Japanese title Ore ga 100-nichi de Ou ni Naru on January 7 at 1:15 a.m. on Fuji TV s B8station, followed by BS Fuji on January 13. Cast Wan Lei: Kenji Nojima (Dr. Stone: Science Future) Lan: Kana Ichinose (Medalist) Huang: Mao Ichimichi (Sakamoto Days) Sout...
-
-### Juuheisou-gata Joshikousei Reveals Main Cast, Staff, Opening Theme, Promo, Spring 2027 Debut
-Tue, 15 Dec 2026 03:18:18 -0800 — https://myanimelist.net/news/75058237?_location=rss
-
-The official website for the television anime adaptation of illustrator neco s Juuheisou-gata Joshikousei (Heavily Armed High School Girls) multimedia franchise revealed main cast, additional staff, opening theme, the main visual (pictured), and the main promotional video on Tuesday. The anime series is scheduled to premiere in April 2027. Cast Ichi: Inori Minase (5-toubun no Hanayome) Ni: Yuuri Fujishiro (Kirio Fanclub) San: Hikaru Tono (Make Heroine ga Oosugiru!) Yon: Mariya Ise (Yakusoku...
-
 ## Otaku USA
 
 _Nothing in the last 48 hours._
@@ -200,9 +190,4 @@ The Guy She Was Interested In Wasn’t a Guy at All, Sekiro: No Defeat, Lord of 
 Wed, 16 Dec 2026 10:00:25 +0000 — https://animeuknews.net/2026/12/nezumis-first-love-volumes-4-and-5-review/
 
 Nezumi has rushed to the rescue of her beloved boyfriend, but has she made it in time to protect his life?
-
-### CHIIKAWA THE MOVIE: THE SECRET OF THE MERMAID ISLAND ONLY IN CINEMAS FROM FRIDAY 9TH APRIL 2027
-Tue, 15 Dec 2026 17:05:34 +0000 — https://animeuknews.net/2026/12/chiikawa-the-movie-the-secret-of-the-mermaid-island-only-in-cinemas-from-friday-9th-april-2027/
-
-Anime Limited announces the release of Chiikawa the Movie: The Secret of the Mermaid Island in the UK and Ireland from Friday 9th April 2027.
 

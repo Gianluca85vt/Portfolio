@@ -1,6 +1,11 @@
-# AI — harvested 2026-12-17T11:15:22.948Z
+# AI — harvested 2026-12-17T18:38:21.055Z
 
 ## OpenAI
+
+### Global post-election report
+Thu, 17 Dec 2026 17:00:00 GMT — https://openai.com/index/global-post-election-report
+
+OpenAI reviews how ChatGPT helped voters find reliable information in 2026. The report covers efforts to curb AI misuse and protect election systems.
 
 ### PerfectTed is making AI everyone’s advantage
 Thu, 17 Dec 2026 00:00:00 GMT — https://openai.com/business/customer-stories/perfectted
@@ -17,32 +22,22 @@ Wed, 16 Dec 2026 00:00:00 GMT — https://openai.com/business/customer-stories/b
 
 Brex is testing Daybreak in application security. Its Head of Trust shares what engineers learned about prioritizing alerts during early reviews.
 
-### The judgement bubble
-Tue, 15 Dec 2026 18:00:00 GMT — https://openai.com/index/the-judgement-bubble
-
-Hemanth Asirvatham and Elliott Mokski explore why the cost of taking advice leaves room for human judgement, even with superintelligent AI.
-
-### Dynamic Weird Machine Programming
-Tue, 15 Dec 2026 18:00:00 GMT — https://openai.com/index/dynamic-weird-machine-programming
-
-OpenAI used GPT-6 Cyber and dynamic weird machine programming to assess an NGINX HTTP/2 vulnerability. Some flaws may be more reliably exploitable than previously thought.
-
 ## Hugging Face
+
+### Granite Switch 4.1.2: Augmenting Frontier Models with Granite Switch
+Thu, 17 Dec 2026 17:52:43 GMT — https://huggingface.co/blog/ibm-granite/granite-switch-4-1-2
+
+### Mapping the AI Evaluation Ecosystem: Expertise, Access and Openness
+Thu, 17 Dec 2026 00:00:00 GMT — https://huggingface.co/blog/mapping-evaluation-ecosystem
+
+### SmolSwarm: learning to collaborate through self-distillation
+Thu, 17 Dec 2026 00:00:00 GMT — https://huggingface.co/blog/smolswarm
 
 ### Hugging Face Memo Series
 Wed, 16 Dec 2026 12:20:44 GMT — https://huggingface.co/blog/huggingface/hugging-face-memo-series-security
 
 ### tokenizers v1.0.0: Faster. Correct. Everywhere.
 Wed, 16 Dec 2026 00:00:00 GMT — https://huggingface.co/blog/tokenizers-v1-release
-
-### NVIDIA Kumo-Labs Tabular Language Prediction Model Brings Tabular In-Context Learning to LLMs
-Tue, 15 Dec 2026 18:00:53 GMT — https://huggingface.co/blog/nvidia/nvidia-kumo-labs-tabular-language-prediction-model
-
-### Ash drives a real robot arm from an 8 GB Jetson, with skills learned in simulation
-Tue, 15 Dec 2026 15:47:52 GMT — https://huggingface.co/blog/MultiverseComputingCAI/ash-on-a-real-robot-arm
-
-### Building Robust and Domain-Adapted Tabular Foundation Models
-Tue, 15 Dec 2026 15:13:08 GMT — https://huggingface.co/blog/ibm-research/rad-tfm
 
 ## Google DeepMind
 
@@ -51,12 +46,6 @@ Wed, 16 Dec 2026 20:03:38 +0000 — https://deepmind.google/blog/introducing-gem
 
 ### Advancing frontier cyber defense with Gemini Titanium
 Wed, 16 Dec 2026 16:00:35 +0000 — https://deepmind.google/blog/advancing-frontier-cyber-defense-with-gemini-titanium/
-
-### Lyria 4: Evolving music generation into co-production
-Tue, 15 Dec 2026 18:01:30 +0000 — https://deepmind.google/blog/lyria-4-evolving-music-generation-into-co-production/
-
-### How Gemini 4 is helping scientists accelerate their research
-Tue, 15 Dec 2026 17:53:30 +0000 — https://deepmind.google/blog/how-gemini-4-is-helping-scientists-accelerate-their-research/
 
 ## VentureBeat AI
 
