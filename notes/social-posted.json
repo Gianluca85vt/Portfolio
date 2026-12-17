@@ -1989,5 +1989,10 @@
     "at": "2026-12-17T07:10:28.626Z",
     "facebookError": "1098893486828059/feed -> HTTP 400 Error validating access token: The session has been invalidated because the user changed their password or Facebook has changed the session for security reasons.",
     "bluesky": "at://did:plc:jphedra6dqvi3ylpnenvbsch/app.bsky.feed.post/3n4twf5omky2u"
+  },
+  "blender-5-3-light-nodes-per-light-ramp": {
+    "at": "2026-12-17T15:29:56.567Z",
+    "facebookError": "1098893486828059/feed -> HTTP 400 Error validating access token: The session has been invalidated because the user changed their password or Facebook has changed the session for security reasons.",
+    "bluesky": "at://did:plc:jphedra6dqvi3ylpnenvbsch/app.bsky.feed.post/3n4uscaj5ff2m"
   }
 }
