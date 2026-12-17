@@ -19,7 +19,6 @@ artistView:
   misses:
     - "Performance: listing PSSR and Advanced Ray Tracing as the Pro enhancements, with the frame target unchanged, tells Pro owners their extra silicon buys pixels and nothing else."
     - "Pipeline: shipping with no mode options at all suggests one tuned render path and no appetite to validate a second before January, which is a schedule answer dressed as a design one."
-draft: true
 ---
 
 Sony put the answer in a FAQ rather than a trailer. The PlayStation Store page
