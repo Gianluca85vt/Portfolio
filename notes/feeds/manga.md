@@ -1,72 +1,87 @@
-# Manga — harvested 2026-12-16T23:14:47.645Z
+# Manga — harvested 2026-12-17T11:15:22.948Z
 
 ## Anime News Network
 
-### Taiyo Matsumoto Launches New Mukashi no Hanashi Manga
-Wed, 16 Dec 2026 18:00:00 -0500 — https://www.animenewsnetwork.com/news/2026-12-16/taiyo-matsumoto-launches-new-mukashi-no-hanashi-manga/.244872
+### The Wrong Way to Use Healing Magic Season 2 Anime Unveils Teaser Trailer, Visual, July 2027 Premiere
+Thu, 17 Dec 2026 06:00:00 -0500 — https://www.animenewsnetwork.com/news/2026-12-17/the-wrong-way-to-use-healing-magic-season-2-anime-unveils-teaser-trailer-visual-july-2027-premiere/.244870
 
-<cite>Mukashi no Hanashi Series: Ai no Eigatachi</cite> launched on December 11
+Kikuko Inoue replaces late Atsuko Tanaka as Rose
 
-### Shield Hero Creator Yusagi Aneko Launches New Manga
-Wed, 16 Dec 2026 17:00:00 -0500 — https://www.animenewsnetwork.com/news/2026-12-16/shield-hero-creator-yusagi-aneko-launches-new-manga/.244849
+### Cherry and Virgin Anime Film Reveals March 19 Opening in Trailer
+Thu, 17 Dec 2026 05:05:45 -0500 — https://www.animenewsnetwork.com/news/2026-12-17/cherry-and-virgin-anime-film-reveals-march-19-opening-in-trailer/.244921
 
-Artists Ena Shirakaba, Butakara work on <cite>Gacha kara Hajimeru Gendai Dungeon</cite> manga
+Film previous won awards at Fantasia Int'l Film Fest, Nagoya Int'l Animation Film Fest
 
-### Chama Launches New Manga Based on Shinkoshoto's Light Novels
-Wed, 16 Dec 2026 16:00:00 -0500 — https://www.animenewsnetwork.com/news/2026-12-16/chama-launches-new-manga-based-on-shinkoshoto-light-novels/.244871
+### Sakana Sakatsuki's Star Tripper Manga Gets TV Anime in 2027
+Thu, 17 Dec 2026 04:40:47 -0500 — https://www.animenewsnetwork.com/news/2026-12-17/sakana-sakatsuki-star-tripper-manga-gets-tv-anime-in-2027/.244922
 
-Manga adaptation of <cite>Tsuihōsareta Saikyō Kenja wa Jibun ga Saikyō da to Kizukanai</cite> launched on Tuesday
+Megumi Han stars in series at studio Ajiado
 
-### Koei Tecmo Announces Romance of the Three Kingdoms 15 Game
-Wed, 16 Dec 2026 15:00:00 -0500 — https://www.animenewsnetwork.com/news/2026-12-16/koei-tecmo-announces-romance-of-the-three-kingdoms-15-game/.244852
+### Monogatari Off & Monster Season Anime's New Episode Previewed in Video
+Thu, 17 Dec 2026 04:06:11 -0500 — https://www.animenewsnetwork.com/news/2026-12-17/monogatari-off-and-monster-season-anime-new-episode-previewed-in-video/.244920
 
-Game announced to commemorate franchise's 40th anniversary
+Eri Kitamura performs opening theme for episode airing on December 31
 
-### K Manga Adds Aging Villainess Seeks Precious Grandchild Manga
-Wed, 16 Dec 2026 14:30:00 -0500 — https://www.animenewsnetwork.com/news/2026-12-16/k-manga-adds-aging-villainess-seeks-precious-grandchild-manga/.244842
+### Monster Strike Franchise's Mera×Death: Shinigami to Boku no Ijō na Koi TV Anime Reveals Ending Theme Song Artist
+Thu, 17 Dec 2026 04:00:00 -0500 — https://www.animenewsnetwork.com/news/2026-12-17/monster-strike-franchise-mera-death-shinigami-to-boku-no-ijo-na-koi-tv-anime-reveals-ending-theme-/.244859
 
-Reach Asō's series debuted on April 3
+Kvi Baba performs "Shinu Kurai ni" ending song
 
-### Author Haruka Kaburagi Dies
-Wed, 16 Dec 2026 13:00:00 -0500 — https://www.animenewsnetwork.com/news/2026-12-16/author-haruka-kaburagi-dies/.244868
+### Trails Beyond the Horizon II Game Debuts in 2027 for PS5, Switch 2, PC
+Thu, 17 Dec 2026 03:53:40 -0500 — https://www.animenewsnetwork.com/news/2026-12-17/trails-beyond-the-horizon-ii-game-debuts-in-2027-for-ps5-switch-2-pc/.244918
 
-Kaburagi's <cite>Majingoroshi no Kikan Yūsha, Gendai Dungeon demo Musō-suru</cite> novel series will end
+<cite>Trails in the Sky the 3rd</cite>, <cite>Trails from Zero</cite> also get remakes following 1st 2 <cite>Trails in the Sky</cite> games
 
-### Is It Wrong to Try to Pick Up Girls in a Dungeon? Volume 20 Novel Review
-Wed, 16 Dec 2026 12:00:00 -0500 — https://www.animenewsnetwork.com/review/is-it-wrong-to-try-to-pick-up-girls-in-a-dungeon/volume-20/.243525
+### The Apothecary Diaries Anime Film Opens at #2, Godzilla Minus Zero Stays at #3
+Thu, 17 Dec 2026 02:58:58 -0500 — https://www.animenewsnetwork.com/news/2026-12-17/the-apothecary-diaries-anime-film-opens-at-no.2-godzilla-minus-zero-stays-at-no.3/.244810
 
-Throughout the series, the idea of a “hero” has been a recurring theme, and this volume is the one that truly brings it home.
+<cite>Chiikawa</cite> anime film stays at #4, <cite>The Witch on the Holy Night</cite> at #6, live-action <cite>My Sister's Boyfriend</cite> film drops to #8
 
-### Even the Student Council Has Its Holes! ‒ Episode 10
-Wed, 16 Dec 2026 11:30:00 -0500 — https://www.animenewsnetwork.com/review/even-the-student-council-has-its-holes/episode-10/.244867
+### Makoto Shinkai Reveals New Film 'Window between us' for 2027 Opening
+Thu, 17 Dec 2026 00:46:11 -0500 — https://www.animenewsnetwork.com/news/2026-12-17/makoto-shinkai-reveals-new-film-window-between-us-for-2027-opening/.244913
 
-<i>Even the Student Council Has Its Holes!</i> extracts a cute series of character beats from the quotidian act of hitting up a ramen joint.
+Kurumi Inagaki stars in film as protagonist Inaho
 
-### The Greatest Magicmaster's Retirement Plan Anime's 1st Trailer Reveals New Cast Member, April 2027 Debut
-Wed, 16 Dec 2026 11:25:29 -0500 — https://www.animenewsnetwork.com/news/2026-12-16/the-greatest-magicmaster-retirement-plan-anime-1st-trailer-reveals-new-cast-member-april-2027-debut/.244861
+### Galaxy Express 999 Celebrated With Next Film's Visual & GODIEGO Rock Band's Cover
+Wed, 16 Dec 2026 23:59:00 -0500 — https://www.animenewsnetwork.com/interest/2026-12-16/galaxy-express-999-celebrated-with-next-film-visual-and-godiego-rock-band-cover/.244679
 
-Yūki Kuwahara joins anime's cast as Alice Tilake
+They're taking you on a journey to the stars
 
-### Ochikobore Eishi Minarai no Shōnen. (Jitsu wa) Saikyō Saiaku no Ansatsusha. Light Novel Has Anime in the Works
-Wed, 16 Dec 2026 10:50:37 -0500 — https://www.animenewsnetwork.com/news/2026-12-16/ochikobore-eishi-minarai-no-shonen-saikyo-saiaku-no-ansatsusha-light-novel-has-anime-in-the-works/.244860
+### Street Fighter 6's Chun-Li Dances With Star Detective Precure!'s Cure Answer
+Wed, 16 Dec 2026 23:30:00 -0500 — https://www.animenewsnetwork.com/interest/2026-12-16/street-fighter-6-chun-li-dances-with-star-detective-precure-s-cure-answer/.244862
 
-Author Masai launched story in 2019; Yū Mitsukoe's manga adaptation launched in 2023
+Cure Answer & Cure Mystique got to do <i>SF6</i> poses, so it's time for the <i>Street Fighter</i> cast to reciprocate
 
-### Midori no Makibao Gets New Anime Project in Spring 2027
-Wed, 16 Dec 2026 10:28:58 -0500 — https://www.animenewsnetwork.com/news/2026-12-16/midori-no-makibao-gets-new-anime-project-in-spring-2027/.244863
+### Sing "Yesterday" for Me's Kei Toume Launches New Aranagi-sama Manga
+Wed, 16 Dec 2026 22:41:30 -0500 — https://www.animenewsnetwork.com/news/2026-12-16/sing-yesterday-for-me-kei-toume-launches-new-aranagi-sama-manga/.244910
 
-New project commemorates anime's 30th anniversary
+Manga is serialization of earlier 1-shot published in 2016
 
-### Interview: Tank Chair is Pop-Punk Action with a Heart of Gold
-Wed, 16 Dec 2026 09:00:00 -0500 — https://www.animenewsnetwork.com/interview/2026-12-16/tank-chair-is-pop-punk-action-with-a-heart-of-gold/.244220
+### Real Account's Okushō Launches Duel Masters Loop Manga
+Wed, 16 Dec 2026 22:37:24 -0500 — https://www.animenewsnetwork.com/news/2026-12-16/real-account-okusho-launches-duel-masters-loop-manga/.244907
 
-We sat down with manga creator Manabu Yashiro and director-writer duo Tadahiro "Tady" Yoshihira and Hiroaki Ando to discuss how <cite>Tank Chair</cite> blends post-apocalyptic aesthetics with real heart.
+Story of boy who travels in time from 2027 to <cite>Duel Master's</cite> launch in 2002
 
 ## Crunchyroll News
 
 _Nothing in the last 48 hours._
 
 ## Anime Corner
+
+### MyGO and Ave Mujica Anime Sequel Reveals Main Trailer, Key Visual, Theme Songs
+Thu, 17 Dec 2026 09:20:53 GMT — https://animecorner.me/mygo-and-ave-mujica-anime-sequel-reveals-main-trailer-key-visual-theme-songs/
+
+A main trailer, key visual, and the theme songs for upcoming MyGO and Ave&hellip;
+
+### Makoto Shinkai Reveals New Movie Window between us
+Thu, 17 Dec 2026 06:05:52 GMT — https://animecorner.me/makoto-shinkai-reveals-new-movie-window-between-us-in/
+
+Anime director Makoto Shinkai revealed his latest movie, Window between us on Thursday. A&hellip;
+
+### Shingo Natsume and MADHOUSE's Original Anime Movie ghost – end of night Reveals New Preview Images
+Thu, 17 Dec 2026 01:14:48 GMT — https://animecorner.me/shingo-natsume-and-madhouses-original-anime-movie-ghost-end-of-night-reveals-new-preview-images/
+
+Shingo Natsume's upcoming original anime movie ghost – end of night has revealed a new set of preview images ahead of its February 11, 2027 premiere in Japan.
 
 ### Cypic Announces 10th Anniversary Exhibition Featuring Kagurabachi, The Summer Hikaru Died, Umamusume and More
 Wed, 16 Dec 2026 16:56:53 GMT — https://animecorner.me/cypic-announces-10th-anniversary-exhibition-featuring-kagurabachi-the-summer-hikaru-died-umamusume-and-more/
@@ -113,22 +128,22 @@ Tue, 15 Dec 2026 15:29:47 GMT — https://animecorner.me/sakamoto-days-creator-d
 
 Shueisha announced a new battle manga competition featuring the creators of BLEACH, My Hero Academia, Black Clover, JUJUTSU KAISEN and SAKAMOTO DAYS as judges.
 
-### Love Live! Nijigasaki High School Idol Club Final Chapter Movie Reveals Main Trailer
-Tue, 15 Dec 2026 13:21:14 GMT — https://animecorner.me/love-live-nijigasaki-high-school-idol-club-final-chapter-movie-reveals-main-trailer/
-
-The upcoming Love Live! Nijigasaki High School Idol Club Final Chapter anime movie has&hellip;
-
-### Haikyu!! Movie 2 Reveals New Teaser Visual Featuring Karasuno and Kamomedai Ahead of Jump Festa 2027
-Tue, 15 Dec 2026 12:09:05 GMT — https://animecorner.me/haikyu-movie-2-reveals-new-teaser-visual-featuring-karasuno-and-kamomedai-ahead-of-jump-festa-2027/
-
-HAIKYU!! the Movie: VS The Little Giant (Movie 2) revealed a new teaser visual featuring the players of Karasuno and Kamomedai ahead of their match.
-
-### Demon Slayer Announces First Mobile Game for Spring 2027, Reveals Trailer and Gameplay
-Tue, 15 Dec 2026 11:35:28 GMT — https://animecorner.me/demon-slayer-announces-first-mobile-game-for-spring-2027-reveals-trailer-and-gameplay/
-
-Aniplex officially revealed Demon Slayer -Kimetsu no Yaiba- Mobile: Kengeki, the anime franchise's first original smartphone game releasing in Spring 2027.
-
 ## MyAnimeList News
+
+### Manga Hoshi Tabi Shounen Gets TV Anime in 2027
+Thu, 17 Dec 2026 01:43:37 -0800 — https://myanimelist.net/news/75063822?_location=rss
+
+Mainichi Broadcasting System opened an official website for a television anime adaptation of Sakana Sakatsuki s Hoshi Tabi Shounen (Star Tripper) manga on Thursday, revealing the lead cast, main staff, a teaser visual (pictured), and a teaser promotional video. The anime is scheduled to premiere in 2027. Voice actress Megumi Han ([Oshi no Ko]) is starring the anime as 303. Staff Director, Series Composition: Yuuta Murano (Yubisaki to Renren) Character Design: Yumi Nakamura (Liar Liar) Music...
+
+### Makoto Shinkai Announces Mado Anime Movie for 2027
+Wed, 16 Dec 2026 21:46:32 -0800 — https://myanimelist.net/news/75063464?_location=rss
+
+A new anime movie titled Mado (Window Between Us) by Makoto Shinkai was announced at the director s new work press conference at the Tokyo Node Hall in Tokyo on Thursday. Film production and distribution company TOHO simultaneously opened an official website, revealing the lead cast and first visual (pictured). The movie will open in theaters in Japan in 2027. Actress Kurumi Inagaki is starring as the lead character Inaho. Shinkai (Kimi no Na wa., Tenki no Ko) is credited as the original cr...
+
+### Omae, Tanuki ni Naranee ka? Announces Main Cast Pair, Summer 2027 Premiere
+Wed, 16 Dec 2026 20:32:39 -0800 — https://myanimelist.net/news/75063379?_location=rss
+
+The official website for the television anime adaptation of Tomo Nagawa s Omae, Tanuki ni Naranee ka? (Would You like to Be a Tanuki?) manga revealed the main cast and first key visual (pictured) on Thursday. The anime is scheduled to premiere in July 2027. Voice actors Shougo Yano (Given) and Sayumi Suzushiro (Seihantai na Kimi to Boku) are starring as Koganemaru and Yuki Nonohara, respectively. Jun Kamiya (Kingdom) is directing the anime at Nippon Animation. Masaki Wachi (Garo: Guren no T...
 
 ### Manga Midori no Makibao Gets New Anime for Spring 2027
 Wed, 16 Dec 2026 08:05:26 -0800 — https://myanimelist.net/news/75061644?_location=rss
@@ -143,7 +158,7 @@ An anime adaptation of Masai and Yuu Mitsukoe s Ochikobore Eishi Minarai no Shou
 ### Code Geass: Hoshi Oi no Aspal Reveals Additional Cast, First Promo
 Wed, 16 Dec 2026 01:31:16 -0800 — https://myanimelist.net/news/75061028?_location=rss
 
-The official website for the Code Geass: Hoshi Oi no Aspal (Code Geass: Star Chaser Aspal) new anime series revealed additional cast and the first promotional video on Wednesday. The anime is scheduled to screen episodes in theaters beginning from March 2027, with advance screenings beginning in January 2027. Cast Heracluis: Takuya Satou (Katsugeki/Touken Ranbu) Hilda: Minami Tanaka (Make Heroine ga Oosugiru!) Nestor: Taito Ban (Kowloon Generic Romance) Ilnarios: Kenyuu Horiuchi (Fate/strange Fa...
+The official website for the Code Geass: Hoshi Oi no Aspal (Code Geass: Star Chaser Aspal) new anime series revealed additional cast and the first promotional video on Wednesday. The anime will screen in theaters beginning in March 2027, with advance screenings in January 2027. Cast Heracluis: Takuya Satou (Katsugeki/Touken Ranbu) Hilda: Minami Tanaka (Make Heroine ga Oosugiru!) Nestor: Taito Ban (Kowloon Generic Romance) Ilnarios: Kenyuu Horiuchi (Fate/strange Fake) Connon: Yuuya Uchida (Chains...
 
 ### Light Novel Potion-danomi de Ikinobimasu! Concludes With 14th Volume
 Tue, 15 Dec 2026 21:25:44 -0800 — https://myanimelist.net/news/75060551?_location=rss
@@ -160,16 +175,21 @@ Tue, 15 Dec 2026 03:18:18 -0800 — https://myanimelist.net/news/75058237?_locat
 
 The official website for the television anime adaptation of illustrator neco s Juuheisou-gata Joshikousei (Heavily Armed High School Girls) multimedia franchise revealed main cast, additional staff, opening theme, the main visual (pictured), and the main promotional video on Tuesday. The anime series is scheduled to premiere in April 2027. Cast Ichi: Inori Minase (5-toubun no Hanayome) Ni: Yuuri Fujishiro (Kirio Fanclub) San: Hikaru Tono (Make Heroine ga Oosugiru!) Yon: Mariya Ise (Yakusoku...
 
-### New Digimon TV Anime Digimon Ao no Akashi Reveals Main Cast, Staff, Main Promo, Spring 2027 Debut
-Tue, 15 Dec 2026 02:20:08 -0800 — https://myanimelist.net/news/75058168?_location=rss
-
-Toei Animation opened an official website for a new television anime adaptation of the Digimon anime franchise, titled Digimon Ao no Akashi (Digimon Crest Azul) on Tuesday, revealing the main cast, staff, the main visual (pictured), and promotional video. The new series is scheduled to air on Fuji TV and other stations on April 4 at 9 a.m. Cast Aochika Utsugi: Reiji Kawashima (Mashle) Doppelmon: Marina Inoue (Shingeki no Kyojin) Kasumi Shidare: Shion Wakayama (Marriagetoxin) Tobinemon: Saori Hay...
-
 ## Otaku USA
 
 _Nothing in the last 48 hours._
 
 ## Anime UK News
+
+### Crunchyroll Announce the Title of Makoto Shinkai’s Next Feature Film, “Window between us”
+Thu, 17 Dec 2026 10:30:34 +0000 — https://animeuknews.net/2026/12/crunchyroll-announce-the-title-of-makoto-shinkais-next-feature-film-window-between-us/
+
+Makoto Shinkai is back! Crunchyroll, has revealed the title for his next feature film, Window between us, his first since Suzume, along with a first look teaser visual, film synopsis and a message from the director.
+
+### My Noisy Roommate: The Roof Over My Head Comes With Monsters and a Hottie Volume 5 Review
+Thu, 17 Dec 2026 10:00:12 +0000 — https://animeuknews.net/2026/12/my-noisy-roommate-the-roof-over-my-head-comes-with-monsters-and-a-hottie-volume-5-review/
+
+Nijio and Osuke’s latest case finds them staying in a love hotel haunted by a vengeful spirit!
 
 ### Crunchyroll Announces Winter 2027 Anime Season
 Wed, 16 Dec 2026 12:00:27 +0000 — https://animeuknews.net/2026/12/crunchyroll-announces-winter-2027-anime-season/

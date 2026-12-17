@@ -1,172 +1,177 @@
-# Film & TV — harvested 2026-12-16T23:14:47.645Z
+# Film & TV — harvested 2026-12-17T11:15:22.948Z
 
 ## Variety
 
-### David Byrne, Clairo, Trey Anastasio and More Light Up Jack Antonoff’s Annual Ally Coalition Concert
-Wed, 16 Dec 2026 22:43:08 +0000 — https://variety.com/2026/music/news/david-byrne-clairo-jack-antonoff-ally-coalition-concert-1236977234/
+### Berlinale Series Market Selects 2027 Lineup Unveiled, Led by Lynn Novick and Ken Burns’ ‘Crime and Punishment in America
+Thu, 17 Dec 2026 11:12:04 +0000 — https://variety.com/2026/film/global/berlinale-series-market-selects-2027-lineup-1236977762/
 
-David Byrne, Clairo, Jason Isbell, Trey Anastasio, Rachel Zegler and more were the leading attractions at the Ally Coalition’s 12th Annual Talent Show, created by Jack Antonoff and his TAC foundation to benefit organizations across the U.S. to support unhoused LGBTQ+ youths. The show features at least one Antonoff-adjacent stat attraction every year, and we’ve [ ]
+Weighty PBS doc “Crime and Punishment in America,” from Lynn Novick, Sam Pollard and Ken Burns, plus the latest from “Borgen” showrunner Adam Price and “The Killing” and “The Bridge” producer Piv Bernth have made the cut of 2027’s Berlinale Series Market Selects, a centrepiece part of Berlin Festival’s expansive TV industry spread, already the [ ]
 
-### Um, Actually Canceled by Dropout After 11 Seasons
-Wed, 16 Dec 2026 22:02:54 +0000 — https://variety.com/2026/digital/news/um-actually-canceled-dropout-1236977215/
+### Denis Villeneuve Says Robert Pattinson Will Be a ‘Rock Star James Bond’
+Thu, 17 Dec 2026 10:24:49 +0000 — https://variety.com/2026/film/global/denis-villeneuve-robert-pattinson-rock-star-james-bond-1236977767/
 
-Dropout has canceled Um, Actually after 11 seasons, Variety has confirmed. “ Um, Actually has been a tentpole show for Dropout for many years, and after 11 seasons and thousands of hours mining for compelling trivia, we’re excited to flex different creative muscles and prioritize new series, a Dropout spokesperson said in a statement to Variety. [ ]
+Denis Villeneuve, the director of the next 007 movie, has said Robert Pattinson will be a rock star James Bond. Villeneuve, who worked with the British actor recently on “Dune: Part Three,” told the BBC that Pattinson will be someone that will be extremely magnetic and someone that will have that inner darkness and ambiguity [ ]
 
-### Michael McKean Joins Edie Falco in Fox Legal Drama Katie Greaves
-Wed, 16 Dec 2026 22:00:00 +0000 — https://variety.com/2026/tv/news/michael-mckean-edie-falco-fox-katie-greaves-1236977087/
+### Sky Italia Appoints Former Italian State Broadcaster RAI Chief Fabrizio Salini as EVP of Sports, News, and Entertainment
+Thu, 17 Dec 2026 09:50:14 +0000 — https://variety.com/2026/tv/global/sky-italia-italian-broadcaster-rai-fabrizio-salini-evp-1236977729/
 
-Michael McKean has joined the cast of the upcoming Fox drama series Katie Greaves, Variety has learned. The series was announced back in September with Edie Falco set to play the title role. It will debut during the 2027-2028 broadcast season. The official logline states that the show centers on a whip-smart, fiercely committed attorney [ ]
+Sky Italia has appointed Fabrizio Salini, a former CEO of Italian state broadcaster RAI, as its executive vice president of sport, news, and entertainment starting in January 2027. Salini is a veteran high-ranking Italian TV executive who, besides RAI, previously also held posts at Sky, Fox International Channels, and Discovery Italy. In his new Sky [ ]
 
-### Crichton Estate Sues for Millions in ER Profits, Widening Battle With Warner Bros.
-Wed, 16 Dec 2026 21:41:34 +0000 — https://variety.com/2026/tv/news/crichton-estate-er-profits-lawsuit-1236977164/
+### Jimmy Kimmel Thanks Trump for ABC Show Renewal: Without You, I Would Be at Home Enjoying My Life
+Thu, 17 Dec 2026 09:16:16 +0000 — https://variety.com/2026/tv/global/jimmy-kimmel-thanks-trump-abc-show-renewal-1236977734/
 
-The estate of Michael Crichton filed a lawsuit Wednesday accusing Warner Bros. of failing to pay millions of dollars in profit participation on ER. The suit, filed in Los Angeles Superior Court, comes as WBTV continues to fight with the estate over The Pitt, which the estate alleges is an unauthorized knockoff of ER. The [ ]
+Jimmy Kimmel had someone unexpected to thank for his latest contract renewal at ABC, President Donald Trump. Hours after news broke Wednesday that the late-night host had signed a one-year extension to his deal, Kimmel celebrated the news during his opening monologue, taking a few jabs at Trump in the process. Donald Trump is definitely [ ]
 
-### HBO s Harry Potter Enchants London With Magical World Premiere as Crowd Cheers for Paapa Essiedu s Snape
-Wed, 16 Dec 2026 21:31:42 +0000 — https://variety.com/2026/tv/global/harry-potter-london-premiere-paapa-essiedu-snape-1236973705/
+### ‘Unaccustomed Earth’ Review: Freida Pinto Leads a Masterful Drama About Love, Loss and Friendship
+Thu, 17 Dec 2026 08:01:00 +0000 — https://variety.com/2026/tv/reviews/unaccustomed-earth-review-netflix-1236973989/
 
-HBO’s “Harry Potter” cast a spell over a rainy London on Wednesday night as the series’ actors and creative team — including the new Harry himself, Dominic McLaughlin — descended upon Leicester Square for the premiere. The series received an enthusiastic reception inside the Odeon Luxe cinema, with the crowd erupting into cheers several times [ ]
+The lives we hope to live aren’t always the lives we re expected to live. Inspired by Jhumpa Lahiri’s beloved short story collection and adapted for television by Madhuri Shekar, Netflix’s “Unaccustomed Earth” is a gorgeously textured narrative about friendship, longing, loss and the courage to go after what you really want, even if it means [ ]
 
-### Brad Pitt and Angelina Jolie’s Daughter Shiloh Asks for Privacy in First Public Statement: Fame Is Not Something I Want or Stand For’
-Wed, 16 Dec 2026 21:29:21 +0000 — https://variety.com/2026/film/news/brad-pitt-angelina-jolie-shiloh-public-statement-privacy-1236977149/
+### Kore-eda Hirokazu, Imanaka Kohei and Sunada Mami Go Behind Arashi s Farewell Tour in Prime Video Documentary: A Truly Precious Opportunity (EXCLUSIVE)
+Thu, 17 Dec 2026 07:42:37 +0000 — https://variety.com/2026/tv/news/kore-eda-hirokazu-arashi-farewell-doc-1236977698/
 
-Shiloh Jolie, the 20-year-old daughter of Angelina Jolie and Brad Pitt, has made her first public statement, asking the media and the public for privacy after a lifetime in the spotlight. “I don’t want to be a public person,” Jolie wrote in an Instagram post on Wednesday. “I’ve been a target since I was born, [ ]
+Palme d Or winner Kore-eda Hirokazu has turned his camera on Arashi, the Japanese idol group that ended more than a quarter-century of activity with a final concert at Tokyo Dome on May 31. The resulting documentary, 5 – Our Time as Arashi, is now streaming worldwide on Prime Video. Kore-eda, who took the top prize [ ]
 
-### ‘Possible Love’ Star Jeon Do-yeon to Receive Desert Palm Achievement Award at Palm Springs Film Awards (EXCLUSIVE)
-Wed, 16 Dec 2026 21:00:00 +0000 — https://variety.com/2026/film/awards/jeon-do-yeon-desert-palm-actress-award-possible-love-1236976960/
+### Shinkai Makoto Reveals Suzume Follow-Up Is Titled Window Between Us, Sets 2027 Japan Release
+Thu, 17 Dec 2026 06:59:20 +0000 — https://variety.com/2026/film/news/shinkai-makoto-suzume-follow-up-title-window-between-us-1236977683/
 
-Jeon Do-yeon, the star of Lee Chang-dong’s “Possible Love,” will receive the Desert Palm Achievement Award (Actress) at the Palm Springs International Film Awards. Directed by Lee Chang-dong, the Netflix South Korean drama follows two married couples who cross paths while making a documentary, forcing them to confront their different lives and hidden desires. Since [ ]
+Shinkai Makoto s follow-up to Suzume is titled Window Between Us, and the Japanese animation filmmaker s new feature will reach cinemas in 2027. Crunchyroll, Toho Co., CoMix Wave Films and Story Inc. revealed the title together with a teaser visual, a synopsis and the Japanese voice cast. Shinkai wrote and directed the film, his first feature [ ]
 
-### Jimmy Kimmel Renewed on ABC Through 2028, but Summer Hosts Cut
-Wed, 16 Dec 2026 20:28:29 +0000 — https://variety.com/2026/tv/news/jimmy-kimmel-renewed-disney-abc-2028-summer-hosts-1236977112/
+### Adivi Sesh s Agent Gopi Look in Spy Sequel G2 Unveiled by Emraan Hashmi, Wamiqa Gabbi
+Thu, 17 Dec 2026 06:39:07 +0000 — https://variety.com/2026/film/news/adivi-sesh-g2-spy-poster-emraan-hashmi-wamiqa-gabbi-1236977674/
 
-Jimmy Kimmel will stay at ABC for at least another season. The Disney-owned network will keep Jimmy Kimmel Live on the air through at least the end of the 2027-2028 season, according to a person familiar with the matter, extending the comic s one-year deal. Still, there will be some cost cuts. ABC will not keep [ ]
+Bollywood star Emraan Hashmi and actor Wamiqa Gabbi have joined the producers of Indian spy thriller G2 in releasing a new poster of their co-star Adivi Sesh as intelligence operative Gopi, timed to mark Sesh s birthday. The image has Sesh dressed entirely in black, wearing a leather jacket and holding a gun as he climbs [ ]
 
-### Universal Television Alternative Studio President Toby Gorman Departs After Seven Years
-Wed, 16 Dec 2026 20:27:26 +0000 — https://variety.com/2026/tv/news/universal-tv-alternative-studio-president-toby-gorman-leaves-1236977105/
+### Meryl Streep’s Aslan Is ‘Astonishing,’ Says ‘Narnia’ Director Greta Gerwig as Trailer Ignites Casting Backlash: That Voice Is ‘the Source of Everything’
+Thu, 17 Dec 2026 06:07:35 +0000 — https://variety.com/2026/tv/news/meryl-streep-aslan-controversy-greta-gerwig-narnia-movie-1236977658/
 
-Toby Gorman is out as head of Universal Television Alternative Studio after more than seven years at the company, Variety has confirmed. There’s no word yet on if he’ll be replaced, or who will run the division after his exit early next year. According to insiders, NBCUniversal is evaluating the transition right now. Under Gorman s [ ]
+The first full trailer for Greta Gerwig’s “Narnia: The Magician’s Nephew” hit the internet on Tuesday, and no other part of the technicolored preview is drawing more opinions than the long-anticipated reveal of Meryl Streep’s Aslan, the mythical lion who creates the fantasy world. Streep voices the character in Gerwig’s film, a choice that a [ ]
 
-### ‘I’m Still Here’ Star Selton Mello to Direct ‘El Tiempo de las Cosas,’ Starring Alongside ‘Puan Co-Director Maria Alché (EXCLUSIVE)
-Wed, 16 Dec 2026 20:02:13 +0000 — https://variety.com/2026/film/global/im-still-here-selton-mello-tiempo-de-las-cosas-maria-alche-1236976573/
+### Robin Williams and Dustin Hoffman Told ‘Hook’ Child Actor to ‘Get Out’ of Hollywood ‘While You Still Can,’ He Says: ‘I Ended Up Taking Their Advice’
+Thu, 17 Dec 2026 05:02:48 +0000 — https://variety.com/2026/film/news/robin-williams-dustin-hoffman-hook-child-actor-hollywood-1236977653/
 
-Brazilian household name Selton Mello, who starred in Walter Salles’s Oscar-winning “I’m Still Here,” is set to direct his fourth feature film, “El Tiempo de las Cosas” (“The Time of Things”). The film will be entirely shot in Buenos Aires and see Mello share the screen with Argentinian actor-director Maria Alché (“Puan,” “The Holy Girl”). [ ]
+“Hook” child actor Charlie Korsmo is reflecting on his time working with the legendary Robin Williams. The two both appeared in the 1991 Steven Spielberg film, which saw an adult Peter Pan’s Neverland homecoming with the mission to rescue his children from Captain Hook (played by Dustin Hoffman). “Robin Williams was absolutely, at least at [ ]
 
 ## The Hollywood Reporter
 
-### Mark My Words: This 4D Sound Resort in Costa Rica Is Hollywood s Next Hot Spot
-Wed, 16 Dec 2026 22:44:23 +0000 — https://www.hollywoodreporter.com/lifestyle/shopping/the-vessyl-costa-rica-4d-sound-wellness-resort-review-guide-1236778086/
+### Woman Unknown, Coward Actors Among 2027 European Shooting Stars
+Thu, 17 Dec 2026 10:59:46 +0000 — https://www.hollywoodreporter.com/movies/movie-news/european-shooting-stars-2027-woman-unknown-coward-1236779165/
 
-After pioneering the modern CBD movement — bringing THC's non-intoxicating sibling from America's fringes into the mainstream — Josh Stanley is onto his next frontier: The Vessyl.
+European Film Promotion has unveiled its top ten list of up-and-coming European talent to be feted at the Berlinale next year.
 
-### Michael McKean Boards Fox Drama Katie Greaves for 2027-28 Season
-Wed, 16 Dec 2026 22:00:00 +0000 — https://www.hollywoodreporter.com/tv/tv-news/michael-mckean-fox-drama-katie-greaves-1236778657/
+### Owen Cooper Confirmed as Lead in Ridley Scott s Treasure Island Movie With Hugh Jackman, Hugh Grant
+Thu, 17 Dec 2026 10:10:05 +0000 — https://www.hollywoodreporter.com/movies/movie-news/owen-cooper-ridley-scott-treasure-island-hugh-jackman-film-1236779137/
 
-The 'Better Call Saul' and 'Spinal Tap' star joins Edie Falco in the series.
+"I am beyond excited for this and can’t wait to show the world," Cooper tells The Hollywood Reporter.
 
-### Isa Briones, Chris Perfetti, Susannah Flood to Star in Gloria on Broadway
-Wed, 16 Dec 2026 21:56:41 +0000 — https://www.hollywoodreporter.com/lifestyle/arts/isa-briones-chris-perfetti-susannah-flood-gloria-broadway-1236778800/
+### The 25 Best Film Performances of 2026
+Thu, 17 Dec 2026 08:23:13 +0000 — https://www.hollywoodreporter.com/lists/best-film-performances-2026/
 
-The Branden Jacobs-Jenkins play centers on a ruthless assistants at a New York magazine.
+From John Turturro’s career-best showing to a plum big-screen role for a 'Widow’s Bay' scene-stealer to the standout among several Sandra Hüller turns, these were THR critics’ favorite pieces of acting this year.
 
-### Epstein Fallout at LACMA: Museum’s Partners Exit New Steve Tisch Theater (Exclusive)
-Wed, 16 Dec 2026 21:53:10 +0000 — https://www.hollywoodreporter.com/lifestyle/arts/epstein-fallout-at-lacma-museum-steve-tisch-theater-1236778809/
+### Unaccustomed Earth Review: Freida Pinto and Sarayu Blue Lead Netflix s Listless, Graceless Jhumpa Lahiri Adaptation
+Thu, 17 Dec 2026 08:01:00 +0000 — https://www.hollywoodreporter.com/tv/tv-reviews/unaccustomed-earth-review-freida-pinto-sarayu-blue-netflix-1236775775/
 
-The Oscar-winning producer and LACMA board member had donated $20 million for naming rights to the new venue. Now, amid revelations about Tisch’s association with the late sex trafficker, Film Independent and fashion brand Miu Miu, which has a women’s programming initiative, have pulled out.
+A woman moves with her husband and son from Bombay to Boston after a cancer diagnosis in a miniseries based on the acclaimed 2008 short story collection.
 
-### Black List Fairy Tale Script The Spare Lands at Amazon MGM with Jamie Babbit to Direct (Exclusive)
-Wed, 16 Dec 2026 21:49:42 +0000 — https://www.hollywoodreporter.com/movies/movie-news/black-list-script-the-spare-lands-at-amazon-mgm-1236778770/
+### Crunchyroll Reveals Title of Makoto Shinkai s Next Anime Feature
+Thu, 17 Dec 2026 05:24:44 +0000 — https://www.hollywoodreporter.com/movies/movie-news/crunchyroll-makoto-shinkai-next-anime-feature-title-details-1236779069/
 
-Becca Gleason's script has landed the filmmaker and studio behind 'Red, White Royal Wedding.'
+The next film from the visionary filmmaker behind the blockbuster hits 'Your Name,' 'Weathering with You' and 'Suzume' debuts in 2027.
 
-### Netflix Greenlights Adaptation of Ana Huang s Romance Novel Twisted Love
-Wed, 16 Dec 2026 21:26:34 +0000 — https://www.hollywoodreporter.com/tv/tv-news/netflix-ana-huang-twisted-love-adaptation-1236778670/
+### Second Narnia Trailer Sparks Backlash Over Meryl Streep s Aslan
+Thu, 17 Dec 2026 03:57:04 +0000 — https://www.hollywoodreporter.com/movies/movie-news/narnia-trailer-fan-fury-meryl-streep-aslan-1236778990/
 
-The book is the first in the author's 'Twisted' series, a favorite in the world of BookTok.
+A fan petition calls on Netflix to recast the lion with a male actor after the second look at Greta Gerwig's 'The Magician's Nephew' hit the internet.
 
-### Warner Bros. Sued by Michael Crichton Estate Over ER Profits
-Wed, 16 Dec 2026 21:11:04 +0000 — https://www.hollywoodreporter.com/business/business-news/warner-bros-sued-michael-crichton-estate-er-profits-lawsuit-1236778706/
+### ‘Survivor’: All 49 Winners Who Outwitted, Outplayed and Outlasted Their Competition
+Thu, 17 Dec 2026 03:54:57 +0000 — https://www.hollywoodreporter.com/lists/survivor-all-winners-list/
 
-The estate frames the lawsuit as a game-changer for creators with profit-sharing rights, alleging a broader pattern of accounting violations.
+The Hollywood Reporter has gathered together the full slate of former castaways who have won the show.
 
-### Pixar Honored as PETA s 2026 Company of the Year After Hoppers, Toy Story 5 (Exclusive)
-Wed, 16 Dec 2026 20:49:36 +0000 — https://www.hollywoodreporter.com/movies/movie-news/pixar-named-peta-2026-company-of-the-year-hoppers-toy-story-1236778607/
+### Survivor Season 51 Finale Crowns First Open Era Winner After Historic Fire-Making Showdown
+Thu, 17 Dec 2026 03:42:37 +0000 — https://www.hollywoodreporter.com/tv/tv-features/survivor-season-51-finale-winner-1236778848/
 
-"Pixar has shown millions of young viewers that every animal is someone," notes the nonprofit.
+An improbable immunity win upended the endgame before three finalists with vastly different approaches to gameplay made their case for $1 million.
 
-### Jimmy Kimmel Extends ABC Deal for One Year — With Budget Cuts
-Wed, 16 Dec 2026 20:48:41 +0000 — https://www.hollywoodreporter.com/tv/tv-news/jimmy-kimmel-live-extends-abc-deal-with-budget-cuts-1236778701/
+### Doomsday Explosion: How Did Marvel Studios Ignite the Box Office After Fatigue Debate?
+Thu, 17 Dec 2026 01:41:39 +0000 — https://www.hollywoodreporter.com/movies/movie-news/avengers-doomsday-box-office-dune-part-three-dunesday-1236778758/
 
-The arrangement with Disney will include no new summer episodes and other cost-cutting measures for 'Jimmy Kimmel Live!'
+Warner Bros.' 'Dune: Part Three' also opens theatrically as the industry prepares for Dunesday's record-setting weekend.
 
-### Universal TV Alternative Studio Head Toby Gorman Departing in 2027
-Wed, 16 Dec 2026 20:31:50 +0000 — https://www.hollywoodreporter.com/tv/tv-news/toby-gorman-leaving-universal-tv-alternative-studio-1236778686/
+### Five Things to Know About the States’ Lawsuit Against the AI Giants
+Thu, 17 Dec 2026 00:18:08 +0000 — https://www.hollywoodreporter.com/business/digital/states-sue-ag-ai-companies-why-1236778944/
 
-He has led the unscripted studio for the past seven years.
+What it can stop, what it can’t.
 
 ## Deadline
 
-### Michael McKean Cast In Fox Series Katie Greaves
-Wed, 16 Dec 2026 22:48:12 +0000 — https://deadline.com/2026/12/michael-mckean-cast-fox-series-katie-greaves-1237252647/
+### Dune: Part Three Spicing Up $17M+ U.S. Previews Box Office Update
+Thu, 17 Dec 2026 09:46:00 +0000 — https://deadline.com/2026/12/box-office-dune-part-three-1237252966/
 
-Michael McKean (Laverne Shirley, This Is Spinal Tap) has joined the series regular cast of Fox s Katie Greaves (working title), joining the previously announced Edie Falco. The series is slated for the 2027-28 season. He will play Wade Hadden, Katie s (Falco) ne er-do-well father, a former professor of history who s experienced a years-long downward slide. [ ]
+EXCLUSIVE: While Avengers: Doomsday fans have to wait until 1PM today to start watching that Marvel all-star extravaganza, Warner Bros and Legendary put the thumpers out early for moviegoers to come watch Dune: Part Three, which sources tell us is racking up $17M+ in previews by end of today, Thursday. That figure in terms of [ ]
 
-### Former CNN And MS Now Anchor Ana Cabrera Joins Tegna s Denver NBC Affiliate KUSA-TV
-Wed, 16 Dec 2026 22:35:54 +0000 — https://deadline.com/2026/12/former-cnn-ms-now-anchor-ana-cabrera-joins-tegna-denver-kusa-1237252585/
+### Dominic Cooper-Led Drama The Lightkeeper Gets Sales Deal Ahead Of EFM
+Thu, 17 Dec 2026 09:40:03 +0000 — https://deadline.com/2026/12/dominic-cooper-film-lightkeeper-sales-deal-efm-1237252980/
 
-Ana Cabrera, who had lengthy stints at CNN and MS Now over the past decade-plus, has joined Denver station KUSA-TV as an anchor. She will start January 29 behind the desk for newscasts at 4, 5 and 10 p.m. It is a return to the Rocky Mountain region for Cabrera, who previously worked as an [ ]
+EXCLUSIVE: Caroline Stern’s Canoe Film has boarded international sales on The Lightkeeper, the Irish-Canadian drama starring Dominic Cooper (Preacher), Sarah Gadon (Alias Grace), Aidan Quinn (Legends Of The Fall) and Sarah Bolger (The Westies). Canoe will premiere the film to international buyers at the European Film Market (EFM) in Berlin in February. Directed and shot [ ]
 
-### Cobra Kai Creators To Adapt Grady Hendrix Novella BadAsstronauts ; Josh Heald Also Will Direct
-Wed, 16 Dec 2026 22:31:25 +0000 — https://deadline.com/2026/12/cobra-kai-creators-badasstronauts-grady-hendrix-paramount-1237252593/
+### Christopher Nolan Talks British Film His Relationship With The Local Industry At BFI Q A
+Thu, 17 Dec 2026 09:13:41 +0000 — https://deadline.com/2026/12/christopher-nolan-british-film-bfi-richard-curtis-1237252970/
 
-EXCLUSIVE: The big-screen version of Grady Hendrix s 2022 sci-fi comedy novella BadAsstronauts continues to move forward at Paramount with Cobra Kai creators Josh Heald, Jon Hurwitz and Hayden Schlossberg now adapting and producing. Heald also will direct, marking his feature directorial debut on the blue-collar space odyssey that follows an unlikely hero who sets out [ ]
+Christopher Nolan and his Odyssey crew have been popping up across London this past month, introducing screenings of their historical epic and fielding questions at Q As. Last night, Nolan sat for a Q A hosted by veteran British filmmaker Richard Curtis. The session was prompt and preceded a 70mm screening of The Odyssey in the BFI’s [ ]
 
-### Palm Springs Film Awards Honorees: Possible Love Star Jeon Do-yeon Set For Desert Palm Achievement Prize
-Wed, 16 Dec 2026 22:08:00 +0000 — https://deadline.com/2026/12/palm-springs-film-awards-2027-list-1237206429/
+### Former TikTok Europe Boss To Run Commercial For Global
+Thu, 17 Dec 2026 09:00:12 +0000 — https://deadline.com/2026/12/global-chief-commercial-officer-stuart-flint-tiktok-europe-1237252964/
 
-UPDATED, 1:05 PM: The Palm Springs Film Festival will present its the Desert Palm Achievement Award, Actress, to Jeon Do-yeon for her performance in Netflix’s Possible Love. Since drawing widespread attention with The Contact (1997), Jeon has established herself as one of Korea’s leading actresses through her unrivaled performances and remarkable range. Possible Love follows [ ]
+Former TikTok Europe boss Stuart Flint has been appointed commercial chief at The News Agents studio Global. Flint will start in February, succeeding Mike Gordon, who will step down after 18 years but remain on the board and executive advisor to CEO Simon Pitts. Flint will lead Global s commercial team, bringing together audio, outdoor, digital [ ]
 
-### Show Me The ER Money: Michael Crichton Estate Now Goes After Warner Bros For Profits From Iconic Medical Drama
-Wed, 16 Dec 2026 21:59:12 +0000 — https://deadline.com/2026/12/warner-bros-sued-er-critchton-estate-1237252587/
+### Cast Crew On Hugh Bonneville Film Tragedy Man Face Wait For Payment Amid Funding Issues
+Thu, 17 Dec 2026 07:50:20 +0000 — https://deadline.com/2026/12/cast-crew-hugh-bonneville-film-tragedy-man-payment-delay-1237251866/
 
-Wielding another legal surgical knife and playing the long game, the estate of Michael Crichton doesn t just want to cut into Warner Bros over the origins of The Pitt, but now also the profits from ER. As widow Sherri Crichton and the Estate’s RoadRunner JMTC Trust barrel toward trial with WBTV over whether or not [ ]
+EXCLUSIVE: Tragedy Man: The Making of Michael Reeves, the British indie film starring Downton Abbey actor Hugh Bonneville, has run into funding issues ahead of Christmas. The feature, which examines the cult work of Witchfinder General director Michael Reeves before his untimely death, has told cast and crew that they will face payment delays. Producers [ ]
 
-### Behemoth! : Read The Screenplay For Tony Gilroy s Homage To Movie Scores And The Power Of Music And Memory
-Wed, 16 Dec 2026 20:45:00 +0000 — https://deadline.com/2026/12/behemoth-script-read-the-screenplay-tony-gilroy-1237249735/
+### Crunchyroll Reveals Makoto Shinkai s Next Film As Window Between Us
+Thu, 17 Dec 2026 05:30:00 +0000 — https://deadline.com/2026/12/crunchyroll-reveals-makoto-shinkai-film-window-between-us-1237252865/
 
-Deadline s Read the Screenplay series spotlighting the scripts behind awards season s most talked-about films continues with Behemoth!, the latest from Oscar-nominated Michael Clayton, Rogue One: A Star Wars Story and Andor writer-director Tony Gilroy. Pedro Pascal, Alexa Swinton, Olivia Wilde, Will Arnett and Eva Victor star in the Searchlight Pictures drama, which hit theaters December [ ]
+Crunchyroll has revealed details of acclaimed Japanese filmmaker Makoto Shinkai s next film, which has been titled Window Between Us. On Wednesday, the anime platform released the first teaser visual and announced the Japanese voice cast of the film, which premieres in Japanese theaters in 2027, marking Shinkai s first movie since 2022 s Suzume. The film s synopsis [ ]
 
-### Google To Pay $1 Billion To Settle FTC Claims Of Violation of Children’s Privacy Law
-Wed, 16 Dec 2026 20:39:43 +0000 — https://deadline.com/2026/12/google-ftc-settlement-child-privacy-1237252530/
+### Jimmy Kimmel Thanks President Trump After Scoring ABC Renewal: “Without You, I Would Be At Home Enjoying My Life Right Now”
+Thu, 17 Dec 2026 05:07:44 +0000 — https://deadline.com/2026/12/jimmy-kimmel-thanks-president-trump-abc-renewal-1237252932/
 
-Google has agreed to pay $1 billion to settle Federal Trade Commission claims that it violated a children s privacy law, the agency said on Wednesday. The FTC alleged that Google deceptively and unfairly integrated Gemini chatbot features into Google Search for children without parents’ ability to turn off the AI feature. The agency cited a [ ]
+Jimmy Kimmel has said it out loud, he’s still doing his show thanks to President Donald Trump. Hours after it emerged that Kimmel had struck a new, one-year renewal deal for Jimmy Kimmel Live! to remain on ABC, the comedian thanked the Commander-in-Chief. “Donald Trump is definitely going to be an angry bird tonight because, [ ]
 
-### Jimmy Kimmel Finally Strikes New Deal With Disney
-Wed, 16 Dec 2026 20:30:09 +0000 — https://deadline.com/2026/12/jimmy-kimmel-new-deal-disney-abc-1237252563/
+### Survivor 52 First Look Revealed Following Season 51 Finale On CBS
+Thu, 17 Dec 2026 04:02:09 +0000 — https://deadline.com/2026/12/survivor-52-first-look-video-cbs-1237252896/
 
-After a drawn-out process, Jimmy Kimmel has struck a new deal with Disney-owned ABC that will keep his eponymous late-night show on the air for another year. Deadline has confirmed that Kimmel has struck a one-year deal that keeps Jimmy Kimmel Live! on air through May 2028, at least. The host just informed his staff. [ ]
+After crowning the winner of Survivor Season 51, CBS aired a sneak peek at Season 52 of the reality TV competition. The new season of Survivor marks a new era for the show, with episodes getting supersized and the potential to win up to $3 million. In the open era of Survivor, there s always one [ ]
 
-### Isa Briones, Chris Perfetti, Susannah Flood Tré Scott Set For Broadway s Gloria
-Wed, 16 Dec 2026 20:25:38 +0000 — https://deadline.com/2026/12/broadway-gloria-isa-briones-susannah-flood-chris-perfetti-1237252521/
+### Book-To-Movie Adaptations Coming Out In 2027
+Thu, 17 Dec 2026 03:04:51 +0000 — https://deadline.com/feature/book-to-movie-adaptations-1236035322/
 
-Gloria, Branden Jacobs-Jenkins’ Pulitzer Prize-finalist play making its Broadway premiere this spring, will star Isa Briones (HBO’s The Pitt, Broadway s Just in Time), Susannah Flood (Broadway s Liberation), Chris Perfetti (Abbott Elementary) and Tré Scott (A.C.T. s Sweat). Gloria will begin previews for a limited 13-week engagement on March 17, 2027 at Broadway’s Hayes Theater, with an [ ]
+With Dune: Part Three rounding out the big book-to-movie adaptations coming out in 2026, there are many to look forward to in 2027. Suzanne Collins Hunger Games prequel novel, Sunrise on the Reaping, dominated at the box office after it hit theaters Nov. 20. Denis Villeneuve s third Dune film will take elements from Frank Herbert s [ ]
 
-### ‘Kikuyu Land’ Wins Outstanding Documentary Feature And Audience Award At Anchorage Film Festival
-Wed, 16 Dec 2026 20:22:42 +0000 — https://deadline.com/2026/12/2026-anchorage-film-festival-awards-1237252534/
+### Clark Gable Set For His First Screen Role In 65 Years — Well, The AI Version Of Him
+Thu, 17 Dec 2026 02:26:47 +0000 — https://deadline.com/2026/12/clark-gable-ai-microdrama-series-1237252780/
 
-The Anchorage International Film Festival has announced its jury and audience award winners after wrapping the 26th edition of the cinematic spectacle in Alaska’s biggest city. Kikuyu Land, directed by Andrew H. Brown and Bea Wangondu, claimed two prizes – both the Outstanding Documentary Feature Award and the Audience Award for Best Documentary Feature. The [ ]
+Purists peeved by a colorized Casablanca might have a new bêtte noire: An AI regenerated Clark Gable. According to Entertainment Weekly, Microdrama platform Shortical is working on a series starring the Gone with the Wind great titled The King of Hollywood. An AI Bettie Page will co-star. The microdrama episodes feature Gable as Nick, a [ ]
 
-### Michael Jackson Estate Upbraids Paris Jackson s $600M Trust Request, Vitriol Personal Attacks
-Wed, 16 Dec 2026 20:20:35 +0000 — https://deadline.com/2026/12/paris-jackson-estate-feud-latest-1237252490/
+### The View Hosts Tell Charles Barkley He s Always Been Welcome After He Calls Them Bitter Women : I Think He s Hilarious
+Thu, 17 Dec 2026 02:24:16 +0000 — https://deadline.com/2026/12/the-view-hosts-charles-barkley-always-welcome-1237252757/
 
-Unlike Russia and Ukraine, there is no Christmas armistice this year between Paris Jackson and the estate of her late father. In fact, in response to the offspring s big-bucks petition to the probate court for preliminary distribution, the lucrative Michael Jackson Estate is taking the Happiest Day of My Life singer to task for her [ ]
+After some harsh words from Charles Barkley, the hosts of The View have sounded off. On Monday s episode of the ABC talk show, the roundtable of women agreed they d love to have him here, despite the 11x NBA All-Star and sports analyst saying he doesn t have time to hang out with a bunch of bitter [ ]
 
-### CAA Promotes 29 To Agents Or Executives
-Wed, 16 Dec 2026 20:15:00 +0000 — https://deadline.com/2026/12/caa-promotions-agents-executives-1237252237/
+### Everything We Know About The Housemaid s Secret Film So Far
+Thu, 17 Dec 2026 02:12:18 +0000 — https://deadline.com/feature/the-housemaid-2-movie-news-updates-sequel-adaptation-1237045522/
 
-CAA on Wednesday said that hit has promoted a total of 29 staffers to agent or executive status, moves that cross the divisions of Property Sales, Music, Production, Comedy Touring, CAA Brand Consulting, Motion Picture Marketing, Television Scripted, Books, Motion Pictures, CAA Community Impact, Talent, Creators, Data Insights, Basketball, Baseball, Television Business Affairs and [ ]
+A sequel to Paul Feig’s The Housemaid will hit the big screen in 2027. The film started coming together at the beginning of 2026 when it was greenlit by Lionsgate. Several faces both in front of and behind the camera in the first film will return to reprise their roles for the second, titled The [ ]
 
 ## befores & afters
+
+### Re-imagining the green guy
+Thu, 17 Dec 2026 10:39:48 +0000 — https://beforesandafters.com/2026/12/17/re-imagining-the-green-guy/
+
+Spider-Man versus Hulk. An excerpt from issue #70 of befores & afters magazine. Bruce Banner (Mark Ruffalo) initially wears an inhibitor device that suppresses the gamma radiation in his body and keeps him from turning into Hulk. However, once it is removed, Jean Grey is able to infiltrate his mind and Banner transforms into an uncontrollable, destructive ‘Savage Hulk’. In this form, he battles Spider-Man at the DODC building in a fight that takes place within the building and on the outside of it. “This character was really fun for me because I had not done a Hulk before,” reflects production visual effects supervisor Jerome Chen. “At first you generally think of big, green and angry, but there’s actually quite a bit of lore that I had to learn. Kevin Feige was our oracle in his regard, where we could ask him ‘Okay, how green is he? What does he look like?’ and Kevin knew instantly. With this Hulk, we knew we had leeway to be a little different because he has been altered by the fact that Jean Grey was in him. We had a little bit of room to maneuver about changing coloration of the skin. I was thinking of something where his muscles were very defined and we see them firing and working as he moved and fought. I looked back at all the other Hulk movies and there s a lot of great simulation and dynamics and moving muscle, but here, I wanted it to really feel that he s like a weightlifter with almost no body fat.” ILM—led by visual effects supervisor Mark Bakowski and animation 
 
 ### The visual effects of Below
 Wed, 16 Dec 2026 11:37:00 +0000 — https://beforesandafters.com/2026/12/16/the-visual-effects-of-below/
@@ -178,17 +183,22 @@ Tue, 15 Dec 2026 21:26:01 +0000 — https://beforesandafters.com/2026/12/16/the-
 
 Find the full list. Congrats to the shortlisted films! Digger befores & afters coverage Dune: Part Three Godzilla Minus Zero befores & afters coverage Heart of the Beast befores & afters coverage The Odyssey befores & afters coverage Project Hail Mary befores & afters coverage The Sheep Detectives befores & afters coverage Spider-Man: Brand New Day befores & afters coverage Star Wars: The Mandalorian and Grogu befores & afters coverage Wildwood befores & afters coverage Ten films remain in the running in the Visual Effects category for the 99th Academy Awards. The Visual Effects Branch Executive Committee determined the shortlist. Academy members will be invited to view excerpts and interviews with the artists from each of the shortlisted films on Saturday, January 9, 2027, in Los Angeles and in the San Francisco Bay area. Visual Effects Branch members will vote to determine the nominees. Nominations voting for the 99th Oscars begins on Monday, January 11, 2027, and concludes on Friday, January 15, 2027. Nominations for the 99th Academy Awards will be announced on Thursday, January 21, 2027. The post The Oscars VFX shortlist is here! appeared first on befores & afters .
 
-### How they made that amazing Borg Queen entrance
-Tue, 15 Dec 2026 06:49:05 +0000 — https://beforesandafters.com/2026/12/15/how-they-made-that-amazing-borg-queen-entrance/
-
-Meet the Borg Queen in this stunner Star Trek: First Contact shot from ILM. Buy WOAH! Great Moments in Effects History Vol. 1 by Ian Failes at Amazon in PRINT and on KINDLE: https://amzn.to/4xpXmqo Get early access to these videos at the befores & afters Patreon on the VFX Bonus Access tier: https://www.patreon.com/c/beforesandafters/membership Want to sponsor a weekly video? Send Ian an email: beforesandafters@gmail.com Music by Matt Estela: https://soundcloud.com/cgwiki The post How they made that amazing Borg Queen entrance appeared first on befores & afters .
-
-### Behind the scenes of Optimus Prime: Awakening
-Tue, 15 Dec 2026 05:49:32 +0000 — https://beforesandafters.com/2026/12/15/behind-the-scenes-of-optimus-prime-awakening/
-
-How the animated short was made. The post Behind the scenes of Optimus Prime: Awakening appeared first on befores & afters .
-
 ## IndieWire
+
+### Window Between Us First Look: Your Name Director Makoto Shinkai Unveils Next Anime Film
+Thu, 17 Dec 2026 05:00:00 +0000 — https://www.indiewire.com/news/business/window-between-us-anime-film-your-name-makoto-shinkai-1235237176/
+
+Toho Co. is releasing the movie in Japanese theaters in 2027, with a North American rollout from Crunchyroll in the works.
+
+### How Behemoth! Used Sound Design to Make Its Audiences Lean Forward — Watch
+Thu, 17 Dec 2026 02:15:00 +0000 — https://www.indiewire.com/features/craft/behemoth-sound-mixing-craft-roundtables-1235237298/
+
+At IndieWire's Craft Roundtables, ADR supervisor and supervising sound editor Margit Pfeiffer also explained how the film's integration of music reversed the traditional post-production process.
+
+### Hollywood Is Trying to Bring Movies Back to LA. Why Is It Still Failing the Indie Filmmakers Who Never Left?
+Wed, 16 Dec 2026 23:45:00 +0000 — https://www.indiewire.com/features/interviews/los-angeles-film-permits-high-costs-indie-filmmakers-1235234639/
+
+Two local filmmakers had to pay nearly $45,000 getting permission to document a high school baseball team displaced by the Palisades Fire — almost as much as their crew payroll. IndieWire asked why.
 
 ### Why Even Indie Theaters Are Warming to Disney s Infinity Vision
 Wed, 16 Dec 2026 21:30:00 +0000 — https://www.indiewire.com/news/business/indie-theaters-disney-infinity-vision-avengers-doomsday-1235236753/
@@ -235,122 +245,107 @@ Wed, 16 Dec 2026 16:00:00 +0000 — https://www.indiewire.com/news/trailers/dao-
 
 Exclusive: Janus Films opens the Berlinale and NYFF festival favorite — a metafiction hybrid set around a wedding and a memorial — in theaters starting February 19.
 
-### Watch The Odyssey Producing Sound Mixer Recall the Wind, Rain, and Seasickness That Went Into the Epic
-Tue, 15 Dec 2026 23:30:00 +0000 — https://www.indiewire.com/features/craft/the-odyssey-sound-mixing-craft-roundtables-1235236729/
-
-At IndieWire's recent Craft Roundtables, Willie Burton illustrated how nothing worth doing is ever easy.
-
-### Avengers: Doomsday Review: Robert Downey Jr. Tries to Destroy the Marvel Cinematic Universe in a Movie So Bad You ll Wish the Superheroes Let Him
-Tue, 15 Dec 2026 23:00:00 +0000 — https://www.indiewire.com/criticism/movies/avengers-doomsday-movie-review-1235236613/
-
-The MCU hits rock bottom with a hideous and dramatically incoherent movie that begins the difficult process of trying to correct for the mega-franchise's streaming era.
-
-### How Good TV Direction Hones in on Character — Especially Really Young Characters
-Tue, 15 Dec 2026 22:45:00 +0000 — https://www.indiewire.com/features/craft/director-interview-steph-green-the-good-daughter-1235229783/
-
-Director Steph Green tells IndieWire about the holistic approach that can make directing young actors so rewarding.
-
 ## The Wrap
+
+### President Trump Vetoes Epstein Files Bill Minutes Before Midnight Deadline
+Thu, 17 Dec 2026 05:30:46 +0000 — https://www.thewrap.com/media-platforms/politics/president-trump-vetoes-epstein-files-transparency-act-minutes-before-deadline/
+
+President Donald Trump vetoed the Epstein Files Transparency Act II late Wednesday night, minutes before it would have become law. Had he not vetoed the bill before midnight Eastern, it would have lapsed into law. The bill would ve allowed Epstein survivors, members of Congress and state attorney generals to sue the Department of Justice (DOJ) for failure to comply with the first bill’s disclosure requirements. Moreover, it compels the release of the full, unredacted Epstein Files. The first Epstein Files Transparency Act passed on Nov. 19, 2025 and was signed into law by Trump that same day. Despite its passage, over 2 million pages of the Epstein Files remained unreleased, necessitating the second Act. The Epstein Files Transparency Act II was unanimously passed in the Senate. All but four GOP congressmen in the GOP-majority House of Representatives voted against earlier this month. Following Wednesday s veto, Trump sent a message to the House where he called the Epstein investigation “yesterday’s news.” He also wrote he was “fully exonerated” in connection to the late sex offender, per The Hill . Trump has repeatedly distanced himself from the convicted sex offender, who allegedly died by suicide in August 2019 while in federal custody, despite being mentioned 38,000 times across over 5,000 files, per a New York Times investigation. Trump is also mentioned in flight logs eight times. The House of Representatives is expected to vote on Thursday to override the veto. The pos
+
+### Kimmel Gets Standing Ovation, Thanks Trump After Show Gets Renewed
+Thu, 17 Dec 2026 05:05:53 +0000 — https://www.thewrap.com/creative-content/tv-shows/kimmel-gets-standing-ovation-thanks-trump-after-show-gets-renewed/
+
+Jimmy Kimmel got a standing ovation from his in-studio audience on Wednesday night, hours after ABC announced they were renewing his late night talk show . During his announcement, he sarcastically thanked President Donald Trump, a fixture in his nightly monologue. Natalie, if you re watching, you might want to break out the Tylenol, he quipped, addressing Trump s executive assistant Natalie Harp. I know he doesn t like it, but I have some bad news. Our network, ABC, has renewed our show for another year through May 2028, Kimmel declared as the audience got out of their seats and cheered. I do want to credit where credit is due, he said after the applause died down. I want to thank the president for all his support; without you, I would be at home enjoying my life right now. He then turned to Guillermo Rodriguez and asked him if he would remain and protect me from all enemies foreign and domestic. 24/7, Jimmy, yes, Kimmel s sidekick and on-stage guard replied. Kimmel has previously noted that he intends to stay on the air at least as long as President Donald Trump is in office. “Donald Trump being president, I will say, as much as I hate everything that is going on in this country, I love sticking it up his ass every night,” he said in an interview with David Letterman for Netflix. The renewal will take Jimmy Kimmel Live! through May 2028, but some budget cuts were made. Summer hosts have been eliminated, and Kimmel himself reportedly took a pay cut. His final episode of 2026
+
+### Makoto Shinkai Unveils His Next Anime Film, Window Between Us
+Thu, 17 Dec 2026 05:00:00 +0000 — https://www.thewrap.com/creative-content/movies/makoto-shinkai-unveils-new-anime-film-window-between-us/
+
+Makoto Shinkai, the anime director behind films such as 5 Centimeters Per Second and Your Name, has revealed that his next movie will be titled Window Between Us, set for release in Japan in 2027. While Toho will release the film in Japan, Sony and its anime division Crunchyroll will release the film in the U.S. and other international territories at a date to be determined. A teaser poster was released to mark the title reveal. Like all of Shinkai s prior films, including the 2023 film Suzume, Window Between Us will feature a teenage protagonist. 15-year-old actress Kurumi Inagaki will star in the film as Inaho, a girl who lost her mother as a child and lives with her father in a place called Asia, 200 million kilometers from home, as Shinkai s cryptic logline describes it. Here, there is something resembling seasons. Land and sea stretch endlessly across the sky, the logline reads. Music from an old radio awakens something deep within Inaho and her friends. Children who have yet to discover the truth. When their Window finally opens, the young girl will change the world. In an interview with TheWrap , Shinkai said that Suzume, a film that explored the impact of natural disasters like earthquakes on Japanese culture and society, was made with his personal relationships in mind. But in a statement on Wednesday, Shinkai said that Window Between Us was inspired by his interactions with his fans beyond his homeland as he has gained international notoriety. I have visited many co
+
+### Denis Villeneuve Says Pattinson s James Bond Will Be More of a Rock and Roll Star
+Thu, 17 Dec 2026 03:49:28 +0000 — https://www.thewrap.com/creative-content/movies/denis-villeneuve-says-robert-pattinson-james-bond-will-be-rock-and-roll-star/
+
+Denis Villeneuve teased that Robert Pattinson s take on James Bond will be different from portrayals past. [He ll] be more of the rock and roll star, a rock star of James Bond, the director said in a recent interview on the BBCRadio4 podcast This Cultural Life. He will be someone that will be extremely magnetic and someone that will have that inner darkness and ambiguity inside him, Villeneuve explained. But he will have that hint of humor in his eyes that I love. Last month, Pattinson was announced as the newest James Bond actor , succeeding Daniel Craig. Limited time &ndash; 75% off Cyber Sale Get unlimited access to TheWrap. $ 1 /week $52 billed annually &middot; Ends Dec. 31 Subscribe now Already a subscriber? Sign in Villeneuve previously directed Pattinson in Dune: Part Three, which opens in theaters this Friday. In fact, Villeneuve learned he landed the next Bond film just before he went to film the finale of the space opera. When I got the call and it was confirmed that I would be behind the next Bond movie, the amount of electricity in my veins, the joy, the deep joy, Villeneuve recalled. I was about to shoot Dune: Part 3 in two weeks. I was totally engulfed, absorbed. There s a moment of dealing with the anxiety of beginning a film, but that burst of joy Bond created, I said, I m going to be alright, he added. It s not a burden for me. It s something that elevates my spirit. “James Bond is one of the most legendary characters in cinema, and to be entrusted with 007 
+
+### Married Local CBS News Anchors to Depart After 20 Years Together on Desk
+Thu, 17 Dec 2026 02:54:01 +0000 — https://www.thewrap.com/creative-content/tv-shows/married-news-anchors-amelia-santaniello-frank-vascellaro-to-depart-wcoo/
+
+Married news anchors Amelia Santaniello and Frank Vascellaro announced they are departing CBS Minnesota affiliate WCCO at the end of January. Frank and I have some personal news to share with you, Santaniello said at the end of Monday night s broadcast. We have decided to retire after the new year, Vascellaro said. The timing works for us and our family and we have the opportunity to move on together. We have been here side by side for more than 20 years and it has been the opportunity of a lifetime to tell your stories as part of a community we love, Santaniello added. We wanted you to hear it from us and we are excited for this new chapter. The married co-anchors, who have three children, have shared the anchor desk together since 2006 when Vascellaro joined WCOO from NBC affiliate KARE. They had already been together romantically at that point. They currently co-anchor the 5 p.m., 6 p.m. and 10 p.m. news. Their announcement comes as many of their colleagues, including morning anchor Heather Brown and meteorologist Mike Augustyniak accepted buyouts from Skydance, WCOO s parent company. As previously reported by TheWrap, Skydance is seeking at least $6 billion in annualized savings within three years following its acquisition of Warner Bros. Discovery. Status reported that more than 100 local news employees are taking the buyout offer and will depart in the coming weeks. Both Vascellaro and Santaniello were inducted into the Minnesota Broadcasters Hall of Fame in November. T
+
+### What to Remember From the First 2 Dune Movies Before Dune: Part Three
+Thu, 17 Dec 2026 00:30:00 +0000 — https://www.thewrap.com/creative-content/movies/dune-part-three-what-to-remember-recap/
+
+It s been a minute since the first two films in Denis Villeneuve s Dune trilogy hit theaters, so a refresher is likely in order. Dune s story, both in the books and the movies, is extremely dense. There s a lot going on between Houses Atreides and Harkonnen, the Fremen people s history on Arrakis before outsiders arrived to mine its spice, and the political machinations unfolding across the rest of the galaxy. There are a lot of balls to juggle, so a catch-up as the trilogy s final installment looms is key to appreciating the story on a new level. Here is what you need to know from Dune: Part One and Dune: Part Two before watching the last film. Paul is the Lisan al-Gaib The myth of the Lisan al-Gaib is a prophecy believed by the Fremen people, planted generations earlier by the Bene Gesserit. Over time, they become convinced that Paul is the hero foretold in the prophecy. The Fremen s belief in Paul starts slowly but is accelerated by Stilgar s insistence that he is the one who was promised to bring water back to Arrakis. Ultimately, the Lisan al-Gaib prophecy is what convinces the Fremen to follow Paul so blindly. Duncan Idaho s Death Duncan Idaho served as the weapon master for House Atreides and taught Paul how to fight with the sword. When the Harkonnens attacked Arrakis, Duncan found Paul and Jessica and continued to protect them. While the trio was pursued by Sardaukar soldiers, Duncan eventually decided to sacrifice himself to give Jessica and Paul a chance to escape.
+
+### Avengers: Doomsday Is Now the Lowest-Rated MCU Film. What This Means For its Box Office Run
+Thu, 17 Dec 2026 00:16:46 +0000 — https://www.thewrap.com/culture-lifestyle/culture/avengers-doomsday-poor-reviews-rotten-tomatoes-box-office-prospects/
+
+Disney/Marvel Studios Avengers: Doomsday is still set to bring the biggest box office weekend ever and become one of the highest grossing films of all time. But as critics reviews and early reception from overseas audiences starts to creep in, the sky may no longer be the limit. At time of writing, the massively hyped film that marks the return of Robert Downey Jr. to the Marvel Cinematic Universe stands with a Rotten Tomatoes score of 45% , just below the 46% of Ant-Man and the Wasp: Quantumania and Captain America: Brave New World to stand as the lowest RT score ever for an MCU film. For comparison, the $2.5 billion-plus summer hit Spider-Man: Brand New Day earned scores of 90% critics and 97% audience, while Avengers: Endgame, the highest grossing film ever before inflation adjustment, stands at 94% critics and 96% audience. The critical low may not put a dent in the early returns for Doomsday, which almost assuredly will put up massive numbers this weekend. But it raises questions about its longevity in theaters and whether the bad word of mouth will sour more casual audiences just tuning back into the MCU. That could lead to a potentially disappointing result for a film that was designed to jolt life back to the troubled franchise. It s not just in the U.S. The early audience scores in overseas markets where Doomsday has already hit theaters are also well below those two films. In China, where there s no nostalgia for the 2000s X-Men films whose actors are prominently fe
+
+### How to Watch All the Avengers Movies in Order
+Wed, 16 Dec 2026 23:48:41 +0000 — https://www.thewrap.com/creative-content/movies/how-to-watch-avengers-movies-in-order/
+
+Avengers: Doomsday hits theaters this week, and if you want to truly and fully understand it, you ve got quite a bit of homework in terms of what to watch beforehand. But, if you want to do a bit less, you can just watch each of the previous Avengers films. The first arrived in 2012, four years after the MCU itself actually began. It united the original six members Iron Man (Robert Downey Jr.), Captain America (Chris Evans), Thor (Chris Hemsworth), Hulk (Mark Ruffalo), Black Widow (Scarlet Johansson) and Hawkeye (Jeremy Renner) to fight the Battle of New York against the Chitauri, who were led at the time by Loki (Tom Hiddleston). But there have been several films since then, and there s still at least one more to come. It can be hard to remember which came when, so allow us to sort that for you. Here s how to watch all the Avengers movies in order (all of which are streaming on Disney+). The Avengers (Marvel Studio) Marvel s The Avengers (2012) As noted above, this is the very first Avengers team-up film, and it set a very high bar for the movies to come. In it, Loki at this point not even a little reformed, still just an angry God of Mischief aims to take over and rule Earth. He s got the help of the Chitauri army at his back, given to him by Thanos. Yes, The Avengers is the first proper debut of the purple titan, setting up the future of the Infinity Saga. This is where our heroes first became a proper team, establishing themselves as the protectors of this world. Avengers
+
+### Floyd Mayweather Jr. Sues Internet Troll 50 Cent for Allegedly Posting His Private Documents
+Wed, 16 Dec 2026 23:15:52 +0000 — https://www.thewrap.com/industry-news/public-policy-legal/floyd-mayweather-jr-sues-50-cent-over-private-documents-leak-social-media/
+
+Floyd Mayweather Jr. sued Curtis 50 Cent Jackson for public disclosure of private facts, blasting the rapper as an Internet troll working to harass, defame, disparage and attack anyone he doesn’t like. In the Wednesday filing, which was obtained and viewed by TheWrap, Mayweather accused the In Da Club artist of publishing his private personal documents on Instagram without authorization, including a photograph of his passport and correspondence with the IRS. Defendant Curtis James Jackson III, best known by his stage name 50 Cent, is an Internet troll who uses his social media accounts to harass, defame, disparage and attack anyone he doesn’t like, the filing noted. Jackson has made it very clear that Plaintiff Mayweather falls squarely in that category. Across multiple platforms, he has attacked Mayweather’s character and reputation on numerous occasions and publishes any negative allegation against Mayweather that he can find without any concern for its truth or falsity. The document added: As is the case with any troll, Jackson’s denigration of Mayweather and others is a means to an end. His ultimate goal is to call attention to and generate publicity for himself. Limited time &ndash; 75% off Cyber Sale Get unlimited access to TheWrap. $ 1 /week $52 billed annually &middot; Ends Dec. 31 Subscribe now Already a subscriber? Sign in However, per the suit, 50 Cent crossed the line last week, when he allegedly posted his confidential materials to social media. On December 10, 2
 
 ### Former MS NOW Anchor Ana Cabrera Returns to Local News in Denver
 Wed, 16 Dec 2026 22:59:44 +0000 — https://www.thewrap.com/media-platforms/journalism/ana-cabrera-joins-denver-9news-after-leaving-ms-now/
 
 Six months after signing off from MS NOW, Ana Cabrera is returning to the local TV news market that launched her national career. Denver NBC affiliate 9NEWS announced Wednesday that Cabrera will join the station Jan. 6 and take over its 4, 5 and 10 p.m. newscasts when longtime on-air talent Kim Christiansen steps away from the anchor desk at the end of the month. The move brings Cabrera back to local television after 13 years in national news, including nearly a decade at CNN. Her departure from MS NOW came amid a sweeping programming overhaul that eliminated both her and Chris Jansing’s daytime news programs. “I m a Colorado native, so coming back to Denver feels like coming home,” Cabrera said in a statement. “I ve spent years covering stories from across the country. I’m honored to bring that experience back home and to work with one of the most impactful and trusted teams in local news.” Limited time &ndash; 75% off Cyber Sale Get unlimited access to TheWrap. $ 1 /week $52 billed annually &middot; Ends Dec. 31 Subscribe now Already a subscriber? Sign in Cabrera joined what was then MSNBC in April 2023 . Her weekday morning program, “Ana Cabrera Reports,” aired from 10 a.m. to noon ET until June, when late-night host Stephanie Ruhle moved into a new 9-to-11 a.m. slot. “And while this is the end of one chapter, this is not the end of the story,” Cabrera told viewers during her June 12 farewell broadcast . Cabrera previously anchored the morning news at Denver ABC affiliate 
 
-### Angelina Jolie and Brad Pitt’s Daughter Makes Public Plea for Privacy: ‘Fame Is Not Something I Want’
-Wed, 16 Dec 2026 22:45:03 +0000 — https://www.thewrap.com/culture-lifestyle/culture/angelina-jolie-brad-pitt-daughter-shiloh-public-plea-for-privacy/
-
-Shiloh Jolie, the 20-year-old daughter of Angelina Jolie and Brad Pitt, has made a plea for privacy. “I don’t want to be a public person,” Shiloh wrote Wednesday on Instagram . “I’ve been a target since I was born, I never gave consent. Fame is not something I want or stand for.” “I would appreciate being left alone from that world. For so long I’ve wondered the perfect thing to say, to make people listen and understand, but I’m starting with this,” she continued. “I hope you consider this for any kid born in the ‘spotlight.’” “Whatever I do in this life, it will never be for that kind of attention, or with a want for it. I’m asking for this to be respected.” She added that she assumes the media and paparazzi will not respect her wishes. “And I’m not saying this to those who have already given privacy and understanding,” said Shiloh. “I’m saying this to all you that give them the profit.” “Please listen to my words, understand I do not think admiration is wrong, but there is a clear difference between that, and violating someone’s privacy,” she concluded, signing off with Shi. View this post on Instagram A post shared by @shi30808 The statement is the only post on her Instagram account, and she does not follow anyone. Shiloh, born in May 2016, is the eldest biological child of Pitt and Jolie (Jolie adopted three children before their 2014 wedding). An avid dancer, Shiloh made her stage debut performing in I Hope You Come With Me last weekend at the Eastwood Performing Arts Ce
-
-### Marvel Comics Writer Underwhelmed by ‘Avengers: Doomsday’ After Premiere: ‘Not Sure I Am the Right Audience for This’
-Wed, 16 Dec 2026 22:37:58 +0000 — https://www.thewrap.com/creative-content/movies/marvel-writer-underwhelmed-avengers-doomsday-sentry-creator/
-
-Comic book writer Paul Jenkins shared his honest take on Avengers: Doomsday after attending Monday s premiere, revealing that the new installment wasn t his style. Jenkins created the Marvel hero The Sentry, who first appeared in the MCU in 2025 s Thunderbolts* and played by Lewis Pullman. The superhero also appears in Avengers: Doomsday, which likely helped net Jenkins an invite to seeing the film early. Unfortunately, the creator was not a fan. Okay, now that we are finally back from the Avengers premiere, I can say a few things about it, Jenkins wrote on X Wednesday. I really enjoyed the event itself. That s because I ve never been able to take Nigh Perfect to one of these before. She had a great time, although it was a bit overwhelming. He continued: The movie itself is just massive, I guess. I m not sure how better to describe it. I think it will probably be very successful for Marvel. It seems to be mostly connected to the other Avengers films as opposed to standing alone. Limited time &ndash; 75% off Cyber Sale Get unlimited access to TheWrap. $ 1 /week $52 billed annually &middot; Ends Dec. 31 Subscribe now Already a subscriber? Sign in As Jenkins went on, he confessed that he felt he wasn t the right audience for the movie. I m not sure I am the right audience for it, though, he said. I mean to me, Thunderbolts was a film that spoke to me. It s more my style. I don t know enough about the ups and downs of the MCU to fully appreciate it. (3) I'm not sure I am the righ
-
-### Scarlett Johansson Says She Joined The Batman: Part II to Work With Robert Pattinson
-Wed, 16 Dec 2026 22:08:56 +0000 — https://www.thewrap.com/creative-content/movies/scarlett-johansson-joined-the-batman-part-2-cast-robert-pattinson/
-
-Scarlett Johansson made headlines when she signed on to Matt Reeves follow-up to The Batman and according to the actress, Robert Pattinson was a big reason she said yes to the movie. While sitting down with Vanity Fair to promote her latest film, James Gray s Paper Tiger, alongside co-star Adam Driver, the pair was asked about their major franchises and why Johansson chose to join the DC film after a decade-long stint as Black Widow/Natasha Romanoff in the MCU. According to Johansson, Pattinson, who recently landed another coveted franchise role as the next James Bond , was a big reason she was interested in the sequel. “I’ve been trying to find something to do with Rob for a long time,” she said. “We’ve tried to develop a few things together. And when I knew he was doing Batman, I asked — I was like, ‘Is there anything for me? Oh, maybe this is our moment.’ He said, ‘There is a part that is a great role for you.’ And so I reached out to Matt.” Limited time &ndash; 75% off Cyber Sale Get unlimited access to TheWrap. $ 1 /week $52 billed annually &middot; Ends Dec. 31 Subscribe now Already a subscriber? Sign in The nature of her role is still being kept under lock and key. Fan theories circulating online have suggested she s playing everyone from Gilda Dent to Andrea Beaumont, aka Phantasm. “I can’t really say that much about my character because I’m under the veil of secrecy,” she explained. “I really, really admire [director] Matt Reeves, and I’m such a fan of his work. Afte
-
-### Michael McKean Joins Edie Falco in Fox Drama Series Katie Greaves
-Wed, 16 Dec 2026 22:00:00 +0000 — https://www.thewrap.com/creative-content/tv-shows/michael-mckean-edie-falco-fox-drama-katie-greaves/
-
-Michael McKean boarded the upcoming Fox legal drama Katie Greaves, led by Edie Falco, Wednesday. The Spinal Tap actor will star as Falco s father Wade Hadden, who hopes to reconnect after a stint in rehab. For the last decade he s been the kind of parent who only calls at 3 AM when he needs bail money. But when he s placed in a rehab unit – not his first, maybe not his last – instead of jail, he begins making a valiant attempt to connect with the daughter who s rejected him for good reason, a character description from Fox read. Katie Greaves (working title) will follow the titular attorney, played by Falco. Katie stepped away from the New Hampshire Public Defender’s office following a devastating personal tragedy and is now raising her two young granddaughters with her husband. One case brings her back to the office as she tests new cases every week, according to Fox. McKean earned an Emmy nomination for his role in Better Call Saul. His other television credits include Laverne & Shirley, Saturday Night Live, The X-Files and The Diplomat, among others. His film credits include This Is Spinal Tap and its sequel Spinal Tap II, Clue, The Brady Bunch Movie, Best in Show and A Mighty Wind. McKean is set to appear in the upcoming Netflix film The Cackling of the Dodos, directed and produced by Jason Bateman. McKean is repped by Paradigm and Harriet Sternberg Management. The legal drama is slated to premiere during the 2027-28 broadcast season. Sharr White, Falco and Scott Free’s R
-
-### Crichton Estate Files 2nd Lawsuit Against Warner Bros. TV, This Time Over ‘ER’ Profits
-Wed, 16 Dec 2026 21:48:07 +0000 — https://www.thewrap.com/industry-news/public-policy-legal/michael-crichton-estate-sues-warner-bros-tv-er-profits/
-
-The Michael Crichton Estate sued Warner Bros. Television again on Wednesday, accusing Warner Bros. of shorting the estate over profits from the medical drama ER. The lawsuit filed in Los Angeles Superior Court stated that it will offers a rare window into accounting practices by a major studio. The contract lawsuit seeks unspecified damages for the profit-sharing rights for ER. This case is unusual because it will play out in open court. Warner Bros. typically requires profit participants to bring these disputes in confidential arbitration, where the accounting practices at issue never see the light of day, the estate said in a statement to media. By sequestering these disputes behind closed doors, Warner Bros. is able to keep the writers, producers, directors, and actors who are entitled to a share of the profits from Warner Bros.’ films and shows in the dark regarding practices that are shrinking their own paychecks. This case will create accountability that extends beyond far the Crichton Estate, the estate added. TheWrap has reached out to the Crichton Estate and WBTV for further comment. Roadrunner, which holds the rights to ER under a 1994 agreement, says it is owed 17.5% of the show’s proceeds after contractual adjustments, according to the legal document. The suit accuses Warner Bros. of profiting off of licensing ER to its own streaming platform, HBO Max. The estate further claims that the fair-market value of the HBO Max license was many multiples of what Warner Bro
-
-### Hollywood Producer Chris Henchy Arrested on DWI Suspicion After Hamptons Crash
-Wed, 16 Dec 2026 21:23:11 +0000 — https://www.thewrap.com/culture-lifestyle/culture/chris-henchy-arrested-dwi-suspicion-hamptons-crash/
-
-Chris Henchy, the Hollywood screenwriter and producer married to Brooke Shields, was arrested on suspicion of driving while intoxicated earlier this month in the Hamptons. “On Saturday Dec. 5, 2026, at approximately 9:35 p.m., the Southampton Village Police were called to a motor vehicle accident that occurred on Jobs Lane,” Det. Sgt. Herman Lamison told TheWrap in a statement Wednesday. “Upon the arrival of police, it was determined that a 2006 Mercedes G-Wagon, operated by Christopher T. Henchy, age 62 of Southampton had struck an occupied 2023 Toyota that was legally parked on the south side of the roadway on Jobs Lane.” He continued: “The occupant, an Uber driver, was transported by the Southampton Village Volunteer Ambulance to Stony Brook Southampton Hospital with a complaint of back pain.” Limited time &ndash; 75% off Cyber Sale Get unlimited access to TheWrap. $ 1 /week $52 billed annually &middot; Ends Dec. 31 Subscribe now Already a subscriber? Sign in Per the detective sergeant, Henchy was arrested “after leaving the scene of the motor vehicle accident,” noting that he was charged with Driving While Intoxicated (DWI), a misdemeanor, and Leaving the Scene of a Motor Vehicle Accident, a violation. “Mr. Henchy declined to take the Breathalyzer Test and was subsequently held for a morning arraignment,” he concluded. Representatives for Henchy did not immediately respond to TheWrap’s request for comment. However, his attorney Eddie Burke Jr. told People in a statement, 
-
-### Michael Jackson Estate Says $600 Million Inquest From Singer’s Daughter Is ‘Riddled With Factual Errors’
-Wed, 16 Dec 2026 21:17:00 +0000 — https://www.thewrap.com/industry-news/public-policy-legal/michael-jackson-estate-responds-paris-600-million-family-trust-lawsuit/
-
-A month after Paris Jackson petitioned Los Angeles probate court to order a $600 million distribution to the family trust, the estate for her late father, Michael Jackson, has hit back with an equally snide response. On Monday, estate attorneys noted that Paris, her brothers and other parties are entitled to take whatever legal positions they want, but they are not entitled to make up their own facts.” “The Petition for Preliminary Distribution is filled with vitriol and personal attacks that have nothing to do with whether and how a distribution can be made,” the filing stated. “More importantly, however, it is a document riddled with factual errors the petition is less a legal pleading than a press release.” “Resolving the issues here will require serious legal work and careful financial planning, not PR games, it continued. These issues deserve creative, cooperative work by everyone involved, and an end to the attacks and vitriol, to find the best path forward that protects everyone’s interests.” Limited time &ndash; 75% off Cyber Sale Get unlimited access to TheWrap. $ 1 /week $52 billed annually &middot; Ends Dec. 31 Subscribe now Already a subscriber? Sign in According to the estate, executor and Michael producer John Branca is hard at work determining the appropriate distribution of the estimated $3 billion involved, due to extenuating matters such as federal debt even though, as Paris lawyers noted, it s been more than 17 years since Michael died. “John Branca is losi
-
-### The 3 Most Important MCU Movies and Shows to Understand ‘Doomsday’
-Wed, 16 Dec 2026 21:00:00 +0000 — https://www.thewrap.com/creative-content/what-to-watch/most-important-mcu-movies-shows-doomsday-understand/
-
-There is a lot going on with Avengers: Doomsday, and its building on a LOT of MCU history and playing catch up can be a real task. With over 40 movies and multiple seasons of TV shows, it truly is almost too much to be fully caught up, but luckily there are a few shortcuts you can take to get fully locked in for Avengers: Doomsday. Don t have time to get through the Multiverse Saga? No worries. If you need to, you can watch just two recent movies and one or two seasons of a single show and you should be pretty keyed in. All of this is assuming you ve kept up with a decent amount of the Infinity Saga and saw a portion of the MCU s early days, saw Avengers: Endgame, etc etc. Please don t let Avengers: Doomsday be your first film in the MCU. Here are the three most important MCU movies and shows to tune in for to understand Doomsday. Ke Huy Quan (left), Wunmi Mosaku, Tom Hiddleston and Owen Wilson in Loki. (Gareth Gatrell/Marvel) Loki It is no surprise that the show that busied itself most with the multiverse would be a linchpin in fully understanding and appreciating Avengers: Doomsday. If you want to fully grasp the lengths the TVA was going through to keep the multiverse in line, give both seasons of the best MCU Disney+ show a binge. If you re strapped for time you can pick up what was going on in Season 1 and just check out Season 2 which gets Loki exactly to where he ll be at the start of Doomsday and understand just what it was he was doing all this time off on his own. F
-
-### Jimmy Kimmel Live! Renewed for One More Season at ABC, Summer Hosts Cut
-Wed, 16 Dec 2026 20:38:12 +0000 — https://www.thewrap.com/creative-content/tv-shows/jimmy-kimmel-live-renewed-summer-hosts-cut-abc/
-
-Jimmy Kimmel Live! was renewed for just one season at ABC, TheWrap has learned. The late night program will air through May 2028. This one-year deal follows a similar pattern to last year. The late night program was renewed for a one-year deal in 2025 as opposed to the show’s typical three-year contract. That shift came after the cancellation of The Late Show with Stephen Colbert and lessened renewal deals for shows like The Daily Show. The renewal comes with cost cuts, specifically removing the late night program s summer host lineup. Last season Rosie O Donnell made waves with her return to the late night desk as Kimmel s fill-in for the week . Instead of summer hosting slots, ABC will air re-runs of the program from late June through early September. This will save the network several million dollars, according to media reports. The show will also face further budget cuts as Disney continues to restructure within the television division of the company. Kimmel will also take a pay cut, according to the New York Times . Kimmel has previously noted that he intends to stay on the air at least as long as President Donald Trump is in office. The late night host repeatedly critiques the president on his program. “Donald Trump being president, I will say, as much as I hate everything that is going on in this country, I love sticking it up his ass every night,” he said in an interview with David Letterman for Netflix. So much so, the late night host came under fire from the Trump a
-
 ## Collider
 
-### 10 Worst TV Cancellations of 2026, Ranked
-Wed, 16 Dec 2026 23:04:12 GMT — https://collider.com/worst-tv-cancellations-2026-ranked/
+### 6 Netflix Crime Miniseries That Are Perfect for a Saturday Night Binge
+Thu, 17 Dec 2026 11:03:12 GMT — https://collider.com/netflix-crime-miniseries-perfect-binge-saturday-night/
 
-TV shows get canceled all the time, and it isn't always due to bad reception. Sometimes, a show is just too expensive to produce, not enough people watched (even if those who did love it), or it just doesn't fit in the line-up. It's a shame because that means that more often than not, quality shows get left on the cutting room floor . Remember Dexter: Original Sin in 2025?
+Netflix is easily the most expansive and resourced streaming service in the industry, and has dominated the market based on the sheer amount of programming that it has produced. While this, in and of itself, is not an indication of quality, there are bound to be gems that pop up based on the level of talent that is regularly employed by the service.
 
-### Forget John Wick, Shah Rukh Khan Debuts Action-Packed First Trailer for ‘King’
-Wed, 16 Dec 2026 23:01:12 GMT — https://collider.com/king-trailer-bollywood-action-movie-shah-rukh-khan/
+### ‘The Hunger Games: Sunrise on the Reaping’ Officially Passes Narnia’s Top Box Office Hit
+Thu, 17 Dec 2026 11:00:12 GMT — https://collider.com/hunger-games-sunrise-on-the-reaping-box-office-removed-from-600-theaters/
 
-It has been a solid year at the domestic box office for international titles, with Godzilla Minus Zero having overtaken its predecessor to gross nearly $60 million. The movie was released on the same day as India's most expensive tentpole, Ramayana: Rise of a Legend , which has since emerged as the highest-grossing Indian film of all time domestically with a $32 million haul. It broke the $28 million record of Dhurandhar: The Revenge , which was released earlier this year. The year could realistically end with another film joining their ranks as the three highest-grossing Indian movies in domestic box-office history.
+Braced for impact this week, The Hunger Games: Sunrise on the Reaping is approaching what could be its final milestones on the domestic and worldwide box-office charts. This week, the movie will likely take a hit from Avengers: Doomsday and Dune: Part Three , which are expected to gross upwards of $1 billion worldwide and $500 million domestically over the weekend. The week after that, Jumanji: Open World will enter the fray. Sunrise on the Reaping will subsequently hit the PVOD market, likely after reaching its remaining box-office milestones.
 
-### ‘Blue Bloods’ Is Officially Streaming for Free, But There’s a Catch
-Wed, 16 Dec 2026 22:30:12 GMT — https://collider.com/blue-bloods-streaming-for-free-pluto-tv-first-7-seasons/
+### ‘Blue Lights’ Star Siân Brooke Reacts After Creator Declan Lawn Officially Reveals Season 4 Secret
+Thu, 17 Dec 2026 11:00:12 GMT — https://collider.com/blue-lights-season-4-finale-sian-brooke-creator-declan-lawn/
 
-CBS has released dozens of new police procedurals over the last 20 years, but not many have as passionate a fan base as Blue Bloods . The show was on the air for 15 years and 14 seasons, which made it that much more shocking in 2024 when it was announced that it had been cancelled and CBS was not moving forward with Season 15. Blue Bloods fans around the world came together to start petitions and push for the show to come back in any capacity, and it took less than a full year for CBS to rally the troops in the form of Boston Blue . Starring Donnie Wahlberg as Danny Reagan, Boston Blue is a direct continuation of Blue Bloods , featuring Danny as he moves from New York to Boston to continue his police work with new and old friends.
+Editor's note: The following contains spoilers for Season 4 of Blue Lights.
 
-### 10 Video Games With the Best Stories
-Wed, 16 Dec 2026 22:29:12 GMT — https://collider.com/video-games-best-stories/
+### 10 Book Characters Who Have Suffered the Most
+Thu, 17 Dec 2026 10:51:12 GMT — https://collider.com/book-characters-suffered-the-most/
 
-Storytelling has been the largest form of entertainment forever, evolving from spoken tales to novels to TV shows and movies; a narrative is inherently engaging. Video games are a modern form of entertainment that has taken over the globe, with millions of players spanning across the world. While it is more focused on gameplay, the medium also boasts narratives to keep players engaged .
+If you want a hero to be compelling, one of the best ways to do it is by having the universe they live in basically hate them. He’s a comic book character, rather than a literary one, but Peter Parker/ Spider-Man could well be the clearest example of this. There are other reasons he’s popular for sure, but the main one might be just how much he has to struggle with and overcome, with plenty of the difficult things in his life being grounded and relatable.
 
-### ‘Will Trent’ Is Officially Breaking Its Winning Formula in Season 5
-Wed, 16 Dec 2026 22:12:58 GMT — https://collider.com/will-trent-season-5-formula-change-new-partners-abc/
+### ‘Avengers: Doomsday’ Officially Hits a Half-Billion-Dollar Box Office Milestone Before Release
+Thu, 17 Dec 2026 10:30:12 GMT — https://collider.com/avengers-doomsday-global-box-office-pre-sales-500-million/
 
-For four seasons, Will Trent has followed Ramón Rodríguez as its titular special agent for the Georgia Bureau of Investigations (GBI), as he solves crimes in Atlanta. The ABC series is based on the Karin Slaughter book series, which was first published in 2006. Will grew up as an orphan, forging an unbreakable and sometimes romantic bond in his youth with Angie Polaski ( Erika Christensen ), a detective for the Atlanta Police Department (APD). The pair have formed a found family of crime-solving misfits, including Will’s GBI partner Faith Mitchell ( Iantha Richardson ), Angie’s APD partner Michael Ormewood ( Jake McLaughlin ), and her sponsor, detective Franklin Wilks ( Kevin Daniels ).
+Box-office projections are rising for Avengers: Doomsday , despite the mixed reviews that the movie has received. Doomsday was already expected to emerge as one of the year's biggest hits, but it's now entering rarefied air. The movie will open on the same day as Dune: Part Three , and together, the two films are expected to take business at the domestic box office past the $500 million mark. Doomsday is expected to outgross Dune 3 handsomely, although the third installment in Denis Villeneuve 's acclaimed franchise is eyeing a record debut itself.
 
-### Blockbuster Hunger Games Sequel Racks Up 354 Million Minutes on Streaming
-Wed, 16 Dec 2026 22:00:12 GMT — https://collider.com/the-hunger-games-catching-fire-nielsen-numbers-november-2026/
+### Seth MacFarlane Reacts to the ‘Ted’ and ‘Family Guy’ Crossover Fans Have Been Waiting For
+Thu, 17 Dec 2026 10:30:12 GMT — https://collider.com/ted-animated-series-family-guy-crossover-seth-macfarlane-mark-wahlberg/
 
-2026 has been an exciting year for Hunger Games fans, who have been provided with a surplus of content since the franchise hit the big screen in the early 2010s. Just a few weeks ago, fans rushed to theaters to check out the new film installment, The Hunger Games: Sunrise on the Reaping , which has already grossed over $525 million at the global box office. This is well over the $363 million cumulative total held by the 2023 installment, The Ballad of Songbirds and Snakes , which stars Rachel Zegler and Tom Blyth . As fans prepared for the global premiere of Sunrise on the Reaping in late October, it prompted the return of the original Hunger Games movies from the 2010s to streaming charts, including the beloved 2013 sequel, Catching Fire .
+You can’t keep a good bear down, and this week, Seth MacFarlane ’s beloved Ted franchise is breaking new ground with Peacock’s Ted: The Animated Series . The show is a sequel to the streamer’s Ted series and the two films, with MacFarlane reprising his role as Ted and Mark Wahlberg returning as the voice of John.
 
-### 8 Best Classic Noir Heist Movies, Ranked
-Wed, 16 Dec 2026 21:54:12 GMT — https://collider.com/best-classic-film-noir-heist-movies-ranked/
+### Netflix’s ‘Yellowstone’ Meets ‘True Detective’ Mystery Officially Removed From Top 10
+Thu, 17 Dec 2026 10:00:12 GMT — https://collider.com/heartland-netflix-mystery-loses-top-10-spot-december-2026/
 
-In the shadowy, rain-soaked streets of classic cinema, few subgenres blend tension, tragedy, and style quite like a film noir heist. Emerging during the 1940s and 1950s, films such as Kansas City Confidential , High Sierra starring Humphrey Bogart , and Stanley Kubrick 's The Killing traded in the glamour of traditional capers for something far more desperate and fatalistic. Here, the "one last job" is rarely a path to paradise, and is instead a high-stakes gamble orchestrated by a slew of flawed, cornered men and women who are frantically trying to outrun bad luck, betrayal, and their own worst instincts.
+With Netflix having recently undergone major changes in creative leadership, let's not forget that the streamer successfully pivoted from mega-budget tentpoles to mid-budget genre films this year. Two of these movies ranked among the most-viewed Netflix originals of all time, while a handful of others managed to crack the coveted 100 million views milestone. One film, however, struggled to break out despite its broad appeal and the presence of popular stars.
 
-### Tom Hardy’s Crime Thriller Is Now the Biggest Series on the Apple TV Store
-Wed, 16 Dec 2026 21:30:12 GMT — https://collider.com/mobland-apple-tv-store-worldwide-streaming-hit-december-2026/
+### Netflix’s ‘Unaccustomed Earth’ Quietly Reworks a Bestseller Into a Compelling Adaptation | Review
+Thu, 17 Dec 2026 08:01:12 GMT — https://collider.com/unaccustomed-earth-netflix-review-freida-pinto/
 
-It wasn't entirely plain sailing when Guy Ritchie 's big-budget Netflix series returned earlier this year. After a smash success in the first season, which was a spin-off of a hit movie starring Matthew McConaughey , The Gentlemen returned for a second season that spanned international waters, as Eddie Horniman ( Theo James ) and Susie Glass ( Kaya Scodelario ) took their criminal empire to Italy.
+The literary world has become a goldmine for the streaming giants, particularly Netflix . Some of its biggest hits, including Bridgerton , One Hundred Years of Solitude , and the new adaptation of Pride and Prejudice , have been born from the pages of bestsellers. Now, they hope to add to that list of successes with Unaccustomed Earth , a new drama based on the New York Times bestseller, with star Freida Pinto at the center of a tangled web of family intrigue .
 
-### 7 Most Exciting Upcoming Sci-Fi Movies Based on Books
-Wed, 16 Dec 2026 21:28:12 GMT — https://collider.com/upcoming-sci-fi-movies-based-on-books/
+### All 4 Quentin Tarantino Crime Thriller Movies, Ranked
+Thu, 17 Dec 2026 05:26:12 GMT — https://collider.com/quentin-tarantino-best-crime-thrillers-ranked-list/
 
-2026 has been a pretty strong year for sci-fi cinema with several high-profile titles, major franchise returns, acclaimed sequels, and book adaptations. And the year is set to end with a bang, with the highly anticipated Dune: Part Three hitting theaters soon, concluding Denis Villeneuve ’s epic space opera trilogy. So, the big question is: what’s next for the genre? The rise of inventive, extraordinary science-fiction films looks set to continue in the coming months, with a number of much-awaited films in the pipeline.
+Quentin Tarantino is the rare director who is a genre unto himself. No matter what subject matter he covers or the time period he sets his characters in, there is never any doubt that what fans are watching is a Tarantino movie . His fast-paced dialogue and film homages are made for lovers of cinema, and to this day, there are no weak films. In recent years, the filmmaker has delved into the fascinating world of revisionist history, but there is nothing quite like his crime thrillers that kicked off his career.
 
-### 2026's Biggest Sci-Fi Masterpiece Officially Returns to Theaters
-Wed, 16 Dec 2026 21:00:12 GMT — https://collider.com/project-hail-mary-box-office-rerelease-december-2026/
+### Peacock’s 8-Part Gritty Crime Thriller Is the Perfect Weekend Binge
+Thu, 17 Dec 2026 04:56:12 GMT — https://collider.com/peacock-best-mystery-thriller-long-bright-river-amanda-seyfried/
 
-We are now just days away from the biggest sci-fi event of the year. This weekend, Denis Villeneuve 's acclaimed journey through sand, space, and political chaos comes to an end as his trilogy adapting Frank Herbert 's once-thought "unfilmable" Dune novels enters its final chapter. Written by Brian K. Vaughan , the film stars Timothée Chalamet as Paul Atreides, Zendaya as Chani, Javier Bardem as Stilgar, Rebecca Ferguson as Lady Jessica, Anya Taylor-Joy as Alia Atreides, Florence Pugh as Princess Irulan, and more.
+Amanda Seyfried has delivered memorable performances in television dramas such as The Dropout and The Crowded Room , but she took on one of her more challenging roles in the Peacock miniseries Long Bright River . The absorbing eight-episode crime thriller explores the impact addiction has on family and friends , the generational trauma it causes, and the vulnerability required to rebuild trust after betrayal.
 

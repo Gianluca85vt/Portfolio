@@ -1,4 +1,4 @@
-# Tech — harvested 2026-12-16T23:14:47.645Z
+# Tech — harvested 2026-12-17T11:15:22.948Z
 
 ## Ars Technica
 
@@ -116,6 +116,11 @@ Since the hype around AI agents picked up speed, the industry has declared a loo
 
 ## Tom's Hardware
 
+### Ancient board game Go resurrected as online quantum computer-powered experience
+Thu, 17 Dec 2026 11:00:00 +0000 — https://www.tomshardware.com/tech-industry/quantum-computing/ancient-board-game-go-resurrected-as-online-quantum-computer-powered-experience-mothgo-is-a-free-web-game-heralded-as-a-public-proving-ground-for-the-quantum-era
+
+A quantum computer-powered version of the ancient board game Go went online today. Dubbed MothGo, the new free-for-all web-based game lets anyone engage with quantum computing without any technical knowledge. Its developers hope this will publicly mark the establishment of the quantum computer era, much like how Google DeepMind’s AlphaGo helped usher AI into the mainstream a decade earlier. MothGo runs its calculations on Quantinuum’s 98-qubit Helios and IBM’s new Nighthawk r2. Find it at https://go.mothquantum.com/ . Quantum computing technology has been advancing at a very impressive pace in recent years. However, after a successful PR blitz about solving all the world's big problems (much like AI promised, before it changed the tune to the destruction of all humanity), communications about its development milestones seem to have left the public with eyes glazed over. Commonly, news of quantum computing advancements has been leading with qubit counts, gate fidelity, and error rate statistics. While these milestones matter enormously to industry insiders, Moth, a London‑based developer of consumer‑facing quantum computing tools for media, entertainment, and creative applications, reckons the public needs to see or experience an era-defining moment for quantum. In essence, the firm hopes the arrival of MothGo can replicate the impact of Google DeepMind’s AlphaGo a decade ago. Some reckon AlphaGo's AI-powered outwitting of world Go champion Lee Sedol was an era-defining moment
+
 ### Intel's upcoming Nova Lake Core Ultra 7 4850K beats last-gen flagship 270K Plus by 10% in leaked multi-core test
 Wed, 16 Dec 2026 20:30:00 +0000 — https://www.tomshardware.com/pc-components/cpus/core-ultra-7-4850k-tops-270k-plus-by-10-percent-in-leaked-multi-core-test-yet-core-ultra-5-4650kf-sample-stumbles
 
@@ -171,12 +176,32 @@ Wed, 16 Dec 2026 14:15:56 +0000 — https://www.tomshardware.com/tech-industry/a
 
 A now-viral video from Intelligence, the San Francisco startup behind the DesignArena benchmarking platform, shows that OpenAI's GPT-6.3 Astra model may be able to guess smartphone passwords just by watching how a user's thumb moves across their phone . Intelligence ran five tests from a MacBook webcam to mimic how a bad actor might film people in public. In four out of the five tests, all with fully obscured smartphone screens, Astra successfully guessed a victim's password within ten tries. Google's Gemini 4 Neon model only managed to guess a password in one out of five tests, and Claude Opus 5.5, which refused to participate without Defense Access, failed to guess any passwords correctly. The video, posted to X on December 15, was researcher John Fish's first "small research project" for Intelligence. The video was not accompanied by any sort of research paper, blog post, or methodology, and it only shows GPT-6.3 Astra guessing four-digit PINs, as opposed to alphanumeric passwords. Still, it's raised concerns about personal privacy and security in the AI era, and it's just one of many similar unverified videos to go viral in the week after GPT-6.3 Astra's December 11 launch. GPT-6.3 Astra can guess your phone password from a video.In 4 out of 5 videos taken with the phone screen completely obscured, 6.3 Astra guessed the correct password within its first 10 tries. pic.twitter.com/kRafretCTy December 16, 2026 A different video, shared to Reddit by TheReal4982, purportedly s
 
-### SK Hynix eyes up to $3.1 billion for its first Japanese chip packaging plant and R&D hub
-Wed, 16 Dec 2026 13:10:00 +0000 — https://www.tomshardware.com/tech-industry/semiconductors/sk-hynix-eyes-up-to-usd3-1-billion-for-its-first-japanese-chip-packaging-plant-and-r-and-d-hub-memory-giant-passed-on-a-full-wafer-fab-over-tech-transfer-concerns
-
-SK Hynix intends to build a semiconductor assembly and test facility as well as a research and development center in Japan for the first time in its history, reports Nikkei . The facility would become the first semiconductor packaging plant established by a South Korean chipmaker in Japan, a country that was once the world's largest producer of DRAM before eventually losing that title to South Korean firms. SK Hynix also reportedly intends to establish an R&D center in the Tokyo metropolitan area to tap into Japan's engineering talent and collaborate with local universities, including the University of Tokyo. The company has reportedly identified Miyagi Prefecture in northeastern Japan as the preferred location for the back-end fab due to presence of numerous wafer fabrication equipment suppliers, including Tokyo Electron, in the area, as well as appropriate infrastructure. The memory maker could invest as much as several billion dollars in its Japanese production facility, though the company has yet to disclose what types of memory the plant will assemble. The report projects the cost of SK Hynix's Japanese facility to reach several hundred billion yen, which means that the company could spend somewhere between $1.2 billion and $3.1 billion (¥200 billion – ¥500 billion) on the project. For comparison, SK Hynix's advanced HBM assembly and R&D facility in West Lafayette, Indiana, is set to cost over $4 billion. While the investment scale of the Japanese fab makes it plausible 
-
 ## Phoronix
+
+### GCC 17 Compiler Merges ACEv2 + AVX10.3, Intel Razor Lake & Coral Rapids Support
+Thu, 17 Dec 2026 06:11:37 -0500 — https://www.phoronix.com/news/GCC-17-Adds-Razor-Lake-Coral
+
+The GCC 17 open-source compiler due for its GCC 17.1 stable release in the early months of 2027 has some exciting last minute additions...
+
+### Nine Months Have Now Passed Without Activity For Intel s IWD
+Thu, 17 Dec 2026 05:54:23 -0500 — https://www.phoronix.com/news/Intel-IWD-Nine-Months-Nothing
+
+Intel's iNet Wireless Daemon "IWD" has been popular with Linux desktop/laptop users the past number of years for being faster and more reliable than WPA_Supplicant and better supporting modern functionality. Intel open-sourced it just over a decade ago and was seeing brisk development up until last year. IWD development was affected by the restructuring and cost-cutting at Intel. It saw a few month break last year going into earlier this year but now it looks like it could be down for the count in not seeing any changes made in the past nine months...
+
+### Snapdragon X2 Powered HP OmniBook 5 16 Seeing EC Linux Driver
+Thu, 17 Dec 2026 05:41:34 -0500 — https://www.phoronix.com/news/HP-OmniBook-5-EC-Driver
+
+For those with an HP OmniBook 5 laptop powered by the Qualcomm Snapdragon X2 series, improved Linux support is on the way thanks to the development of a new embedded controller (EC) driver...
+
+### Linux 7.5 To See Many Exciting Features: AMD RDNA5, Intel GPU D Series Default, AI Agent Skills
+Wed, 16 Dec 2026 20:58:21 -0500 — https://www.phoronix.com/news/Linux-7.5-Feature-Preview
+
+While Linux 7.4 has many exciting features/changes and should be released as stable this coming weekend if no last minute concerns, Linux 7.5 is set to be even more exciting in typical kernel development fashion. Here is a preview of some material that is expected to be submitted for the Linux 7.5 merge window...
+
+### Linux Program Loading 2.7x To 11x Faster With Experimental Research
+Wed, 16 Dec 2026 19:33:41 -0500 — https://www.phoronix.com/news/Linux-Faster-Program-Loading
+
+Rui Ueyama, the lead developer of the high speed Mold linker and before that known for his work on LLVM's LLD, along with University of Tokyo researcher Takahiro Shinagawa have been exploring faster program loading on Linux. The results of this work are mighty impressive with 2.7x to 11x faster program loading on Linux...
 
 ### RADV Vulkan Driver Sees Fixes For Sparse Support On GCN 1.0 GPUs
 Wed, 16 Dec 2026 14:14:22 -0500 — https://www.phoronix.com/news/AMD-GFX6-RADV-Sparse
@@ -213,32 +238,27 @@ Wed, 16 Dec 2026 07:19:11 -0500 — https://www.phoronix.com/news/Linux-GPU-Type
 
 As an evolution from the earlier proposal for the AMDGPU Linux driver indicating whether a GPU is an iGPU/APU rather than discrete GPU, there is now a multi-driver patch series for introducing a "gpu_type" sysfs attribute for more readily indicating whether a given graphics device on Linux is integrated or discrete graphics...
 
-### Batch Entry Freeing Shows Very Nice Improvement For Linuz Zswap Performance
-Wed, 16 Dec 2026 06:15:47 -0500 — https://www.phoronix.com/news/Zswap-Batch-Entry-Freeing
-
-For those making use of Linux's Zswap as a compressed RAM cache in front of a disk's swap, a set of patches posted to the Linux kernel mailing list introduce batch entry freeing. This batching work is showing some promising results for helping further enhance Zswap performance...
-
-### Intel Contributes Linear Address Space Separation "LASS" Support To KVM
-Wed, 16 Dec 2026 06:01:48 -0500 — https://www.phoronix.com/news/Intel-LASS-KVM-Virtualization
-
-The past few years Intel has been working on Linear Address Space Separation (LASS) support for the Linux kernel. LASS finally made it to the mainline kernel in Linux 7.1 while for Linux 7.5, they are extending LASS coverage to KVM virtualization for this security feature...
-
-### Linux 7.5 Introducing Razer PWM Fan Controller Driver
-Wed, 16 Dec 2026 05:47:27 -0500 — https://www.phoronix.com/news/Razer-PWM-Fan-Linux-Driver
-
-The upcoming Linux 7.5 kernel is set to introduce a Razer PWM PC Fan Controller driver to allow this desktop PC fan controller to be managed under Linux with the typical hardware monitoring (HWMON) Interfaces...
-
-### Fedora 46 Looks To Default To DRM_Log In Place Of FBDEV Emulation For Boot Messages
-Tue, 15 Dec 2026 20:32:42 -0500 — https://www.phoronix.com/news/Fedora-46-DRM-Log
-
-Following Fedora 45 switching to KMSCON as a replacement to the frame-buffer console (FBCON) for the normal virtual terminal (VT), Fedora 46 is looking to make use of the DRM Log code in place of having to enable FBDEV emulation...
-
-### FreeBSD Receiving $450k+ USD For Work On AI-Assisted Vulnerability Discovery
-Tue, 15 Dec 2026 16:11:31 -0500 — https://www.phoronix.com/news/FreeBSD-450k-AI-Bug-Hunting
-
-The FreeBSD Foundation announced today (well, last week originally but a mistake led them to retract the announcement and re-announce today; in case you are experiencing deja vu) they are receiving more than $450k USD in additional funding to expand its use of AI to discover and prevent security vulnerabilities in FreeBSD...
-
 ## The Register
+
+### Windows kept orphaned notification icons hanging around to shame badly behaved apps
+Thu, 17 Dec 2026 10:15:00 +0000 — https://www.theregister.com/offbeat/2026/12/17/windows-kept-orphaned-notification-icons-hanging-around-to-shame-badly-behaved-apps/5317074
+
+Microsoft's Raymond Chen explained why notification icons hung around in the Windows notification area until the mouse pointer moved over them. Part of the reason was to shame developers into fixing buggy code. The notification area turned up with Windows 95. It's the area to the far right of the Windows taskbar, next to the clock, and shows a variety of icons. Some come from Windows; others come from third-party applications. Some are orphans, left over when an application doesn't tidy up after itself when it closes. According to Chen, this lingering of icons was the result of an engineering trade-off in Windows 95: "a bias toward not wasting code and memory to mitigate the effects of people doing things that should have been caught during acceptance testing." In those days, Windows didn't have a thread pool (Chen wrote that one wouldn't arrive until Windows 2000), so the Windows Explorer team would have had to come up with their own miniature thread pool. Then Explorer could have monitored the process that created the notification icon and removed it when the process exited. "I mean they could have," writes Chen in his Old New Thing blog, "but that would be a lot of code to write and debug just to make a buggy program look less buggy." The thinking ended up going the opposite way, as Chen explains: "If somebody has a bug, we should make the bug as obvious as possible so that it will quickly be identified during acceptance testing and fixed before the program ships to custom
+
+### Kids' card details caught up in HyperJar payment processor breach
+Thu, 17 Dec 2026 09:30:00 +0000 — https://www.theregister.com/security/2026/12/17/kids-card-details-caught-up-in-hyperjar-payment-processor-breach/5317049
+
+HyperJar has warned customers that a breach at its third-party card processor exposed personal information and card details belonging to adults and children. The prepaid card provider, which offers cards for under-16s linked to a parent's account, notified all customers on December 14 but has not disclosed how many were affected. HyperJar says its own systems were not breached. Parents whose children's data was accessed have been notified. HyperJar told The Register the exposed information included names, home and email addresses, telephone numbers, and "some card details." The company says it has found no evidence that CVVs or PINs were accessed. Affected customers who contacted us with copies of the email notification they received from the company confirmed that the card details include the card number and expiry date. The email also confirmed that the same personal data points were exposed for both parents and children. "Importantly, your child's date of birth was not accessed, so their data cannot be identified as belonging to a child," the email stated. The unidentified payment processor informed HyperJar of the breach on December 12, at which point the prepaid card provider temporarily halted card payments and transfers before notifying customers on December 14. In its statement, HyperJar said account transfers and chip-and-PIN payments are now re-enabled, as is in-store Apple Pay and Google Pay functionality. Online purchases will return, but HyperJar did not specify 
+
+### Redis recovering after attackers creamed creds, boosted backups
+Thu, 17 Dec 2026 03:56:04 +0000 — https://www.theregister.com/security/2026/12/17/redis-recovering-after-attackers-creamed-creds-boosted-backups/5317186
+
+Database developer and host Redis has revealed attackers made off with backup data belonging to 26 users, after first stealing credentials and doing nasty things inside some of its GitHub repositories. The company’s incident report , penned by CISO Riaz Lakhani, recounts how on December 13 an attacker “gained access to a service we use to manage software test results.” “Later that day, the attacker used a compromised access key to read stored credentials,” he added. On December 14, the miscreant used GitHub Actions to run unauthorized code on Redis build and test systems and used compromised GitHub tokens to add malicious workflows to public and internal Redis repositories. Nine of those repos were public and Redis says they “include projects that provide Redis Search, RedisJSON, and Redis Time Series features in Redis 8 and Redis Stack.” “The workflows were designed to expose credentials through job logs or files committed to temporary branches.” They also “exposed credentials in job output and, in some repositories, wrote them to files,” Redis revealed. The attacker also “read files in storage we use to distribute Redis Software.” Redis found “no writes or deletions.” Along the way, Redis found the raiders “retrieved 8.4 MB of backup data from a small set of 26 entry-level Redis databases purchased through third-party services in Redis-managed storage.” Security vendor Aikido summarized the attack as follows: “In the public repos, the workflows had access to every CI/CD sec
+
+### HPE displaces VMware at Japanese managed cloud provider iNet
+Thu, 17 Dec 2026 00:29:16 +0000 — https://www.theregister.com/virtualization/2026/12/17/hpe-displaces-vmware-at-japanese-managed-cloud-provider-inet/5317171
+
+Japanese managed cloud provider iNet has replaced its VMware infrastructure with HPE’s Morpheus virtualization platform. iNet runs a service called “Next Generation EASY Cloud” that it launched in 2016 and based on VMware’s software-defined datacenter products. Late last year, the company announced a plan to replace that service with “EASY Cloud 3.0” that it said would run a commercial version of the open source KVM hypervisor. “By installing KVM-based virtualization software on hardware configured by iNet, we provide a stable cloud infrastructure service from both a system and cost perspective,” the company’s announcement stated. In a Japanese-language case study published this week, iNet is quoted as saying it “selected a VMware-independent technology stack to realize a sustainable cloud service infrastructure” and aims to “break away from the VMware technology stack.” In various corporate filings lodged in the last couple of years, iNet has advised that one reason for its margins being lower than usual was the rising cost of virtualization software. The Japanese company is not alone in feeling VMware price pressure. AT&T claimed VMware quoted it a price that represented a 1,050 percent increase. The European Cloud Competition Observatory claims to have seen quotes that represent price hikes of 800 to 1,500 percent. Retail giant Tesco says its bills rose by 175 percent . Broadcom, VMware’s new owner, argues that it cut the list price of its main product, Cloud Foundation (V
 
 ### AI's leading labs are acting unsafely, 4 state AGs say in group lawsuit
 Wed, 16 Dec 2026 22:06:52 +0000 — https://www.theregister.com/ai-and-ml/2026/12/16/ais-leading-labs-are-acting-unsafely-4-state-ags-say-in-group-lawsuit/5317165
@@ -280,27 +300,22 @@ Wed, 16 Dec 2026 14:44:00 +0000 — https://www.theregister.com/offbeat/2026/12/
 
 The European Space Agency (ESA) plans to develop its own means of sending astronauts to space after receiving the green light from member states, although major budget decisions are still a few years away. The resolution [PDF] from the agency's Intermediate Ministerial Meeting 2026 (IMM26) gives approval to ambitions that include an autonomous European human space transport capability, astronauts and science on the Moon, and robotic exploration of Mars. "Imagine that ten years from now," said ESA boss Josef Aschbacher [PDF], "December 2036, a European astronaut is preparing to launch into orbit aboard a European spacecraft, on a European rocket, from a European launch base." Stirring stuff, but the devil is in the detail. Yesterday's resolution was just that – a resolution. The real funding (likely to be €10 billion or more) won't be decided or approved until a meeting in two years. This week, the resolution was all about kicking off studies and reallocating funds. €100 million is to go to "preparatory studies and technology development towards a future European crew transportation capability." Ariane 6 is to be the reference launch system. €100 million is for robotic and human lunar activities, and working out what to do with the Gateway habitation element that NASA doesn't want anymore – the US space agency abruptly canceled the lunar Gateway space station earlier this year. At the time, an ESA spokesperson told The Register that the agency would "assess the implications of
 
-### Microsoft extends classic Outlook's life support to at least 2035
-Wed, 16 Dec 2026 14:00:00 +0000 — https://www.theregister.com/saas/2026/12/16/microsoft-extends-classic-outlooks-life-support-to-at-least-2035/5317008
-
-Microsoft is extending the support timeline for classic Outlook for Windows from 2029 to at least 2035 and adding a button to launch new Outlook without closing its classic predecessor. According to Microsoft, the move brings Classic Outlook into line with the support timeline for on-premises Exchange Server. The company added that it continues to see "strong adoption of new Outlook, including significant growth among enterprise customers." For all that enthusiasm, Microsoft is giving enterprises considerably longer to stay put. Apparently, frogmarching customers onto an email client that still lacks features they rely on has lost its appeal. Microsoft recently changed its documentation for migrating to new Outlook. Previously, the opt-out plan was to make it the default, with users able to revert to classic if needed. It has now softened its stance and recommends admins make new Outlook the default from March 2027, but "Microsoft won't automatically migrate users or change your organization's configuration as part of this phase." This was reiterated in a post in the Microsoft 365 admin center: "We are no longer planning to automatically switch customers to new Outlook in March 2027." Starting in January 2027, administrators will be able to replace classic Outlook's existing toggle with a button that launches new Outlook without closing the older client. The toggle will remain available as an alternative, and existing configurations won't change automatically. Microsoft annou
-
-### NHS board's 5-character password minimum earns it a £103k telling off
-Wed, 16 Dec 2026 13:15:00 +0000 — https://www.theregister.com/cyber-crime/2026/12/16/nhs-boards-5-character-password-minimum-earns-it-a-103k-telling-off/5317017
-
-The UK's data protection authority has fined NHS Dumfries and Galloway (NHSDG) £102,900 ($131,000) over widespread security failures that paved the way for a 2024 ransomware attack on the health board. The fine, announced on Wednesday by the Information Commissioner's Office (ICO), is notable. Under its Public Sector Approach, the regulator rarely imposes financial penalties for public sector organizations, reserving them for the most egregious cases. The ICO said the fine reflects not only the theft of 4.7TB of data from NHSDG's systems, but also the organization's failure to implement basic cybersecurity measures. Among the failings, NHSDG’s password policy was inadequate: it allowed passwords as short as five characters and did nothing to block weak or previously compromised ones. According to the ICO, those passwords were the organization’s main defense against account break-ins, as multi-factor authentication (MFA) was not enabled on remote access or privileged accounts. The investigation also found that many NHSDG accounts had excessive privileges, including unnecessary admin rights. And the organization lacked effective monitoring systems so the attack went unnoticed for more than a week. The attack was claimed by INC Ransom , which at the time said it had stolen 3TB worth of data. With the ICO putting the figure at 4.7TB, this appears to be a rare case of crooks underestating their haul; ransomware gangs often exagerate the extent of their breaches. The ICO said the N
-
-### UK government clears BT's TalkTalk takeover despite competition alarm bells
-Wed, 16 Dec 2026 12:33:49 +0000 — https://www.theregister.com/networks/2026/12/16/uk-government-clears-bts-talktalk-takeover-despite-competition-alarm-bells/5316996
-
-The UK government has cleared BT's rescue takeover of TalkTalk despite competition concerns, arguing that further scrutiny could threaten vital broadband and phone services. Lisa Nandy, Secretary of State for the Department for Digital, Culture, Media and Sport (DCMS), said the risk of disruption to emergency services, hospitals, defense sites, and vulnerable customers outweighed any worries about competition identified by the Competition and Markets Authority (CMA). She declined to refer the deal for an in-depth Phase 2 investigation. "TalkTalk networks are a lifeline for over 2.5 million UK customers, among them emergency services, vulnerable people and critical national infrastructure," Nandy said. "In these exceptional circumstances, the risks to lives and the economy are too serious to ignore. My decision to clear the merger puts public safety first." TalkTalk, which provides broadband internet, phone, and pay television services, went into administration on October 5 , and BT Group acquired its consumer and wholesale businesses the same day. At the time, BT claimed it had stepped in after a prolonged sale process failed to find a buyer for the business. But the whole issue is complicated by the fact that Openreach, BT Group's wholesale arm, was also TalkTalk's largest creditor. Nandy issued a Public Interest Intervention Notice under section 42 of the Enterprise Act 2002, allowing her to consider the wider public interest alongside competition concerns, pending a report
-
-### Cybercrooks go shopping for customer data at The Range, Homebase, and Wilko
-Wed, 16 Dec 2026 11:45:00 +0000 — https://www.theregister.com/security/2026/12/16/cybercrooks-go-shopping-for-customer-data-at-the-range-homebase-and-wilko/5316969
-
-CDS Superstores, which operates The Range, Homebase, and Wilko, has disclosed a cyberattack exposing customers' account and order information. The Range customers' names, email addresses, and telephone numbers were affected. Order details, including order numbers and delivery and billing addresses, may also have been accessed. Those who paid for their orders using a card may also have had limited payment information accessed, including cardholder names, expiry dates, card types, and masked card numbers. Full card numbers, CVVs, and bank account details were unaffected, CDS said . The Range's stored passwords were encrypted, but the company recommends changing them "as a precaution." Homebase and Wilko customers' account and payment information were unaffected, but names, email addresses, delivery addresses, telephone numbers, and order numbers may have been accessed. "The Range account passwords were encrypted, meaning they were not stored as readable text. Although this provides a level of protection, there remains a risk that someone could obtain or work out a password and attempt to access accounts where it has been used," CDS said. CDS warned that criminals could use the exposed information to impersonate its brands, banks, or other trusted organizations. Customers should avoid suspicious links and never share passwords or one-time security codes. Anyone who reused their The Range password elsewhere should change it on those accounts too, the company said. CDS said custom
-
 ## Engadget
+
+### US Senate approves ban on cars made by Chinese automakers
+Thu, 17 Dec 2026 03:41:54 +0000 — https://www.engadget.com/2348861/senate-approves-ban-on-cars-made-by-chinese-automakers/
+
+The Senate has approved the Connected Vehicle Security Act of 2026, less than a week after the House had voted to pass its version.
+
+### The Justice Department was targeted in an AI-powered cyberattack
+Thu, 17 Dec 2026 01:39:32 +0000 — https://www.engadget.com/2348824/justice-department-targeted-ai-powered-cyberattack/
+
+The Department of Justice has confirmed that it suffered a breach affecting a 'legacy system that was being decommissioned.'
+
+### Muse can now create and edit longer videos
+Thu, 17 Dec 2026 00:09:42 +0000 — https://www.engadget.com/2348799/muse-can-now-create-and-edit-longer-videos/
+
+The AI agent's image generation tools have also gotten an upgrade.
 
 ### The latest lawsuit against AI companies claims frontier models can cause 'ultrahazardous activity'
 Wed, 16 Dec 2026 21:43:25 +0000 — https://www.engadget.com/2348663/the-latest-lawsuit-against-ai-companies-claims-frontier-models-can-cause-ultrahazardous-activity/
@@ -347,24 +362,29 @@ Wed, 16 Dec 2026 16:11:23 +0000 — https://www.engadget.com/2348035/apple-tv-4k
 
 Apple's bigger push into video podcasts is landing on your Apple TV.
 
-### How to turn off Windows 11 Smart App Control
-Wed, 16 Dec 2026 15:45:00 +0000 — https://www.engadget.com/2342190/how-to-disable-windows-11-smart-app-controls/
-
-Smart App Control on Windows 11 can block safe apps. Here are the steps to turn it off in Windows Security and when you should think twice about doing so.
-
-### Meta rolls out 'first phase' of new safety features following its multibillion-dollar legal settlement
-Wed, 16 Dec 2026 13:30:00 +0000 — https://www.engadget.com/2347433/meta-rolls-out-first-phase-of-new-safety-features-following-its-multibillion-dollar-legal-settlement/
-
-The measures include algorithm controls for teens and reminders to "consider taking a break."
-
-### Samsung Galaxy phones can transcribe your calls, but where does that data go?
-Wed, 16 Dec 2026 13:15:00 +0000 — https://www.engadget.com/2342169/samsung-galaxy-transcribe-phone-calls-where-data-goes/
-
-Samsung's call transcription can send your call data to Samsung's cloud, depending on your settings. Here's what happens to it and what you can do about it.
-
 ## TechCrunch
 
-### Fintech VC Ribbit Capital eyes $1.5B across three new funds
+### How Higgsfield built a fast-growing business around AI video
+Thu, 17 Dec 2026 04:53:24 +0000 — https://techcrunch.com/2026/12/16/how-higgsfield-built-a-fast-growing-business-around-ai-video/
+
+Higgsfield’s co-founder explains what’s fueling the AI video startup’s rapid growth and how it aims to stay ahead of competitors.
+
+### Apple s Vision Pro feels like a dead product to its own retail staff
+Thu, 17 Dec 2026 01:25:21 +0000 — https://techcrunch.com/2026/12/16/apples-vision-pro-feels-like-a-dead-product-to-its-own-retail-staff/
+
+Only 3 of Apple's 269 stores still bother stocking the Vision Pro.
+
+### Meta s Muse can now make images and videos, so brace for holiday AI slop
+Thu, 17 Dec 2026 01:09:22 +0000 — https://techcrunch.com/2026/12/16/metas-muse-can-now-make-images-and-videos-so-brace-for-holiday-ai-slop/
+
+Users of Meta's Muse agent can now generate images and video and share them across the social media's giants various apps.
+
+### Former AI researchers allege OpenAI and Anthropic bent safety standards to stay competitive
+Thu, 17 Dec 2026 00:21:58 +0000 — https://techcrunch.com/2026/12/16/former-ai-researchers-allege-openai-and-anthropic-bent-safety-standards-to-stay-competitive/
+
+Sworn statements from former OpenAI and Anthropic researchers raise questions about whether commercial pressures, employee financial incentives, and fierce competition undermine the companies’ ability to police their own AI safety practices.
+
+### Fintech VC Ribbit Capital eyes $1.5B across 3 new funds
 Wed, 16 Dec 2026 22:40:04 +0000 — https://techcrunch.com/2026/12/16/fintech-vc-ribbit-capital-eyes-1-5b-across-three-new-funds/
 
 Ribbit Capital has three new investment vehicles, each with a $500 million fundraising target.
@@ -387,7 +407,7 @@ Find out which two Silicon Valley stars will be headlining our StrictlyVC event 
 ### State AGs say they don’t need new laws to rein in frontier AI
 Wed, 16 Dec 2026 20:48:54 +0000 — https://techcrunch.com/2026/12/16/state-ags-say-they-dont-need-new-laws-to-rein-in-frontier-ai/
 
-Four state attorneys general are invoking longstanding negligence, public nuisance, and other laws to halt potentially dangerous frontier AI development, rather than waiting for lawmakers to pass new safety legislation.
+Four state attorneys general are invoking long-standing negligence, public nuisance, and other laws to halt potentially dangerous frontier AI development, rather than waiting for lawmakers to pass new safety legislation.
 
 ### UC Berkeley professor launches platform to help academics protect and publish their work in the AI age
 Wed, 16 Dec 2026 20:40:08 +0000 — https://techcrunch.com/2026/12/16/uc-berkeley-professor-launches-platform-to-help-academics-protect-and-publish-their-work-in-the-ai-age/
@@ -403,24 +423,4 @@ Our updated timeline of what's occurred since Nvidia co-founder and CEO Jensen H
 Wed, 16 Dec 2026 20:38:07 +0000 — https://techcrunch.com/2026/12/16/muse-arrives-on-meta-ai-glasses-in-the-us/
 
 The upgrade will let wearers access Muse's connected apps and services, continue conversations across devices, and use a custom wake word.
-
-### Making embarrassing home videos is fun again, thanks to this mini camcorder
-Wed, 16 Dec 2026 20:22:00 +0000 — https://techcrunch.com/2026/12/16/making-embarrassing-home-videos-is-fun-again-thanks-to-this-mini-camcorder/
-
-The CS-8 Mini, Camp Snap’s latest camcorder, makes retro home videos feel cool again.
-
-### Cyera, a cybersecurity startup focused on agent safety, raises $1B
-Wed, 16 Dec 2026 19:13:34 +0000 — https://techcrunch.com/2026/12/16/cyera-a-cybersecurity-startup-focused-on-agent-safety-raises-1b/
-
-Cyera, which sells a software platform designed to help companies monitor and approve agent behavior, is now valued at $20 billion.
-
-### Cognition acquires Zellic, its second cyber acquisition in as many months
-Wed, 16 Dec 2026 18:00:00 +0000 — https://techcrunch.com/2026/12/16/cognition-acquires-zellic-its-second-cyber-acquisition-in-as-many-months/
-
-The maker of the AI coding agent Devin has acquired another startup as it builds out its cybersecurity offerings.
-
-### Google will let schools switch off AI in Search after $1B FTC settlement
-Wed, 16 Dec 2026 17:39:53 +0000 — https://techcrunch.com/2026/12/16/google-will-let-schools-switch-off-ai-in-search-after-1b-ftc-settlement/
-
-Google previously claimed that AI and Search were too deeply integrated to allow schools to disable AI features without losing access to Search.
 

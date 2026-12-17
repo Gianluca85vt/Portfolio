@@ -1,4 +1,4 @@
-# Source feeds — harvested 2026-12-16T23:14:47.645Z
+# Source feeds — harvested 2026-12-17T11:15:22.948Z
 
 Fetched by GitHub Actions, which is not behind the writer's egress proxy.
 One file per category. Each item is what the publisher syndicates in its
@@ -28,8 +28,8 @@ Already aired, so a round-up rather than a preview:
 
 Both quotas are being met. Write whatever the day deserves.
 
-- **Film & TV** — on track. 2 articles since the last one; quota is one in 8, never worse than one in 10. 38 in the archive of 352.
-- **Manga and anime** — on track. 1 article since the last one; quota is one in 6. 31 in the archive of 352.
+- **Manga and anime** — on track. 2 articles since the last one; quota is one in 6. 31 in the archive of 353.
+- **Film & TV** — on track. 3 articles since the last one; quota is one in 8, never worse than one in 10. 38 in the archive of 353.
 
 The run is what counts, not the percentage: a burst last month does not
 excuse thirty in a row without one. If a category is owed and the feeds
@@ -40,11 +40,11 @@ silently skipping it.
 
 - [Games](games.md) — 101 items
 - [Tech](tech.md) — 82 items
-- [3D](3d.md) — 20 items
-- [AI](ai.md) — 18 items
-- [Manga](manga.md) — 34 items
-- [Film & TV](film-tv.md) — 68 items
+- [3D](3d.md) — 16 items
+- [AI](ai.md) — 14 items
+- [Manga](manga.md) — 38 items
+- [Film & TV](film-tv.md) — 67 items
 
-Total: 323 items.
+Total: 318 items.
 
 Feeds that did not answer: VentureBeat AI (HTTP 429).

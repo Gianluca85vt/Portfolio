@@ -1,6 +1,16 @@
-# Games — harvested 2026-12-16T23:14:47.645Z
+# Games — harvested 2026-12-17T11:15:22.948Z
 
 ## Eurogamer
+
+### World of Warcraft: Forever's raids have been made significantly easier after the vast majority of players couldn't handle them
+Thu, 17 Dec 2026 10:38:40 +0000 — https://www.eurogamer.net/world-of-warcraft-forever-raids-nerfed
+
+World of Warcraft: Forever's developers have introduced widespread nerfs across its new raids: the Barrow Deeps and Hyjal Summit. All bosses have had their health and damage dropped by double-digit percentages, as the vast majority of players struggled to clear them. Read more
+
+### Vampire Survivors announces Final Update that's not actually its final update because it's going to keep getting new stuff throughout 2027
+Thu, 17 Dec 2026 09:48:30 +0000 — https://www.eurogamer.net/vampire-survivors-final-update-expansion-details
+
+Vampire Survivors is embarking on the path to end its years of support, starting with one final expansion called Final Update. This is actually not the last piece of content in development for the roguelite auto-shooter, and in typical fashion, it has an absurd amount of stuff. Read more
 
 ### Marathon's Free Starter Edition launches next year and gives players an "easy entry point," Bungie reveals
 Wed, 16 Dec 2026 18:56:30 +0000 — https://www.eurogamer.net/marathon-free-starter-edition-reveal
@@ -52,27 +62,22 @@ Wed, 16 Dec 2026 09:39:40 +0000 — https://www.eurogamer.net/fire-emblem-fortun
 
 As Nintendo teased last week , Wave 2 of the Fire Emblem: Fortune's Weave Expansion Pass is now live. The downloadable content, which arrives as part of the 1.2.0 update, is available to add to your game right now. As promised in previous updates, this new bit of the Expansion Pass allows you to recruit Aurora, Smyrnos, and Jurah into your teams and make use of them in battle. But there's a pretty big catch. Read more
 
-### Armored Core 6 Fires of Rubicon quadruples its player numbers on Steam following the reveal of Prisoner's Vigil
-Wed, 16 Dec 2026 09:08:20 +0000 — https://www.eurogamer.net/armored-core-6-steam-player-numbers-boost-prisoners-vigil-reveal
-
-The reveal of Armored Core Prisoner's Vigil at The Game Awards 2026 last Friday was one of the show's biggest surprises. We'd suspected FromSoftware to be making an announcement, but we didn't expect that to be a new Armored Core game. Read more
-
-### The Rockstar employment tribunal: when might we hear a verdict, what happens next, and what could its outcomes mean?
-Tue, 15 Dec 2026 15:43:10 +0000 — https://www.eurogamer.net/rockstar-tribunal-fired-gta-6-employees-iwgb-verdict-possible-outcomes
-
-A year ago, 34 people were suddenly fired from Grand Theft Auto 6 maker Rockstar . They were marched from the office - 31 from Rockstar North in Scotland - without much explanation, and it's their retaliatory legal action against Rockstar that has made headlines ever since. Read more
-
 ## GamesIndustry.biz
+
+### Halo Studios head Pierre Hintze departs, exec producer Damon Conn and director of operations Angela Hession appointed as co-heads
+Thu, 17 Dec 2026 09:41:30 +0000 — https://www.gamesindustry.biz/pierre-hintze-exits-halo-studios-exec-producer-damon-conn-and-director-of-operations-angela-hession-appointed-as-co-heads
+
+Pierre Hintze is stepping down as head of Halo Studios , with executive producer Damon Conn and director of operations Angela Hession appointed as co-heads. Read more
 
 ### EU state aid rules now cover games, letting member states fund studios without Commission sign-off
 Wed, 16 Dec 2026 20:48:20 +0000 — https://www.gamesindustry.biz/eu-state-aid-rules-now-cover-games-letting-member-states-fund-studios-without-commission-sign-off
 
 The European Commission has adopted new state aid rules that explicitly cover games for the first time, allowing EU member states to fund game development without first notifying the Commission. Read more
 
-### Epic Games CCO says Grand Theft Auto 6's features are not "out of reach of AI"
+### Epic Games COO says Grand Theft Auto 6's features are not "out of reach of AI"
 Wed, 16 Dec 2026 19:28:00 +0000 — https://www.gamesindustry.biz/epic-games-cco-says-grand-theft-auto-6s-features-are-not-out-of-reach-of-ai
 
-Epic Games chief creative officer Daniel Vogel has said that "none" of the features in Grand Theft Auto 6 are "out of reach of AI." Read more
+Epic Games chief operating officer Daniel Vogel has said that "none" of the features in Grand Theft Auto 6 are "out of reach of AI." Read more
 
 ### More than 160 Blackbird Interactive workers unionize with CWA Canada
 Wed, 16 Dec 2026 17:37:10 +0000 — https://www.gamesindustry.biz/more-than-160-blackbird-interactive-workers-unionize-with-cwa-canada
@@ -119,11 +124,6 @@ Tue, 15 Dec 2026 17:00:30 +0000 — https://www.gamesindustry.biz/ubisoft-appoin
 
 Ubisoft has announced the appointment of Roger Collum as General Manager of Creative House 4, the business unit it created earlier this year to oversee Anno, Beyond Good & Evil, Might & Magic and Rayman. Read more
 
-### Gamefam: Roblox attracts 138m DAUs in 2026, up 102% over three years
-Tue, 15 Dec 2026 14:07:20 +0000 — https://www.gamesindustry.biz/gamefam-roblox-attracts-138m-daus-in-2026-up-102-over-three-years
-
-Roblox reached 138 million daily active users (DAUs) in 2026, representing a 102% increase over three years, according to a recent report from native Roblox studio Gamefam. Read more
-
 ## VG247
 
 _Nothing in the last 48 hours._
@@ -133,7 +133,7 @@ _Nothing in the last 48 hours._
 ### Mega Man: Dual Override s PS5, PS4 Release Date Has Been Set
 Thu, 17 Dec 2026 00:00:00 GMT — https://www.pushsquare.com/news/2026/12/mega-man-dual-overrides-ps5-ps4-release-date-has-been-set
 
-That's mega, man. Mega Man: Dual Override will release on 23rd April for both the PS5 and PS4, with pre-orders open now on the PS Store . A new trailer , embedded below, features almost three minutes of new gameplay – introducing a clutch of new bosses, like Sand Woman and Build Men. Read the full article on pushsquare.com
+That's mega, man. Mega Man: Dual Override will release on 23rd April for both the PS5 and PS4, with pre-orders open now on the PS Store . Physical versions will also be available for the PS5. A new trailer , embedded below, features almost three minutes of new gameplay – introducing a clutch of new bosses, like Sand Woman and Build Men. Read the full article on pushsquare.com
 
 ### Bungie s Next Step in Saving Marathon Is to Make it Free-to-Play, Kind Of
 Wed, 16 Dec 2026 18:30:00 GMT — https://www.pushsquare.com/news/2026/12/bungies-next-step-in-saving-marathon-is-to-make-it-free-to-play-kind-of
@@ -239,6 +239,16 @@ What can we learn even though Rockstar's financial reports cloak many of Grand T
 
 ## VGC
 
+### Tekken s King gets a Nike sneaker collab with low-poly Air Max 1 trainers
+Thu, 17 Dec 2026 10:33:59 +0000 — https://www.videogameschronicle.com/news/tekkens-king-gets-a-nike-sneaker-collab-with-low-poly-air-max-1-trainers/
+
+The Nike X King collection includes items themed to Tekken 3 and Tekken 8… Source
+
+### Exclusive: Here s Pokémon s next TCG card from Fist of the North Star co-creator
+Thu, 17 Dec 2026 10:00:51 +0000 — https://www.videogameschronicle.com/news/exclusive-heres-pokemons-next-tcg-card-from-fist-of-the-north-star-co-creator/
+
+Tetsuo Hara returns to Pokémon in the next set… Source
+
 ### Nintendo is reportedly toughening its Switch eShop guidelines to prevent slop and clone games
 Wed, 16 Dec 2026 13:23:28 +0000 — https://www.videogameschronicle.com/news/nintendo-is-reportedly-toughening-its-switch-eshop-guidelines-to-prevent-slop-and-clone-games/
 
@@ -279,17 +289,47 @@ Wed, 16 Dec 2026 10:25:15 +0000 — https://www.videogameschronicle.com/guide/gt
 
 Unlock and complete the alien UFO easter egg questline in Grand Theft Auto 6… Source
 
-### Saros actor Rahul Kohli says discrimination makes him not want to star in any more games: I don t like the community
-Wed, 16 Dec 2026 10:21:55 +0000 — https://www.videogameschronicle.com/news/saros-actor-rahul-kohli-says-discrimination-makes-him-not-want-to-star-in-any-more-games-i-dont-like-the-community/
-
-If you're a minority or a woman, they've got chainsaws out", the award nominated actor says… Source
-
-### GTA 6 All Kitty Litter lab locations: Where to find all drug labs North Balsero code
-Wed, 16 Dec 2026 10:00:53 +0000 — https://www.videogameschronicle.com/guide/gta-6-kitty-litter-lab-locations/
-
-Find all 20 Kitty Litter lab locations in GTA 6 with our complete guide. Discover every drug lab, the Balsero keypad code and how to unlock Spin On This… Source
-
 ## Polygon
+
+### The Lord of the Rings Is Coming to Fortnite, According to Leaks
+Thu, 17 Dec 2026 11:08:45 GMT — https://www.polygon.com/fortnite-the-lord-of-the-rings-lotr-collab-leak/
+
+Despite being an epic fantasy set in Middle-earth, a universe totally different from ours, many still see The Lord of the Rings trilogy as Christmas movies. Perhaps it is because the movies premiered in theaters close to the festive season, or because of the cozy atmosphere in their calmer scenes. Therefore, it only makes sense for Fortnite to collaborate with this franchise for Winterfest — the Battle Royale's holiday update — and that might actually be the case, at least according to dataminers.
+
+### 3 Makoto Shinkai Movies That Are 10/10 Anime Masterpieces
+Thu, 17 Dec 2026 11:00:17 GMT — https://www.polygon.com/makoto-shinkai-best-anime-movies/
+
+As arguably one of the most well-known anime creators of our time, often mentioned alongside greats like Studio Ghibli’s Hayao Miyazaki and the late Satoshi Kon , Makoto Shinkai needs no introduction. With just eight feature-length films under his belt, the Japanese filmmaker has already become an icon in the industry through gorgeous animation and stories spanning topics from fraught love to ecological disaster — or even a fusion of the two.
+
+### Your Name and Suzume Director's New Movie Is His Most Ambitious Ever
+Thu, 17 Dec 2026 10:17:00 GMT — https://www.polygon.com/makoto-shinkai-mado-the-window-new-movie/
+
+Makoto Shinkai, the acclaimed director of modern anime classics such as Your Name , Weathering with You , and Suzume , announced his next feature film, Window Between Us ( Mado in Japanese — the English title is subject to change ) , set to debut in 2027.
+
+### Severance star officially joins Star Wars: Starfighter
+Thu, 17 Dec 2026 09:43:25 GMT — https://www.polygon.com/star-wars-starfighter-adam-scott-severance-ratchet/
+
+Adam Scott is set to go from Severance to a galaxy far, far away. According to Entertainment Weekly , the Hokum actor is set to provide the voice of a droid in Star Wars: Starfighter , the sci-fi adventure due for release in 2027.
+
+### 3 ‘Peanuts’ Comics That Made History
+Thu, 17 Dec 2026 09:00:17 GMT — https://www.polygon.com/3-peanuts-comics-that-made-history/
+
+Charles Schulz’s Peanuts is part of the fabric of American culture. The comic strip ran for 50 years, from 1950 until 2000, Peanuts gave us the cultural icons of Snoopy and Charlie Brown, as well as a plethora of other beloved characters. The total Peanuts collection includes nearly 18,000 comic strips, as well as several animated series, TV specials , and theatrical films. Peanuts is part of our history, and a handful of its strips have made history, too. Here are three with an outsized cultural impact.
+
+### 'Avengers: Doomsday' Post-Credits Scene Officially Sets Up 'Avengers: Secret Wars'
+Thu, 17 Dec 2026 07:00:17 GMT — https://www.polygon.com/avengers-doomsday-post-credits-scene-avengers-secret-wars/
+
+It’s finally here. After much anticipation and discussion, Avengers: Doomsday is out, marking Marvel 's first Avengers movie since Avengers: Endgame broke box office records in 2019. In many ways, Doomsday follows the path laid out by Avengers: Infinity War , patiently setting up the pieces on the board ahead of the next movie’s last showdown, pitting our heroes against a villain of galactic proportions who ends the world as we know it. In the case of Doomsday , worlds.
+
+### 'Avengers: Doomsday' May Not Have Been Patrick Stewart’s Final Role After All
+Thu, 17 Dec 2026 03:00:27 GMT — https://www.polygon.com/avengers-doomsday-may-not-have-been-patrick-stewarts-final-role-after-all/
+
+On Oct. 28, 2026, Sir Patrick Stewart died at age 86. Best known for playing Captain Jean-Luc Picard in the Star Trek franchise and Professor Charles Xavier in the X-Men films, Stewart was beloved by millions, and tributes came pouring in upon his death. Avengers: Doomsday directors Joe and Anthony Russo even announced that their newest Avengers film, which releases this Friday, will be dedicated to him.
+
+### 'Avengers: Doomsday' Ending Explained and What Means for 'Secret Wars'
+Thu, 17 Dec 2026 01:00:17 GMT — https://www.polygon.com/avengers-doomsday-ending-explained-secret-wars/
+
+Avengers: Doomsday is shaking up the Marvel Cinematic Universe in the same way as 2018’s Avengers: Infinity War , joining together superhero teams to face an apocalyptic threat. Much like they did in Infinity War , directors Anthony and Joe Russo close out Doomsday with a bang, setting up the sequel scheduled for release on Dec. 17, 2027. If you’re wondering what the ending of Avengers: Doomsday means and how it sets up Avengers: Secret Wars , here’s everything you need to know.
 
 ### Bungie Veteran Officially Joins New Halo Studio
 Wed, 16 Dec 2026 23:06:21 GMT — https://www.polygon.com/new-halo-game-studio-methodical-games/
@@ -301,47 +341,17 @@ Wed, 16 Dec 2026 22:33:43 GMT — https://www.polygon.com/gta-6-tattoo-parlor-lo
 
 Grand Theft Auto 6 's tattoo parlors offer more than just some new ink for Lucia and Jason. They have plenty of that, too, but they're also where you can get a range of piercings and grillz for both characters. Those selections are rather more limited, though. Unlike with the tattoo selections, each parlor has the same range of piercings and grillz. The tattoos vary in each location, however, so if one doesn't have what you're after, it's definitely worth checking out some of the others in Leonida.
 
-### Exclusive: Critical Role Campaign 4 Reveals Unseen Concept Art
-Wed, 16 Dec 2026 21:31:18 GMT — https://www.polygon.com/critical-role-campaign-4-exclusive-concept-art-spoilers/
-
-One of the biggest joys of Critical Role ’s current campaign, Campaign 4 , is experiencing a setting very different from the fantastical world of Exandria. Aramán is a harsh place where mortalkind is slowly recovering after a long war against the gods, beings known as The Shapers. However, killing gods has serious consequences.
-
-### Does 'Avengers: Doomsday' Have a Post-Credits Scene? Here’s Your Spoiler Free Answer
-Wed, 16 Dec 2026 21:30:03 GMT — https://www.polygon.com/does-avengers-doomsday-have-a-post-credits-scene-no-spoilers/
-
-As far as post credits scenes go for movies set in the Marvel Cinematic Universe , the ones attached to Avengers movies in particular have been really inconsistent. Some have been exciting and have led to greater things down the line; others have been comedic but otherwise useless, and still others make no sense in retrospect.
-
-### Dropout Quietly Cancels One of Its Longest-running Shows
-Wed, 16 Dec 2026 21:26:34 GMT — https://www.polygon.com/dropout-cancels-um-actually-nerdy-trivia-show/
-
-Dropout 's nerdy quiz show Um, Actually has been canceled. In a message shared on social media on Wednesday, host Ify Nwadiwe confirmed the streamer "has decided not to move forward" with the long-running show.
-
-### How to complete 'Bubbling Respite' in Path of Exile 2
-Wed, 16 Dec 2026 21:22:20 GMT — https://www.polygon.com/path-of-exile-2-poe-bubbling-respite-cauldron-keeper-act-3/
-
-The "Bubbling Respite" quest is a secondary mission in Path of Exile 2 ' s Act 3 that you might miss if you don't explore the entirety of the Apex of Filth map. The quest is named after the point of interest in the area where you will find a bubbling caldron guarded by the Cauldron Keeper. If you interact with it, your character might state that you don't have what its owner requires, without specifying what you should place inside, either. It's up to you to discover!
-
-### 10 'Calvin and Hobbes' Snowman Comics That Turn a Snow Day Into a Horror Movie
-Wed, 16 Dec 2026 21:21:18 GMT — https://www.polygon.com/calvin-and-hobbes-best-winter-snowman-comics/
-
-Generally, when people think of Bill Watterson’s comic strip Calvin and Hobbes , they think of fun, innocent adventures in which a little boy and his plush tiger often explore the woods or ride a sled in the snow . They may also recall the thoughtful comic strips where Calvin and Hobbes talk about life’s biggest questions . They might even think about the strips where Calvin was falling asleep in school and dreaming about being Spaceman Spiff. But every winter, Bill Watterson offered much darker fare .
-
-### The truth behind The Odyssey's stunts
-Wed, 16 Dec 2026 20:21:08 GMT — https://www.polygon.com/video/the-truth-behind-the-odyssey-s-stunts/
-
-Matt Damon and John Leguizamo reveal what it really took to pull off The Odyssey's most memorable moments.
-
-### GOTY 2027 Is Already Looking Seriously Competitive
-Wed, 16 Dec 2026 20:00:17 GMT — https://www.polygon.com/goty-2027-game-awards-preview/
-
-Happily, it looks as though 2027 will be different. We still have little idea what the second half of the year will hold, but even if you only look at games with confirmed 2027 release dates, you find a bustling calendar of games with strong Game Awards pedigree. Let's run it down.
-
-### How to use the Golden Emblem in Path of Exile 2
-Wed, 16 Dec 2026 19:59:57 GMT — https://www.polygon.com/path-of-exile-poe-2-golden-emblem-oathwatch-royal-colossush-act-3/
-
-The Golden Emblem is one of the Vaal treasures you may come across in Path of Exile 2 . As you progress through Act 3, you will eventually enter Jiquani's Machinarium and then find Jiquani's Sanctum. In this long-forgotten dungeon, you will need to reenergize the old structures by powering them with large red crystals. By doing so, you have the chance to claim all the treasures left inside the Sanctum, like the emblem.
-
 ## PC Gamer
+
+### GameMaker announces layoffs as it says it needs 'to change our business model and restructure the company'
+Thu, 17 Dec 2026 11:04:09 +0000 — https://www.pcgamer.com/gaming-industry/gamemaker-announces-layoffs-as-it-says-it-needs-to-change-our-business-model-and-restructure-the-company/
+
+GameMaker is laying off a number of staff as it restructures the company for a "more sustainable future." Russel Kay, Head of GameMaker and senior product director at developer YoYoGames' parent company Opera, announced the job cuts in a statement posted to the GameMaker website. "Our industry has faced serious challenges in recent years, and we have not been immune. It has been concluded that we need to change our business model and restructure the company to give GameMaker a more sustainable future and allow it to continue serving the developer community." Kay went on to explain that the restructure had resulted in the loss of "several brilliant colleagues." The scale of these layoffs is not mentioned in Kay's statement, but on Bluesky, game developer Daniel J. Menezes pointed out that "at least five" employees at YoYoGames and Opera had changed their LinkedIn statuses to "open to work." In the same post, Menezes noted these internal job cuts arrive "just a few weeks after all external contractors were laid off." The specific nature of the challenges GameMaker has faced is not mentioned. But earlier this year, GameMaker announced that its "next generation runtime", GMRT, would be available on a commercially free license, including access to the GMRT source code. It looks like internal layoffs are happening at GameMaker today, just a few weeks after all external contractors were laid off. At least five staffers have changed their status to open for work on LinkedIn, with thr
+
+### Everything we know about Exodus, the space RPG from former Mass Effect devs
+Thu, 17 Dec 2026 01:59:34 +0000 — https://www.pcgamer.com/games/rpg/exodus-guide/
+
+With the next Mass Effect cancelled, there's a Normandy-shaped hole in our hearts to fill. Which brings us to Exodus, the debut game from Archetype Entertainment. The singleplayer sci-fi RPG wears its Commander Shepard inspirations on its sleeve, though the Jun Aslan saga adds its own flavor to the mix with Interstellar-inspired time dilation, talking animals, and, of course, the most important ingredient to any successful piece of media, Matthew McConaughey. Here's everything I've learned about Exodus so far. When is the Exodus release date? Exodus's release date is April 7, 2027 for PC ( Steam ), PlayStation 5, and Xbox Series X/S. Archetype's debut RPG was announced at The Game Awards in 2023 before finally getting a release date at Gamescom 2026. Exodus also has an hour-long demo You can play over an hour of Exodus now thanks to its Steam demo . The preview follows protagonist Jun Aslan and two of their human companions to Khonsu, a world governed by talking alien frogs. You'll have your pick of male or female Jun, and even get a snippet of some of the big decisions that lie ahead. Exodus trailers The latest Exodus trailer from The Game Awards 2026 The consequences of space travel weigh heavily in Archetype's latest cinematic trailer. Fittingly set to a reimagined version of Queen's "Who Wants to Live Forever," the trailer gives us a glimpse of the Celestials' frightening power, intimate scenes with companions, and more of the alien species Jun will encounter among the st
 
 ### WoW: Forever sleuth discovers 'Dwarf lips' hidden in elf hair texture, horrifying everyone
 Wed, 16 Dec 2026 22:36:48 +0000 — https://www.pcgamer.com/games/world-of-warcraft/wow-forever-sleuth-discovers-dwarf-lips-hidden-in-elf-hair-texture-horrifying-everyone/
@@ -392,16 +402,6 @@ We received a bagful of new information about The Witcher 4 in the wake of The G
 Wed, 16 Dec 2026 17:26:19 +0000 — https://www.pcgamer.com/hardware/memory/over-50-million-smartphones-are-forecast-to-get-refurbished-memory-in-2027-and-heres-hoping-us-pc-gamers-benefit-from-the-initiative/
 
 Let's face it. It seems like the memory crisis is going to continue for at least a little while, and hardware manufacturers are going to have to make compromises until then. Some have opted for less speedy drives and memory modules; others for less capacious ones. But in 2027, it seems like 50 million smartphones might end up using refurbished memory to cut down costs. That's according to a report by Counterpoint Research , which estimates phones with refurbished memory will more than double in 2027, from 20 million in 2026. That means the global shipments of phones with refurbished memory would jump from 1.9% to 4.9%. The problem here is the pricing of memory, thanks to constrained supply. Demand is sky-high, and memory manufacturers have been unable to keep up, explaining why the memory, storage, and even the graphics card in your rig are nearly impossible to buy at reasonable prices. And the memory demand is coming from everywhere. As a PC gamer, my rig, handheld, and laptop all need memory to function, but so do all kinds of electronic devices. And that's before mentioning AI, which is the single biggest vacuum of memory right now. Counterpoint notes that LPDDR4 DRAM, eMMC and UFS NAND flash, and MCPs for entry-level/low-end smartphones are the focus of refurbished memory, and this means there's not that much crossover with the tech we have in our laptops, handhelds and gaming rigs. But wider adoption of refurbished memory in the mobile market could prove to be a vital tr
-
-### 'Patching closes the door,' warns Bitdefender about MS server vulnerability: 'But it does not kick out attackers who already opened a window from inside the house'
-Wed, 16 Dec 2026 16:56:55 +0000 — https://www.pcgamer.com/software/security/patching-closes-the-door-warns-bitdefender-about-ms-server-vulnerability-but-it-does-not-kick-out-attackers-who-already-opened-a-window-from-inside-the-house/
-
-As our Jacob recently pointed out, it sure feels like we're living in the middle of a cybersecurity apocalypse at the moment. One of the most recent high-profile incidents came in the form of a critical vulnerability discovered in Microsoft's .Net framework, nicknamed " NemesIIS ," which admins rushed to patch as exploitations began last week. However, cybersecurity provider Bitdefender has warned that patching the hole is only the first step. In a blog post entitled " Surviving NemesIIS is only phase one ," the company advises IT teams not to rest on their laurels. "The attackers’ goal in this first phase was to implant backdoors, and a patch does not remove a backdoor," says Martin Zugec, Field Chief Information Security Officer at Bitdefender. "Patching closes the door, but it does not kick out attackers who already opened a window from inside the house." Zugec says that Bitdefender observed attackers planting remote access tools, switching keys, and hiding administrator accounts during the initial exploitation phase of the vulnerability, characterising it as "preparation for future attacks." The next phase would be where a human operator takes over and begins exploiting these avenues of attack, something Zugec says is "still ahead" for most victims. (Image credit: seksan Mongkhonkhamsao @ Getty Images) "The gap between the phases exists because human attackers are the bottleneck. Phase one gives them access to far more victims than they can work through at once, so after 
-
-### During the Avengers: Doomsday press tour Anthony Mackie revealed that he had GTA 6 'months before it came out'
-Wed, 16 Dec 2026 16:30:39 +0000 — https://www.pcgamer.com/games/grand-theft-auto/during-the-avengers-doomsday-press-tour-anthony-mackie-revealed-that-he-had-gta-6-months-before-it-came-out/
-
-It's rather strange living in a post- Grand Theft Auto 6 world. After reaching astronomical heights of hype over the span of a decade, we finally got our hands on it last month. It's been a pretty surreal experience dipping into Leonida whenever I want, but it turns out I could have been playing it a lot earlier if I was the star of a Sony-backed TV show. During an interview with IGN for Avengers: Doomsday, actor Anthony Mackie (Falcon/Captain America) revealed that he's had access to GTA 6 for way longer than any of us mere mortals: "Well, I have a number one show that's on Peacock and I co-produce with Sony, so I've had it for some time. It's a great game. I enjoyed it. I got it like months before it came out." (Image credit: Rockstar) I can't help but wonder who else got a copy months ahead of time. Sure, reviewers got their hands on GTA 6 before its release, but not months before, so I can only assume that this privilege was limited to a select few. The most relatable thing about this entire clip is probably the look of disbelief on Simu Liu's face as he says, "You did not get GTA 6 months before it came out." This is after Liu admitted that he's "dying to play it" but hasn't got the chance yet, as "it came out just as we left to go on press". Mackie goes on to explain how the head of PlayStation Productions and head of product at PlayStation, Asad Qizilbash, not only got him an early copy of GTA 6, but he also "gave me a PlayStation, [and] controllers with graphics on it
 
 ## GameSpot
 
@@ -467,6 +467,16 @@ World of Warcraft: Midnight's next major update, titled Eclipse, will be coming 
 
 ## Rock Paper Shotgun
 
+### New indie FPS Standard Procedures combines the grit of Rainbow Six with the physics-driven silliness of Big Walk
+Thu, 17 Dec 2026 11:00:00 +0000 — https://www.rockpapershotgun.com/new-indie-fps-standard-procedures-combines-the-grit-of-rainbow-six-with-the-physics-driven-silliness-of-big-walk
+
+I remember the first time I realised I could dual-wield claw hammers in Standard Procedures. "HOO BOY," I bellowed, extending my fists and swinging them in wobbly figures of eight. "NOW WE'RE COOKING WITH CHARCOAL." I took a running jump through a hole in a wall, smashed my head against the bricks and fell down unconscious. I got my vision back just in time to watch a punctured kerosene cylinder spin across the hall and explode in my face. Read more
+
+### Avoid sloppy unofficial GTA 6 ports, Nexus Mods advise those keen to add their own twists to Rockstar's crimsim as foundations for modding the real deal are laid
+Thu, 17 Dec 2026 10:26:00 +0000 — https://www.rockpapershotgun.com/avoid-sloppy-unofficial-gta-6-ports-nexus-mods-advise-those-keen-to-add-their-own-twists-to-rockstars-crimsim-as-foundations-for-modding-the-real-deal-are-laid
+
+Nexus Mods have pulled the cover off the page where works for GTA 6 will pile up on their site once its PC port arrives. Said official port remains dateless as of now, so I could very easily make the same joke I did when The Elder Scrolls 6's Nexus Mods page arrived last month . However, Nexus Mods have beefed the announcement up a bit by taking the opportunity to make clear that their stance on the unofficial GTA 6 PC ports which began to be worked on following a console file leak not too long ago. Unsurprisingly, they'll be sticking to hosting mods for the proper version. Read more
+
 ### The Playdate is being restocked, relaunched and, unlike most hardware, reducing its price, while getting eight new games in 'Season Zero'
 Wed, 16 Dec 2026 19:00:00 +0000 — https://www.rockpapershotgun.com/the-playdate-is-being-restocked-relaunched-and-unlike-most-hardware-reducing-its-price-while-getting-eight-new-games-in-season-zero
 
@@ -516,14 +526,4 @@ It's been less than a week since Path of Exile 2 launched out of early access an
 Wed, 16 Dec 2026 12:00:50 +0000 — https://www.rockpapershotgun.com/i-loved-mewgenics-so-much-i-made-a-feline-family-tree-that-crashed-my-computer
 
 Some say that everybody wants to be a cat, on the grounds that cats are the only cats who know where it's at. Strong words. Unfortunately, these cats are entirely unaware of where it's at, where they are, or what's going on, beyond the need to clear some dungeons with poo attacks. Can't hold it against 'em, though. After all, we're the ones that created them. It's Mewgenics ! Read more
-
-### Power Rangers fighting game specialists nWay are closing down after 15 years, and all their multiplayer projects are going down with them
-Wed, 16 Dec 2026 11:00:00 +0000 — https://www.rockpapershotgun.com/power-rangers-fighting-game-specialists-nway-are-closing-down-after-15-years-and-all-their-multiplayer-projects-are-going-down-with-them
-
-As announced on LinkedIn by studio CEO Steve Kuroki, San Fancisco-based dev house nWay is "closing its doors." nWay are likely best known for the licensed sentai fighting game Power Rangers: Battle for the Grid and the mobile fighter Power Rangers: Legacy Wars, a sort of smaller sister title. No specific reason is given as to the studio's closure, but it's possible that it is simply due to a lack of funding, something that is unfortunately increasingly common with independent studios. It's worth mentioning that nWay did attempt a pivot to NFT and blockchain technology in its monetisation back in 2020 after being acquired by Animoca Brands, which resulted in the development of a Web-3 based platform named nWayPlay and a blockchain-based fighting game named Wreck League. Somehow, both of these projects only shut down last year, despite NFTs and blockchain being a dead technology for years now. I can't point to this as specifically why nWay is closing, but I also can't imagine it helped. Read more
-
-### "No live service": After years of hubristic decisions, Splitgate's devs will be keeping their next game small
-Wed, 16 Dec 2026 10:29:30 +0000 — https://www.rockpapershotgun.com/no-live-service-after-years-of-hubristic-decisions-splitgates-devs-will-be-keeping-their-next-game-small
-
-Ah, Splitgate . I remember the buzz when it started picking up steam a few years ago, a natural momentum propelling it from "really good game you should be playing," to "really good game everyone's playing," eventually landing on "really good game no one's playing so the devs are making a sequel." And make a sequel 1047 Games did, not the first decision but one of many that led from the studio growing to 200 staffers to now shrinking to roughly 25. Now, in a postmortem of both shooters and this year's Empulse, 1047 have outlined what went wrong over the years, and how they got to this point. Read more
 
