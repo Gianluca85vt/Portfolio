@@ -1,0 +1,13 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1200 900" width="1200" height="900" role="img" aria-label="Until Dawn 2 targets 30fps on PS5 Pro, with no graphics modes">
+  <defs>
+    <linearGradient id="g" x1="0" y1="0" x2="0.6" y2="1">
+      <stop offset="0" stop-color="#18011F"/>
+      <stop offset="1" stop-color="#1F6FEB"/>
+    </linearGradient>
+  </defs>
+  <rect width="1200" height="900" fill="url(#g)"/>
+  <text x="80" y="150" fill="#9BB7E8" font-family="Helvetica, Arial, sans-serif" font-size="34" letter-spacing="6">UNTIL DAWN 2 · PS5 PRO</text>
+  <text x="80" y="340" fill="#FFFFFF" font-family="Helvetica, Arial, sans-serif" font-size="210" font-weight="700">30fps</text>
+  <text x="80" y="420" fill="#FFFFFF" font-family="Helvetica, Arial, sans-serif" font-size="56" font-weight="600">on every PS5. No modes.</text>
+  <text x="80" y="500" fill="#C9D9F5" font-family="Helvetica, Arial, sans-serif" font-size="38">PSSR and Advanced Ray Tracing instead</text>
+</svg>
