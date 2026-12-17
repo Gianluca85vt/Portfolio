@@ -1,0 +1,16 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1200 900" width="1200" height="900" role="img" aria-label="LG TVs fixed judder only for the RTINGS test">
+  <defs>
+    <linearGradient id="bg" x1="0" y1="0" x2="0.65" y2="1">
+      <stop offset="0" stop-color="#18011F"/>
+      <stop offset="1" stop-color="#1D4E63"/>
+    </linearGradient>
+  </defs>
+  <rect width="1200" height="900" fill="url(#bg)"/>
+  <text x="80" y="140" fill="#8FD3E8" font-family="Helvetica,Arial,sans-serif" font-size="30" letter-spacing="5">TECH</text>
+  <text x="80" y="310" fill="#FFFFFF" font-family="Helvetica,Arial,sans-serif" font-size="128" font-weight="700">Smooth in</text>
+  <text x="80" y="430" fill="#FFFFFF" font-family="Helvetica,Arial,sans-serif" font-size="128" font-weight="700">the test</text>
+  <text x="80" y="520" fill="#8FD3E8" font-family="Helvetica,Arial,sans-serif" font-size="42">only</text>
+  <rect x="80" y="600" width="640" height="3" fill="#8FD3E8" opacity="0.5"/>
+  <text x="80" y="672" fill="#D9EEF6" font-family="Helvetica,Arial,sans-serif" font-size="34">LG G6 OLED firmware carried a detector</text>
+  <text x="80" y="720" fill="#D9EEF6" font-family="Helvetica,Arial,sans-serif" font-size="34">matched to RTINGS' judder pattern</text>
+</svg>
