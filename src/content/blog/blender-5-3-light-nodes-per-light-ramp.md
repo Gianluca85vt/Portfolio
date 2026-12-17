@@ -19,7 +19,6 @@ artistView:
   misses:
     - "Rendering: EEVEE only. A look built on these nodes cannot be checked against a Cycles frame, which strands the stylisation in one renderer on any show that finals in the other."
     - "Performance: a graph evaluated once per light scales with light count multiplied by graph complexity, and a per-light Shadow Raycast is not a cheap instruction. No published cost figures exist yet."
-draft: true
 ---
 
 For years the way to build a toon shader in EEVEE was to let Blender finish the lighting and then overwrite the answer. Shader to RGB takes everything the renderer worked out for a pixel — every lamp, every shadow, the whole sum — and hands it back as a flat colour you can push through a ColorRamp. Two bands. Three bands. A gradient map, if that was the look. It works, and it has quietly made stylised rigs in Blender awkward to light.
