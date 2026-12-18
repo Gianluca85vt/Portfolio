@@ -220,6 +220,26 @@ button{font:inherit; color:inherit}
 .segui .steam{opacity:.7; cursor:default; border-style:dashed}  /* non è un link: la pagina Steam non è ancora pubblica */
 .stampa{margin-top:44px; color:var(--dim); font-size:17px}
 .stampa a{color:var(--gold-hi)}
+/* newsletter (18/12, Docs/55): modulo Kit, prima della demo e dei profili */
+.newsletter{margin-top:30px; max-width:640px; padding:26px 28px; border:1px solid var(--gold); border-radius:6px;
+  background:linear-gradient(to bottom, rgba(201,164,92,.07), var(--bg2)); scroll-margin-top:90px}
+.newsletter label{display:block; font-family:var(--caps); font-size:12px; letter-spacing:.22em; text-transform:uppercase; color:var(--gold-hi); margin-bottom:10px}
+.nl-riga{display:flex; gap:10px}
+.nl-riga input{flex:1; min-width:0; padding:12px 14px; border:1px solid var(--line2); border-radius:2px; background:var(--bg); color:var(--ink);
+  font-family:var(--serif); font-size:18px}
+.nl-riga input:focus{outline:none; border-color:var(--gold-hi)}
+.nl-riga input::placeholder{color:var(--faint)}
+.nl-riga .bottone{cursor:pointer; flex:0 0 auto}
+.nl-nota{margin-top:12px; color:var(--faint); font-size:15px; line-height:1.5}
+.nl-nota a{color:var(--dim)}
+.nl-ok{margin-top:12px; color:var(--gold-hi); font-size:17px}
+.newsletter.fatto .nl-riga, .newsletter.fatto label, .newsletter.fatto .nl-nota{display:none}
+.newsletter.fatto .nl-ok{margin-top:0}
+.privacy-nl{max-width:760px}
+.privacy-nl h2{font-family:var(--caps); font-size:20px; color:var(--gold-hi); margin:34px 0 8px}
+.privacy-nl p, .privacy-nl li{color:var(--dim); font-size:18px; line-height:1.6; margin-top:8px}
+.privacy-nl ul{padding-left:22px}
+.privacy-nl a{color:var(--gold-hi)}
 /* i tre regni (23/11): selettore, velo nero del passaggio sotto terra, verso che accompagna i passaggi */
 .tdc-regni{position:absolute; left:50%; bottom:26px; transform:translateX(-50%); z-index:3; display:flex; align-items:center; gap:2px;
   padding:4px; border:1px solid var(--line2); border-radius:999px; background:rgba(7,8,13,.55); backdrop-filter:blur(4px); transition:opacity .5s}
@@ -290,6 +310,8 @@ footer a{color:var(--dim)}
   .galleria button, .galleria button:nth-child(-n+3){grid-column:auto}
   .galleria button:first-child{grid-column:span 2}
   .persona .ritratto{height:360px}
+  .newsletter{padding:20px 18px}
+  .nl-riga{flex-direction:column}
   #foto figure{padding:56px 12px}
 }
 @media (prefers-reduced-motion: reduce){ *{transition:none !important; scroll-behavior:auto !important} .musica.acceso .barre i{animation:none; height:8px} }
@@ -460,7 +482,8 @@ footer a{color:var(--dim)}
     <div class="wrap">
       <p class="kicker">Follow</p>
       <h2>Follow the journey</h2>
-      <p class="intro">Play the free demo, then follow the journey: new places, creatures and verses as they are made.</p>
+      <p class="intro">I&#x27;ll write to you when there are substantial updates, with new places, creatures and verses, new builds of the demo and the alert when the Kickstarter opens. Nothing else.</p>
+      <form class="newsletter" id="newsletter" action="https://app.kit.com/forms/10352929/subscriptions" method="post"><label for="nl-email">Your email</label><div class="nl-riga"><input id="nl-email" name="email_address" type="email" autocomplete="email" required placeholder="name@example.com"><button class="bottone" type="submit">Sign up</button></div><input type="hidden" name="fields[lingua]" value="en"><input type="hidden" name="fields[fonte]" value="sito"><p class="nl-nota">You will get an email to confirm. Every email has a link to unsubscribe. The demo stays free to download either way. <a href="/oltremondo/privacy/">How your email is used</a></p><p class="nl-ok" role="status" hidden>Almost done: check your inbox and confirm with the link in the email.</p></form>
       <div class="segui"><a class="bottone" href="https://monkeystudiovt.itch.io/oltremondo" target="_blank" rel="noopener">Play the free demo on itch.io</a><span class="bottone vuoto steam">Coming soon to Steam</span><a class="bottone vuoto" href="https://www.instagram.com/oltremondo_iter_animae/" target="_blank" rel="noopener">Instagram</a><a class="bottone vuoto" href="https://bsky.app/profile/gianlubackdrop.bsky.social" target="_blank" rel="noopener">Bluesky</a><a class="bottone vuoto" href="https://www.facebook.com/1425051710685362" target="_blank" rel="noopener">Facebook</a><a class="bottone vuoto" href="https://x.com/monk3y_85" target="_blank" rel="noopener">X</a></div>
       <p class="stampa">Press and business: <a href="mailto:gianlucascattarella@gmail.com">gianlucascattarella@gmail.com</a></p>
     </div>
@@ -561,6 +584,21 @@ footer a{color:var(--dim)}
     if (!a || !acceso) return;
     if (document.hidden) a.pause(); else a.play().catch(function () {});
   });
+})();</script>
+<script is:inline>(function () {
+  var f = document.getElementById('newsletter');
+  if (!f) return;
+  var q = new URLSearchParams(location.search), da = q.get('da'), ok = /^[a-z0-9_-]{1,24}$/;
+  try {
+    if (da && ok.test(da)) sessionStorage.setItem('oltremondo-da', da);
+    else da = sessionStorage.getItem('oltremondo-da');
+  } catch (e) {}
+  if (da && ok.test(da)) f.querySelector('input[name="fields[fonte]"]').value = da;
+  if (q.get('iscritto') === '1') {
+    f.classList.add('fatto');
+    f.querySelector('.nl-ok').hidden = false;
+    f.scrollIntoView({block: 'center'});
+  }
 })();</script>
 </body>
 </html>
