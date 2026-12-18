@@ -1,0 +1,21 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1200 900" width="1200" height="900" role="img" aria-label="NICHICALINE is Sanzigen's 2D brand">
+  <defs>
+    <linearGradient id="bg" x1="0" y1="0" x2="0.65" y2="1">
+      <stop offset="0" stop-color="#18011F"/>
+      <stop offset="0.58" stop-color="#3A1E1C"/>
+      <stop offset="1" stop-color="#C8891B"/>
+    </linearGradient>
+  </defs>
+  <rect width="1200" height="900" fill="url(#bg)"/>
+  <g font-family="Helvetica Neue, Helvetica, Arial, sans-serif">
+    <text x="80" y="128" fill="#C8891B" font-size="30" font-weight="700" letter-spacing="7">MANGA / ANIME</text>
+    <text x="80" y="206" fill="#FFFFFF" font-size="46" font-weight="300" opacity="0.82">MyGO!!!!! // Ave Mujica</text>
+    <text x="80" y="340" fill="#FFFFFF" font-size="132" font-weight="700">NICHICALINE</text>
+    <text x="80" y="432" fill="#FFFFFF" font-size="56" font-weight="300" opacity="0.9">is Sanzigen's own</text>
+    <text x="80" y="508" fill="#C8891B" font-size="88" font-weight="700">2D brand</text>
+    <rect x="80" y="560" width="150" height="4" fill="#C8891B"/>
+    <text x="80" y="628" fill="#FFFFFF" font-size="34" font-weight="300" opacity="0.72">Same company. Same director.</text>
+    <text x="80" y="676" fill="#FFFFFF" font-size="34" font-weight="300" opacity="0.72">The drawn pass was always there.</text>
+    <text x="80" y="836" fill="#FFFFFF" font-size="28" font-weight="400" opacity="0.5">NTV, 8 January 2027</text>
+  </g>
+</svg>
