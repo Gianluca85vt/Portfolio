@@ -11,6 +11,11 @@
 <meta name="theme-color" content="#07080d">
 <link rel="icon" type="image/png" href="/oltremondo/img/icona.png">
 <style is:global>
+@font-face{font-family:"Cinzel"; src:url("/oltremondo/fonts/cinzel-400.woff2") format("woff2"); font-weight:400 500; font-display:swap}
+@font-face{font-family:"Cinzel"; src:url("/oltremondo/fonts/cinzel-700.woff2") format("woff2"); font-weight:600 700; font-display:swap}
+@font-face{font-family:"EB Garamond"; src:url("/oltremondo/fonts/garamond-400.woff2") format("woff2"); font-weight:400 500; font-style:normal; font-display:swap}
+@font-face{font-family:"EB Garamond"; src:url("/oltremondo/fonts/garamond-400i.woff2") format("woff2"); font-weight:400 500; font-style:italic; font-display:swap}
+
 :root{
   --bg:#07080d; --bg2:#0c0d13; --surface:#12131a; --line:#2a2620; --line2:#3a332a;
   --ink:#ece3d2; --dim:#b5aa94; --faint:#7f7666; --gold:#c9a45c; --gold-hi:#e6c682; --ember:#d0532c;
@@ -146,7 +151,7 @@ button{font:inherit; color:inherit}
 .personaggi{display:grid; grid-template-columns:repeat(3, 1fr); gap:28px; margin-top:44px}
 .persona .ritratto{height:430px; border-radius:8px; border:1px solid var(--line); overflow:hidden;
   background:radial-gradient(circle at 50% 38%, #2a211b 0%, #0e0c0b 72%); display:flex; align-items:flex-end; justify-content:center}
-.persona .ritratto img{height:100%; width:100%; object-fit:contain; object-position:bottom center}
+.persona .ritratto img{height:100%; width:100%; object-fit:cover; object-position:center 30%}
 .persona h3{font-family:var(--caps); font-size:26px; color:var(--gold-hi); margin:18px 0 6px}
 .persona p{color:var(--dim); font-size:17px}
 .galleria{display:grid; grid-template-columns:repeat(12, 1fr); gap:10px; margin-top:40px}
@@ -189,6 +194,9 @@ button{font:inherit; color:inherit}
 .nl-riga .bottone{cursor:pointer; flex:0 0 auto}
 .nl-nota{margin-top:12px; color:var(--faint); font-size:15px; line-height:1.5}
 .nl-nota a{color:var(--dim)}
+.ks-link{margin-top:18px; font-family:var(--caps); font-size:14px; letter-spacing:.12em}
+.ks-link a{color:var(--gold-hi); text-decoration:none; border-bottom:1px solid var(--gold)}
+.ks-link a:hover{color:#fff}
 .nl-ok{margin-top:12px; color:var(--gold-hi); font-size:17px}
 .newsletter.fatto .nl-riga, .newsletter.fatto label, .newsletter.fatto .nl-nota{display:none}
 .newsletter.fatto .nl-ok{margin-top:0}
