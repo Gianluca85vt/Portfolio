@@ -18,7 +18,6 @@ artistView:
     - "Continuity: cutscenes hand back to gameplay without a seam, which means the cinematic camera and the gameplay camera are sharing a lighting and animation state rather than cutting between two authored versions of the same street."
   misses:
     - "Scale as evidence: footage cannot show you the integration cost, so a showreel of a dense world is the worst possible place to argue about how long a dense world takes. Both sides of this week's row are reading a trailer."
-draft: true
 ---
 
 The word Daniel Vogel used was decomposable.
