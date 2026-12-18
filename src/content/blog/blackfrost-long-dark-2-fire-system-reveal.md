@@ -17,7 +17,6 @@ artistView:
   misses:
     - "World reveal: the Columbia Basin got a name and a number rather than a tour, so there is still nothing public to judge the 36 square kilometres on."
     - "Scope signalling: twenty minutes about one mechanic says nothing about how many hours the early access build will hold, which is the first question any Long Dark player will ask."
-draft: true
 ---
 
 Hinterland premiered its first real look at Blackfrost: The Long Dark 2 on the
