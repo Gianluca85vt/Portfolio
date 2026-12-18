@@ -35,6 +35,11 @@ work.
 
 ## What stereo costs that a monitor does not
 
+<figure>
+  <img src="/img/blog/squadron-42-june-2027-day-one-vr/shot-02.jpg" loading="lazy" width="1440" height="810" alt="" />
+  <figcaption>Cloud Imperium Games, via the official Steam page</figcaption>
+</figure>
+
 Rendering twice is the obvious cost. A GPU that can push the scene once at 4K
 can usually be talked into pushing it twice at a lower per-eye resolution. The
 budget hurts, but it is a budget.
