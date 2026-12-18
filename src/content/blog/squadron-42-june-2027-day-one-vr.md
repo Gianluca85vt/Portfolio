@@ -17,7 +17,6 @@ artistView:
   misses:
     - "Cinematics: the marketing word for this game is cinematic, and in a headset the player's head is the camera. Every cut, framing and staged performance in the trailers is authored for a director's eye, not a seated one."
     - "Performance: Stereo at a headset's refresh floor means drawing the scene twice with no dropped frames, on top of a simulation that already carries walkable capital ships. The published minimum spec covers the flat build only."
-draft: true
 ---
 
 Cloud Imperium put out a thirty-second trailer on 16 December and ended
