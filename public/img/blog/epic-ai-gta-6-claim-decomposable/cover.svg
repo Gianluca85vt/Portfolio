@@ -1,0 +1,19 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1200 900" width="1200" height="900" role="img" aria-label="Epic's COO says AI agents could build a GTA-scale game in three to four months">
+  <defs>
+    <linearGradient id="g" x1="0" y1="0" x2="0.65" y2="1">
+      <stop offset="0" stop-color="#18011F"/>
+      <stop offset="0.62" stop-color="#4A0A55"/>
+      <stop offset="1" stop-color="#B600A8"/>
+    </linearGradient>
+  </defs>
+  <rect width="1200" height="900" fill="url(#g)"/>
+  <g font-family="Helvetica Neue, Helvetica, Arial, sans-serif" fill="#FFFFFF">
+    <text x="90" y="132" font-size="27" letter-spacing="5" fill="#E9B8E4" opacity="0.85">AI · 18 DECEMBER 2026</text>
+    <text x="90" y="310" font-size="170" font-weight="700" letter-spacing="-4">3–4 MONTHS</text>
+    <text x="90" y="382" font-size="42" font-weight="600" fill="#F3D6EF">Epic's COO on building a GTA-scale world</text>
+    <line x1="90" y1="426" x2="470" y2="426" stroke="#E9B8E4" stroke-width="3" opacity="0.7"/>
+    <text x="90" y="482" font-size="34" fill="#EFD3EB" opacity="0.95">He called the features decomposable.</text>
+    <text x="90" y="528" font-size="34" fill="#EFD3EB" opacity="0.95">A feature list comes apart. The world</text>
+    <text x="90" y="574" font-size="34" fill="#EFD3EB" opacity="0.95">state every feature writes into does not.</text>
+  </g>
+</svg>
