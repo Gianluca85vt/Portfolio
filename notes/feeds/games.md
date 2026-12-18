@@ -1,6 +1,31 @@
-# Games — harvested 2026-12-18T10:48:19.995Z
+# Games — harvested 2026-12-18T18:23:05.411Z
 
 ## Eurogamer
+
+### PlayStation's in no rush to release a PS6 and "push a generational transition aggressively" as PS5 sales remain strong, Sony CEO says
+Fri, 18 Dec 2026 17:55:10 +0000 — https://www.eurogamer.net/playstation-no-rush-ps6-ps5-sales-strong
+
+Memory prices are so uncertain and the PS5 is doing so well, Sony doesn't really feel the need to rush into the next generation of PlayStation consoles. Read more
+
+### Crusader Kings developer Paradox Interactive reportedly introduces generative AI mandate to its developers amidst fan backlash
+Fri, 18 Dec 2026 16:52:20 +0000 — https://www.eurogamer.net/paradox-interactive-ai-mandate-amidst-fan-backlash
+
+Paradox Interactive - the studio behind strategy darlings like the Crusader Kings series - has reportedly introduced a generative AI mandate to its developers forcing its use for future work. This comes on the tails of fans discovering its hamfisted use in a recent DLC release. Read more
+
+### After flying high this year, the first four missions of Ace Combat 8 are free to play in a new demo
+Fri, 18 Dec 2026 16:09:50 +0000 — https://www.eurogamer.net/ace-combat-8-demo-first-four-missions-free
+
+If you're looking for something new to try out this holiday season, something that perhaps could lift you out of an end-of-year stupor, then Ace Combat 8's new demo may be worth taking a look at. Read more
+
+### We're finally getting our first Legend of Zelda trailer, courtesy of a dedicated Nintendo Direct next week
+Fri, 18 Dec 2026 15:56:50 +0000 — https://www.eurogamer.net/were-finally-getting-our-first-legend-of-zelda-trailer-courtesy-of-a-dedicated-nintendo-direct-next-week
+
+Nintendo has announced a Legend of Zelda Direct - which will show us our first proper looking at the upcoming 2027 film - which will debut on Tuesday, 22nd December 22 at 5pm GMT, 6am PT, and 9am ET. Read more
+
+### 007 First Light sequel confirmed with developer IOI to stay on, as Amazon praises studio as "an outstanding partner"
+Fri, 18 Dec 2026 15:03:10 +0000 — https://www.eurogamer.net/007-first-light-sequel-confirmed-ioi-developer
+
+007 First Light is officially getting a sequel, with Hitman developer IO Interactive kept on board by James Bond license holder Amazon MGM Studios. Read more
 
 ### Guild Wars 3's fourth and final playable species has been revealed, and it's an entirely new addition to the series
 Fri, 18 Dec 2026 09:17:10 +0000 — https://www.eurogamer.net/guild-wars-3-fourth-species-revealed-vahti
@@ -37,32 +62,27 @@ Thu, 17 Dec 2026 12:39:30 +0000 — https://www.eurogamer.net/the-witcher-4-iorv
 
 Aside from Lady Gaga's reveal as Orellia , arguably the biggest The Witcher 4 news from The Game Awards 2026 was the return of Iorveth (Iorweth), the Elven rebel who played a major role in The Witcher 2: Assassins of Kings . Read more
 
-### World of Warcraft: Forever's raids have been made significantly easier after the vast majority of players couldn't handle them
-Thu, 17 Dec 2026 10:38:40 +0000 — https://www.eurogamer.net/world-of-warcraft-forever-raids-nerfed
-
-World of Warcraft: Forever's developers have introduced widespread nerfs across its new raids: the Barrow Deeps and Hyjal Summit. All bosses have had their health and damage dropped by double-digit percentages, as the vast majority of players struggled to clear them. Read more
-
-### Vampire Survivors announces Final Update that's not actually its final update because it's going to keep getting new stuff throughout 2027
-Thu, 17 Dec 2026 09:48:30 +0000 — https://www.eurogamer.net/vampire-survivors-final-update-expansion-details
-
-Vampire Survivors is embarking on the path to end its years of support, starting with one final expansion called Final Update. This is actually not the last piece of content in development for the roguelite auto-shooter, and in typical fashion, it has an absurd amount of stuff. Read more
-
-### Marathon's Free Starter Edition launches next year and gives players an "easy entry point," Bungie reveals
-Wed, 16 Dec 2026 18:56:30 +0000 — https://www.eurogamer.net/marathon-free-starter-edition-reveal
-
-Bungie has just announced Marathon's Free Starter Edition, which is an easy way for newcomers to dip their toes into the game. As Bungie tries to give its struggling extraction shooter a second wind, letting people through the gates for free seems like the best course of action. Read more
-
-### Pragmata has sold over 3 million copies so far, continuing Capcom's generational hot streak
-Wed, 16 Dec 2026 18:27:00 +0000 — https://www.eurogamer.net/pragmata-sold-over-3-million-capcom
-
-Capcom's generational hot streak reached a boiling point this year. Case in point, the publisher today announced that its action-adventure game Pragmata has sold over 3m copies since its release in April 2026. Read more
-
-### The Game Awards reportedly asked Star Wars: Knights of the Old Republic's publisher to pay for a trailer slot after the RPG remake leaked early
-Wed, 16 Dec 2026 17:34:30 +0000 — https://www.eurogamer.net/game-awards-star-wars-knights-of-the-old-republic-remake-leak
-
-Star Wars: Knights of the Old Republic Remake made a dramatic return at this year's The Game Awards show, but the long-awaited game's big re-re-reveal didn't quite go as planned. A leak before the livestream almost derailed Saber Interactive's trailer slot, and reportedly had event organiser Geoff Keighley asking for payment. Read more
-
 ## GamesIndustry.biz
+
+### GTA 6 helps boost UK retail sales index by 0.3% in November, ONS reports
+Fri, 18 Dec 2026 15:12:30 +0000 — https://www.gamesindustry.biz/gta-6-helps-boost-uk-retail-sales-index-by-03-in-november-ons-reports
+
+Grand Theft Auto 6 helped boost the overall retail price index in the UK last month, according to the Office for National Statistics (ONS). Read more
+
+### 2026 drew the battle lines for the industry's next decade | Year in Review
+Fri, 18 Dec 2026 13:46:40 +0000 — https://www.gamesindustry.biz/2026-drew-the-battle-lines-for-the-industrys-next-decade-year-in-review
+
+As we approach the end of the year and take stock of the last 12 months , it's always worthwhile to ask what will actually stand out about this year when we look back on it in a decade. In a fast-moving industry like video games, every year has plenty of big stories and trends that all seem very important in the moment &ndash; but time wears down the peaks and softens all the edges, and it's not always immediately apparent what will actually have lasting importance. Read more
+
+### GTA 6 still accounts for 55% of players' gaming time three weeks after launch, according to new data
+Fri, 18 Dec 2026 13:34:20 +0000 — https://www.gamesindustry.biz/gta-6-still-accounts-for-55-of-players-gaming-time-three-weeks-after-launch-according-to-new-data
+
+Grand Theft Auto 6 still accounted for 55% of its players' total gaming time three weeks post-launch, even as overall hours fell 39% and rival titles recovered a fraction of that time. Read more
+
+### Paradox Interactive reportedly makes generative AI "a company direction, not a personal choice" with new policy mandating its use
+Fri, 18 Dec 2026 11:22:30 +0000 — https://www.gamesindustry.biz/paradox-interactive-reportedly-makes-generative-ai-a-company-direction-not-a-personal-choice-with-new-policy-mandating-its-use
+
+Paradox Interactive has reportedly made generative AI "a company direction, not a personal choice" with a new policy mandating its use among employees. Read more
 
 ### The Game Awards 2026 attracts 205m global livestreams, up 20% from last year's figures
 Fri, 18 Dec 2026 09:22:40 +0000 — https://www.gamesindustry.biz/the-game-awards-2026-attracts-205-million-global-livestreams-up-20-from-last-years-figures
@@ -104,31 +124,36 @@ Wed, 16 Dec 2026 20:48:20 +0000 — https://www.gamesindustry.biz/eu-state-aid-r
 
 The European Commission has adopted new state aid rules that explicitly cover games for the first time, allowing EU member states to fund game development without first notifying the Commission. Read more
 
-### Epic Games COO says Grand Theft Auto 6's features are not "out of reach of AI"
-Wed, 16 Dec 2026 19:28:00 +0000 — https://www.gamesindustry.biz/epic-games-cco-says-grand-theft-auto-6s-features-are-not-out-of-reach-of-ai
-
-Epic Games chief operating officer Daniel Vogel has said that "none" of the features in Grand Theft Auto 6 are "out of reach of AI." Read more
-
-### More than 160 Blackbird Interactive workers unionize with CWA Canada
-Wed, 16 Dec 2026 17:37:10 +0000 — https://www.gamesindustry.biz/more-than-160-blackbird-interactive-workers-unionize-with-cwa-canada
-
-More than 160 workers at Hardspace: Shipbreaker developer Blackbird Interactive have unionized with CWA Canada. Read more
-
-### Saros star Rahul Kohli says harassment of minorities and women may stop him taking more game roles
-Wed, 16 Dec 2026 17:17:00 +0000 — https://www.gamesindustry.biz/saros-star-rahul-kohli-says-harassment-of-minorities-and-women-may-stop-him-taking-more-game-roles
-
-Saros star Rahul Kohli has said harassment from parts of the gaming community could stop him taking on further video game roles. Read more
-
-### Electronic Arts to become part of Savvy Entertainment
-Wed, 16 Dec 2026 16:05:00 +0000 — https://www.gamesindustry.biz/electronic-arts-to-become-part-of-savvy-entertainment
-
-Saudi Arabia's Public Investment Fund (PIF) has announced that Electronic Arts will be added to Savvy Entertainment's portfolio of companies, alongside the mobile firm Scopely and the esports-focused ESL FaceIt Group. Savvy Entertainment is the newly announced name for Savvy Games Group, a subsidiary of the PIF. Read more
-
 ## VG247
 
 _Nothing in the last 48 hours._
 
 ## Push Square
+
+### Feature: PS Plus Members Should Consider These 20+ PS5 Deals Before PS Store s January Sale
+Fri, 18 Dec 2026 16:15:00 GMT — https://www.pushsquare.com/features/ps-plus-members-should-consider-these-20plus-ps5-deals-before-ps-stores-january-sale
+
+Prepare those wallets. There's still a little bit of December left to go, but Sony is looking ahead to the new year with its upcoming January sale on PS Store . It'll undoubtedly be a gigantic sale with countless price cuts across PS5 and PS4 games, and it all kicks off pretty soon, starting on 21st December. Read the full article on pushsquare.com
+
+### Calling All Beat Em Up Fans! Toxic Crusaders Looks Like a Fun Time on PS5
+Fri, 18 Dec 2026 15:30:00 GMT — https://www.pushsquare.com/news/2026/12/calling-all-beat-em-up-fans-toxic-crusaders-looks-like-a-fun-time-on-ps5
+
+Finally coming on 1st April. Fans of classic 90s beat-’em-ups won’t feel like an April Fool if they pick up Toxic Crusaders for the PS5 or PS4 on 1st April. This game has been in development for what feels like an eternity, but it looks like it’ll be worth the wait. The visuals remind me a lot of all-time classics, like TMNT: Turtles in Time or The Simpsons Arcade Game . Read the full article on pushsquare.com
+
+### Sony s Live Action Zelda Movie to Get First Trailer Before Xmas
+Fri, 18 Dec 2026 15:00:00 GMT — https://www.pushsquare.com/news/2026/12/sonys-live-action-zelda-movie-to-get-first-trailer-before-xmas
+
+There will be Tears (of the Kingdom). Sony’s live action The Legend of Zelda movie will get its first full trailer before Christmas, as Nintendo has scheduled a livestream for 22nd December. You’ll be able to watch the broadcast on YouTube from 6AM PT / 9AM ET / 2PM GMT. Here’s when you can expect to tune in around the world: Read the full article on pushsquare.com
+
+### 007 First Light Sequel Announced, in Development Now
+Fri, 18 Dec 2026 14:15:00 GMT — https://www.pushsquare.com/news/2026/12/007-first-light-sequel-announced-in-development-now
+
+"The best is yet to come". IO Interactive and Amazon MGM Studios have confirmed a sequel to 007 First Light is now officially in development. Having sold over five million copies of the base game, the two companies jointly revealed the follow-up shall "expand on everything players loved about Bond’s first adventure: a globe-trotting cinematic story, memorable characters, action set-pieces, gadgets, and creative approach at the heart of the gameplay". Read the full article on pushsquare.com
+
+### CD Projekt Red Has an Entire Team Dedicated to Witcher 4 Side Content
+Fri, 18 Dec 2026 13:30:00 GMT — https://www.pushsquare.com/news/2026/12/cd-projekt-red-has-an-entire-team-dedicated-to-witcher-4-side-content
+
+As it focuses on more natural exploration. It seems CD Projekt Red is placing a considerable focus on The Witcher 4's optional content and also how you discover those quests and activities, according to new quotes from development leads at the studio. In conversation with Bloomberg , narrative director Philipp Weber and game director Sebastian Kalemba teased a much more freeform and natural approach to finding side missions. Read the full article on pushsquare.com
 
 ### Ace Combat 8 PS5 Demo Lets You Sample One of 2026 s Best Games for Free
 Fri, 18 Dec 2026 10:15:00 GMT — https://www.pushsquare.com/news/2026/12/ace-combat-8-ps5-demo-lets-you-sample-one-of-2026s-best-games-for-free
@@ -165,32 +190,17 @@ Thu, 17 Dec 2026 15:30:00 GMT — https://www.pushsquare.com/news/2026/12/until-
 
 Dead True. The next PS5 exclusive from PS Studios is not far away at all. In fact, you could say its proximity is frightening . Because it's a horror game, you know. Read the full article on pushsquare.com
 
-### GTA 6 Is Already the PS5 s Best-Selling Game in USA
-Thu, 17 Dec 2026 15:00:00 GMT — https://www.pushsquare.com/news/2026/12/gta-6-is-already-the-ps5s-best-selling-game-in-usa
-
-Biggest November on record for American gaming industry. It took just two weeks for GTA 6 to become the best-selling PS5 game in the United States, according to Circana data . That means, as of 28th November, it’s already outsold every other title on Sony’s current-gen console by dollar sales – both first-party and third-party. Unsurprisingly, it’s also 2026’s best-selling game so far. Read the full article on pushsquare.com
-
-### Stranger Than Heaven Demo Punches onto PS5, Progress Carries to Next Month s Full Release
-Thu, 17 Dec 2026 14:30:00 GMT — https://www.pushsquare.com/news/2026/12/stranger-than-heaven-demo-punches-onto-ps5-progress-carries-to-next-months-full-release
-
-A slice of Heaven. A playable demo for Stranger Than Heaven has arrived on PS5, letting players put RGG Studio's latest through its paces ahead of its full release next month. As its name suggests, the 'Prologue Demo' gives you access to the action game's opening, and yes, you can carry your progress over to the title proper. Read the full article on pushsquare.com
-
-### Another Lies of P Sequel Trademark Hints at Setting, Protagonist
-Thu, 17 Dec 2026 13:15:00 GMT — https://www.pushsquare.com/news/2026/12/another-lies-of-p-sequel-trademark-hints-at-setting-protagonist
-
-Beware of spoilers inside. If the final cutscene tease and a previous trademark didn't convince you the sequel to Lies of P will be themed around The Wizard of Oz , then here's yet more evidence: a second trademark has been registered that again heavily suggests we're going to Oz. The new trademark is for "Miracles of O", and the previous trademark application was for "Wonders of O". Now, this could suggest Round8 Studio hasn't settled on a final name for the follow-up, but the theme is clear: it is based on The Wizard of Oz . Read the full article on pushsquare.com
-
-### Trails beyond the Horizon 2 Plus Sky 3rd, Zero, and Azure Remakes Announced in Massive Moment for JRPG Series
-Thu, 17 Dec 2026 12:00:00 GMT — https://www.pushsquare.com/news/2026/12/trails-beyond-the-horizon-2-plus-sky-3rd-zero-and-azure-remakes-announced-in-massive-moment-for-jrpg-series
-
-Falcom's on fire. Christmas has come early for Trails fans, as Falcom absolutely packed its annual shareholders meeting with big announcements. The developer confirmed that it has not one, not two, not three , but four Trails games now in some form of development. Read the full article on pushsquare.com
-
-### Mega Man: Dual Override s PS5, PS4 Release Date Has Been Set
-Thu, 17 Dec 2026 00:00:00 GMT — https://www.pushsquare.com/news/2026/12/mega-man-dual-overrides-ps5-ps4-release-date-has-been-set
-
-That's mega, man. Mega Man: Dual Override will release on 23rd April for both the PS5 and PS4, with pre-orders open now on the PS Store . Physical versions will also be available for the PS5. A new trailer , embedded below, features almost three minutes of new gameplay – introducing a clutch of new bosses, like Sand Woman and Build Men. Read the full article on pushsquare.com
-
 ## Game Developer
+
+### 'It's fine if they all leave:' RGG studio head dismisses growing female fanbase in livestream appearance
+Fri, 18 Dec 2026 16:45:00 GMT — https://www.gamedeveloper.com/marketing/-it-s-fine-if-they-all-leave-rgg-studio-head-dismisses-growing-female-fanbase-in-livestream-appearance
+
+Masayoshi Yokoyama says he doesn’t want to pander to any gender, but for some reason singled out women in doing so.
+
+### Give yourself a game security primer with GDC's anti-cheat report
+Fri, 18 Dec 2026 16:03:06 GMT — https://www.gamedeveloper.com/programming/give-yourself-a-game-security-primer-with-gdc-s-anti-cheat-report
+
+GDC's new report shares insights from studios and publishers on the front lines of combatting hackers and cheaters.
 
 ### Report: Head of Halo Studios Pierre Hintze is departing the company
 Thu, 17 Dec 2026 19:45:00 GMT — https://www.gamedeveloper.com/console/report-head-of-halo-studios-pierre-hintze-is-departing-the-company
@@ -227,183 +237,223 @@ Wed, 16 Dec 2026 19:01:00 GMT — https://www.gamedeveloper.com/pc/report-after-
 
 Star Wars: Knights of the Old Republic was supposed to be first revealed at The Game Awards, but a leak almost bumped it from the show, and the publisher had to argue to put it back.
 
-### 1047 Games shares candid postmortem of Splitgate, Empulse struggles
-Wed, 16 Dec 2026 18:15:00 GMT — https://www.gamedeveloper.com/business/splitgate-developers-1047-games-reveal-they-are-still-around-in-postmortem-assessment
-
-Thought to be closed after layoffs and the failure of Empulse, 1047 Games is still around and sharing details about its struggles.
-
-### Savvy Games Group and Electronic Arts officially merge, with Andrew Wilson as CEO
-Wed, 16 Dec 2026 17:09:02 GMT — https://www.gamedeveloper.com/business/saudi-arabia-s-public-investment-fund-officially-merges-savvy-games-group-with-electronic-arts
-
-EA CEO Andrew Wilson will be in charge of the merged company, now called Savvy Entertainment.
-
 ## VGC
 
-### Sony president and CEO says there s no need to aggressively push PS6 yet, as memory shortages continue to raise costs
-Fri, 18 Dec 2026 09:55:17 +0000 — https://www.videogameschronicle.com/news/sony-president-and-ceo-says-theres-no-need-to-aggressively-push-ps6-yet-as-memory-shortages-continue-to-raise-costs/
+### Podcast: Our year in highlights plus, is 2028 too soon for PS6?
+Fri, 18 Dec 2026 18:18:34 +0000 — https://www.videogameschronicle.com/blog/podcast/podcast-our-year-in-highlights-plus-is-2028-too-soon-for-ps6/
 
-We’d like to take players’ feedback into account as we consider what to do" Source
+The latest episode of VGC: The Video Game Podcast is now live, featuring insight into the week’s biggest gaming stories from our team of journalists. This week, Jordan Middler, Chris Scullion, Andy Robinson and Chris Dring chat about the week in news. If you enjoy our weekly show, you can get more podcasts and videos by joining VGC on Patreon. You can also get an Ad-Free version of this… Source
 
-### GTA 6: Secret fishing lure, Candy Fish location
-Thu, 17 Dec 2026 16:14:19 +0000 — https://www.videogameschronicle.com/guide/gta-6-secret-fishing-lure-candy-fish-location/
+### GTA 6: Gallivanter Baller ST-D vehicle location
+Fri, 18 Dec 2026 14:55:53 +0000 — https://www.videogameschronicle.com/guide/gta-6-gallivanter-baller-st-d-vehicle-location/
 
-Where to find the Candy Cane Lure and the Candy Fish in Grand Theft Auto 6… Source
+The best place to find the Gallivanter Baller ST-D in Grand Theft Auto 6… Source
 
-### Overcooked creators next delightful co-op game, Stage Fright, feels like their next surprise hit
-Thu, 17 Dec 2026 15:22:40 +0000 — https://www.videogameschronicle.com/features/overcooked-creators-next-delightful-co-op-game-stage-fright-feels-like-their-next-surprise-hit/
+### GTA 6: All 1010 Mural locations, secret mission walkthrough
+Fri, 18 Dec 2026 14:29:45 +0000 — https://www.videogameschronicle.com/guide/gta-6-all-1010-mural-locations-secret-mission-walkthrough/
 
-10 years after sharing an E3 meeting room, the developers of Overcooked showed me their next big idea… Source
+How to start the 1010 Murals secret mission and find all murals in Grand Theft Auto 6… Source
 
-### GTA 6 smashes US sales records, fuelling the games industry s biggest November on record
-Thu, 17 Dec 2026 15:08:36 +0000 — https://www.videogameschronicle.com/news/gta-6-smashes-us-sales-records-fuelling-the-games-industrys-biggest-november-on-record/
+### 007 First Light is officially getting a sequel
+Fri, 18 Dec 2026 14:20:15 +0000 — https://www.videogameschronicle.com/news/007-first-light-is-officially-getting-a-sequel/
 
-GTA 6 is already the best-selling console game of the generation… Source
+IO Interactive and Amazon MGM confirm 007 First Light 2 is in development… Source
 
-### Mega Man has a new voice actor as Capcom confirms Dual Override cast
-Thu, 17 Dec 2026 13:36:50 +0000 — https://www.videogameschronicle.com/news/mega-man-has-a-new-voice-actor-as-capcom-confirms-dual-override-cast/
+### A Nintendo Direct focused on The Legend of Zelda movie will be broadcast next week
+Fri, 18 Dec 2026 14:10:14 +0000 — https://www.videogameschronicle.com/news/a-nintendo-direct-focused-on-the-legend-of-zelda-movie-will-be-broadcast-next-week/
 
-The next entry in the series is due in April… Source
+The Legend of Zelda Direct will show footage from the film for the first time… Source
 
-### Original Halo veteran joins Activision s new Halo studio for franchise revival
-Thu, 17 Dec 2026 11:50:30 +0000 — https://www.videogameschronicle.com/news/original-halo-veteran-joins-activisions-new-halo-studio-for-franchise-revival/
+### The best game soundtracks of 2026, chosen by game composers
+Fri, 18 Dec 2026 13:46:09 +0000 — https://www.videogameschronicle.com/features/best-game-soundtracks-of-2026/
 
-Halo Studios has also seen a regime change… Source
+100 game composers including Masayoshi Soken, Lena Raine, and Ryo Watanabe share their game music highlights from 2026… Source
 
-### Tekken s King gets a Nike sneaker collab with low-poly Air Max 1 trainers
-Thu, 17 Dec 2026 10:33:59 +0000 — https://www.videogameschronicle.com/news/tekkens-king-gets-a-nike-sneaker-collab-with-low-poly-air-max-1-trainers/
+### Fanatical s Winter Sale has just added even more discounts, including nearly 40% off Star Wars Galactic Racer
+Fri, 18 Dec 2026 12:59:34 +0000 — https://www.videogameschronicle.com/news/fanaticals-winter-sale-has-just-added-even-more-discounts-including-nearly-40-off-star-wars-galactic-racer/
 
-The Nike X King collection includes items themed to Tekken 3 and Tekken 8… Source
+Titles from Bethesda, Bandai Namco, Xbox, Sega and PlayStation have been added… Source
 
-### Exclusive: Here s Pokémon s next TCG card from Fist of the North Star co-creator
-Thu, 17 Dec 2026 10:00:51 +0000 — https://www.videogameschronicle.com/news/exclusive-heres-pokemons-next-tcg-card-from-fist-of-the-north-star-co-creator/
+### Grand Theft Auto 6 complete walkthrough hub
+Fri, 18 Dec 2026 11:42:06 +0000 — https://www.videogameschronicle.com/guide/grand-theft-auto-6-complete-walkthrough-hub/
 
-Tetsuo Hara returns to Pokémon in the next set… Source
+How to get started with GTA 6, secret mission walkthroughs, easter eggs, vehicle locations… Source
 
-### Nintendo is reportedly toughening its Switch eShop guidelines to prevent slop and clone games
-Wed, 16 Dec 2026 13:23:28 +0000 — https://www.videogameschronicle.com/news/nintendo-is-reportedly-toughening-its-switch-eshop-guidelines-to-prevent-slop-and-clone-games/
+### GTA 6 Fastest Cars: Truffade Thrax vehicle location
+Fri, 18 Dec 2026 11:40:09 +0000 — https://www.videogameschronicle.com/guide/gta-6-fastest-car-truffade-thrax-vehicle-location/
 
-The new guidelines are said to be starting next month… Source
+How to find and register one of the fastest cars in Grand Theft Auto 6… Source
 
-### GTA 6: Full Vice City retro easter egg walkthrough, all rewards
-Wed, 16 Dec 2026 11:30:02 +0000 — https://www.videogameschronicle.com/guide/gta-6-vice-city-retro-easter-egg-walkthrough-rewards/
+### GTA 6 New Fastest Car: Fathom FR36 vehicle location
+Fri, 18 Dec 2026 11:39:15 +0000 — https://www.videogameschronicle.com/guide/gta-6-fastest-car-fathom-fr36-vehicle-location/
 
-Everything you need to complete the retro Vice City easter egg in Grand Theft Auto 6… Source
+A new fastest car has been found in Grand Theft Auto 6, here's where to find the Fathom FR36… Source
 
 ## Polygon
 
-### Palworld Has Been Indefinitely Removed from the Epic Games Store Ahead of Fortnite Collab
-Fri, 18 Dec 2026 10:44:06 GMT — https://www.polygon.com/palworld-epic-games-store-removed-fortnite-skin-delayed/
+### Lord of the Rings Officially Gets New Collection for 25th Anniversary
+Fri, 18 Dec 2026 18:05:54 GMT — https://www.polygon.com/lord-of-the-rings-clothing-collection-25th-anniversary-kith/
 
-Pocketpair's open-world survival game Palworld became incredibly popular when it launched in early access in 2024. Now that it's fully launched, it continues to thrive, and it has claimed the top spot as the most-played single-player game on Steam this year. Palworld was released on the Epic Games Store on Dec. 15 ahead of a Fortnite collaboration. To promote the launch on its platform, Epic Games promised the Depresso skin in Fortnite to anyone who purchased Palworld on the Epic Games Store.
+This December marks 25 years since Peter Jackson’s The Lord of the Rings: The Fellowship of the Ring made its theatrical debut. To celebrate that anniversary, the fantasy series is getting a new collection, although perhaps not the kind that most dyed-in-the-wool Tolkien-heads would expect. The American fashion and lifestyle brand Kith is partnering with Warner Bros. to release a merch line . It apparently features “collectible lifestyle and home goods, apparel, accessories, and a special made-to-order partnership with New York-based jeweler Greg Yüna.”
 
-### The Batman Star and Director Officially Team Up Again for Cult 1980s Sci-Fi Horror Remake
-Fri, 18 Dec 2026 10:36:25 GMT — https://www.polygon.com/robert-pattinson-matt-reeves-the-hidden-remake-sci-fi-horror/
+### Everything We Know About the PS6, Sony’s Next-Gen Console
+Fri, 18 Dec 2026 17:22:43 GMT — https://www.polygon.com/ps6-playstation-6-release-date-price/
 
-Robert Pattinson is set to play the new James Bond , but the Hollywood star already has other projects on the horizon. The latest is a remake of the 1987 sci-fi horror The Hidden, which he's set to coproduce with Matt Reeves, his director on 2022's The Batman and 2028's The Batman: Part II .
+If it doesn’t feel like it’s time to start thinking about the PlayStation 6 yet, it’s because lengthening game development times have slowed the pace of new releases for PS5, because initial take-up of the console was slowed by supply issues, and because the COVID-19 pandemic distorted everyone’s sense of time. But the time is upon us all the same.
 
-### 'Dune 3' Glossary: Gholas, Face Dancers, and Stone Burners Explained
-Fri, 18 Dec 2026 09:01:17 GMT — https://www.polygon.com/dune-3-glossary-ghola-face-dancer-bene-tleilax-stone-burner/
+### Avengers: Doomsday Officially Breaks an All-Time Box Office Record
+Fri, 18 Dec 2026 17:10:29 GMT — https://www.polygon.com/avengers-doomsday-all-time-box-office-preview-record-marvel/
 
-Frank Herbert crafted an extremely complex world in his 1965 novel Dune , and it only got stranger in his 1969 sequel, Dune Messiah . If you’ve watched the first two films in Denis Villeneuve’s Dune trilogy, you’re already familiar with the Bene Gesserit, Fremen, and the power of spice, but Dune: Part Three introduces several new concepts and factions with little explanation. If you’re confused, we can offer more perspective from the books.
+Avengers: Doomsday has been in theaters worldwide for less than 24 hours , and it is already setting new records. Although Doomsday 's official theatrical release date is Dec. 18 , the film (as is typical) had a preview day on Thursday, Dec. 17. The box-office numbers are already in, and Doomsday has smashed the previous record, set by another Marvel movie, with $75 million in preview earnings . Despite the mixed reviews , Marvel is still set to earn substantial revenue from Doomsday .
 
-### Jurassic World Director Officially Tackles Attack on Titan Movie
-Thu, 17 Dec 2026 22:21:34 GMT — https://www.polygon.com/attack-on-titan-movie-news-jurassic-world-director/
+### Sonic the Hedgehog was the secret ingredient behind 2026’s wildest arcade game
+Fri, 18 Dec 2026 17:00:18 GMT — https://www.polygon.com/denshattack-concept-art/
 
-Warner Bros.' plan to turn Attack on Titan , the post-apocalyptic dark- fantasy series created by Hajime Isayama, into a live-action movie just moved one step closer to reality. Oscar-nominated director J.A. Bayona is set to direct and produce an Attack on Titan movie for Western audiences, Deadline reported Thursday.
+"We were always asked about, is this just like gimmick?" game director and lead designer David Jaumandreu told Polygon in an interview at our 2026 Game Awards suite, alongside Fireshine Games creative producer Julian Bird. "How are you gonna make a game about a joke, ‘what if trains were skateboards’?"
 
-### Marvel's Baldur's Gate 3 Alternative Is Basically Free on Steam Right Now
-Thu, 17 Dec 2026 21:33:14 GMT — https://www.polygon.com/marvels-midnight-suns-discount-steam-xbox/
+### GTA 6 Exploit Lets Players Register Tanks, Boats, and More
+Fri, 18 Dec 2026 16:58:50 GMT — https://www.polygon.com/gta-6-hidden-exploit-register-tanks-boats/
 
-As Larian Studios developed Baldur’s Gate 3 , the team baked a lot of personality into its cast of complex characters. Players had a terrific time getting to know them, especially Astarion . The interplay between the memorable leads and the player agency were major reasons to keep adventuring, especially as the world expanded.
+If you’ve ever been wasted by the cops in Grand Theft Auto 6 and wished you had some heavier firepower, a new exploit may do the trick. Earlier this week, players found a somewhat involved sequence of events that lets you register almost any vehicle in the game, including tanks. The main downside is that you can only do it once.
 
-### A Near-Perfect Zombie Classic Is About to Leave Streaming
-Thu, 17 Dec 2026 20:52:29 GMT — https://www.polygon.com/train-to-busan-leaving-peacock-december-2026/
+### GTA 6 standout vehicles and where to find them
+Fri, 18 Dec 2026 16:54:33 GMT — https://www.polygon.com/gta-6-standout-vehicles-all-locations-list-grand-theft-auto/
 
-Zombie movies have been having a comeback, with 28 Years Later and its follow-ups proving the undead still have plenty of bite. Most of the genre conversation in the U.S. still circles Danny Boyle's films, George Romero's Night of the Living Dead and Dawn of the Dead duo, and The Walking Dead . That leaves one of the best entries of the century easy to miss, a Korean thriller that packs more heart, tension and dread into a single train than most franchises manage in a dozen films.
+There are a whopping 281 standout vehicles in Grand Theft Auto 6 . Ranging from the Stock Car and Street Racer categories, which contain some of the fastest vehicles in the game, or the All-Terrain and Mudder vehicles, which are suited for the off-road areas around Vice City, to the quirky Leonida Man and stylish Lowriders, there are standout vehicles for everyone in GTA 6 .
 
-### 5 Funniest ‘Far Side’ Comics About the Meaning of Life
-Thu, 17 Dec 2026 20:05:18 GMT — https://www.polygon.com/best-far-side-comics-about-the-meaning-of-life/
+### James Bond Sequel May Change Approach to Using AI, Dev Says
+Fri, 18 Dec 2026 16:43:37 GMT — https://www.polygon.com/james-bond-007-first-light-ai-use/
 
-If I were forced to find the meaning of life in a daily newspaper comic strip, the first ongoing series I’d probably consult would be Calvin and Hobbes . Although Calvin was only six years old, Bill Watterson infused the boy with a deep thoughtfulness and insight that sometimes wrestled with the biggest questions about life, including its very meaning.
+It's official—we are getting a sequel to this year's phenomenal James Bond game , 007 First Light . Amazon MGM Studios and IO Interactive made the announcement on Dec. 18, confirming that, despite a brief moment of uncertainty , IO Interactive will return to develop the sequel. As part of the announcement, IO shared some fascinating insights into First Light' s development, touching on the hot topic of generative AI .
 
-### Steam's Winter Sale Is Live With the Last Good PC Gaming Sale of 2026
-Thu, 17 Dec 2026 19:53:38 GMT — https://www.polygon.com/steam-winter-sale-best-discounts-price-cut-goty-game-picks/
+### Where to find Hirosaki Castle in Forza Horizon 6
+Fri, 18 Dec 2026 16:14:18 GMT — https://www.polygon.com/forza-horizon-6-fh6-hirosaki-castle-location-where-to-find/
 
-You didn't think Valve was going to end 2026 without one last jab at your wallet, did you? The company behind the leading PC gaming platform has officially launched its final seasonal sale of the year, and it's as packed as ever. And unlike at other times of the year, the Steam Winter Sale includes a wide variety of Game of the Year contenders — so users can save on the cream of the gaming crop .
+The Hirosaki Castle is one of the many breathtaking landmarks in Forza Horizon 6 , and also a location in the real world.
 
-### ‘Avengers: Doomsday’ Couldn’t Break Doctor Doom’s 30-Year Movie Curse
-Thu, 17 Dec 2026 19:32:40 GMT — https://www.polygon.com/avengers-doomsday-doctor-doom-fantastic-four-live-action-movie-curse/
+### All unlockable hairstyle magazine locations in GTA 6
+Fri, 18 Dec 2026 15:54:27 GMT — https://www.polygon.com/gta-6-magazine-hairstyles-haircut-unlockable-secret-locations/
 
-For decades, the prevailing wisdom in Hollywood has been that the Fantastic Four are cursed on the big screen. From Roger Corman’s infamous unreleased 1994 feature to the uneven 2000s duology and Josh Trank’s disastrous 2015 reboot , Marvel’s First Family just couldn’t seem to catch a break. It’s been an easy narrative to buy into until you stop focusing on the heroes themselves and start looking at the villain.
+There are 14 unlo c kable hairstyles in Grand Theft Auto 6 . Jason and Lucia each get seven styles, but you'll need to scan specific magazines around Leonida to unlock them. If you want to just take a peek at the styles to figure out if it's worth trekking across Leonida for, or if you want to collect them for completionist's sake, we have them listed for you.
 
-### What Is Battleworld? Avengers: Doomsday’s Patchwork Planet Explained
-Thu, 17 Dec 2026 19:01:23 GMT — https://www.polygon.com/avengers-doomsdaywhat-is-battleworld-secret-wars-comics/
+### 35 Years Later, Tim Burton’s Greatest Love Story Is Officially on Streaming
+Fri, 18 Dec 2026 15:50:18 GMT — https://www.polygon.com/tim-burton-edward-scissorhands-love-story-netflix-december-2026/
 
-Avengers: Doomsday is finally giving one of Marvel Comics' most consequential storylines the chance to shine on the big screen. Needless to say, major spoilers for the movie follow. The film's final scene offers our first look at the MCU’s version of Battleworld, a massive patchwork planet assembled from the fragments of various realities. Fans of Jonathan Hickman's Secret Wars will recognize the concept right away, even if the specific geography on-screen suggests Marvel is remaking the rules to fit its own continuity.
+What makes a love story work? To rise above the ordinary , a love story needs more than good-looking actors, chemistry, and romantic dialogue. There’s no set formula, but it must sweep you off your feet. A touch of sadness and wistfulness never hurts.
 
 ## PC Gamer
 
-### 6 underappreciated games to buy in the Steam Winter Sale
-Fri, 18 Dec 2026 00:27:20 +0000 — https://www.pcgamer.com/games/6-underappreciated-games-to-buy-in-the-steam-winter-sale/
+### 'We messed something up,' Epic says, as it removes Palworld from its store just 3 days after launch and cancels a planned Fortnite crossover
+Fri, 18 Dec 2026 18:10:17 +0000 — https://www.pcgamer.com/software/platforms/we-messed-something-up-epic-says-as-it-removes-palworld-from-its-store-just-3-days-after-launch-and-cancels-a-planned-fortnite-crossover/
 
-At the bottom of this article, you'll find a list of all the 2026 PC Gamer Game of the Year Award winners that are on sale during this year's Steam Winter Sale. Before we get to that, though, some of the PC Gamer staff have picked a few less-obvious games to consider stuffing into your virtual shopping cart this year. Hop down to the comments and let us know what other deep cuts you think everyone should pick up while the games are cheap. (Image credit: Spytihněv) (Image credit: rundisc) (Image credit: 2 Left Thumbs) (Image credit: Terri, Dose, Kitty, JW) (Image credit: Sega) (Image credit: Crate Entertainment) 2026 PC Gamer Game of the Year Awards winners on sale Slay the Spire 2 ($19.99, 20% off on Steam ) Fields of Mistria ($11.19, 20% off on Steam ) Queen's Domain ($15.99, 20% off on Steam ) Onimusha: Way of the Sword ($55.99, 20% off on Steam ) Star Wars: Zero Company ($34.99, 30% off on Steam ) Mina the Hollower ($15.99, 20% off on Steam ) Endless Legend 2 ($24.99, 50% off on Steam ) Esoteric Ebb ($14.99, 40% off on Steam ) Resident Evil Requiem ($39.89, 43% off on Steam ) Dressmaker ($11.99, 20% off on Steam ) Sovereign Tower ($15.99, 20% off on Steam ) Enshrouded ($31.99, 20% off on Steam ) Big Walk ($14.99, 25% off on Steam ) Steam sale dates : When's the next event? Epic Store free games : What's free right now? Free PC games : The best freebies you can grab 2026 games : This year's upcoming releases Free Steam games : No purchase necessary ]]>
+This is a strange one: Just a few days after Palworld launched on the Epic Games Store, and literally hours before a planned Fortnite collaboration was set to kick off, the game has been removed, and the collaboration cancelled. Palworld launched on the Epic store on December 15, and everyone who purchased the game was promised the Depress Outfit and Depresso's Espresso emote as a free reward. The items were slated to be delivered at 7 pm ET on December 17, but two hours after that deadline Epic called a surprise halt to the whole thing by way of a cryptic message on the Epic Games Store's X account: (Image credit: Epic Games Store (Twitter)) "We messed something up on our end and cannot deliver the Depresso outfit to our players as promised," Epic said. "For players who purchased Palworld while it was available, Epic is refunding the purchase and gifting the game to you for free." Palworld's Epic store page is still up, but it's now listed as "coming soon." Numerous replies to Epic's message point the finger at the studio's embrace of AI. Epic said in October that its updated store launcher was " vibe coded ," and subsequently made clear that it wasn't joking . If anything, the studio has doubled down on the power of AI-powered software development, such as making wild claims about how, in 2027, AI will be able to create GTA 6-level games in just a few months . Epic has said nothing beyond "we messed something up," though, and Pocketpair hasn't said anything at all—even Pock
 
-### Paradox employees told to embrace AI or else: 'Be ready to show where AI is part of your work and to explain where it is not'
-Thu, 17 Dec 2026 21:04:26 +0000 — https://www.pcgamer.com/software/ai/paradox-employees-told-to-embrace-ai-or-else-be-ready-to-show-where-ai-is-part-of-your-work-and-to-explain-where-it-is-not/
+### The spirit of '90s FMV games is alive and well in China
+Fri, 18 Dec 2026 18:00:00 +0000 — https://www.pcgamer.com/games/adventure/the-spirit-of-90s-fmv-games-is-alive-and-well-in-china/
 
-Paradox Interactive is making AI usage mandatory for all employees, according to a Vertical Slice report, and warned that there will be "consequences" for employees who don't get in line: "We will not let anyone opt out." The new Paradox policy was shared with employees during a town hall, which included a presentation slide viewed by the site and corroborated by multiple sources that said generative AI is "a company direction, not a personal choice." The slide not just sanctions the use of AI by Paradox employees, but goes as far as to say that Paradox workers will need to "be ready to show where AI is part of your work and to explain where it is not." Responding to employees who took the new marching orders as threatening, Serge de Gosson de Varennes, Paradox's vice president of data, analytics, and AI clarified in Paradox's Slack chat server that AI use would be treated as any other workplace expectation; he also acknowledged that "the tone landed badly" for some employees, which he said was "useful feedback," but added that "it would be dishonest not to make it clear that these expectations come with consequences." Understandably, some Paradox employees are not happy with the new mandate. One told Vertical Slice that the AI policy could be used "to deny promotions and pay bumps," while another said they know employees "who have asked Claude to just create absolutely useless stuff that is never implemented, just so there’s some token usage on their record." The use of gene
+Personal Pick (Image credit: Future) In addition to our main Game of the Year Awards 2026 , each member of the PC Gamer team is shining a spotlight on a game they loved this year. We'll post new personal picks each day throughout the rest of the month. You can find them all here . There was a time when the western games industry felt like it oscillated with real-life actors doing the real-life cheesiest performances ever committed to film. We had Wing Commander, we had Command and Conquer, we had that Gabriel Knight game starring the barista from Frasier. Our cups runnethed over with 240p cutscenes featuring Actual Dudes. These days? Wales Interactive and studios like it continue to do noble work, but the FMV game is a diminished presence, a relic of a lost age. That is, until you turn your eye to China, and realise that FMV is not dead, it has simply moved house. I don't know what they've got in the water over there, but China's game studios keep producing absurdly lavish interactive cinema at a rate which suggests they get tax breaks for it. I had a grand time with Breakout 13 , for instance, and last year's Road To Empress 1 brought much fun and lethal soup. Now, Road To Empress 2 is here to conclude the tale of Empress Wu Zetian—China's only undisputed female ruler—and her rise to power. Drama! Intrigue! Supernaturally beautiful people! Is it historically accurate? Assuredly not, but let's say 'yes, absolutely' anyway. Where RTE1 was about navigating imperial politics as 
 
-### 'This is going to be a bloodbath': WoW: Forever's upcoming permadeath mode has players worried Blizzard is dropping it too early
-Thu, 17 Dec 2026 21:02:52 +0000 — https://www.pcgamer.com/games/world-of-warcraft/this-is-going-to-be-a-bloodbath-wow-forevers-upcoming-permadeath-mode-has-players-worried-blizzard-is-dropping-it-too-early/
+### Hipfire is the best-fire: How 'aim-down-sights' made shooters boring
+Fri, 18 Dec 2026 17:51:53 +0000 — https://www.pcgamer.com/games/fps/hipfire-is-the-best-fire-how-aim-down-sights-made-shooters-boring/
 
-Blizzard has finally put a date on the launch of World of Warcraft: Forever's permadeath, or hardcore, ruleset. It's available for testing on the PTR right now, but will go live for everyone on February 4. Many people love the high-stakes that hardcore brings to the MMO, especially when you're someone who enjoys PvP. The constant threat of losing your entire character means certain activities are a much higher risk than normal, so Blizzard went through and tweaked some systems to give players a fighting chance. The changes mostly include disabling a variety of things that would be unfair, like paladins using the classic 'bubble Hearth' combo to go invulnerable with a shield and teleport to safety. PvP battlegrounds are out, and Duels to the Death are in—which requires both players to accept that only one person will survive the fight. Everything looks almost identical to the way hardcore was handled in previous WoW Classic iterations. But that hasn't convinced many players that WoW: Forever is ready for it yet. While I think the cheap jabs about the game being a beta are pretty unfair, I do agree that introducing a hardcore mode this early might be rough. "Oh god—with the spawn rates, this is going to be a bloodbath," one Reddit poster wrote. They're referring to WoW: Forever's tendency to surprise you with respawning enemies when the server swaps you to a new layer for population reasons. This is particularly noticeable whenever you're hanging out in highly-congested areas. 
+Welcome back to FOV 90, the only FPS column that shoots from the hip. One of the joys of growing up is learning the skill of liking things. I spent my late twenties opening my mind to entertainment that didn't come naturally as a kid. This led to getting into my first sport (baseball) as well as catching up on films, TV shows, and videogames older than me. FOV 90 (Image credit: Future) Welcome to FOV 90, an FPS column from staff writer Morgan Park. Every other week, I cover topics relevant to first-person shooter enjoyers, spanning everything from multiplayer and singleplayer to the old and the new. The experience has been intellectually nutritious, socially enriching, and most of all fun. I've become a person with a favorite Star Trek TNG season (three), a favorite Martin Brest movie (Midnight Run), and a least favorite MLB player (Manny Machado, screw that guy). It's thanks to this ongoing exercise that complaints about modern media from an older crowd that I used to write off as nostalgia-goggled silliness now ring very true, such as how more shows should go back to 22-episode seasons, or how weird it is that so many movies look straight-up bad now . It's difficult to notice a cultural backslide when you lack the context, but once you do see the uncorrected error, it's even harder to let it go. Looking backward at the FPS has brought similar complaints to the surface, one of which I inflict upon you now: Aim-down-sights is the most overused and overrated mechanic in FPS hi
 
-### The first 10 GTA 6 mods we want when it comes to PC
-Thu, 17 Dec 2026 19:28:13 +0000 — https://www.pcgamer.com/games/grand-theft-auto/gta-6-mods/
+### CD Projekt will introduce whole new monsters in The Witcher 4 and is redesigning the old ones: 'We've made the entire beauty pass over them'
+Fri, 18 Dec 2026 17:20:22 +0000 — https://www.pcgamer.com/games/the-witcher/cd-projekt-will-introduce-whole-new-monsters-in-the-witcher-4-and-is-redesigning-the-old-ones-weve-made-the-entire-beauty-pass-over-them/
 
-We still have no real idea when GTA 6 is coming to PC , but when it finally does, everyone knows mods won't be far behind. Official mod support or no, modders always find a way to tinker and tamper with games—and I won't link anything here, but you may have seen that GTA 6 is already being modded on PC, even before the PC version is available. Just about everyone at PC Gamer who played or is still playing GTA 6 on console has enjoyed it a lot, but that doesn't mean we don't see some room for improvement. Here's the first 10 mods we hope to see when GTA 6 comes to PC. Fully unlocked cheats (Image credit: Rockstar) Weirdly, one of the biggest issues I have with GTA 6 didn't come into play until I rolled credits, which is when cheats became available. Sort o f. The cheats in GTA 6 are so weirdly restrictive that not only do you have to finish the main story to unlock them, you then have to unlock them individually by completing the challenges for each cheat. Want to spawn body armor? Complete 100 workouts in the main game first. Want to fast-forward time? Find 10 collectible watches first. What's more, you can't use these cheats in any save file that hasn't completed the main story, and once you activate a cheat—any cheat—you can no longer save your progress for that session. Buh? Forgive my language, but that's a load of hooey. If people want to play the game using cheats, they should be able to without having to beat the game first and then spending ages completing arbitrary c
+The Witcher 4 's story has three key elements: Ciri, witcher schools , and the Conjunction of the Spheres. This latter feature is an astronomical phenomenon that reshaped the Witcher's world 1,500 years before the events of the novels, and will do so again in CD Projekt's latest fantasy adventure. This has all kinds of grand ramifications for the experiences we might have in The Witcher 4, but it also facilitates a far more pragmatic feature for CD Projekt's sequel—new monsters. The conjunction is partly responsible for all the weird critters Geralt fights in the original trilogy (and for the world needing witchers in the first place, to some extent), and according to The Witcher 4's game director Sebastian Kalemba, a second conjunction means there's gonna be all new monsters to deal with. "[The conjunction] touches everything, including monsters, the way they behave, the way they populate the world. But obviously one of the goals was that, with new [world] hubs we also have to introduce new monsters," Kalemba explained. "Even the monsters that are coming back from the previous games, these monsters like drowners … are completely reskinned, and we've made the entire beauty pass over them to make them even more visceral, to make them even more grounded." But CD Projekt isn't just expanding the series' bestiary and giving existing monsters a visual refresh. The studio also wants to make the experience of monster hunting feel more immersive. "We really put a lot of attention to 
 
-### A notorious puzzle stumped this roguelike's community for 7 years, then it was solved using AI: 'It's like running a marathon 90% of the way and then I pick you up with a golf cart'
-Thu, 17 Dec 2026 18:14:30 +0000 — https://www.pcgamer.com/games/roguelike/a-notorious-puzzle-stumped-this-roguelikes-community-for-seven-years-then-it-was-solved-using-ai-its-like-running-a-marathon-90-percent-of-the-way-and-then-i-pick-you-up-with-a-golf-cart/
+### The producer behind Cregger's Resident Evil film and the distributor of Exit 8 are joining forces with Red Barrels for an Outlast film
+Fri, 18 Dec 2026 17:01:25 +0000 — https://www.pcgamer.com/movies-tv/the-producer-behind-creggers-resident-evil-film-and-the-distributor-of-exit-8-are-joining-forces-with-red-barrels-for-an-outlast-film/
 
-Noita , the 2020 roguelike where every pixel is simulated, is a game that's full of mysteries. Most of those mysteries boil down to saying "Ooh, what does this wand do?" before blowing yourself up. But others are much more involved. One of the most complex series of conundrums in Noita are its "Eye" puzzles, where patterns of pixel-y eyes can be found lining the walls in various locations. The patterns clearly represent some form of code. But figuring it out has proved tricky. So tricky, in fact, that the Noita community has spent years trying to solve it. The good news is, the puzzles now appear to have been solved. The, er, other news is—well, it's AI isn't it? It's always bloody AI now. The solution was detailed in a video by YouTuber Yapsome . I'm not going to give you the specifics, because the solution is preposterously complicated and my fingers would fall off trying to type it all out. But to give you the summary of the summary, each direction any given eye is looking represents a number from 1 to 4. These eyes are then separated into groups of three, from which point you [insert absurd cryptographic calculation process here]. This eventually reveals a bunch of philosophical sayings about knowledge and God, such as "What is more valuable? Gold or the knowledge to make gold? The knowledge to make gold, of course." It's truly wild, the kind of thing that would seem impossible for a person to solve, were it not the fact that it took a person to come up with it in the fir
+I'm thriving in the age of great videogame adaptations. Cyberpunk: Edgerunners, Arcane, and the recent Resident Evil film are just some of my favourites. But what do you do with a game so grotesque that it's a miracle it's even able to be a videogame? I guess we're going to find out, because Outlast is coming to the silver screen. Neon has acquired the worldwide rights to Outlast (via Deadline ). The plan is to make a film based on the survival horror series alongside producer Roy Lee of Vertigo Entertainment, who recently worked on Zach Cregger's Resident Evil film. The indie developer Red Barrels will be working on the film as well as a partner. (Image credit: Red Barrels) This is a pretty bold move. Resident Evil was a huge success, but it's tame in comparison to Outlast. Just a couple of months ago, I was talking to Red Barrel's co-founder about how they're able to walk right up to the line with its gore without going too far. It's not an easy thing to do—I don't think any other dev team would be capable of pulling it off. Luckily, JT Petty, the primary writer for Outlast since the first game released, will be writing the film's script. Petty brought us iconic dialogues, such as the Necrophiliac from the first Outlast, who shames us for looking at him doing, well, you can probably guess what. This is a huge relief, because, as I said before, I don't think anyone else could pull off the super dark yet kind of funny world of Outlast. If I could ask for one thing, though, fr
 
-### The Steam Winter Sale returns for 2026
-Thu, 17 Dec 2026 18:01:07 +0000 — https://www.pcgamer.com/games/steam-winter-sale-2026-live/
+### Queen's Domain, 2026's best metroidvania, has sold half a million copies
+Fri, 18 Dec 2026 16:11:57 +0000 — https://www.pcgamer.com/games/rpg/queens-domain-2026s-best-metroidvania-has-sold-half-a-million-copies/
 
-It's December 17, and you know what that means—at least, you do if you've been following along with our always-fresh, never-frozen guide to Steam sale dates : That's right, the 2026 Steam Winter Sale is live! All due respect to GOG and Epic , but this is the big one: Discounts on thousands of games, some of them very deep, on the biggest PC gaming store on the planet. It's downright discounty! (That will make more sense once you've watched the video.) Do we have recommendations? Better believe it: Here's six underappreciated games marked down for the Steam Winter Sale , every one of them a guaranteed winner. Grim Dawn for $2.49? Damn , son! Also don't forget that the start of the Steam Winter Sale also means that Steam Awards voting is open, so you can go cast your ballots for your faves. Winners will be announced on January 2. For more amusements while you wait, be sure to check out your Steam Replay: PC Gamer's Jody Macgregor warned earlier this week that it will "shame us with the number of hours we spent in idle and incremental games ," and hoo boy, he wasn't kidding: (Image credit: Steam) In my defense, this was for work. Mostly. You can't prove otherwise. A bigger-picture review of the year on Steam will be shared on December 29 with "a by-the-numbers look at 2026" on the platform: The most played games, top new releases, and "a closer look at what everyone on Steam seemed to be playing across all different genres and themes, as well as how they played those games and w
+It's remarkable that, in the avalanche of games during the run-up to Grand Theft Auto 6 , one that stood out the most is a game nobody was talking about beforehand. That game is Queen's Domain, a lo-fi RPG throwback made by just two developers that sneaked onto Steam right at the end of October. Queen's Domain couldn't have arrived at a less ideal time, yet it captured the imaginations of players and the PC Gamer crew alike. That widespread fascination has converted into financial success for developer Freshly Baked Games, which just announced that Queen's domain has sold half a million copies. "We're dropping by to celebrate a major milestone with you," Freshly Baked Games said in a short but sweet Steam post. "We've officially sold 500,000 copies! Thank you so much for your support!" The announcement was accompanied by an 'accolades trailer', with Freshly Baked Games showing off all its lofty review scores." As for why Queen's Domain has stolen players' hearts, it's basically a giant fantasy rabbit hole that you go tumbling and tumbling and tumbling down, its strange, lo-fi world crammed with secrets, shortcuts, alternate pathways all connecting countless places to explore. It's a feature that PC Gamer's Ted Litchfield highlighted in his Queen's Domain review: "Queen's Domain isn't concerned if players see every cool thing it has to offer, but it has so many moments of serendipitous discovery, this potential for surprise and wonder, you have strong odds of stumbling across 
 
-### Phantom Blade Zero made me feel like a martial arts badass in a way few other games have—a panacea for any boss-battered soul
-Thu, 17 Dec 2026 18:00:00 +0000 — https://www.pcgamer.com/games/action/phantom-blade-zero-made-me-feel-like-a-martial-arts-badass-in-a-way-few-other-games-have-a-panacea-for-any-boss-battered-soul/
+### A First Light sequel is in the works, and IO Interactive is making it
+Fri, 18 Dec 2026 15:34:33 +0000 — https://www.pcgamer.com/games/action/a-first-light-sequel-is-in-the-works-and-io-interactive-is-making-it/
 
-I played a lot of games in 2026—a pretty standard state of affairs as PC Gamer's primary writer of guides. From Zero Company, to The Blood of Dawnwalker, to Halo: Campaign Evolved, to Black Flag Resynced, to Palworld… you get the picture. But out of all the games I played this year, none impressed my action-loving sensibilities quite so much as Phantom Blade Zero. Personal Pick (Image credit: Future) In addition to our main Game of the Year Awards 2026 , each member of the PC Gamer team is shining a spotlight on a game they loved this year. We'll post new personal picks each day throughout the rest of the month. You can find them all here . It wowed me so much that after guiding the game and completing it, I also took on our review , feeling that it would, frankly, be a crime to let such a strong GOTY contender's praises go unsung. And when the site outvoted me and gave the action crown to Onimusha in our GOTY awards , I once again decided to go to bat. What makes Phantom Blade Zero so worthy of praise? For me it comes down to the idea of feel gud, not git gud. It's easy to make a hard action game. What's far more challenging is creating one that makes you feel skillful even when you're not: that conjures a skin-of-your-teeth fantasy where you just about drag yourself through each boss, taking everything it throws at you, before (usually) emerging triumphant. It's a game that recognises the value of momentum, and rather than insisting in that often boresome soulslike fashion 
+IO Interactive has announced that it is making a sequel to its James Bond action adventure 007 First Light . In a press release , IOI revealed that it is working again with Amazon MGM on a follow-up to this year's Bond origin story, one that will "expand on everything players loved about Bond's first adventure". In itself, it isn't a hugely surprising reveal. First Light recently surpassed 5 million copies sold , so it's clearly a hit for IOI and Amazon. What is a little surprising—or more appropriately, relieving—is that IOI is working on it. Earlier this year, Amazon Gaming manager Jeff Gattis said that First Light sequels would be "done by MGM and, theoretically, by Amazon Games Studios." Amazon later walked back these comments, but stopped short of saying that it would continue to work with IOI on Bond. In a statement shared with today's press release, IOI CEO Hakan Abrak credited Amazon MGM for having faith in the studio in handling the Bond license: "They have trusted our vision for an original Bond made for gamers, and their passions and support have been invaluable every step of the way." IOI also confirmed that Patrick Gibson will return to play Bond in the sequel. Speaking to The Guardian , Abrak said that IOI "Always wanted to go on a journey that is longer than one game with Bond," adding the studio is keen to explore other "interesting phases" of his life. "I do think he's going to evolve. There are some inherent values in him, but what does change Bond and what 
 
-### Matthew Mercer's 'very proud' of how Brennan Lee Mulligan has taken to Critical Role's dungeon master seat: 'He's killing it'
-Thu, 17 Dec 2026 17:08:16 +0000 — https://www.pcgamer.com/movies-tv/matthew-mercers-very-proud-of-how-brennan-lee-mulligan-has-taken-to-critical-roles-dungeon-master-seat-hes-killing-it/
+### Epic Games exec doubles down on an AI-generated GTA 6-tier game taking only a few months to make by early 2027: 'You want a small AI-pilled core team of people'
+Fri, 18 Dec 2026 13:27:54 +0000 — https://www.pcgamer.com/software/ai/epic-games-exec-doubles-down-on-an-ai-generated-gta-6-tier-game-taking-only-a-few-months-to-make-by-early-2027-you-want-a-small-ai-pilled-core-team-of-people/
 
-2027 games : All the upcoming games Best PC games : Our all-time favorites Free PC games : Freebie fest Best FPS games : Finest gunplay Best RPGs : Grand adventures Best co-op games : Better together ]]>
+A few days ago, Epic Games COO Daniel Vogel argued that "GTA is a masterpiece of decomposable features, but none of them are out of reach of AI"—based in the idea that OpenAI's GPT 6.3 Astra is very impressive, and a concept that these models are growing exponentially in power. Yesterday, he doubled down on this position, taking to X to write a 2,000-word long post on the matter, claiming that he'd been hit by a "fair share of misinterpretation and misrepresentation" before more-or-less extrapolating on exactly what he said. Vogel then proceeded to lay out a timeline that starts in March of 2027: "Why March? Compare the models from December 2025 to those from December 2026 and their utility for game development. An insane leap in capability. And if the current exponential trajectory continues, we’re probably going to see the same kind of delta again by March. Exponents gonna exponent." What's the A-team (or the AI-team, one might say) who might put this thing together? "You want a small AI-pilled core team of people who deeply understand their respective domains, like engineering, design, animation, level design, art, writing, infrastructure, etc. And a framework to support them." I feel obligated to point out that the venn diagram of "AI pilled" and an expert in almost any creative field like art or writing don't tend to overlap often; and they seem exceedingly rare in other areas. Generally speaking, people with vision don't tend to be super enthusiastic about becoming a gl
 
-### The Witcher 4 won't ignore the The Witcher 3's multiple endings: 'we have a solution to that'
-Thu, 17 Dec 2026 16:40:06 +0000 — https://www.pcgamer.com/games/the-witcher/the-witcher-4-wont-ignore-the-the-witcher-3s-multiple-endings-we-have-a-solution-to-that/
+### Destiny 2 restoration projects cease development after meeting with Bungie to discuss the game's future: 'This is something we have chosen to do out of our own volition'
+Fri, 18 Dec 2026 12:39:00 +0000 — https://www.pcgamer.com/games/fps/destiny-2-restoration-projects-cease-development-after-meeting-with-bungie-to-discuss-the-games-future-this-is-something-we-have-chosen-to-do-out-of-our-own-volition/
 
-The Witcher 4 is all about protagonist Ciri striking out on her own on the path as a professional monster hunter, inspired by her adoptive dad Geralt of Rivia. But if you've played its predecessor The Witcher 3: Wild Hunt , you may know that this is not necessarily the fate the game has in store for the errant heiress to Cintra's throne. There are multiple ways Ciri's story can conclude, and CD Projekt could only pick one of them as the canonical ending. At least, that's how things seemed . But according to The Witcher 4's game director Sebastian Kalemba, the sequel will not simply ignore the alternative conclusions to Wild Hunt. Speaking to PC Gamer's Joshua Wolens, Kalemba revealed the studio has a plan in mind to factor in The Witcher 3's branching endings: "We have many discussions about actually how to relate to endings. And we have a solution for that." Sadly, Kalemba wasn't willing to discuss exactly what this solution was. But he did suggest that it's related to the conjunction of the spheres—a cataclysmic event that occurred 1,500 years before the events of the Witcher novels, and which returns in The Witcher 4's story. "When it comes to [The] Witcher 3 endings and conjunction, you cannot simply stop—or at least that's the state of their knowledge right? People living in this world—you cannot stop a cosmic event as a conjunction, and it will always come with cycles. And it was the most important motivator for forming witchers at some point by mages, because [of the] 
+Several restoration projects for Destiny and Destiny 2 have halted development after meetings with Bungie to discuss the game's future. In all cases, these projects say the shut down was their own decision and not due to pressure or legal threats from the studio. As reported by GamesRadar+ , the three projects in question are Project Golden Age , Project Sunrise , and Project Dawn . Golden Age was a PC port of the original Destiny, while Sunrise and Dawn both sought to restore archived campaigns from Destiny 2. Specifically, Dawn wanted to bring back Destiny 2's Red War campaign, while Sunrise originally focused on seasonal events, before switching to custom content earlier this year. In all cases, it appears these teams were persuaded by Bungie that their efforts were not in the series' best interests. In a statement shared on X , the Dawn dev said that it was "recently flown out to meet with Bungie, alongside the Sunrise and Project Golden Age teams. We spoke about unvaulting and the future of Destiny, and we are happy to say it is looking incredibly bright." 'Unvaulting' here refers to the restoration of Destiny 2 campaigns and other game elements that have been cut from the game during its live-service operations. It's long been a controversial process, justified by Bungie as a means of dealing with bloat. But it has caused frustration among fans as it renders large chunks of paid expansions inaccessible and makes the game difficult for new players to get into. Destiny 2 
 
-### Over $200 million worth of stolen Nvidia chips recovered from the back of two trucks in California
-Thu, 17 Dec 2026 16:02:45 +0000 — https://www.pcgamer.com/hardware/over-usd200-million-worth-of-stolen-nvidia-chips-recovered-from-the-back-of-two-trucks-in-california/
+### Holy crap, that Intel chip is mostly cache now. I guess someone finally told them we like AMD's X3D processors
+Fri, 18 Dec 2026 11:45:34 +0000 — https://www.pcgamer.com/hardware/processors/holy-crap-that-intel-chip-is-mostly-cache-now-i-guess-someone-finally-told-them-we-like-amds-x3d-processors/
 
-There is a lot of money in Nvidia hardware. The multi-trillion-dollar company sends chips (almost) all around the world and has cashed in on the AI boom. And as such, that has made it a target for theft. Just this week, a freeway chase ended with Ontario police catching thieves in two trailers with $200 million in stolen Nvidia chips. According to the Fontana Police Department, the first of the vehicles was stopped on a freeway on December 9. Officers then identified two vehicles reportedly following the stolen vehicles, which pointed them towards a second trailer in Palmdale, Los Angeles. The Inland Empire Cargo Theft Task Force claims the cargo in both trucks exceeds $200 million in retail value. How much that is worth on the black market is anyone's guess. Details were not given on what chips were stolen, or whether these two Nvidia thefts were related to previous ones. Officers reportedly stopped a third truck (as noted by AP News ) loaded with Nvidia chips from being stolen too, but more details have not yet come out about this specific truck. Fontana PD claims the investigation is still ongoing and is reportedly trying to identify any more individuals who were involved in the theft. Inland Empire Cargo Theft Task Force Recovers More Than $200 Million in Stolen Cargo.On December 9, 2026, Ontario Police Department patrol officers responded to a report of a stolen tractor-trailer. Officers located the vehicle as it fled on the freeway. After the vehicle… pic.twitter.com/7G
+A suspected Intel Nova Lake die shot has been doing the rounds since it popped up as the profile pic for a noted leaker. Some folk have been doing some less-than-helpful AI upscaling on the image to try and get a 'better' look at what's in the die shot itself, but thankfully Jaykihn has now published the full-resolution version on X . Also, helpfully, the High Yield account has now published a breakdown of what all those little blocks are in the render (presuming it's accurate, of course) based on a similar analysis of a real Arrow Lake die shot. And the thing that really sticks out to me? That big chunk of cache on the bottom tile of the chip. That massive section of logic is not the cores for what is looking like a 28-core Nova Lake desktop chip, no, that is the bLLC, or big last-level cache. And from the looks of the marketing, at least, that's also going by BFC, or big f-ing cache. Essentially, this is the massive 144 MB of extra L3 cache Intel is slapping on its most gaming-focused variants of the Nova Lake/Core Ultra Series 4 desktop chips. Think AMD's 3D V-Cache or X3D chips and you'll get the idea. These are CPUs that come with extra cache, because if there's one thing a processor can have that helps games run gud, it's a lot of fast memory real close to the silicon that does the processing. AMD either sticks the extra cache on top of the cores (as in the previous generations) or now slots it in underneath a chiplet's cores as with the Ryzen 9800X3D et al. Intel's app
 
-### Thief VR developer entered administration after making £100,000 instead of the £2 million it expected
-Thu, 17 Dec 2026 15:29:46 +0000 — https://www.pcgamer.com/games/vr/thief-vr-developer-entered-administration-after-making-gbp100-000-instead-of-the-gbp2-million-it-expected/
+### Rand Miller, creator of Myst, is retiring from Cyan Worlds
+Fri, 18 Dec 2026 11:33:20 +0000 — https://www.pcgamer.com/gaming-industry/rand-miller-creator-of-myst-is-retiring-from-cyan-worlds/
 
-Back in May, Thief VR: Legacy of Shadow developer Maze Theory entered administration after one of its games made just £100,000 of a forecasted £2 million in revenue. Now, Maze Theory's holding company, Maze Theory Games Group, has entered voluntary liquidation. Despite this, Maze Theory the studio is still open, with its assets purchased for just £40,000 by another company sharing the Maze Theory name. As reported by talkesport , Maze Theory borrowed £800,000 (approx. $1.03 million), against forecasted revenue of one of its own games (likely Thief VR, but the game in question is not specifically named). But this unnamed game's publishers reported that revenue was "materially below expectations", specifically generating £100,000—far less than the anticipated £2 million. Repayment of the loan was supposed to start in February and March 2026, but the revenue shortfall seemingly made this unviable. Maze Theory attempted to raise funds from its shareholders to keep the company afloat, but failed to do so and issued a notice of default on March 25. Maze Theory Games Ltd entered administration in May. But the business and assets were sold on the same day to Maze Theory Games Studio Ltd—which was incorporated on April 23—for £40,000. According to the administrators, this new company was formed by the old company's secured lenders and connected by directors James Moore and Philip White. This new company is continuing operations, having released the VR tie-in Project Hail Mary: Journey
+Rand Miller, the creator of legendary first-person puzzlers Myst and Riven, is retiring from Cyan Worlds. Per Variety , Miller's final day at the studio will be January 1 next year, after which Hannah Gamiel will step into the role of company CEO. Gamiel is currently co-studio head of Cyan alongside newly appointed Chief Creative Officer Eric A. Anderson. Together, the pair have been running Cyan day-to-day since 2019. While Miller is retiring from his position, he told Variety that he's "not going to go away" completely. "I've got like 5,000 books to sign for some Kickstarter, so I'll be doing that," he said wryly. On a more serious note, Miller assured fans that promoting Gamiel and Anderson was a deliberate move to maintain Cyan's values. "I've seen a lot of companies that just hire somebody from the outside who doesn't know what's going on because they check some weird obscure box, and we didn't want to do that." Cyan Worlds was founded in 1987 as Cyan Productions by Rand, along with his brother Robyn. The studio released numerous games for younger children before striking it big with Myst. Released in 1993, Myst became the best-selling PC game ever, remaining for nine years until it was finally beaten by The Sims . Myst was followed by numerous sequels, most notably 1997's Riven, regarded by many as the apex of the series. (Image credit: Cyan Worlds) In more recent years, Cyan has designed glossy remakes of both Myst and Riven, as well as several new puzzle titles like 2
 
-### RuneScape now has an official launcher for Linux, the best and coolest PC gaming operating system
-Thu, 17 Dec 2026 15:14:58 +0000 — https://www.pcgamer.com/games/mmo/runescape-now-has-an-official-launcher-for-linux-the-best-and-coolest-pc-gaming-operating-system/
+### A Redditor is building a browser for the Steam Deck on their Steam Deck, and it allows for picture-in-picture while you play
+Fri, 18 Dec 2026 11:08:45 +0000 — https://www.pcgamer.com/hardware/handheld-gaming-pcs/a-redditor-is-building-a-browser-for-the-steam-deck-on-their-steam-deck-and-it-allows-for-picture-in-picture-while-you-play/
 
-According to my 2026 Steam Replay , I spent fully 85% of my videogame year on one flavour of Linux machine or another. The reason is obvious: Linux is cool, possibly sexy, and simply everyone wants to be on it. Case in point: RuneScape, an MMO about exercising your free will questionably, now works through the official Jagex Linux launcher , currently in beta, and which has supported Old School RuneScape since earlier this year. Jagex launched RuneScape support twice: once quietly, once loudly. "We actually snuck this launcher out yesterday as part of a soft-launch to gauge its stability", wrote the studio on Tuesday. "We are pleased enough with how it’s running to officially launch it". The Linux launcher now has its own special button right there on the RuneScape 'Play' page , right next to Windows and macOS. As is common, Jagex has pretty much only tested this thing on Ubuntu, but it comes in a AppImage file, so unless you're running some exotic distro that doesn't support that format, you'll likely not run into problems running it. If you're unsure if your distro of choice supports AppImages, it almost certainly does. Nevertheless, Jagex has an FAQ up if you run into issues. Stop me if you've heard this one before, but if you happen to be a Linux user running Nvidia, specifically if you're on the Wayland display server protocol, you might run into some issues. Under those conditions, it might happen that RuneScape doesn't recognise that you actually, ah, have a GPU at all
+The Steam Deck is a sweet little device, but the browsing experience just can't quite match a desktop or laptop. It's a tad clunky, and swapping from browser to game takes a while. That is what Browller, a bespoke browser for the Steam Deck, aims to fix. Its creator, Caldweststudio took to Reddit to talk a little about their project, a browser for Steam Deck built on Steam Deck. They say they "started building Browller on my Steam Deck because browsing in Game Mode still felt awkward with a controller, even after trying Chrome and Firefox" and though the first version ran on Steam's built-in browser, "I hit its limits." The new Browller app is a standalone browser built on Chromium that is designed to be navigated using nothing but a controller. You can access a radial menu for quick actions with the right bumper, and some other buttons have similar functions, like Y to go into full-screen mode. Perhaps one of the most interesting additions is that, via the radial menu, you can activate picture-in-picture mode and hover a YouTube video over your game. This could be useful for a walkthrough or simply for a bit of background noise when you're grinding. Caldwest says this is just an early development build, but a paid Steam release is planned for the future. We haven't yet been given the price. In case you were wondering, you can use a browser even in the Steam Deck's gaming mode. You can even use whatever browser you like. You simply download and install it, then go to Steam an
 
 ## GameSpot
+
+### GTA 6 Players Are Getting Very Serious About Their Mafia Role-Playing
+Fri, 18 Dec 2026 17:11:37 +0000 — https://www.gamespot.com/articles/gta-6-players-are-getting-very-serious-about-their-mafia-role-playing/
+
+GTA 6 might be a low-key sequel to The Sims, because as many players have discovered, it's pretty easy to do a little role-playing in Vice City. From being a remorseless six-star criminal to pretending that you're the Punisher , all the tools you need to enjoy this third space are waiting to be discovered, and for some players, the digital dream is to inhabit the Italian loafers of a Mafiaso-- capisce ? Lately, the GTA 6 forums and threads have seen a small number of well-groomed made men and ladies appear online. This role-playing is based on your stereotypical Mafia goon, as players are dressing the part, smoking in-game cigarettes, and starting fights as they collect "protection" fees around Vice City. For example, Realm Breaker has a video up that details how the key to success in pretending to be part of the mob is to make sure that you're always aura-farming: https://youtu.be/aAI4Zm1t78U In this video, Kujees has embraced the idea of a luxury-focused mafia lifestyle--funded entirely by legitimate enterprises, we assume--with a night out on the town that's full of upscale vehicles, mob-boss aesthetics, and a side of chaos: https://youtu.be/dS7etB-V4hw Not content to slip under the radar of the law, Angelo Valentino has adopted the Martin Scorsese method of bullets, swears, and stylish jump-cuts: https://youtu.be/9nFJ5nvxnjg And one player is pretty much just recreating scenes from The Godfather at this point. Leave the gun, take the cannoli: https://twitter.com/SynthPota
+
+### The Best Co-Op Games Of 2026 According To Metacritic
+Fri, 18 Dec 2026 17:00:30 +0000 — https://www.gamespot.com/articles/the-best-co-op-games-of-2026-according-to-metacritic/
+
+Video games have made for some of the best social experiences for decades, and in 2026, grabbing a controller and a friend for some high-resolution chaos felt better than ever. Looking back at the year in co-op games, several trends have emerged. For starters, there was heavy reliance on upgrades, ports, and 1.0 graduations, as roughly half of the highest-rated co-op experiences aren't brand-new standalone releases. Instead, enhanced versions of Super Mario Bros. Wonder, Elden Ring, Ghost of Yotei, and Pikmin 4 have popped up, while games like Enshrouded, Valheim, and Mycopunk left early access. More Metacritic lists Best RPGs of 2026 Best Shooter Games of 2026 Best Xbox Games of 2026 Best PS5 Games of 2026 Best Nintendo Switch Games of 2026 Best PC Games of 2026 The Switch 2 continues to create a third space with waves of local and wireless co-op titles, bundled multiplayer expansions, and portable ports of massive action-RPGs, accounting for a sizable share of the year's top co-op scores. After years of online-only multiplayer dominance, several standout 2026 titles deliberately prioritized couch co-op, and several of the year's highest-rated co-op games are actually single-player titles with strong co-op modes. Nostalgia and franchise revivals also carry significant weight on this list, with the top scores being split across series like Gears of War, Ace Combat, and classic re-releases. Here's a closer look at 2026's best co-op experiences. Big Walk https://www.youtube.com
+
+### 007 First Light Studio Embraces AI For Workflows, But Stresses Importance Of Humanity In Making Games
+Fri, 18 Dec 2026 16:40:02 +0000 — https://www.gamespot.com/articles/007-first-light-studio-embraces-ai-for-workflows-but-stresses-importance-of-humanity-in-making-games/
+
+007 First Light used "zero AI," but developer IO Interactive is interested in using the technology to improve workflows to make games more efficiently, according to IO CEO Hakan Abrak. He told IGN that First Light was "completely done without AI." At the same time, Abrak said it's "difficult to underestimate or ignore the boosts for workflows" of using artificial intelligence systems in some ways. "This is something we continuously talk about internally. We are R&Ding a lot of workflows and figuring out how we can boost some workflows, but it's extremely important for us that everything we do is with a soul and is original," Abrak said. https://www.youtube.com/watch?v=6F0U-Avxfu0 He went on to say that IO, as a company, is imbued with "nerve," "soul," and "humanity," and its games will always strive for this essence. "So I think if you're going to use AI to boost workflows and whatnot, it's still going to be very important for us that it's [made] with a human heart,” he said. IO has multiple new projects currently in development, including a 007 First Light sequel and a fantasy game. Earlier this year, IO laid off staff in the wake of losing the support of an external partner for the fantasy game , though the developer remains committed to releasing the game one day. IO's new 007 game is not connected to the upcoming James Bond film starring Robert Pattinson.
+
+### 007 First Light Sequel Not Connected At All To New Robert Pattinson James Bond Movie
+Fri, 18 Dec 2026 16:18:46 +0000 — https://www.gamespot.com/articles/007-first-light-sequel-not-connected-at-all-to-new-robert-pattinson-james-bond-movie/
+
+The newly announced 007 First Light sequel from IO Interactive and Amazon MGM Studios is not connected to the upcoming James Bond movie starring Robert Pattinson . IO boss Hakan Abrak said in an interview IO's game and Denis Villeneuve's movie are "two completely different things." Abrak told Variety that he believes Pattinson is an "amazing choice" for Bond and that he's excited by Villeneuve directing. "I am confident that they are going to knock it out of the ballpark," Abrak said. However, IO's James Bond game is "Bond for the gamers," so it's a different thing. Similarly, the Tomb Raider TV show for Prime Video is also not connected directly to Amazon's upcoming Tomb Raider video games, Legacy of Atlantis and Catalyst . For IO's First Light sequel, Abrak said, "We want all the crumbs and all the things we kind of put forward that could--some people died, some people survived--some of these things that are pointing towards potential future plots and story points when the first one ended," he said. "So the idea for us is to continue the story." In First Light, James Bond "encountered the harsh world of espionage," and the goal with the second game is to "see how he evolves." "Maybe things are going to get even harder. So it’s going to be very, very exciting to see how he still keeps his north star and his inner values intact," Abrak said. Also in the interview, Abrak said IO making the First Light sequel "in close collaboration with Amazon" and the two companies are "havin
+
+### James Bond And Lara Croft In The Same Game? Never Say Never, IO Says
+Fri, 18 Dec 2026 15:33:28 +0000 — https://www.gamespot.com/articles/james-bond-and-lara-croft-in-the-same-game-never-say-never-io-says/
+
+Amazon plays a major role in developing the Tomb Raider and James Bond IPs, and if the stars ever aligned, those pop-culture icons could cross paths. In a new interview, IO Interactive CEO Hakan Abrak ( 007 First Light ) said Amazon could pave the way for Bond to meet Croft. "Maybe," Abrak said to IGN . "It could be cool. Well, there are no concrete talks about that, but we know the Crystal Dynamics guys. We've been independent now for 10 years, but we were with Square Enix before, and they were a sister company. So I know those guys, I know how good they are, and I wish them all the best of luck. It looks really, really good from the footage we've seen. They've been the custodians of Tomb Raider for so many years, and I know a lot of people there, so I wish them all the best. I am sure it's going to be amazing." Currently, Amazon is set to publish the two new Tomb Raider games-- Legacy of Atlantis and Catalyst --and is also spearheading the new live-action TV series starring Game of Thrones alum Sophie Turner. When it comes to Bond, Amazon--through its Amazon MGM Studios subsidiary--has creative control of the film series, following an agreement made in 2025 with producers and co-owners of the James Bond franchise, Michael G. Wilson and Barbara Broccoli. While IO Interactive's first Bond game, 007 First Light, was produced prior to that deal, the recently announced sequel will be developed and published in collaboration with Amazon MGM Studios. https://www.youtube.com/watch?
+
+### GTA 5 Saw Sales Surge During GTA 6 Launch Month
+Fri, 18 Dec 2026 14:54:50 +0000 — https://www.gamespot.com/articles/gta-5-saw-sales-surge-during-gta-6-launch-month/
+
+Rockstar's GTA 6 was the biggest video game launch in US history and the No. 1 best-selling game in November 2026. The game's predecessor, GTA 5, also saw a sales spike in November, surging up the charts, possibly due to its lower price. GTA 5 rose from No. 18 in October 2026 to No. 9 in November. Circana's Mat Piscatella told Kotaku that the game's average selling price in November was $23, and this relatively lower price--GTA 6 costs $80 to start--may have helped spur sales. People who got swept up in the GTA 6 hype but weren't sure yet if they wanted to buy GTA 6 might have seen GTA 5 as an alluring option, Piscatella said. GTA 5 has sold more than 235 million copies , and that figure keeps climbing. GTA 6, meanwhile, sold 32.5 million units via pre-purchases , and while Take-Two hasn't shared any further sales data, one research firm said it's passed 60 million units sold. GTA 5 just keeps selling. In the interview, Piscatella said GTA 6 and The Legend of Zelda: Ocarina of Time's Switch 2 remake "overdelivered on expectations" in November, leading to record spending overall during that month. However, he cautioned that the success of these games, along with an upswing in hardware spending, should not be taken to mean the video game industry's numerous and significant issues are now solved. "I would not translate the performance of these two games in November as being directly translatable as relief for the challenges the market has been facing leading up to these launches
+
+### The Legend Of Zelda Movie Is Getting Its Own Nintendo Direct Next Week
+Fri, 18 Dec 2026 14:10:34 +0000 — https://www.gamespot.com/articles/the-legend-of-zelda-movie-is-getting-its-own-nintendo-direct-next-week/
+
+Nintendo has one more Direct broadcast for 2026, and this time, the spotlight will be on its upcoming Legend of Zelda live-action movie. The stream will kick off on December 22 at 6 AM PT / 9 AM ET . "In this Direct, we’ll introduce the world of The Legend of Zelda, brought to life on the big screen for the first time, with footage shown for the first time. If you have time, please tune in," Nintendo veteran Shigeru Miyamoto wrote online. Filming for The Legend of Zelda kicked off late last year in Wellington, New Zealand, which has been a popular destination for big-budget fantasy productions in the past. Since then, Nintendo has shared very few details on the production (surprise!), which is being directed by Wes Ball (Kingdom of the Planet of the Apes) and stars Bo Bragason (Zelda), Benjamin Evan Ainsworth (Link), and the late Sam Neill in one of his final roles. A recent leak also revealed a key actress from Severance in what appears to be a major role. What we do know is that the film will simply be called "The Legend of Zelda," and Miyamoto added that the simplicity of the title will make sense once audiences see the movie. Miyamoto explained in September that The Legend of Zelda is an "original film" based on the stories, ideas, and concepts of the Zelda series, which has been running for 40 years. Ball has also spoken about finding a balance between Studio Ghibli aesthetics and a sense of realism in this production. The Legend of Zelda movie will hit theaters on April
+
+### 007 First Light Sequel Officially Announced The Best Is Yet To Come, Amazon Says
+Fri, 18 Dec 2026 14:14:23 +0000 — https://www.gamespot.com/articles/007-first-light-sequel-officially-confirmed/
+
+IO Interactive has officially announced that a sequel to 007 First Light is on the way. However, it doesn’t have a title yet, and we don’t know what updates and improvements to expect. "Building on the foundations of 007 First Light, the sequel will expand on everything players loved about Bond’s first adventure: a globe-trotting cinematic story, memorable characters, action set-pieces, gadgets, and creative approach at the heart of the gameplay," IO said. https://www.youtube.com/watch?v=K6-Ltl6KIgU A sequel was always expected , but it wasn't 100% officially confirmed until now. The game, which launched in May 2026, is IO's fastest-selling game ever and has reached 5 million sales so far. It's set to reach even more people soon, as the Switch 2 edition arrives on March 18, 2027. 007 First Light was recently added to Amazon’s game-streaming service, Luna, so all Prime members can play it right now as part of their subscription and without a console. “Players have embraced the game’s James Bond in a way that has truly overwhelmed us, and we can’t wait to show them where his story goes next," IO CEO Hakan Abrak said. "None of this would have been possible without our partners at Amazon MGM Studios. They have trusted our vision for an original Bond made for gamers, and their passion and support have been invaluable every step of the way. Together, we’re ready to take Bond’s adventure in gaming even further." Amazon boss Michelle Rothman, meanwhile, said, “IO Interactive has been
+
+### Nexus Mods Has A Message For GTA 6 s Eager Modding Community: Chill
+Fri, 18 Dec 2026 13:27:06 +0000 — https://www.gamespot.com/articles/nexus-mods-has-a-message-for-gta-6-eager-modding-community-chill/
+
+GTA 6 has dozens of tricks up its metaphorical sleeve, but don't expect to sling webs like Spider-Man while exploring Vice City — unless you're running a modded version of the game. While the race to get the leaked Xbox Series X|S version of GTA 6 working smoothly on PC is still ongoing, modders have also been using that build to add new features to it, ranging from Fortnite-inspired emote wheels to an entire property purchasing system . Just don't expect those mods to appear on the largest repository of PC game tinkering, as Nexus Mods is urging members to wait for the official PC release instead. "You may also have spotted videos or posts claiming GTA 6 is already running on PC. None of these are official. They're based on leaked console files, and Take-Two [Interactive] has already had some of these projects removed from GitHub," Nexus Mods wrote in a statement. "Our advice is to sit tight for the official PC version to avoid any headaches from using the unofficial ports. After all, the mods we'll be getting excited about here on Nexus Mods are the ones made for the real deal--the official PC release." https://www.youtube.com/watch?v=hAX4azj4sP8&pp=0gcJCeIIAYcqIYzv As Nexus Mods pointed out, Rockstar's official mod guidelines cover a wide range of topics across its games, and while GTA 6 isn't mentioned by name, that fine print will likely be updated to include it for the PC release. Rockstar says it can remove any mod or update the rules at any time, and the guidelines fu
+
+### Onimusha: Way Of The Sword Director Is Already Thinking About What Comes Next
+Fri, 18 Dec 2026 11:17:58 +0000 — https://www.gamespot.com/articles/onimusha-way-of-the-sword-director-is-already-thinking-about-what-comes-next/
+
+2026 was a fab year for action games, with Onimusha: Way of the Sword being a big highlight. With a not-too-shabby 2 million units sold as of December, there's plenty of interest in a sequel to Capcom's fan-favorite samurai action series, and game director Satoru Nihei knows which gameplay elements he'd bring back if Capcom greenlit a follow-up. "If we do make another game, it would be important, personally, for us to keep the core elements of the IP intact," Nihei said to GamesRadar . "For instance, the gauntlet, those mechanics. But also to try and create some new experience for players that builds around that kind of stuff. That's something to hope to see in future titles, and hopefully it won't take another 20 years before we see that." Most reviews for Onimusha: Way of the Sword pointed out just how good its core combat is, as players have plenty of options for some souls- lite action through parries, deflections, and the series' signature high-risk, high-reward Issen counterattack. Oni armaments add variety to the swordplay, though you can't spam them, as you first need to build up enough energy to unleash them. But once everything clicks into place, Onimusha's intense action shines through in boss battles and even clashes against cannon fodder demon troops. https://www.youtube.com/watch?v=qbmpcYkUh_U Producer Akihito Kadowaki is hopeful we'll see a sequel eventually, and that it won't take the better part of a decade to produce. "Game development does take a long time.
 
 ### After Resident Evil’s Huge Success, Its Producer’s Next Gaming Movie Has New Life
 Thu, 17 Dec 2026 20:39:09 +0000 — https://www.gamespot.com/articles/after-resident-evils-huge-success-its-producers-next-gaming-movie-has-new-life/
@@ -415,57 +465,47 @@ Thu, 17 Dec 2026 19:49:19 +0000 — https://www.gamespot.com/articles/sony-is-in
 
 The PlayStation 5 is doing "very well," according to Sony CEO Hiroko Totoki, and as such, the company is not "aggressively" pursuing a next-generation platform. Speaking to Mizuho Securities analyst Yasuo Nakane in an interview recorded on November 26 and published on December 17, Totoki said people keep buying new PS5 consoles despite price increases, and, "We'll need to watch closely whether that momentum continues." The PS5 has surpassed 100 million units sold worldwide, and "engagement on the platform is very high," he added. However, Totoki said Sony is now trying to find new ways to drive more unit sales while maintaining engagement (and spending) on PS5. This is taking precedence over bringing the PS6 to market. "We're not in a situation where we really need to push a generational transition aggressively or chase hardware penetration. We'd like to take players' feedback into account as we consider what to do," he said. The PS5 era began in 2020. In August this year, Totoki said Sony was looking to extract more money from the existing PS5 userbase . He pointed out how PS Plus had more than 125 million monthly active users, and his teams were working on ways to monetize them more. One way Sony will make more money from PlayStation in the future is by ending support for physical game discs . Experts believe the decision to kill off discs is all about profitability and control at the expense of consumer choice . Sony will eventually release the PS6, and the company recentl
 
-### Clair Obscur’s Live Concert Sold Out An 81,338-Seat Arena, So It’s Getting Another Date
-Thu, 17 Dec 2026 17:42:27 +0000 — https://www.gamespot.com/articles/clair-obscurs-live-concert-sold-out-an-81338-seat-arena-so-its-getting-another-date/
-
-After announcing last week during The Game Awards that Clair Obscur: Expedition 33 will be doing what no other video game soundtrack has done before, Sandfall Interactive has now doubled that achievement by announcing a second date at Paris's Stade de France due to phenomenal demand. Tickets for the unprecedented show went on sale this week, and rapidly sold out, leading the developer, along with composer Lorien Testard, to announce a second date for July 28, 2028. https://www.youtube.com/watch?v=eTWTqfzNL4g The initial announcement was accompanied by an adorable visual of everyone's favorite Expedition 33 character, Esquie, soaring over the stadium as red petals cascade over the French venue. The scale of the event is fitting for a soundtrack that has become a phenomenon in its own right. Since the game's release in April 2025, Testard's compositions have amassed more than 600 million streams on YouTube alone. The soundtrack has also seen huge success on traditional music charts, becoming the first video game score to reach No. 1 on the UK Independent Albums Chart, as well as the UK and French Vinyl Albums Charts. It also reached No. 2 on the main album charts in France and Germany. It's seen plenty of industry recognition too, including Best Score and Music at The Game Awards 2026, and the Game Music Award at the World Soundtrack Awards. Speaking to GameSpot ahead of the Stade de France announcement, Testard said confirmed that the score will no longer be going on tour. "It
-
-### China s GTA 6 Ban Expands After Taiwan Flag Controversy
-Thu, 17 Dec 2026 16:36:54 +0000 — https://www.gamespot.com/articles/china-gta-6-ban-expands-after-taiwan-flag-controversy/
-
-GTA 6 might be banned in China, but that doesn't mean that it's impossible to purchase. But livestreaming the game is getting harder, as major platforms like Bilibili and Douyin issued a blanket ban on GTA 6 on December 12. Previously, GTA 6 was generally allowed to be livestreamed as enforcement was lax, and users are now looking for cunning workarounds to continue showing the game off to their audiences. As Niko Partners wrote , the ban might have something to do with the presence of a Taiwan flag and the lack of a Chinese one in a GTA 6 location, which could have led to user complaints on those platforms and, in turn, the ban. The Chinese government doesn't recognize the sovereignty of Taiwan, and in recent years, it has been ramping up calls for the island nation to be reunified with the mainland under the "One China" principle. Taiwan's independence is a thorny issue, as it operates as an independent, self-governing democracy home to millions of people. The garage in GTA 6 where a Taiwan flag can be seen alongside several others. Officially, Chinese social media platforms must adhere to a 2022 directive from China's National Radio and Television Administration, which prohibits the online livestreaming of games that lack a government-issued domestic publication license. GTA 6 was not officially approved for sale in mainland China, so the platforms are complying with the law and enforcing it. The Taiwan flag, next to the Brazilian and Canadian flags. Before December 12, GT
-
-### Witcher 4 Dev In Awe Of GTA 6, Won t Try To Replicate It
-Thu, 17 Dec 2026 16:19:16 +0000 — https://www.gamespot.com/articles/witcher-4-dev-in-awe-of-gta-6-wont-try-to-replicate-it/
-
-The Witcher 4 's narrative director is "in awe" of what Rockstar Games achieved with Grand Theft Auto 6 , but don't expect CD Projekt Red to try to replicate the game's scope and scale completely. Weber told Bloomberg that, "As a game developer, you're in awe of what they're able to pull off." He added: "For us, it’s about picking our battles, choosing the right things. We can’t do everything, so let’s do the things that are most important.” https://www.youtube.com/watch?v=7FuhcKLb_fA Game director Sebastian Kalemba, meanwhile, said, "We are not comparing ourselves to GTA 6." Rockstar's open-world crime game is a "different genre" with "different stakes," he said. Kalemba also pointed out that The Witcher 3 was developed with fewer than 200 people, and the team delivered what he said was a "pretty believable experience." The Witcher 4, meanwhile, has more than 500 people working on it now , and GTA 6 was estimated to have been made by multiple thousands of people. The Witcher 3 has sold more than 65 million copies, making it one of the top 10 best-selling games ever , ahead of GTA 6's reported 60 million sales figure . GTA 6 will no doubt surpass The Witcher 3 over time, however. Before this, CDPR joint-CEO Michał Nowakowski said The Witcher 4 is aiming to be the GTA 6 of The Witcher franchise , referring to how big of a jump the studio is aiming to deliver from The Witcher 3 to The Witcher 4. The developers of The Witcher 4 also told GameSpot that GTA 6 adding a female playa
-
-### Dinosaur Santa Returns In Ark: Survival Ascended For The Holidays
-Thu, 17 Dec 2026 15:21:17 +0000 — https://www.gamespot.com/articles/dinosaur-santa-returns-in-ark-survival-ascended-for-the-holidays/
-
-The holidays are upon us, and that means dinosaur Santa Claus is returning to the popular game Ark: Survival Ascended, developer Studio Wildcard has announced. RaptorClaus, as the creature is known, comes back to the game starting on December 21 when the annual Winter Wonderland event begins. RaptorClaus will fly through the sky in his sleigh, dropping loot for players to grab. You can see the key art for Winter Wonderland below, with more details to come later. Beyond the holiday event, Studio Wildcard announced that Survival Ascended has now passed 7 million copies sold worldwide since it launched in 2023. Additionally, the new $30 expansion, Ark: Dragontopia, is out now, taking players to foating islands feature 12 mythical dragons to discover. https://www.youtube.com/watch?v=OSDfokjc-DA To capitalize on the holiday event and the launch of Dragontopia, Studio Wildcard also announced that Survival Ascended is becoming free to play December 17-20 on Xbox through the platform's Free Play Days promotion. Additionally, the game and its expansions are on sale throughout the holidays on PlayStation, Xbox, and Steam. The main game is discounted by a whopping 75%, bringing the price down from $45 to $11.24.
-
-### Sony Has A Surprisingly Disgusting Way Of Making Sure PS5 Consoles Work
-Thu, 17 Dec 2026 14:34:47 +0000 — https://www.gamespot.com/articles/sony-has-a-surprisingly-disgusting-way-of-making-sure-ps5-consoles-work/
-
-When you buy a video game console, you expect it to work right out of the box. The PlayStation 5 pretty much does just that, but to make a home console ready to go at a moment's notice, Sony had to do some stress testing. Most of this is exactly what you'd expect, from running the PS5 in environments that were either blisteringly hot or cold enough to make you wary of licking metal surfaces, but Sony's testing also included a disgusting extra step. "In home environments, dust accumulation is unavoidable," Sony's Sachie Kobari wrote in a PS Blog post . "The dust and cigarette smoke test evaluates whether heavy dust buildup around the PS5’s ventilation ports affects airflow, thermal performance, or internal components." If you've owned a PS5 for a few months, there's a good chance dust has accumulated inside the console, but it'll still work even with that powdery filth inside. It's an age-old problem, and Sony prepared for it by placing a PS5 console inside a sealed chamber, switching it on, and then tossing roughly two handfuls of particulate dust into the room while it was running. Sony says that this "simulates years of passive dust accumulation" in a typical living room. After 10 minutes of this gross torture, removing the outer covers revealed significant dust buildup on the internal surface, but the PS5 continued to operate just fine. I'm screaming. For the testing revolving around the PS5's nicotine habit, Sony's team placed the PS5 inside a chamber and circulated smoke
-
-### The Rock Would Love To Be In A GTA Movie, But Will It Ever Happen?
-Thu, 17 Dec 2026 14:27:27 +0000 — https://www.gamespot.com/articles/the-rock-would-love-to-be-in-a-gta-movie-but-will-it-ever-happen/
-
-Actor Dwayne "The Rock" Johnson has said he would "run towards the opportunity" to be in a Grand Theft Auto movie. He told French journalist Laurent Delahousse that he "would love that" if he was ever approached to be in such a film. He may be excited, but rights-owner Take-Two has said on numerous occasions that it's unlikely to make a GTA movie. As always, though, plans could change in the future. The Rock went on to say that GTA 6--which was the biggest video game launch in US history --is living proof of "just how popular and engaging and powerful video games can be." "I think a film version, a movie version, of GTA, could be really, really cool and badass," he said. Given how immensely popular Rockstar's franchises are, including GTA, there has never been an official movie adaptation of the franchise. Take-Two boss Strauss Zelnick, who is a former film executive, said the company will be "very, very selective, and very careful" with regards to film adaptations of its franchises. The Rock has already done video game movies, having starred in 2005's poorly received Doom movie alongside Karl Urban and Rosamund Pike. For her part, Pike said Doom was among the worst films ever made--a "catastrophe," as she called it--and it was so bad, she feared it might ruin her career . Zelnick said the risk/reward of making movies based on its games doesn't always make sense, in part because a film studio, not the game company, could reap the profits in success. And if it bombs, Zelnick s
-
-### GTA 6 And Zelda Basically Carried The US Gaming Industry Through November
-Thu, 17 Dec 2026 14:00:00 +0000 — https://www.gamespot.com/articles/gta-6-and-zelda-basically-carried-the-us-gaming-industry-through-november/
-
-Grand Theft Auto 6 being the best-selling game of the year is news as surprising as finding out water is wet, but how big was it, exactly? According to new data from Circana's Mat Piscatella, GTA 6--and Nintendo's The Legend of Zelda: Ocarina of Time remake--effectively turned a flat year into a record-breaking holiday season for console gaming in the United States. Before November, overall 2026 spending was actually lagging slightly behind 2025's pace, but Grand Theft Auto 6 and The Legend of Zelda: Ocarina of Time reversed that trend within a single month. The total November US spending grew 31% year-over-year to an all-time November record of $7.14 billion, breaking the previous record set during the height of the 2020 pandemic boom ($6.97 billion). In its debut month alone, GTA 6 became the all-time best-selling game (lifetime-to-date in dollars) on both PS5 and Xbox Series X|S, while Ocarina of Time instantly surpassed Donkey Kong Bananza to become the best-selling game life-to-date on Switch 2 in projected full-game dollar sales. https://www.youtube.com/watch?v=hAX4azj4sP8 Full-game digital console downloads jumped by $1.5 billion, a massive 386% increase compared to November 2025, driven primarily by GTA 6 and Zelda. New physical software spending also surged 87% year-over-year in November, putting year-to-date physical sales 16% ahead of last year. Unsurprisingly, the launch of two big games also boosted hardware sales, as spending jumped 56% to $1.1 billion in this d
-
-### Marathon Is Getting A Free Version, Which Seems Like A Pretty Good Idea
-Thu, 17 Dec 2026 12:57:08 +0000 — https://www.gamespot.com/articles/marathon-is-getting-a-free-version-which-seems-like-a-pretty-good-idea/
-
-Bungie is gearing up to give Marathon a big push next year, and to entice even more people to Tau Ceti IV, the developer has announced a "free" starter edition of its extraction shooter launching in March. This comes after an open access week for Marathon on PC, and as you'd expect, it led to an impressive surge in players who were happy to get the game for the low price of nothing, even if it was only for a few days. "We want to expand beyond a single week of open access in the future, which is why we're excited to announce that a Free Starter Edition will be launching alongside our Evolved update next March," Bungie wrote on its blog . "This edition of the game will provide players with a free and easy entry point to join friends, get some loot, and try many of Marathon’s offerings across Tau Ceti IV, with the option to seamlessly upgrade to the full experience at any time." https://www.youtube.com/watch?v=kqCKDSfh2O0 Bungie hasn't detailed what the starter edition will include, but it did mention that anyone who owns the game can invite friends over to join them for an expedition. Bungie is working to evolve Marathon into more than an extraction shooter, as the March 2026 update will add a "connected set of survival experiences" across PvE, PvP, and PvEvP modes. The Symbiosis update that launched in December is a good step forward that makes Marathon more approachable, but March's Evolved update could be Marathon's make-or-break moment . So far, it looks like it's shaping 
-
-### Halo 2 And 3 Veteran Returns To Franchise For Next Game As Halo Studios Boss Leaves
-Wed, 16 Dec 2026 19:37:25 +0000 — https://www.gamespot.com/articles/halo-2-and-3-veteran-returns-to-franchise-for-next-game-as-halo-studios-boss-leaves/
-
-Following the announcement that Activision had brought on Methodical Games to make the next Halo game , it's now been confirmed that CJ Cowan, a Bungie veteran, has joined the team as its narrative design director. Cowan worked at Bungie for 13 years, joining the team in 2003. He worked on popular Halo games like Halo 2, Halo 3, Halo 3: ODST, and Halo: Reach. Later in his career, Cowan led the story team on Destiny and Destiny: The Taken King. After Bungie, Cowan spent a decade at ProbablyMonsters, where he was the creative director on Ire: A Prologue. In a post on LinkedIn , Cowan wrote, "Going back to the world of Halo after all these years is not something I planned on or anticipated until very recently, but these characters are dear to my heart, and I know they still have stories to tell." He added: "Having one opportunity to work with a franchise like Halo is special. Getting a chance to come back to it years later is humbling. It's gonna be fun." In other Halo news, Variety confirmed that Halo Studios boss Pierre Hintze--who was accused of "destructive leadership" --has left Halo Studios. That studio cut a significant amount of staff, but is not closing entirely. It won't make new games going forward but will instead oversee the ongoing operation of existing Halo games. Damon Conn (a 13-year Halo veteran) and Angela Hession (who joined Halo Studios in 2025) are now leading Halo Studios as executive producer and director of operations, respectively. The last entry in the
-
-### The Best RPGs Of 2026 According To Metacritic
-Wed, 16 Dec 2026 17:00:00 +0000 — https://www.gamespot.com/articles/the-best-rpgs-of-2026-according-to-metacritic/
-
-From swords-and-sorcery adventuring to espionage missions defined by Cold War-era paranoia, these were the best-reviewed RPGs of 2026. Last year's best-reviewed RPGs were dominated by remakes and remasters, but 2026 is a little different. While remasters and expansions occupied the very top tier of Metacritic's RPG scores, the field overall was defined by original entries and bold indie experiments. Out of the 19 titles listed below, roughly one-third are remasters, remakes, or expanded editions like The Witcher 3: Wild Hunt Remastered, Trails in the Sky: 2nd Chapter, and Elden Ring: Tarnished Edition. These all launched alongside major expansions like Diablo 4: Lord of Hatred and World of Warcraft: Forever, but around two-thirds of the top-reviewed RPGs are brand-new games or mainline sequels. Other noteworthy trends include the Switch 2 as a hub for ports and definitive editions, while narrative-first games like Esoteric Ebb and Zero Parades: For Dead Spies traded traditional combat loops for internal monologues, tabletop-style skill checks, and psychological resource management. Several of 2026's highest-rated RPGs also deliberately used player friction as a selling point, like The Blood of Dawnwalker turning in-game time into a finite currency and Queen's Domain stripping away mini-maps and quest markers. Here's a closer look at the best-reviewed RPGs of 2026, according to GameSpot's sister site, Metacritic. The Witcher 3: Wild Hunt Remastered https://www.youtube.com/watc
-
 ## Rock Paper Shotgun
+
+### Rand Miller is leaving Cyan Worlds, after 40 years - he will be Myst
+Fri, 18 Dec 2026 17:47:40 +0000 — https://www.rockpapershotgun.com/rand-miller-is-leaving-cyan-worlds-after-40-years-he-will-be-myst
+
+Original Myst co-creator Rand Miller is retiring from Cyan Worlds, 40 years after the company's founding, and around 25 years after The Sims finally broke Myst's record as the best-selling PC game ever. His last day will be 1st January 2027, with Hannah Gamiel succeeding him as chief executive officer, and Eric A. Anderson taking on the mantle of chief creative officer. Read more
+
+### Hooded Horse release new trailer for long-awaited space RTS Falling Frontier, with the devs now working on a demo after a "huge and productive" 2026
+Fri, 18 Dec 2026 16:37:40 +0000 — https://www.rockpapershotgun.com/hooded-horse-release-new-trailer-for-long-awaited-space-rts-falling-frontier-with-the-devs-now-working-on-a-demo-after-a-very-productive-2026
+
+Of all the many strategy games massing in the gravity well of publishers Hooded Horse, Falling Frontier is the most alluring&hellip; and the most frustrating, because it's been six years since Australian developer Stutter Fox announced it, and we still don't have a firm release date. It's an interplanetary RTS with a tactical dollop of simulated physics, sexy camera zoom, and a thoughtful emphasis on reconnaissance. It seems very systems-heavy. Shots may richochet from hulls, for example, striking other vessels. You can hide entire fleets behind moons, ambushing the enemy's supply lines. You can use gas giants to mask your heat signature. Or so we have long been told. Once due for release in 2022, the game has been pushed back repeatedly. Last November, Stutter Fox and Hooded Horse said it would arrive in 2026, but yeah, that's not happening anymore, although studio founder Todd D'Arcy says it's been a "huge and productive year". Apparently, the game's procedural worlds are "200 times" larger now. I'm not sure they get credit for that: this is an outer space game, right? Isn't it just a question of moving the planets further apart? Anyway: here's a new trailer, to put some vim back in your warp drive. Read more
+
+### Bond romp 007 First Light is getting a sequel, with IO promising a "creative approach" and yet more gadgets but presumably no Robert Pattinson
+Fri, 18 Dec 2026 15:27:50 +0000 — https://www.rockpapershotgun.com/bond-romp-007-first-light-is-getting-a-sequel-with-io-promising-a-creative-approach-and-yet-more-gadgets-but-presumably-no-robert-pattinson
+
+007 First Light and Hitman creators IO Interactive are making another James Bond game. 007 Second Light, I guess? Gosh, I hope I'm the only news writer to have made that crack. The new game will "expand on everything players loved about Bond&rsquo;s first adventure," according to a press release I've just retrieved from one of the secret compartments in the heels of my Crockett & Jones Highbury kicks. That's to say: "a globe-trotting cinematic story, memorable characters, action set-pieces, gadgets, and creative approach at the heart of the gameplay." Read more
+
+### Every female Like A Dragon player ditching the series would be fine as long as plenty of blokes stick around, RGG studio head says for reasons I can't fathom
+Fri, 18 Dec 2026 14:00:00 +0000 — https://www.rockpapershotgun.com/every-female-like-a-dragon-player-ditching-the-series-would-be-fine-as-long-as-plenty-of-blokes-stick-around-rgg-studio-head-says-for-reasons-i-cant-fathom
+
+'That's no way he's actually said that, right? It has to be a mistranslation.' That's been my immediate reaction to a couple of things that Masayoshi Yokoyama, head of Like A Dragon makers RGG Studio, is reported to have said this year. Sayings such as how he didn't intend the studio's recent casting choices to "take the spotlight and overshadow everything else", when that's exactly what's happened , or when he yapped about sicking Tupac's likeness in the upcoming Stranger Than Heaven so that game can explore the dead rapper's "potential future" . Now, Yokoyama's intimated that he'd be perfectly fine with every woman who enjoys the Like A Dragon games ditching the series, as long as they were replaced by blokes so the sales numbers don't take a hit. Read more
+
+### PS1 classic RPG Alundra finally hits PC as a cynical cash-in mired in accusations of generative AI use and creative theft
+Fri, 18 Dec 2026 13:28:00 +0000 — https://www.rockpapershotgun.com/ps1-classic-rpg-alundra-finally-hits-pc-as-a-cynical-cash-in-mired-in-accusations-of-generative-ai-use-and-creative-theft
+
+Venerable PS1 RPG Alundra, one of my own childhood favourites, is being re-released on Steam with some updated graphics and controls. Except... Except that the people behind the PC remaster aren't original creators Matrix Corporation, and don't seem to have been in touch with publishers Sony. The project's screens are riddled with graphical errors such as characters appearing on top of fences and walls, together with weirdly upscaled, smoothed-out portraits; predictably, they've attracted accusations of generative AI use. The developers, meanwhile, are on the warpath in the Steam forums, deleting posts accusing them of running a slopcomp port or asking about their links to Alundra's creators. The whole thing feels like an obvious case of pouncing on an old gem and bolting together an unofficial remaster to cash in on the nostalgia. Read more
+
+### Paradox reportedly tell staff genAI use is a "company direction" rather than a "personal choice" in what sounds like the most boneheaded presentation ever given
+Fri, 18 Dec 2026 12:15:00 +0000 — https://www.rockpapershotgun.com/paradox-reportedly-tell-staff-genai-use-is-a-company-direction-rather-than-a-personal-choice-in-what-sounds-like-the-most-boneheaded-presentation-ever-given
+
+Well, that's bound to have done it. The 'Oh for Pete's sake Paradox'ometer, strained at various points over the years by underdelivering expansions and crappy management-level decision making from the company behind Crusader Kings , might finally be broken. I'm planning to verify the damage in a bit, but first I've got to relay to you the contents of this Vertical Slice report, on the strategy game publishers' internal approach to using generative AI, that seems all but certain to have pushed the poor machine over the edge. Read more
+
+### Star Wars: Galactic Racer let me finally live my dream of driving intergalactic junk heaps
+Fri, 18 Dec 2026 12:00:20 +0000 — https://www.rockpapershotgun.com/star-wars-galactic-racer-let-me-finally-live-my-dream-of-driving-intergalactic-junk-heaps
+
+A long time ago in a galaxy far, far away, some absolute crocks are smashing into each other for their pilots' respective space clout. It's Star Wars: Galactic Racer ! Read more
+
+### Denshattack's biggest update in months adds Rhythm Showdown mode, a musical note-matcher based on the campaign's Guitar Hero tribute level
+Fri, 18 Dec 2026 11:31:10 +0000 — https://www.rockpapershotgun.com/denshattacks-biggest-update-in-months-adds-rhythm-showdown-mode-a-musical-note-matcher-based-on-the-campaigns-guitar-hero-tribute-level
+
+Fresh off its thumping RPS Advent Calendar success &ndash; eighth from top, hell yeah &ndash; stunty train-flipper Denshattack has given itself the Christmas pressie of its first major update since September. It&rsquo;s a nice one too, expanding - into a full standalone mode - one of the game&rsquo;s most memorable story stages, a gleefully bonkers Guitar Hero pastiche in which you plough your locomotive though shining note markers in time with a beat. Read more
 
 ### Dave the Diver is getting official mod support in 2027, though the chaser to that shot is the Like a Dragon and Godzilla DLCs being delisted this month
 Fri, 18 Dec 2026 08:01:00 +0000 — https://www.rockpapershotgun.com/dave-the-diver-is-getting-official-mod-support-in-2027-though-the-chaser-to-that-shot-is-the-like-a-dragon-and-godzilla-dlcs-being-delisted-this-month
@@ -486,44 +526,4 @@ Stranger Than Heaven , that game which has Tupac Shakur's face in it for reasons
 Thu, 17 Dec 2026 15:31:10 +0000 — https://www.rockpapershotgun.com/undertale-and-spelunky-engine-builders-gamemaker-lay-off-staff-citing-need-to-change-our-business-model
 
 YoYoGames, the company behind GameMaker, have announced an unspecified number of layoffs across the team who work on the game creation tool which provided the foundation for the likes of Undertale , Spelunky , and Hyper Light Drifter . The company say this bout of restructuring comes from a need to rethink their business model and, as is often said in these sorts of situations, set the firm up for a "more sustainable future". Read more
-
-### Creative Assembly finally give Total War: Warhammer 40,000's riskiest, sneakiest faction the Eldar a proper video showing
-Thu, 17 Dec 2026 13:30:00 +0000 — https://www.rockpapershotgun.com/creative-assembly-finally-give-total-war-warhammer-40000s-riskiest-sneakiest-faction-the-eldar-a-proper-video-showing
-
-Creative Assembly have given us our first proper look at Total War: Warhammer 40,000 's Eldar or *grits teeth* Aeldari faction, and to nobody's surprise, the elven coneheads are a bunch of vicious, slippery spooks - never happier than when portalling in from an unguarded angle, or just pounding you to paste with their telekinetically guided artillery. Read more
-
-### Marathon's getting a free starter edition next year, as Bungie continue trying to make it easier to get your mates into running
-Thu, 17 Dec 2026 12:49:50 +0000 — https://www.rockpapershotgun.com/marathons-getting-a-free-starter-edition-next-year-as-bungie-continue-trying-to-make-it-easier-to-get-your-mates-into-running
-
-Marathon will be getting a trimmed back free version in March 2027, as Bungie carry on trying to juice up its player numbers by making the shooter a more attractive proposition for groups of friends. March'll generally be a big month for Marathon , with an update dubbed Evolved set to bring a new zone and changes to progression. Read more
-
-### The Long Dark 2's new fire system is a cut above most survival games, and I already adore it even though it's going to get me killed
-Thu, 17 Dec 2026 12:30:00 +0000 — https://www.rockpapershotgun.com/the-long-dark-2s-new-fire-system-is-a-cut-above-most-survival-games-and-i-already-adore-it-even-though-its-going-to-get-me-killed
-
-The Long Dark developers Hinterland have released the first chunky in-game footage of their survival sim sequel, Blackfrost: The Long Dark 2. Echoing the original game's mood-establishing Kickstarter videos, the new 20 minute trailer is all about the art and science and peril of building a fire. It also introduces us to the Columbia Basin, a 36 square kilometre expanse of forests and abandoned buildings, which apparently lies on the frontier of Blackfrost's gameworld. It's the first area you'll visit when The Long Dark 2 launches into Steam early access in 2027. Read more
-
-### Nothing in 2026 reignited my appreciation for play like the train acrobatics of Denshattack
-Thu, 17 Dec 2026 12:00:10 +0000 — https://www.rockpapershotgun.com/nothing-in-2026-reignited-my-appreciation-for-play-like-the-train-acrobatics-of-denshattack
-
-This next door slides open sideways, perfectly timed to the second and with a strangely keen, almost affectionate sense of mechanical fidelity. Truly, this is a place for those who appreciate a good Limited Express. You like it? Same. Nothing lifts the spirits like the rumble of passing track. Now, grab that handrail while we bust some some 720 Impossibles. It's Denshattack! Read more
-
-### Over 160 devs at Hardspace: Shipbreaker makers Blackbird Interactive unionise to "solidify and protect" the studio's "employee first ideals"
-Thu, 17 Dec 2026 11:31:20 +0000 — https://www.rockpapershotgun.com/over-160-devs-at-hardspace-shipbreaker-makers-blackbird-interactive-unionise-to-solidify-and-protect-the-studios-employee-first-ideals
-
-More than 160 workers at Hardspace: Shipbreaker studio Blackbird Interactive have unionised with the CWA (Communications Workers of America) Canada, in a move the staff have outlined is largely about ensuring the worker-friendly practices the company have developed stay in place going forwards. Read more
-
-### New indie FPS Standard Procedures combines the grit of Rainbow Six with the physics-driven silliness of Big Walk
-Thu, 17 Dec 2026 11:00:00 +0000 — https://www.rockpapershotgun.com/new-indie-fps-standard-procedures-combines-the-grit-of-rainbow-six-with-the-physics-driven-silliness-of-big-walk
-
-I remember the first time I realised I could dual-wield claw hammers in Standard Procedures. "HOO BOY," I bellowed, extending my fists and swinging them in wobbly figures of eight. "NOW WE'RE COOKING WITH CHARCOAL." I took a running jump through a hole in a wall, smashed my head against the bricks and fell down unconscious. I got my vision back just in time to watch a punctured kerosene cylinder spin across the hall and explode in my face. Read more
-
-### Avoid sloppy unofficial GTA 6 ports, Nexus Mods advise those keen to add their own twists to Rockstar's crimsim as foundations for modding the real deal are laid
-Thu, 17 Dec 2026 10:26:00 +0000 — https://www.rockpapershotgun.com/avoid-sloppy-unofficial-gta-6-ports-nexus-mods-advise-those-keen-to-add-their-own-twists-to-rockstars-crimsim-as-foundations-for-modding-the-real-deal-are-laid
-
-Nexus Mods have pulled the cover off the page where works for GTA 6 will pile up on their site once its PC port arrives. Said official port remains dateless as of now, so I could very easily make the same joke I did when The Elder Scrolls 6's Nexus Mods page arrived last month . However, Nexus Mods have beefed the announcement up a bit by taking the opportunity to make clear that their stance on the unofficial GTA 6 PC ports which began to be worked on following a console file leak not too long ago. Unsurprisingly, they'll be sticking to hosting mods for the proper version. Read more
-
-### The Playdate is being restocked, relaunched and, unlike most hardware, reducing its price, while getting eight new games in 'Season Zero'
-Wed, 16 Dec 2026 19:00:00 +0000 — https://www.rockpapershotgun.com/the-playdate-is-being-restocked-relaunched-and-unlike-most-hardware-reducing-its-price-while-getting-eight-new-games-in-season-zero
-
-I can't believe that I just wrote that the price of a piece of tech has lowered, but it's the truth. Crank-featuring handheld console Playdate creators Panic have announced, through a very cute promotional video , that the Playdate will be restocked and now be $199/&pound;179, rather than the $229/&pound;200 it was previously. This will also be paired with free shipping within the US alongside a physical New York pop-up, as well as free shipping in the EU 'later' once European warehouses can be stocked; both this reduced price and free shipping are made possible thanks to a partnership with Teenage Engineering, who also helped manufacture the Playdate in the first place. Read more
 
