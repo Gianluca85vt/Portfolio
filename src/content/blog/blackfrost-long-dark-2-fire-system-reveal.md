@@ -37,6 +37,11 @@ shot-by-shot detail from the people who sat through it.
 
 ## A campfire is the cheapest beautiful shot in games
 
+<figure>
+  <img src="/img/blog/blackfrost-long-dark-2-fire-system-reveal/shot-02.jpg" loading="lazy" width="1440" height="810" alt="" />
+  <figcaption>Hinterland Studio, via the official BLACKFROST: The Long Dark 2 Steam page</figcaption>
+</figure>
+
 A fire in a dark boreal forest is the most efficient thing an environment team
 can put on screen. One light source. Hard falloff. Everything past about four
 metres goes black, so nothing past about four metres has to be finished. A
