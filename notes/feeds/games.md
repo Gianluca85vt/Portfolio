@@ -1,6 +1,11 @@
-# Games — harvested 2026-12-17T18:38:21.055Z
+# Games — harvested 2026-12-18T10:48:19.995Z
 
 ## Eurogamer
+
+### Guild Wars 3's fourth and final playable species has been revealed, and it's an entirely new addition to the series
+Fri, 18 Dec 2026 09:17:10 +0000 — https://www.eurogamer.net/guild-wars-3-fourth-species-revealed-vahti
+
+The fourth and final playable species coming to Guild Wars 3 at launch has been revealed, as the build up to the upcoming MMO has started to pick up steam. Read more
 
 ### Following the reveal of Injustice 3, fighting game players are reminiscing about the series' best - and wackiest - moments
 Thu, 17 Dec 2026 17:27:30 +0000 — https://www.eurogamer.net/injustice-3-fighting-game-players-look-back-at-series
@@ -57,12 +62,12 @@ Wed, 16 Dec 2026 17:34:30 +0000 — https://www.eurogamer.net/game-awards-star-w
 
 Star Wars: Knights of the Old Republic Remake made a dramatic return at this year's The Game Awards show, but the long-awaited game's big re-re-reveal didn't quite go as planned. A leak before the livestream almost derailed Saber Interactive's trailer slot, and reportedly had event organiser Geoff Keighley asking for payment. Read more
 
-### 11 years later, Star Citizen spin-off Squadron 42 gets a release date, but it's struggling to hide its age
-Wed, 16 Dec 2026 16:56:40 +0000 — https://www.eurogamer.net/star-citizen-squadron-42-release-date-hollywood-actors
-
-Squadron 42 finally has a release date. This is the star-studded single-player Star Citizen spin-off we've been waiting for, in some form, for more than a decade . The one with all the Hollywood actors in. The one that's supposed to sell the dramatic potential of Star Citizen's all-encompassing space game technology in an exciting, directed way. Read more
-
 ## GamesIndustry.biz
+
+### The Game Awards 2026 attracts 205m global livestreams, up 20% from last year's figures
+Fri, 18 Dec 2026 09:22:40 +0000 — https://www.gamesindustry.biz/the-game-awards-2026-attracts-205-million-global-livestreams-up-20-from-last-years-figures
+
+The Game Awards 2026 broke viewership records once again, attracting 205 milllion global livestreams representing an increase of 20% over last year. Read more
 
 ### GTA 6 stole the most players from Minecraft
 Thu, 17 Dec 2026 17:51:10 +0000 — https://www.gamesindustry.biz/gta-6-stole-the-most-players-from-minecraft
@@ -119,16 +124,26 @@ Wed, 16 Dec 2026 16:05:00 +0000 — https://www.gamesindustry.biz/electronic-art
 
 Saudi Arabia's Public Investment Fund (PIF) has announced that Electronic Arts will be added to Savvy Entertainment's portfolio of companies, alongside the mobile firm Scopely and the esports-focused ESL FaceIt Group. Savvy Entertainment is the newly announced name for Savvy Games Group, a subsidiary of the PIF. Read more
 
-### GameDiscoverCo: Witcher 4, Star Wars: KOTOR, and other existing brands experienced most impact from The Game Awards
-Wed, 16 Dec 2026 14:40:10 +0000 — https://www.gamesindustry.biz/gamediscoverco-witcher-4-star-wars-kotor-and-other-existing-brands-experienced-most-impact-from-the-game-awards
-
-The Witcher 4 saw the most impact at The Game Awards this year according to GameDiscoverCo data, in a lineup dominated by existing IPs with sequels, expansions, and DLC. Read more
-
 ## VG247
 
 _Nothing in the last 48 hours._
 
 ## Push Square
+
+### Ace Combat 8 PS5 Demo Lets You Sample One of 2026 s Best Games for Free
+Fri, 18 Dec 2026 10:15:00 GMT — https://www.pushsquare.com/news/2026/12/ace-combat-8-ps5-demo-lets-you-sample-one-of-2026s-best-games-for-free
+
+Cleared for takeoff. In a fantastic year for games, Ace Combat 8: Wings of Theve is among the best, though it still feels like it hasn't quite cut through as much as it deserves. It's the fastest-selling entry in Bandai Namco's historic fighter jet action series, but clearly the publisher wants to get it into more players' hands as it has just released a playable demo on PS Store . Read the full article on pushsquare.com
+
+### PS5 s Massive 2027 Hyped in 2-Minute Montage Trailer
+Fri, 18 Dec 2026 01:00:00 GMT — https://www.pushsquare.com/news/2026/12/ps5s-massive-2027-hyped-in-2-minute-montage-trailer
+
+A big year ahead. Sony’s released a two-minute hype trailer for what’s already shaping up to be another packed year of PS5 games. The trailer spotlights a dozen or so different titles, from both first-party and third-party, and will presumably run as ad roll over the holiday period. Read the full article on pushsquare.com
+
+### Sony CEO Says Human Stories Are Key to PlayStation s Success
+Thu, 17 Dec 2026 20:00:00 GMT — https://www.pushsquare.com/news/2026/12/sony-ceo-says-human-stories-are-key-to-playstations-success
+
+"Think about why publishers keep bringing their major titles". Sony famously convinced the industry’s biggest publishers to join its PS1 project by treating them like rockstars, a lesson it learned from sister subsidiary Sony Music. And in an investors interview , CEO Hiroki Totoki has hinted that human relationships remain at the very core of its gaming business, as it continues to work hard to covet the industry’s biggest names for its consoles. Read the full article on pushsquare.com
 
 ### There Has to Be Something Special : Sony CEO Seems Open-Minded But Sceptical of AI
 Thu, 17 Dec 2026 18:30:00 GMT — https://www.pushsquare.com/news/2026/12/there-has-to-be-something-special-sony-ceo-seems-open-minded-but-sceptical-of-ai
@@ -175,22 +190,17 @@ Thu, 17 Dec 2026 00:00:00 GMT — https://www.pushsquare.com/news/2026/12/mega-m
 
 That's mega, man. Mega Man: Dual Override will release on 23rd April for both the PS5 and PS4, with pre-orders open now on the PS Store . Physical versions will also be available for the PS5. A new trailer , embedded below, features almost three minutes of new gameplay – introducing a clutch of new bosses, like Sand Woman and Build Men. Read the full article on pushsquare.com
 
-### Bungie s Next Step in Saving Marathon Is to Make it Free-to-Play, Kind Of
-Wed, 16 Dec 2026 18:30:00 GMT — https://www.pushsquare.com/news/2026/12/bungies-next-step-in-saving-marathon-is-to-make-it-free-to-play-kind-of
-
-New edition releases in March. Having wrestled back a decent number of players with a free week and new PvE modes , Marathon finds itself in a slightly better spot — but more work has to be done if Bungie wants its shooter to survive long-term. And so the developer's revealed the 'Free Starter Edition', which is launching in March 2027, alongside Marathon's major 'Evolved' update. Read the full article on pushsquare.com
-
-### Silver Palace Tops 11 Million Downloads, Showers Players in Free Pulls
-Wed, 16 Dec 2026 17:30:00 GMT — https://www.pushsquare.com/news/2026/12/silver-palace-tops-11-million-downloads-showers-players-in-free-pulls
-
-A successful first day. As a subtle reminder of how big these free-to-play RPGs are, Silver Palace has now topped 11 million downloads across PS5, PC, and mobile. That’s within its first 24-ish hours. The detective game, which blends fairytales with Sherlock Holmes-style deduction, has got off to the strongest possible start, then. It’s been helped by some great character designs and strong marketing. Read the full article on pushsquare.com
-
-### Review: Professor Layton and the New World of Steam (PS5) - An Uneven But Enjoyable Puzzler
-Wed, 16 Dec 2026 17:00:00 GMT — https://www.pushsquare.com/reviews/ps5/professor-layton-and-the-new-world-of-steam
-
-The Ballad of Laytony. Professor Layton and the New World of Steam is the first mainline entry in the long running series for over a decade and the first ever to appear on a PlayStation console. Previous experience with the series is not a prerequisite to enjoying the game, but whether you enjoy it at all will largely come down to what you expect from it. Read the full article on pushsquare.com
-
 ## Game Developer
+
+### Report: Head of Halo Studios Pierre Hintze is departing the company
+Thu, 17 Dec 2026 19:45:00 GMT — https://www.gamedeveloper.com/console/report-head-of-halo-studios-pierre-hintze-is-departing-the-company
+
+Hintze is reportedly being replaced by Halo Studios executive producer Damon Conn and director of operations Angela Hession.
+
+### Myst creator Rand Miller retires, Cyan Worlds taps new CEO
+Thu, 17 Dec 2026 19:01:00 GMT — https://www.gamedeveloper.com/business/myst-creator-rand-miller-retires-cyan-worlds-taps-new-ceo
+
+Rand co-founded the company in 1987 and has been its CEO ever since.
 
 ### GameMaker restructures, lays off undisclosed number of staff
 Thu, 17 Dec 2026 17:31:00 GMT — https://www.gamedeveloper.com/business/gamemaker-restructures-lays-off-undisclosed-number-of-staff
@@ -227,12 +237,12 @@ Wed, 16 Dec 2026 17:09:02 GMT — https://www.gamedeveloper.com/business/saudi-a
 
 EA CEO Andrew Wilson will be in charge of the merged company, now called Savvy Entertainment.
 
-### 'If you’re a minority or a woman, they've got chainsaws out' Saros lead actor says harassment may halt his work in games
-Tue, 15 Dec 2026 19:10:07 GMT — https://www.gamedeveloper.com/console/saros-actor-rahul-kohli-suggests-he-may-never-act-in-video-games-again-if-you-re-a-minority-or-a-woman-they-ve-got-chainsaws-out-
-
-Actor Rahul Kohli states that the community response to his casting in Housemarque's latest title has made him reconsider acting in video games.
-
 ## VGC
+
+### Sony president and CEO says there s no need to aggressively push PS6 yet, as memory shortages continue to raise costs
+Fri, 18 Dec 2026 09:55:17 +0000 — https://www.videogameschronicle.com/news/sony-president-and-ceo-says-theres-no-need-to-aggressively-push-ps6-yet-as-memory-shortages-continue-to-raise-costs/
+
+We’d like to take players’ feedback into account as we consider what to do" Source
 
 ### GTA 6: Secret fishing lure, Candy Fish location
 Thu, 17 Dec 2026 16:14:19 +0000 — https://www.videogameschronicle.com/guide/gta-6-secret-fishing-lure-candy-fish-location/
@@ -279,66 +289,81 @@ Wed, 16 Dec 2026 11:30:02 +0000 — https://www.videogameschronicle.com/guide/gt
 
 Everything you need to complete the retro Vice City easter egg in Grand Theft Auto 6… Source
 
-### GTA 6 Chapter 2 Mission List: Every Mission in Order Point Of No Return
-Wed, 16 Dec 2026 11:00:39 +0000 — https://www.videogameschronicle.com/guide/gta-6-chapter-2-mission-list/
-
-How many missions are in GTA 6 Chapter 2? Source
-
 ## Polygon
 
-### Should Lucia accept the steroids during 'Making Gainz' in GTA 6?
-Thu, 17 Dec 2026 18:36:32 GMT — https://www.polygon.com/gta-6-making-gainz-steroids-accept-or-refuse/
+### Palworld Has Been Indefinitely Removed from the Epic Games Store Ahead of Fortnite Collab
+Fri, 18 Dec 2026 10:44:06 GMT — https://www.polygon.com/palworld-epic-games-store-removed-fortnite-skin-delayed/
 
-Whether Lucia accepts or refuses the steroids in Grand Theft Auto 6 is a difficult decision; what if it locks you from ever reaching strength level 5? During the "Making Gainz" training sessions, you must accept or refuse steroids two times, and you won't have time to mull it over.
+Pocketpair's open-world survival game Palworld became incredibly popular when it launched in early access in 2024. Now that it's fully launched, it continues to thrive, and it has claimed the top spot as the most-played single-player game on Steam this year. Palworld was released on the Epic Games Store on Dec. 15 ahead of a Fortnite collaboration. To promote the launch on its platform, Epic Games promised the Depresso skin in Fortnite to anyone who purchased Palworld on the Epic Games Store.
 
-### Life Is Strange’s Spiritual Successor Officially Lands a TV Show
-Thu, 17 Dec 2026 18:25:35 GMT — https://www.polygon.com/lost-records-bloom-and-rage-tv-show-announced-life-is-strange-dont-nod/
+### The Batman Star and Director Officially Team Up Again for Cult 1980s Sci-Fi Horror Remake
+Fri, 18 Dec 2026 10:36:25 GMT — https://www.polygon.com/robert-pattinson-matt-reeves-the-hidden-remake-sci-fi-horror/
 
-If Don't Nod had a nickel for every time a game it created received a TV adaptation, the studio would have two nickels. Which isn't a lot, but it's weird it happened twice. The studio best known for creating the Life Is Strange series has announced an adaptation of its 2025 game Lost Records: Bloom & Rage . This comes on the heels of Life Is Strange itself also receiving a live-action adaptation at Amazon .
+Robert Pattinson is set to play the new James Bond , but the Hollywood star already has other projects on the horizon. The latest is a remake of the 1987 sci-fi horror The Hidden, which he's set to coproduce with Matt Reeves, his director on 2022's The Batman and 2028's The Batman: Part II .
 
-### Steven Spielberg's Sci-Fi Box Office Flop Gets a Second Life as an Awards Contender
-Thu, 17 Dec 2026 18:01:18 GMT — https://www.polygon.com/2026-screen-awards-nominees/
+### 'Dune 3' Glossary: Gholas, Face Dancers, and Stone Burners Explained
+Fri, 18 Dec 2026 09:01:17 GMT — https://www.polygon.com/dune-3-glossary-ghola-face-dancer-bene-tleilax-stone-burner/
 
-Disclosure Day , the much anticipated — at least here at Polygon! — return to science-fiction for Steven Spielberg, was sadly not a return to blockbuster box-office domination for the 79-year-old Jaws director; the alien encounter movie only made $247 million worldwide, and half of that in the states. But thanks to a mind-boggling kinetic performance from Emily Blunt, Disclosure Day appears to be bouncing back this awards season. Blunt has scored a number of lead actress awards, including in the Screen Awards, which Polygon has voted on for its second annual edition.
+Frank Herbert crafted an extremely complex world in his 1965 novel Dune , and it only got stranger in his 1969 sequel, Dune Messiah . If you’ve watched the first two films in Denis Villeneuve’s Dune trilogy, you’re already familiar with the Bene Gesserit, Fremen, and the power of spice, but Dune: Part Three introduces several new concepts and factions with little explanation. If you’re confused, we can offer more perspective from the books.
 
-### Sega’s Massive Like a Dragon Spinoff Is Officially Playable Now Ahead of 2027 Release
-Thu, 17 Dec 2026 17:52:58 GMT — https://www.polygon.com/stranger-than-heaven-playable-prologue-released/
+### Jurassic World Director Officially Tackles Attack on Titan Movie
+Thu, 17 Dec 2026 22:21:34 GMT — https://www.polygon.com/attack-on-titan-movie-news-jurassic-world-director/
 
-Ahead of its release next year, the new game from the team behind the Yakuza series just received a demo. RGG Studio released a prologue for Stranger Than Heaven on PlayStation 5 and Xbox Series, letting players try the game’s opening hours, which are set in 1915 Kokura, Japan. Those who play the demo will have their progress transferred to the full game when it launches on Jan. 15, 2027. They'll also receive the exclusive "Bamboo Bokuto" weapon.
+Warner Bros.' plan to turn Attack on Titan , the post-apocalyptic dark- fantasy series created by Hajime Isayama, into a live-action movie just moved one step closer to reality. Oscar-nominated director J.A. Bayona is set to direct and produce an Attack on Titan movie for Western audiences, Deadline reported Thursday.
 
-### Lucasfilm Quietly Pushes Star Wars Andor Prequel Back to 2028
-Thu, 17 Dec 2026 17:35:36 GMT — https://www.polygon.com/star-wars-andor-prequel-delayed-to-2028/
+### Marvel's Baldur's Gate 3 Alternative Is Basically Free on Steam Right Now
+Thu, 17 Dec 2026 21:33:14 GMT — https://www.polygon.com/marvels-midnight-suns-discount-steam-xbox/
 
-Though we doubt we'll ever see another Star Wars show quite like Tony Gilroy's Andor , Lucasfilm Publishing's Reign of the Empire trilogy—which follows key leaders of the growing Rebellion, including Mon Mothma, Saw Gerrera, and Bail Organa—has so far come close to capturing, to capturing the brutal, suffocating reality of life under Imperial rule.
+As Larian Studios developed Baldur’s Gate 3 , the team baked a lot of personality into its cast of complex characters. Players had a terrific time getting to know them, especially Astarion . The interplay between the memorable leads and the player agency were major reasons to keep adventuring, especially as the world expanded.
 
-### These GTA 6 Fans Swear The Game Abuses Lucia More Than Jason
-Thu, 17 Dec 2026 17:30:18 GMT — https://www.polygon.com/gta-6-lucia-theory-explained/
+### A Near-Perfect Zombie Classic Is About to Leave Streaming
+Thu, 17 Dec 2026 20:52:29 GMT — https://www.polygon.com/train-to-busan-leaving-peacock-december-2026/
 
-Grand Theft Auto 6 is basically a chaos simulator for protagonists Jason and Lucia . Rockstar's open-world game is a sandbox with so many intertwining systems that players can never fully predict how a situation might go haywire . Even within that powder keg of a starting point, there's a growing contingent of GTA 6 fans who have become convinced the stakes are not the same for Jason and Lucia. These players are so certain that the game has it out for Lucia that they've coined a term for the phenomenon: the Lucia theory.
+Zombie movies have been having a comeback, with 28 Years Later and its follow-ups proving the undead still have plenty of bite. Most of the genre conversation in the U.S. still circles Danny Boyle's films, George Romero's Night of the Living Dead and Dawn of the Dead duo, and The Walking Dead . That leaves one of the best entries of the century easy to miss, a Korean thriller that packs more heart, tension and dread into a single train than most franchises manage in a dozen films.
 
-### Keanu Reeves Teases His Cyberpunk 2077 Comeback, ‘It’s Going to Be F***ing Good’
-Thu, 17 Dec 2026 17:23:55 GMT — https://www.polygon.com/keanu-reeves-cybperunk-night-city-stories-johnny-silverhand-return/
+### 5 Funniest ‘Far Side’ Comics About the Meaning of Life
+Thu, 17 Dec 2026 20:05:18 GMT — https://www.polygon.com/best-far-side-comics-about-the-meaning-of-life/
 
-As revealed at The Game Awards , CD Projekt Red's Cyberpunk franchise is getting a second animated series. Cyberpunk: Night City Stories is an eight-episode anthology series set to be released on Netflix in 2027. As an anthology, the show will tell stories from across the Cyberpunk world, including some before Cyberpunk 2077 takes place. One episode will focus entirely on rock star Johnny Silverhand, with Keanu Reeves set to reprise his role from the game. According to the actor, his return is going to be worth the wait.
+If I were forced to find the meaning of life in a daily newspaper comic strip, the first ongoing series I’d probably consult would be Calvin and Hobbes . Although Calvin was only six years old, Bill Watterson infused the boy with a deep thoughtfulness and insight that sometimes wrestled with the biggest questions about life, including its very meaning.
 
-### After 3 Hours, Clutch Isn’t Quite the Forza Horizon Replacement We Expected Yet
-Thu, 17 Dec 2026 17:21:06 GMT — https://www.polygon.com/clutch-hands-on-preview/
+### Steam's Winter Sale Is Live With the Last Good PC Gaming Sale of 2026
+Thu, 17 Dec 2026 19:53:38 GMT — https://www.polygon.com/steam-winter-sale-best-discounts-price-cut-goty-game-picks/
 
-With a series as successful as Forza Horizon , there’s not much need to change. Developer Playground Games has found consistency repeating its winning open-world driving formula in new locations every few years. But a little competition is healthy every now and then to keep a series from stalling out. In that way, Clutch might just be the friendly rival Forza has always needed.
+You didn't think Valve was going to end 2026 without one last jab at your wallet, did you? The company behind the leading PC gaming platform has officially launched its final seasonal sale of the year, and it's as packed as ever. And unlike at other times of the year, the Steam Winter Sale includes a wide variety of Game of the Year contenders — so users can save on the cream of the gaming crop .
 
-### All Cheat Codes in GTA 6
-Thu, 17 Dec 2026 17:08:20 GMT — https://www.polygon.com/gta-6-cheat-codes-list-unlock/
+### ‘Avengers: Doomsday’ Couldn’t Break Doctor Doom’s 30-Year Movie Curse
+Thu, 17 Dec 2026 19:32:40 GMT — https://www.polygon.com/avengers-doomsday-doctor-doom-fantastic-four-live-action-movie-curse/
 
-The best part about any Grand Theft Auto game is the cheats , and Grand Theft Auto 6 delivers on that front. Rockstar's latest includes a whole mess of password-protected secrets that will really let you have some fun in Vice City. You'll have to work for them, though. GTA 6 's cheats are deeply hidden, and will require you to jump through a few hoops to start using them.
+For decades, the prevailing wisdom in Hollywood has been that the Fantastic Four are cursed on the big screen. From Roger Corman’s infamous unreleased 1994 feature to the uneven 2000s duology and Josh Trank’s disastrous 2015 reboot , Marvel’s First Family just couldn’t seem to catch a break. It’s been an easy narrative to buy into until you stop focusing on the heroes themselves and start looking at the villain.
 
-### When to Take a Bathroom Break During 'Avengers: Doomsday' Without Missing Anything Big
-Thu, 17 Dec 2026 17:00:18 GMT — https://www.polygon.com/avengers-doomsdays-funniest-joke-is-your-cue-to-use-the-restroom/
+### What Is Battleworld? Avengers: Doomsday’s Patchwork Planet Explained
+Thu, 17 Dec 2026 19:01:23 GMT — https://www.polygon.com/avengers-doomsdaywhat-is-battleworld-secret-wars-comics/
 
-My favorite thing to do when I go to a movie theater is to sit down with the largest possible Diet Coke I can get my hands on. No snacks. No candy. No popcorn. (But I will not turn you down if you offer me any of the above.) More often than not, I make the mistake of slurping down all of that sugar-free, caffeinated goodness by the time the previews end. Within 90 minutes, I’m dashing out to go to the bathroom.
+Avengers: Doomsday is finally giving one of Marvel Comics' most consequential storylines the chance to shine on the big screen. Needless to say, major spoilers for the movie follow. The film's final scene offers our first look at the MCU’s version of Battleworld, a massive patchwork planet assembled from the fragments of various realities. Fans of Jonathan Hickman's Secret Wars will recognize the concept right away, even if the specific geography on-screen suggests Marvel is remaking the rules to fit its own continuity.
 
 ## PC Gamer
 
-### A notorious puzzle stumped this roguelike's community for seven years, then it was solved using AI: 'It's like running a marathon 90% of the way and then I pick you up with a golf cart'
+### 6 underappreciated games to buy in the Steam Winter Sale
+Fri, 18 Dec 2026 00:27:20 +0000 — https://www.pcgamer.com/games/6-underappreciated-games-to-buy-in-the-steam-winter-sale/
+
+At the bottom of this article, you'll find a list of all the 2026 PC Gamer Game of the Year Award winners that are on sale during this year's Steam Winter Sale. Before we get to that, though, some of the PC Gamer staff have picked a few less-obvious games to consider stuffing into your virtual shopping cart this year. Hop down to the comments and let us know what other deep cuts you think everyone should pick up while the games are cheap. (Image credit: Spytihněv) (Image credit: rundisc) (Image credit: 2 Left Thumbs) (Image credit: Terri, Dose, Kitty, JW) (Image credit: Sega) (Image credit: Crate Entertainment) 2026 PC Gamer Game of the Year Awards winners on sale Slay the Spire 2 ($19.99, 20% off on Steam ) Fields of Mistria ($11.19, 20% off on Steam ) Queen's Domain ($15.99, 20% off on Steam ) Onimusha: Way of the Sword ($55.99, 20% off on Steam ) Star Wars: Zero Company ($34.99, 30% off on Steam ) Mina the Hollower ($15.99, 20% off on Steam ) Endless Legend 2 ($24.99, 50% off on Steam ) Esoteric Ebb ($14.99, 40% off on Steam ) Resident Evil Requiem ($39.89, 43% off on Steam ) Dressmaker ($11.99, 20% off on Steam ) Sovereign Tower ($15.99, 20% off on Steam ) Enshrouded ($31.99, 20% off on Steam ) Big Walk ($14.99, 25% off on Steam ) Steam sale dates : When's the next event? Epic Store free games : What's free right now? Free PC games : The best freebies you can grab 2026 games : This year's upcoming releases Free Steam games : No purchase necessary ]]>
+
+### Paradox employees told to embrace AI or else: 'Be ready to show where AI is part of your work and to explain where it is not'
+Thu, 17 Dec 2026 21:04:26 +0000 — https://www.pcgamer.com/software/ai/paradox-employees-told-to-embrace-ai-or-else-be-ready-to-show-where-ai-is-part-of-your-work-and-to-explain-where-it-is-not/
+
+Paradox Interactive is making AI usage mandatory for all employees, according to a Vertical Slice report, and warned that there will be "consequences" for employees who don't get in line: "We will not let anyone opt out." The new Paradox policy was shared with employees during a town hall, which included a presentation slide viewed by the site and corroborated by multiple sources that said generative AI is "a company direction, not a personal choice." The slide not just sanctions the use of AI by Paradox employees, but goes as far as to say that Paradox workers will need to "be ready to show where AI is part of your work and to explain where it is not." Responding to employees who took the new marching orders as threatening, Serge de Gosson de Varennes, Paradox's vice president of data, analytics, and AI clarified in Paradox's Slack chat server that AI use would be treated as any other workplace expectation; he also acknowledged that "the tone landed badly" for some employees, which he said was "useful feedback," but added that "it would be dishonest not to make it clear that these expectations come with consequences." Understandably, some Paradox employees are not happy with the new mandate. One told Vertical Slice that the AI policy could be used "to deny promotions and pay bumps," while another said they know employees "who have asked Claude to just create absolutely useless stuff that is never implemented, just so there’s some token usage on their record." The use of gene
+
+### 'This is going to be a bloodbath': WoW: Forever's upcoming permadeath mode has players worried Blizzard is dropping it too early
+Thu, 17 Dec 2026 21:02:52 +0000 — https://www.pcgamer.com/games/world-of-warcraft/this-is-going-to-be-a-bloodbath-wow-forevers-upcoming-permadeath-mode-has-players-worried-blizzard-is-dropping-it-too-early/
+
+Blizzard has finally put a date on the launch of World of Warcraft: Forever's permadeath, or hardcore, ruleset. It's available for testing on the PTR right now, but will go live for everyone on February 4. Many people love the high-stakes that hardcore brings to the MMO, especially when you're someone who enjoys PvP. The constant threat of losing your entire character means certain activities are a much higher risk than normal, so Blizzard went through and tweaked some systems to give players a fighting chance. The changes mostly include disabling a variety of things that would be unfair, like paladins using the classic 'bubble Hearth' combo to go invulnerable with a shield and teleport to safety. PvP battlegrounds are out, and Duels to the Death are in—which requires both players to accept that only one person will survive the fight. Everything looks almost identical to the way hardcore was handled in previous WoW Classic iterations. But that hasn't convinced many players that WoW: Forever is ready for it yet. While I think the cheap jabs about the game being a beta are pretty unfair, I do agree that introducing a hardcore mode this early might be rough. "Oh god—with the spawn rates, this is going to be a bloodbath," one Reddit poster wrote. They're referring to WoW: Forever's tendency to surprise you with respawning enemies when the server swaps you to a new layer for population reasons. This is particularly noticeable whenever you're hanging out in highly-congested areas. 
+
+### The first 10 GTA 6 mods we want when it comes to PC
+Thu, 17 Dec 2026 19:28:13 +0000 — https://www.pcgamer.com/games/grand-theft-auto/gta-6-mods/
+
+We still have no real idea when GTA 6 is coming to PC , but when it finally does, everyone knows mods won't be far behind. Official mod support or no, modders always find a way to tinker and tamper with games—and I won't link anything here, but you may have seen that GTA 6 is already being modded on PC, even before the PC version is available. Just about everyone at PC Gamer who played or is still playing GTA 6 on console has enjoyed it a lot, but that doesn't mean we don't see some room for improvement. Here's the first 10 mods we hope to see when GTA 6 comes to PC. Fully unlocked cheats (Image credit: Rockstar) Weirdly, one of the biggest issues I have with GTA 6 didn't come into play until I rolled credits, which is when cheats became available. Sort o f. The cheats in GTA 6 are so weirdly restrictive that not only do you have to finish the main story to unlock them, you then have to unlock them individually by completing the challenges for each cheat. Want to spawn body armor? Complete 100 workouts in the main game first. Want to fast-forward time? Find 10 collectible watches first. What's more, you can't use these cheats in any save file that hasn't completed the main story, and once you activate a cheat—any cheat—you can no longer save your progress for that session. Buh? Forgive my language, but that's a load of hooey. If people want to play the game using cheats, they should be able to without having to beat the game first and then spending ages completing arbitrary c
+
+### A notorious puzzle stumped this roguelike's community for 7 years, then it was solved using AI: 'It's like running a marathon 90% of the way and then I pick you up with a golf cart'
 Thu, 17 Dec 2026 18:14:30 +0000 — https://www.pcgamer.com/games/roguelike/a-notorious-puzzle-stumped-this-roguelikes-community-for-seven-years-then-it-was-solved-using-ai-its-like-running-a-marathon-90-percent-of-the-way-and-then-i-pick-you-up-with-a-golf-cart/
 
 Noita , the 2020 roguelike where every pixel is simulated, is a game that's full of mysteries. Most of those mysteries boil down to saying "Ooh, what does this wand do?" before blowing yourself up. But others are much more involved. One of the most complex series of conundrums in Noita are its "Eye" puzzles, where patterns of pixel-y eyes can be found lining the walls in various locations. The patterns clearly represent some form of code. But figuring it out has proved tricky. So tricky, in fact, that the Noita community has spent years trying to solve it. The good news is, the puzzles now appear to have been solved. The, er, other news is—well, it's AI isn't it? It's always bloody AI now. The solution was detailed in a video by YouTuber Yapsome . I'm not going to give you the specifics, because the solution is preposterously complicated and my fingers would fall off trying to type it all out. But to give you the summary of the summary, each direction any given eye is looking represents a number from 1 to 4. These eyes are then separated into groups of three, from which point you [insert absurd cryptographic calculation process here]. This eventually reveals a bunch of philosophical sayings about knowledge and God, such as "What is more valuable? Gold or the knowledge to make gold? The knowledge to make gold, of course." It's truly wild, the kind of thing that would seem impossible for a person to solve, were it not the fact that it took a person to come up with it in the fir
@@ -346,7 +371,7 @@ Noita , the 2020 roguelike where every pixel is simulated, is a game that's full
 ### The Steam Winter Sale returns for 2026
 Thu, 17 Dec 2026 18:01:07 +0000 — https://www.pcgamer.com/games/steam-winter-sale-2026-live/
 
-It's December 17, and you know what that means—at least, you do if you've been following along with our always-fresh, never-frozen guide to Steam sale dates : That's right, the 2026 Steam Winter Sale is live! All due respect to GOG and Epic , but this is the big one: Discounts on thousands of games, some of them very deep, on the biggest PC gaming store on the planet. It's downright discounty! (That will make more sense once you've watched the video.) We'll be cooking up a list of recommended dealios to help you get the ball rolling, once the inevitable opening-bell crush dies down. In the meantime, don't forget that the start of the Steam Winter Sale also means that Steam Awards voting is open, so you can go cast your ballots for your faves. Winners will be announced on January 2. For more amusements while you wait, be sure to check out your Steam Replay: PC Gamer's Jody Macgregor warned earlier this week that it will "shame us with the number of hours we spent in idle and incremental games ," and hoo boy, he wasn't kidding: (Image credit: Steam) In my defense, this was for work. Mostly. You can't prove otherwise. A bigger-picture review of the year on Steam will be shared on December 29 with "a by-the-numbers look at 2026" on the platform: The most played games, top new releases, and "a closer look at what everyone on Steam seemed to be playing across all different genres and themes, as well as how they played those games and which ones stood out." The 2026 Steam Winter Sal
+It's December 17, and you know what that means—at least, you do if you've been following along with our always-fresh, never-frozen guide to Steam sale dates : That's right, the 2026 Steam Winter Sale is live! All due respect to GOG and Epic , but this is the big one: Discounts on thousands of games, some of them very deep, on the biggest PC gaming store on the planet. It's downright discounty! (That will make more sense once you've watched the video.) Do we have recommendations? Better believe it: Here's six underappreciated games marked down for the Steam Winter Sale , every one of them a guaranteed winner. Grim Dawn for $2.49? Damn , son! Also don't forget that the start of the Steam Winter Sale also means that Steam Awards voting is open, so you can go cast your ballots for your faves. Winners will be announced on January 2. For more amusements while you wait, be sure to check out your Steam Replay: PC Gamer's Jody Macgregor warned earlier this week that it will "shame us with the number of hours we spent in idle and incremental games ," and hoo boy, he wasn't kidding: (Image credit: Steam) In my defense, this was for work. Mostly. You can't prove otherwise. A bigger-picture review of the year on Steam will be shared on December 29 with "a by-the-numbers look at 2026" on the platform: The most played games, top new releases, and "a closer look at what everyone on Steam seemed to be playing across all different genres and themes, as well as how they played those games and w
 
 ### Phantom Blade Zero made me feel like a martial arts badass in a way few other games have—a panacea for any boss-battered soul
 Thu, 17 Dec 2026 18:00:00 +0000 — https://www.pcgamer.com/games/action/phantom-blade-zero-made-me-feel-like-a-martial-arts-badass-in-a-way-few-other-games-have-a-panacea-for-any-boss-battered-soul/
@@ -361,7 +386,7 @@ Thu, 17 Dec 2026 17:08:16 +0000 — https://www.pcgamer.com/movies-tv/matthew-me
 ### The Witcher 4 won't ignore the The Witcher 3's multiple endings: 'we have a solution to that'
 Thu, 17 Dec 2026 16:40:06 +0000 — https://www.pcgamer.com/games/the-witcher/the-witcher-4-wont-ignore-the-the-witcher-3s-multiple-endings-we-have-a-solution-to-that/
 
-The Witcher 4 is all about protagonist Ciri striking out on her own on the path as a professional monster hunter, inspired by her adoptive dad Geralt of Rivia. But if you've played its predecessor The Witcher 3: Wild Hunt , you may know that this is not necessarily the fate the game has in store for the errant heiress to Cintra's throne. There are multiple ways Ciri's story can conclude, and CD Projekt could only pick one of them as the canonical ending. At least, that's how things seemed . But according to The Witcher 4's game director Sebastian Kalemba, the sequel will not simply ignore the alternative conclusions to Wild Hunt. Speaking to PC Gamer's Joshua Wolens, Kalemba revealed the studio has a plan in mind to factor in The Witcher 3's branching endings. "We have many discussions about actually how to relate to endings. And we have a solution for that." Sadly, Kalemba wasn't willing to discuss exactly what this solution was. But he did infer that it's related to the conjunction of the spheres—a cataclysmic event that occurred 1,500 years before the events of the Witcher novels, and which returns in The Witcher 4's story. "When it comes to [The] Witcher 3 endings and conjunction, you cannot simply stop—or at least that's the state of their knowledge right? People living in this world—you cannot stop a cosmic event as a conjunction, and it will always come with cycles. And it was the most important motivator for forming Witchers at some point by mages, because [of the] mo
+The Witcher 4 is all about protagonist Ciri striking out on her own on the path as a professional monster hunter, inspired by her adoptive dad Geralt of Rivia. But if you've played its predecessor The Witcher 3: Wild Hunt , you may know that this is not necessarily the fate the game has in store for the errant heiress to Cintra's throne. There are multiple ways Ciri's story can conclude, and CD Projekt could only pick one of them as the canonical ending. At least, that's how things seemed . But according to The Witcher 4's game director Sebastian Kalemba, the sequel will not simply ignore the alternative conclusions to Wild Hunt. Speaking to PC Gamer's Joshua Wolens, Kalemba revealed the studio has a plan in mind to factor in The Witcher 3's branching endings: "We have many discussions about actually how to relate to endings. And we have a solution for that." Sadly, Kalemba wasn't willing to discuss exactly what this solution was. But he did suggest that it's related to the conjunction of the spheres—a cataclysmic event that occurred 1,500 years before the events of the Witcher novels, and which returns in The Witcher 4's story. "When it comes to [The] Witcher 3 endings and conjunction, you cannot simply stop—or at least that's the state of their knowledge right? People living in this world—you cannot stop a cosmic event as a conjunction, and it will always come with cycles. And it was the most important motivator for forming witchers at some point by mages, because [of the] 
 
 ### Over $200 million worth of stolen Nvidia chips recovered from the back of two trucks in California
 Thu, 17 Dec 2026 16:02:45 +0000 — https://www.pcgamer.com/hardware/over-usd200-million-worth-of-stolen-nvidia-chips-recovered-from-the-back-of-two-trucks-in-california/
@@ -378,27 +403,17 @@ Thu, 17 Dec 2026 15:14:58 +0000 — https://www.pcgamer.com/games/mmo/runescape-
 
 According to my 2026 Steam Replay , I spent fully 85% of my videogame year on one flavour of Linux machine or another. The reason is obvious: Linux is cool, possibly sexy, and simply everyone wants to be on it. Case in point: RuneScape, an MMO about exercising your free will questionably, now works through the official Jagex Linux launcher , currently in beta, and which has supported Old School RuneScape since earlier this year. Jagex launched RuneScape support twice: once quietly, once loudly. "We actually snuck this launcher out yesterday as part of a soft-launch to gauge its stability", wrote the studio on Tuesday. "We are pleased enough with how it’s running to officially launch it". The Linux launcher now has its own special button right there on the RuneScape 'Play' page , right next to Windows and macOS. As is common, Jagex has pretty much only tested this thing on Ubuntu, but it comes in a AppImage file, so unless you're running some exotic distro that doesn't support that format, you'll likely not run into problems running it. If you're unsure if your distro of choice supports AppImages, it almost certainly does. Nevertheless, Jagex has an FAQ up if you run into issues. Stop me if you've heard this one before, but if you happen to be a Linux user running Nvidia, specifically if you're on the Wayland display server protocol, you might run into some issues. Under those conditions, it might happen that RuneScape doesn't recognise that you actually, ah, have a GPU at all
 
-### Overwatch's ranked 6v6 role queue is proving to be a popular addition, as Aaron Keller reveals that 'around 15% of all play hours in Overwatch are now within this mode'
-Thu, 17 Dec 2026 13:33:34 +0000 — https://www.pcgamer.com/games/fps/overwatchs-ranked-6v6-role-queue-is-proving-to-be-a-popular-addition-as-aaron-keller-reveals-that-around-15-percent-of-all-play-hours-in-overwatch-are-now-within-this-mode/
-
-I am on record saying that I prefer 5v5 to 6v6 in Overwatch . It surprises me even still, but I just prefer the more structured fights that 5v5 offers and the fact that individual plays seem to matter more. This being said, I still love to jump into 6v6 regularly, and I was over the moon to hear about the return of my beloved 6v6 role queue . It's all part of an ongoing experiment orchestrated by Team 4 to figure out what the Overwatch playerbase wants. After realising that this game was big enough for 5v5 and 6v6, Team 4 has now begun trialling different kinds of modes. Whether that be open queue, where every player can pick whatever role they want, or role queue which sorts teams into two tanks, two DPS, and two supports (or some variation of that ). (Image credit: Blizzard Entertainment) And to no one's surprise, the recent 6v6 role queue test has gone very well. "I wanted to share some stats on our new role queue 6v6 competitive mini season," Aaron Keller, Overwatch's game director, says in a social media post . "Around 15% of all play hours in Overwatch are now within this mode, and 24% are in standard 5v5 ranked. What’s interesting (and surprising to me) is that unranked 6v6 open queue participation has barely moved. Hey all! I wanted to share some stats on our new Role Queue 6v6 Comp mini season.Around 15% of all play hours in OW are now within this mode and 24% are in standard 5v5 Ranked. What's interesting (and surprising to me) is that Unranked 6v6 OQ participation 
-
-### It’s not just you, some Windows updates are getting to 99% and failing this month
-Thu, 17 Dec 2026 12:43:33 +0000 — https://www.pcgamer.com/software/windows/its-not-just-you-some-windows-updates-are-getting-to-99-percent-and-failing-this-month/
-
-Ah, a classic problem. You've been sat for fifteen minutes waiting for your Windows update to go through; you just want to boot up Path of Exile 2 , but the update has taken you by surprise. It's mere minutes away, and suddenly, it fails. It turns out that has been happening to some users more often in the last month, and Microsoft now has a workaround. The problem originally started popping up with the KB5135566 build on December 8, and Microsoft says , 'Some Windows devices might repeatedly fail to install the December 2026 security update'. Apparently, some devices will successfully download the update only to be hit with error code 0x800f081f. Microsoft also says: "In some cases, installation might progress to 99% before failing. These devices had previously successfully installed the October 2026 preview update". Microsoft has confirmed it is working on resolving the problem that is triggering the error in a future Windows update. We don't yet have a timeline on when that update is due to arrive. However, if you've been stuck in Windows update hell, you should now be able to use the automatic repair system to push through the update. And if that doesn't work, you can click the Fix problems using Windows Update recovery option. This will take a while, as it will reinstall your current version of Windows, repairing system files while it does so. To do this, you: Click Start Then go to Settings Then System Find Recovery And click Fix problems using Windows Update , then Rei
-
-### Hinterland just released the first gameplay footage of The Long Dark 2, and building a fire looks so complicated that I'm definitely going to freeze to death
-Thu, 17 Dec 2026 12:41:30 +0000 — https://www.pcgamer.com/games/survival-crafting/hinterland-just-released-the-first-gameplay-footage-of-the-long-dark-2-and-building-a-fire-looks-so-complicated-that-im-definitely-going-to-freeze-to-death/
-
-Three years on since it announced Blackfrost: The Long Dark 2 , Hinterland Studio has finally shown off an extended chunk of gameplay for its highly anticipated survival sequel. Echoing how the original game was revealed, the twenty-minute showcase focuses almost exclusively on building a fire in the sequel's picturesque, frozen wilderness. And after watching it, I feel like I need to take some sort of degree in survivalism, because building a fire in The Long Dark 2 looks seriously complicated. The video takes us through the step-by-step process of fire construction in the sequel, which is set five years after the first game in an even colder post-apocalyptic wilderness. In this frigid landscape, fire-starting begins with some good old fashioned wood collection. You need sticks, kindling and tinder for a basic fire, but warming up properly will require logs, which means chopping down trees. As a veteran digital lumberjack, The Long Dark 2's tree-felling looks impressively involved. You can chop down saplings and small trees with a hatchet, but larger trees will require a two-handed axe to fell efficiently. Once felled, you can cut the tree into smaller logs and split the logs into firewood. All these interactions seem very physical and nuanced, which is a good start for any survival game. So far, so straightforward. But then comes the process of building your fire. Every stick, log, pinecone etc is placed individually into the fire, producing a different amount of heat and b
-
-### Microsoft says Edge saved 17.5 trillion MB of memory in 2026 thanks to its sleeping tabs feature, which I guess makes it some kind of RAM crisis hero
-Thu, 17 Dec 2026 12:32:02 +0000 — https://www.pcgamer.com/software/browsers/microsoft-says-edge-saved-17-5-trillion-mb-of-memory-in-2026-thanks-to-its-sleeping-tabs-feature-which-i-guess-makes-it-some-kind-of-ram-crisis-hero/
-
-Microsoft has announced improvements to the "sleeping tabs" feature in its Edge browser, which pauses inactive background tabs to save memory. As part of Microsoft Edge 152, inactive tabs will now go to sleep after 15 minutes by default , as opposed to the 2-hour timer they were on before. The company seems very keen to point out the pre-upgraded feature has saved users 17.5 trillion megabytes of RAM in 2026 already, which is certainly a very big number™ (via Wccftech ). I'm not quite sure how MS has arrived at such a figure, but hey, in the middle of a RAM crisis, I guess we'll take all the memory-saving features we can get. That being said, saving memory through pausing or unloading inactive tabs isn't exactly a unique browser feature these days. Chrome has its Memory Saver feature , enabled by default on most installs, while Firefox has Tab Unloading . Opera also has Tab Snoozing , while Opera GX even has a manual RAM usage limiter . Still, while the memory crisis continues to rampage its way across the hardware market, shoving some extra modules into your machine isn't the cheap upgrade it used to be. So if you're an Edge user stuck on a PC with limited amounts of RAM, more aggressive inactive tab management might make a considerable amount of difference. (Image credit: Microsoft) Speaking of limited amounts of RAM, the whole thing reminds me of Microsoft's latest Surface laptop lineup, which reintroduced several 8 GB options . I guess if you're a company releasing 8 GB l
-
 ## GameSpot
+
+### After Resident Evil’s Huge Success, Its Producer’s Next Gaming Movie Has New Life
+Thu, 17 Dec 2026 20:39:09 +0000 — https://www.gamespot.com/articles/after-resident-evils-huge-success-its-producers-next-gaming-movie-has-new-life/
+
+A movie based on the horror game Outlast was announced in 2024 , with The Hunger Games and Twilight studio Lionsgate making a deal with developer Red Barrels for it. Now, the film has changed hands, with Neon scooping it up, according to Deadline . While the production company is changing hands, the film's producer, Roy Lee of Vertigo Entertainment, and writer J.T. Petty, remain attached. Lee is no stranger to video game movies, as he previously produced A Minecraft Movie and Until Dawn. He had one of his biggest gaming successes ever this year with Zach Cregger's Resident Evil. That movie made more than $425 million globally and was critically acclaimed, even if some hardcore fans didn't like it . Outlast is the next game to become a movie. Maybe. Neon previously released a video game movie with this year's Exit 8, from director Genki Kawamura, and based on developer Kotake Create's game of the same name. Neon's next big movie is Artificial, which is based on ChatGPT company OpenAI and its founder, Sam Altman. Neon is perhaps best known for releasing Bong Joon Ho's 2019 movie Parasite, which won Best Picture at the Academy Awards. The Outlast series debuted in 2013, with Outlast 2 landing in 2017 and The Outlast Trials debuting in 2023. The series focuses on a journalist who visits a psychiatric hospital, and, well, you can guess how it goes. In 2024, Lee said Outlast set “a new standard for immersion” in the horror genre, saying the movie’s lore provided a “perfect foundati
+
+### Sony Is In No Rush For PS6, As It Says PS5 Is Doing “Very Well”
+Thu, 17 Dec 2026 19:49:19 +0000 — https://www.gamespot.com/articles/sony-is-in-no-rush-for-ps6-as-it-says-ps5-is-doing-very-well/
+
+The PlayStation 5 is doing "very well," according to Sony CEO Hiroko Totoki, and as such, the company is not "aggressively" pursuing a next-generation platform. Speaking to Mizuho Securities analyst Yasuo Nakane in an interview recorded on November 26 and published on December 17, Totoki said people keep buying new PS5 consoles despite price increases, and, "We'll need to watch closely whether that momentum continues." The PS5 has surpassed 100 million units sold worldwide, and "engagement on the platform is very high," he added. However, Totoki said Sony is now trying to find new ways to drive more unit sales while maintaining engagement (and spending) on PS5. This is taking precedence over bringing the PS6 to market. "We're not in a situation where we really need to push a generational transition aggressively or chase hardware penetration. We'd like to take players' feedback into account as we consider what to do," he said. The PS5 era began in 2020. In August this year, Totoki said Sony was looking to extract more money from the existing PS5 userbase . He pointed out how PS Plus had more than 125 million monthly active users, and his teams were working on ways to monetize them more. One way Sony will make more money from PlayStation in the future is by ending support for physical game discs . Experts believe the decision to kill off discs is all about profitability and control at the expense of consumer choice . Sony will eventually release the PS6, and the company recentl
 
 ### Clair Obscur’s Live Concert Sold Out An 81,338-Seat Arena, So It’s Getting Another Date
 Thu, 17 Dec 2026 17:42:27 +0000 — https://www.gamespot.com/articles/clair-obscurs-live-concert-sold-out-an-81338-seat-arena-so-its-getting-another-date/
@@ -450,17 +465,12 @@ Wed, 16 Dec 2026 17:00:00 +0000 — https://www.gamespot.com/articles/the-best-r
 
 From swords-and-sorcery adventuring to espionage missions defined by Cold War-era paranoia, these were the best-reviewed RPGs of 2026. Last year's best-reviewed RPGs were dominated by remakes and remasters, but 2026 is a little different. While remasters and expansions occupied the very top tier of Metacritic's RPG scores, the field overall was defined by original entries and bold indie experiments. Out of the 19 titles listed below, roughly one-third are remasters, remakes, or expanded editions like The Witcher 3: Wild Hunt Remastered, Trails in the Sky: 2nd Chapter, and Elden Ring: Tarnished Edition. These all launched alongside major expansions like Diablo 4: Lord of Hatred and World of Warcraft: Forever, but around two-thirds of the top-reviewed RPGs are brand-new games or mainline sequels. Other noteworthy trends include the Switch 2 as a hub for ports and definitive editions, while narrative-first games like Esoteric Ebb and Zero Parades: For Dead Spies traded traditional combat loops for internal monologues, tabletop-style skill checks, and psychological resource management. Several of 2026's highest-rated RPGs also deliberately used player friction as a selling point, like The Blood of Dawnwalker turning in-game time into a finite currency and Queen's Domain stripping away mini-maps and quest markers. Here's a closer look at the best-reviewed RPGs of 2026, according to GameSpot's sister site, Metacritic. The Witcher 3: Wild Hunt Remastered https://www.youtube.com/watc
 
-### I’ll Believe It When I See It: Star Citizen’s Squadron 42 Mode Is Officially Out Next Year
-Wed, 16 Dec 2026 16:48:50 +0000 — https://www.gamespot.com/articles/ill-believe-it-when-i-see-it-star-citizen-squadron-42-mode-is-officially-out-next-year-june/
-
-After more than a decade, Star Citizen 's single-player mode, Squadron 42, finally has a release date of June 30, 2027 on PC. The long-in-development sci-fi adventure from Cloud Imperium Games has been teased for around 12 years, along with its stacked cast of actors who'll play various authority figures. "We thought we'd have it done a lot sooner than it's turning out to be, but we've been really trying to push the limits on it," Cloud Imperium Games founder Chris Roberts said to Entertainment Weekly . "We're in the very final polish stages. The game's all there. So what we're doing right now is we're optimizing, fixing bugs, and then polishing things." Roberts added that CIG is finishing work on the orchestral soundtrack, and that Squadron 42 will make players feel like the main character in a summer blockbuster as they bump into several famous faces. "I want you to feel like you're there and you’re looking over and going, 'That's Gary Oldman! That's Mark Strong! I'm in it, and it's me.'" https://youtu.be/D2PJzlonUYw Alongside actors like Mark Hamill, Gillian Anderson, and Liam Cunningham, Squadron 42 also features Eleanor Tomlinson (Poldark), Alix Wilton Reagan (Tomb Raider: Legacy of Atlantis), and Jane Perry (The Phantom Thread) in its campaign. Roberts estimates that the story could take more than 40 hours to complete, and there are "about 300 speaking roles" in Squadron 42. Most of the performance capture was completed around 2015-2016, and several actors involved have
-
-### People Are Using Sticky-Bomb-Covered Deer As Weapons In GTA 6, And It s Carnage
-Wed, 16 Dec 2026 16:14:06 +0000 — https://www.gamespot.com/articles/people-are-using-sticky-bomb-covered-deer-as-weapons-in-gta-6-and-its-carnage/
-
-There are certain areas in Grand Theft Auto 6 where you can't draw a weapon. Some of those include safe houses, bars, and nightclubs. Now, a video showing a pretty inventive workaround is making the rounds on social media, and the results are equal parts hilarious and chaotic. It's important to note at this point that you shouldn't try anything like this at home. While the results might provide an explosive show to rival anything you'll see on New Year's Eve, it's just not worth having to explain your reasoning afterwards. https://twitter.com/ShitpostRock/status/2132644307547181505?s=20 The video shows Jason carrying a dead deer with hundreds of sticky bombs attached to it into the club before detonating it and setting off a chain reaction that spans a hilarious length of time. What appears to happen is that the first sticky-bomb explosion causes the deer carcass to be flung across the room, where the next sticky bomb detonates, continuing to fling the deer in every which way possible. As the deer continually launches around the room, nightclub attendees are struck down in its wake, until none remain. It's a safe video to watch, in that there's no gore (and the quality is terrible), but if you're opposed to using animal carcasses as explosive weapons, viewer discretion is advised. There are a bunch of ways to get free sticky bombs in GTA 6 too, so it shouldn't take too long to hunt a deer and get it layered up like some sort of sick Christmas decoration (seriously, watch the 
-
 ## Rock Paper Shotgun
+
+### Dave the Diver is getting official mod support in 2027, though the chaser to that shot is the Like a Dragon and Godzilla DLCs being delisted this month
+Fri, 18 Dec 2026 08:01:00 +0000 — https://www.rockpapershotgun.com/dave-the-diver-is-getting-official-mod-support-in-2027-though-the-chaser-to-that-shot-is-the-like-a-dragon-and-godzilla-dlcs-being-delisted-this-month
+
+Dave the Diver is no stranger to outside influences, what with DLCs based on Dredge , Like a Dragon , Godzilla , and even an upcoming crossover with fellow seabound adventure Subnautica 2 . Starting next year, that toybox mentality will be enshrined in official modding support via the Dave the Diver mod kit, which developer Mintrocket describes as being "built together with CurseForge" - the 'official' mod platform of choice for games like Minecraft and World of Warcraft . Read more
 
 ### Sword Hero is a grim open world RPG inspired by Gothic that's much more intriguing than its tepid title suggests
 Thu, 17 Dec 2026 17:45:00 +0000 — https://www.rockpapershotgun.com/sword-hero-is-a-grim-open-world-rpg-inspired-by-gothic-thats-much-more-intriguing-than-its-tepid-title-suggests
@@ -516,9 +526,4 @@ Nexus Mods have pulled the cover off the page where works for GTA 6 will pile up
 Wed, 16 Dec 2026 19:00:00 +0000 — https://www.rockpapershotgun.com/the-playdate-is-being-restocked-relaunched-and-unlike-most-hardware-reducing-its-price-while-getting-eight-new-games-in-season-zero
 
 I can't believe that I just wrote that the price of a piece of tech has lowered, but it's the truth. Crank-featuring handheld console Playdate creators Panic have announced, through a very cute promotional video , that the Playdate will be restocked and now be $199/&pound;179, rather than the $229/&pound;200 it was previously. This will also be paired with free shipping within the US alongside a physical New York pop-up, as well as free shipping in the EU 'later' once European warehouses can be stocked; both this reduced price and free shipping are made possible thanks to a partnership with Teenage Engineering, who also helped manufacture the Playdate in the first place. Read more
-
-### Star Wars: Knights of the Old Republic remake devs Saber were reportedly asked to pay to keep their trailer in the Game Awards after it leaked
-Wed, 16 Dec 2026 18:00:00 +0000 — https://www.rockpapershotgun.com/star-wars-knights-of-the-old-republic-remake-devs-saber-were-reportedly-asked-to-pay-to-keep-their-trailer-in-the-game-awards-after-it-leaked
-
-Prior to least week's Geoff Awards, a trailer and other material about Saber Interactive's Star Wars: Knights of the Old Republic Remake leaked prematurely via a Microsoft Store goof. Not ideal for Saber, but it happens. Well, according to a new report, it happened and then Saber ended up having a serious chat with Game Awards frontman Geoff Keighley about their trailer's presence in the show. At one point, they were reportedly asked to pay to keep it in the planned lineup of big stage game ads. Read more
 

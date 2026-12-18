@@ -1,4 +1,4 @@
-# Source feeds — harvested 2026-12-17T18:38:21.055Z
+# Source feeds — harvested 2026-12-18T10:48:19.995Z
 
 Fetched by GitHub Actions, which is not behind the writer's egress proxy.
 One file per category. Each item is what the publisher syndicates in its
@@ -14,9 +14,8 @@ own feed: headline, link, date, and their summary.
 Already aired, so a round-up rather than a preview:
 
 - Eurogamer — The Game Awards reportedly asked Star Wars: Knights of the Old Republic's publisher to pay for a trailer slot after the RPG remake leaked early
-- GamesIndustry.biz — GameDiscoverCo: Witcher 4, Star Wars: KOTOR, and other existing brands experienced most impact from The Game Awards
+- GamesIndustry.biz — The Game Awards 2026 attracts 205m global livestreams, up 20% from last year's figures
 - Game Developer — Report: The Game Awards asked for cash to keep leaked Star Wars remake trailer in broadcast
-- Rock Paper Shotgun — Star Wars: Knights of the Old Republic remake devs Saber were reportedly asked to pay to keep their trailer in the Game Awards after it leaked
 
 > **A dated showcase gets two articles, not one.** A preview before it
 > airs, carrying the stream link and the start time in Italian time, and a
@@ -28,8 +27,8 @@ Already aired, so a round-up rather than a preview:
 
 Both quotas are being met. Write whatever the day deserves.
 
-- **Manga and anime** — on track. 3 articles since the last one; quota is one in 6. 31 in the archive of 354.
-- **Film & TV** — on track. 4 articles since the last one; quota is one in 8, never worse than one in 10. 38 in the archive of 354.
+- **Manga and anime** — on track. 4 articles since the last one; quota is one in 6. 31 in the archive of 355.
+- **Film & TV** — on track. 5 articles since the last one; quota is one in 8, never worse than one in 10. 38 in the archive of 355.
 
 The run is what counts, not the percentage: a burst last month does not
 excuse thirty in a row without one. If a category is owed and the feeds
@@ -38,13 +37,13 @@ silently skipping it.
 
 ## Feeds
 
-- [Games](games.md) — 100 items
-- [Tech](tech.md) — 70 items
+- [Games](games.md) — 101 items
+- [Tech](tech.md) — 82 items
 - [3D](3d.md) — 16 items
-- [AI](ai.md) — 11 items
-- [Manga](manga.md) — 35 items
-- [Film & TV](film-tv.md) — 67 items
+- [AI](ai.md) — 10 items
+- [Manga](manga.md) — 34 items
+- [Film & TV](film-tv.md) — 64 items
 
-Total: 299 items.
+Total: 307 items.
 
-Feeds that did not answer: The Register (HTTP 403), VentureBeat AI (HTTP 429).
+Feeds that did not answer: VentureBeat AI (HTTP 429), befores & afters (HTTP 403).

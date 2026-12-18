@@ -1,4 +1,4 @@
-# AI — harvested 2026-12-17T18:38:21.055Z
+# AI — harvested 2026-12-18T10:48:19.995Z
 
 ## OpenAI
 
@@ -12,17 +12,13 @@ Thu, 17 Dec 2026 00:00:00 GMT — https://openai.com/business/customer-stories/p
 
 Discover how PerfectTed uses ChatGPT, Codex and the OpenAI API to unlock creativity, automate workflows and empower its team to scale a global matcha brand.
 
-### How Deutsche Telekom turns conversation into connection
-Wed, 16 Dec 2026 00:00:00 GMT — https://openai.com/business/customer-stories/deutsche-telekom-iaw
-
-Discover how Deutsche Telekom uses OpenAI models and Codex to build real-time AI translation into phone calls, breaking language barriers and accelerating innovation.
-
-### How Brex is testing Daybreak to speed up security reviews
-Wed, 16 Dec 2026 00:00:00 GMT — https://openai.com/business/customer-stories/brex-daybreak-security-reviews
-
-Brex is testing Daybreak in application security. Its Head of Trust shares what engineers learned about prioritizing alerts during early reviews.
-
 ## Hugging Face
+
+### Arabic ASR with NVIDIA Nemotron 3.5 Transcribe: Why the Prompt Language Matters
+Fri, 18 Dec 2026 05:00:13 GMT — https://huggingface.co/blog/nvidia/nemotron-transcribe-arabic-prompts
+
+### Adding segmentation and text-free pointing to vLLM for Molmo 3
+Thu, 17 Dec 2026 19:24:18 GMT — https://huggingface.co/blog/allenai/molmo3-vllm
 
 ### Granite Switch 4.1.2: Augmenting Frontier Models with Granite Switch
 Thu, 17 Dec 2026 17:52:43 GMT — https://huggingface.co/blog/ibm-granite/granite-switch-4-1-2
@@ -35,9 +31,6 @@ Thu, 17 Dec 2026 00:00:00 GMT — https://huggingface.co/blog/smolswarm
 
 ### Hugging Face Memo Series
 Wed, 16 Dec 2026 12:20:44 GMT — https://huggingface.co/blog/huggingface/hugging-face-memo-series-security
-
-### tokenizers v1.0.0: Faster. Correct. Everywhere.
-Wed, 16 Dec 2026 00:00:00 GMT — https://huggingface.co/blog/tokenizers-v1-release
 
 ## Google DeepMind
 

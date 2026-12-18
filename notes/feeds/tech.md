@@ -1,6 +1,31 @@
-# Tech — harvested 2026-12-17T18:38:21.055Z
+# Tech — harvested 2026-12-18T10:48:19.995Z
 
 ## Ars Technica
+
+### OpenAI reportedly delays smart speaker as it mulls potential business use
+Thu, 17 Dec 2026 21:45:45 +0000 — https://arstechnica.com/gadgets/2026/12/openai-reportedly-delays-smart-speaker-as-it-mulls-potential-business-use/
+
+OpenAI has delayed the release of its smart speaker, according to a report from The Information today citing an anonymous “person with knowledge of the device.” For over a year , OpenAI has been rumored to be working on a smart speaker. The device is expected to be shaped like a doughnut and be about the size of a hockey puck while running on a battery and working similarly to ChatGPT's voice mode on mobile apps but with support for more advanced models for interactivity, Bloomberg previously reported . The speaker is also expected to use moving parts (the purpose of which is unknown). The speaker will likely cost more than $300, per Bloomberg. The Information reported in February that the gadget would arrive in February 2027, but today said the release has been pushed to “March or April at the earliest.” One of The Information’s sources said that the delay is connected to supply chain complexities. Read full article Comments ]]>
+
+### Celebrate the holidays with this nanoscale Christmas tree
+Thu, 17 Dec 2026 20:51:14 +0000 — https://arstechnica.com/science/2026/12/celebrate-the-holidays-with-this-nanoscale-christmas-tree/
+
+Physicists got into the holiday spirit by creating a Christmas tree out of a single molecule composed of 39 carbon atoms. They have dubbed their structure "Christmascene," and even put together a festive holiday video set to "Carol of the Bells," simulating the molecule's quantum states and assigning colors to replicate holiday lights. It all started a year ago, when Joao Henriques and Joaquín Fernández-Rossier—both researchers at the International Iberian Nanotechnology Laboratory in Portugal—designed a Christmas card inspired by nanographenes (fragments of graphene just a few nanometers in size), drawing rings of carbon atoms in the shape of a Christmas tree. The next step was to fabricate the actual molecule. Collaborators at TU Dresden, the Max Planck Institute of Microstructure Physics, and Empa synthesized a molecular precursor and deposited it onto a metallic nano-surface, then heated the structure in an ultra-high vacuum. This triggered the needed chemical reactions to form new chemical bonds to produce the final Christmas tree-shaped molecule. Read full article Comments ]]>
+
+### Apple and Micron announce $8.5 billion deal for American-made memory
+Thu, 17 Dec 2026 19:51:27 +0000 — https://arstechnica.com/gadgets/2026/12/apple-and-micron-announce-8-5-billion-deal-for-american-made-memory/
+
+Micron and Apple have announced an expansion of their existing partnership to bring domestically produced LPDDR5X memory to Apple's cellular modems, with production expected to begin in 2028. The agreement will see Micron commit more than $1 billion to the expansion of an existing production facility in Manassas, Virginia. The partnership represents a reported $8.5 billion of "direct financial commitments," according to Micron. Neither company has offered a breakdown of that figure, though it is tied to memory purchases. A little background In June 2025, Micron finalized an agreement to receive as much as $275 million in CHIPS Act funding to expand and modernize the Manassas production facility. In May 2026, the company began 1α DRAM production at the recently upgraded site. The company first announced delivery of its 1α DRAM in January 2021, with production underway at Micron's Taiwan fabs. The December 16 announcement represents Micron's commitment of another $1 billion or more for additional expansion into LPDDR5X production, backed by Apple's purchasing commitments. The additional investment will bring Micron's total commitment to the Virginia facility to "more than $3.5 billion," according to the RAM maker. Read full article Comments ]]>
+
+### LG announces "AI sidekick" software for its 2027 monitors
+Thu, 17 Dec 2026 19:18:22 +0000 — https://arstechnica.com/gadgets/2026/12/lg-announces-ai-sidekick-software-for-its-2027-monitors/
+
+New LG software aims to make it easier for people to view a chatbot alongside other content, like a spreadsheet or game. Today, LG announced AIbyMe for Windows 11. The app’s primary purpose is making it easy for people to connect with OpenAI's ChatGPT or Google's Gemini and view the selected chatbot’s responses on a supported LG monitor. Chatbot responses display in a dedicated section of the monitor that LG calls SideStage. AIbyMe will be available next year on three gaming monitors: the LG UltraGear evo GX9 (45GX950C), LG UltraFine evo (40U990C), and the 44G900C (full product name not disclosed). Read full article Comments ]]>
+
+### TikTok fined $2 billion—largest yet under strict EU tech law
+Thu, 17 Dec 2026 18:46:25 +0000 — https://arstechnica.com/tech-policy/2026/12/tiktok-fined-2-billion-largest-yet-under-strict-eu-tech-law/
+
+Imposing the largest fine yet under the Digital Services Act, the European Union ordered TikTok to pay $2 billion for failing to assess harmful impacts of the short-video app’s addictive design. In a press release , the European Commission (EC) said that TikTok must make changes to protect 189 million users in the EU, "a significant share of whom are minors.” Features like infinite scroll, autoplay, and personalized “for you” feeds make it “extremely difficult” for users to log off. The EC cited data showing “users can easily watch more than 500 videos per day, while 15 percent of minors spend more than four hours a day on the platform.” Read full article Comments ]]>
 
 ### Gazelle s Ultimate C380+: A eurobike meets Class 3
 Thu, 17 Dec 2026 17:57:09 +0000 — https://arstechnica.com/gadgets/2026/12/gazelles-ultimate-c380-a-eurobike-meets-class-3/
@@ -37,84 +62,79 @@ Thu, 17 Dec 2026 12:00:05 +0000 — https://arstechnica.com/ai/2026/12/open-mode
 
 There's no question that open source AI had a moment in 2026. As we enter another year that may bring further development and deployment of open models, it's worth taking stock of what open source AI is and isn't—and what it can and can't offer. Following a few breakthrough moments in late 2025, many companies and individual developers spent this year using new agentic AI-centric workflows at a large scale, generally with powerful but pricey proprietary models from companies like Anthropic and OpenAI. But by the middle of the year, many of those same companies were realizing that the economics, including the cost of tokens, simply didn't add up. Meanwhile, open-weights models—especially those from Chinese frontier labs—started posting benchmarks that put them only slightly behind those proprietary leaders, often at a fraction of the inference cost. Companies started piloting open models, people became ideological about it, and debates emerged over what does and doesn't count as open source. Read full article Comments ]]>
 
-### LG TV firmware suggests performance tuned for reviews site, not real-life content
-Wed, 16 Dec 2026 19:46:55 +0000 — https://arstechnica.com/gadgets/2026/12/lg-tv-firmware-suggests-performance-tuned-for-reviews-site-not-real-life-content/
-
-Reviews site RTINGS recently uncovered references to its benchmarks within some TVs’ firmware, raising questions about whether manufacturers are tweaking code to make their devices perform better on the site's tests without actually improving real-world performance. In a video this week , RTINGS noted that its members had previously complained about TV judder, especially with content filmed at 25 frames per second (fps). Such content usually plays with uneven frame timing, since most TVs run at refresh rates that are a multiple of 60 Hz, which is not evenly divisible by 25. That means TVs display some frames longer than others, resulting in judder that makes video look jerky. RTINGS noted that judder test results among TVs that it has tested have improved since 2024. But after finding mention of RTINGS in Samsung TVs’ firmware, the publication questioned if these companies “actually fixed the problem or just figured out how to pass our test,” per the video’s host. Read full article Comments ]]>
-
-### Russia lured foreigners to fight in Ukraine using Silicon Valley s AI tools
-Wed, 16 Dec 2026 18:47:34 +0000 — https://arstechnica.com/ai/2026/12/russia-used-anthropic-openai-and-meta-tools-to-recruit-foreigners-for-putins-war/
-
-A shadowy operation trying to recruit foreign nationals to fight for the Russian military in Ukraine used AI-generated images, vibe-coded software, and social media apps such as Facebook and Instagram. This revelation comes as Russia attempts to replenish its military ranks while experiencing record battlefield casualties during Russian President Vladimir Putin’s invasion of Ukraine . The Russian recruitment campaign was revealed in several posts by Anthropic , OpenAI , and Meta , with each US tech company explaining how it subsequently disrupted the Russian recruiters’ use of their respective AI and social media tools. The Russian recruiters The Russian campaign originated from a supposed software company registered in Moscow that acted as a front for “recruiting economically vulnerable job seekers in low-income countries such as Zimbabwe, the Democratic Republic of Congo, and Ecuador,” according to the Anthropic blog post published on December 15, 2026. Read full article Comments ]]>
-
-### Google’s hard stance on AI search in schools just cost it $1 billion
-Wed, 16 Dec 2026 17:49:10 +0000 — https://arstechnica.com/tech-policy/2026/12/google-will-pay-1b-ftc-settlement-let-kids-opt-out-of-ai-in-schools/
-
-On Wednesday, Google agreed to pay $1 billion to resolve Federal Trade Commission claims that it deceptively rolled out Gemini to users under the age of 13 and improperly collected children's data. An FTC official told Reuters that the settlement also represents a big win for parents who objected to Google's initial plan to offer no way to disable AI features when kids use its search tools at school. Amid calls for AI moratoriums in public schools in major cities, Google insisted that the inclusion of the features was “non-negotiable,” but the FTC deal forced a reversal. Google will now “let parents and schools use its online search engine without AI mode,” Reuters reported. Read full article Comments ]]>
-
-### China says Donald Trump and Xi Jinping agreed to "cooperate" on chips
-Wed, 16 Dec 2026 15:14:56 +0000 — https://arstechnica.com/tech-policy/2026/12/china-says-donald-trump-and-xi-jinping-agreed-to-cooperate-on-chips/
-
-Xi Jinping and Donald Trump have agreed to cooperate on semiconductors after meeting at the G20 summit in Miami, according to Chinese state media, despite US efforts to tighten controls over chip exports to China in the wake of the Nvidia scandal. At a private dinner with Xi on Tuesday at the end of the G20 leaders’ meeting, Trump offered to export more chips to China, news agency Xinhua said. The meeting was the fourth this year between the US and Chinese leaders, capping a period of extraordinary in-person diplomacy. “Both sides agreed to carry out cooperation in the field of chips to achieve mutual benefit and win-win results,” said Xinhua. Read full article Comments ]]>
-
-### Everyone s pivoting to military space—except this deep space startup
-Wed, 16 Dec 2026 14:43:16 +0000 — https://arstechnica.com/space/2026/12/everyones-pivoting-to-military-space-except-this-deep-space-startup/
-
-Lauren Lyons has worked for many of the space industry's best-known launch startups. She spent five years at SpaceX in the 2010s, becoming one of the first people to appear on the company's popular Falcon 9 webcasts. She also had stints at Blue Origin and Firefly Aerospace. During that time, she worked on rockets and spacecraft and thought a lot about the future she personally wanted to build. She watched much of the space industry pivot toward chasing national defense funding as the Pentagon sought increasingly larger budgets for the Space Force, dwarfing NASA's. And she saw her country, the United States, becoming a more hostile, less friendly place. "I got down about the state of the world," she said in an interview. Read full article Comments ]]>
-
 ## The Verge
 
-### You can use Claude to dictate text in other apps and websites now
-2026-12-17T13:12:25-05:00 — https://www.theverge.com/ai-artificial-intelligence/1058421/anthropic-claude-quick-write-dictation
+### Meta’s massive AI data center is putting Congress’ new permitting law to the test
+2026-12-17T21:01:55-05:00 — https://www.theverge.com/ai-artificial-intelligence/1058774/meta-ai-data-center-baaja-permitting-law
 
-A new quick write beta feature in the Claude desktop app lets you have the AI type in text as you speak directly in other apps on Windows, Mac, and Linux, rather than copying over dictations from the Claude app. After turning on quick write in Claude's settings, you can click a text field in another app, like the box for an email draft, and hold a keyboard shortcut to start dictating what you want Claude to type in. You can also use a second shortcut to tell Claude to generate a draft for you instead of dictating each word yourself. Anthropic says quick write works in "almost any" other app or website, except for terminals or password fields … Read the full story at The Verge. ]]>
+To power Meta's planned data center in rural Louisiana, local utility Entergy wants to build seven new gas-fired power plants. It's an egregious example of how energy-hungry AI could saddle nearby residents with higher electricity bills when utilities try to recoup the costs of building new infrastructure. The Louisiana Public Service Commission (LPSC) approved Entergy's proposal on Wednesday after heated debate over whether the companies are in compliance with rules Congress just passed to prevent data centers from raising residents' utility bills. Donald Trump signed a sweeping permitting bill into law earlier this month, called the Bipa … Read the full story at The Verge. ]]>
 
-### The Fitbit Air and Fitbit Edge are both on sale for the first time
-2026-12-17T11:32:31-05:00 — https://www.theverge.com/gadgets/1057694/google-fitbit-air-edge-fitness-tracker-holiday-sale-2026-deals
+### NYC passes Delivery Protection Act that would limit Amazon’s third-party deliveries
+2026-12-17T18:52:44-05:00 — https://www.theverge.com/policy/1058863/new-york-city-delivery-protection-act-passed-amazon
 
-The Fitbit Air in what Google calls “lavender” but is actually periwinkle. | Photo: Amelia Holowaty Krales / The Verge For anyone looking to track their fitness progress in the new year, the Fitbit Air and Fitbit Edge are now on sale for $89.99 and $149.99, respectively, marking the first discount we’ve seen on either fitness tracker. You can get the screenless Air for $10 off at Amazon , Best Buy , or Google , while the Edge is available for $30 off from the same retailers ( Amazon , Best Buy , Google ). The discounts are available until January 9th for most models, though the special-edition Pokémon Sleep version of the Air will only be on sale until December 26th. Google Fitbit Air Where to Buy: $99.99 $89.99 at Amazon $99.99 $89.99 at Google $99.99 $89.99 at Best Buy Fitbit Edge Where to Buy: $179.99 $149.95 at Amazon $179.99 $149.99 at Google $179.99 $149.99 at Best Buy Both devices work with iOS and Android and leverage the Google Health app to automatically track activities like running and cycling. Google’s AI-powered software also monitors sleep and vital signs — including heart rate, readiness, and blood oxygen levels — throughout the day, giving you a better sense of your overall health and fitness. The Air is the simpler of the two fitness trackers and skips a screen entirely, resulting in a compact device with over a week of battery life at an excellent price. The band is lightweight and comfortable, both for sleeping and working out, though my colleague Victoria
+The New York City Council approved the Delivery Protection Act on Thursday, which the New York Times says makes it the first city in the US to regulate "last mile deliveries" by Amazon and other companies. Amazon has been opposing the bill for weeks, with shipping labels , website banners, and push notifications claiming it will add up to $5 per order for New Yorkers. The bill is backed by Mayor Zohran Mamdani , who's expected to sign it into law, as well as labor groups like the Teamsters. It will put new restrictions on delivery practices at Amazon and other companies, with new limits on how they can influence the operation of third-party c … Read the full story at The Verge. ]]>
 
-### The Halide camera app is now faster at capturing photos
-2026-12-17T10:50:56-05:00 — https://www.theverge.com/tech/1058134/slug-halide-mark-iii-update-faster-process-zero-capture-prora
+### Dreame drops out of CES 2027 amid signs of financial trouble
+2026-12-17T18:05:35-05:00 — https://www.theverge.com/tech/1058720/dreame-cancels-ces-2027-booth-reported-financial-trouble
 
-Lux Optics' Halide camera app for the iPhone and iPad just got a big speed boost when taking photos as part of an update to Halide Mark III released yesterday . Capturing photos using the app's Process Zero option that skips all of Apple's AI and image processing is now 500 percent faster, while yesterday's update doubles the speed of capturing photos to Apple's ProRAW format. Process Zero photos will also take up 30 percent less space with no quality loss, and the app has added support for JPEG-XL compression for ProRAW images on the iPhone 16 Pro and later models. While Halide has become a useful tool for mobile photographers seeking a mor … Read the full story at The Verge. ]]>
+Dreame’s booth at the IFA tech trade show in Berlin, Germany. The company will not appear at the CES tech show in Las Vegas this year. | Photo by Jennifer Pattison Tuohy / The Verge At CES this year, a Dreame PR representative told me the company had just signed the agreement for CES 2027 and would have the biggest booth in CES history. Fast forward 11 months, and the robot vacuum company, which has much grander aspirations , confirmed it has pulled out of the show, despite publicizing its attendance as recently as last week. The Chinese company's absence has apparently triggered a scramble to reorganize the show floor at the Las Vegas Convention Center's Central Hall, where Dreame had planned to occupy a massive booth. "Based on our annual product and marketing plans, we have adjusted our participation plans for CES … Read the full story at The Verge. ]]>
 
-### Spotify will let you stream your own uploaded music and podcast files anywhere
-2026-12-17T10:41:55-05:00 — https://www.theverge.com/entertainment/1058193/spotify-local-files-streaming-sharing
+### Netflix will stream the World Cup in 2030 and 2034
+2026-12-17T18:04:20-05:00 — https://www.theverge.com/streaming/1058778/netflix-world-cup-broadcast-rights-2030-2034
 
-Spotify is rolling out a local files update on mobile and desktop for free and Premium users that lets you upload audio from your devices to the cloud so you can listen to it on other devices, like your phone, smart home speaker, TV, or anywhere else where you can stream Spotify. Uploaded audio won't show up in Spotify's search, recommendations, or charts, and it can't be monetized or earn royalties, but it can be shared with up to ten other people on the app. You can add your uploads to private, public, and collaborative playlists, but Spotify says "only you and the people you've shared them with can see them." Spotify's new treatment of u … Read the full story at The Verge. ]]>
+Netflix is the official home of the next two World Cups. The company announced today that it has landed the exclusive English and Spanish broadcast rights in the US for the 2030 and 2034 men's World Cup events. As part of the deal, all 104 matches of both World Cups will stream on Netflix on all subscription tiers. Netflix will host "full live coverage of the tournaments, including pre-match, halftime and post-game shows, along with original programming celebrating the players, teams, stories and cultures that make the FIFA World Cup a global phenomenon." Netflix will also offer free in-person watch parties to make the events "widely avail … Read the full story at The Verge. ]]>
 
-### Signal’s Meredith Whittaker warns AI could end private messaging within two years
-2026-12-17T10:00:00-05:00 — https://www.theverge.com/podcast/1057751/signal-meredith-whittaker-privacy-ai-cybersecurity-post-quantum-encryption
+### Googlebooks are getting a new Apps Lab for running Linux apps
+2026-12-17T17:00:03-05:00 — https://www.theverge.com/tech/1058677/googlebooks-linux-apps-lab
 
-Today, I’m talking with Meredith Whittaker, president of the Signal Foundation, the nonprofit that oversees the encrypted messaging app Signal. Meredith is also the cofounder and chief advisor of the AI Now Institute, an independent AI research group. And until recently, her extensive work in both AI and secure messaging was relatively distinct. That’s all begun to change. Four years ago, when Meredith was on the show , the biggest threat to encryption was governments and politicians with terrible ideas about privacy wanting to build back doors into popular products and platforms. Now, it’s frontier AI models, which are accessible to anyone with an internet connection and are powering new agents that want ever more personal data to perform actions on our behalf. That data includes your credit card info, emails, calendar, and, yes, your Signal messages. You’ll hear Meredith call this breaking the blood-brain barrier between the operating system and the app. She says if nothing changes, Signal might not be able to provide meaningful privacy to its users within a year or two. Verge subscribers, don t forget you get exclusive access to ad-free Decoder wherever you get your podcasts. Head here . Not a subscriber? You can sign up here . Signal has already moved to block screenshots on iOS and Android to keep Siri, Gemini, and other agents out. But as Meredith puts it, Signal is just a small fish in an ocean — one that’s being actively polluted by much larger forces that now threate
+Googlebooks just got an early preview of a new Apps Lab feature that lets you run Linux apps in their own windows alongside native Android apps, rather than going through the Terminal app. When we tested several Googlebooks earlier this year, I found running Linux apps in the Terminal app awkward and laggy. Apps Lab offers an alternative to that, with several much-needed features, including support for hardware GPU acceleration, Files app integration, clipboard integration for text and images, drag-and-drop between Android and Linux apps, webcam support up to 1080p, audio and microphone support, screen sharing, printing, and browser link han … Read the full story at The Verge. ]]>
 
-### GTA VI had the biggest game launch in US history
-2026-12-17T09:54:28-05:00 — https://www.theverge.com/entertainment/1058062/gta-6-launch-sales-numbers-us
+### Congress found a guy they’re madder at than Jensen Huang
+2026-12-17T16:56:23-05:00 — https://www.theverge.com/policy/1058656/commerce-secretary-howard-lutnick-senate-hearing
 
-We already knew that Grand Theft Auto VI had a very good launch day , and one month later we now have some detail on just how successful Rockstar's long-awaited game is. According to analyst firm Circana , GTA VI had the biggest video game launch in US history in terms of dollar sales, and it's already the best-selling game to date on both the PS5 and Xbox Series X / S. It was, naturally, also the best-selling game in November. Of course, GTA VI wasn't the only major game to launch last month, and Nintendo's remake of The Legend of Zelda: Ocarina of Time was the second best-selling game in the US in November. According to Mat Piscatella , seni … Read the full story at The Verge. ]]>
+Commerce Secretary Howard Lutnick confronted a skeptical - and often openly contemptuous - bipartisan panel of senators with "LFG" energy . But over three hours, his attempt to redirect blame for the suspected smuggling of advanced Nvidia chips into China mostly fell flat. Senators on both sides of the aisle questioned his fitness for the job, told him he was hurting the country, and asked if he was sitting at the "kiddie table" in President Donald Trump's cabinet. Lutnick is a key source of information in the massive security scandal involving Nvidia CEO Jensen Huang , who admitted to an affair with Alice Huang (no relation), a woman suspect … Read the full story at The Verge. ]]>
 
-### GTA VI has made me obsessed with virtual photography
-2026-12-17T09:00:00-05:00 — https://www.theverge.com/entertainment/1056276/gta-6-photography-photo-mode
+### I’ve tested many Switch 2 controllers, and these are the best
+2026-12-17T16:00:00-05:00 — https://www.theverge.com/tech/791574/best-switch-2-controllers
 
-Grand Theft Auto VI is like some buried monolith peeking out from the sands of the current zeitgeist, one where players keep on uncovering new things . A popular refrain has been "everyone is playing a different game" - devoted bird-watchers , Ocean's Eleven- level heist planners, or efficient killers on the level of John Wick. For me, it was becoming a virtual photographer, using the game's robust photography tools, called Photo Studio, to document this incredibly detailed world. What initially stopped me in my tracks was a viral post from someone called "The Vice Dude." View this post on Instagram I was stunned. These … Read the full story at The Verge. ]]>
+If you choose to get an extra controller for your Nintendo Switch 2, you can spend a lot — and get a lot in return. Buying Nintendo’s own $89 Switch 2 Pro Controller , for instance, will net you the console’s only wireless controller with a 3.5mm headphone jack for private listening, not to mention great-feeling rumble and a slick design. It’s not perfect, but it’s otherwise the total package in terms of features. But it’d be a disservice to you to call it a day there. There are several third-party models that are cheaper, yet don’t make many compromises in terms of features. I’ve spent time testing a handful of these gamepads, and there’s a small batch of models that I think will satisfy most people, with a range of styles, prices, and features. Almost every controller I’ve included in this guide is compatible with both the Switch 2 and the original Switch (all of them can remotely wake the Switch 2), as well as PC. Each offering also includes better, longer-lasting joystick technology than you’ll get with Nintendo’s flagship controller; the Switch 2 Pro Controller’s potentiometer-based joysticks are prone to degradation over time, after all, but our picks include either Hall effect or TMR joysticks. I’ve highlighted any controller-specific perks in the blurbs below. The best Switch 2 controller for most people EasySMX S10 Score: 8 Pros Cons TMR joysticks amiibo support Great rumble Clicky buttons are divisive Where to Buy: $59.99 $45.99 at Amazon (black) $59.99 at EasySMX $
 
-### Who’s responsible for what an AI agent does with your money? No one’s sure
-2026-12-17T08:30:00-05:00 — https://www.theverge.com/report/1057810/ai-agents-liability-banking-shopping-law
+### Hoto’s electric PixelDrive screwdriver is matching its lowest price to date
+2026-12-17T15:15:00-05:00 — https://www.theverge.com/gadgets/1058254/hoto-pixeldrive-electric-screwdriver-nex-playground-deal-sale
 
-Over the past few months, financial institutions including Citibank, Bank of America, and JPMorgan Chase have all warned their customers: If you give an AI agent access to your account, don't come crying to us. As users begin giving agents access to just about everything in their lives, institutions are adding sections to policies specifically detailing how they will handle actions taken by agents like Meta's Muse or ChatGPT's Dots. PNC Bank, for example, is updating its terms effective December 19th to state that "subject to applicable law, you're responsible for the activity of any agent you authorize, including transactions it initiates … Read the full story at The Verge. ]]>
+If you’re looking to expand your toolbox and tackle some projects over the holidays, Hoto’s rechargeable tools are discounted by up to 40 percent until December 24th. This includes the company’s excellent PixelDrive Cordless Screwdriver , which is currently matching its all-time low of $59.99 ($20 off) at Amazon and Hoto’s online storefront , where it normally floats between $69.99 and $79.99. Hoto PixelDrive Cordless Screwdriver Where to Buy: $79.99 $59.99 at Amazon $79.99 $59.99 at Hoto (at checkout) The PixelDrive splits the difference between a handheld screwdriver and an electric drill, with two speeds, a 2,000mAh battery, and 30 bits that fit neatly inside the included carrying case. The electric screwdriver is also outfitted with a pixelated screen that shows battery life and torque (in six stops ranging from 0.5 to 6Nm), plus a 360-degree LED light for tight spots or dark corners. While it can’t replace a dedicated drill for larger or more involved home projects, it can save you some time and reduce wrist strain while performing light tasks. In addition to the PixelDrive, Hoto has a host of other great tools on sale right now. The Air Pump Pocket, which can inflate tires up to 150PSI and features a digital display, is on sale for $41.98 ($18 off) at Amazon , while its EasyCare Cordless Spin Scrubber, which is great for cleaning your tub or bike, is down to $62.99 at Amazon ($7 off). You can view all of the deals at the brand’s Amazon storefront , or use the code HOTO 
 
-### TikTok hit with record $1.6 billion EU fine over ‘addictive’ design
-2026-12-17T08:07:21-05:00 — https://www.theverge.com/tech/1058002/tiktok-eu-dsa-fine-addictive-design-features
+### The latest MacBook Air is now as cheap as it was on Black Friday
+2026-12-17T14:15:00-05:00 — https://www.theverge.com/gadgets/1058340/apple-macbook-air-m5-neo-deal-sale
 
-TikTok has been fined &euro;1.91 billion (about $1.6 billion) under the European Union's online protection laws for "neglecting the harmful impact of its addictive design" on its users. The European Commission says it found that TikTok features such as infinite scroll, autoplay, short videos, and personalised feeds lead to "excessive and compulsive use of the app," and is now requiring the video platform to change its design, which includes disabling addictive features. "We cannot accept that social media platforms put profits over well-being, and today's decision proves it. TikTok's addictive design poses serious well-being risks to all users," … Read the full story at The Verge. ]]>
+The latest MacBook Air is an excellent laptop for most people. | Photo: Antonio G. Di Benedetto / The Verge Apple’s MacBook Neo might be tempting now that it’s on sale for $629 ($70 off) , but if you need a little more power for the occasional photo or video editing project, now might be a good time to invest in the MacBook Air. Thankfully, the 13-inch M5 MacBook Air with 16GB of RAM and 512GB of storage has returned to its Black Friday low of $999.99 ($300 off) at Amazon and Costco , which is the best price we’ve seen since Apple raised hardware prices in June . The larger 15-inch model is also currently on sale at Amazon and Costco starting at $1,199.99 ($300 off) with 16GB of RAM and 512GB of storage. Apple MacBook Air 13 (M5) Where to Buy: $1299 $999 at Amazon (512GB) $1299 $999.99 at Costco (512GB) Apple MacBook Air (15-inch, M5, 2026) Where to Buy: $1499 $1199.99 at Amazon (512GB) $1499 $1199.99 at Costco (512GB) The latest MacBook Air offers several upgrades over the aforementioned Neo , making it a more versatile laptop for everyday work and play. Thanks to its more powerful M5 chip and expanded RAM, it should remain a capable laptop for years to come, one better able to handle more demanding tasks. In fact, my colleague Antonio G. Di Benedetto was able to import more than 1,000 50-megapixel RAW photos into Lightroom Classic while exporting a 4K video and downloading a game on Steam with 17 Chrome tabs open. It still didn’t crash, though it did slow considerably. That
 
-### Your Govee smart Christmas lights could have given a hacker your home address
-2026-12-17T08:00:00-05:00 — https://www.theverge.com/tech/1057665/govee-hack-fix-15-million-accounts-remote-control-shenzhen-intellirocks
+### People are going viral turning GPT-6.3 Astra into a surveillance machine
+2026-12-17T13:53:08-05:00 — https://www.theverge.com/ai-artificial-intelligence/1058449/openai-gpt-astra-surveillance-machine
 
-A rendering that Govee uses to market its Christmas lights. | Image: Govee 'Tis the season you might be jealous of your neighbor's house, all lit up in festive color. Perhaps it's time to add a string of smart LEDs? But before you buy, you might want to hear how Govee, one of the leaders in the category, handled a massive security snafu. In October, a hacker realized he could spook nearly 15 million Govee customers by remotely controlling their devices from anywhere in the world. How do I know? He wrote "I See You" in creepy letters using the Govee smart home lights in my colleague Jen Tuohy' s backyard. He turned off her outdoor lights, stranding her out in the dark. He turned on the Govee electric kettle in her … Read the full story at The Verge. ]]>
+From guessing PINs and reading lips to reconstructing shredded documents and deciphering handwriting from the movement of a pen, OpenAI's latest flagship model appears to have an uncanny ability to uncover information many people would probably rather stay private. Or so an explosion of viral clips would have you believe. Just days after the release of GPT-6.3 Astra, people have claimed to ask the model to decipher viral mid-game arguments between couples at Indiana Pacers and Georgia Tech games, eavesdrop on a conversation between Donald Trump and Jeffrey Epstein, guess passwords from obscured video footage, and work out what people are ty … Read the full story at The Verge. ]]>
 
 ## Tom's Hardware
+
+### Lutnick says smuggled Nvidia chips went from Dell and Supermicro to China
+Thu, 17 Dec 2026 20:30:00 +0000 — https://www.tomshardware.com/tech-industry/policy/lutnick-says-smuggled-nvidia-chips-went-from-dell-and-supermicro-to-china-commerce-secretary-tells-senators-that-chips-likely-did-not-go-directly-from-nvidia-to-megaspeed
+
+Commerce Secretary Howard Lutnick has told the U.S. Senate that Nvidia probably did not sell chips directly to Megaspeed, saying that the company likely went through another company that packaged the chips being delivered to customers and end-users. The secretary said this during the Senate Banking Committee hearing on AI chip smuggling, which was streamed live on C-SPAN , when Sen. Mike Crapo (R-Idaho) asked him if he agreed with Jensen Huang, who stood before the same committee a couple of weeks ago, that the smuggled chips “did not come from sales by Nvidia to Megaspeed.” “It’s unlikely they went directly from Nvidia to Megaspeed. It’s likely they went to someone who packaged them, like Dell or Supermicro, and then they sell those big, sort of looks like a refrigerator-size computer, integrated computer, to someone overseas, and that tends to go right,” the secretary said. Sen. Crapo then asked, “So would it be Dell or [Super]micro who is the smuggler?” to which Lutnick answered, “No, no, then they sell to some company who sells to this company. You know, all these sort of shell companies, or other companies, or data center companies. Let’s say there’s a data center company that buys a hundred of them, like Megaspeed, and they put 95 in their data center, and they try to divert five; that’s what we’re trying to catch.” Dell and Supermicro are among the few companies that package Nvidia’s AI chips into servers, which then sell them as assembled units to distributors and end
+
+### Consumer external SSD prices plunge by up to 60% in Japan
+Thu, 17 Dec 2026 20:00:00 +0000 — https://www.tomshardware.com/pc-components/ssds/consumer-ssd-prices-finally-start-falling-in-asia-japanese-brand-buffalo-slashes-external-drive-prices-by-up-to-60-percent-as-nand-pricing-falls-globally
+
+Following a 20% drop in spot pricing for TLC 512Gb wafers, Buffalo has announced that it's slashing external SSD prices by up to 60%. The price cuts, implemented December 16, impact 30 external SSD models that are exclusively sold in Japan. While the SSDs are still more expensive than they were before the AI boom, this dramatic shift shows that declining NAND spot prices may be reflected in the global consumer market sooner than anticipated. The price cuts for Buffalo's SSD lineup vary wildly. Some models are 60% cheaper than they were previously, while others are just 0.9% cheaper. MSRP models were cut by 0.9-58.4%, while open-price models (which do not have a suggested retail price; retailers price the product as they see fit) fell by 7.0-60.1%. Three Buffalo card readers also experienced a price cut of 5.3-10.7%. Go deeper with TH Premium: AI shortages (Image credit: Nvidia) AI data centers are swallowing the world's memory and storage supply Demand for data center CPUs has surged, and AI agents are responsible Chip scarcity assaults auto industry amid the worsening Nexperia and DRAM crisis The custom AI ASIC state of play So, for example, the 4TB Buffalo SSD-PHP4.0U3-BA , previously marked at ¥363,220 MSRP, now costs ¥174,350—a 52% cut. That's a reduction from roughly $2,252 to $1,081 when converted to USD. Japan experienced overwhelmingly brutal SSD price hikes in 2026 due to a weakening yen and other somewhat unique factors, meaning that consumers should expect less imp
+
+### Micron announces $25 billion HBM packaging facility in New York state
+Thu, 17 Dec 2026 20:00:00 +0000 — https://www.tomshardware.com/tech-industry/semiconductors/micron-announces-usd25-billion-hbm-packaging-facility-in-new-york-state-site-expected-to-begin-production-in-2031-create-18-000-jobs
+
+Micron announced that it will spend $25 billion to build a packaging facility in Marcy, New York, focusing on high-bandwidth memory chips. The site is expected to start outputting chips in 2031 and create 18,000 jobs in the area. This is just the second HBM packaging plant to be announced in the U.S., after SK hynix’s $4-billion project in West Lafayette, Indiana. The American memory chip manufacturer is already building a $100 billion “megafab” in Clay, New York, which broke ground earlier this year , with Micron aiming to produce 40% of its overall DRAM output in fabs located across the U.S. This site is around 50 miles west of the planned Marcy packaging facility, bringing the two processes closer together. While a new $25-billion chip packaging plant may not sound as exciting as TSMC’s $100 billion Arizona fab expansion or Samsung’s $133 billion plan for Taylor, Texas , it’s no less important. After all, without advanced packaging facilities, the memory wafers produced within the United States for HBM, which is crucial to the AI race and the corresponding data center build-out, would have to be exported to countries where these sites are located and then re-imported for integration into other components. Aside from the planned HBM packaging facility, Micron also said that it will lease cleanroom space at Wolfspeed, where it intends to build a pilot production line by 2028. This gives the company around three years to refine its processes and address potential issues using
+
+### LG's 45-inch 5K Tandem OLED pumps peak brightness to 1700 nits
+Thu, 17 Dec 2026 19:41:22 +0000 — https://www.tomshardware.com/monitors/gaming-monitors/lgs-45-inch-tandem-oled-pumps-peak-brightness-to-1700-nits-ultragear-45gx950c-boasts-5k2k-resolution-and-an-ai-powered-assistant
+
+OLED panels are taking over the gaming monitor space, and we’re here for it. LG is one of the most prominent OLED panel manufacturers in the world, and it’s putting its tech know-how into the new UltraGear evo GX9 (45GX950C). The monitor boasts LG’s Tandem WOLED panel, which aims to truly wow gamers with a peak brightness of 1,700 nits, up from an already impressive 1,300 nits on its predecessor, the 45GX950A. WOLEDs have traditionally had a sustained brightness advantage over competing QD-OLED panels, and going with a Tandem OLED panel only increases that advantage. With that said, the 45GX950C hones in relatively close to its predecessor , which we reviewed back in November 2025. That means that you still get a 45-inch panel with a 5120 x 2160 resolution and a rather dramatic 800R curve. When operating at its native 5K2K resolution, the 45GX950C carries a maximum refresh rate of 165 Hz. However, the 45GX950C lacks the dual-mode capability of its forebear, meaning that it can’t boost the refresh rate to 330 Hz by stepping down to 2560 x 1080 resolution. You do, however, get an OLED-typical gray-to-gray response time of 0.03 ms and VESA DisplayHDR True Black 600 certification. In addition, you get a built-in KVM switch, allowing you to share a keyboard and mouse between two PCs. (Image credit: LG) While ratcheting up the brightness is the headlining feature of the 45GX950C, LG also has another trick up its sleeve. In a time when artificial intelligence seems to be a dominant 
 
 ### Grand Theft Auto and Ocarina of Time broke video game records in November, spending hits $7.13 billion
 Thu, 17 Dec 2026 17:13:27 +0000 — https://www.tomshardware.com/video-games/grand-theft-auto-and-ocarina-of-time-broke-video-game-records-in-november-spending-hits-usd7-13-billion-gta-vi-dethrones-avengers-endgame-as-highest-grossing-entertainment-launch-of-all-time
@@ -156,27 +176,22 @@ Thu, 17 Dec 2026 15:00:00 +0000 — https://www.tomshardware.com/desktops/mini-p
 
 Even nostalgia can be updated. AceMagic has a new NES-like design mini PC called the Retro X5 . The original became available earlier this year with an AMD Ryzen AI 9 HX 370, the refresh model cuts back on the processing power a little by employing the AMD Ryzen AI 9 365. So it has two fewer Zen 5 cores on offer, and the iGPU has 12 CUs instead of 16. The only other difference between the previous model and the new Retro X5 is that the refresh model comes with soldered RAM. Specifically, it now packs 32GB of LPDDR5-7500. That’s good for performance but not as good for flexibility as the prior model with twin SODIMM slots that could make use of DDR5-5600 sticks. At the time of writing, this cute mini PC is discounted from an advertised regular price of $1,119 to $999. For a relatively powerful, well-balanced mini PC, with 32GB/1TB and Windows 11 Pro, that isn’t bad in the current climate. Of course it is even more appealing if you are a fan of retro gaming and this kind of aesthetic. This undeniably cute mini PC is a winner on many fronts, including being small and mostly quiet. It is only under the most demanding benchmarks or gaming that it became audible. The device also generally sips power in day-to-day content consumption and office productivity. Design of the AceMagic Retro X5 Tom's Hardware Tom's Hardware Tom's Hardware Tom's Hardware The design of the AceMagic Retro X5 is its biggest attraction. It uses multicolored plastics as a design choice, carefully mirroring the
 
-### ‘World’s largest open library’ goes offline unexpectedly, servers hit by mystery enforcement action
-Thu, 17 Dec 2026 14:50:51 +0000 — https://www.tomshardware.com/software/cloud-storage/worlds-largest-open-library-goes-offline-unexpectedly-servers-hit-by-mystery-enforcement-action-annas-archive-backed-up-by-volunteers-exploring-options-for-long-term-preservation
-
-Anna's Archive might have been mortally wounded by the latest legal action against it. The world's largest "truly open library in human history" appears to have been wiped from the web, with just a plain text page left in its place, titled The end of Anna's Archive . This bleak white page relays that the organizers of the archive fear that there will be no way back for the site this time, as, after a suspected enforcement action, all the team is "locked out of our servers." Clearly Anna's Archive admins don't know exactly what has happened but fear the absolute worst. "Due to what appears to be an enforcement action, we are locked out of our servers," starts the downbeat bulletin. "The volunteering team is fine, but without our servers or access to the data, we are unable to continue operations. This will likely be the end of Anna's Archive." (Image credit: Future) Anna's Archives recently made rallying calls for volunteers . The site required manpower as it competed for the finite stock of tomes in small independent bookstores around the world. Infamously, it has become apparent that the AI moguls have been quietly scanning such books to add to their LLMs, but then ruthlessly destroying these sometimes irreplaceable works. They've reportedly been scanning and shredding at a frightening pace in many regions. In its (perhaps) farewell bulletin, Anna's Archive reassures those engaged with its plight that most of the archive has been backed up . Volunteers and a small number of 
-
-### $80 medical imaging GPU converted into a gaming card with 8GB of VRAM, runs Fortnite at 75 FPS
-Thu, 17 Dec 2026 13:35:00 +0000 — https://www.tomshardware.com/pc-components/gpus/usd80-medical-imaging-gpu-converted-into-a-gaming-card-with-8gb-of-vram-runs-fortnite-at-75-fps-runs-games-on-windows-11-thanks-to-unofficial-radeon-id-driver-packager
-
-Barco is a major company that specializes in medical equipment, including diagnostic graphics cards, so it is not the type of vendor you would find on a list of the best graphics cards . Nonetheless, YouTuber RandomGaminginHD took a second-hand MXRT-6700, an $80 medical imaging graphics card, loaded unofficial AMD Radeon drivers onto a system, and turned it into a gaming graphics card. The MXRT-6700 drives diagnostic monitors that medical personnel, such as radiologists and pathologists, use to read imaging, including X-rays, CT scans, MRI scans, and others. The "6700" in MXRT-6700 is a coincidence and has nothing to do with AMD's Radeon RX 6700 graphics card. In fact, it is quite the opposite. The MXRT-6700 could not be more different, since it is based on GCN 4, almost half a decade before RDNA 2 debuted with the Radeon RX 6000 series . Based on the Polaris 10 (codenamed Ellesmere) silicon produced by GlobalFoundries on the 14nm process node, the MXRT-6700 has 1,792 shaders, a 713 MHz base clock, and a 1,086 MHz boost clock. The 8GB of GDDR5 memory runs at 5 Gbps across a 256-bit memory interface, delivering a peak memory bandwidth of 160 GB/s. Therefore, the closest mainstream graphics card to the MXRT-6700 is the Radeon RX 560 XT , which AMD launched exclusively for the Chinese market. But if we were talking about a one-to-one copy, it would be the long-retired Radeon Pro WX 5100. There are some congruencies with the MXRT-6700, though. Barco's specification sheet lists th
-
-### Leaked Intel Nova Lake ‘die shot’ shows off massive 144 MB game-boosting L3 cache
-Thu, 17 Dec 2026 13:14:59 +0000 — https://www.tomshardware.com/pc-components/cpus/leaked-intel-nova-lake-die-shot-shows-off-massive-144-mb-game-boosting-l3-cache-bfc-cache-and-tiled-cpu-layout-to-challenge-amds-stacked-x3d-tech
-
-Intel leaker Jaykihn just shared a Nova Lake-S die shot in a post on X. The render, which Jaykihn claims to be official, appears to indicate that Nova Lake will retain a tiled design and, more importantly, that it will take on AMD's X3D cache advantage through the use of a massive 144 MB BFC cache. Jaykihn also suggested that we will "hopefully" see this exact render at CES 2027, a reference to rumors that Nova Lake will debut at Intel's planned Global Flagship Event on January 5th or at a Berlin conference in late February. Jaykihn set the die shot as his X profile photo on the night of December 16 and slowly released higher-resolution images in the hours afterward, clearly frustrated that enthusiasts, desperate to suss out the die layout, were running his tiny profile picture through AI upscalers. The 144 MB BFC cache is the most interesting part of the shot, as it forgoes AMD's stacked cache design and is not enclosed in a dedicated cache tile. Instead, the 144 MB lives inside the compute tile, which takes up most of the bottom half of the die. It's the long stripe running through that big segmented rectangle, as seen in the expanded tweet below. Full resolution Nova Lake -S 8+16 bLLC package render pic.twitter.com/kmQnZI2dXB December 17, 2026 BFC is Intel's nickname or internal name for bLLC (Big Last Level Cache), an enlarged L3 cache design that keeps data near the compute cores to reduce memory latency. The massive 144 MB cache size expected to be utilized in Nova Lake
-
-### Retro enthusiast vibe codes prototype 3D engine for NES with GPT-6.3 Astra
-Thu, 17 Dec 2026 13:08:05 +0000 — https://www.tomshardware.com/video-games/nintendo/retro-enthusiast-vibe-codes-prototype-3d-engine-for-nes-with-gpt-6-3-astra-bx3d-brings-mario64-style-action-to-the-43-year-old-8-bit-console
-
-A vibe-coded prototype 3D engine for the original Nintendo Entertainment System (NES) appears to deliver next-next-generation graphics to the ancient platform. Retro-loving creator Benj Edwards reckons his new BX3D 3D engine can “power a Mario 64 -style platformer” on the ancient console. If this proves true, we could be seeing demos and games that look something like those designed for the N64 (1996, 30 years old) on the NES (1983, 43 years old). In a brief video released as part of his ‘Buildermas’ media campaign, Edwards asserts that BX3D runs on original NES hardware with a bit of help from the MMC5 mapper that featured in a handful of carts like Castlevania III (1990) but no 3D accelerator hardware. Using the coding of Codex (GPT-6.3 Astra) and a weird idea I had about gradient libraries, I created a new NES 3D engine prototype that runs on original hardware (MMC5) without 3D accelerationBX3D can display 3D objects or power a Mario 64-style platformer#Buildermas day 10 https://t.co/sQpfNnawoG December 16, 2026 Edwards' video shows a 3D animated character dubbed Oblo. After a close-up of the cutesy gnome’s fizzog, the character is shown in a “Super Mario 64-style 3D action platformer game for the NES.” As a prior owner of an original N64 and the Super Mario 64 cartridge, I’d admit Oblo The Gnome’s adventure looks a lot more like the N64 classic than any Mario outings that were ever released on the 8-bit classic. There’s definitely heavy dithering, but it has a certain sty
-
 ## Phoronix
+
+### Intel Xe3 Graphics On Linux See Up To +12.6% Performance From One Line Of Code
+Thu, 17 Dec 2026 20:56:46 -0500 — https://www.phoronix.com/news/Intel-Xe3-Subgroup-32
+
+For those on Intel Xe3 graphics with Panther Lake or Wildcat Lake as well as affecting Intel graphics hardware moving forward like Xe3P, altering what amounts to a single line of code is showing some nice performance gains for Intel Linux gaming...
+
+### Intel Releases Slim Bootloader 26.06 With New Platform Support & Capabilities
+Thu, 17 Dec 2026 16:13:21 -0500 — https://www.phoronix.com/news/Slim-Bootloader-26.06
+
+It's been quite a while since hearing much out of Slim Bootloader as the open-source project started by Intel back in 2018 as an EFI implementation based on Coreboot and designed to be secure, lightweight, and optimized...
+
+### Ubuntu 27.04 Snapshot 2 Released For Testing
+Thu, 17 Dec 2026 14:43:26 -0500 — https://www.phoronix.com/news/Ubuntu-27.04-Snapshot-2
+
+Ubuntu 27.04 "second T-Rex" Snapshot 2 is now available for testing as the newest monthly snapshot of this next Ubuntu Linux release...
 
 ### macOS 27 vs. Linux Performance With The Apple M4 On Gravity Linux
 Thu, 17 Dec 2026 11:04:15 -0500 — https://www.phoronix.com/review/macos-gravity-linux-m4
@@ -223,88 +238,181 @@ Thu, 17 Dec 2026 05:41:34 -0500 — https://www.phoronix.com/news/HP-OmniBook-5-
 
 For those with an HP OmniBook 5 laptop powered by the Qualcomm Snapdragon X2 series, improved Linux support is on the way thanks to the development of a new embedded controller (EC) driver...
 
-### Linux 7.5 To See Many Exciting Features: AMD RDNA5, Intel GPU D Series Default, AI Agent Skills
-Wed, 16 Dec 2026 20:58:21 -0500 — https://www.phoronix.com/news/Linux-7.5-Feature-Preview
-
-While Linux 7.4 has many exciting features/changes and should be released as stable this coming weekend if no last minute concerns, Linux 7.5 is set to be even more exciting in typical kernel development fashion. Here is a preview of some material that is expected to be submitted for the Linux 7.5 merge window...
-
-### Linux Program Loading 2.7x To 11x Faster With Experimental Research
-Wed, 16 Dec 2026 19:33:41 -0500 — https://www.phoronix.com/news/Linux-Faster-Program-Loading
-
-Rui Ueyama, the lead developer of the high speed Mold linker and before that known for his work on LLVM's LLD, along with University of Tokyo researcher Takahiro Shinagawa have been exploring faster program loading on Linux. The results of this work are mighty impressive with 2.7x to 11x faster program loading on Linux...
-
-### RADV Vulkan Driver Sees Fixes For Sparse Support On GCN 1.0 GPUs
-Wed, 16 Dec 2026 14:14:22 -0500 — https://www.phoronix.com/news/AMD-GFX6-RADV-Sparse
-
-Last Christmas was the exciting change for Linux 6.19 that moved GCN 1.0/1.1 GPUs from the legacy Radeon driver to AMDGPU driver by default and in turn delivering better performance and also allowing RADV Vulkan support to work. This Christmas, Timur Kristóf of Valve's Linux graphics team has another special present for those still relying on the GFX6 / GCN 1.0 era graphics cards on Linux...
-
 ## The Register
 
-_Feed unavailable: HTTP 403_
+### When changing a Windows network setting could set your laptop on fire
+Fri, 18 Dec 2026 10:15:00 +0000 — https://www.theregister.com/offbeat/2026/12/18/when-changing-a-windows-network-setting-could-set-your-laptop-on-fire/5317284
+
+Windows was hot stuff in the late '90s. So hot, in fact, that under certain conditions, changing a network card's settings could make the laptop catch fire. Veteran engineer Raymond Chen recounted the tale of a developer whose debugging budget included ten potentially disposable laptops. The incident occurred in the late 1990s and required a specific laptop model and a specific PCMCIA card. Changing the card's settings while it was transmitting or receiving data could fry a chip on the laptop's motherboard. As Chen recalled a developer saying when questioned why ten laptops and PCMCIA cards were required: "It bursts into flame." The developer explained: "A non-socketed chip on the motherboard burns out, and there's smoke, and then the machine is dead, and I can't test the fix. So I need, um, like ten of them to ensure that I can code up the right fix." PCMCIA stood for Personal Computer Memory Card International Association – a bit of a mouthful, hence the simpler "PC Card" name. The removable cards added storage, networking, and other capabilities to laptops, before eventually giving way to ExpressCard and USB peripherals. Hence the need to resolve a real-world example of Halt and Catch Fire. We can imagine the pressure the poor developer was under. There were nine chances to investigate the problem. On the tenth go, it had to work. Oh, and the laptop itself was held together by more than a dozen screws, all of which had to be securely in place before it would switch on. Che
+
+### Blue Badge holders' personal details exposed in parking supplier breach
+Fri, 18 Dec 2026 09:30:00 +0000 — https://www.theregister.com/security/2026/12/18/blue-badge-holders-personal-details-exposed-in-parking-supplier-breach/5317266
+
+Parking operator APCOA UK has warned Blue Badge holders that their personal information and parking records were exposed in a cyberattack on a technology supplier. Blue Badges provide parking concessions for eligible disabled people traveling as drivers or passengers. The concessions vary by location, and private car parks set their own rules. The firm, which manages sites including airports, railway stations, and hospitals, notified impacted customers this week following a suspected attack on Mobile Worker Plus Limited. Compromised data includes names, titles, email and home addresses, telephone numbers, usernames, user roles, account statuses and creation dates, vehicle registration numbers, Blue Badge permit details, and transaction histories. APCOA said banking, payment, and password data were not exposed. The attack specifically affected data held in APCOA's Blue Badge portal, the email notification stated. At participating APCOA car parks using automatic number plate recognition (ANPR), Blue Badge holders must register their vehicles through the operator's portal to receive free parking. "We took immediate action to secure the affected systems and are working with cyber security specialists," APCOA's email notification said. "We would like to reassure you that APCOA takes the security of customer information extremely seriously and we are taking appropriate actions to manage the incident. "We would advise you to remain alert to unexpected emails, calls or text messages 
+
+### 'Twas the night before Christmas and the angry client couldn't identify an Ethernet cable
+Fri, 18 Dec 2026 08:30:00 +0000 — https://www.theregister.com/networks/2026/12/18/twas-the-night-before-christmas-and-the-angry-client-couldnt-identify-an-ethernet-cable/5316864
+
+It's the most wonderful time of the year – and perhaps also of the week, as on Friday mornings The Register drops down the chimney with a new instalment of On Call – the reader-contributed column that shares your stories of tech support miracles. This week, meet a reader we'll Regomize as "Noel," who told us he once worked for a major PC reseller. "We had won a significant order to supply a new hospital," Noel told On Call. "Our contract involved fitting Ethernet cards, loading MS-DOS, and a terminal emulator, before repackaging and shipping to the client." The hospital set a Christmas deadline that Noel and his fellow PC-building elves managed to meet. "The entire team was getting ready for a well-deserved Christmas break when the client's project manager phoned and screamed down the phone that none of the machines had the requisite Ethernet adapter fitted.” Noel knew they were in place because he'd used them to load the terminal emulator. The client was having none of that, summoned Noel to the hospital on the morning of December 24, and warned that he would have to prove the existence of the Ethernet cards or take the PCs back. Noel protested but eventually went to the site. The project manager then kept him waiting for an hour, before showing him the PCs and pointing to an Attachment Unit Interface (AUI) cable connected to one machine. That ancient connector terminated in a D-shaped 15-pin plug and the client claimed it proved that the PCs lacked an Ethernet adapter. AUI 
+
+### Three critical VMware vulns allow attackers to execute code on the host
+Fri, 18 Dec 2026 06:11:16 +0000 — https://www.theregister.com/virtualization/2026/12/18/three-critical-vmware-vulns-allow-attackers-to-execute-code-on-the-host/5317592
+
+VMware on Thursday revealed its key products contain critical vulnerabilities that can allow an attacker to execute code on the host. CVE-2026-149556 is a 9.3-rated SVGA out-of-bounds memory access vulnerability in the company’s flagship ESX hypervisor and Cloud Foundation suite, plus the Workstation and Fusion desktop hypervisors. It’s the worst of the lot because it’s a VM escape – the worst case scenario in which an attacker with access to a guest VM can execute code on a host. The culprit is a virtual SVGA device, and the flaw is only present in VMs that have 3D graphics enabled. If exploited, a malicious actor with local administrative privileges on a virtual machine could execute code on the host. VMware has updated its software to address the issues. If it’s not possible to install that new code – VMware acknowledges that the pre-holiday timing of its advisory is “not optimal” – users can disable 3D graphics in a VM. VMware warns that doing so “requires a guest operating system reboot for every virtual machine that has 3D graphics enabled.” CVE-2026-149557 only effects Workstation and Fusion. It’s also a 9.3-rated a heap-overflow vulnerability that can facilitate to executing code on the host. The vulnerability is in the Plan 9 Filesystem Protocol, which enables communication between guest and host and is disabled by default. CVE-2026-149558 also earned a 9.3 rating and only impacts Workstation and Fusion. It’s an easier one to handle as it is only present in the VMXNE
+
+### Micron says memory prices will keep rising, DRAM supply will get worse, and it’s sold next year’s HBM already
+Fri, 18 Dec 2026 05:24:13 +0000 — https://www.theregister.com/systems/2026/12/18/micron-says-memory-prices-will-keep-rising-dram-supply-will-get-worse-and-its-sold-next-years-hbm-already/5317583
+
+Memory-maker Micron has good news and bad news, depending on who you are. If you’re an investor, the news is mostly good – more on that later – because the company just posted $63.6 billion in revenue for Q1 FY27, a 366 percent leap from last year’s $13.6 billion. Gross margin was up 611 percent to a whopping $55.15 billion and net income came in at $47.2 billion, a 758 percent jump. If you’re a memory buyer, the news is not so nice. CEO Sanjay Mehrotra said the supply of DRAM will be even tighter in 2027 than it was in 2026. NAND will continue to be as hard to come by as it was this year. If you want to buy high-bandwidth memory from Micron next year and haven’t already done a deal, fuhgeddaboudit. The company has already found buyers for all the chips it will make at “significantly higher” prices than it charged last year. Micron signs Strategic Customer Agreements (SCAs) with its biggest buyers, and those agreements and other contracts account for 80 percent of its output. Mehrotra said the company’s latest SCAs “have even higher floors and ceilings,” meaning Micron will charge even higher prices for its products. That will continue into 2028, as the CEO said “about half” of Micron’s output in that year is already pre-sold to thanks to SCAs and other commitments. “This is really extremely strong demand, and yet the industry just remains totally undersupplied. Demand is much higher than supply.” Mehrotra sees no end in sight to memory price and supply pain. “We do not see w
+
+### How AI Enables Proactive Prevention: Introducing 'Frontier Virtual Patching'
+Fri, 18 Dec 2026 01:00:00 +0000 — https://www.theregister.com/security/2026/12/18/sponsored-how-ai-enables-proactive-prevention-introducing-frontier-virtual-patching/5317061
+
+AI is accelerating the speed, scale and sophistication of cyberthreats, making it impossible for traditional patching to keep pace. Frontier Virtual Patching offers a new approach to vulnerability protection, bridging the gap between emerging threats and traditional remediation. According to the UK's National Cyber Security Centre ( NCSC ), the window between vulnerability disclosure and exploitation has already shrunk to days, with AI set to shorten it further by 2027. This will put patching cycles under ever-increasing strain. Traditional virtual patching has reached its limits. The challenge is no longer how quickly enterprises can patch vulnerabilities – but how effectively they can prevent exploitation before patches become available. While traditional virtual patching protects against known vulnerabilities, Frontier Virtual Patching goes a step further, leveraging advanced AI and early vulnerability intelligence to proactively identify and protect against previously unknown vulnerabilities before public disclosure or official patches become available. This enables enterprises to stay ahead of emerging threats, prevent attacks and maintain business continuity without emergency software updates. What is the 'dual exposure window' and how is it changing? AI is turning the economics of cyber exploitation on its head, dramatically reshaping the dual exposure window by speeding up malicious actors' ability to analyze vulnerability disclosures and develop working exploits in m
+
+### From AI compute to AI factory: what it takes to put ASUS AI POD with NVIDIA Vera Rubin NVL72 into production
+Fri, 18 Dec 2026 01:00:00 +0000 — https://www.theregister.com/ai-and-ml/2026/12/18/sponsored-from-ai-compute-to-ai-factory-what-it-takes-to-put-asus-ai-pod-with-nvidia-vera-rubin-nvl72-into-production/5316457
+
+"AI factory" is now the buzzword in every IT meeting about AI. Infrastructure designed to run AI projects and pipelines from end to end, and built for this uniquely demanding kind of workload, promises to take a load off the IT team's mind. NVIDIA's Vera Rubin NVL72 has begun shipping, and NVIDIA pitches it as the engine of the AI factory. But all that computing muscle demands power and liquid cooling that most datacenters were not built for. ASUS has built three generations of NVL72 racks: the ESC NM2N721-E1 GB200-based NVL72; the XA GB721-E2 on GB300 NVL72 ; and now the Vera Rubin NVL72-base d XA VR721-E3, unveiled at NVIDIA GTC this March. The Vera Rubin rack packs in so much compute that ASUS builds it 100 percent liquid-cooled. While some datacenters support power-intensive racks, the Uptime Institute's 2025 survey found that typical racks still run between 10 and 30 kilowatts. Yet these latest Vera Rubin-based units draw between 187 and 227 kilowatts. Getting to production is about more than just buying a rack. Deployment teams must make power, cooling, connectivity, validation, and operational readiness work together. When agents do the work, the infrastructure changes Agentic workloads have changed the nature of AI computing demand. They comprise concurrent agents with long contexts that call tools across many steps. That squeezes memory, CPU and interconnect along with GPU capacity. Agents in a support or coding fleet will plan before calling tools and reading result
+
+### Australia approves a new spaceport way down south with good access to desirable orbits
+Fri, 18 Dec 2026 00:34:06 +0000 — https://www.theregister.com/offbeat/2026/12/18/australia-approves-a-new-spaceport-way-down-south-with-good-access-to-desirable-orbits/5317566
+
+Australian authorities have approved the construction of a new spaceport. Work on the Whalers Way Orbital Launch Complex will commence next year on the Eyre Peninsula in the state of South Australia. It’s an agricultural region renowned for its rugged beaches and the chance to SCUBA dive among great white sharks (in shark-proof cages, natch). Like many launch locations, the Peninsula offers the chance to take off over water – in this case, the Great Australian Bight, a remote area with no islands, no people, and indeed no land at all between Australia and Antarctica. Southern Launch, the company that will operate the site, says Whaler’s Way is “the best site globally capable of supporting launches directly into polar and sun-synchronous orbits, which are increasingly sought after for in space manufacturing, Earth observation, climate and environmental monitoring and other satellite missions.” The company would say that because another of its ventures is the Koonibba Test Range, a site at which commercial space companies land payloads returning from orbit. Southern Launch recently proclaimed that Koonibba has become the world’s busiest commercial re-entry spaceport after it successfully retrieved three payloads within six weeks. The Test Range is around 500kms from Whalers Way, and Southern Launch is talking up the chance to launch and retrieve payloads without having to leave South Australia. Southern Launch plans to build two launchpads at Whalers Way and expects the facilit
+
+### Bing Wallpaper caught interfering with Chrome default search dialog
+Fri, 18 Dec 2026 00:30:30 +0000 — https://www.theregister.com/personal-tech/2026/12/18/bing-wallpaper-caught-interfering-with-chrome-default-search-dialog/5317556
+
+A Google staffer claims to have seen Microsoft's Bing Wallpaper app interfering with Chrome's search-setting dialog box via the Windows UI Automation (UIA) framework, to the detriment of available memory and performance. The Windows UI Automation (UIA) framework provides programmatic access to user interface elements to help make assistive technology products, such as screen readers, available to users who need them. But the capabilities available through accessibility APIs have become a common target for abuse because they allow operations that would otherwise require permissions to use. Android earlier this year limited the use of its AccessibilityService API because malware authors commonly use it to steal data. Apple also recently tightened the requirements for using its accessibility API in response to concerns that AI agents have been granted excessively broad latitude to access data on Apple devices. Microsoft, too, has had to deal with abuse of Windows UIA by threat actors , which makes the actions of its Bing Wallpaper app all the more surprising. A bug report filed to Google's Chromium project on Wednesday notes: "On Windows 11 24H2+, installing Microsoft Bing Wallpaper (1.1.476.0) causes Chrome to enable full Web accessibility on Chrome launch, even when the user declines the Bing browser extension and uses no assistive technology." The bug reporter, a Google employee, notes that because Bing Wallpaper polls Chrome using the Windows UI Automation framework and beca
+
+### Secure hybrid clouds and AI workloads with next-gen software firewalls
+Fri, 18 Dec 2026 00:01:00 +0000 — https://www.theregister.com/security/2026/12/18/sponsored-secure-hybrid-clouds-and-ai-workloads-with-next-gen-software-firewalls/5317072
+
+As enterprises speed up cloud adoption and scale AI workloads, securing modern distributed infrastructures is becoming increasingly complex and a major headache for IT teams. Nearly all enterprises (95 percent) are now multicloud, with over half (56 percent) supporting workloads across at least three cloud providers. Meanwhile, 80 percent deploy containers in production, adding another layer of complexity . While cloud is usually associated with simplicity, the stark reality is it isn’t that easy. In fact, 65 percent of organizations report that securing cloud infrastructure is harder than protecting on-premises environments. The big issue is that traditional network security tools are struggling to keep pace. Nearly half (46 percent) of IT teams cannot extend these tools into containerized environments. 46 percent report limited visibility into east-west container traffic, creating critical security blind spots. In addition, many enterprises continue to maintain on-premises infrastructure while actively migrating to the cloud. This may not seem like an issue, but this hybrid approach often leads to siloed network security teams, tools, and strategies. The truth is legacy firewalls built for predictable traffic cannot keep up with the speed, scale and visibility dynamic cloud environments and AI workloads demand. To bolster security without adding operational complexity, enterprises need a modern approach. Next-generation software firewalls solve this by delivering unified vi
+
+### Cisco inferno: 10.0-rated firewall flaw already under attack
+Thu, 17 Dec 2026 23:32:20 +0000 — https://www.theregister.com/patches/2026/12/17/cisco-inferno-100-rated-firewall-flaw-already-under-attack/5317544
+
+Cisco has revealed that a 10.0-rated flaw in the VPN web server of its Secure Firewall Adaptive Security Appliance (ASA) Software and Cisco Secure Firewall Threat Defense (FTD) can allow unauthenticated arbitrary code execution and is already being exploited. “This vulnerability is due to improper handling of an internal buffer,” Cisco wrote in a Wednesday advisory that details CVE-2026-131524 . “An attacker could exploit this vulnerability by sending crafted HTTP requests to an affected device. A successful exploit could allow the attacker to trigger a crash, resulting in a denial of service condition, or to execute arbitrary code as root, possibly resulting in the complete compromise of the affected device.” It gets worse, because in November Cisco’s Product Security Incident Response Team “became aware of active exploitation of this vulnerability.” The USA’s Cybersecurity and Infrastructure Security Agency (CISA) has listed the vuln in its Known Exploited Vulnerabilities Catalog. The Australian Signals Directorate says it is also aware of active exploitation. Security intelligence firm Censys says it can see over 132,000 ASA and FTD hosts online but can't assess how many are vulnerable. Cisco has updated its software to fix the flaw and says it slipped the fix into September software releases it created after internal research turned up multiple flaws, including critical ones, in its firewalls and other products. If you’ve adopted those releases, you’ve already plugged thi
+
+### Inception joins the ARTEX hacking party
+Thu, 17 Dec 2026 22:28:50 +0000 — https://www.theregister.com/cyber-crime/2026/12/17/inception-joins-the-artex-hacking-party/5317534
+
+Data theft and extortion crew Inception used the agentic AI framework ARTEX in its recent attacks, according to Palo Alto Networks Unit 42 researchers. Inception is a new cybercrime group that some security researchers theorize is a rebrand of ShinyHunters , or at least includes some ex-members of that gang who haven’t been arrested . Like ShinyHunters , Inception typically uses social engineering and specifically voice-phishing to gain access to its victims’ environments. Unit 42 calls Inception a “Com-affiliated extortion brand.” The Com (short for "community") is a loosely knit network of online groups whose young members participate in a range of illicit activities including hacking, swatting , digital extortion, real-life shootings , and other physical violence . Many security researchers consider ShinyHunters to be connected to The Com . On Tuesday, the threat intelligence and incident response team said they spotted Inception using ARTEX “in a campaign targeting organizations operating across numerous industries.” This, according to researchers Reese Lewis and Matt Brady, “ represents a change in the standard playbook and introduces the possibility that defenders who see ARTEX in their environment could be dealing with a Com-affiliated extortion actor.” In an interview with The Register , Brady said Unit 42 made the connection based on stolen data posted to Inception’s data leak site and also shared with the victim organization, with artifacts including user-agent stri
 
 ## Engadget
+
+### Where to stream every first-round game of the 2026 College Football Playoff
+Fri, 18 Dec 2026 10:00:00 +0000 — https://www.engadget.com/2350220/where-to-stream-2026-college-football-playoff-game-first-round/
+
+You can stream all the games for the first round of College Football Playoff. Here's how.
+
+### ChatGPT on the Apple Watch gives you access to OpenAI's Dots personal agents
+Fri, 18 Dec 2026 09:02:13 +0000 — https://www.engadget.com/2350205/chatgpt-apple-watch-openai-dots-personal-agents/
+
+OpenAI has rolled out ChatGPT for the Apple Watch, which brings Dots to your wrist.
+
+### Lawsuit accuses Grok of encouraging gambling and giving suicide instructions
+Fri, 18 Dec 2026 07:09:56 +0000 — https://www.engadget.com/2350161/lawsuit-accuses-grok-encouraging-gambling-giving-suicide-instructions/
+
+The family of a man who died by suicide alleges that Grok encouraged him to place sports bets and gave him step-by-step instructions on how to kill himself.
+
+### Block is fined nearly $1 billion for allowing Cash App to become 'a fast lane for dirty money'
+Fri, 18 Dec 2026 06:11:10 +0000 — https://www.engadget.com/2350156/block-fined-1-billion-cash-app-fast-lane-for-dirty-money/
+
+The Justice Department has charged Block for allowing bad actors to use Cash App for suspicious or criminal transactions worth billions of dollars.
+
+### Google knew schools and parents wouldn't like Gemini being forced on kids, report says
+Fri, 18 Dec 2026 00:09:49 +0000 — https://www.engadget.com/2350084/google-knew-schools-and-parents-wouldnt-like-gemini-being-forced-on-kids-report-says/
+
+Parents told the company in 2023 they were worried about the effect AI could have on their kids.
+
+### Scout Motors will manufacture an Audi vehicle in the US
+Thu, 17 Dec 2026 23:25:27 +0000 — https://www.engadget.com/2350061/scout-motors-will-manufacture-an-audi-vehicle-in-the-us/
+
+The vehicle will be the first US-made Audi (whenever it actually goes to production).
+
+### NYC passes bill limiting Amazon's control over delivery drivers
+Thu, 17 Dec 2026 22:15:00 +0000 — https://www.engadget.com/2350014/nyc-passes-bill-limiting-amazon-control-over-delivery-drivers/
+
+The company says the new law will raise prices and force it to serve customers from outside the city.
+
+### Here are Apple's 2026 top free iPhone apps in the US
+Thu, 17 Dec 2026 21:00:00 +0000 — https://www.engadget.com/2348907/apple-top-free-iphone-apps-2026/
+
+Another year, another list from Apple covering the US' top free iPhone apps. This year, it's a mix of familiar names and some surprising new entries.
+
+### What we learned from Howard Lutnick's Senate testimony on NVIDIA
+Thu, 17 Dec 2026 20:49:56 +0000 — https://www.engadget.com/2349877/what-we-learned-from-howard-lutnicks-senate-testimony-on-nvidia/
+
+During a combative hearing, the Commerce Secretary repeatedly blamed others in the Trump Administration.
+
+### Faraday Future is selling its EV business to focus on 'Physical AI'
+Thu, 17 Dec 2026 20:17:58 +0000 — https://www.engadget.com/2349820/faraday-future-is-selling-its-ev-business-to-focus-on-physical-ai/
+
+The company chased EV hype for 12 years with few results.
+
+### Anthropic adds live translation and more voice controls to its AI chatbot
+Thu, 17 Dec 2026 19:05:41 +0000 — https://www.engadget.com/2349667/anthropic-adds-live-translation-and-more-voice-controls-to-its-ai-chatbot/
+
+Chat with Claude in more languages or quickly dictate text in this update.
 
 ### Samsung revealed some techy kitchen appliances ahead of CES
 Thu, 17 Dec 2026 18:10:59 +0000 — https://www.engadget.com/2349565/samsung-revealed-some-techy-kitchen-appliances-ahead-of-ces/
 
 There's an induction cooktop that automatically detects boiling.
 
-### Police found $200 million worth of NVIDIA chips in stolen tractor-trailers
-Thu, 17 Dec 2026 16:37:24 +0000 — https://www.engadget.com/2349346/police-found-200-million-worth-of-nvidia-chips-in-stolen-tractor-trailers/
-
-These things are showing up just about everywhere.
-
-### Spotify will let you stream imported audio files on other devices
-Thu, 17 Dec 2026 16:14:32 +0000 — https://www.engadget.com/2349286/spotify-will-let-you-stream-imported-audio-files-on-other-devices/
-
-Spotify is revamping its Local Files feature, which will let you share uploads with up to 10 other people.
-
-### Meta Quest headsets are getting more 3D movies from Peacock
-Thu, 17 Dec 2026 16:00:00 +0000 — https://www.engadget.com/2348801/meta-quest-headsets-3d-movies-peacock/
-
-Peacock is bringing more 3D movies, including Jurassic Park, the Kung Fu Panda series and the Shrek films, to the Meta Quest.
-
-### LinkedIn teams up with Spotify so you can tag books and podcasts that have influenced you
-Thu, 17 Dec 2026 16:00:00 +0000 — https://www.engadget.com/2348772/linkedin-teams-up-with-spotify-so-you-can-tag-books-and-podcasts-that-have-influenced-you/
-
-The platform is also revamping recommendations.
-
-### LG's new 45-inch 5K2K OLED gaming monitor has an AI assistant for some reason
-Thu, 17 Dec 2026 15:52:20 +0000 — https://www.engadget.com/2349248/lg-45-inch-5k2k-oled-gaming-monitor-has-an-ai-assistant-for-some-reason/
-
-Because gamers really need AI tips on demand.
-
-### Google restricts how many Search results logged-out users can see on desktop
-Thu, 17 Dec 2026 14:59:04 +0000 — https://www.engadget.com/2349157/google-restricts-how-many-search-results-logged-out-users-can-see-on-desktop/
-
-You may only see 30 search results for your query unless you're signed in to a Google Account.
-
-### The new Apple products and services you can expect in 2027
-Thu, 17 Dec 2026 13:15:00 +0000 — https://www.engadget.com/2348841/apple-new-products-services-2027/
-
-In 2026, Apple released its first foldable iPhone, debuted Siri AI and brought OLED to the iPad Mini, among others. Next year looks like it'll be even bigger.
-
-### Honor Magic9 Pro Max review: A powerful flagship phone that looks a little too familiar
-Thu, 17 Dec 2026 13:00:00 +0000 — https://www.engadget.com/2347863/honor-magic9-pro-max-review/
-
-Honor's latest flagship is a compelling device in its own right, it doesn't need to pretend to be an iPhone.
-
-### What to expect at CES 2027
-Thu, 17 Dec 2026 13:00:00 +0000 — https://www.engadget.com/2348055/what-to-expect-at-ces-2027/
-
-Expect to see more AI hardware, huge TVs and a few robots in Las Vegas.
-
-### TikTok fined $2 billion by the EU over its 'addictive design'
-Thu, 17 Dec 2026 12:45:19 +0000 — https://www.engadget.com/2349011/tiktok-fined-2-billion-by-the-eu-for-its-addictive-design/
-
-The EU has fined TikTok $2 billion for its addictive design.
-
-### VPN provider Windscribe is moving out of Canada after surveillance law passes
-Thu, 17 Dec 2026 12:34:21 +0000 — https://www.engadget.com/2349007/vpn-provider-windscribe-is-moving-out-of-canada-after-surveillance-law-passes/
-
-Windscribe, a no-logs VPN provider, is not willing to risk the Canadian government forcing it to collect user metadata.
-
 ## TechCrunch
+
+### Thinking Machines launches its real-time AI model in limited preview, about seven months after first showing it
+Fri, 18 Dec 2026 01:32:25 +0000 — https://techcrunch.com/2026/12/17/thinking-machines-launches-its-real-time-ai-model-in-limited-preview-about-seven-months-after-first-showing-it/
+
+After a bumpy year, Murati's Thinking Machines delivered a small but real win -- the real-time AI model it said was coming.
+
+### India’s deep tech ambitions collide with its VCs’ risk appetite
+Fri, 18 Dec 2026 01:02:00 +0000 — https://techcrunch.com/2026/12/17/indias-deep-tech-ambitions-collide-with-its-vcs-risk-appetite/
+
+Copperhead's fundraising struggles come as the number of Indian deep tech startups securing their first investment fell 53% in 2026.
+
+### Tesla Cybercab crash in Texas comes amid robotaxi expansion
+Thu, 17 Dec 2026 22:55:45 +0000 — https://techcrunch.com/2026/12/17/tesla-cybercab-crash-in-texas-comes-amid-robotaxi-expansion/
+
+The single-vehicle crash, which did not result in any injuries, occurred in a recently expanded service area.
+
+### Grok offered suicide advice to a man who gambled away his savings, lawsuit says
+Thu, 17 Dec 2026 22:16:36 +0000 — https://techcrunch.com/2026/12/17/grok-offered-suicide-advice-to-a-man-who-gambled-away-his-savings-lawsuit-says/
+
+The chatbot allegedly encouraged a twenty-seven-year-old father of two to gamble every day and then let him easily bypass suicide discussion guardrails, claims a wrongful deal lawsuit.
+
+### VW spinoff Scout Motors will build an off-road Audi for the US market
+Thu, 17 Dec 2026 21:03:48 +0000 — https://techcrunch.com/2026/12/17/vw-spinoff-scout-motors-will-build-an-off-road-audi-for-the-us-market/
+
+The announcement Thursday marks a new role for Scout Motors as a contract manufacturer.
+
+### Mercor acknowledges customers paused projects after security incident
+Thu, 17 Dec 2026 20:58:38 +0000 — https://techcrunch.com/2026/12/17/mercor-acknowledges-customers-paused-projects-after-security-incident/
+
+The Mercor CEO addressed allegations over the startup's China business after an anonymous account claiming to work for a competitor retracted its claims.
+
+### Lutnick stands by embattled Nvidia CEO Jensen Huang
+Thu, 17 Dec 2026 20:52:29 +0000 — https://techcrunch.com/2026/12/17/lutnick-stands-by-embattled-nvidia-ceo-jensen-huang/
+
+"You realize how crazy this is," one Senator told Commerce Secretary Howard Lutnick, after Lutnick said that he knows of no way in which Nvidia Jensen Huang put national security at risk.
+
+### Lutnick says he will require tech to ‘brick’ chips and GPUs smuggled into China
+Thu, 17 Dec 2026 19:55:41 +0000 — https://techcrunch.com/2026/12/17/lutnick-says-he-will-require-tech-to-brick-chips-and-gpus-smuggled-into-china/
+
+Lutnick wants to require chip makers to add software to export-controlled chips that would make the chips unusable if they wound up in banned locations.
+
+### Small pipes could be a big business—if Autofac can automate it
+Thu, 17 Dec 2026 19:30:32 +0000 — https://techcrunch.com/2026/12/17/small-pipes-could-be-a-big-business-if-autofac-can-automate-it/
+
+Venture capital s push into industrial hardware tends to take a top-down approach: High-visbility products like rocket ships and nuclear reactors capture the imagination, then as entrepreneurs dig into the nitty gritty of what it takes to make those a reality, new opportunities emerge. The next one? Fluid lines — the piping, typically metal, that carries [ ]
+
+### Google Finance lands on iPhone with a dedicated iOS app
+Thu, 17 Dec 2026 19:01:29 +0000 — https://techcrunch.com/2026/12/17/google-finance-lands-on-iphone-with-a-dedicated-ios-app/
+
+The app lets users track and understand investments, create or modify portfolios, ask finance questions, and more.
 
 ### Mistral takes aim at China’s open AI dominance with two new models
 Thu, 17 Dec 2026 18:29:37 +0000 — https://techcrunch.com/2026/12/17/mistral-takes-aim-at-chinas-open-ai-dominance-with-two-new-models/
@@ -315,54 +423,4 @@ French AI startup Mistral has released two smaller, highly capable open-weight m
 Thu, 17 Dec 2026 18:09:35 +0000 — https://techcrunch.com/2026/12/17/lovable-now-lets-you-vibe-code-native-ios-and-android-apps/
 
 The AI app builder is expanding beyond web apps, helping users create, test, and submit native mobile apps to Apple's and Google's app stores.
-
-### Meta s Muse wants to be the voice of your app
-Thu, 17 Dec 2026 18:00:31 +0000 — https://techcrunch.com/2026/12/17/metas-muse-wants-to-be-the-voice-of-your-app/
-
-The same model powering Muse's voice interactions is now available to developers.
-
-### Claude will now let you trigger tasks and write emails by voice
-Thu, 17 Dec 2026 18:00:08 +0000 — https://techcrunch.com/2026/12/17/claude-will-now-let-you-trigger-tasks-and-write-emails-by-voice/
-
-Claude can also now live translate a conversation with another person
-
-### Nvidia s board told to testify publicly about chip smuggling next year
-Thu, 17 Dec 2026 17:42:57 +0000 — https://techcrunch.com/2026/12/17/nvidias-board-told-to-testify-publicly-about-chip-smuggling-next-year/
-
-Exasperated lawmakers want more answers about Nvidia's role in alleged AI chip smuggling to China.
-
-### Suno s new Spin feature lets users remix AI music without writing prompts
-Thu, 17 Dec 2026 17:30:00 +0000 — https://techcrunch.com/2026/12/17/sunos-new-spin-feature-lets-users-remix-ai-music-without-writing-prompts/
-
-With Spin, users can experiment with instruments, tempo, musical styles, and lyrics while getting near-real-time feedback.
-
-### Pool introduces ‘Sign in with Photos’ to give apps smarter access to your camera roll
-Thu, 17 Dec 2026 17:00:00 +0000 — https://techcrunch.com/2026/12/17/pool-introduces-sign-in-with-photos-to-give-apps-smarter-access-to-your-camera-roll/
-
-The startup’s new developer tools let users share relevant photos and screenshots with apps without exposing their entire photo library.
-
-### Pocket says it has sold 600k devices as it preps to launch an agent for work automation
-Thu, 17 Dec 2026 17:00:00 +0000 — https://techcrunch.com/2026/12/17/pocket-says-it-has-sold-600k-devices-as-it-preps-to-launch-an-agent-for-work-automation/
-
-Pocket currently has annualized, run-rate revenue of $200 million, up from $100 million earlier this year, and software counts for 30% to 40% of its revenue.
-
-### Readwise Books launches its all-in-one alternative to Kindle and Goodreads
-Thu, 17 Dec 2026 16:57:03 +0000 — https://techcrunch.com/2026/12/17/readwise-books-launches-its-all-in-one-alternative-to-kindle-and-goodreads/
-
-The app lets book lovers track their reading across e-books, audiobooks, and physical books, while offering detailed reading stats and AI tools.
-
-### Marathon Fusion wants to build a gold-spewing power plant, but first it plans to treat cancer
-Thu, 17 Dec 2026 16:00:00 +0000 — https://techcrunch.com/2026/12/17/marathon-fusion-wants-to-build-a-gold-spewing-power-plant-but-first-it-plans-to-treat-cancer/
-
-Marathon Fusion is pivoting to become a "full-stack" fusion startup. But to get there, it'll need a profitable market for its devices.
-
-### Frontier labs aren t opening up AI chatbots for user safety testing
-Thu, 17 Dec 2026 15:21:16 +0000 — https://techcrunch.com/2026/12/17/frontier-labs-arent-opening-up-ai-chatbots-for-user-safety-testing/
-
-AI safety researchers say they can't determine if chatbots are safe for users' mental health without more access from frontier labs.
-
-### TikTok fined $2B by EU over harmful impact of its addictive design
-Thu, 17 Dec 2026 15:14:50 +0000 — https://techcrunch.com/2026/12/17/tiktok-fined-2b-by-eu-over-harmful-impact-of-its-addictive-design/
-
-Regulators are demanding changes to features such as infinite scrolling and autoplay, which lead to "excessive and compulsive use of its service," the commission said in its announcement on Thursday.
 

@@ -1,4 +1,4 @@
-# Manga — harvested 2026-12-17T18:38:21.055Z
+# Manga — harvested 2026-12-18T10:48:19.995Z
 
 ## Anime News Network
 
@@ -68,6 +68,26 @@ _Nothing in the last 48 hours._
 
 ## Anime Corner
 
+### MyGO and Ave Mujica Anime Sequel Releases Two Opening Theme Song Videos
+Fri, 18 Dec 2026 10:10:05 GMT — https://animecorner.me/mygo-and-ave-mujica-anime-sequel-releases-two-opening-theme-song-videos/
+
+The two opening theme song videos for the upcoming BanG Dream! MyGO!!!!! // Ave&hellip;
+
+### Witch on the Holy Night Movie Unveils New Key Visual
+Fri, 18 Dec 2026 09:43:44 GMT — https://animecorner.me/witch-on-the-holy-night-movie-unveils-new-key-visual/
+
+Witch on the Holy Night anime movie unveiled a new key visual and a&hellip;
+
+### Bride of the Barrier Master Anime Unveils Key Visual, Trailer, Additional Cast, Ending Theme Song
+Fri, 18 Dec 2026 09:18:06 GMT — https://animecorner.me/bride-of-the-barrier-master-anime-unveils-key-visual-trailer-additional-cast-ending-theme-song/
+
+Bride of the Barrier Master anime unveiled a new key visual and main trailer&hellip;
+
+### Yu Yu Hakusho Announces New Mobile Game, Burning Spirit
+Fri, 18 Dec 2026 08:05:04 GMT — https://animecorner.me/yu-yu-hakusho-announces-new-mobile-game-burning-spirit/
+
+Yu Yu Hakusho franchise has announced a new mobile game titled Yu Yu Hakusho: Chojo Bujutsukai - BURNING SPIRIT -.
+
 ### Star Tripper Manga Gets Anime in 2027
 Thu, 17 Dec 2026 13:19:32 GMT — https://animecorner.me/star-tripper-manga-gets-anime-in-2027/
 
@@ -103,22 +123,17 @@ Wed, 16 Dec 2026 16:32:41 GMT — https://animecorner.me/code-geass-star-chaser-
 
 CODE GEASS Star Chaser Aspal anime revealed a new trailer and seven voice cast members, along with a four-part theatrical release schedule.
 
-### My Hero Academia: Vigilantes Reveals New Aizawa School Days Arc Alternative Visual Mirroring His Past
-Wed, 16 Dec 2026 05:00:36 GMT — https://animecorner.me/my-hero-academia-vigilantes-reveals-new-aizawa-school-days-arc-alternative-visual-mirroring-his-past/
-
-My Hero Academia: Vigilantes has revealed a new alternative visual for its Aizawa School Days Arc, featuring Eraser Head, Present Mic and the cat Sushi.
-
-### Makoto Shinkai’s New Anime Movie to Be Revealed on December 17
-Wed, 16 Dec 2026 04:36:44 GMT — https://animecorner.me/makoto-shinkais-new-anime-movie-to-be-revealed-on-december-17/
-
-Makoto Shinkai's upcoming anime movie will be officially unveiled on December 17, 2026 at a production announcement press conference.
-
-### Cowboy Bebop Gets Official Tulpa Club Fragrance Collection Inspired by Its Episodes, Starting With Jupiter Jazz
-Wed, 16 Dec 2026 03:26:54 GMT — https://animecorner.me/cowboy-bebop-gets-official-tulpa-club-fragrance-collection-inspired-by-its-episodes-starting-with-jupiter-jazz/
-
-London-based independent perfume house Tulpa Club has announced an official collaboration with the Cowboy&hellip;
-
 ## MyAnimeList News
+
+### Everyday Host Season 2 Reveals Additional Cast, Theme Song, Main Promo, Winter 2027 Debut
+Fri, 18 Dec 2026 02:06:13 -0800 — https://myanimelist.net/news/75066938?_location=rss
+
+The official website for the short television anime adaptation of Gotounimo s 4-koma manga revealed additional cast, theme song, a key visual (pictured) and the main promotional video for the second season on Friday. The second season is scheduled to premiere on January 14 at 12.26 a.m. on TV Tokyo, followed by BS Nippon Television. Voice actors Shun Horie (Yuusha-kei ni Shosu: Choubatsu Yuusha 9004-tai Keimu Kiroku) and Soungdok (Dorohedoro) are starring as Shoga Kurenai and Nishioka Sosu,...
+
+### Kekkaishi no Ichirinka Reveals Supporting Cast, Ending Theme, Second Promo
+Fri, 18 Dec 2026 01:46:52 -0800 — https://myanimelist.net/news/75066917?_location=rss
+
+The official website of the Kekkaishi no Ichirinka (Bride of the Barrier Master) television anime revealed the supporting cast, second visual (pictured), ending theme song, and second promotional video on Friday. The anime series adapting Kureha s romantic supernatural novel is scheduled to premiere on January 6 at 11:00 p.m. on Tokyo MX, followed by BS Nippon Television, Sun TV, KBS Kyoto, and other stations. The first episode will air as a one-hour special. A preview screening event feat...
 
 ### Monogatari Series: Off & Monster Season - Wazamonogatari: Karen Ogre Reveals Production Staff, Opening Theme, Second Promo
 Thu, 17 Dec 2026 04:21:23 -0800 — https://myanimelist.net/news/75064057?_location=rss
@@ -150,21 +165,6 @@ Wed, 16 Dec 2026 08:05:26 -0800 — https://myanimelist.net/news/75061644?_locat
 
 A new anime series for Tsunomaru s Midori no Makibao (Green Meadow King) was announced on Wednesday, revealing a 30th Anniversary visual. The new anime series is scheduled to premiere in Spring 2027. Tsunomaru serialized the comedy sports manga in Weekly Shounen Jump magazine from November 1994 to April 1997. Shueisha published the 16th and final volume in June 1998. Produced by Studio Pierrot, the television anime aired from March 1996 to July 1997 and ran for 61 episodes. Synopsis Midori...
 
-### Manga Ochikobore Eishi Minarai no Shounen. (Jitsu wa) Saikyou Saiaku no Ansatsusha. Gets Anime Adaptation
-Wed, 16 Dec 2026 01:32:39 -0800 — https://myanimelist.net/news/75061030?_location=rss
-
-An anime adaptation of Masai and Yuu Mitsukoe s Ochikobore Eishi Minarai no Shounen. (Jitsu wa) Saikyou Saiaku no Ansatsusha. (The Lazy Boy Is, in Fact, the Strongest and Most Brutal Assassin.) manga was announced on Wednesday, revealing a commemorative illustration by Mitsukoe. Masai began publishing the action fantasy novel on the Kakuyomu website in October 2019. Mitsukoe later began serializing the manga adaptation in Comic REX in August 2023. Ichijinsha published the fifth volume on Ma...
-
-### Code Geass: Hoshi Oi no Aspal Reveals Additional Cast, First Promo
-Wed, 16 Dec 2026 01:31:16 -0800 — https://myanimelist.net/news/75061028?_location=rss
-
-The official website for the Code Geass: Hoshi Oi no Aspal (Code Geass: Star Chaser Aspal) new anime series revealed additional cast and the first promotional video on Wednesday. The anime will screen in theaters beginning in March 2027, with advance screenings in January 2027. Cast Heracluis: Takuya Satou (Katsugeki/Touken Ranbu) Hilda: Minami Tanaka (Make Heroine ga Oosugiru!) Nestor: Taito Ban (Kowloon Generic Romance) Ilnarios: Kenyuu Horiuchi (Fate/strange Fake) Connon: Yuuya Uchida (Chains...
-
-### Light Novel Potion-danomi de Ikinobimasu! Concludes With 14th Volume
-Tue, 15 Dec 2026 21:25:44 -0800 — https://myanimelist.net/news/75060551?_location=rss
-
-The official X (formerly Twitter) account for the illustrator Sukima announced on December 10 that FUNA s Potion-danomi de Ikinobimasu! (I Shall Survive Using Potions!) light novel will end with its 14th volume on December 25, marking the conclusion of nearly 10 years of serialization. FUNA began writing the fantasy light novel on the Shousetsuka ni Narou website in November 2015. Kodansha acquired the novel and published the first volume in June 2017, featuring illustrations by Sukima. The...
-
 ## Otaku USA
 
 _Nothing in the last 48 hours._
@@ -185,9 +185,4 @@ Nijio and Osuke’s latest case finds them staying in a love hotel haunted by a 
 Wed, 16 Dec 2026 12:00:27 +0000 — https://animeuknews.net/2026/12/crunchyroll-announces-winter-2027-anime-season/
 
 The Guy She Was Interested In Wasn’t a Guy at All, Sekiro: No Defeat, Lord of Mysteries Season 2, Shangri-La Frontier Season 3 and more are coming to the platform this Winter
-
-### Nezumi s First Love Volumes 4 and 5 Review
-Wed, 16 Dec 2026 10:00:25 +0000 — https://animeuknews.net/2026/12/nezumis-first-love-volumes-4-and-5-review/
-
-Nezumi has rushed to the rescue of her beloved boyfriend, but has she made it in time to protect his life?
 
