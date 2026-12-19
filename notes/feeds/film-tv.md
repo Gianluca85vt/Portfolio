@@ -1,170 +1,170 @@
-# Film & TV — harvested 2026-12-18T18:23:05.411Z
+# Film & TV — harvested 2026-12-19T10:18:39.356Z
 
 ## Variety
 
-### Peter Hoffman, Indie Financing Pioneer Who Co-Founded Carolco, Dies at 77
-Fri, 18 Dec 2026 18:14:42 +0000 — https://variety.com/2026/film/news/peter-hoffman-dead-carolco-1236978883/
+### Jujutsu Kaisen Season 4 Trailer Leads Toho s Jump Festa Slate With Madhouse s Ultimate Exorcist Kiyoshi, Phantom Busters
+Sat, 19 Dec 2026 09:52:09 +0000 — https://variety.com/2026/tv/news/jujutsu-kaisen-season-4-trailer-toho-jump-festa-anime-slate-1236979750/
 
-Peter Hoffman, the producer, studio executive and financier who launched Carolco Films and produced The Believer, died Monday in Los Angeles. He was 77. After having a successful surgery for brain cancer last summer, Hoffman died of a sudden blood infection. Hoffman graduated Yale Law School and started out clerking for Judge David L. Bazelon, [ ]
+Season 4 of Jujutsu Kaisen got a new trailer at Jump Festa, where Toho also showed the first footage from Madhouse s Ultimate Exorcist Kiyoshi and gave fans their first listen to the cast of supernatural comedy Phantom Busters. The Jujutsu Kaisen trailer introduces Hana Kurusu, a new character voiced by Koshimizu Ami and Sawashiro Miyuki. [ ]
 
-### High Potential, Dancing With the Stars, Marshals Lead Broadcast TV 2026 Rankers (EXCLUSIVE)
-Fri, 18 Dec 2026 18:00:00 +0000 — https://variety.com/2026/tv/news/broadcast-tv-2026-ratings-high-potential-marshals-dwts-1236978571/
+### My Hero Academia Sets New Post-Finale Movie With Creator Horikoshi Kohei as Chief Executive Producer
+Sat, 19 Dec 2026 09:32:30 +0000 — https://variety.com/2026/film/news/my-hero-academia-post-finale-film-creator-horikoshi-kohei-1236979746/
 
-As 2026 draws to a close, broadcast series including ABC s “High Potential” and “Dancing With the Stars” and CBS’ “Marshals” have reason to celebrate: They were the most-watched entertainment series of the year in linear broadcast, when 35-day multiplatform viewership is calculated. In adults 18-49, ABC noted that it had five of the top 10 [ ]
+Toho has unveiled a fifth My Hero Academia theatrical feature, an original story set after the end of the superhero franchise, with manga creator Horikoshi Kohei on board as chief executive producer. The project was unveiled at the My Hero Academia Jump Stage at Jump Festa, where fans were shown early details along with a [ ]
 
-### The Masked Singer Reveals Baywatch Night, New Season 15 Costumes and First Celebrity Clue (EXCLUSIVE)
-Fri, 18 Dec 2026 17:45:00 +0000 — https://variety.com/2026/tv/news/the-masked-singer-season-15-reveals-baywatch-night-costumes-1236978169/
+### Dune: Part Three China Premiere With Denis Villeneuve Canceled
+Sat, 19 Dec 2026 08:50:38 +0000 — https://variety.com/2026/film/news/dune-part-three-china-premiere-denis-villeneuve-canceled-1236979734/
 
-A move to the East Coast won’t stop “The Masked Singer” from a little bit of Fox synergy, even if you can’t get more West Coast than “Baywatch.” As the network gets ready to premiere its long-teased “Baywatch” revival, Fox’s “The Masked Singer” is adding a “Baywatch Night” to its roster of theme nights for [ ]
+The China premiere of Dune: Part Three, which director Denis Villeneuve had been set to attend in Beijing on Dec. 21–22, has been canceled, a day after advance screenings were pulled across the country amid a row over costume designer Jacqueline West s Dalai Lama remarks. The film s official Weibo account announced the cancellation of the [ ]
 
 ### Dune: Part Three China Advance Screenings Canceled Amid Dalai Lama Controversy
-Fri, 18 Dec 2026 17:30:18 +0000 — https://variety.com/2026/film/news/dune-part-three-china-previews-canceled-dalai-lama-row-1236978753/
+Sat, 19 Dec 2026 07:52:56 +0000 — https://variety.com/2026/film/news/dune-part-three-china-previews-canceled-dalai-lama-row-1236978753/
 
-Advance screenings of Dune: Part Three set for Dec. 19–20 in mainland China have been canceled without explanation, as online speculation links the move to costume designer Jacqueline West s remarks that star Timothee Chalamet s look in the film drew on the Dalai Lama. The early shows had been scheduled for premium Imax and Cinity auditoriums [ ]
+China s film regulator has halted all promotion for Dune: Part Three, according to an industry source, after weekend advance screenings were canceled amid online speculation linking the move to costume designer Jacqueline West s remarks that star Timothee Chalamet s look in the film drew on the Dalai Lama. The first round of previews had been scheduled [ ]
 
-### Twenty Years Later, the Corner Boys of The Wire Return Home
-Fri, 18 Dec 2026 17:30:00 +0000 — https://variety.com/2026/tv/features/the-wire-reunion-corner-boys-interview-1236974060/
+### Miike Takashi, Sato Sakichi s Amnesia Crime-Comedy The Chain of Roses Boarded by Low Light Films, Clip Unveiled (EXCLUSIVE)
+Sat, 19 Dec 2026 03:00:00 +0000 — https://variety.com/2026/film/news/miike-takashi-sato-sakichi-chain-of-roses-sales-clip-1236977982/
 
-It’s been 20 years since Tristan Wilds, Julito McCullum, Maestro Harrell and Jermaine Crawford — the once-teenage stars of Season 4 of “The Wire” — stood in the same room. Dressed coincidentally in complementary blacks and browns, which they quickly notice and remark upon, the actors filter in one by one. Harrell arrives first, followed [ ]
+Japanese filmmaker Miike Takashi ( Audition, 13 Assassins ) takes a substantial acting role in Sato Sakichi s The Chain of Roses, and he appears in a new promo clip that Variety is debuting exclusively. Barcelona-based Low Light Films has taken on worldwide sales of the film outside Japan. The film also stars Maruyama Ryuhei, Sawajiri Erika and [ ]
 
-### CAA Nabs Sales Rights ‘Los Santos,’ From Michel Franco’s Teorema and ‘His Three Daughters’ Producers (EXCLUSIVE)
-Fri, 18 Dec 2026 17:24:24 +0000 — https://variety.com/2026/film/global/caa-sales-teorema-his-three-daughters-producers-diaz-jacobs-1236976044/
+### Skydance Expands Partnership With Xbox to Develop ‘Halo’ Movie and ‘Warcraft’ TV Show
+Sat, 19 Dec 2026 01:51:27 +0000 — https://variety.com/2026/film/news/skydance-xbox-deal-halo-movie-david-ellison-1236979656/
 
-CAA has snapped up sales rights to Los Santos, the feature debut of Diaz Jacobs, which is produced by Mexico’s Memory producer Teorema, founded by celebrated director Michel Franco ( After Lucia, New Order, Memory ) and the U.S. producers of lauded indie pics His Three Daughters and Sound of Metal. Principal photography just wrapped on the [ ]
+Skydance has expanded its partnership with Xbox to develop a movie based on the massively popular sci-fi shooter Halo and a TV series based on the sprawling fantasy game franchise Warcraft, the two companies revealed late Friday. The Warcraft series will pull from the real-time strategy game and the MMO RPG. Kilter Films Jonathan Nolan, [ ]
 
-### Leanne Canceled After Two Seasons at Netflix, Series Eyes Move to CBS
-Fri, 18 Dec 2026 17:12:54 +0000 — https://variety.com/2026/tv/news/leanne-canceled-netflix-move-to-cbs-1236978872/
+### The Watch: America s Nuclear Mission Review: A Bracing Documentary Looks Behind the Curtain of America s Nuclear Deterrence
+Sat, 19 Dec 2026 00:42:18 +0000 — https://variety.com/2026/film/reviews/the-watch-americas-nuclear-mission-review-1236979339/
 
-Netflix has canceled the multi-cam comedy Leanne after two seasons, Variety has confirmed. The self-titled series starring comedian Leanne Morgan originally debuted on Netflix in 2025, with the second season bowing in August 2026. According to an individual with knowledge of the situation, series producer Warner Bros. Television is looking to take the series to [ ]
+If you don’t approach nuclear weapons with primal fear and awe, you’re probably not living in the real world. Yet it’s also true nuclear weapons, after so many decades, can seem mythological — darkly magical — in their power and terror. That’s what makes "The Watch: America’s Nuclear Mission" such a potent, bracing, and eye-opening experience. It’s a six-part documentary series, now streaming on Amazon Prime Video, that pulls back the curtain on America’s nuclear arsenal to approach the subject with a clear-eyed, nuts-and-bolts military rigor so grounded in reality that it feels nothing less revelatory.
 
-### Can France Crack the Saturday Night Live Formula? Inside Canal+ s Big Bet on America s Most Iconic Comedy Show
-Fri, 18 Dec 2026 17:11:27 +0000 — https://variety.com/2026/tv/global/can-france-crack-the-saturday-night-live-formula-canal-1236978852/
+### Samuel L. Jackson Grills Marvel After Nick Fury Misses Out on Avengers: Doomsday, Endgame and More: How the F Did I Miss That?
+Fri, 18 Dec 2026 23:11:35 +0000 — https://variety.com/2026/film/news/samuel-l-jackson-marvel-avengers-doomsday-endgame-missing-nick-fury-1236979425/
 
-It’s 4 p.m. on a Wednesday at NBC’s New York offices, and the French team behind Canal+’s adaptation of Saturday Night Live is sitting in on a table read. Lorne Michaels is reading the stage directions with that week’s host, Josh O’Connor, sitting next to him. It was their very first read-through, and we felt [ ]
+Samuel L. Jackson gave rise to the birth of the Avengers on the big screen when he made his Marvel debut as S.H.I.E.L.D. director Nick Fury in the credits scene of 2008 s Iron Man, where his character approaches Robert Downey Jr. s Tony Stark to discuss the Avengers Initiative. But for as pivotal of a role [ ]
 
-### Greta Gerwig and Lord Miller on Ryan Gosling’s Mythic Talent, the Heartbreak of Comedy, and Dreaming Big for ‘Narnia’
-Fri, 18 Dec 2026 17:00:00 +0000 — https://variety.com/2026/film/features/greta-gerwig-lord-miller-ryan-gosling-narnia-1236978310/
+### SAG-AFTRA s Top Spokesperson to Step Aside in February
+Fri, 18 Dec 2026 23:03:32 +0000 — https://variety.com/2026/film/news/sag-aftra-pam-greenwalt-spokesperson-step-aside-1236979394/
 
-The word “auteur” has been easy for Hollywood marketing heads to toss around for more than a decade because of what it implies: an autocratic mad-genius film director driven by passion. It’s the way we call a director a “star,” the term usually reserved for leading actors. But listening to a conversation between Greta Gerwig [ ]
+Pam Greenwalt, the head of communications and marketing at SAG-AFTRA, will step aside in February after 20 years as the union s lead spokesperson. Greenwalt will take on a consulting role, with the title of senior strategic advisor, as she explores new creative and professional opportunities, the union said in a statement. Greenwalt was hired by [ ]
 
-### Ted Cruz Blocks Senate Resolution to Honor WNBA s Valkyries Champion Team, Complaining It Included Language Advancing DEI
-Fri, 18 Dec 2026 16:56:51 +0000 — https://variety.com/2026/sports/news/ted-cruz-blocks-resolution-wnba-valkyries-dei-1236978822/
+### ‘Beef’ Season 3 Is Currently Being Cast, Says Creator Lee Sung Jin
+Fri, 18 Dec 2026 22:24:35 +0000 — https://variety.com/2026/tv/columns/beef-season-3-lee-sun-jin-x-men-script-1236978925/
 
-Texas GOP Sen. Ted Cruz turned a proposed resolution to recognize the Golden State Valkyries, who won the WNBA s championship title this year, into a culture-war spat. The resolution was introduced by Democratic Sens. Adam Schiff and Alex Padilla of California. On Thursday, Cruz, chairman of the Senate Committee on Commerce, objected when Schiff sought [ ]
+“Beef” creator Lee Sung Jin says plans for Season 3 are underway. While Season 2 of the Netflix series heads into the Golden Globes with five nominations — the most of any TV show — expect news regarding a third season sooner rather than later. “There are some rumblings about Season 3 casting that will [ ]
 
 ## The Hollywood Reporter
 
-### Donnie Darko Filmmaker Traveled Back to the Year 2000 — and This Is What He Found
-Fri, 18 Dec 2026 18:17:12 +0000 — https://www.hollywoodreporter.com/movies/movie-news/donnie-darko-filmmaker-new-book-1236779632/
+### Skydance to Make Halo Movie, Warcraft TV Series
+Sat, 19 Dec 2026 01:59:17 +0000 — https://www.hollywoodreporter.com/movies/movie-news/skydance-halo-movie-warcraft-tv-series-1236780621/
 
-Richard Kelly looks back at the agony and ecstasy behind making his cult classic film, and explains how he revisited the world for the new book 'The Philosophy of Time Travel.'
+While there is no creative team on the former, 'Warcraft' will be executive produced by Jonathan Nolan, Lisa Joy and Athena Wickham of Kilter Films, who have found success with 'Fallout.'
 
-### Geneviève Bujold, Star of Anne of the Thousand Days, Obsession and Coma, Dies at 84
-Fri, 18 Dec 2026 18:06:06 +0000 — https://www.hollywoodreporter.com/movies/movie-news/genevieve-bujold-dead-anne-of-thousand-days-obsession-coma-1236780191/
+### Matt Damon Jokes He s a Better Actor Than Ben Affleck, According to Netflix Analytics
+Sat, 19 Dec 2026 00:22:17 +0000 — https://www.hollywoodreporter.com/movies/movie-news/matt-damon-better-actor-ben-affleck-netflix-analytics-1236780553/
 
-The Oscar-nominated actress from Montreal started out in French films and also sparkled in 'Dead Ringers,' 'Monsignor' and 'Tightrope.'
+'The Odyssey' star said the streamer generated scores for their performances in 'The Rip,' and he placed four points higher than Affleck.
 
-### Leanne Canceled at Netflix After Two Seasons
-Fri, 18 Dec 2026 17:49:20 +0000 — https://www.hollywoodreporter.com/tv/tv-news/leanne-canceled-2-seasons-netflix-1236780152/
+### Three Questions With Burke Williams Chief of Treatments About Popular ULTRAfusion Facial
+Fri, 18 Dec 2026 23:29:46 +0000 — https://www.hollywoodreporter.com/lifestyle/lifestyle-news/burke-williams-treatments-massages-ultrafusion-facial-cost-1236780348/
 
-Producer Warner Bros. TV is looking for ways to take the comedy to another outlet, possibly CBS.
+Afraid of lasers? Burke Williams is enjoying a boom for a facial that pairs exfoliation with ultrasound technology newly approved for California: "Guests are impressed with the results after just one treatment."
 
-### Power Producer Mary Parent on Dune , Doomsday and What She Learned From Digger
-Fri, 18 Dec 2026 17:15:00 +0000 — https://www.hollywoodreporter.com/movies/movie-features/producer-mary-parent-interview-dune-doomsday-digger-1236777322/
+### Ahmanson Theatre Hosts Opening Night of Christmas Carol Goes Wrong : Embrace the Chaos
+Fri, 18 Dec 2026 23:21:51 +0000 — https://www.hollywoodreporter.com/lifestyle/arts/ahmanson-theatre-christmas-carol-goes-wrong-tickets-mischief-1236780490/
 
-The impresario behind some of Hollywood’s biggest tentpoles talks about adapting the unadaptable (‘Dune’), reviving a radioactive IP (‘Godzilla’), and scoring nearly $1 billion with a video game (‘A Minecraft Movie’).
+The Mischief production is mounted at the Center Theatre Group venue through Jan. 10, 2027.
 
-### China Cancels Dune: Part Three Screenings After Costume Designer Cites Dalai Lama as Inspiration (Exclusive)
-Fri, 18 Dec 2026 17:07:42 +0000 — https://www.hollywoodreporter.com/movies/movie-news/china-cancels-dune-part-three-screenings-1236780077/
+### Why One Survivor Season 51 Finalist Never Wanted to Be Taken Too Seriously
+Fri, 18 Dec 2026 23:07:32 +0000 — https://www.hollywoodreporter.com/tv/tv-features/survivor-season-51-finale-eric-macksoud-interview-1236779836/
 
-The fate of the sci-fi tentpole’s Dec. 31 theatrical release in China remains unclear after sources say Beijing regulators reportedly told local cinemas that a “red line” had been crossed.
+From pop culture references to shout-outs to his fiancée, the runner-up explains how his personality became a strategic tool.
 
-### Paul Giamatti to Receive Chairman s Award at Palm Springs International Film Festival (Exclusive)
-Fri, 18 Dec 2026 17:00:00 +0000 — https://www.hollywoodreporter.com/movies/movie-news/paul-giamatti-receive-chairmans-award-psiff-2027-1236779437/
+### Survivor Season 51 Finalist Explains Method Behind “Weaponized Honesty” After Finale
+Fri, 18 Dec 2026 23:03:24 +0000 — https://www.hollywoodreporter.com/tv/tv-features/survivor-season-51-devin-way-finalist-interview-1236779619/
 
-The actor is on the Oscar campaign trail for his performance in Jesse Eisenberg's 'The Debut.'
+After the finale, the runner-up reflects on his marathon fire-making showdown, why he embraced being a shield and what the jury may not have understood about his game.
 
-### Gerard Depardieu Appeals Sexual Assault Indictment to France’s Highest Court
-Fri, 18 Dec 2026 16:59:18 +0000 — https://www.hollywoodreporter.com/movies/movie-news/gerard-depardieu-appeals-sexual-assault-indictment-1236780097/
+### Kanye West Asked a Giant Robot Bianca Censori to Name His Next Album — and It Had Notes
+Fri, 18 Dec 2026 22:55:03 +0000 — https://www.hollywoodreporter.com/music/music-news/bianca-censori-robot-kanye-west-ye-next-album-title-1236780493/
 
-The Court of Cassation will rule on the French star possibly standing trial for rape allegations against him made by actress Charlotte Arnould.
+The 10-foot figure, the centerpiece of Censori's 'BIO POP 02' installation in Manhattan's Chinatown, spoke in her voice and told the rapper, "Go make something worth the silence."
 
-### Harvey Goldsmith, Live Aid Promoter, Dies at 80
-Fri, 18 Dec 2026 16:42:21 +0000 — https://www.hollywoodreporter.com/music/music-news/harvey-goldsmith-live-aid-promoter-1236780096/
+### Timberlake : Where Was JC Chasez? Was Britney Spears Ever Contacted? Docuseries Director Responds to Burning Questions
+Fri, 18 Dec 2026 22:34:39 +0000 — https://www.hollywoodreporter.com/music/film-tv-music-news/justin-timberlake-doc-questions-jc-chasez-britney-spears-1236780370/
 
-He also organized Live 8, another worldwide music event for charity, and teamed with acts including The Who, Bruce Springsteen, George Michael, Madonna and Queen.
+Fisher Stevens explains why he never called Britney Spears, what surprised him about Janet Jackson's interview and how Timberlake rethought his "Cry Me a River" comments.
 
-### Throttled Author Lauren Asher on Bringing Her Motorsports Romance to the Screen: It s Truly a World Now
-Fri, 18 Dec 2026 16:30:00 +0000 — https://www.hollywoodreporter.com/lifestyle/arts/throttled-author-interview-film-nicole-wallace-josh-heuston-1236751298/
+### SAG-AFTRA Communications Chief Transitions to Advisory Role
+Fri, 18 Dec 2026 22:33:49 +0000 — https://www.hollywoodreporter.com/business/business-news/head-sag-aftra-communications-transitions-advisory-role-1236780442/
 
-The executive producer on giving script feedback, casting Josh Heuston, Nicole Wallace and Julio Peña, and why it's a film and not a series.
+Pamela Greenwalt, who has spent nearly two decades at the union, is becoming a senior strategic advisor in the new year.
 
-### Avengers: Doomsday Summons Record $75M in Previews, Besting Spider-Man: Brand New Day
-Fri, 18 Dec 2026 16:28:02 +0000 — https://www.hollywoodreporter.com/movies/movie-news/avengers-doomsday-box-office-opening-previews-record-dune-1236780067/
+### Luigi Mangione Sentenced to More Than 35 Years for Killing UnitedHealthcare CEO
+Fri, 18 Dec 2026 22:23:13 +0000 — https://www.hollywoodreporter.com/news/general-news/luigi-mangione-sentence-35-years-unitedhealthcare-ceo-1236780458/
 
-'Dune: Part Three' notched $20 million in Thursday previews as the two films power the box office's supercharged Dunesday weekend.
+The sentence goes above the guidelines but falls short of life behind bars. But a state murder trial is still set for February.
 
 ## Deadline
 
-### Lucas Kosoglad Joins 3 Arts Entertainment As Manager
-Fri, 18 Dec 2026 18:15:00 +0000 — https://deadline.com/2026/12/lucas-kosoglad-manager-joins-3-arts-entertainment-1237253327/
+### King Charles III Recalls Meeting The Spice Girls In New Netflix Film
+Sat, 19 Dec 2026 10:00:00 +0000 — https://deadline.com/2026/12/king-charles-meeting-spice-girls-netflix-doc-1237254280/
 
-EXCLUSIVE: Lucas Kosoglad has joined 3 Arts Entertainment as a manager, bringing a roster of actors, writers and creators whose work spans television, film and digital entertainment. Kosoglad joins following six years at OPE Partners, where he worked in personal management. He ll be based in the company s Los Angeles office. Clients of Kosoglad include include [ ]
+King Charles III will recall the time he spiced up his life and met the Spice Girls in a new Netflix feature doc. Presented by Idris Elba, The Trust will launch Boxing Day and see the monarch think back to many big moments meeting international superstars. Elba will discuss his late father and growing up [ ]
 
-### Dune 3 Screenings Canceled In China After Costume Designer s Dalai Lama Comments; Release Date In Limbo
-Fri, 18 Dec 2026 18:09:31 +0000 — https://deadline.com/2026/12/dune-3-china-ban-1237254423/
+### Nikki Glaser Sends Flowers To Celebs She Roasts At Golden Globes: It Was The Right Thing To Do
+Sat, 19 Dec 2026 03:18:00 +0000 — https://deadline.com/2026/12/nikki-glaser-sends-flowers-celebs-she-roasts-golden-globes-1237254915/
 
-Dr. Doom seems to have worked his voodoo in the Middle Kingdom. As Disney s Avengers: Doomsday barrels toward a massive $195M opening in China, word is that the Dec. 31 release date for Dune: Part Three is up in the air. While Warner Bros is handling global distribution, the threequel s release in China is via [ ]
+As Nikki Glaser prepares to host the Golden Globe Awards for the third year, she s keeping her florist on standby. The comedian recently revealed that she began sending flowers to the celebrities she jokes about at the awards show as she considers it the right thing to do since her success relies on them. At [ ]
 
-### Mark Anthony Green To Write Direct Climbing Drama Saraghina For Amazon MGM s Orion Pictures
-Fri, 18 Dec 2026 18:00:00 +0000 — https://deadline.com/2026/12/mark-anthony-green-directing-saraghina-orion-pictures-1237253388/
+### The Circle Season 8 Crowns Winner On Hulu
+Sat, 19 Dec 2026 02:15:48 +0000 — https://deadline.com/2026/12/the-circle-season-8-winner-hulu-1237254770/
 
-EXCLUSIVE: Mark Anthony Green, the filmmaker coming off his feature directorial debut with the Sundance-premiering A24 thriller Opus starring Ayo Edebiri, will write and direct climbing drama Saraghina for Amazon MGM Studios Orion Pictures, with Unreasonable Studios producing. Currently in development, Saraghina is a fictional story based on an original idea by Green. Told across [ ]
+SPOILER ALERT: This post contains details on The Circle Season 8 finale, which streamed on Friday, December 18. Hulu s first season of The Circle (Season 8 overall) has ended, and a winner has been crowned. The competition hosted by Tinx had 15 contestants, a mix of celebrities and civilians, vying for the cash prize of [ ]
 
-### Peter M. Hoffman Dies: Former Carolco Pictures CEO Seven Arts Founder Was 77
-Fri, 18 Dec 2026 17:54:28 +0000 — https://deadline.com/2026/12/peter-m-hoffman-dead-1237254376/
+### Justin Timberlake Doc Director Notes Star Didn t Have Final Cut But Definitely Wanted Parts Cut: That Was Our Deal
+Sat, 19 Dec 2026 02:07:22 +0000 — https://deadline.com/2026/12/justin-timberlake-didnt-have-final-cut-doc-wanted-parts-cut-1237254880/
 
-Peter M. Hoffman, the Hollywood producer and studio executive who served as the President and CEO of Carolco Pictures in the 1980s and ’90s and the CEO and Founder of Seven Arts Pictures in the ’90s and 2000s, died Monday, December 14 in Los Angeles of a blood infection following surgery for brain cancer. He [ ]
+As Justin Timberlake elicits strong reactions to his docuseries, director Fisher Stevens admitted the musician and actor wasn t thrilled with the final cut. The Timberlake director noted that the NSYNC alum definitely wanted some parts cut from the four-part Apple TV series but he didn’t have final cut as part of their deal, adding that [ ]
 
-### Michael Stuhlbarg Latest To Join Osgood Perkins New Longlegs Movie At Paramount
-Fri, 18 Dec 2026 17:45:00 +0000 — https://deadline.com/2026/12/longlegs-2-casts-michael-stuhlbarg-1237253952/
+### Skydance Sets Halo Feature Warcraft Series In Deal With Xbox; Kilter Films To Produce TV Show
+Sat, 19 Dec 2026 01:55:08 +0000 — https://deadline.com/2026/12/halo-feature-warcraft-series-skydance-xbox-kilter-films-1237254839/
 
-EXCLUSIVE: Golden Globe and two-time Emmy nominee Michael Stuhlbarg (Digger) is the latest to join Paramount Pictures new Longlegs film from writer, director and producer Osgood Perkins. Details as to his character and the film s plot are under wraps. Stuhlbarg joins Nicolas Cage, who reprises the title role, and Sterling K. Brown in the cast. [ ]
+Skydance and Xbox have struck a deal for screen adaptations of top game franchises Halo and Warcraft. The Warcraft series will be executive produced by Kilter Films’ Jonathan Nolan, Lisa Joy and Athena Wickham, executive producers on another video game-based series, Prime Video s Fallout. Halo, previously turned into a TV series by Showtime/Paramount+, will now [ ]
 
-### Doc’n Roll Film Festival Launches Inaugural L.A. Event With Mac DeMarco, Jason Molina Reagan Youth Premieres
-Fri, 18 Dec 2026 17:35:28 +0000 — https://deadline.com/2026/12/docn-roll-film-festival-la-event-mac-demarco-jason-molina-1237254411/
+### Gerardo Celasco Natalia Castellanos Launch Mentorship Initiative Supporting Latinos In Entertainment
+Sat, 19 Dec 2026 01:25:31 +0000 — https://deadline.com/2026/12/el-nido-mentorship-initiative-latinos-entertainment-1237254779/
 
-London’s Doc’n Roll Film Festival, which has championed independent music documentaries for over a decade, is heading to Los Angeles. Colm Forde and Vanessa Lobon-Garcia, who co-founded the festival in 2013, are launching their first full L.A. edition in the new year with a tranche of films about the likes of Mac DeMarco, Jason Molina [ ]
+EXCLUSIVE: Actors Gerardo Celasco (M.I.A., The Waterfront) and Natalia Castellanos (Bosch, Bosch Legacy) have founded El Nido, a new mentorship initiative dedicated to supporting Latino professionals in the entertainment industry. El Nido was created to help address the continued underrepresentation of Latinos in Hollywood. They represent nearly 20% of the U.S. population and over $4.1 [ ]
 
-### Avengers: Doomsday Currently Lording Over $318M+ At Global Box Office
-Fri, 18 Dec 2026 17:25:00 +0000 — https://deadline.com/2026/12/box-office-international-avengers-doomsday-1237253293/
+### Longtime SAG-AFTRA Comms Chief Pam Greenwalt Makes A Change For 2027; Exec Praised By Union CEO As Creative Force
+Sat, 19 Dec 2026 00:10:14 +0000 — https://deadline.com/2026/12/pam-greenwalt-exits-sag-aftra-1237254774/
 
-FRIDAY AM: The global box office running tally for the net $400M-$500M costing Avengers: Doomsday is now $318.4M. That includes a record $75M in previews from Thursday showtimes stateside, as well as a running foreign cume of $243.4M. Thursday saw 21 more markets open including Spain, Australia, Brazil and Mexico taking the full total to [ ]
+After almost 20 years in the Hollywood labor trenches, SAG-AFTRA s main messenger Pam Greenwalt is changing the message. Not the message of the 160,000-strong actors union, but her own. Come February, Greenwalt will be exiting her Chief Communications Marketing Officer role and moving to Senior Strategic Advisor to National Director and CEO Duncan Crabtree-Ireland. [ ]
 
-### Songwriting Great Linda Perry Goes For Oscar With Original Song From Crazy Raw Documentary ‘Linda Perry: Let It Die Here’
-Fri, 18 Dec 2026 17:20:00 +0000 — https://deadline.com/2026/12/linda-perry-let-it-die-here-original-song-linda-perry-interview-1237253029/
+### Andrew Garfield Says Making Artificial Without AI Re-Upped My Passion For Life
+Fri, 18 Dec 2026 23:55:16 +0000 — https://deadline.com/2026/12/andrew-garfield-making-artificial-without-ai-passion-life-1237254755/
 
-Singer-songwriter Linda Perry has been on cloud nine since Tuesday at approximately 11:02 a.m. Pacific Time. That’s when the Motion Picture Academy announced its shortlists in multiple categories, including Original Song. When the list came out, there was Perry’s song, What Lies with You, which she wrote for the documentary about her life and career, [ ]
+In playing one of the architects of modern AI, Andrew Garfield was reminded of the beauty of humanity. The 2x Oscar nominee recently denounced AI filmmaking, which he said takes the joy out of what it is to be a human being, explaining that his passion for life was renewed in making Luca Guadagnino s Artificial [ ]
 
-### Mickey s Home Alone Holiday Special To Air On ABC
-Fri, 18 Dec 2026 17:10:02 +0000 — https://deadline.com/2026/12/mickeys-home-alone-holiday-special-abc-1237254348/
+### Hawaii Five-O Star Chi McBride s Cause Of Death Revealed
+Fri, 18 Dec 2026 22:41:49 +0000 — https://deadline.com/2026/12/chi-mcbride-cause-of-death-hawaii-five-o-1237254744/
 
-Mickey s Home Alone holiday special, currently streaming on Disney+, will make its primetime network debut on ABC, on Christmas Eve, Thursday, December 24 at 8 p.m. It will be followed by The Wonderful World of Disney: Home Alone. The special also will have additional airings on Disney Jr., Disney Channel and Freeform. Mickey’s Home Alone [ ]
+The cause of death for Chi McBride has been determined. The actor who had featured roles in Boston Public, Pushing Daisies and, most prominently, the 2010 reboot of Hawaii Five-0, died of arteriosclerotic cardiovascular disease, according to his death certificate obtained by People. His manner of death is listed as natural. Chronic kidney disease and [ ]
 
-### Mike Flanagan-Produced Horror Rot Adds Moisés Arias, Gil Bellows, Madeleine Arthur Cassandra Naud
-Fri, 18 Dec 2026 17:10:00 +0000 — https://deadline.com/2026/12/mike-flanagan-horror-rot-adds-moises-arias-gil-bellows-1237254177/
+### Samuel L. Jackson Questions Nick Fury s Absence From Avengers : How The F*** Did I Miss That?
+Fri, 18 Dec 2026 22:40:46 +0000 — https://deadline.com/2026/12/samuel-l-jackson-nick-fury-absence-avengers-1237254739/
 
-EXCLUSIVE: Moisés Arias (Fallout), Gil Bellows (The Shawshank Redemption), Madeleine Arthur (Devil in Ohio) and Cassandra Naud (Influencer) and have joined the cast of Rot, the psychological thriller feature marking the directorial debut of Alexandra Magistro, an executive at Mike Flanagan s Red Room Pictures. Flanagan is producing the film under his Red Room Pictures banner. [ ]
+Samuel L. Jackson is questioning Marvel for not including Nick Fury in the Avengers movies. With Avengers: Doomsday finally in theaters, the Frisco King star doesn t understand why his character didn t appear in Endgame. S***, I wasn’t in the last one, the actor told Entertainment Weekly while promoting his Paramount+ series. Endgame, how the f*** [ ]
 
-### Leanne Eyeing Move To CBS As Netflix Cancels Leanne Morgan Sitcom After 2 Seasons
-Fri, 18 Dec 2026 17:00:00 +0000 — https://deadline.com/2026/12/leanne-move-cbs-canceled-netflix-leanne-morgan-chuck-lorre-1237253665/
+### Buddy Gets Exclusive Shudder Release On New Year s Day
+Fri, 18 Dec 2026 22:07:57 +0000 — https://deadline.com/2026/12/buddy-exclusive-shudder-release-new-years-day-1237254723/
 
-EXCLUSIVE: Netflix is not proceeding with a third season of Leanne, co-created, executive produced and headlined by popular comedian Leanne Morgan. But this might not be the end of Leanne Murphy s post-divorce story and the multi-camera sitcom s post-cancellation journey. I hear an effort is underway by Leanne studio Warner Bros. Television to move the [ ]
+EXCLUSIVE: Buddy and the gang are planning a big New Year s party with an exclusive Shudder release, and you re invited! The Roadside Attractions/Saban Films indie horror from co-writer/director Casper Kelly will make its streaming debut Jan. 1, 2027 on the platform, which has acquired the exclusive streaming rights following its Sundance 2026 premiere and a [ ]
 
-### Warwick Thornton Sets Jarron Andy, Simon Baker, Luke Hemsworth More For First Warrior About Aboriginal Resistance Fighter Pemulwuy
-Fri, 18 Dec 2026 16:45:00 +0000 — https://deadline.com/2026/12/warwick-thornton-simon-baker-luke-hemsworth-first-warrior-1237254202/
+### ‘The Debut’: Read The Screenplay By Jesse Eisenberg That Takes Method Acting To Comical Extremes
+Fri, 18 Dec 2026 21:15:00 +0000 — https://deadline.com/2026/12/the-debut-script-read-the-screenplay-jesse-eisenberg-1237253862/
 
-Acclaimed Aboriginal Australian filmmaker Warwick Thornton, the Cannes and Venice winner, is set to direct First Warrior, a new feature telling the true story of Pemulwuy, the Bidjigal warrior who led a twelve-year resistance against British colonisation. Starring Jarron Andy (My Brilliant Career), David Wenham (The Lord of the Rings), Luke Hemsworth (Westworld), Clarence Ryan [ ]
+Deadline’s Read the Screenplay series spotlighting the year’s most talked-about scripts continues with The Debut, A24’s musical comedy from writer-director-actor Jesse Eisenberg starring Julianne Moore and Paul Giamatti. The film, which world premiered at the Telluride Film Festival, has been nominated for Best Screenplay and Best Picture Musical or Comedy at the Golden Globes [ ]
 
 ## befores & afters
 
@@ -179,6 +179,26 @@ Thu, 17 Dec 2026 10:39:48 +0000 — https://beforesandafters.com/2026/12/17/re-i
 Spider-Man versus Hulk. An excerpt from issue #70 of befores & afters magazine. Bruce Banner (Mark Ruffalo) initially wears an inhibitor device that suppresses the gamma radiation in his body and keeps him from turning into Hulk. However, once it is removed, Jean Grey is able to infiltrate his mind and Banner transforms into an uncontrollable, destructive ‘Savage Hulk’. In this form, he battles Spider-Man at the DODC building in a fight that takes place within the building and on the outside of it. “This character was really fun for me because I had not done a Hulk before,” reflects production visual effects supervisor Jerome Chen. “At first you generally think of big, green and angry, but there’s actually quite a bit of lore that I had to learn. Kevin Feige was our oracle in his regard, where we could ask him ‘Okay, how green is he? What does he look like?’ and Kevin knew instantly. With this Hulk, we knew we had leeway to be a little different because he has been altered by the fact that Jean Grey was in him. We had a little bit of room to maneuver about changing coloration of the skin. I was thinking of something where his muscles were very defined and we see them firing and working as he moved and fought. I looked back at all the other Hulk movies and there s a lot of great simulation and dynamics and moving muscle, but here, I wanted it to really feel that he s like a weightlifter with almost no body fat.” ILM—led by visual effects supervisor Mark Bakowski and animation 
 
 ## IndieWire
+
+### How Editor Joe Walker Wrangled the Massive Dune: Part Three Into Submission
+Fri, 18 Dec 2026 21:43:51 +0000 — https://www.indiewire.com/awards/consider-this/dune-part-three-editor-joe-walker-1235238145/
+
+The "Dune" Oscar winner, who works at home, waited for increasingly detailed versions of shots to arrive on his computer.
+
+### Read the Screenplay for Your Mother Your Mother Your Mother, Which Leads This Year s Indie Spirit Noms
+Fri, 18 Dec 2026 20:00:00 +0000 — https://www.indiewire.com/features/general/read-your-mother-your-mother-your-mother-screenplay-awards-1235238085/
+
+Exclusive: Read Bassam Tariq's screenplay for "Your Mother Your Mother Your Mother," which was nominated for seven 2027 Independent Spirit Awards.
+
+### How John Cassavetes Inspired La Gradiva Director Marine Atlan s Approach to Improvisation
+Fri, 18 Dec 2026 19:20:20 +0000 — https://www.indiewire.com/features/interviews/la-gradiva-director-marine-atlan-cassavetes-influence-1235237842/
+
+Director Marine Atlan tells IndieWire about helping her company of actors become a high school class, with the aid of some overlapping sound.
+
+### Luca Guadagnino on Bigger Splash Director s Cut, Why AI in Filmmaking Creates a Missed Opportunity, and Surviving After the Hunt Reviews
+Fri, 18 Dec 2026 18:46:33 +0000 — https://www.indiewire.com/features/interviews/luca-guadagnino-ai-bigger-splash-directors-cut-artificial-1235238075/
+
+Guadagnino sits down with IndieWire to talk about what he left out of "Artificial," gay onscreen villains, his relationship with Amazon after they dropped the film, and more.
 
 ### Box Office: Avengers: Doomsday Earns Record-Breaking $75 Million in Previews
 Fri, 18 Dec 2026 16:39:27 +0000 — https://www.indiewire.com/news/box-office/box-office-avengers-doomsday-record-breaking-75-million-in-previews-dune-3-1235238067/
@@ -220,127 +240,107 @@ Fri, 18 Dec 2026 00:00:00 +0000 — https://www.indiewire.com/features/craft/dig
 
 At IndieWire's recent Craft Roundtables, supervising sound editor Richard King explained the imaginary line between the play-within-a-film and the tactile world that surrounded it.
 
-### The Producers Behind Elsinore and A Talent for Murder Are Always Ready to Take a Gamble
-Thu, 17 Dec 2026 22:19:26 +0000 — https://www.indiewire.com/awards/industry/producers-elsinore-a-talent-for-murder-oscars-interview-1235237704/
-
-The heads of LD Entertainment, led by Mickey Liddell and Pete Shilaimon, have collected Tonys and Oscars. They tell IndieWire how.
-
-### I Watched 12 Free Episodes of Horrible AI Clark Gable So You Don t Have to
-Thu, 17 Dec 2026 21:11:40 +0000 — https://www.indiewire.com/features/commentary/ai-clark-gable-bettie-page-microdrama-bad-1235237578/
-
-Digital Bettie Page asks the King of Hollywood if he gets his news from Reddit in a Christmas microdrama that would like your credit card information.
-
-### IndieWire s Screen Talk Podcast Hosts Reveal Their Top 10 Films of 2026
-Thu, 17 Dec 2026 21:00:00 +0000 — https://www.indiewire.com/features/podcast/screen-talk-podcast-top-10-films-2026-1235237741/
-
-On the newest episode, co-hosts Anne Thompson and Ryan Lattanzio are unusually aligned about "Dune: Part Three." They also dig into the strikingly "Digger"-centric 2027 Academy Awards shortlists.
-
-### La Gradiva Review: Cannes Critics Week Winner Is a Wholly Transporting Story of Youth
-Thu, 17 Dec 2026 20:45:00 +0000 — https://www.indiewire.com/criticism/movies/la-gradiva-review-marine-atlan-1235195477/
-
-Mercifully free of typical high school movie tropes, the teenagers at the heart of Marine Atlan’s film are fully realized people, allowing this stunning work to reach toward the sublime.
-
 ## The Wrap
 
-### Willie Geist Signs Off From Morning Joe After 20 Years: This Is Family
-Fri, 18 Dec 2026 18:15:09 +0000 — https://www.thewrap.com/media-platforms/tv/willie-geist-exits-morning-joe-ms-now-goodbye/
+### Tom Cruise Cheerfully Promotes Dunesday Despite No Formal Ties to Either Film
+Sat, 19 Dec 2026 04:05:37 +0000 — https://www.thewrap.com/creative-content/movies/tom-cruise-cheerfully-promotes-dunesday-despite-no-connection-to-either-film/
 
-Willie Geist bid farewell to Morning Joe on Friday morning after nearly 20 years as he prepares to take on an expanded role at NBC s Today. Everything good that s happened in my life professionally started right here. Thank you, Joe. Thank you, Mika. I love you, the departing MS NOW co-host said, 19 years after the show premiered in April 2007. This is family. I don t know, really, really what to say, Joe Scarborough added. But I ll start with you and, for the last time, be able to turn to my left and say, Willie, what incredible 20 years. I always told you, Willie, that there was a bigger stage ahead of you beyond us. I told you that in the first year, and I m proud of you, and I m grateful for the time we had with you, Mika Brzezinski further shared. No matter where you go and what you do, there will be nothing like this ever again, ever. It is remarkable, exceptionable, beyond words what we created and this thing that we had, we re grateful for. I ve been privileged to be part of this family now for the last decade. People ask what it is like, and of course we talk about serious things all the time serious things that matter to people at home and around the country but it s also like you have to go to work every day with your friends, and the number of laughs that Willie and I have shared on camera, and plenty off camera, in our little two-shot, Jonathan Lemire echoed. I will still never say anything nice about the Yankees, but I ll certainly say plenty of things nice abou
+Tom Cruise loves going to the movies, even if his own movie isn t playing! The actor on Friday tweeted a message inviting audiences to watch Dune: Part Three and/or Avengers: Doomsday, despite not having any formal connection to either sequel film. Duneday, Cruise wrote, using a portmanteau of the two biggest releases this week. Let the holidays begin. I am all in! Dunesday. Let the holidays begin. I am all in! Who’s coming with me…?! pic.twitter.com/HS8okFJwtR &mdash; Tom Cruise (@TomCruise) December 18, 2026 Cruise is seen holding two tickets stubs while posing against Dune and Doomsday backdrops. His most recent film, Digger, was released domestically on Oct. 2. Though it didn t fare well at the box office and largely wrapped up its theatrical run by November, it has received some critical praise, with Cruise earning a Golden Globe nomination for best actor in a motion picture musical or comedy and Alejandro González Iñárritu a best director nomination. Cruise has costarred with several Dune actors, notably Rebecca Ferguson, who plays Lady Jessica. Ferguson has appeared in three Mission: Impossible films as Ilsa Faust. Cruise has also worked with Javier Bardem (Stilgar) in Collateral. Cruise also has a strategic partnership with Warner Bros., which distributed Digger, and he supported Paramount s acquisition of Warner Bros. under Skydance. Of course, Cruise famously shared the screen with Doomsday s Robert Downey Jr. in 2008 s Tropic Thunder, in which he played a smarmy st
 
-### ‘Dune: Part Three’ Screenings Canceled in China After Costume Designer References Dalai Lama as Inspiration
-Fri, 18 Dec 2026 18:03:59 +0000 — https://www.thewrap.com/creative-content/movies/dune-part-three-chinese-screenings-canceled-dalai-lama-controversy/
+### Jordan Firstman Pushes Gen Z to Fight ‘Flop Mentality’ and Look Beyond a Movie’s Box Office
+Sat, 19 Dec 2026 03:04:58 +0000 — https://www.thewrap.com/creative-content/movies/jordan-firstman-pushes-gen-z-to-fight-flop-mentality-look-beyond-box-office/
 
-“Dune: Part Three” is facing something more terrifying than violent takeovers or giant sandworms: government-backed censorship. According to media reports, preview screenings of Denis Villeneuve’s highly anticipated sci-fi sequel in China were canceled after costume designer Jacqueline West cited the Dalai Lama when discussing the inspiration for one of the costumes worn by Timothée Chalamet’s Paul Atreides. The reported cancellations have sparked speculation that the film’s planned Dec. 31 theatrical release in China could be in jeopardy, though no official explanation has been given. According to sources, China s Film Bureau notified theaters that the screenings would be canceled, citing that a “red line” has been crossed. “It’s inspired by a design I saw the Dalai Lama wear, but it was hand-woven in Italy,” West told W magazine in an interview last week. While Warner Bros. is handling distribution of the film in most territories, Legendary Pictures’ Chinese subsidiary Legendary East is handling rollout in China. It’s unclear how a potential ban in China will impact the overall box office for the movie. The first film, released in 2021, brought in $39.5 million, while the second film, released in 2024, made even more, bringing $49 million to the international cume. There is still hope that the movie will get its release. According to a report , Villeneuve is scheduled to be in Beijing next week for promotional events, including a premiere and marathon of the entire “Dune” t
+Actor/director Jordan Firstman is challenging Gen Z audiences to challenge flop mentality and look beyond box office figures in determining a film s success. The Club Kid filmmaker joined fellow directors for The Envelope s Oscar Directors Roundtable when the discussion turned to art versus commercial success through the Gen Z lens. I see with Gen Z a lot of flop mentality. I follow my pop girls, and it s like, if Ariana [Grande] outsold Selena [Gomez], then she s a flop, Firstman said. They re seeing that with movies now. I m seeing so much about grosses. Teenagers are like, It cost this much to make and it only made a 15% margin.' I think it s making people think a good movie equals making money. And I think that s a bad way to frame art, he added. If you look at the indies of the 90s, they weren t there to make $100 million. They were there to hopefully break even or make two or three million. But everything is being made into this, It has to make $100 million or it s considered a failure, which I think is just a horrible way to look at it. Jordan Firstman says Gen Z treats movies like pop stars Firstman: "I see with Gen Z a lot the flop mentality. I follow my pop girls, and it's like, if Ariana outsold Selena, then she's a flop. They're seeing that with movies now. I'm seeing so much about grosses. Teenagers are… pic.twitter.com/hsyr8BqtHt &mdash; Abdouuu_ftw (@abdouuuvibes) December 18, 2026 That s incredible, responded Jesse Eisenberg, who directed The Debut. I didn t r
 
-### Daniel Radcliffe Says It’s Hilarious’ Robert Pattinson Is the Next James Bond
-Fri, 18 Dec 2026 17:32:39 +0000 — https://www.thewrap.com/culture-lifestyle/culture/daniel-radcliffe-robert-pattinson-james-bond-reaction-hilarious/
+### Skydance, Xbox Expand Partnership for Halo Movie, Warcraft TV Series
+Sat, 19 Dec 2026 01:49:52 +0000 — https://www.thewrap.com/media-platforms/tv/skydance-xbox-partnership-halo-film-warcraft-tv/
 
-Long before he was the next James Bond and even before he was Edward Cullen Robert Pattinson broke out in another major franchise, playing Cedric Diggory in Harry Potter And yes, his former co-star Daniel Radcliffe thinks it s hilarious that Pattinson is now 007. The actor admitted as much during an appearance on The View on Friday. Chatting with the ABC hosts, Radcliffe noted he d happily play a Bond villain opposite Pattinson (because who wouldn t consider doing that? ), and gave his opinion on Amazon s casting choice for the secret agent. There s something hilarious about the idea that anyone you met in your teenage years is playing James Bond, Radcliffe said. Like, there s something really funny about the guy I knew when I was like, 15 and he was 17, 18 is now Bond. But it also makes complete sense. Indeed, the two actors starred in Harry Potter and the Goblet of Fire, the fourth film in the Potter franchise, when they were just teens. Sadly, Pattinson s character is killed off in the film, but he s remained a fan favorite over the years. That said, Radcliffe did have one hope about Pattinson s future work, now that Bond is in the picture. I guess the only thing Rob is one of the few people in the world that can get any movie he wants made, and uses it to make some really awesome, weird movies as well, he said. So I just hope he will have time to keep making cool, weird stuff alongside Bond stuff. The post Daniel Radcliffe Says It’s Hilarious’ Robert Pattinson Is the Next
+Skydance and Xbox will expand their partnership for upcoming adaptations of Halo and Warcraft, David Ellison revealed Friday. Iconic franchises Halo and Warcraft have shaped gaming for generations — and their best stories are still ahead of us, Ellison wrote in a Friday X post. Today @asha_shar and I are excited to expand the @Skydance and @XBOX partnership, bringing Halo to film and Warcraft to TV, with Jonathan Nolan, Lisa Joy and Athena Wickham of Kilter Films executive producing Warcraft. As a player, I love these worlds and we re going to work hard to get them right. Hang Em High. Overshield. Rocket launcher. Invis. IYKYK. Together with Minecraft and Call of Duty, we have a lot to look forward to. Fans of these two franchises will note that this is a bit of a flip flop. Warcraft, which is now becoming a TV series, already got a film adaptation in 2016, a big-budget fantasy film based on the Blizzard Entertainment strategy and MMORPG franchise helmed by Duncan Jones. Halo, meanwhile, had a live-action series from Kyle Killen and Steven Kane that ran for two seasons on Paramount+ before this upcoming cinematic adaptation. Skydance and XBOX entered into an agreement to develop a feature film set in the Halo universe! current Halo developer Activision said on X. It’s early, but we’re excited to take the next step and develop something that both the Halo community and movie fans alike will celebrate. More to come. Skydance and XBOX entered into an agreement to develop a featu
 
-### Leanne Canceled at Netflix, Could Move to CBS
-Fri, 18 Dec 2026 17:31:41 +0000 — https://www.thewrap.com/creative-content/tv-shows/leanne-canceled-netflix-eyed-for-move-to-cbs/
+### Donald Trump Insists Numerous Republican Lawmakers Thanked Him for Vetoing the Epstein Bill
+Sat, 19 Dec 2026 01:36:49 +0000 — https://www.thewrap.com/media-platforms/politics/donald-trump-republican-lawmakers-thanked-him-for-epstein-bill-veto/
 
-Chuck Lorre s Leanne has reached the end of the road at Netflix, but there s hope for the series to continue elsewhere — potentially at CBS, TheWrap has learned. Netflix has opted not to renew the Leanne Morgan-led sitcom for a third season, though an effort from producer Warner Bros. TV is underway for Leanne to find another home, namely at CBS, where Lorre s broadcast shows have be housed for years, an individual with knowledge told TheWrap. The shift might be a bit easier than it previously would due to the Skydance merger, with Warner Bros. TV and CBS now under the same roof, though licensing deals with Netflix might hinder a speedy transition. Representatives for CBS and Warner Bros. TV declined to comment. Representatives for Netflix did not immediately respond to TheWrap s request for comment. Leanne wouldn t mark the first time a Netflix sitcom moved to linear network after reaching its end on the streamer, with One Day at a Time shifting to Pop after being canceled at Netflix. Lorre has had ongoing relationship with CBS, with Young Sheldon spinoff Georgie & Mandy’s First Marriage in its third season on the network. First launching in July 2025, Leanne scored a Season 2 renewal from Netflix and debuted its second installment in August. Leanne sees standup comedian Leanne Morgan take on the role of a middle-aged, church-going Tennessee woman whose life is turned upside down when her husband of 33 years leaves her, embracing a type of heroine not typically found on TV. 
+President Donald Trump claimed that, despite Congress overwhelmingly voting to override his veto of the Epstein Transparency Act II, numerous Republican lawmakers privately called to thank him for vetoing the bill. During a Friday press conference, the president said he was more popular now than I’ve ever been with the Republican Party. A reporter then questioned how that could be the case when the House voted 415-5 and the Senate voted 98-1 to override his veto. The legislation gives survivors of Jeffrey Epstein s abuse and other parties legal avenues to challenge the Justice Department s handling of records related to the disgraced financier. The override marked a significant bipartisan rebuke of Trump, with lawmakers from both parties joining to overturn his veto. Q: Do you think that Republicans no longer view you with the same sense of fear as they once did? Trump: I’m more popular now than I've ever been in the party Q: The override Trump: They called me and apologized. Q: You don’t see that as a rebuke? Trump: No. They called… pic.twitter.com/CrOdua7o26 &mdash; Acyn (@Acyn) December 18, 2026 “It was a big override, sir,” the reporter noted. According to Trump, he had anticipated the outcome, despite previously threatening to veto the legislation again and again if Congress resubmitted it. Under Article I, Section 7, Clause 2 of the Constitution, a president can veto a bill once, but Congress can override that veto with a two-thirds vote in both chambers, making the leg
 
-### Kate Hudson to Lead Calamities Crime Drama at Prime Video From David Weil, Glen Powell
-Fri, 18 Dec 2026 17:07:42 +0000 — https://www.thewrap.com/creative-content/tv-shows/kate-hudson-calamities-prime-video-cast-amazon/
+### Boston Public and Hawaii Five-0 Actor Chi McBride s Cause of Death Revealed
+Sat, 19 Dec 2026 01:21:36 +0000 — https://www.thewrap.com/culture-lifestyle/culture/chi-mcbride-cause-of-death-revealed/
 
-Kate Hudson is adding another TV series to her plate. The actress will star and executive producer Calamities, a new Texas-set crime thriller at Prime Video from creator David Weil and executive producers Glen Powell and Dan Cohen. The series will not impact her starring role on the Netflix comedy series Running Point, which already wrapped production on Season 3. Deadline reports filming for Calamities will be done by the time Netflix decides on the future of the sports comedy. Should both shows get renewed, filming schedules would align for Hudson to keep her leading roles. Calamities is a gripping and propulsive Texas crime thriller like no other. After a drug deal explodes into violence, a quiet border town is thrust into a deadly collision course between a small-town sheriff looking for answers from her past, a sociopathic hit woman, an overly eager FBI agent, and a ruthless sect of the cartel, per the show s official logline. It will consist of eight episodes. Hudson executive produces along with Weil and Natalie Laine Williams through their Please Enjoy banner, and Powell and Cohen through their company Barnstorm. Ryan Schwartz also serves as co-executive producer. Amazon MGM Studios is the producing studio. The casting comes on the heels of the actress second Oscar nomination for Song Sung Blue, which she starred in alongside Hugh Jackman. She will next star in Season 3 of Running Point at Netflix and the film Hello & Paris with Javier Bardem. Hudson is repped by CAA,
+Hawaii Five-0 actor Chi McBride died at home of cardiovascular disease, his death certificate revealed Friday. People was the first to report his cause of death. The 66-year-old died at his Woodland Hills home on Nov. 3 . McBride’s immediate cause of death was listed as arteriosclerotic cardiovascular disease. Atherosclerosis is the buildup of fats, cholesterol and other substances in and on the artery walls, often in the heart, per the Mayo Clinic . The built-up plaque can block blood flow or even burst, creating a blood clot. Limited time &ndash; 75% off Cyber Sale Get unlimited access to TheWrap. $ 1 /week $52 billed annually &middot; Ends Dec. 31 Subscribe now Already a subscriber? Sign in Chronic kidney disease and class I obesity were listed as other significant conditions contributing to his death but not resulting in the underlying cause. His death was listed as natural. McBride s death was first reported by his son, Courtney, who shared with TMZ that his father has died unexpectedly. After a stint in guest-starring roles in the 1990s, McBride portrayed Heavy Gene in 84 episodes of “The John Larroquette Show” between 1993 and 1996, Principal Steven Harper in 84 episodes of Boston Public between 2000 and 2004, and Lou Grover in 160 episodes of “Hawaii Five-0” between 2012 and 2020. He most recently played Max Williams in Netflix s I Will Find You. His film credits included Gone in 60 Seconds, I, Robot and Draft Day. Boston Public creator David E. Kelley remembered McBr
 
-### Joe Scarborough Questions Trump s Epstein Files Veto: Who Is He Protecting?
-Fri, 18 Dec 2026 16:43:33 +0000 — https://www.thewrap.com/media-platforms/politics/morning-joe-scarborough-trump-epstein-files-veto-questions/
+### Shudder Acquires Buddy in Exclusive Streaming Deal
+Sat, 19 Dec 2026 00:50:43 +0000 — https://www.thewrap.com/creative-content/movies/shudder-acquires-buddy-exclusive-streaming-deal/
 
-After President Donald Trump vetoed the Epstein Files Transparency Act II this week and was subsequently overridden by Congress many in the political sphere are wondering why. “Why does he continue to cower at the feet of Vladimir Putin? Why is it here that Donald Trump is so fearful of the Epstein files getting out? MS NOW host Joe Scarborough asked on Friday s Morning Joe. And the bigger question is, really, who is he protecting? If he s not protecting himself, who could he be protecting? There is almost no one left in Washington or in the United States of America who doesn t want this stuff to see the light of day, Willie Geist agreed. And, to their credit, we called out some of these podcasters who where are they on this? they were speaking out yesterday, saying this is unforgivable; this is a stain on President Trump that he signed a veto, which was quickly overturned. So, the question remains, he continued. Why on Earth would he want to be remembered as the guy who tried to hide the Epstein files? Plus, the panelists even helpfully broke down why Trump keeps referencing the yips while discussing this very serious story, explaining things in sports terminology. It s a golf term. You don t want to get the yips, Scarborough told wife/co-host Mika Brzezinski. I think he s the one who has the yips right now, because everybody else seems to be quite fine putting the two-foot putt in to vote yes but again, how bizarre it looks that he is the last person standing against the re
+He s a unicorn from a magic land, and he ll be on Shudder for your streaming plans. Casper Kelly s hit horror movie Buddy, a delightfully demented riff on a Barney & Friends -like children s program, will stream exclusively on Shudder in the new year. The film, which premiered at Sundance before being acquired by Roadside Attractions and Saban Films, will launch on the streaming service for horror fanatics on Jan. 1. “Shudder is the home of so many of my favorite movies and I m honored that Buddy is now among them! Kelly said in a statement. Buddy follows a group of children (led by Delaney Quinn s Freddy) who inhabit the world of a 90s-themed kids show titled It s Buddy! filled with puppets, songs and mascot-like talking animals. The children, along with a woman from the real world played by Cristin Milioti, soon discover the show has a sinister bent and begin to fear the series’ titular orange unicorn (voiced by Keegan-Michael Key). Casper Kelly turned childhood nostalgia into something gloriously unhinged that horror lovers flocked to theaters to see, said IFC Entertainment Group s Mark Ward in a statement. Buddy is outrageous, hilarious and genuinely unsettling, delivering the kind of fearless, boundary-pushing horror that Shudder audiences crave. We couldn t be more excited to bring this twisted crowd-pleaser to the service.” Buddy marks the feature directorial debut for Kelly, who s made a name for himself in the nostalgia-soaked horror space with shorts and TV like The
 
-### Avengers: Doomsday Tops Brand New Day Box Office Preview Record With $75 Million
-Fri, 18 Dec 2026 16:27:05 +0000 — https://www.thewrap.com/creative-content/movies/avengers-doomsday-tops-brand-new-day-box-office-preview-record-with-75-million/
+### Pamela Greenwalt to Exit SAG-AFTRA Executive Role for Senior Adviser Post
+Sat, 19 Dec 2026 00:17:43 +0000 — https://www.thewrap.com/culture-lifestyle/culture/pamela-greenwalt-exits-sag-aftra-chief-communications-marketing-officer-role/
 
-The race is on for Avengers: Doomsday to top Spider-Man: Brand New Day for the largest domestic opening weekend in box office history. After Thursday previews, it is already on pace to do so as the film racked up $75 million, topping the $72 million in previews that Spidey webbed up this past July. Brand New Day currently holds the record with $360 million, and while Disney has kept their pre-release projections conservative with NRG s $310 million tracking, exhibitor sources have told TheWrap that they believe it is likely that Robert Downey Jr. and Chris Evans return to the Marvel Cinematic Universe would set the new domestic record. Globally, Doomsday has racked up $243 million already overseas as the movie has already opened in 49 markets. China leads so far with $53.4 million, but with $39 million of that coming from opening day on Wednesday, the film is pacing to earn less than the $121 million launch and $236.7 million total that Brand New Day made in that country. As what is expected to be the biggest weekend in overall grosses in box office history unfolds, it remains to be seen how reception for Doomsday will affect what had expected to be incredibly strong walk-up traffic on top of the $500 million-plus in global presales. While Avengers had stood as one of the strongest blockbuster brands of all time, Doomsday has earned the lowest critics Rotten Tomatoes score in MCU history, standing at 42% critics and 84% audience at time of writing. For comparison, the maligne
+Pamela Greenwalt, SAG-AFTRA s chief communications and marketing officer, is transitioning to a senior strategic adviser role next February, the union shared on Friday. In her new role, Greenwalt will support Duncan Crabtree-Ireland, the national executive director & chief executive officer, and the marketing and communications department while exploring new creative and professional opportunities. Greenwalt joined the organization in 2007, going on to help shape its voice through consequential moments in history, including the 2012 merger of SAG and AFTRA. She also served as strike manager, campaign strategist and communications lead during SAG-AFTRA’s 2023 motion picture, television and streaming strike. “Pamela has been the voice and creative force behind some of the most important moments in our union’s history,” Crabtree-Ireland said in a statement Friday. “She has brought sound judgment and extraordinary expertise to our toughest decisions, built a truly remarkable team and helped our members’ stories reach the world. She has led with integrity, courage and heart. We are deeply grateful for her two decades of service and delighted that we will continue to benefit from her counsel.” Limited time &ndash; 75% off Cyber Sale Get unlimited access to TheWrap. $ 1 /week $52 billed annually &middot; Ends Dec. 31 Subscribe now Already a subscriber? Sign in “It has been the honor of my career to tell the stories of SAG-AFTRA’s members and to build a communications and marketing t
 
-### CBS Unveils 10 Emerging Actors Selected for 2026 Showcase in Nationwide Casting Search Exclusive
-Fri, 18 Dec 2026 16:00:00 +0000 — https://www.thewrap.com/media-platforms/tv/cbs-2026-showcase-10-participants-selected-exclusive/
+### Avengers: Doomsday Ending Explained And What It Means for Secret Wars
+Sat, 19 Dec 2026 00:08:24 +0000 — https://www.thewrap.com/creative-content/movies/avengers-doomsday-ending-explained-secret-wars/
 
-CBS revealed the 10 emerging actors chosen from the network s nationwide 2026 CBS Showcase , TheWrap has exclusively learned. The 10 performers were identified through a nationwide casting search with in-person callbacks in six cities, conducted by local casting directors and CBS executives. This year marks the 21st year for the CBS Showcase. As part of the process, the 10 performers participated in a weeklong immersive experience in Los Angeles with a curriculum designed to enhance and enrich their career aspirations. The revamped program included a nationwide search in Atlanta, Austin, Chicago, Los Angeles, Miami and New York City; in-person callbacks; a weeklong workshop in L.A.; portfolio building with headshots and screen-tests; and industry networking with casting directors, creative executives, producers and showrunners. For more than two decades, CBS Showcase has been about investing in artists at a pivotal moment in their careers, Claudia Lyon, EVP of talent and casting, and Dorey Poder, SVP of talent and casting, said in a joint statement. From the nationwide search to a week in Los Angeles, we wanted to give artists real relationships, real exposure and the tools to navigate this industry. This year’s group brought incredible talent and dedication, and we can’t wait to see what’s next for them. The 2026 participants include Erv Brown (Austin, Texas), Arden Carethers (New York, N.Y.), Delphi Evans (London, U.K./New York, N.Y.), Tiffany Renee Johnson (Chicago, Ill.),
+If you just got out of Avengers: Doomsday , you might still be piecing some of it together. I think most of us are. The Russo Brothers return to the Marvel Cinematic Universe is one of the franchise s biggest entries yet, uniting four teams across three worlds for a multiversal threat that could destroy all reality. And it s a lot. After a universe-shifting ending, viewers will likely walk out of Doomsday with at least a few questions about what happened in the third act of this MCU event — and, I have to be honest, I m still piecing a few of these together myself. Here s everything we know about the ending of Avengers: Doomsday. Warning: This article contains spoilers for Avengers: Doomsday. What is Doom s plan? The multiverse is an abomination. These words, uttered by Robert Downey Jr. s Doctor Doom (and perhaps a not-so-subtle nod to some audiences wariness of the current state of multiverse stories), lay out his grand plan in Avengers: Doomsday — to bring things back down to a single, contained universe. Doom sought to destroy the multiverse after Steve Rogers (Chris Evans) and Peggy Carter (Hayley Atwell) came to his home universe, the Fantastic Four s Earth-828, to avoid their timeline being reset by the TVA. This trip brought over multiversal energy that affected a science experiment of Doom s, scarring his face and killing his wife and child. So Doom tore out the World Heart from Yggdrasil, killing Loki and the multiverse itself. This caused the cascading incursions t
 
-### 2 Politico Journalists Targeted With Spyware, Belgian Intelligence Officials Say
-Fri, 18 Dec 2026 15:45:36 +0000 — https://www.thewrap.com/media-platforms/journalism/politico-journalists-targeted-spyware-belgian-intelligence/
+### What the Heck Was That Avengers: Doomsday Post-Credits Scene? Let Us Explain
+Fri, 18 Dec 2026 23:00:00 +0000 — https://www.thewrap.com/creative-content/movies/what-the-heck-was-that-avengers-doomsday-post-credits-scene-let-us-explain/
 
-A Politico journalist used an encrypted messaging app to speak privately with a European Union official in March. Less than two weeks later, a recording of their conversation surfaced on YouTube. Belgian intelligence officials have concluded that sophisticated mobile spyware was used to intercept the call and found indications that a second journalist at the news organization was also targeted, Politico Europe reported Thursday . The findings highlight the threat commercial spyware poses to journalists ability to protect confidential sources, even when using encrypted communications. Authorities concluded with a high degree of confidence that spyware on the phone of Brussels Playbook author Gerardo Fortuna communicated with a surveillance server on March 3, the day of his call with the EU official. They expressed moderate confidence that senior European news editor Ali Walker s phone had also been targeted. “This is an unacceptable violation of our journalists’ privacy and a direct attack on press freedom,” Politico said in a statement. The nine-minute recording of Fortuna s conversation, which concerned Hungary and Ukraine, was uploaded to YouTube on March 16. Several Hungarian and Slovak news outlets published portions of the discussion during Hungary s contentious election campaign. YouTube subsequently removed the recording at Politico s request. An internal security review by the news organization found no evidence of a breach. Belgian intelligence officials believe a no
+If you left Avengers: Doomsday early — or just didn t go to an Infinity Vision screening — you probably missed the final post-credits scene. Even if you stayed, you might be a bit confused. The Russo Brothers event film, starring Robert Downey Jr. as Doctor Doom, ends with a massive shake-up to the Marvel Cinematic Universe. After the credits roll, audiences get a little peek at the new status quo — and it is weird . So here s everything you need to know about the Avengers: Doomsday post-credits scene. Warning: This article obviously contains some spoilers . What is the post-credits scene? Since not all of us have Infinity Vision money, here s what happens at the end of Avengers: Doomsday. Any person who saw the movie will see that the film ends with Doctor Doom destroying the multiverse and creating a single new planet in its wake: Battleworld. This world is a hodgepodge creation, lumping in incongruous segments of various realities from throughout the multiverse. In the post-credits scene, we see just how strange this new reality is. But what exactly does that post-credits scene show? Long story short: We see a Red Hulk riding a red dinosaur on Battleworld, with other Hulks on T-Rexes stomping into frame. Actually, it s not that long of a story. It s pretty much just Hulks and T-Rexes. Clearly, this material was too good for the common, non-Infinity Vision folks to get it for their price of admission. Is this the same Red Hulk from Captain America: Brave New World ? You may
 
-### James Bond: 007 First Light Sequel In Development From Amazon MGM Studios, IO Interactive
-Fri, 18 Dec 2026 15:41:54 +0000 — https://www.thewrap.com/culture-lifestyle/culture/james-bond-007-first-light-video-game-sequel-ioi-amazon/
+### Anya Taylor-Joy Pitched a Famous ‘Dune’ Scene to Denis Villeneuve — and He Kept It
+Fri, 18 Dec 2026 22:28:07 +0000 — https://www.thewrap.com/creative-content/movies/anya-taylor-joy-pitched-dune-scene-denis-villeneuve/
 
-007 First Light is getting a second life, as a sequel to the hit James Bond video game has been announced by IO Interactive and Amazon MGM Studios. The game starring Patrick Gibson as Bond is separate from Robert Pattinson s upcoming movie with Denis Villeneuve, though both are official Amazon projects. Building on the foundations of 007 First Light, the sequel will expand on everything players loved about Bond’s first adventure: a globe-trotting cinematic story, memorable characters, action set-pieces, gadgets, and creative approach at the heart of the gameplay, per a Friday press release. Since its release in May, the game has sold over 5 million copies and was even nominated for a Grammy Award as well as Game of the Year at the 2026 Game Awards. “We set out with high ambitions for 007 First Light, and every member of our team put their heart, care and passion into making it a game worthy of the name. Players have embraced the game’s James Bond in a way that has truly overwhelmed us, and we can’t wait to show them where his story goes next, IOI CEO Hakan Abrak said in a statement. None of this would have been possible without our partners at Amazon MGM Studios. They have trusted our vision for an original Bond made for gamers, and their passion and support have been invaluable every step of the way. Together, we’re ready to take Bond’s adventure in gaming even further. Plus, Abrak told Variety the video game franchise will remain completely different from the forthcoming fi
+Warning: This article contains spoilers for Dune: Part Three. When Anya Taylor-Joy dove into the role of St. Alia of the Knife, there s one scene from Dune : Messiah that helped her discover everything she needed to know about Frank Herbert s wonderfully strange character. If you re a fan of Messiah, you probably know which scene she s talking about. Without Taylor-Joy, this scene — or, at least, a version of this scene — wouldn t have made it to the screen. The disrobing was my idea, the Dune: Part Three star told TheWrap. When I first read the book, you’re first introduced to adult Alia and she’s naked and performing this insane training sequence. As a fan, as a character introduction, I was like, ‘Wait, this tells me so much about who this person is.’ In the film directed by Denis Villeneuve, who co-wrote it with Brian K. Vaughan, Alia kills a collection of Edric the Guild Navigator s attendants. Covered in blood, she then goes to visit the recently-arrived Hayt, the resurrected Duncan Idaho (played in Dune: Part Three by Jason Momoa). Alia then takes her blood-soaked garments off in front of Hayt, interrogating him in the nude. I sent Denis a text — which, as I sent it, I was like, ‘This is either going to go really well or really really badly’ — and I was like, ‘Hey, I know this sounds strange. I don’t want to show anything, I don’t want anything seen , but I think this scene is an opportunity to give you an insight into her,’ Taylor-Joy said. Jason Momoa and Anya Taylor
 
 ## Collider
 
-### Every Dune Movie Directed by Denis Villeneuve, Ranked
-Fri, 18 Dec 2026 18:04:12 GMT — https://collider.com/dune-movies-denis-villeneuve-directed-ranked/
+### James Bond and Dune Franchise Star Set for First-Ever TV Series at Hulu
+Sat, 19 Dec 2026 10:15:12 GMT — https://collider.com/hulu-series-heatwave-cast-lea-seydoux/
 
-It’s (very) safe to say, at this point, that Denis Villeneuve knows his way around directing big sci-fi movies, but also worth mentioning that even if he didn’t, he’d still be quite the acclaimed director. His first proper science fiction movie came out in 2016 ( Arrival ), with 2017’s Blade Runner 2049 showing that one was no fluke, but before then, he’d also helmed the likes of Incendies , Prisoners , and Sicario , all of them being impressive non-sci-fi movies. So, he’s not just a sci-fi director, even if that is the genre within which he’s been finding the most success, at least if you're looking at the past decade. Well, like, in the last decade, all he’s done are science fiction movies. Following Arrival and Blade Runner 2049 , a handful of Dune movies have taken up all his time, and now the dust has settled, to some extent, with there being a trilogy of Villeneuve-directed Dune movies.
+Hulu's line-up in 2026 has been packed with highlights. This includes one last outing for Sydney ( Ayo Edebiri ), Richie ( Ebon Moss-Bachrach ), and Carmy ( Jeremy Allen White ) in the fifth and final season of Christopher Storer 's The Bear ; the return of David Tennant 's dastardly Lord Tony Baddingham in the steamy adaptation of Rivals ; and a trip to London for the crime solvers of Only Murders in the Building .
 
-### Harry Potter Gets Very Fun New Release Ahead of HBO Premiere
-Fri, 18 Dec 2026 17:31:12 GMT — https://collider.com/harry-potter-ray-ban-sunglasses-collection-images/
+### Say Goodbye to Chris Pratt and Denzel Washington’s Taylor Sheridan-Like Western
+Sat, 19 Dec 2026 10:00:12 GMT — https://collider.com/chris-pratt-western-magnificent-seven-leaving-tubi-january-2027/
 
-Given that we're talking about a young man who had to have his glasses repaired by a complete stranger before he'd even made it to his first day of school, we're not entirely sure we'd be spending an awful lot of money on a pair of designer frames for Harry Potter . Mind you, having seen the contents of Harry's vault at Gringotts, you'd think he might have treated himself to a spare pair at some point over the course of the seven years we spent in his company. In fairness, when your best friend can fix them for you in approximately two seconds, we suppose there's very little incentive to do so.
+Chris Pratt is no stranger to franchises or sequels. He starred in several of them simultaneously only a few years ago, and is currently working on two — Super Mario Bros . and Garfield — at the same time. In a way, even the second season of his Prime Video series, The Terminal List , was a sequel. It was released four years after the first season. However, during the peak of his stardom around a decade ago, when he was headlining the Jurassic World , Guardians of the Galaxy , and LEGO Movie series, Pratt starred in another would-be franchise-starter that unfortunately didn't take off.
 
-### ‘Tulsa King’ Showrunner Officially Confirms Why Season 5 Is a “Reboot” for Sylvester Stallone’s Dwight
-Fri, 18 Dec 2026 17:31:12 GMT — https://collider.com/tulsa-king-season-5-nyc-sylvester-stallone-terence-winter/
+### Anya Taylor-Joy’s Very Twisted Psychological Thriller Is Streaming on Netflix
+Sat, 19 Dec 2026 09:40:12 GMT — https://collider.com/anya-taylor-joy-split-streaming-netflix-december-2026/
 
-[The following contains spoilers for Tulsa King Season 4]
+The last few years have been relatively quiet for M. Night Shyamalan , who still holds his title as one of the greatest directors of all time. There aren’t many Hollywood filmmakers who do twists and shocking turns as well as Shyamalan, but that doesn’t make him immune from some box office and critical bombs. In 2010, Shyamalan helmed one of the most hated movies of all time in The Last Airbender , which was the first live-action adaptation of the beloved 2000s animated series, Avatar: The Last Airbender . Netflix has later taken the property and adapted it into live-action, with the third and final season set to be released sometime in 2027. Shyamalan last directed a movie with Trap , the 2024 thriller starring Josh Hartnett , but he’s returning to the big screen soon for his new movie, Remain , starring Jake Gyllenhaal .
 
-### 3 Best Psychological Thrillers To Watch on Netflix This Weekend (December 19-20)
-Fri, 18 Dec 2026 17:06:12 GMT — https://collider.com/best-netflix-psychological-thrillers-watch-weekend-december-19-2026/
+### ‘The Housemaid’ Author’s Twisted New Fantasy Thriller Is Officially Climbing the Charts
+Sat, 19 Dec 2026 09:20:12 GMT — https://collider.com/freida-mcfadden-the-witch-hardcover-fiction-bestseller/
 
-A great psychological thriller is sometimes all you need to be entertained, not only for an afternoon, but even for an entire weekend. After all, if there's a movie genre capable of staying with you, invading your thoughts with its twisted, creepy, and twisting plots, it's the psychological thriller. Indeed, this genre is all about playing games with your mind, and the best movies easily earn a spot in your permanent memory.
+Julia Barlow has already lost her job and her apartment by the time she moves into Pemberton, her family’s old estate in rural Massachusetts. She tells herself she’s there to check on her grandmother, and for a little while the house seems like a decent place to figure out what she’s going to do next. Then the grandfather clock starts stopping at 3:41 a.m. every night , and someone outside her bedroom door keeps crying for help .
 
-### ‘Avengers: Doomsday’ Nearly Quadruples ‘Dune: Part Three’ in Box Office Previews Despite a 4-Day Head Start
-Fri, 18 Dec 2026 16:48:37 GMT — https://collider.com/dune-3-thursday-preview-domestic-box-office-20-million/
+### Apple TV’s ‘Black Mirror’ Replacement Officially Returns to Streaming Charts
+Sat, 19 Dec 2026 09:00:12 GMT — https://collider.com/severance-streaming-hit-apple-tv-december-2026/
 
-Of all the people who've spent the last year or so trying to convince us that we should be going to see both Avengers: Doomsday and Dune: Part Three on the same day, the folks at Warner Bros. have been particularly accommodating when it comes to actually letting us do it. In fact, if you were sufficiently keen to find out what happened to Paul Atreides after he made the fairly questionable decision to marry Florence Pugh in front of Zendaya , you could have done so on Monday evening and had the better part of three days to recover before going to see what Robert Downey Jr. was getting up to over at Marvel. Unfortunately for Warner Bros., even that wasn't nearly enough of a head start.
+Apple TV continues to cement its reputation as the go-to streamer for sci-fi shows. From the mind-bending Dark Matter and the history-altering For All Mankind to an adaptation of Hugh Howey 's trilogy of Silo novels and Breaking Bad creator Vince Gilligan 's Pluribus , there isn't just the best collection of sci-fi shows on Apple TV ; there's also the most eclectic mix of sci-fi styles, ranging from grounded sci-fi to the farthest-stretching space tales.
 
-### Prime Video’s Very Expensive Fantasy Series Dethroned by 3-Part Romance Hit
-Fri, 18 Dec 2026 16:46:12 GMT — https://collider.com/maxton-hall-overtakes-lord-of-the-rings-rings-of-power-prime-video-streaming-success/
+### 21 Years Later, No Batman Movie Has Ever Topped This Iconic Quote
+Sat, 19 Dec 2026 08:07:22 GMT — https://collider.com/batman-begins-michael-caine-alfred-best-quote/
 
-When Amazon decided that it was going to release the third season of The Lord of the Rings: The Rings of Power and its long-awaited sequel to Blade Runner 2049 within a fortnight of one another, we were quite interested to see which of the two would end up being the more popular with subscribers to Prime Video. Given that Amazon reportedly spent $465 million on the first season of The Rings of Power alone, we'd imagine there were quite a few people employed by the company who were equally interested in the outcome. As it happens, more people are currently watching a German television series about a couple of teenagers at an English boarding school than either of them.
+Batman is a character who's been brought to life by different actors over the years, but no version has been as iconic as Christopher Nolan 's. Nolan took a more grounded approach to Batman , exploring the forces that drove Bruce Wayne to pick up his cape and cowl and showcase how a superhero would operate in the real world. The result worked for good (Nolan was able to leverage his Batman clout into making movies like Interstellar and The Odyssey ) and ill (many studios tried to stuff other heroes into the "grim and gritty" box without understanding that Batman's one of the few characters that can make it work.)
 
-### ‘Avengers: Doomsday’ Officially Tops ‘Spider-Man: Brand New Day’ at the Domestic Box Office
-Fri, 18 Dec 2026 16:09:08 GMT — https://collider.com/avengers-doomsday-beats-spider-man-brand-new-day-thursday-preview-domestic-box-office-75-million/
+### This 3-Part Space Opera Is the Perfect ‘Godfather’ Replacement
+Sat, 19 Dec 2026 05:22:12 GMT — https://collider.com/dune-part-3-trilogy-perfect-better-than-godfather/
 
-Marvel fans have had a lot to be excited about this year, but the launch of Avengers: Doomsday is enough to trump everything. After years of waiting, the first Avengers movie in seven years is now playing in theaters around the world, but it hasn’t been without controversy in the run-up to its release. Earlier this week, fans were stunned when it was announced that only Infinity Vision-approved showings of Avengers: Doomsday would play the post-credits scene , which led to backlash from fans who had already bought tickets for normal showings. The movie later came under fire when it debuted to a rating of 42% from critics on the aggregate site Rotten Tomatoes, which is low enough to make it the lowest-rated Marvel movie in history, even lower than Captain America: Brave New World and Ant-Man and the Wasp: Quantumania .
+Dune: Part Three is one of the big success stories of this month, bringing Denis Villeneuve’s trilogy to a breathtaking conclusion as it delights theater audiences across the world. So, how did it succeed in sticking the landing when so many other sagas run out of steam by the final chapter? The answer could be that, while Dune is undoubtedly a science fiction classic, it borrows the key tenets of classic gangster movies like The Godfather . Arrakis may seem a million miles from New York, but Paul Atreides ( Timothée Chalamet ) had a rise to power worthy of a Mafia don.
 
-### Netflix’s Dark New Take on a 30-Year-Old Disney Classic Has Racked Up 23.6 Million Views in Just 3 Weeks
-Fri, 18 Dec 2026 16:00:12 GMT — https://collider.com/netflix-hunchback-soul-of-paris-streaming-success-december-2026/
+### Forget 'The Dark Knight,' HBO Max's Near-Perfect Thriller Is the Perfect Replacement
+Sat, 19 Dec 2026 05:08:12 GMT — https://collider.com/batman-knightfall-part-1-dark-knight-hbo-max-streaming-hit-december-2026/
 
-We'd love to have been a fly on the wall at whichever meeting took place at Walt Disney Animation Studios in the early 1990s where somebody suggested that Victor Hugo 's story of a sexually frustrated clergyman's obsession with a young woman might make for a lovely animated musical for children. In fairness to Disney, they did make Claude Frollo a judge instead, although we're still absolutely astonished that Alan Menken and Stephen Schwartz managed to get "Hellfire" into a movie that was given a G rating. And while we'd argue that The Hunchback of Notre Dame is comfortably the darkest movie Disney made during its Renaissance, the French have gone one better.
+Streaming now on HBO Max is the first chapter of a long-awaited adaptation of one of the best, most seminal, and iconic Batman comic book storylines of all time: Batman: Knightfall - Part 1: Knightfall , the first of a three-part animated trilogy adapting the iconic Knightfall storyline event that ran across DC's Batman books from 1993 to 1994. Knightfall marked the first major storyline involving the then-new villain Bane, who did what no other supervillain ever could : break the Batman. Knightfall: Part 1 quickly became the No. 1 movie on HBO Max shortly after its streaming debut, and it's easy to see why: It's easily the best Batman movie in years, and the perfect replacement for Christopher Nolan's Dark Knight trilogy.
 
-### 'Blue Bloods' Icon Officially Returns in 'Boston Blue' Mid-Season Finale
-Fri, 18 Dec 2026 16:00:12 GMT — https://collider.com/boston-blue-season-2-midseason-finale-sneak-peek-danny-reagan-elena/
+### This Novel Spin on ‘A Christmas Carol’ Shifts the Focus From Scrooge to Marley
+Sat, 19 Dec 2026 05:05:12 GMT — https://collider.com/jacob-t-marley-a-christmas-carol-companion-book/
 
-Of all the people we'd have liked to see Marisa Ramirez bring with her from Blue Bloods when she made the trip to Boston , we can safely say that the former head of a drug cartel was fairly low down on our list. We've been particularly keen to see more of Maria Baez alongside Donnie Wahlberg 's Danny Reagan ever since Boston Blue premiered last year , although we'd have quite happily settled for the pair of them going out for dinner. Unfortunately, somebody's gone and kidnapped Baez's little girl, and Danny's going to need a hand from a rather unlikely source to get her back.
+With the holidays in full swing and nearly upon us, many are likely revisiting Charles Dickens ' A Christmas Carol . Whether you've gone back to the novella or have tuned into one of its many adaptations, the timeless tale about the old miser of 19th-century London continues to captivate hearts and minds nearly two centuries later.
 
-### Netflix’s New 8-Part Bestselling Book Series Debuts to Very Mixed Rotten Tomatoes Score
-Fri, 18 Dec 2026 15:15:12 GMT — https://collider.com/netflix-unaccustomed-earth-series-rotten-tomatoes-score-debut/
+### Forget 'Sicario,' Taylor Sheridan's Western Is a Masterpiece From Start to Finish
+Sat, 19 Dec 2026 04:59:12 GMT — https://collider.com/taylor-sheridan-hell-or-high-water-sicario-streaming-hbo-max-january-2026/
 
-If somebody handed you a book containing eight short stories and asked you to turn it into eight episodes of television , we'd imagine you could probably have the afternoon off and come back the following morning with a fairly comprehensive plan for how you'd go about doing it. We'd certainly have been tempted to take that particular approach had Netflix handed us a copy of Jhumpa Lahiri 's 2008 collection of short stories. Fortunately for those of you who've been looking for something to get stuck into over the holidays, Netflix gave the book to one of the writers of 3 Body Problem , who had a considerably more interesting idea about what to do with it.
+2015’s Sicario was a global hit that brought Hollywood’s attention to screenwriter Taylor Sheridan , the future TV maestro behind Yellowstone and Tulsa King . However, the film that followed it, 2016’s Hell or High Water , is the finest testament to his abilities. The story of two brothers ( Ben Foster and Chris Pine ) who go on a spree of bank robberies featured all the elements that would become trademarks of Sheridan’s storytelling, combined with incredible performances from the leads as well as co-star Jeff Bridges .
 

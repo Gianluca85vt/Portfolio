@@ -1,4 +1,4 @@
-# Manga — harvested 2026-12-18T18:23:05.411Z
+# Manga — harvested 2026-12-19T10:18:39.356Z
 
 ## Anime News Network
 
@@ -52,83 +52,108 @@ Thu, 17 Dec 2026 06:00:00 -0500 — https://www.animenewsnetwork.com/news/2026-1
 
 Kikuko Inoue replaces late Atsuko Tanaka as Rose
 
-### Cherry and Virgin Anime Film Reveals March 19 Opening in Trailer
-Thu, 17 Dec 2026 05:05:45 -0500 — https://www.animenewsnetwork.com/news/2026-12-17/cherry-and-virgin-anime-film-reveals-march-19-opening-in-trailer/.244921
-
-Film previous won awards at Fantasia Int'l Film Fest, Nagoya Int'l Animation Film Fest
-
-### Sakana Sakatsuki's Star Tripper Manga Gets TV Anime in 2027
-Thu, 17 Dec 2026 04:40:47 -0500 — https://www.animenewsnetwork.com/news/2026-12-17/sakana-sakatsuki-star-tripper-manga-gets-tv-anime-in-2027/.244922
-
-Megumi Han stars in series at studio Ajiado
-
 ## Crunchyroll News
 
 _Nothing in the last 48 hours._
 
 ## Anime Corner
 
-### TOUGEN ANKI: Nikko Kegon Falls Arc Reveals Climax Visual, Cour 2 Premieres April 2027
-Fri, 18 Dec 2026 16:13:35 GMT — https://animecorner.me/tougen-anki-nikko-kegon-falls-arc-reveals-climax-visual-cour-2-premieres-april-2027/
+### Good Day to You, How About a Game? Anime Reveals Teaser Visual, Trailer, Main Cast
+Sat, 19 Dec 2026 09:33:29 GMT — https://animecorner.me/good-day-to-you-how-about-a-game-anime-reveals-teaser-visual-trailer-main-cast/
 
-TOUGEN ANKI: Nikko Kegon Falls Arc revealed a climax visual on Saturday. Second cour&hellip;
+Good Day to You, How About a Game? anime revealed a teaser visual and&hellip;
 
-### The Apothecary Diaries Season 3 Cour 2 Reveals Teaser Trailer
-Fri, 18 Dec 2026 15:09:45 GMT — https://animecorner.me/the-apothecary-diaries-season-3-cour-2-reveals-teaser-trailer/
+### Naruto: Shadow Rising New Manga Begins in 2027
+Sat, 19 Dec 2026 09:14:55 GMT — https://animecorner.me/naruto-shadow-rising-new-manga-begins-in-2027/
 
-The Apothecary Diaries Season 3 has revealed a teaser trailer for Cour 2, slated&hellip;
+The new NARUTO manga titled NARUTO: SHADOW RISING manga will begin its serialization in&hellip;
 
-### Welcome to Demon School! Iruma-kun: IruMafia Edition Anime Reveals Trailer
-Fri, 18 Dec 2026 14:45:27 GMT — https://animecorner.me/welcome-to-demon-school-iruma-kun-irumafia-edition-anime-reveals-trailer/
+### My Hero Academia New Movie Announced
+Sat, 19 Dec 2026 07:47:23 GMT — https://animecorner.me/my-hero-academia-movie-announced/
 
-The previously announced spin-off anime Welcome to Demon School! Iruma-kun: IruMafia Edition revealed a&hellip;
+My Hero Academia anime announced a new movie at Jump Festa 2027 as the&hellip;
 
-### Fall 2026 Anime Rankings – Week 11
-Fri, 18 Dec 2026 12:17:36 GMT — https://animecorner.me/fall-2026-anime-rankings-week-11/
+### Jujutsu Kaisen Season 4 Trailer, October 2027 Premiere Revealed
+Sat, 19 Dec 2026 06:52:40 GMT — https://animecorner.me/jujutsu-kaisen-season-4-trailer-october-2027-premiere-revealed/
 
-Firefly Wedding earns its third win of Fall 2026 in Week 11, followed by Blue Box Season 2 and Even the Student Council Has Its Holes!
+JUJUTSU KAISEN Season 4, titled The Culling Game Arc Part, revealed a trailer along&hellip;
 
-### Chainsaw Man Devil Crush Mobile Game Reveals Key Visual
-Fri, 18 Dec 2026 11:12:58 GMT — https://animecorner.me/chainsaw-man-devil-crush-mobile-game-reveals-key-visual/
+### Nue’s Exorcist Reveals New Trailer, Additional Cast
+Sat, 19 Dec 2026 06:34:53 GMT — https://animecorner.me/nues-exorcist-reveals-new-trailer-additional-cast/
 
-Chainsaw Man Devil Crush mobile game has revealed a new key visual. Developed by&hellip;
+Nue’s Exorcist anime revealed a teaser trailer along with two additional cast. Shu Uchida&hellip;
 
-### MyGO and Ave Mujica Anime Sequel Releases Two Opening Theme Song Videos
-Fri, 18 Dec 2026 10:10:05 GMT — https://animecorner.me/mygo-and-ave-mujica-anime-sequel-releases-two-opening-theme-song-videos/
+### Sakamoto Days Season 2 Unveils New Visual, Main Trailer
+Sat, 19 Dec 2026 06:11:26 GMT — https://animecorner.me/sakamoto-days-season-2-unveils-new-visual-main-trailer/
 
-The two opening theme song videos for the upcoming BanG Dream! MyGO!!!!! // Ave&hellip;
+Sakamoto Days Season 2 unveiled a visual and trailer featuring the ending theme song&hellip;
 
-### Witch on the Holy Night Movie Unveils New Key Visual
-Fri, 18 Dec 2026 09:43:44 GMT — https://animecorner.me/witch-on-the-holy-night-movie-unveils-new-key-visual/
+### World Trigger Reboot Premieres October 2027
+Sat, 19 Dec 2026 05:16:33 GMT — https://animecorner.me/world-trigger-reboot-premieres-october-2027/
 
-Witch on the Holy Night anime movie unveiled a new key visual and a&hellip;
+The previously announced World Trigger Season 1 Reboot is set to premiere in October&hellip;
 
-### Bride of the Barrier Master Anime Unveils Key Visual, Trailer, Additional Cast, Ending Theme Song
-Fri, 18 Dec 2026 09:18:06 GMT — https://animecorner.me/bride-of-the-barrier-master-anime-unveils-key-visual-trailer-additional-cast-ending-theme-song/
+### Girl Meets Rock Anime Reveals Teaser Trailer, Main Cast
+Sat, 19 Dec 2026 04:07:15 GMT — https://animecorner.me/girl-meets-rock-anime-reveals-teaser-trailer-main-cast/
 
-Bride of the Barrier Master anime unveiled a new key visual and main trailer&hellip;
+Girl Meets Rock anime revealed its teaser trailer first main cast, Aki Toyosaki as&hellip;
 
-### Yu Yu Hakusho Announces New Mobile Game, Burning Spirit
-Fri, 18 Dec 2026 08:05:04 GMT — https://animecorner.me/yu-yu-hakusho-announces-new-mobile-game-burning-spirit/
+### Oblivion Battery Season 2 Reveals New Key Visual Ahead of April 2027 Premiere
+Sat, 19 Dec 2026 04:04:16 GMT — https://animecorner.me/oblivion-battery-season-2-reveals-new-key-visual-ahead-of-april-2027-premiere/
 
-Yu Yu Hakusho franchise has announced a new mobile game titled Yu Yu Hakusho: Chojo Bujutsukai - BURNING SPIRIT -.
+Oblivion Battery Season 2 revealed a new key visual at the anime show's panel&hellip;
 
-### Star Tripper Manga Gets Anime in 2027
-Thu, 17 Dec 2026 13:19:32 GMT — https://animecorner.me/star-tripper-manga-gets-anime-in-2027/
+### Phantom Busters Anime Reveals Character Trailer, Visual
+Sat, 19 Dec 2026 03:13:01 GMT — https://animecorner.me/phantom-busters-anime-reveals-character-trailer-visual/
 
-Star Tripper manga by Sakana Sakatsuki is getting an anime adaptation. A teaser visual&hellip;
+Phantom Busters anime revealed at character trailer and visual at Jump Festa 2027. Chika&hellip;
 
-### The Wrong Way to Use Healing Magic Season 2 Reveals Teaser Visual, Trailer, July 2027 Premiere Date
-Thu, 17 Dec 2026 12:18:54 GMT — https://animecorner.me/the-wrong-way-to-use-healing-magic-season-2/
+### Kagurabachi Anime Reveals New Trailer, Key Visual, and Cast Ahead of April 2027 Premiere
+Sat, 19 Dec 2026 03:12:48 GMT — https://animecorner.me/kagurabachi-anime-reveals-new-trailer-key-visual-and-cast-ahead-of-april-2027-premiere/
 
-The previously announced The Wrong Way to Use Healing Magic Season 2 revealed a&hellip;
+KAGURABACHI anime has revealed a new trailer and key visual at Jump Festa 2027.&hellip;
 
-### MyGO and Ave Mujica Anime Sequel Reveals Main Trailer, Key Visual, Theme Songs
-Thu, 17 Dec 2026 09:20:53 GMT — https://animecorner.me/mygo-and-ave-mujica-anime-sequel-reveals-main-trailer-key-visual-theme-songs/
+### Ultimate Exorcist Kiyoshi Anime Reveals First Teaser Trailer, Main Cast, 2028 Release Date
+Sat, 19 Dec 2026 02:32:23 GMT — https://animecorner.me/ultimate-exorcist-kiyoshi-anime-reveals-first-teaser-trailer-main-cast-2028-release-date/
 
-A main trailer, key visual, and the theme songs for upcoming MyGO and Ave&hellip;
+The upcoming Ultimate Exorcist Kiyoshi anime has revealed its first teaser trailer at Jump&hellip;
 
 ## MyAnimeList News
+
+### Gokigen You, Ikkyoku Ikaga? Reveals Main Cast Pair, Staff, Teaser Promo, 2027 Debut
+Sat, 19 Dec 2026 01:22:56 -0800 — https://myanimelist.net/news/75069736?_location=rss
+
+The official website for the television anime adaptation of Tsukasa Unohana s Gokigen You Ikkyoku Ikaga (Good Day to You, How About a Game?) revealed the main cast pair, additional staff, a teaser visual (pictured), and a teaser promotional video on Saturday. The anime series is scheduled to premiere in 2027. Voice actors Kana Hanaiwa and Yurie Funato (Hoshikuzu Telepath) are starring as Sae Kitaoji and Chise Kannami, respectively. Staff Art Director: Masanori Nishiyama (Aishiteru Game wo O...
+
+### Fifth Boku no Hero Academia Anime Movie Announced
+Sat, 19 Dec 2026 00:18:52 -0800 — https://myanimelist.net/news/75069606?_location=rss
+
+The Boku no Hero Academia (My Hero Academia) Jump Super Stage at Jump Festa 2027 announced the fifth anime movie on Saturday, revealing the main staff and an announcement promotional video. Staff Director: Kenji Nagasaki (Boku no Hero Academia) Character Design: Yoshihiko Umakoshi (Majo Minarai wo Sagashite) Chief Executive Supervision: Kouhei Horikoshi Production Supervision: Bones Studio: Bones Film Horikoshi will serve as the chief executive supervisor for the first time. The new movie shows...
+
+### Jujutsu Kaisen: Shimetsu Kaiyuu - Kouhen Reveals Main Staff, Cast Pair, First Promo, Fall 2027 Premiere
+Fri, 18 Dec 2026 23:51:50 -0800 — https://myanimelist.net/news/75069587?_location=rss
+
+The Jujutsu Kaisen Jump Super Stage at Jump Festa 2027 revealed additional cast, staff, and the first promotional video for the fourth season on Saturday. The new season is scheduled to premiere in October 2027. Voice actors Ami Koshimizu (Yasei no Last Boss ga Arawareta!) and Miyuki Sawashiro (Fate/Apocrypha) are both joining the cast as Hana Kurusu. Staff Director: Takeru Satou (Chainsaw Man episode director) NEW Assistant Director: Shouta Goshozono (Jujutsu Kaisen 2nd Season director) NEW Se...
+
+### Nue no Onmyouji Reveals Additional Cast Pair, Teaser Promo
+Fri, 18 Dec 2026 23:07:18 -0800 — https://myanimelist.net/news/75069499?_location=rss
+
+The Nue no Onmyouji (Nue s Exorcist) presentation at Jump Festa 2027 s Jump Studio stage revealed an additional cast pair and a teaser promotional video on Saturday. The anime series adapting Kouta Kawae s supernatural action manga is scheduled to premiere on TV Asahi s nationwide network in Summer 2027. Voice actors Shuu Uchida (Asobi Aso-base) and Youhei Azakami (Bungou Stray Dogs 4th Season) are joining the cast as Shiroha Fujino and Kyoukotsu, respectively. Hiroyuki Hash...
+
+### Boukyaku Battery 2nd Season Announces Supporting Cast
+Fri, 18 Dec 2026 19:56:20 -0800 — https://myanimelist.net/news/75069199?_location=rss
+
+The Boukyaku Battery (Oblivion Battery) Jump Super Stage at Jump Festa 2027 revealed four supporting cast members and a key visual (pictured) for the second season on Saturday. The anime series adapting Eco Mikawa s baseball manga will premiere on TV Tokyo in April 2027. Cast Toshiyuki Kuga: Hiroya Egashira (Youkoso Jitsuryoku Shijou Shugi no Kyoushitsu e 4th Season) Shigemitsu Masumura: Seiichirou Yamashita (Horimiya) Kyouji Sengoku: Kenji Akabane (Kusuriya no Hitorigoto) Shinobu Kozato: T...
+
+### Kagurabachi Reveals Additional Staff, First Promo
+Fri, 18 Dec 2026 19:44:04 -0800 — https://myanimelist.net/news/75069182?_location=rss
+
+The Kagurabachi Jump Super Stage at Jump Festa 2027 revealed additional staff, the first key visual (pictured), and first promotional video on Saturday. The anime series adapting Takeru Hokazono s action fantasy manga will premiere on April 3, 2027 at 10:30 p.m. on TV Tokyo s new DoAni programming block. Staff Assistant Director: Shuuhei Fuchimoto (World Is Dancing) Series Composition, Script: Oki Murayama (The iDOLM@STER Cinderella Girls: U149) Action Director: Tooru Iwazawa (Sousou n...
+
+### Web Manga Last Boss Shoujo Akari Gets TV Anime
+Fri, 18 Dec 2026 17:01:41 -0800 — https://myanimelist.net/news/75068788?_location=rss
+
+The Jumptoon booth at Jump Festa 2027 announced a television anime adaptation of Kiraku Kishima and Aru Sakamine s Last Boss Shoujo Akari (Akari The Final Boss Girl) web manga on Saturday, revealing the main cast, staff, a teaser visual (pictured), and an announcement promo. Voice actress Yoshino Aoyama (Cheat Fuyo) is starring as Akari Yamamoto. Staff Director: Naoko Takeichi (Kono Kaisha ni Suki na Hito ga Imasu) Series Composition, Script: Michiko Yokote (Yofukashi no Uta) Character Desi...
 
 ### Winter 2027 Preview
 Fri, 18 Dec 2026 08:24:09 -0800 — https://myanimelist.net/news/75067521?_location=rss
@@ -155,39 +180,19 @@ Thu, 17 Dec 2026 04:21:23 -0800 — https://myanimelist.net/news/75064057?_locat
 
 The official website for the Monogatari Series: Off &amp; Monster Season - Wazamonogatari: Karen Ogre revealed the production staff, opening theme, and second promotional video on Thursday. The anime is scheduled to premiere on December 31 at 9 p.m. on Tokyo MX, BS11, Gunma TV, and Tochigi TV. Staff Chief Director: Akiyuki Shinbou (Zoku Owarimonogatari) Director: Midori Yoshizawa (Monogatari Series: Off &amp; Monster Season) Series Composition: Akiyuki Shinbou, Fuyashi Tou (Bishounen Tanteidan)...
 
-### Chiyu Mahou no Machigatta Tsukaikata 2nd Season Reveals New Cast, Staff, Teaser Promo, Summer 2027
-Thu, 17 Dec 2026 03:45:17 -0800 — https://myanimelist.net/news/75063997?_location=rss
-
-The official website of the Chiyu Mahou no Machigatta Tsukaikata 2nd Season (The Wrong Way to Use Healing Magic Season 2) television anime revealed new cast, staff, a teaser visual (pictured) and a teaser promotional video on Thursday. The anime adapting Kurokata s adventure fantasy light novel is scheduled to premiere in July 2027. Cast Ken Usato: Shouga Sakata (Chainsaw Man) Suzune Inukami: Ayaka Nanase (Megami-ryou no Ryoubo-kun.) Kazuki Ryuusen: Kengo Takanashi (Dorohedoro) Amako: Saya...
-
-### Manga Hoshi Tabi Shounen Gets TV Anime in 2027
-Thu, 17 Dec 2026 01:43:37 -0800 — https://myanimelist.net/news/75063822?_location=rss
-
-Mainichi Broadcasting System opened an official website for a television anime adaptation of Sakana Sakatsuki s Hoshi Tabi Shounen (Star Tripper) manga on Thursday, revealing the lead cast, main staff, a teaser visual (pictured), and a teaser promotional video. The anime is scheduled to premiere in 2027. Voice actress Megumi Han ([Oshi no Ko]) is starring the anime as 303. Staff Director, Series Composition: Yuuta Murano (Yubisaki to Renren) Character Design: Yumi Nakamura (Liar Liar) Music...
-
-### Makoto Shinkai Announces Mado Anime Movie for 2027
-Wed, 16 Dec 2026 21:46:32 -0800 — https://myanimelist.net/news/75063464?_location=rss
-
-A new anime movie titled Mado (Window Between Us) by Makoto Shinkai was announced at the director s new work press conference at the Tokyo Node Hall in Tokyo on Thursday. Film production and distribution company TOHO simultaneously opened an official website, revealing the lead cast and first visual (pictured). The movie will open in theaters in Japan in 2027. Actress Kurumi Inagaki is starring as the lead character Inaho. Shinkai (Kimi no Na wa., Tenki no Ko) is credited as the original cr...
-
-### Omae, Tanuki ni Naranee ka? Announces Main Cast Pair, Summer 2027 Premiere
-Wed, 16 Dec 2026 20:32:39 -0800 — https://myanimelist.net/news/75063379?_location=rss
-
-The official website for the television anime adaptation of Tomo Nagawa s Omae, Tanuki ni Naranee ka? (Would You like to Be a Tanuki?) manga revealed the main cast and first key visual (pictured) on Thursday. The anime is scheduled to premiere in July 2027. Voice actors Shougo Yano (Given) and Sayumi Suzushiro (Seihantai na Kimi to Boku) are starring as Koganemaru and Yuki Nonohara, respectively. Jun Kamiya (Kingdom) is directing the anime at Nippon Animation. Masaki Wachi (Garo: Guren no T...
-
 ## Otaku USA
 
 _Nothing in the last 48 hours._
 
 ## Anime UK News
 
+### Secondhand Sisters Volumes 2 and 3 Review
+Sat, 19 Dec 2026 10:00:00 +0000 — https://animeuknews.net/2026/12/secondhand-sisters-volumes-2-and-3-review/
+
+Battan's engrossing family drama continues in these two volumes that cast light on how Jun, Ran and Rikkun have ended up in this troublesome situation...
+
 ### Crunchyroll Announce the Title of Makoto Shinkai’s Next Feature Film, “Window between us”
 Thu, 17 Dec 2026 10:30:34 +0000 — https://animeuknews.net/2026/12/crunchyroll-announce-the-title-of-makoto-shinkais-next-feature-film-window-between-us/
 
 Makoto Shinkai is back! Crunchyroll, has revealed the title for his next feature film, Window between us, his first since Suzume, along with a first look teaser visual, film synopsis and a message from the director.
-
-### My Noisy Roommate: The Roof Over My Head Comes With Monsters and a Hottie Volume 5 Review
-Thu, 17 Dec 2026 10:00:12 +0000 — https://animeuknews.net/2026/12/my-noisy-roommate-the-roof-over-my-head-comes-with-monsters-and-a-hottie-volume-5-review/
-
-Nijio and Osuke’s latest case finds them staying in a love hotel haunted by a vengeful spirit!
 

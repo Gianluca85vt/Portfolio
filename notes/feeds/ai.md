@@ -1,6 +1,11 @@
-# AI — harvested 2026-12-18T18:23:05.411Z
+# AI — harvested 2026-12-19T10:18:39.356Z
 
 ## OpenAI
+
+### Staying in the loop: Measuring human oversight of agent-mediated AI research
+Fri, 18 Dec 2026 11:30:00 GMT — https://openai.com/index/human-oversight-of-ai-research
+
+OpenAI measures human oversight in AI research, tracking the decisions Codex makes when designing experiments and how often researchers can identify them.
 
 ### How we built Intelligent UI in ChatGPT
 Fri, 18 Dec 2026 08:00:00 GMT — https://openai.com/index/how-we-built-intelligent-ui
@@ -12,20 +17,30 @@ Fri, 18 Dec 2026 08:00:00 GMT — https://openai.com/index/introducing-gpt-live-
 
 GPT-Live-1.2 brings full-duplex video to ChatGPT and the OpenAI API. It can see what you share while listening and responding to you in real time.
 
+### How a small wealth firm puts ChatGPT, Codex, and dots to work
+Fri, 18 Dec 2026 00:00:00 GMT — https://openai.com/business/customer-stories/abundance-wealth-counselors
+
+Abundance Wealth Counselors leverages AI to automate paperwork, build custom tools, and catch issues before they become problems.
+
+### Qodo reviews code 1.5x as fast with 50% fewer tokens
+Fri, 18 Dec 2026 00:00:00 GMT — https://openai.com/business/customer-stories/qodo
+
+GPT-5.6 speeds up reviews and cuts token use compared with GPT-5.5, while GPT-6 raises the share of bug findings users act on by 20%.
+
 ### Market beyond your means
 Fri, 18 Dec 2026 00:00:00 GMT — https://openai.com/index/market-beyond-your-means
 
 Use ChatGPT for Marketing to turn customer research into campaign briefs, on-brand emails, ads, and videos with the new Marketing plugin.
 
+### From better models to faster inference with Etched
+Fri, 18 Dec 2026 00:00:00 GMT — https://openai.com/index/faster-inference-with-etched
+
+OpenAI models sped up inference on Etched chips. In 28 hours, they built and optimized a Kimi-K3 kernel to reach 97% of its estimated performance ceiling.
+
 ### Global post-election report
 Thu, 17 Dec 2026 17:00:00 GMT — https://openai.com/index/global-post-election-report
 
 OpenAI reviews how ChatGPT helped voters find reliable information in 2026. The report covers efforts to curb AI misuse and protect election systems.
-
-### PerfectTed is making AI everyone’s advantage
-Thu, 17 Dec 2026 00:00:00 GMT — https://openai.com/business/customer-stories/perfectted
-
-Discover how PerfectTed uses ChatGPT, Codex and the OpenAI API to unlock creativity, automate workflows and empower its team to scale a global matcha brand.
 
 ## Hugging Face
 
@@ -41,16 +56,9 @@ Thu, 17 Dec 2026 19:24:18 GMT — https://huggingface.co/blog/allenai/molmo3-vll
 ### Granite Switch 4.1.2: Augmenting Frontier Models with Granite Switch
 Thu, 17 Dec 2026 17:52:43 GMT — https://huggingface.co/blog/ibm-granite/granite-switch-4-1-2
 
-### Mapping the AI Evaluation Ecosystem: Expertise, Access and Openness
-Thu, 17 Dec 2026 00:00:00 GMT — https://huggingface.co/blog/mapping-evaluation-ecosystem
-
-### SmolSwarm: learning to collaborate through self-distillation
-Thu, 17 Dec 2026 00:00:00 GMT — https://huggingface.co/blog/smolswarm
-
 ## Google DeepMind
 
-### Pushing the frontier of natural conversations with Gemini Live 1 and Gemini Live Duplex 1
-Wed, 16 Dec 2026 20:03:38 +0000 — https://deepmind.google/blog/introducing-gemini-live-duplex-1-and-gemini-live-1/
+_Nothing in the last 48 hours._
 
 ## VentureBeat AI
 
