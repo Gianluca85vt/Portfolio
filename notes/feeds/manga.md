@@ -1,4 +1,4 @@
-# Manga — harvested 2026-12-19T10:18:39.356Z
+# Manga — harvested 2026-12-19T15:36:06.796Z
 
 ## Anime News Network
 
@@ -12,51 +12,21 @@ Thu, 17 Dec 2026 11:18:31 -0500 — https://www.animenewsnetwork.com/news/2026-1
 
 Hiroki Tōchi plays Orihito Fujido in January 11 anime
 
-### The Fable Season 2 Anime's 2nd Promo Video Reveals Ending Theme Song
-Thu, 17 Dec 2026 10:35:33 -0500 — https://www.animenewsnetwork.com/news/2026-12-17/the-fable-season-2-anime-2nd-promo-video-reveals-ending-theme-song/.244929
-
-OKAMOTO'S perform ending theme song "DIAMOND"
-
-### This Week in Anime - Wizards 'n' Shit
-Thu, 17 Dec 2026 10:00:00 -0500 — https://www.animenewsnetwork.com/this-week-in-anime/2026-12-17/.244858
-
-Why watch that one boy wizard with the scar when you could watch anime?
-
-### Molotov Announces Dragon Ball Daima in French, Live and on Replay Through Gulli
-Thu, 17 Dec 2026 09:05:00 -0500 — https://www.animenewsnetwork.com/press-release/2026-12-17/molotov-announces-dragon-ball-daima-in-french-live-and-on-replay-through-gulli/.244448
-
-FOR IMMEDIATE RELEASEMolotov Announces Dragon Ball Daima in French, Live and on Replay Through GulliThe first French dub of the 20-episode Toei Animation...
-
-### Getting The Dub Cast Back Together For Gundam Seed FREEDOM ZERO
-Thu, 17 Dec 2026 09:00:00 -0500 — https://www.animenewsnetwork.com/convention/2026/all-the-news-and-reviews-from-new-york-comic-con/getting-the-dub-cast-back-together-for-gundam-seed-freedom-zero/.243537
-
-The newest Gundam installment, <cite>Gundam Seed FREEDOM ZERO</cite>, will bring back Matt Hill, Samuel Vincent, and Matthew Erickson. At NYCC, Anime News Network sat down with these industry veterans to talk about their past with the franchise and their excitement about returning.
-
-### The World's Strongest Witch ‒ Episode 11
-Thu, 17 Dec 2026 08:30:00 -0500 — https://www.animenewsnetwork.com/review/the-world-strongest-witch/episode-11/.244912
-
-The last thing I expected from a LitRPG anime in 2026 is an actually funny bikini armor joke that doesn’t just play into the sexism it’s claiming to critique.
-
-### Reincarnated as a Sword Season 2 ‒ Episode 12
-Thu, 17 Dec 2026 07:30:00 -0500 — https://www.animenewsnetwork.com/review/reincarnated-as-a-sword-season-2/episode-12/.244911
-
-In the end, the various visible growing pains in this anime and its story still make clear that it was, in fact, growing.
-
-### BanG Dream! It's MyGo!!!!! // Ave Mujica Anime Reveals Main Trailer
-Thu, 17 Dec 2026 06:40:52 -0500 — https://www.animenewsnetwork.com/news/2026-12-17/bang-dream-its-mygo-ave-mujica-anime-reveals-main-trailer/.244924
-
-Trailer previews both opening theme songs
-
-### The Wrong Way to Use Healing Magic Season 2 Anime Unveils Teaser Trailer, Visual, July 2027 Premiere
-Thu, 17 Dec 2026 06:00:00 -0500 — https://www.animenewsnetwork.com/news/2026-12-17/the-wrong-way-to-use-healing-magic-season-2-anime-unveils-teaser-trailer-visual-july-2027-premiere/.244870
-
-Kikuko Inoue replaces late Atsuko Tanaka as Rose
-
 ## Crunchyroll News
 
 _Nothing in the last 48 hours._
 
 ## Anime Corner
+
+### Love Live! Hasunosora Anime Releases Story Teaser Trailer
+Sat, 19 Dec 2026 13:02:50 GMT — https://animecorner.me/love-live-hasunosora-anime-releases-story-teaser-trailer/
+
+Love Live! Hasunosora Girls’ High School Idol Club anime released a story teaser trailer&hellip;
+
+### Seven Sleeping Beauties Reveals Teaser Visual and Trailer
+Sat, 19 Dec 2026 11:58:32 GMT — https://animecorner.me/seven-sleeping-beauties-reveals-teaser-visual-and-trailer/
+
+Seven Sleeping Beauties anime revealed a teaser visual and trailer on Friday. The anime&hellip;
 
 ### Good Day to You, How About a Game? Anime Reveals Teaser Visual, Trailer, Main Cast
 Sat, 19 Dec 2026 09:33:29 GMT — https://animecorner.me/good-day-to-you-how-about-a-game-anime-reveals-teaser-visual-trailer-main-cast/
@@ -107,16 +77,6 @@ Oblivion Battery Season 2 revealed a new key visual at the anime show's panel&he
 Sat, 19 Dec 2026 03:13:01 GMT — https://animecorner.me/phantom-busters-anime-reveals-character-trailer-visual/
 
 Phantom Busters anime revealed at character trailer and visual at Jump Festa 2027. Chika&hellip;
-
-### Kagurabachi Anime Reveals New Trailer, Key Visual, and Cast Ahead of April 2027 Premiere
-Sat, 19 Dec 2026 03:12:48 GMT — https://animecorner.me/kagurabachi-anime-reveals-new-trailer-key-visual-and-cast-ahead-of-april-2027-premiere/
-
-KAGURABACHI anime has revealed a new trailer and key visual at Jump Festa 2027.&hellip;
-
-### Ultimate Exorcist Kiyoshi Anime Reveals First Teaser Trailer, Main Cast, 2028 Release Date
-Sat, 19 Dec 2026 02:32:23 GMT — https://animecorner.me/ultimate-exorcist-kiyoshi-anime-reveals-first-teaser-trailer-main-cast-2028-release-date/
-
-The upcoming Ultimate Exorcist Kiyoshi anime has revealed its first teaser trailer at Jump&hellip;
 
 ## MyAnimeList News
 
@@ -175,11 +135,6 @@ Fri, 18 Dec 2026 01:46:52 -0800 — https://myanimelist.net/news/75066917?_locat
 
 The official website of the Kekkaishi no Ichirinka (Bride of the Barrier Master) television anime revealed the supporting cast, second visual (pictured), ending theme song, and second promotional video on Friday. The anime series adapting Kureha s romantic supernatural novel is scheduled to premiere on January 6 at 11:00 p.m. on Tokyo MX, followed by BS Nippon Television, Sun TV, KBS Kyoto, and other stations. The first episode will air as a one-hour special. A preview screening event feat...
 
-### Monogatari Series: Off & Monster Season - Wazamonogatari: Karen Ogre Reveals Production Staff, Opening Theme, Second Promo
-Thu, 17 Dec 2026 04:21:23 -0800 — https://myanimelist.net/news/75064057?_location=rss
-
-The official website for the Monogatari Series: Off &amp; Monster Season - Wazamonogatari: Karen Ogre revealed the production staff, opening theme, and second promotional video on Thursday. The anime is scheduled to premiere on December 31 at 9 p.m. on Tokyo MX, BS11, Gunma TV, and Tochigi TV. Staff Chief Director: Akiyuki Shinbou (Zoku Owarimonogatari) Director: Midori Yoshizawa (Monogatari Series: Off &amp; Monster Season) Series Composition: Akiyuki Shinbou, Fuyashi Tou (Bishounen Tanteidan)...
-
 ## Otaku USA
 
 _Nothing in the last 48 hours._
@@ -190,9 +145,4 @@ _Nothing in the last 48 hours._
 Sat, 19 Dec 2026 10:00:00 +0000 — https://animeuknews.net/2026/12/secondhand-sisters-volumes-2-and-3-review/
 
 Battan's engrossing family drama continues in these two volumes that cast light on how Jun, Ran and Rikkun have ended up in this troublesome situation...
-
-### Crunchyroll Announce the Title of Makoto Shinkai’s Next Feature Film, “Window between us”
-Thu, 17 Dec 2026 10:30:34 +0000 — https://animeuknews.net/2026/12/crunchyroll-announce-the-title-of-makoto-shinkais-next-feature-film-window-between-us/
-
-Makoto Shinkai is back! Crunchyroll, has revealed the title for his next feature film, Window between us, his first since Suzume, along with a first look teaser visual, film synopsis and a message from the director.
 

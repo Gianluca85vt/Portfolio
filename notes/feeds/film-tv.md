@@ -1,4 +1,4 @@
-# Film & TV — harvested 2026-12-19T10:18:39.356Z
+# Film & TV — harvested 2026-12-19T15:36:06.796Z
 
 ## Variety
 
@@ -54,6 +54,26 @@ Fri, 18 Dec 2026 22:24:35 +0000 — https://variety.com/2026/tv/columns/beef-sea
 
 ## The Hollywood Reporter
 
+### The Question Marvel Must Ask Itself Now
+Sat, 19 Dec 2026 14:15:00 +0000 — https://www.hollywoodreporter.com/movies/movie-features/the-question-marvel-must-ask-itself-now-1236780385/
+
+'Avengers: Doomsday' has some audiences wringing their hands, but they shouldn't worry, writes columnist Richard Newby. Instead, they should have faith that Marvel is already asking the right questions for its future slate — including 'Secret Wars.'
+
+### How a Two-Line Audition Led Jamie Roy to His Leading Man Turn in Outlander: Blood of My Blood
+Sat, 19 Dec 2026 14:00:00 +0000 — https://www.hollywoodreporter.com/tv/tv-features/jamie-roy-outlander-blood-of-my-blood-interview-1236780141/
+
+The 33-year-old Scottish actor was determined to be on 'Outlander' and that eventually led to the perfect role for him: "The two line-audition that I did planted the seeds for something much bigger."
+
+### Clive Owen Unpacks the Ending of The Murder of JonBenét Ramsey Netflix Series: We Don t Know What Happened
+Sat, 19 Dec 2026 13:35:00 +0000 — https://www.hollywoodreporter.com/tv/tv-features/the-murder-of-jonbenet-ramsey-netflix-clive-owen-interview-1236780590/
+
+Owen plays JonBenét's father, John Bennett Ramsey, in the six-part scripted series revisiting the horrific, unsolved 1996 murder that continues to fascinate the nation. "It’s not a whodunnit. It’s an absolutely tragedy," he says in a chat with THR about his biggest concerns, scenes he still can't shake and the Ramsey family's reaction.
+
+### ‘Dune: Part Three’ China Release Plunged Into Deeper Doubt as Beijing Premiere Is Canceled
+Sat, 19 Dec 2026 12:48:09 +0000 — https://www.hollywoodreporter.com/movies/movie-news/dune-part-three-china-release-deeper-doubt-beijing-premiere-canceled-1236780674/
+
+Director Denis Villeneuve’s planned promotional appearances in Beijing on Monday and Tuesday have been scrapped amid mounting political fallout over the revelation that one of Timothée Chalamet’s costumes was inspired by the Dalai Lama.
+
 ### Skydance to Make Halo Movie, Warcraft TV Series
 Sat, 19 Dec 2026 01:59:17 +0000 — https://www.hollywoodreporter.com/movies/movie-news/skydance-halo-movie-warcraft-tv-series-1236780621/
 
@@ -84,27 +104,12 @@ Fri, 18 Dec 2026 23:03:24 +0000 — https://www.hollywoodreporter.com/tv/tv-feat
 
 After the finale, the runner-up reflects on his marathon fire-making showdown, why he embraced being a shield and what the jury may not have understood about his game.
 
-### Kanye West Asked a Giant Robot Bianca Censori to Name His Next Album — and It Had Notes
-Fri, 18 Dec 2026 22:55:03 +0000 — https://www.hollywoodreporter.com/music/music-news/bianca-censori-robot-kanye-west-ye-next-album-title-1236780493/
-
-The 10-foot figure, the centerpiece of Censori's 'BIO POP 02' installation in Manhattan's Chinatown, spoke in her voice and told the rapper, "Go make something worth the silence."
-
-### Timberlake : Where Was JC Chasez? Was Britney Spears Ever Contacted? Docuseries Director Responds to Burning Questions
-Fri, 18 Dec 2026 22:34:39 +0000 — https://www.hollywoodreporter.com/music/film-tv-music-news/justin-timberlake-doc-questions-jc-chasez-britney-spears-1236780370/
-
-Fisher Stevens explains why he never called Britney Spears, what surprised him about Janet Jackson's interview and how Timberlake rethought his "Cry Me a River" comments.
-
-### SAG-AFTRA Communications Chief Transitions to Advisory Role
-Fri, 18 Dec 2026 22:33:49 +0000 — https://www.hollywoodreporter.com/business/business-news/head-sag-aftra-communications-transitions-advisory-role-1236780442/
-
-Pamela Greenwalt, who has spent nearly two decades at the union, is becoming a senior strategic advisor in the new year.
-
-### Luigi Mangione Sentenced to More Than 35 Years for Killing UnitedHealthcare CEO
-Fri, 18 Dec 2026 22:23:13 +0000 — https://www.hollywoodreporter.com/news/general-news/luigi-mangione-sentence-35-years-unitedhealthcare-ceo-1236780458/
-
-The sentence goes above the guidelines but falls short of life behind bars. But a state murder trial is still set for February.
-
 ## Deadline
+
+### Channing Wilroy Dies: John Waters Dreamlander Who Appeared In Pink Flamingos , Female Trouble Others Was 86
+Sat, 19 Dec 2026 15:03:34 +0000 — https://deadline.com/2026/12/channing-wilroy-dead-1237254944/
+
+Channing Wilroy, the Baltimore native who fell in with another son of the so-called Charm City, John Waters, became a part of Waters Dreamlanders acting ensemble and appeared in nine of the director s classic, early films including Pink Flamingos and Female Trouble, died Tuesday, December 15, at his home in Provincetown, Massachusetts. He was 86. [ ]
 
 ### King Charles III Recalls Meeting The Spice Girls In New Netflix Film
 Sat, 19 Dec 2026 10:00:00 +0000 — https://deadline.com/2026/12/king-charles-meeting-spice-girls-netflix-doc-1237254280/
@@ -161,22 +166,12 @@ Fri, 18 Dec 2026 22:07:57 +0000 — https://deadline.com/2026/12/buddy-exclusive
 
 EXCLUSIVE: Buddy and the gang are planning a big New Year s party with an exclusive Shudder release, and you re invited! The Roadside Attractions/Saban Films indie horror from co-writer/director Casper Kelly will make its streaming debut Jan. 1, 2027 on the platform, which has acquired the exclusive streaming rights following its Sundance 2026 premiere and a [ ]
 
-### ‘The Debut’: Read The Screenplay By Jesse Eisenberg That Takes Method Acting To Comical Extremes
-Fri, 18 Dec 2026 21:15:00 +0000 — https://deadline.com/2026/12/the-debut-script-read-the-screenplay-jesse-eisenberg-1237253862/
-
-Deadline’s Read the Screenplay series spotlighting the year’s most talked-about scripts continues with The Debut, A24’s musical comedy from writer-director-actor Jesse Eisenberg starring Julianne Moore and Paul Giamatti. The film, which world premiered at the Telluride Film Festival, has been nominated for Best Screenplay and Best Picture Musical or Comedy at the Golden Globes [ ]
-
 ## befores & afters
 
 ### Coming soon! A very special issue of the magazine on 25 years of The Lord of the Rings
 Fri, 18 Dec 2026 10:44:36 +0000 — https://beforesandafters.com/2026/12/18/coming-soon-a-very-special-issue-of-the-magazine-on-25-years-of-the-lord-of-the-rings/
 
 Out soon in PRINT and DIGITAL. Subscribe here to get the issue in DIGITAL as soon as it s out. Twenty-five years ago, audiences were transported to Middle-earth in a way that few films had ever managed. Peter Jackson’s The Lord of the Rings trilogy was an extraordinary undertaking, one that began with an ambitious vision to bring J.R.R. Tolkien’s beloved world to the screen, but quickly grew into one of the most remarkable filmmaking achievements in cinema history. Made in New Zealand, across an unprecedented production spanning three films, it was a project that would not only redefine fantasy filmmaking but put the country’s creative and technical talent firmly on the world stage. To celebrate this 25th anniversary, befores & afters will soon be releasing an in-depth magazine in print and digital. Over a number of days at Wētā FX and Wētā Workshop in Miramar, Wellington, New Zealand, befores & afters spoke with nearly 30 members of the team who had worked on films in the original trilogy, and who are still very much part of the Wētā FX and Wētā Workshop families today. Here s a special look at the table of contents for the issue: A quarter century of Wētā artistry Philippa Boyens ‘accidentally’ became a screenwriter on The Lord of the Rings The passion of Richard Taylor Finding Gollum: Joe Letteri on coming on board ‘Rings’ Then and now: ‘The Lord of the Rings’ lives on at Wētā FX Planning for an epic fantasy Wētā Digital takes on a trilogy Gollum: the art and tech behind t
-
-### Re-imagining the green guy
-Thu, 17 Dec 2026 10:39:48 +0000 — https://beforesandafters.com/2026/12/17/re-imagining-the-green-guy/
-
-Spider-Man versus Hulk. An excerpt from issue #70 of befores & afters magazine. Bruce Banner (Mark Ruffalo) initially wears an inhibitor device that suppresses the gamma radiation in his body and keeps him from turning into Hulk. However, once it is removed, Jean Grey is able to infiltrate his mind and Banner transforms into an uncontrollable, destructive ‘Savage Hulk’. In this form, he battles Spider-Man at the DODC building in a fight that takes place within the building and on the outside of it. “This character was really fun for me because I had not done a Hulk before,” reflects production visual effects supervisor Jerome Chen. “At first you generally think of big, green and angry, but there’s actually quite a bit of lore that I had to learn. Kevin Feige was our oracle in his regard, where we could ask him ‘Okay, how green is he? What does he look like?’ and Kevin knew instantly. With this Hulk, we knew we had leeway to be a little different because he has been altered by the fact that Jean Grey was in him. We had a little bit of room to maneuver about changing coloration of the skin. I was thinking of something where his muscles were very defined and we see them firing and working as he moved and fought. I looked back at all the other Hulk movies and there s a lot of great simulation and dynamics and moving muscle, but here, I wanted it to really feel that he s like a weightlifter with almost no body fat.” ILM—led by visual effects supervisor Mark Bakowski and animation 
 
 ## IndieWire
 
@@ -294,53 +289,53 @@ Warning: This article contains spoilers for Dune: Part Three. When Anya Taylor-J
 
 ## Collider
 
-### James Bond and Dune Franchise Star Set for First-Ever TV Series at Hulu
-Sat, 19 Dec 2026 10:15:12 GMT — https://collider.com/hulu-series-heatwave-cast-lea-seydoux/
+### 10 Genuinely Perfect Thriller Movies, Ranked
+Sat, 19 Dec 2026 15:28:12 GMT — https://collider.com/perfect-thriller-movies-ranked/
 
-Hulu's line-up in 2026 has been packed with highlights. This includes one last outing for Sydney ( Ayo Edebiri ), Richie ( Ebon Moss-Bachrach ), and Carmy ( Jeremy Allen White ) in the fifth and final season of Christopher Storer 's The Bear ; the return of David Tennant 's dastardly Lord Tony Baddingham in the steamy adaptation of Rivals ; and a trip to London for the crime solvers of Only Murders in the Building .
+There’s nothing like a good thriller . It’s the type of movie that quickens the pulse and raises the hairs on the back of one’s neck. Whether a supernatural thriller, a crime thriller, a psychological thriller, or any of the other countless sub-genres, any quality film with the thriller distinction is designed to evoke chills . The really well done ones, well, they inspire goosebumps that can last a lifetime .
 
-### Say Goodbye to Chris Pratt and Denzel Washington’s Taylor Sheridan-Like Western
-Sat, 19 Dec 2026 10:00:12 GMT — https://collider.com/chris-pratt-western-magnificent-seven-leaving-tubi-january-2027/
+### ‘Avengers: Doomsday’ Officially Makes Box Office History With a Record-Breaking Debut
+Sat, 19 Dec 2026 15:00:12 GMT — https://collider.com/avengers-doomsday-box-office-biggest-domestic-opening-weekend-record/
 
-Chris Pratt is no stranger to franchises or sequels. He starred in several of them simultaneously only a few years ago, and is currently working on two — Super Mario Bros . and Garfield — at the same time. In a way, even the second season of his Prime Video series, The Terminal List , was a sequel. It was released four years after the first season. However, during the peak of his stardom around a decade ago, when he was headlining the Jurassic World , Guardians of the Galaxy , and LEGO Movie series, Pratt starred in another would-be franchise-starter that unfortunately didn't take off.
+Marvel could make a What If episode set in an alternate universe where Avengers: Doomsday received great reviews, because the movie is already setting box-office records despite mixed reactions from critics and audiences . Not only has this disappointing reception reportedly affected walk-in business this weekend, but it will also impact the film's legs. Movies with weaker audience scores — Doomsday received a worryingly low CinemaScore grade — tend to have a more difficult time in the long run. But with early numbers this high, Doomsday proves that Marvel's audience remains as loyal as ever. It boggles the mind to imagine how massive it could have been armed with the kind of support that Avengers: Endgame opened to.
 
-### Anya Taylor-Joy’s Very Twisted Psychological Thriller Is Streaming on Netflix
-Sat, 19 Dec 2026 09:40:12 GMT — https://collider.com/anya-taylor-joy-split-streaming-netflix-december-2026/
+### 10 Best Horror Movies About Real-Life Serial Killers, Ranked
+Sat, 19 Dec 2026 14:41:12 GMT — https://collider.com/horror-movies-real-serial-killers-best-ranked/
 
-The last few years have been relatively quiet for M. Night Shyamalan , who still holds his title as one of the greatest directors of all time. There aren’t many Hollywood filmmakers who do twists and shocking turns as well as Shyamalan, but that doesn’t make him immune from some box office and critical bombs. In 2010, Shyamalan helmed one of the most hated movies of all time in The Last Airbender , which was the first live-action adaptation of the beloved 2000s animated series, Avatar: The Last Airbender . Netflix has later taken the property and adapted it into live-action, with the third and final season set to be released sometime in 2027. Shyamalan last directed a movie with Trap , the 2024 thriller starring Josh Hartnett , but he’s returning to the big screen soon for his new movie, Remain , starring Jake Gyllenhaal .
+Plenty of horror films claim to be “based on true events”, but that doesn’t always mean there’s much truth behind them. Take The Blair Witch Project , for example. Daniel Myrick and Eduardo Sánchez’s groundbreaking found-footage horror follows three film students who venture into the Appalachian Mountains to document a local legend known as the Blair Witch. Its ingenious marketing campaign listed the actors as either “missing” or “deceased”, while a dedicated website featured fake police reports and documentary-style interviews, convincing plenty of people that what they were watching was actually real. Of course, it wasn’t (and we’re certainly not about to go looking for the Blair Witch ourselves). Elsewhere, films such as Paranormal Activity, Cannibal Holocaust and The Strangers have all played with the idea of being based on real events, despite having little more than a loose connection to reality.
 
-### ‘The Housemaid’ Author’s Twisted New Fantasy Thriller Is Officially Climbing the Charts
-Sat, 19 Dec 2026 09:20:12 GMT — https://collider.com/freida-mcfadden-the-witch-hardcover-fiction-bestseller/
+### ‘Landman’ Can Wait, Taylor Sheridan Has a New No. 1 Show on Streaming
+Sat, 19 Dec 2026 14:30:12 GMT — https://collider.com/taylor-sheridan-frisco-king-paramount-plus-number-1-streaming-debut/
 
-Julia Barlow has already lost her job and her apartment by the time she moves into Pemberton, her family’s old estate in rural Massachusetts. She tells herself she’s there to check on her grandmother, and for a little while the house seems like a decent place to figure out what she’s going to do next. Then the grandfather clock starts stopping at 3:41 a.m. every night , and someone outside her bedroom door keeps crying for help .
+If there's anyone who can go up against Avengers: Doomsday and Dune: Part Three , it's Taylor Sheridan . While the two tentpoles are taking the domestic box office to record-breaking heights, Sheridan's loyal audience made sure to tune in to his latest series. The new show wraps up a typically crowded year for Sheridan, who continues to work at an impressive pace at Paramount+ even though he is poised to switch studios.
 
-### Apple TV’s ‘Black Mirror’ Replacement Officially Returns to Streaming Charts
-Sat, 19 Dec 2026 09:00:12 GMT — https://collider.com/severance-streaming-hit-apple-tv-december-2026/
+### 5 Thriller Shows That Are Even Better Than the Books, Ranked
+Sat, 19 Dec 2026 14:02:12 GMT — https://collider.com/thriller-shows-better-than-books-ranked/
 
-Apple TV continues to cement its reputation as the go-to streamer for sci-fi shows. From the mind-bending Dark Matter and the history-altering For All Mankind to an adaptation of Hugh Howey 's trilogy of Silo novels and Breaking Bad creator Vince Gilligan 's Pluribus , there isn't just the best collection of sci-fi shows on Apple TV ; there's also the most eclectic mix of sci-fi styles, ranging from grounded sci-fi to the farthest-stretching space tales.
+Thriller books are more difficult to adapt for TV than they might seem. On the page, the tension often lives inside a character's head, in the paranoid thoughts and second guesses readers get to share. Put that same story on screen, and all of that inner noise disappears. That can leave even the most brilliant of plots feeling thin, rushed, or just underwhelming. This is also why so many thriller adaptations end up feeling like watered-down versions of the book.
 
-### 21 Years Later, No Batman Movie Has Ever Topped This Iconic Quote
-Sat, 19 Dec 2026 08:07:22 GMT — https://collider.com/batman-begins-michael-caine-alfred-best-quote/
+### ‘The Incredibles’ Director’s New Sci-Fi Detective Movie Is Officially a Netflix Streaming Hit
+Sat, 19 Dec 2026 14:00:12 GMT — https://collider.com/netflix-ray-gunn-brad-bird-animated-sci-fi-movie-streaming-debut/
 
-Batman is a character who's been brought to life by different actors over the years, but no version has been as iconic as Christopher Nolan 's. Nolan took a more grounded approach to Batman , exploring the forces that drove Bruce Wayne to pick up his cape and cowl and showcase how a superhero would operate in the real world. The result worked for good (Nolan was able to leverage his Batman clout into making movies like Interstellar and The Odyssey ) and ill (many studios tried to stuff other heroes into the "grim and gritty" box without understanding that Batman's one of the few characters that can make it work.)
+It takes courage to counter-program against two surefire mega-hits, but that's what Netflix is doing this week with a new animated offering that's seemingly targeted at a similar demographic. The movie is going up against not only competition on the streamer but also the big-ticket tentpoles Avengers: Doomsday and Dune: Part Three . Combined, the two theatrical releases are poised to generate more than $500 million at the domestic box office this weekend. Meanwhile, those who chose to stay at home are tuning into the new Netflix film, which is going up against a word-of-mouth sensation and an original comedy, both of which debuted a week ago.
 
-### This 3-Part Space Opera Is the Perfect ‘Godfather’ Replacement
-Sat, 19 Dec 2026 05:22:12 GMT — https://collider.com/dune-part-3-trilogy-perfect-better-than-godfather/
+### 8 Classic Adventure Books That Are Still Perfect From Start to Finish
+Sat, 19 Dec 2026 13:46:12 GMT — https://collider.com/classic-adventure-books-perfect-start-to-finish/
 
-Dune: Part Three is one of the big success stories of this month, bringing Denis Villeneuve’s trilogy to a breathtaking conclusion as it delights theater audiences across the world. So, how did it succeed in sticking the landing when so many other sagas run out of steam by the final chapter? The answer could be that, while Dune is undoubtedly a science fiction classic, it borrows the key tenets of classic gangster movies like The Godfather . Arrakis may seem a million miles from New York, but Paul Atreides ( Timothée Chalamet ) had a rise to power worthy of a Mafia don.
+A treasure map is a dangerous thing to leave lying around an inn. So is a fortune buried on a mysterious island, a gentleman's outrageous wager, or an invitation to recover a kingdom from a dragon. The best adventure stories have a wonderful talent for making terrible decisions sound irresistible. Their heroes leave home expecting excitement and discover that survival involves considerably more discomfort, betrayal, and emotional damage than the original invitation suggested.
 
-### Forget 'The Dark Knight,' HBO Max's Near-Perfect Thriller Is the Perfect Replacement
-Sat, 19 Dec 2026 05:08:12 GMT — https://collider.com/batman-knightfall-part-1-dark-knight-hbo-max-streaming-hit-december-2026/
+### Harrison Ford’s Big-Budget Sci-Fi Adaptation Is Being Cut From Free Streaming
+Sat, 19 Dec 2026 13:45:12 GMT — https://collider.com/harrison-ford-sci-fi-enders-game-leaving-tubi-january-2027/
 
-Streaming now on HBO Max is the first chapter of a long-awaited adaptation of one of the best, most seminal, and iconic Batman comic book storylines of all time: Batman: Knightfall - Part 1: Knightfall , the first of a three-part animated trilogy adapting the iconic Knightfall storyline event that ran across DC's Batman books from 1993 to 1994. Knightfall marked the first major storyline involving the then-new villain Bane, who did what no other supervillain ever could : break the Batman. Knightfall: Part 1 quickly became the No. 1 movie on HBO Max shortly after its streaming debut, and it's easy to see why: It's easily the best Batman movie in years, and the perfect replacement for Christopher Nolan's Dark Knight trilogy.
+During the heyday of young-adult adaptations on the big screen, the landscape was flooded with movie after movie based on books from a variety of genres, from fantasy to sci-fi. While the Harry Potter franchise and the Twilight Saga led the way, The Hunger Games series wasn't far behind. There were, however, several would-be franchises that didn't take off. Movies like the entirely unrelated The 5th Wave and I Am Number Four couldn't secure sequels, nor could the poorly received Artemis Fowl adaptation. Another movie in this category is a sci-fi adaptation that is currently streaming for free in the United States, but only for a little while longer.
 
-### This Novel Spin on ‘A Christmas Carol’ Shifts the Focus From Scrooge to Marley
-Sat, 19 Dec 2026 05:05:12 GMT — https://collider.com/jacob-t-marley-a-christmas-carol-companion-book/
+### Jon Snow Returns to Westeros in a New ‘Game of Thrones’ Release in 2027
+Sat, 19 Dec 2026 13:30:12 GMT — https://collider.com/game-of-thrones-jon-snow-return-2027-war-for-westeros/
 
-With the holidays in full swing and nearly upon us, many are likely revisiting Charles Dickens ' A Christmas Carol . Whether you've gone back to the novella or have tuned into one of its many adaptations, the timeless tale about the old miser of 19th-century London continues to captivate hearts and minds nearly two centuries later.
+Game of Thrones fans have a lot to be excited about as the page turns to 2027. At the start of 2026, HBO released the debut season of A Knight of the Seven Kingdoms , and the studio has already announced that Season 2 will be released in February. Over the summer, HBO also brought back House of the Dragon for its third season, and while it has been renewed for Season 4, it likely won’t be released until 2028 as production ramps up in 2027. It was confirmed earlier this year that Warner Bros. is developing a live-action Game of Thrones movie centered around Aegon’s Conquest, but the movie isn’t coming to theaters until the summer of 2029 .
 
-### Forget 'Sicario,' Taylor Sheridan's Western Is a Masterpiece From Start to Finish
-Sat, 19 Dec 2026 04:59:12 GMT — https://collider.com/taylor-sheridan-hell-or-high-water-sicario-streaming-hbo-max-january-2026/
+### The 10 Best YouTubers of All Time, Ranked
+Sat, 19 Dec 2026 13:27:12 GMT — https://collider.com/best-youtubers-all-time-ranked/
 
-2015’s Sicario was a global hit that brought Hollywood’s attention to screenwriter Taylor Sheridan , the future TV maestro behind Yellowstone and Tulsa King . However, the film that followed it, 2016’s Hell or High Water , is the finest testament to his abilities. The story of two brothers ( Ben Foster and Chris Pine ) who go on a spree of bank robberies featured all the elements that would become trademarks of Sheridan’s storytelling, combined with incredible performances from the leads as well as co-star Jeff Bridges .
+Movies and TV shows are great, but in the current day and age, they aren't nearly as popular as they once were. This is because of YouTube and other free platforms where fans can log on and watch real people record their daily lives, or them playing video games, or other crazy ideas. This platform is bigger than anything else, and the youth today have become completely enamoured with this style of storytelling.
 

@@ -1,6 +1,31 @@
-# Games — harvested 2026-12-19T10:18:39.356Z
+# Games — harvested 2026-12-19T15:36:06.796Z
 
 ## Eurogamer
+
+### Call of Duty: Modern Warfare 4 is free to play this weekend, including the full DMZ mode
+Sat, 19 Dec 2026 15:20:50 +0000 — https://www.eurogamer.net/call-of-duty-modern-warfare-4-free-trial-weekend-dmz
+
+Call of Duty: Modern Warfare 4 is free to play from now until 21st December. Read more
+
+### Halo is finally getting a movie, and Fallout's producers are making a Warcraft TV series, as Xbox expands its Skydance deal
+Sat, 19 Dec 2026 13:02:40 +0000 — https://www.eurogamer.net/halo-movie-warcraft-tv-series-skydance-xbox
+
+Halo is getting its first feature film and Warcraft is being turned into a TV series as part of an expanded partnership between Xbox and Skydance. Read more
+
+### An Outlast movie is once again in the works
+Sat, 19 Dec 2026 12:05:00 +0000 — https://www.eurogamer.net/outlast-movie-neon-jt-petty
+
+An Outlast movie is in the works with JT Petty, who wrote the games, writing the script. Read more
+
+### RGG Studio boss says it would be "fine" if Like a Dragon's growing female fanbase disappeared
+Sat, 19 Dec 2026 11:33:50 +0000 — https://www.eurogamer.net/like-a-dragon-rgg-yokoyama-female-fans
+
+RGG Studio head Masayoshi Yokoyama has said he won't change the Like a Dragon series to cater to its growing number of female fans, and that it would be "fine" if they all left. Read more
+
+### What we've been playing - "I liked the talking frogs"
+Sat, 19 Dec 2026 10:39:10 +0000 — https://www.eurogamer.net/what-weve-been-playing-i-liked-the-talking-frogs
+
+Hello and welcome back to our regular feature where we get together for a natter about the games we've been playing this week. Read more
 
 ### BioShock co-creator Ken Levine reckons AI can remove "incredibly tedious steps" of game dev, but is less interested in the tech as a creative tool
 Fri, 18 Dec 2026 20:01:20 +0000 — https://www.eurogamer.net/bioshock-ken-levine-ai-remove-tedious-steps
@@ -37,32 +62,12 @@ Fri, 18 Dec 2026 15:03:10 +0000 — https://www.eurogamer.net/007-first-light-se
 
 007 First Light is officially getting a sequel, with Hitman developer IO Interactive kept on board by James Bond license holder Amazon MGM Studios. Read more
 
-### Guild Wars 3's fourth and final playable species has been revealed, and it's an entirely new addition to the series
-Fri, 18 Dec 2026 09:17:10 +0000 — https://www.eurogamer.net/guild-wars-3-fourth-species-revealed-vahti
-
-The fourth and final playable species coming to Guild Wars 3 at launch has been revealed, as the build up to the upcoming MMO has started to pick up steam. Read more
-
-### Following the reveal of Injustice 3, fighting game players are reminiscing about the series' best - and wackiest - moments
-Thu, 17 Dec 2026 17:27:30 +0000 — https://www.eurogamer.net/injustice-3-fighting-game-players-look-back-at-series
-
-One of the biggest reveals during The Game Awards 2026 was, of course, Injustice 3 , with NetherRealm chief creative officer Ed Boon walking on stage and giving the world the first official look at the studio's next DC fighter. In the wake of this announcement, fighting game fans are looking back at the series' most wild and madcap moments. Read more
-
-### Clutch is a triple-threat: three racing games in one eccentric, story-led, open-world racing game - but is that enough to stand out from the pack?
-Thu, 17 Dec 2026 17:00:00 +0000 — https://www.eurogamer.net/clutch-forza-horizon-devs-preview
-
-Clutch is bringing story to racing games. I'd say it's bringing story back to racing games but I'm scratching my head to remember any racing games with stories in. The Need for Speed series, maybe? They had some bad ones. But Maverick Games - a studio founded by Forza Horizon developers - has recognised a hole in racing games for a good story and made an open-world story-led game to fill it. "One of the biggest requests from [the Forza] community was to go big on narrative, to give them something to emotionally care about," Maverick co-founder and game director Mike Brown tells me at a Clutch preview event. "It was a constant, constant ask. And it was something that was never going to happen on Forza." Read more
-
-### Surprising no one, GTA 6 had the biggest video game launch in US history - and it lifted up every other segment of the industry along with it, too
-Thu, 17 Dec 2026 14:00:00 +0000 — https://www.eurogamer.net/grand-theft-auto-6-biggest-launch-in-us-history-circana-november-report
-
-Grand Theft Auto 6 was not only the best-selling video in the US in November 2026 - and the best-selling title released in 2026 altogether - it also broke industry records by claiming the biggest video game launch in US history , based on dollar sales. Read more
-
-### GTA 6's Lucia Caminos shows us there is no one way to be Latina
-Thu, 17 Dec 2026 13:29:40 +0000 — https://www.eurogamer.net/gta-6-lucia-caminos-no-one-way-to-be-latina
-
-Lucia Caminos is the grand star of Grand Theft Auto 6 . Even when I'm not playing as her, she can't escape Jason Duval's &ndash; and, by proxy, my own &ndash; thoughts. In the early hours of the game I play as her partner Jason, for instance, and as him, I fix the stairs for Lucia. I ponder what colour I think Lucia would like the room to be painted. (My answer is pink. I think she would definitely like the pink.) I make Jason work out, so he'll be in good shape for Lucia. Each time I drink a coffee, I place the empty mug carefully in the sink, because I think Lucia would be happier if the house is cleaner when she arrives home. She is present in every action and every press of a button &ndash; even here, when she's not yet fully playable in the game. Read more
-
 ## GamesIndustry.biz
+
+### Xbox partners with Skydance for Halo movie and Warcraft TV series
+Sat, 19 Dec 2026 12:23:20 +0000 — https://www.gamesindustry.biz/xbox-partners-with-skydance-for-halo-movie-and-warcraft-tv-series
+
+Xbox has announced a deal with Skydance to produce a Halo feature film and a Warcraft TV series, extending a previous relationship that has delivered the two hit Minecraft movies and will see the release of the first Call of Duty movie in 2028. Read more
 
 ### GTA 6 helps boost UK retail sales index by 0.3% in November, ONS reports
 Fri, 18 Dec 2026 15:12:30 +0000 — https://www.gamesindustry.biz/gta-6-helps-boost-uk-retail-sales-index-by-03-in-november-ons-reports
@@ -94,31 +99,16 @@ Thu, 17 Dec 2026 17:51:10 +0000 — https://www.gamesindustry.biz/gta-6-stole-th
 
 The analytics firm Ampere Analysis has conducted a study of the games that players switched over from to play Grand Theft Auto 6 on its launch in November. Read more
 
-### GTA 6 tops Newzoo's November console revenue and MAU charts after 12 days on sale
-Thu, 17 Dec 2026 15:02:00 +0000 — https://www.gamesindustry.biz/gta-6-tops-newzoos-november-console-revenue-and-mau-charts-after-12-days-on-sale
-
-Grand Theft Auto 6 topped Newzoo's console revenue and MAU charts for November after just 12 days on sale. Read more
-
-### GTA 6 and Ocarina of Time boost US video game spending 31% to $7.14bn in November 2026
-Thu, 17 Dec 2026 14:00:00 +0000 — https://www.gamesindustry.biz/gta-6-and-ocarina-of-time-boost-us-video-game-spending-31-to-714bn-in-november-2026
-
-Grand Theft Auto 6 and The Legend of Zelda: Ocarina of Time remake drove US video game spending, rising 31% to a November record of $7.14 billion. Read more
-
-### The 11 biggest games industry stories of 2026 | Year in Review
-Thu, 17 Dec 2026 11:54:00 +0000 — https://www.gamesindustry.biz/the-11-biggest-games-industry-stories-of-2026-year-in-review
-
-This week, GamesIndustry.biz is looking back over an eventful 2026, which saw continued cutbacks at some of the world's biggest game companies, set against the blossoming of indie publishers and the rise of the Godot open-source engine, crowned by the record-breaking release of GTA 6. Read more
-
-### GameMaker announces layoffs to provide a "more sustainable future" for its cross-platform engine
-Thu, 17 Dec 2026 11:21:50 +0000 — https://www.gamesindustry.biz/gamemaker-announces-layoffs-to-provide-a-more-sustainable-future-for-its-cross-platform-engine
-
-Cross-platform game engine GameMaker has announced changes to its business model, resulting in an unspecified number of layoffs. Read more
-
 ## VG247
 
 _Nothing in the last 48 hours._
 
 ## Push Square
+
+### Guide: These 9+ PS5 & PS Plus Games Are Coming Out Next Week (21st-27th December)
+Sat, 19 Dec 2026 12:00:00 GMT — https://www.pushsquare.com/guides/these-9plus-ps5-and-ps-plus-games-are-coming-out-next-week-21st-27th-december
+
+DungeonBox! Merge Match March! Creature Kitchen! Next week is the final week before Xmas, so you’d expect the PS Store to take a break. And it is – kinda. There are a few new titles making their way out, but the highlight is probably the remaining PS Plus Extra additions for subscribers in the UK, USA, and Japan. Read the full article on pushsquare.com
 
 ### Talking Point: What Are You Playing This Weekend? - Issue 663
 Sat, 19 Dec 2026 00:00:00 GMT — https://www.pushsquare.com/features/talking-point-what-are-you-playing-this-weekend-issue-663
@@ -174,11 +164,6 @@ Thu, 17 Dec 2026 20:00:00 GMT — https://www.pushsquare.com/news/2026/12/sony-c
 Thu, 17 Dec 2026 18:30:00 GMT — https://www.pushsquare.com/news/2026/12/there-has-to-be-something-special-sony-ceo-seems-open-minded-but-sceptical-of-ai
 
 "People are drawn to the stories of the artists". Sony is increasingly positioning itself as an entertainment company, and you’d hope it would understand the importance of human creativity as a result. In an insightful investors interview with Mizuho Securities analyst Yasuo Nakane, CEO Hiroki Totoki seemed open-minded about the potential of AI – but also sceptical at the same time. Read the full article on pushsquare.com
-
-### We Don t Need to Push a Generational Transition : PS6 in 2027 Looking Unlikely, as Sony CEO Speaks
-Thu, 17 Dec 2026 18:00:00 GMT — https://www.pushsquare.com/news/2026/12/we-dont-need-to-push-a-generational-transition-ps6-in-2027-looking-unlikely-as-sony-ceo-speaks
-
-"PS5 is doing very well". If you believe everything Sony CEO Hiroki Totoki is saying during a new investor interview , then there’s very little chance of the PS6 releasing next year. Speaking with analyst Yasuo Nakane from Mizuho Securities, the suit explained that PlayStation does not need to chase “hardware penetration”, as the PS5 has already sold over 100 million units . Read the full article on pushsquare.com
 
 ## Game Developer
 
@@ -276,57 +261,72 @@ We’d like to take players’ feedback into account as we consider what to do" 
 
 ## Polygon
 
-### 'Avengers: Doomsday’s Stark Solutions Easter Egg Goes Back to ’90s Marvel Comics
-Sat, 19 Dec 2026 10:00:17 GMT — https://www.polygon.com/avengers-doomsday-stark-solutions-ending-explained-marvel-comics-history/
+### Jujutsu Kaisen Season 4 Teases Its Release Month With Flashy New Trailer
+Sat, 19 Dec 2026 15:13:19 GMT — https://www.polygon.com/jujutsu-kaisen-season-4-release-date/
 
-Avengers: Doomsday is finally out in theaters. The age of frenzied speculation has ended. Now we get to pick apart every stray detail for clues about what happened, what's next, and what it could mean for the future of the Marvel Cinematic Universe. Doomsday in particular ends as Infinity War did, at a halfway point that leads into next year's Avengers: Secret Wars . That will be the end of what's been called the MCU's " Multiverse Saga ," and at least a partial reboot has effectively been teased for 2028. The ending of Doomsday includes a particular scene that's gotten people talking, with a new multiversal variant of a popular character. That, in turn, draws upon a long-running facet of Marvel Comics continuity.
+Jump Festa 2027 is taking place in Japan this weekend, so we're getting a lot of anime news. That includes a new trailer for Jujutsu Kaisen , which confirmed that The Culling Game Part 2 will premiere next October. There's already a lot of hype for it too, as the trailer has accrued over 5 million views in less than 12 hours.
 
-### Deep Impact is better than Armageddon, and it's streaming for free on Tubi
-Sat, 19 Dec 2026 09:04:17 GMT — https://www.polygon.com/deep-impact-free-streaming-tubi/
+### Crimson Desert Franchise Could Expand Beyond Games Says Insider
+Sat, 19 Dec 2026 15:00:17 GMT — https://www.polygon.com/crimson-desert-sequel-future/
 
-The release of both Avengers: Doomsday and Dune: Part Three on Dec. 18 promises to make this the biggest weekend in box office history . The potential for a double feature has been dubbed "Dunesday," a riff on the surprise success of the combination of Barbie and Oppenheimer as "Barbenheimer" in 2023. But the dueling sci-fi blockbusters have more in common with the summer of 1998, when two movies with nearly identical plots battled it out for apocalyptic dominance.
+The team at Pearl Abyss has spent much of 2026 expanding the already-epic scale they debuted in Crimson Desert in March. The South Korean team has pushed out a steady stream of updates since the March 19 launch date, including new story content, dialogue, cutscenes, and gameplay features. No one was surprised when the studio nabbed a Game Awards nomination for Best Community Support, and fewer were surprised when it won earlier in December . But the developer may have even bigger ambitions for the open-world adventure.
 
-### When Will 'Avengers: Doomsday' Come to Disney Plus Streaming, Blu-ray, and DVD?
-Sat, 19 Dec 2026 08:00:16 GMT — https://www.polygon.com/avengers-doomsday-movie-streaming-release-date-vod-disney-plus/
+### Halo Movie, Warcraft Show Are On The Way From Xbox And Skydance
+Sat, 19 Dec 2026 14:39:15 GMT — https://www.polygon.com/halo-movie-warcraft-show/
 
-Robert Downey Jr. returns to the Marvel Cinematic Universe in Avengers: Doomsday , this time putting aside the Iron Man armor and donning the mask of Doctor Victor von Doom. The brilliant scientist and dark sorcerer faces heroes from throughout the Marvel multiverse in a blockbuster crossover packed with star power and huge fight scenes. If you’ve prepared by revisiting all the films on the Disney Plus Doomsday watchlist , you might be wondering when you’ll be able to see the Avengers assemble at home. Here’s our best guess for when Avengers: Doomsday will be available to purchase digitally and physically, and when it will hit streaming.
+It has been reported for a while that Xbox wants to expand its franchises into TV and film more aggressively, and a new announcement offers a first step towards that. We've learned that Xbox is partnering with Skydance and Kilter Films on some new adaptations based on the Halo and Warcraft franchises. More specifically, a Halo movie and Warcraft TV show are in the works.
 
-### 9 Returning X-Men Movie Characters in 'Avengers: Doomsday,' Ranked From Wasted to Worth the Wait
-Sat, 19 Dec 2026 05:00:18 GMT — https://www.polygon.com/avengers-doomsday-best-x-men-cameos-ranked/
+### Amber Glenn is serious about Magic: The Gathering | Shelf Quest
+Sat, 19 Dec 2026 14:36:21 GMT — https://www.polygon.com/video/amber-glenn-is-serious-about-magic-the-gathering-shelf-quest/
 
-Marvel movie fandom didn’t begin with the Marvel Cinematic Universe . Eight years before Iron Man , the first X-Men movie was a huge success in its own right, earning nearly $300 million (which was a big win at the time). This film, with the combined (and even greater) success of Sam Raimi’s Spider-Man in 2002, firmly established Marvel superheroes as big-screen icons .
+Team USA figure skater and Dancing With the Stars finalist Amber Glenn finally has time to play video games. After a childhood spent competing at the highest level, she just bought a gaming PC and she's sitting down to play.
 
-### Every Marvel Character Doctor Doom Captures in 'Avengers: Doomsday'
-Sat, 19 Dec 2026 04:00:17 GMT — https://www.polygon.com/avengers-doomsday-doom-trophy-room-explained-secret-wars/
+### 5 Best Team-Ups in 'Avengers: Doomsday,' Ranked
+Sat, 19 Dec 2026 14:00:17 GMT — https://www.polygon.com/5-best-team-ups-in-avengers-doomsday/
 
-Avengers: Doomsday has an enormous cast, bringing together heroes from every corner of Earth-616 along with the Fantastic Four and the mutants from 20th Century Fox’s X-Men series. But with the fate of the entire multiverse at stake, there needed to be some excuse for why there weren’t even more heroes involved in the fight against Doctor Victor von Doom (Robert Downey Jr.). The idea directors Anthony Russo and Joe Russo and writers Stephen McFeely and Michael Waldron came up with gives Doom the chance to really show off, and it will have big implications for the events of the film’s sequel, Avengers: Secret Wars . Here’s everything you need to know about how Doom dealt with Marvel’s greatest heroes.
+One of the big thrills of Avengers movies — particularly Avengers movies with additional teams beyond just the Avengers — is the interesting team-ups of disparate Marvel characters. In Avengers: Infinity War , Thor (Chris Hemsworth) teaming up with the Guardians of the Galaxy created a really fun dynamic that both advanced the plot and led to truly hilarious moments. In Avengers: Endgame , Bruce Banner (Mark Ruffalo) having a conversation with the Ancient One (Tilda Swinton) about the nature of the Infinity Stones and their importance to the universe was a really fascinating way to drop some much-needed exposition. And for Avengers: Doomsday , directors Joe and Anthony Russo use the convergence of three different Marvel universes to create some fantastic interactions .
 
-### 5 Perfect PS Vita Games That Slipped Out of Everyone’s Memory
-Sat, 19 Dec 2026 04:00:17 GMT — https://www.polygon.com/forgotten-ps-vita-games/
+### Quentin Tarantino’s Most Iconic Movie Is About to Disappear From Streaming
+Sat, 19 Dec 2026 13:45:16 GMT — https://www.polygon.com/pulp-fiction-leaving-paramount-plus-december-2026/
 
-The PlayStation Vita is a bittersweet story in gaming. Sony's powerful little handheld could achieve graphics rivaling the PS3 and Xbox 360. It also came equipped with motion sensors, a camera, a microphone, online capability, a touchscreen in front, and a touchpad in back. Unfortunately, it never quite took off the way that the Nintendo Switch , Game Boy, or other portable systems did. While the reasons vary, the result was the same. The studio largely abandoned the Vita after just a few years. This failure affected not only the system itself, but also its library.
+If you've been meaning to revisit the movie that made Quentin Tarantino a household name, the clock is ticking. Pulp Fiction is scheduled to leave Paramount Plus on Dec. 31, giving subscribers a little over a week to watch it before it exits the service.
 
-### Every Officially Confirmed Marvel Movie and TV Show Coming Through 2029
-Sat, 19 Dec 2026 01:01:28 GMT — https://www.polygon.com/marvel-mcu-movies-tv-releases-2026-upcoming-releases/
+### The Star Wars Sequel Trilogy Officially Returns in 2027, but There’s a Catch
+Sat, 19 Dec 2026 13:00:17 GMT — https://www.polygon.com/star-wars-sequel-trilogy-returns-2027-the-legacy-of-skywalker/
 
-The Marvel Cinematic Universe has never been more unpredictable. After a handful of duds, including The Marvels , Ant-Man and the Wasp: Quantumania , and Captain America: Brave New World , Marvel Studios is rethinking how it rolls out new movies and TV shows. While Marvel is riding high on the success of billion-dollar movies like Deadpool & Wolverine and Spider-Man: Brand New Day , it's slowed its release pace considerably in recent years.
+When Disney’s Star Wars sequel trilogy kicked off in 2015 with The Force Awakens , there was renewed hope that the House of Mouse knew exactly what it was doing with the franchise's next era. The result, however, quickly proved otherwise, as the next two movies, The Last Jedi and The Rise of Skywalker , underwent feverish changes in direction and directors.
 
-### Steam Players Can Officially Claim a Cozy Sim for Free Before 2027
-Sat, 19 Dec 2026 01:00:17 GMT — https://www.polygon.com/steam-holiday-express-train-simulator-free-december-2026/
+### 'Pluribus' Season 2 Will 'Reward Everybody's Patience,' Creator Says
+Sat, 19 Dec 2026 12:30:16 GMT — https://www.polygon.com/pluribus-season-2-update-vince-gilligan-apple-tv/
 
-As December comes to a close, many are spending more time than usual at home with family and friends to celebrate the holidays — and with that comes more opportunities to game . As the season winds down, Steam is offering its PC and Steam Deck users a chance to claim a cozy 2013 holiday sim for free — but you need to act fast, because the limited-time offer is only available until Jan. 4, 2027.
+Recently, Vince Gilligan joined Polygon for a conversation about “Paper Hearts,” a 1996 episode of The X-Files he wrote well before he became a household name as the creator of Breaking Bad and Better Call Saul . While talking with him, we couldn’t help but ask for an update on Pluribus , his Apple TV show which is currently filming season 2.
 
-### 26 Marvel Heroes ‘Avengers: Doomsday’ Left on the Sidelines
-Sat, 19 Dec 2026 01:00:17 GMT — https://www.polygon.com/avengers-doomsday-missing-marvel-characters/
+### Nintendo Finally Cracks Down on Slop as Professor Layton Embraces It
+Sat, 19 Dec 2026 12:00:17 GMT — https://www.polygon.com/switchboard-nintendo-eshop-ai-slop-professor-layton/
 
-Avengers: Doomsday manages to cram an absurd number of heroes, variants, and Fox-era ringers into a single multiversal meat grinder, with Robert Downey Jr.’s Doctor Doom at the center of it all. Yet despite the extended cast, which includes everyone from James Marsden’s Cyclops to Paul Rudd’s Ant-Man, it’s not hard to see a number of cracks in the call sheet.
+Switchboard is Polygon's weekly newsletter for all things Nintendo, sent on Thursdays and published on the site on Saturdays. You can subscribe here .
 
-### 10 New Movies to Watch This Weekend on Netflix, Prime Video, and Hulu (December 18 – 20)
-Fri, 18 Dec 2026 22:00:18 GMT — https://www.polygon.com/new-movies-streaming-this-weekend-netflix-december-18-20/
+### 26 Years Later, Charlie Brown's Final Quote Is Still a Comic Strip Classic
+Sat, 19 Dec 2026 11:07:16 GMT — https://www.polygon.com/charlie-brown-final-peanuts-line-explained/
 
-Happy weekend! Dunesday ( Pughsday? ) is here. We’re sending our strength and our best wishes to all theater workers this weekend ; it’s going to be crazy. Be sure to follow up on our coverage of both films. We’ve already published reviews, post-credits guides , and opinion pieces, and will continue to do so in the coming weeks as we decompress from over five hours of blockbuster filmmaking.
+Charles Schulz's retirement took the world by surprise. After a period of failing health, Schulz announced on Dec. 14, 1999, that he would end Peanuts . He could no longer see clearly and had been diagnosed with colon cancer. He needed to focus on his health. As a result, Peanuts came to a relatively sudden end nine weeks, after newspapers had worked through Schulz's existing backlog.
 
 ## PC Gamer
+
+### Doom's game director thinks there's still potential in the series' current design philosophy: 'There's definitely another one in there for sure, probably two or six'
+Sat, 19 Dec 2026 13:52:23 +0000 — https://www.pcgamer.com/games/fps/dooms-game-director-thinks-theres-still-potential-in-the-series-current-design-philosophy-theres-definitely-another-one-in-there-for-sure-probably-two-or-six/
+
+I've thoroughly enjoyed the way id Software has approached the last few Doom games, bringing a Mario-esque inventiveness to reworking the fundamentals of blasting the innards out of demons. I appreciate how Doom Eternal and Doom: The Dark Ages riff on the 2016 reboot in very different ways, as well as the mini reinvention that defined the The Dark Ages' Revelations DLC. Id Software recently announced it is working on a game, and there's been speculation over whether the studio would continue making Doom or switch focus to something else, like a new Quake game or a completely different project. Thus far, id Software hasn't confirmed one way or the other, but Doom's game director Hugo Martin does believe that Doom still has potential to mine. Speaking to IGN , Martin was asked whether he still thinks there's mileage in his current directorial approach after three Doom games, to which he responded "100%. I've talked about this on my stream." Martin went on to explain that he had "multiple" ideas about what a new Doom game might look like. "[There are] two specifically that come to mind. But one in particular, absolutely. Yeah. Another iteration on a new combat loop inside of the Doom universe. We have something in mind in particular, and we've talked about it on stream, different ways we could approach it now because we did the high-flying stuff, we did the run-and-gun, the jump-and-shoot, the stand-and-fight. There's definitely another one in there for sure, probably two or six
+
+### Four years since it left early access, popular survival sim Raft is getting its first expansion
+Sat, 19 Dec 2026 12:16:41 +0000 — https://www.pcgamer.com/games/survival-crafting/four-years-since-it-left-early-access-popular-survival-sim-raft-is-getting-its-first-expansion/
+
+Over four years since it launched out of Steam early access, popular survival sim Raft is getting an expansion. Simply titled Raft: The Deep, the DLC will see players venture further beneath the waves, exploring the ocean floor and strange underwater facilities in Raft's post-apocalyptic world. Developer Redbeet Interactive announced the expansion with a short trailer, showing a group of survivors descending into the depths inside a diving bell and exploring new subaquatic biomes. "Let the diving bell submerse you and take you to waters filled with untold tales, perilous puzzles, and the sunken ruins of a hopeful past," the studio teased in a Steam post . Redbeet has been very quiet since the 1.0 launch of Raft in 2022, with The Deep representing the studio's first major announcement in that time. There seems to be no underlying reason for this, apart from the fact that Redbeet is a very small studio. But it is unusual relative to Raft's popularity. At the time of writing, Raft has over 14,000 Steam concurrents according to SteamDB. While significantly lower than its 1.0 launch, is still impressive for a game that's been virtually radio silent for years. I'm curious about how Raft's underwater adventure will fare compared to the dedicated subaquatic exploration of Subnautica 2 . Raft does feature some underwater exploration already, but I wouldn't say it's where the game is at its strongest, so it'll be interesting to see how the DLC expands and refines this. At the very leas
+
+### Vampire Survivors dev surprise launches a party game where you throw rocks as each other, and it's free until Sunday
+Sat, 19 Dec 2026 11:00:27 +0000 — https://www.pcgamer.com/games/vampire-survivors-dev-surprise-launches-a-party-game-where-you-throw-rocks-as-each-other-and-its-free-until-sunday/
+
+Vampire Survivors developer poncle has an early Christmas gift for players—a madcap multiplayer party game all about throwing stuff at one another, and it's free over the weekend. Dropping unexpectedly from Steam's rafters on Friday, Vampire Party is a couch-competitive party game in which up to four players battle brawl by proxy through chucking objects. Any object that litters the battlefield can be used, from garlic-shaped rocks to explosive rockets. The 18 playable characters also have special weapons and can even use other opponents as projectiles. In a Steam post , poncle explained the origins of this peculiar spinoff: "As a fan of local and multiplayer couch co-op games, I've been wanting to make something like Vampire Party for over 20 years" the developer wrote, citing PS1 party games like Crash Bash and Poy Poy as inspirations. Vampire Party started out as an experiment at the studio. But it was seemingly placed to one side as poncle focussed on bigger projects like Vampire Crawlers . The developer has grown enormously since the release of Vampire Survivors back in 2022. Having opened numerous satellite studios in countries like Italy and Japan, poncle had over 15 projects on the go as of April this year (including DLC and updates) as of April this year. At some point, poncle retrieved Vampire Party from the prototype bin and handed it to one of these studios. "Over the years we've accumulated quite a few prototypes and rogue projects," poncle explained. "With sever
 
 ### Dean Hall has a new submarine management game out, and a new games store to launch it on
 Sat, 19 Dec 2026 00:11:02 +0000 — https://www.pcgamer.com/games/survival-crafting/dean-hall-has-a-new-submarine-management-game-out-and-a-new-games-platform-to-launch-it-on/
@@ -373,22 +373,12 @@ Fri, 18 Dec 2026 16:11:57 +0000 — https://www.pcgamer.com/games/rpg/queens-dom
 
 It's remarkable that, in the avalanche of games during the run-up to Grand Theft Auto 6 , one that stood out the most is a game nobody was talking about beforehand. That game is Queen's Domain, a lo-fi RPG throwback made by just two developers that sneaked onto Steam right at the end of October. Queen's Domain couldn't have arrived at a less ideal time, yet it captured the imaginations of players and the PC Gamer crew alike. That widespread fascination has converted into financial success for developer Freshly Baked Games, which just announced that Queen's domain has sold half a million copies. "We're dropping by to celebrate a major milestone with you," Freshly Baked Games said in a short but sweet Steam post. "We've officially sold 500,000 copies! Thank you so much for your support!" The announcement was accompanied by an 'accolades trailer', with Freshly Baked Games showing off all its lofty review scores." As for why Queen's Domain has stolen players' hearts, it's basically a giant fantasy rabbit hole that you go tumbling and tumbling and tumbling down, its strange, lo-fi world crammed with secrets, shortcuts, alternate pathways all connecting countless places to explore. It's a feature that PC Gamer's Ted Litchfield highlighted in his Queen's Domain review: "Queen's Domain isn't concerned if players see every cool thing it has to offer, but it has so many moments of serendipitous discovery, this potential for surprise and wonder, you have strong odds of stumbling across 
 
-### A First Light sequel is in the works, and IO Interactive is making it
-Fri, 18 Dec 2026 15:34:33 +0000 — https://www.pcgamer.com/games/action/a-first-light-sequel-is-in-the-works-and-io-interactive-is-making-it/
-
-IO Interactive has announced that it is making a sequel to its James Bond action adventure 007 First Light . In a press release , IOI revealed that it is working again with Amazon MGM on a follow-up to this year's Bond origin story, one that will "expand on everything players loved about Bond's first adventure". In itself, it isn't a hugely surprising reveal. First Light recently surpassed 5 million copies sold , so it's clearly a hit for IOI and Amazon. What is a little surprising—or more appropriately, relieving—is that IOI is working on it. Earlier this year, Amazon Gaming manager Jeff Gattis said that First Light sequels would be "done by MGM and, theoretically, by Amazon Games Studios." Amazon later walked back these comments, but stopped short of saying that it would continue to work with IOI on Bond. In a statement shared with today's press release, IOI CEO Hakan Abrak credited Amazon MGM for having faith in the studio in handling the Bond license: "They have trusted our vision for an original Bond made for gamers, and their passions and support have been invaluable every step of the way." IOI also confirmed that Patrick Gibson will return to play Bond in the sequel. Speaking to The Guardian , Abrak said that IOI "Always wanted to go on a journey that is longer than one game with Bond," adding the studio is keen to explore other "interesting phases" of his life. "I do think he's going to evolve. There are some inherent values in him, but what does change Bond and what 
-
-### Epic Games exec doubles down on an AI-generated GTA 6-tier game taking only a few months to make by early 2027: 'You want a small AI-pilled core team of people'
-Fri, 18 Dec 2026 13:27:54 +0000 — https://www.pcgamer.com/software/ai/epic-games-exec-doubles-down-on-an-ai-generated-gta-6-tier-game-taking-only-a-few-months-to-make-by-early-2027-you-want-a-small-ai-pilled-core-team-of-people/
-
-A few days ago, Epic Games COO Daniel Vogel argued that "GTA is a masterpiece of decomposable features, but none of them are out of reach of AI"—based in the idea that OpenAI's GPT 6.3 Astra is very impressive, and a concept that these models are growing exponentially in power. Yesterday, he doubled down on this position, taking to X to write a 2,000-word long post on the matter, claiming that he'd been hit by a "fair share of misinterpretation and misrepresentation" before more-or-less extrapolating on exactly what he said. Vogel then proceeded to lay out a timeline that starts in March of 2027: "Why March? Compare the models from December 2025 to those from December 2026 and their utility for game development. An insane leap in capability. And if the current exponential trajectory continues, we’re probably going to see the same kind of delta again by March. Exponents gonna exponent." What's the A-team (or the AI-team, one might say) who might put this thing together? "You want a small AI-pilled core team of people who deeply understand their respective domains, like engineering, design, animation, level design, art, writing, infrastructure, etc. And a framework to support them." I feel obligated to point out that the venn diagram of "AI pilled" and an expert in almost any creative field like art or writing don't tend to overlap often; and they seem exceedingly rare in other areas. Generally speaking, people with vision don't tend to be super enthusiastic about becoming a gl
-
-### Destiny 2 restoration projects cease development after meeting with Bungie to discuss the game's future: 'This is something we have chosen to do out of our own volition'
-Fri, 18 Dec 2026 12:39:00 +0000 — https://www.pcgamer.com/games/fps/destiny-2-restoration-projects-cease-development-after-meeting-with-bungie-to-discuss-the-games-future-this-is-something-we-have-chosen-to-do-out-of-our-own-volition/
-
-Several restoration projects for Destiny and Destiny 2 have halted development after meetings with Bungie to discuss the game's future. In all cases, these projects say the shut down was their own decision and not due to pressure or legal threats from the studio. As reported by GamesRadar+ , the three projects in question are Project Golden Age , Project Sunrise , and Project Dawn . Golden Age was a PC port of the original Destiny, while Sunrise and Dawn both sought to restore archived campaigns from Destiny 2. Specifically, Dawn wanted to bring back Destiny 2's Red War campaign, while Sunrise originally focused on seasonal events, before switching to custom content earlier this year. In all cases, it appears these teams were persuaded by Bungie that their efforts were not in the series' best interests. In a statement shared on X , the Dawn dev said that it was "recently flown out to meet with Bungie, alongside the Sunrise and Project Golden Age teams. We spoke about unvaulting and the future of Destiny, and we are happy to say it is looking incredibly bright." 'Unvaulting' here refers to the restoration of Destiny 2 campaigns and other game elements that have been cut from the game during its live-service operations. It's long been a controversial process, justified by Bungie as a means of dealing with bloat. But it has caused frustration among fans as it renders large chunks of paid expansions inaccessible and makes the game difficult for new players to get into. Destiny 2 
-
 ## GameSpot
+
+### New Halo Movie And Warcraft TV Series Announced By Skydance
+Sat, 19 Dec 2026 11:28:15 +0000 — https://www.gamespot.com/articles/new-halo-movie-and-warcraft-tv-series-announced-by-skydance/
+
+Skydance and Xbox announced a deal on Friday to expand their existing partnership with a new Halo movie and a Warcraft TV series. Skydance was already working with Xbox on the Call of Duty movie , and Skydance also now owns the A Minecraft Movie series by way of its acquisition of Warner Bros. Discovery. The expansion of the Xbox deal comes not long after Skydance, led by CEO David Ellison, made headline-grabbing news for its new deals with Leonardo DiCaprio's Appian Way and Avatar director James Cameron. Almost nothing is known about the new Halo movie, but the Skydance press release states that Fallout's Jonathan Nolan and Lisa Joy will be executive producers via Kilter Films, along with Athena Wickham. "Halo and Warcraft are extraordinary worlds that mean a great deal to millions of people, including me," Ellison said. "They've been built over decades by exceptional creators and sustained by communities who care deeply about them. We take that responsibility seriously. Our commitment is to work closely with the creative talent behind these franchises to make films and television that are worthy of the worlds they've built and the fans who love them." A Halo movie is coming from Skydance. A long time ago, Microsoft tried to make a Halo movie with The Lord of the Rings director Peter Jackson, but the project ultimately, and infamously, fell apart-- out of the ashes of that project rose District 9 . Skydance said the new Halo film will "draw from" Halo's "rich universe," and 
 
 ### Spligate Dev Teases New Games After Last Projects Failed, And They Won t Be Live-Service
 Fri, 18 Dec 2026 19:07:55 +0000 — https://www.gamespot.com/articles/spligate-dev-teases-new-games-after-last-projects-failed-and-they-wont-be-live-service/
@@ -445,12 +435,12 @@ Fri, 18 Dec 2026 13:27:06 +0000 — https://www.gamespot.com/articles/nexus-mods
 
 GTA 6 has dozens of tricks up its metaphorical sleeve, but don't expect to sling webs like Spider-Man while exploring Vice City — unless you're running a modded version of the game. While the race to get the leaked Xbox Series X|S version of GTA 6 working smoothly on PC is still ongoing, modders have also been using that build to add new features to it, ranging from Fortnite-inspired emote wheels to an entire property purchasing system . Just don't expect those mods to appear on the largest repository of PC game tinkering, as Nexus Mods is urging members to wait for the official PC release instead. "You may also have spotted videos or posts claiming GTA 6 is already running on PC. None of these are official. They're based on leaked console files, and Take-Two [Interactive] has already had some of these projects removed from GitHub," Nexus Mods wrote in a statement. "Our advice is to sit tight for the official PC version to avoid any headaches from using the unofficial ports. After all, the mods we'll be getting excited about here on Nexus Mods are the ones made for the real deal--the official PC release." https://www.youtube.com/watch?v=hAX4azj4sP8&pp=0gcJCeIIAYcqIYzv As Nexus Mods pointed out, Rockstar's official mod guidelines cover a wide range of topics across its games, and while GTA 6 isn't mentioned by name, that fine print will likely be updated to include it for the PC release. Rockstar says it can remove any mod or update the rules at any time, and the guidelines fu
 
-### Onimusha: Way Of The Sword Director Is Already Thinking About What Comes Next
-Fri, 18 Dec 2026 11:17:58 +0000 — https://www.gamespot.com/articles/onimusha-way-of-the-sword-director-is-already-thinking-about-what-comes-next/
-
-2026 was a fab year for action games, with Onimusha: Way of the Sword being a big highlight. With a not-too-shabby 2 million units sold as of December, there's plenty of interest in a sequel to Capcom's fan-favorite samurai action series, and game director Satoru Nihei knows which gameplay elements he'd bring back if Capcom greenlit a follow-up. "If we do make another game, it would be important, personally, for us to keep the core elements of the IP intact," Nihei said to GamesRadar . "For instance, the gauntlet, those mechanics. But also to try and create some new experience for players that builds around that kind of stuff. That's something to hope to see in future titles, and hopefully it won't take another 20 years before we see that." Most reviews for Onimusha: Way of the Sword pointed out just how good its core combat is, as players have plenty of options for some souls- lite action through parries, deflections, and the series' signature high-risk, high-reward Issen counterattack. Oni armaments add variety to the swordplay, though you can't spam them, as you first need to build up enough energy to unleash them. But once everything clicks into place, Onimusha's intense action shines through in boss battles and even clashes against cannon fodder demon troops. https://www.youtube.com/watch?v=qbmpcYkUh_U Producer Akihito Kadowaki is hopeful we'll see a sequel eventually, and that it won't take the better part of a decade to produce. "Game development does take a long time.
-
 ## Rock Paper Shotgun
+
+### Marathon's bold design and lore outshines even Bungie's legendary gunplay
+Sat, 19 Dec 2026 12:00:00 +0000 — https://www.rockpapershotgun.com/marathons-bold-design-and-lore-outshines-even-bungies-legendary-gunplay
+
+Today's door isn't a door. It's a cocoon, and you're on the inside. Synthsilk threads strain against you as you push through the skin of your prison. You tear and part the threads, and eventually you are free! Your synthetic wings unfurl in triumph. You turn around, and behold the bold lettering printed across the outside of the cocoon skin. Sekiguchi Genetics. It's Marathon ! Read more
 
 ### What are we all playing this weekend?
 Sat, 19 Dec 2026 08:00:00 +0000 — https://www.rockpapershotgun.com/what-are-we-all-playing-this-weekend-413
@@ -506,9 +496,4 @@ Dave the Diver is no stranger to outside influences, what with DLCs based on Dre
 Thu, 17 Dec 2026 17:45:00 +0000 — https://www.rockpapershotgun.com/sword-hero-is-a-grim-open-world-rpg-inspired-by-gothic-thats-much-more-intriguing-than-its-tepid-title-suggests
 
 Sword Hero is an open world fantasy RPG inspired by the crusty Gothic series, in which you explore a weather-beaten island contested by three factions. You'll visit hardscrabble medieval towns, roam a wilderness of burnable vegetation, and poke into the catacombs. You'll build a reputation with NPCs who follow their own routines across a day-night cycle. You'll break laws and reap the fallout. You'll pick locks in cutaway 3D view, and work out how to dispose of corpses that will eventually vanish through "natural" means. You'll master a directional combat system, sprouting scars and potentially losing limbs. You'll become a landlord, if you must. It's got many strings to its Wolfshredder Bow, based on the marketing blurb at least, which makes it even funnier that developers ForestWare have encumbered it with such a boring title. The boringness doesn't appear to be a joke. I look forward to the modern-day sequel "Gun Protagonist", and the prequel farming sim "Spade Haver". In fairness, I have a similar relationship with article headlines. They're usually the last thing I bolt together, and honestly, who cares anymore. Read more
-
-### Stranger Than Heaven unusually leaves would-be PC players in purgatory for a little bit longer, as its demo won't hit our game boxes until launch
-Thu, 17 Dec 2026 17:09:10 +0000 — https://www.rockpapershotgun.com/stranger-than-heaven-unusually-leaves-would-be-pc-players-in-purgatory-for-a-little-bit-longer-as-its-demo-wont-hit-our-game-boxes-until-launch
-
-Stranger Than Heaven , that game which has Tupac Shakur's face in it for reasons and is also the Like A Dragon/Yakuza devs doing a jazz-heavy hop through different decades of 20th century Japanese history. A demo for it is out now on consoles, but won't hit PC until the full game launches on January 15th. Read more
 
