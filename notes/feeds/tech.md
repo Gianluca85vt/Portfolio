@@ -1,4 +1,4 @@
-# Tech — harvested 2026-12-19T15:36:06.796Z
+# Tech — harvested 2026-12-19T19:58:00.774Z
 
 ## Ars Technica
 
@@ -64,6 +64,11 @@ Anthropic wants help from scientists. On Thursday, the AI giant released an open
 
 ## The Verge
 
+### These are our favorite on-sale gifts you can still grab ahead of Christmas
+2026-12-19T13:00:00-05:00 — https://www.theverge.com/gadgets/1056581/best-christmas-gifts-on-sale-last-minute-holiday-deals-2026
+
+Amazon’s latest Kindle is down to $119.99 — its lowest price to date — for a limited time. | Image: Amazon With Christmas around the corner and Black Friday behind us, you might think you’ve missed your chance to snag a deal on a would-be holiday gift. Fortunately, that’s not the case. Many of our favorite gifts are getting steep discounts right now, and some have returned to their lowest price to date, including the latest AirPods Pro , Octobuddy’s suction mount , and Amazon’s new Alexa Photo Frame . To help you narrow down your options, we’ve rounded up the best deals on Verge -approved gifts, many of which you can still grab ahead of Christmas. We’ve sprinkled in recs for a wide range of budgets and passions, such as Nintendo’s latest console , a smart bird feeder for nature lovers, and a crafting machine for creative types. There are also more practical picks that can make everyday life a little easier or more comfortable, from a self-heating mug to a portable tire inflator . Just be sure to double-check the estimated delivery date before placing your order, as shipping times may vary depending on where you live and your preferred shipping method. Also, keep in mind that, in many cases, in-store pickup is also available up until December 25th. AirPods Pro 3 Apple’s AirPods Pro are the epitome of wireless earbud refinement, with fantastic noise-canceling and transparency modes, a light and airy fit, and clear sound thanks to ear tips that seal your ears without plugging th
+
 ### The Verge’s 2026 holiday gift guide for kids
 2026-12-19T10:00:00-05:00 — https://www.theverge.com/gadgets/1056926/best-gifts-for-kids-2026
 
@@ -109,12 +114,27 @@ Deals where one company acquires both talent and technology from another have be
 
 Vampire Survivors developer Poncle's next title is Vampire Party , a party game with a retro style where you throw rocks at your opponents. It's out now on Steam , and you can get it for free until December 20th at 11AM ET. After that, it will cost $1.99. Vampire Party seems to be inspired by Nintendo 64 multiplayer classics such as Super Smash Bros. and Mario Party. You pick your character from a Super Smash Bros. -like character selection screen, hop into a match, and throw rocks and missiles or use special weapons against three other players. It's all very silly. You can play solo with CPUs or play with your friends with local or online mul … Read the full story at The Verge. ]]>
 
-### Amazon’s latest streaming sticks are over 50 percent off right now
-2026-12-18T10:21:38-05:00 — https://www.theverge.com/gadgets/1058639/amazon-fire-tv-stick-4k-plus-ozlo-sleepbuds-deal-sale
-
-Woot says the Fire TV Stick 4K Plus should arrive in time for Christmas. | Image: The Verge If your holiday plans include catching up on your favorite shows, you can pick up either of Amazon’s midrange streaming sticks for less than $30. Now through December 18th, Woot is selling the latest Fire TV Stick 4K Plus for $27.99 ($42 off) with promo code JINGLEBELLS , which beats its Black Friday low by $2. The same code drops it to $24.49 (about $46 off) for new customers, putting it roughly on par with its replacement, the Fire TV Stick 4K, which is also on sale at Amazon for $24.99 ($35 off). Amazon Fire TV Stick 4K Plus Where to Buy: $69.99 $24.49 at Woot (with code JINGLEBELLS for new customers) $69.99 $27.99 at Woot (with code JINGLEBELLS for returning customers) With so little separating the two in price, your choice largely depends on your priorities, especially since the newer model isn’t an upgrade in every respect. If you care most about picture and sound quality, the Plus supports Dolby Vision for a wider range of colors and better contrast, along with Dolby Atmos for more immersive sound. It also runs on Amazon’s Android-based Fire OS rather than the newer Vega OS, giving you the flexibility to sideload Android TV apps. Its successor has the edge when it comes to convenience, though, as it can draw power directly from your TV’s USB port instead of requiring a separate power adapter. Its redesigned remote also features a customizable shortcut button, which the discounte
-
 ## Tom's Hardware
+
+### Raspberry Pi confirms it will close its flagship store in Cambridge
+Sat, 19 Dec 2026 16:50:00 +0000 — https://www.tomshardware.com/raspberry-pi/raspberry-pi-confirms-it-will-close-its-flagship-store-in-cambridge-firm-gives-no-reason-for-dec-31-shutdown-hasnt-ruled-out-future-pop-up-stores
+
+Raspberry Pi will close its flagship store in Cambridge before the year is out. The UK firm that ignited the SBC craze with its affordable credit card-sized Pis has decided to shutter its Grand Arcade Cambridge location on December 31, 2026. The statement shared by the computer maker gave no definitive reason, but hinted that we may instead see more pop-up store activity going forward. The official flagship store page on the Raspberry Pi site currently includes a section headed “An update from the Raspberry Pi Store.” Here, we read the usual pleasantries about how much the firm and its representatives have enjoyed running the store and meeting Pi-loving fans. However, there’s also a light-hearted jibe about the throng of shoppers who walk in only to ask “What is a Raspberry Pi?” We reported on the opening of this single hometown store in early 2019, and even dispatched a reporter to check it out in June that year. If you read that, or have since visited Raspberry Pi’s brick-and-mortar presence, you’ll know it wasn’t a traditional retail outlet. Yes, it had hardware for sale, and a wide range of accessories, merch, and books, but it was also a demo, hands-on learning, and maker-friendly space. This dual purpose is echoed in the farewell note on the site: “We’re thrilled to have helped so many people start their coding journey and to have guided others through tricky projects.” As we mentioned in the intro, this isn’t the end of Raspberry Pi's physical retail experiments. “We h
+
+### Memory shortage pushes brand-new gaming PCs to ship with used RAM
+Sat, 19 Dec 2026 16:20:00 +0000 — https://www.tomshardware.com/pc-components/ram/memory-shortage-pushes-brand-new-gaming-pcs-to-ship-with-used-ram-unitcom-pairs-a-single-refurbished-16gb-ddr4-stick-with-ryzen-chip-starting-at-usd1-112
+
+The memory shortage has driven RAM prices so high that analysts predict the entry-level PC market will disappear by 2028. We’re already seeing this, as Japanese system integrator and gaming PC builder Unitcom announced new LEVEL∞ gaming desktops built in collaboration with esports brand Zeta Division that come with “certified refurbished memory” under its Memory Re line. According to its press release , these units will contain memory that is “inspected and checked under the company’s own criteria,” and “the CPU, graphics card, and storage are described as new parts; the whole PC is not identified as refurbished.” The company’s online marketplace lists three unique configurations, each with two SKUs. All six SKUs come with a single refurbished 16GB DDR4-3200 memory module, an AMD Ryzen 7 5700X CPU, and a 500GB NVMe-compatible M.2 SSD. Buyers can then choose between different GPUs—Nvidia RTX 3050 units cost around $1,112 (JPY 179,800), while those with an RTX 3060 12GB are priced at around $1,328 (JPY 214,800). For better gaming performance, you could get a unit with an RTX 5060 , which would cost around $1,390 (JPY 224,800). These prices might feel a bit high, but PC components in Japan are generally more expensive than in the U.S. Framework and Maingear offered customers a ‘Bring Your Own’ RAM option as early as last year to help combat rising memory chip prices, but they stopped short of including used memory modules in their brand-new PCs. However, this is one of the first
+
+### Asus ROG Strix XG259QWPG Ace 25-inch OLED eSports gaming monitor review: FHD at 540 Hz
+Sat, 19 Dec 2026 16:00:00 +0000 — https://www.tomshardware.com/monitors/gaming-monitors/asus-rog-strix-xg259qwpg-ace-25-inch-oled-esports-gaming-monitor-review
+
+You can buy a competitive gaming monitor in many different shapes and sizes, but the format favored by hardcore esports enthusiasts is a 25-inch FHD screen with the highest possible refresh rate. Unfortunately, this category has been missing a key technology: OLED. But that changes here with the advent of Asus’ ROG Strix XG259QWPG Ace. It runs at 540 Hz and offers Adaptive-Sync, HDR10, wide-gamut color, and lightning-fast reflexes among the best gaming monitors . Let’s take a look. Asus ROG Strix XG259QWPG Ace Specs Panel Type / Backlight Tandem White Organic Light Emitting Diode (WOLED) Screen Size / Aspect Ratio 25 inches / 16:9 Max Resolution and Refresh Rate 1920x1080 @ 540 Hz FreeSync and G-Sync Compatible Native Color Depth and Gamut 10-bit / DCI-P3+ Response Time (GTG) 0.02ms Brightness (mfr) 290 nits full field 1,700 nits 1% window Contrast Unmeasurable Speakers None Video Inputs 1x DisplayPort 1.4 w/DSC 2x HDMI 2.1 Audio 3.5mm headphone output USB 3.2 1x up, 2x down Power Consumption 31.7w, brightness @ 200 nits Panel Dimensions WxHxD w/base 22.2 x 14.3-20.5 x 7.4 inches (564 x 363-521 x 188mm) Panel Thickness 2.6 inches (66mm) Bezel Width Top: 0.5 inch (13mm) Sides: 0.35 inch (9mm) Bottom: 0.47 inch (12mm) Weight 11.24 pounds (5.1kg) Warranty 3 years The speedy 25-inch monitor market has been the domain of LCDs for quite a while now. Back in 2013, Asus ushered in a new era of performance with its VG248Q with the then-blistering speed of 144 Hz. And more recently, I’
+
+### Nvidia’s new rules force AI clouds to track who really rents their AI GPUs
+Sat, 19 Dec 2026 15:50:00 +0000 — https://www.tomshardware.com/tech-industry/artificial-intelligence/nvidias-new-rules-force-ai-clouds-to-track-who-really-rents-their-ai-gpus-move-targets-chinese-remote-access-risks-shipment-delays
+
+Nvidia has introduced additional compliance requirements for AI cloud service providers to prevent Chinese entities from remotely accessing its advanced AI accelerators, CNBC reports . The company now wants cloud operators to verify the identities of downstream clients of compute capacity and inform Nvidia about potential breaches of U.S. export controls. The new requirements could delay shipments of Nvidia’s AI GPUs to some customers. Under Nvidia's revised compliance procedures, AI cloud service providers (sometimes called neoclouds) must conduct due diligence not only on their direct customers, but also on entities that procure compute capacity through their immediate customers, retain relevant documentation, and disclose it to Nvidia upon request. Furthermore, cloud operators must inform the GPU developer about both discovered and potential breaches of the latest U.S. export rules that prohibit remote access to high-end American AI accelerators to certain China-based entities. Nvidia distributed the new requirements among neoclouds after the U.S. government introduced the said restrictions on November 19, according to the report. Interestingly, at a Senate Banking Committee hearing on December 3, Nvidia chief executive Jensen Huang argued that semiconductor suppliers could hardly identify the ultimate consumers of their products across complex distribution networks. Apparently, Nvidia now seeks to overcome this problem by effectively delegating downstream customer verific
 
 ### Tesla’s R&D Terafab chip fab cost jumps 167% to $8 billion in under eight months
 Sat, 19 Dec 2026 15:20:00 +0000 — https://www.tomshardware.com/tech-industry/semiconductors/teslas-r-and-d-terafab-chip-fab-cost-jumps-167-percent-to-usd8-billion-in-under-eight-months-massive-2-million-square-foot-fab-is-larger-than-americas-largest-chip-research-complex
@@ -155,26 +175,6 @@ It's the holiday season, and for over 30 years, Tom's Hardware's been by your si
 Sat, 19 Dec 2026 12:40:00 +0000 — https://www.tomshardware.com/software/cloud-storage/pbs-station-recovers-50-terabytes-of-70-year-old-tv-archives-after-cloud-provider-went-under-court-ordered-iron-mountain-to-cooperate-but-station-had-to-pay-overdue-storage-fees
 
 Nine PBS, the public TV station in St. Louis, has recovered its valuable 50 terabytes of archival footage after a long court fight involving information management company Iron Mountain, reports Ars Technica . Access to the data, about 50TB covering 70 years of the city’s history, was lost earlier this year when the station’s cloud storage provider, Open Source Storage (OSS), stopped operating. The data lived on OSS hardware inside an Iron Mountain data center in Denver, so the station sued, successfully, to regain access. It’s not clear if the station otherwise maintained a backup. Nine PBS had used OSS and its predecessor for storage since 2019 on an annually renewed contract. The contract included an on-site server with around 100TB of capacity, according to the station’s lawsuit against OSS. As the server filled up, the least recently used files automatically moved to OSS’s cloud. The 50TB in question had made this migration, and the files in the cloud were no longer available on the local server. The latest contract ran out in early March. It gave the station 30 days afterward to retrieve the data, but OSS cut off access, and the station was unable to get the contract renewed. As it turns out, the storage provider was delinquent with the Colorado Secretary of State, meaning that its required state business filings had lapsed, and it had ceased operation. Iron Mountain, essentially OSS’s landlord, housed the servers but claimed it had no access to the data on them, becaus
-
-### Firm plans to turn 347 self-storage sites into tiny AI data centers with Microsoft partnership
-Sat, 19 Dec 2026 12:20:00 +0000 — https://www.tomshardware.com/tech-industry/data-centers/firm-plans-to-turn-self-storage-sites-into-tiny-ai-data-centers-with-microsoft-partnership-residents-protest-proposed-sites-as-developer-says-projects-are-solely-for-that-local-community
-
-Private equity firm Prime Group Holdings, which is also the largest operator of self-storage units in the U.S., has partnered with Microsoft to convert 347 of its self-storage sites into small low-latency data centers across the U.S. According to Semafor , these are just a few of the several conversion projects that developers are looking at to meet increasing demand for AI compute. Verizon is said to be retrofitting some of its offices to accommodate AI infrastructure, while Nvidia is considering repurposing 130 old telco buildings as tiny data centers . Some struggling marijuana farms have also thought about pivoting towards AI data centers . Despite their smaller scale and size, these projects are still facing the same resistance from the community. One project in Marietta, Georgia, had residents attending a vote on changing a prospective site’s zoning to protest the proposed change. The situation replicated itself across several other jurisdictions, including Holly Springs, Georgia, Surfside Beach, South Carolina, and Swansea, Massachusetts. “It’s more about what the data centers mean,” Georgia state Rep. Gabriel Sanchez told the publication. They don’t “seem to be doing a lot of work to actually benefit our society.” Prime Group Holdings CEO Robert Moser disagrees with that though, though. “A random data center does no good for that local community,” he said to Semafor . “But what we do is solely for that local community. It’s a big difference.” These smaller data center
-
-### Open-source tool brings multi-threaded PhysX effects to AMD and Intel gaming PCs
-Sat, 19 Dec 2026 11:55:00 +0000 — https://www.tomshardware.com/video-games/pc-gaming/open-source-tool-brings-multi-threaded-physx-effects-to-amd-and-intel-gaming-pcs-boosts-metro-last-light-to-245-fps-and-beats-gpu-acceleration
-
-Classic games from the late 2000s and 2010s that rely on PhysX, such as Borderlands 2 and Metro: Last Light , just got a free, open-source upgrade. A new tool called UnhobbleX patches multi-threaded CPU support into classic PhysX games, spreading the CPU-based physics workload across up to 32 CPU threads on Windows systems. These titles previously dumped all of the physics calculations onto a single CPU core when Nvidia GPU acceleration wasn't available. The open-source UnhobbleX tool makes classic PhysX gaming far more viable on AMD and Intel machines, even those that rely on an iGPU, and according to the maker, Villevu, multi-threaded CPU PhysX can actually outperform GPU-accelerated PhysX in some situations. The PhysX engine was responsible for some of gaming's most shocking physics simulations, like the swirling fog and cape in Batman: Arkham Asylum or the realistic debris during shootouts in Mafia II . Unfortunately, it functioned as a selling point for Nvidia graphics cards due to deliberate CPU bottlenecks and a hard block that prevented hybrid GPU workarounds (adding a cheap GTX card to your AMD build solely for PhysX processing didn't work). As a result, many gamers have never experienced classic PhysX titles in their highest-quality, most authentic form. More frustratingly, Nvidia's PhysX restrictions are responsible for frame rate drops and other issues in some games, even on modern hardware. UnhobbleX appears to resolve the 15-year-old problem by distributing phys
-
-### Scientists build edible 'noodle battery' powered by gastric fluids
-Sat, 19 Dec 2026 11:30:00 +0000 — https://www.tomshardware.com/peripherals/wearable-tech/scientists-build-edible-noodle-battery-to-power-implanted-devices-digestible-energy-source-stores-enough-power-to-run-pacemakers-nerve-stimulators-daily
-
-Materials scientists from Fudan University in Shanghai developed a new way to power implanted devices by making patients ingest a “noodle battery.” According to Ars Technica , the “B-noodle” is a thin, flexible strand made up of zinc and gold strips placed face-to-face that are covered by a gelatin-alginate blend and attaches to an implanted device via magnetic contacts. It then uses the patient’s own gastric fluids as the electrolyte that lets charged particles move from one side to another, meaning it doesn’t need any potentially toxic chemical to work. All these materials are biocompatible, meaning they’re safe for patients. More importantly, each two-inch ( 5 cm) strand has enough capacity to store 11 mWh, which is 18 times more than what pacemakers and stomach or nerve stimulators need daily. Even though this means that you could potentially ingest the battery just twice a month, it would only last 24 hours because of the gastrointestinal system’s peristaltic action and digestive fluid. The scientists have tested their edible batteries on rodents and pigs and saw zero adverse reactions. This was especially important for the latter, as their gastrointestinal system closely resembles that of humans, with the batteries having zero effect on their normal activities despite being taken daily. The “noodle battery” has been tested to power a variety of implantable devices, including a pacemaker and stimulators placed in various parts of the body to treat GERD, gastroparesis, an
-
-### Free open-source tool revives Nvidia gaming laptops stuck at 210 MHz with impossible 752W power readings
-Sat, 19 Dec 2026 11:05:00 +0000 — https://www.tomshardware.com/pc-components/gpus/free-open-source-tool-revives-nvidia-gaming-laptops-stuck-at-210-mhz-with-impossible-752w-power-readings-workaround-needs-no-gpu-flashing-one-owners-game-went-from-15-27-fps-to-69-115-fps
-
-A free open-source tool from developer SimphiweGithub can get certain Nvidia gaming laptops running right again, working around a bug that left their GPUs running at a paltry 210 MHz core clock. The GPUs were improperly throttling due to sensors showing impossible power readings as high as 752W, massively reducing FPS in games. The fix requires no risky GPU flashing and, on one owner’s Eluktronics laptop, brought FPS in Dragon’s Dogma 2 back from 15–27 to 69–115. Every laptop GPU has a power limit and Nvidia’s driver natively slows down the GPU when this is reached or exceeded. The developer’s laptop, for example, is a Dell G15 5510 with an RTX 3060 with a stock maximum of 95W. The impacted laptops will report a number far above the limit and get stuck there, which limits speeds to effectively idle, even with a cool-running GPU. This condition can be confirmed by checking the power limit indicator in the GPU-Z or HWiNFO monitoring tools , looking for the low clock under load alongside an impossible and frozen wattage. (Image credit: SimphiweGithub/GitHub ) The reported number is, of course, not real, as even with the developer’s laptop unplugged, where it was drawing only around 55–62W from the battery, the GPU claimed 752.67W. This figure has been reported for years, going back to at least one Asus Vivobook user who described the reading and the idle clock lock on a forum way back in August 2023. This seems related, in part, to the driver, as with the much older version 461.
 
 ## Phoronix
 
@@ -302,67 +302,77 @@ PostgreSQL is strategically important to the database plans of 94 percent of IT 
 
 ## Engadget
 
-### Tesla may restrict Supercharger access for drivers who skip the virtual queue
-Sat, 19 Dec 2026 15:15:00 +0000 — https://www.engadget.com/2351392/tesla-restricts-supercharger-access-drivers-who-skip-virual-queue/
+### What to do if your MacBook cursor keeps moving on its own
+Sat, 19 Dec 2026 19:45:00 +0000 — https://www.engadget.com/2345279/what-do-macbook-cursor-moving-on-its-own/
 
-Tesla is warning drivers that their access to busy Supercharger sites could be cut off if they repeatedly jump queues.
+A cursor moving on its own can be creepy. Thankfully, it's probably not a ghost taking over your MacBook. Here are some places and settings to check.
 
-### These 5 settings can make your monitor easier on the eyes
-Sat, 19 Dec 2026 15:15:00 +0000 — https://www.engadget.com/2346882/best-monitor-settings-for-eye-strain/
+### You can build a working 3D printer almost entirely from Lego bricks
+Sat, 19 Dec 2026 19:30:00 +0000 — https://www.engadget.com/2345277/lego-brick-3d-printer-diy-github-project/
 
-Eye strain isn't inevitable if you have to use a computer all day. Changing your habits and a few settings can help make the experience more comfortable.
+University student Adam Turaj built a working 3D printer for under $200, using just $30 of Lego bricks for the frame. See how to build your own.
 
-### How much would it cost to replace an out-of-warranty iPhone battery?
-Sat, 19 Dec 2026 15:00:00 +0000 — https://www.engadget.com/2345216/how-much-would-it-cost-replace-iphone-battery-out-of-warranty/
+### 6 Windows security settings you should check immediately
+Sat, 19 Dec 2026 19:15:00 +0000 — https://www.engadget.com/2345276/windows-security-settings-you-should-check/
 
-Every iPhone battery fails eventually, and when that time comes, you'd best be ready to pay for a replacement. How much that'll cost depends on several factors.
+A quick security tune-up will make sure your system is protected against threats like hacking, malware and prying eyes.
 
-### The reason why your PlayStation 5 and Xbox don't have a DisplayPort
-Sat, 19 Dec 2026 14:45:00 +0000 — https://www.engadget.com/2345212/reason-why-playstation-5-xbox-dont-have-displayport/
+### Why you should never buy a video doorbell without two-factor authentication
+Sat, 19 Dec 2026 19:00:00 +0000 — https://www.engadget.com/2345271/why-never-buy-video-doorbell-without-two-factor-authentication/
 
-Consoles have come a long way, but DisplayPort still isn't on the menu. Here's what's behind that choice and what it could mean for the PS6 and next Xbox.
+It's a must for protecting your sensitive footage.
 
-### How to record your screen (with audio) on your iPad
-Sat, 19 Dec 2026 14:30:00 +0000 — https://www.engadget.com/2345209/how-to-record-screen-with-audio-ipad/
+### These Android apps can stop video playback when you accidentally fall asleep
+Sat, 19 Dec 2026 18:45:00 +0000 — https://www.engadget.com/2345269/android-apps-stop-video-playback-sleep/
 
-Your iPad has a built-in screen recorder that works on its own. See how to use it and what to do when the sound or the button won't cooperate.
+Drifted off mid-video and woke up to a dead battery? See how Android apps like SleepGuard and StillAsleep pause playback when you fall asleep.
 
-### Why does iOS 27 take up so much storage? (And how to clear space)
-Sat, 19 Dec 2026 14:15:00 +0000 — https://www.engadget.com/2345205/why-ios-27-take-up-so-much-storage-how-clear-space/
+### Why your smartwatch battery dies so fast in cold weather (and how to prevent it)
+Sat, 19 Dec 2026 18:30:00 +0000 — https://www.engadget.com/2345283/smartwatch-battery-dies-fast-cold-weather/
 
-iOS 27 introduced a bunch of welcome improvements and great new features, but takes up a chunk of extra storage in return. This is what's going on.
+Frozen commutes, snowy trails and Canadian winter mornings all test a smartwatch. A few small habits decide whether it lasts until dinner or quits by lunch.
 
-### 5 family-friendly Apple TV features you should know about
-Sat, 19 Dec 2026 14:00:00 +0000 — https://www.engadget.com/2345124/family-friendly-apple-tv-features-should-know-about/
+### How your phone's photos reveal your location through metadata
+Sat, 19 Dec 2026 18:15:00 +0000 — https://www.engadget.com/2339685/phone-photos-reveal-location-through-metadata/
 
-Make video calls from your sofa, have a karaoke session, play games and more.
+Your coordinates are embedded into your photos, but you can wipe them clean.
 
-### 4 things to try when your Windows 11 search bar isn't working
-Sat, 19 Dec 2026 13:45:00 +0000 — https://www.engadget.com/2345680/windows-11-search-bar-not-working-fixes/
+### 6 Subaru Trailseeker features we wish every car had
+Sat, 19 Dec 2026 18:00:00 +0000 — https://www.engadget.com/2343104/subaru-trailseeker-features-wish-every-car-had/
 
-It's frustrating when the Windows search bar is broken and won't let you find your files and apps. A few tricks will get the search bar back functioning again.
+Subaru's 2026 Trailseeker has a lot of technical features we demand to see in other cars.
 
-### How long do LTO batteries last?
-Sat, 19 Dec 2026 13:30:00 +0000 — https://www.engadget.com/2345037/lto-battery-how-long-last/
+### Extended warranties aren't always the best bang for the buck – do this instead
+Sat, 19 Dec 2026 17:45:00 +0000 — https://www.engadget.com/2345257/extended-warranty-alternatives-best-value/
 
-The longevity difference between LTO batteries and their LifePO4 counterparts are dramatic, but purchasing one comes with drawbacks to be aware of, too.
+Extended warranties are a profitable upsell for retailers, but they rarely pay off for shoppers. Here's what to know before you say yes at checkout.
 
-### Disney's Infinity Vision is the only good thing to come out of Avengers: Doomsday
-Sat, 19 Dec 2026 13:30:00 +0000 — https://www.engadget.com/2351268/disney-infinity-vision-is-the-only-good-thing-to-come-out-of-avengers-doomsday/
+### 3 under-the-radar Roku features you should know about
+Sat, 19 Dec 2026 17:30:00 +0000 — https://www.engadget.com/2345254/overlooked-roku-features-to-know/
 
-At the very least, Infinity Vision pushed theaters to make some upgrades.
+Roku does more than play your shows. Here are three easy-to-miss features that can make streaming simpler for you and your household, plus how to use them.
 
-### 10 cloud security tips you'll want to follow to protect your data
-Sat, 19 Dec 2026 13:15:00 +0000 — https://www.engadget.com/2337713/cloud-security-tips-to-protect-data/
+### 10 fun gadgets under $50 that are actually useful
+Sat, 19 Dec 2026 17:15:00 +0000 — https://www.engadget.com/2345018/gadgets-under-50-actually-useful/
 
-Cloud storage is convenient, but you must make sure your data (and the accounts that log into them) are secured against invasion.
+You don't have to spend a lot to find fun devices that you'll appreciate using - sometimes every day.
 
-### The graphics card most similar to the Steam Deck might surprise you
-Sat, 19 Dec 2026 13:15:00 +0000 — https://www.engadget.com/2345032/steam-deck-graphics-card-most-similar/
+### Don't get rid of your old Amazon Echo, do this instead
+Sat, 19 Dec 2026 17:15:00 +0000 — https://www.engadget.com/2345251/amazon-echo-dont-get-rid-of-do-this-instead/
 
-Handhelds and desktops seem worlds apart, yet an old budget part from a past build can tell you what to expect when you load up a game on the Steam Deck.
+An older speaker can still be useful, even if it isn't getting the latest feature updates.
 
 ## TechCrunch
+
+### The Xteink X4 Classic is a great mini-reader, but it s not really distraction-free
+Sat, 19 Dec 2026 18:00:00 +0000 — https://techcrunch.com/2026/12/19/the-xteink-x4-classic-is-a-great-mini-reader-but-its-not-really-distraction-free/
+
+For the $59 it's selling for right now, the X4 Classic packs quite the punch, but beware the allure of its app store.
+
+### The best gadgets to make traveling easier this holiday season
+Sat, 19 Dec 2026 17:23:18 +0000 — https://techcrunch.com/2026/12/19/the-best-gadgets-to-make-traveling-easier-this-holiday-season/
+
+Traveling can be stressful and exhausting, especially long-haul flights or roadtrips, but having the right gadgets and accessories can make any journey more comfortable and convenient.
 
 ### Cybersecurity leaders are not alright
 Sat, 19 Dec 2026 02:45:00 +0000 — https://techcrunch.com/2026/12/18/cybersecurity-leaders-are-not-alright/
@@ -413,14 +423,4 @@ This means users can show ChatGPT what's around them through their phone camera 
 Fri, 18 Dec 2026 01:32:25 +0000 — https://techcrunch.com/2026/12/17/thinking-machines-launches-its-real-time-ai-model-in-limited-preview-about-seven-months-after-first-showing-it/
 
 After a bumpy year, Murati's Thinking Machines delivered a small but real win — the real-time AI model it said was coming.
-
-### India’s deep tech ambitions collide with its VCs’ risk appetite
-Fri, 18 Dec 2026 01:02:00 +0000 — https://techcrunch.com/2026/12/17/indias-deep-tech-ambitions-collide-with-its-vcs-risk-appetite/
-
-Copperhead's fundraising struggles come as the number of Indian deep tech startups securing their first investment fell 53% in 2026.
-
-### Tesla Cybercab crash in Texas comes amid robotaxi expansion
-Thu, 17 Dec 2026 22:55:45 +0000 — https://techcrunch.com/2026/12/17/tesla-cybercab-crash-in-texas-comes-amid-robotaxi-expansion/
-
-The single-vehicle crash, which did not result in any injuries, occurred in a recently expanded service area.
 

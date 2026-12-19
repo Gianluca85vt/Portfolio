@@ -1,6 +1,31 @@
-# Film & TV — harvested 2026-12-19T15:36:06.796Z
+# Film & TV — harvested 2026-12-19T19:58:00.774Z
 
 ## Variety
+
+### Justin Timberlake ‘Didn’t Have Final Cut’ of His Documentary and Wasn’t ‘Happy’ When He First Watched It, Says Director: ‘He Definitely Wanted Some Things Out’
+Sat, 19 Dec 2026 19:00:30 +0000 — https://variety.com/2026/music/news/justin-timberlake-final-cut-documentary-wasnt-happy-1236979910/
+
+From confessions about Britney Spears’ abortion to retreading his Super Bowl incident with Janet Jackson, Justin Timberlake’s buzzy new Apple TV docuseries, “Timberlake,” has been making waves since its release earlier this month. But according to the doc’s director, Fisher Stevens, the former NSYNC member might not be thrilled with everything that made it into [ ]
+
+### How ‘Dune 3’ Used a Pig’s Head to Make Robert Pattinson’s Gross, Shape-Shifting Sounds as Scytale
+Sat, 19 Dec 2026 18:30:00 +0000 — https://variety.com/2026/artisans/news/dune-3-robert-pattinson-scytale-shape-shifting-pig-head-1236975917/
+
+In “Dune: Part Three,” Robert Pattinson plays Scytale, a shape-shifting assassin who conspires to overthrow Emperor Paul Atreides (Timothée Chalamet). He’s able to physically alter his appearance to become other characters. Sound designer Richard King explains that director Denis Villeneuve wanted the sound to be “very internal. You needed to get the sense of Scytale s [ ]
+
+### ‘Avengers: Doomsday’ Gets B CinemaScore, Tying ‘The Marvels and ‘Ant-Man and the Wasp: Quantumania’
+Sat, 19 Dec 2026 17:47:39 +0000 — https://variety.com/2026/film/news/avengers-doomsday-b-cinemascore-marvel-eternals-ant-man-1236979899/
+
+“Avengers: Doomsday” has earned a “B” CinemaScore, tying with “The Marvels,” “Eternals” and “Ant-Man and the Wasp: Quantumania” as the lowest-scoring Marvel film — and marking the first time an “Avengers” movie hasn’t earned an A rank. In contrast to “Doomsday,” prior entries in the “Avengers” franchise have maintained a pristine streak on CinemaScore. 2015’s [ ]
+
+### Curry Barker and Chris Rock on What Comedy and Horror Have in Common and Why ‘Movies Are Like Sex’
+Sat, 19 Dec 2026 17:00:00 +0000 — https://variety.com/2026/film/features/curry-barker-chris-rock-obsession-movies-sex-1236976868/
+
+Not many people can understand the whirlwind success that 27-year-old “Obsession” filmmaker Curry Barker is experiencing right now. But Chris Rock does — he was around the same age when he shot to stardom on “Saturday Night Live” in the early 1990s. “Holy cow, you look so young!” Barker says to Rock, 61, when the [ ]
+
+### Box Office: ‘Avengers: Doomsday’ Breaks Opening Day Record with $180 Million on Friday, Unseating Spider-Man: Brand New Day
+Sat, 19 Dec 2026 16:39:13 +0000 — https://variety.com/2026/film/box-office/box-office-avengers-doomsday-breaks-opening-day-record-1236979886/
+
+The Avengers have assembled once again, and the result was a record-breaking opening day. Avengers: Doomsday, Marvel and Disney’s long-awaited blockbuster, took the top spot on Friday with $180 million from 4,020 North American locations, shattering the previous domestic opening-day record that “Spider-Man: Brand New Day” set with $168 million. The superhero extravaganza should bring [ ]
 
 ### Jujutsu Kaisen Season 4 Trailer Leads Toho s Jump Festa Slate With Madhouse s Ultimate Exorcist Kiyoshi, Phantom Busters
 Sat, 19 Dec 2026 09:52:09 +0000 — https://variety.com/2026/tv/news/jujutsu-kaisen-season-4-trailer-toho-jump-festa-anime-slate-1236979750/
@@ -27,32 +52,32 @@ Sat, 19 Dec 2026 03:00:00 +0000 — https://variety.com/2026/film/news/miike-tak
 
 Japanese filmmaker Miike Takashi ( Audition, 13 Assassins ) takes a substantial acting role in Sato Sakichi s The Chain of Roses, and he appears in a new promo clip that Variety is debuting exclusively. Barcelona-based Low Light Films has taken on worldwide sales of the film outside Japan. The film also stars Maruyama Ryuhei, Sawajiri Erika and [ ]
 
-### Skydance Expands Partnership With Xbox to Develop ‘Halo’ Movie and ‘Warcraft’ TV Show
-Sat, 19 Dec 2026 01:51:27 +0000 — https://variety.com/2026/film/news/skydance-xbox-deal-halo-movie-david-ellison-1236979656/
-
-Skydance has expanded its partnership with Xbox to develop a movie based on the massively popular sci-fi shooter Halo and a TV series based on the sprawling fantasy game franchise Warcraft, the two companies revealed late Friday. The Warcraft series will pull from the real-time strategy game and the MMO RPG. Kilter Films Jonathan Nolan, [ ]
-
-### The Watch: America s Nuclear Mission Review: A Bracing Documentary Looks Behind the Curtain of America s Nuclear Deterrence
-Sat, 19 Dec 2026 00:42:18 +0000 — https://variety.com/2026/film/reviews/the-watch-americas-nuclear-mission-review-1236979339/
-
-If you don’t approach nuclear weapons with primal fear and awe, you’re probably not living in the real world. Yet it’s also true nuclear weapons, after so many decades, can seem mythological — darkly magical — in their power and terror. That’s what makes "The Watch: America’s Nuclear Mission" such a potent, bracing, and eye-opening experience. It’s a six-part documentary series, now streaming on Amazon Prime Video, that pulls back the curtain on America’s nuclear arsenal to approach the subject with a clear-eyed, nuts-and-bolts military rigor so grounded in reality that it feels nothing less revelatory.
-
-### Samuel L. Jackson Grills Marvel After Nick Fury Misses Out on Avengers: Doomsday, Endgame and More: How the F Did I Miss That?
-Fri, 18 Dec 2026 23:11:35 +0000 — https://variety.com/2026/film/news/samuel-l-jackson-marvel-avengers-doomsday-endgame-missing-nick-fury-1236979425/
-
-Samuel L. Jackson gave rise to the birth of the Avengers on the big screen when he made his Marvel debut as S.H.I.E.L.D. director Nick Fury in the credits scene of 2008 s Iron Man, where his character approaches Robert Downey Jr. s Tony Stark to discuss the Avengers Initiative. But for as pivotal of a role [ ]
-
-### SAG-AFTRA s Top Spokesperson to Step Aside in February
-Fri, 18 Dec 2026 23:03:32 +0000 — https://variety.com/2026/film/news/sag-aftra-pam-greenwalt-spokesperson-step-aside-1236979394/
-
-Pam Greenwalt, the head of communications and marketing at SAG-AFTRA, will step aside in February after 20 years as the union s lead spokesperson. Greenwalt will take on a consulting role, with the title of senior strategic advisor, as she explores new creative and professional opportunities, the union said in a statement. Greenwalt was hired by [ ]
-
-### ‘Beef’ Season 3 Is Currently Being Cast, Says Creator Lee Sung Jin
-Fri, 18 Dec 2026 22:24:35 +0000 — https://variety.com/2026/tv/columns/beef-season-3-lee-sun-jin-x-men-script-1236978925/
-
-“Beef” creator Lee Sung Jin says plans for Season 3 are underway. While Season 2 of the Netflix series heads into the Golden Globes with five nominations — the most of any TV show — expect news regarding a third season sooner rather than later. “There are some rumblings about Season 3 casting that will [ ]
-
 ## The Hollywood Reporter
+
+### 25 Years Before Nvidia, Enron Enthralled Us With Corporate Scandal
+Sat, 19 Dec 2026 19:00:00 +0000 — https://www.hollywoodreporter.com/business/business-news/nvidia-enron-corporate-scandal-1236777388/
+
+The collapse of Kenneth Lay’s energy company spawned an Alex Gibney doc, a CBS movie and a Broadway show — and cost Elizabeth Holmes’ dad his job.
+
+### The Invented Scene That Clinched the ‘Elsinore’ Script
+Sat, 19 Dec 2026 18:00:00 +0000 — https://www.hollywoodreporter.com/movies/movie-features/scene-elsinore-script-1236777610/
+
+Screenwriter Stephen Beresford dissects the moment when the AIDS-afflicted theater legend played by Andrew Scott persuades his doctor he can play Hamlet.
+
+### Hawaii Five-0 Star Chi McBride s Cause of Death Revealed
+Sat, 19 Dec 2026 17:58:03 +0000 — https://www.hollywoodreporter.com/news/general-news/hawaii-five-0-star-chi-mcbride-cause-of-death-1236780645/
+
+The actor, best known for playing Capt. Lou Grover on the CBS series, died Nov. 30 at 66.
+
+### I Used to Work On Reality TV Sets. Now Jobs Are All In Branded Content
+Sat, 19 Dec 2026 16:51:22 +0000 — https://www.hollywoodreporter.com/business/business-news/reality-tv-branded-content-producer-1236778274/
+
+After a decade-plus building a résumé with shows like 'Dancing With the Stars,' a producer reckons with the new norm for gigs. The work is now at fashion houses, athletic brands and even Wall Street firms.
+
+### Avengers: Doomsday Flies to Record $180M Opening Day, Topping Spider-Man: Brand New Day
+Sat, 19 Dec 2026 16:23:54 +0000 — https://www.hollywoodreporter.com/movies/movie-news/avengers-doomsday-box-office-opening-day-record-spider-man-1236780686/
+
+Dunesday is living up to expectations, as 'Dune: Part Three' also launches as part of the historic weekend.
 
 ### The Question Marvel Must Ask Itself Now
 Sat, 19 Dec 2026 14:15:00 +0000 — https://www.hollywoodreporter.com/movies/movie-features/the-question-marvel-must-ask-itself-now-1236780385/
@@ -79,32 +104,37 @@ Sat, 19 Dec 2026 01:59:17 +0000 — https://www.hollywoodreporter.com/movies/mov
 
 While there is no creative team on the former, 'Warcraft' will be executive produced by Jonathan Nolan, Lisa Joy and Athena Wickham of Kilter Films, who have found success with 'Fallout.'
 
-### Matt Damon Jokes He s a Better Actor Than Ben Affleck, According to Netflix Analytics
-Sat, 19 Dec 2026 00:22:17 +0000 — https://www.hollywoodreporter.com/movies/movie-news/matt-damon-better-actor-ben-affleck-netflix-analytics-1236780553/
-
-'The Odyssey' star said the streamer generated scores for their performances in 'The Rip,' and he placed four points higher than Affleck.
-
-### Three Questions With Burke Williams Chief of Treatments About Popular ULTRAfusion Facial
-Fri, 18 Dec 2026 23:29:46 +0000 — https://www.hollywoodreporter.com/lifestyle/lifestyle-news/burke-williams-treatments-massages-ultrafusion-facial-cost-1236780348/
-
-Afraid of lasers? Burke Williams is enjoying a boom for a facial that pairs exfoliation with ultrasound technology newly approved for California: "Guests are impressed with the results after just one treatment."
-
-### Ahmanson Theatre Hosts Opening Night of Christmas Carol Goes Wrong : Embrace the Chaos
-Fri, 18 Dec 2026 23:21:51 +0000 — https://www.hollywoodreporter.com/lifestyle/arts/ahmanson-theatre-christmas-carol-goes-wrong-tickets-mischief-1236780490/
-
-The Mischief production is mounted at the Center Theatre Group venue through Jan. 10, 2027.
-
-### Why One Survivor Season 51 Finalist Never Wanted to Be Taken Too Seriously
-Fri, 18 Dec 2026 23:07:32 +0000 — https://www.hollywoodreporter.com/tv/tv-features/survivor-season-51-finale-eric-macksoud-interview-1236779836/
-
-From pop culture references to shout-outs to his fiancée, the runner-up explains how his personality became a strategic tool.
-
-### Survivor Season 51 Finalist Explains Method Behind “Weaponized Honesty” After Finale
-Fri, 18 Dec 2026 23:03:24 +0000 — https://www.hollywoodreporter.com/tv/tv-features/survivor-season-51-devin-way-finalist-interview-1236779619/
-
-After the finale, the runner-up reflects on his marathon fire-making showdown, why he embraced being a shield and what the jury may not have understood about his game.
-
 ## Deadline
+
+### Avengers: Doomsday $533M Global Cume Already Ahead Of Force Awakens Opening; Dune 3 At $92M+ WW Box Office Update
+Sat, 19 Dec 2026 19:00:00 +0000 — https://deadline.com/2026/12/box-office-international-avengers-doomsday-1237253293/
+
+SATURDAY AM: B CinemaScore? 84% Rotten Tomatoes audience score? It doesn t matter because Dr. Doom is laughing all the way to the bank and fans around the world are rushing to see what happens as Marvel superheroes en masse are put into peril. Already, the Russo Brothers-directed Disney/Marvel Studios movie, Avengers: Doomsday, is counting a [ ]
+
+### Broadway Shows Closing After The Holidays: Last Chance To See These Six Productions
+Sat, 19 Dec 2026 18:22:22 +0000 — https://deadline.com/2026/12/broadway-shows-closing-after-holidays-1237254971/
+
+The holiday season offers Broadway last-chancers the opportunity to grab a seat for one of the six shows closing immediately after the New Year’s weekend. More shows will be closing later in the month — watch for January 10 and 17 for a couple additional batches, but for now, here’s the rundown of the soonest-to-exit [ ]
+
+### Young Mazino Christopher Eccleston Topline Sci-Fi Thriller Starfish
+Sat, 19 Dec 2026 17:30:00 +0000 — https://deadline.com/2026/12/young-mazino-christopher-eccleston-sci-fi-movie-starfish-1237254282/
+
+EXCLUSIVE: Emmy nominee Young Mazino (Beef, The Last Of Us) and International Emmy winner Christopher Eccleston (The Leftovers, Doctor Who) will topline independent science-fiction thriller Starfish, directed by Micah Groenevelt (Honey Bee). Mazino will star as Jonah, a grief-stricken scientist pressured by his investor into cloning his deceased wife. As the cloned child grows, he’s [ ]
+
+### Avengers: Doomsday Besting Brand New Day With New All-Time $370M+ U.S. Opening Record, Lands B CinemaScore; Dune 3 $80M-$85M
+Sat, 19 Dec 2026 16:20:00 +0000 — https://deadline.com/2026/12/box-office-avengers-doomsday-dune-3-1237254065/
+
+SATURDAY AM: As expected, Disney/Marvel Studio s Avengers: Doomsday posted the biggest opening day ever at the domestic box office with $180M, which is pointing to a new all-time opening record in North America of $370M+. The previous champ in both instances was July s Spider-Man: Brand New Day which had a first day/previews of $169.8M and [ ]
+
+### Dune 3 China Controversy: Denis Villeneuve No Longer Traveling As Beijing Premiere Press Are Canceled
+Sat, 19 Dec 2026 16:09:00 +0000 — https://deadline.com/2026/12/dune-3-china-ban-1237254423/
+
+UPDATE: Dune: Part Three Beijing premiere is no longer happening, and as a result the pic’s director Denis Villeneuve is no longer traveling to China for what was scheduled to be a bulk of press activities on Monday and Tuesday. This comes in the wake of China s film authorities pulling preview screenings of the Timothee [ ]
+
+### Sandra Bullock Rules: While You Were Sleeping Is A Christmas Movie
+Sat, 19 Dec 2026 15:59:28 +0000 — https://deadline.com/2026/12/sandra-bullock-while-you-were-sleeping-christmas-movie-1237254957/
+
+Ghosts of Die Hard debates past? The is it a Christmas movie or is it not debate has engulfed While You Were Sleeping, the 1995 PG-rated rom-com starring Sandra Bullock and Bill Pullman. In case you need a refresher: Directed Jon Turteltaub s While You Were Sleeping starred Bullock as a Chicago transit worker who rescues [ ]
 
 ### Channing Wilroy Dies: John Waters Dreamlander Who Appeared In Pink Flamingos , Female Trouble Others Was 86
 Sat, 19 Dec 2026 15:03:34 +0000 — https://deadline.com/2026/12/channing-wilroy-dead-1237254944/
@@ -136,36 +166,6 @@ Sat, 19 Dec 2026 01:55:08 +0000 — https://deadline.com/2026/12/halo-feature-wa
 
 Skydance and Xbox have struck a deal for screen adaptations of top game franchises Halo and Warcraft. The Warcraft series will be executive produced by Kilter Films’ Jonathan Nolan, Lisa Joy and Athena Wickham, executive producers on another video game-based series, Prime Video s Fallout. Halo, previously turned into a TV series by Showtime/Paramount+, will now [ ]
 
-### Gerardo Celasco Natalia Castellanos Launch Mentorship Initiative Supporting Latinos In Entertainment
-Sat, 19 Dec 2026 01:25:31 +0000 — https://deadline.com/2026/12/el-nido-mentorship-initiative-latinos-entertainment-1237254779/
-
-EXCLUSIVE: Actors Gerardo Celasco (M.I.A., The Waterfront) and Natalia Castellanos (Bosch, Bosch Legacy) have founded El Nido, a new mentorship initiative dedicated to supporting Latino professionals in the entertainment industry. El Nido was created to help address the continued underrepresentation of Latinos in Hollywood. They represent nearly 20% of the U.S. population and over $4.1 [ ]
-
-### Longtime SAG-AFTRA Comms Chief Pam Greenwalt Makes A Change For 2027; Exec Praised By Union CEO As Creative Force
-Sat, 19 Dec 2026 00:10:14 +0000 — https://deadline.com/2026/12/pam-greenwalt-exits-sag-aftra-1237254774/
-
-After almost 20 years in the Hollywood labor trenches, SAG-AFTRA s main messenger Pam Greenwalt is changing the message. Not the message of the 160,000-strong actors union, but her own. Come February, Greenwalt will be exiting her Chief Communications Marketing Officer role and moving to Senior Strategic Advisor to National Director and CEO Duncan Crabtree-Ireland. [ ]
-
-### Andrew Garfield Says Making Artificial Without AI Re-Upped My Passion For Life
-Fri, 18 Dec 2026 23:55:16 +0000 — https://deadline.com/2026/12/andrew-garfield-making-artificial-without-ai-passion-life-1237254755/
-
-In playing one of the architects of modern AI, Andrew Garfield was reminded of the beauty of humanity. The 2x Oscar nominee recently denounced AI filmmaking, which he said takes the joy out of what it is to be a human being, explaining that his passion for life was renewed in making Luca Guadagnino s Artificial [ ]
-
-### Hawaii Five-O Star Chi McBride s Cause Of Death Revealed
-Fri, 18 Dec 2026 22:41:49 +0000 — https://deadline.com/2026/12/chi-mcbride-cause-of-death-hawaii-five-o-1237254744/
-
-The cause of death for Chi McBride has been determined. The actor who had featured roles in Boston Public, Pushing Daisies and, most prominently, the 2010 reboot of Hawaii Five-0, died of arteriosclerotic cardiovascular disease, according to his death certificate obtained by People. His manner of death is listed as natural. Chronic kidney disease and [ ]
-
-### Samuel L. Jackson Questions Nick Fury s Absence From Avengers : How The F*** Did I Miss That?
-Fri, 18 Dec 2026 22:40:46 +0000 — https://deadline.com/2026/12/samuel-l-jackson-nick-fury-absence-avengers-1237254739/
-
-Samuel L. Jackson is questioning Marvel for not including Nick Fury in the Avengers movies. With Avengers: Doomsday finally in theaters, the Frisco King star doesn t understand why his character didn t appear in Endgame. S***, I wasn’t in the last one, the actor told Entertainment Weekly while promoting his Paramount+ series. Endgame, how the f*** [ ]
-
-### Buddy Gets Exclusive Shudder Release On New Year s Day
-Fri, 18 Dec 2026 22:07:57 +0000 — https://deadline.com/2026/12/buddy-exclusive-shudder-release-new-years-day-1237254723/
-
-EXCLUSIVE: Buddy and the gang are planning a big New Year s party with an exclusive Shudder release, and you re invited! The Roadside Attractions/Saban Films indie horror from co-writer/director Casper Kelly will make its streaming debut Jan. 1, 2027 on the platform, which has acquired the exclusive streaming rights following its Sundance 2026 premiere and a [ ]
-
 ## befores & afters
 
 ### Coming soon! A very special issue of the magazine on 25 years of The Lord of the Rings
@@ -174,6 +174,11 @@ Fri, 18 Dec 2026 10:44:36 +0000 — https://beforesandafters.com/2026/12/18/comi
 Out soon in PRINT and DIGITAL. Subscribe here to get the issue in DIGITAL as soon as it s out. Twenty-five years ago, audiences were transported to Middle-earth in a way that few films had ever managed. Peter Jackson’s The Lord of the Rings trilogy was an extraordinary undertaking, one that began with an ambitious vision to bring J.R.R. Tolkien’s beloved world to the screen, but quickly grew into one of the most remarkable filmmaking achievements in cinema history. Made in New Zealand, across an unprecedented production spanning three films, it was a project that would not only redefine fantasy filmmaking but put the country’s creative and technical talent firmly on the world stage. To celebrate this 25th anniversary, befores & afters will soon be releasing an in-depth magazine in print and digital. Over a number of days at Wētā FX and Wētā Workshop in Miramar, Wellington, New Zealand, befores & afters spoke with nearly 30 members of the team who had worked on films in the original trilogy, and who are still very much part of the Wētā FX and Wētā Workshop families today. Here s a special look at the table of contents for the issue: A quarter century of Wētā artistry Philippa Boyens ‘accidentally’ became a screenwriter on The Lord of the Rings The passion of Richard Taylor Finding Gollum: Joe Letteri on coming on board ‘Rings’ Then and now: ‘The Lord of the Rings’ lives on at Wētā FX Planning for an epic fantasy Wētā Digital takes on a trilogy Gollum: the art and tech behind t
 
 ## IndieWire
+
+### Do You Really Need to See Dune: Part Three in IMAX 70mm?
+Sat, 19 Dec 2026 16:30:00 +0000 — https://www.indiewire.com/features/craft/dune-part-three-formats-compared-imax-70-mm-1235238282/
+
+Without Infinity Vision to guide us, we were left to test the formats ourselves.
 
 ### How Editor Joe Walker Wrangled the Massive Dune: Part Three Into Submission
 Fri, 18 Dec 2026 21:43:51 +0000 — https://www.indiewire.com/awards/consider-this/dune-part-three-editor-joe-walker-1235238145/
@@ -230,12 +235,37 @@ Fri, 18 Dec 2026 01:00:00 +0000 — https://www.indiewire.com/features/craft/mic
 
 At IndieWire's recent Craft Roundtables, John Ottman recalled the legal problems that dramatically changed the movie he thought he was cutting.
 
-### How Digger Used Sound to Separate Its Two Worlds — Watch
-Fri, 18 Dec 2026 00:00:00 +0000 — https://www.indiewire.com/features/craft/digger-sound-editor-craft-roundtables-1235237653/
-
-At IndieWire's recent Craft Roundtables, supervising sound editor Richard King explained the imaginary line between the play-within-a-film and the tactile world that surrounded it.
-
 ## The Wrap
+
+### Melania Trump Fires Back at Thomas Massie Over Epstein Files Speculation: Learn to Tell the Truth
+Sat, 19 Dec 2026 19:11:34 +0000 — https://www.thewrap.com/media-platforms/politics/melania-trump-thomas-massie-epstein-files-response/
+
+First lady Melania Trump fired back at Rep. Thomas Massie (R-Ky.) on Saturday after the congressman suggested that the newly enacted Epstein files transparency legislation could expose potentially embarrassing information about the first lady. Your accusations and innuendo are lies, Massie, Melania wrote in a post on X . My statement regarding this issue has been public for months. Read it. Learn to tell the truth. Your accusations and innuendo are lies, Massie. My statement regarding this issue has been public for months. Read it. Learn to tell the truth. You have millions of pages at your disposal. Quote a single passage that proves your point about me if you actually stand behind… https://t.co/A03pmQpJjP &mdash; First Lady Melania Trump (@FLOTUS) December 19, 2026 The exchange comes just days after Congress overrode President Donald Trump’s veto of the Epstein Files Transparency Act II, making the legislation law on Thursday. The measure, which Massie helped champion, gives state attorneys general, Epstein survivors and members of Congress a legal avenue to sue the Justice Department over records they believe have been improperly withheld. Massie discussed the files during an appearance on Theo Von’s This Past Weekend podcast, which aired Friday. I think there’s something really embarrassing to Melania in there, and Trump doesn’t want that out, he said. What do you mean? Like, she has a mole or something somewhere? Von asked Massie. No. Like, maybe she worked for some of t
+
+### Avengers: Doomsday : There s a Comics Explanation for That Weird Vibe Between Namor and Sue Storm
+Sat, 19 Dec 2026 19:00:00 +0000 — https://www.thewrap.com/creative-content/movies/avengers-doomsday-sue-storm-namor-relationship-explained/
+
+Avengers: Doomsday has a lot going on in the two-and-a-half-hour runtime, but one of the sneakiest big developments is the first encounter between Namor and Sue Storm. As Doom and The Fantastic Four hatch their plan to stop the three universes from being destroyed in a final incursion event, they split up and head to places with significant power sources to plant their machines to help push the world s apart. On the Avengers Universe, that s at Atlantis and along with a few of Earth s Mightiest Heroes is Sue Storm to oversee things. It s there that she meets Namor, the Sub-Mariner. Throughout the film, Namor steals more than a few lingering glances at Sue. The two work together to eventually stop the machine from destroying the Avengers Universe itself once Doom does his heel flip. The two not only work well together, but by the end Sue has one or two glances stolen the Atlantean s way too. The pair don t have much time together, but it s clear it is building and teasing a history to come. There s a lot of history from the comics to flesh out that comic MCU history as one has been pining for the other for decades in pages and panels of a variety of runs. Here s what you need to know about Namor and Sue s almost romantic history if you were catching a vibe while watching Avengers: Doomsday . When did both characters first appear? On the comic side of the aisle, Namor remains one of Marvel s earliest creations, debuting way back in 1939. As for Sue Storm, she first appeared in 
+
+### China Pulls Dune: Part Three Premiere and Screenings After Dalai Lama Costume Controversy
+Sat, 19 Dec 2026 18:03:18 +0000 — https://www.thewrap.com/creative-content/movies/dune-part-three-china-premiere-canceled-dalai-lama-wardrobe/
+
+China has cancelled the Beijing premiere and advance screenings of Dune: Part Three, raising questions about whether Denis Villeneuve s sci-fi epic will make its planned theatrical debut in the country. The film s official account on Chinese social media platform Weibo announced Saturday that the Beijing premiere, which Villeneuve was expected to attend, and accompanying events scheduled for Dec. 21 and 22 would no longer take place, citing adjustments to event arrangements. The China National Film Museum also canceled its scheduled preview screenings. The moves comes after costume designer Jacqueline West made comments about the inspiration behind one of the film’s central costumes. In an interview published Dec. 10 with W Magazine , West revealed that a monk-like robe worn by Timothée Chalamet s Paul Atreides character was inspired by a design she had seen the Dalai Lama wear. It’s inspired by a design I saw the Dalai Lama wear, but it was hand-woven in Italy, West told the magazine. The Dalai Lama, the spiritual leader of Tibetan Buddhism, has lived in exile in India since fleeing Tibet in 1959. Beijing considers him a separatist, making public references to the religious leader particularly sensitive in China. The Hollywood Reporter first reported that China s Film Bureau had instructed local cinemas to cancel the weekend s advance screenings, with sources telling the publication that a “red line” had been crossed. The report linked the decision to West s wardrobe comment
+
+### The 15 Most Scene-Stealing MCU Performances With the Least Screen Time, Ranked
+Sat, 19 Dec 2026 18:00:00 +0000 — https://www.thewrap.com/creative-content/movies/best-mcu-performances-small-roles-cameos/
+
+This article is part of TheWrap’s series “The Road to ‘ Avengers: Doomsday ,’” looking back at the history of the MCU . The MCU is headlined by the very biggest names in Hollywood, but that doesn t mean those are the most eye-catching performances. There are a number of actors who really took advantage of their limited screen time throughout these many movies and shows and absolutely knocked it out of the park. When we re looking at what exactly qualified as minor roles, it became a bit nebulous; sometimes it was one very brief scene with a few lines of dialogue, and other times – like for shows – it was only getting a scene here or there per episode at most. Regardless, these actors were not given a ton to work with and decided to bring their A++ game anyway. As time runs out on the road to “ Avengers: Doomsday ,” TheWrap is looking back at the first 19 years of the MCU. Here are the 15 best minor performances in the Marvel Cinematic Universe movies and shows. Niyi Akin in Spider-Man: Brand New Day (Sony Pictures Entertainment/YouTube) 15. Niyi Akin as That Guy in Spider-Man: Brand New Day Nobody on this list does as much as Niyi Akin in “ Spider-Man: Brand New Day ” with as little screen time. Akin appears in only one scene, portraying a bystander possessed by Jean Grey (spoilers!) who taunts Spider-Man in the wake of his new transformations. The internet quickly latched onto Akin’s performance — and for good reason! He completely commands the screen with every precious sec
+
+### Who Actually Died in Avengers: Doomsday ? Let s Discuss
+Sat, 19 Dec 2026 17:00:00 +0000 — https://www.thewrap.com/creative-content/movies/avengers-doomsday-who-dies-and-who-lives-doom-collection/
+
+Note: Major spoilers ahead for Avengers: Doomsday Avengers: Doomsday is now in theaters, and yes, there are quite a few casualties. But, somehow, there are both more and fewer than you think. So who actually died in this movie? The Marvel film sees heroes from three different universes The Avengers Universe, The Fantastic Four Universe and The X-Men Universe team up to try and stop an incursion between their worlds. At first they fight each other, purely out of survival instinct, before eventually learning that it s Doctor Doom who caused these incursions, and turning their focus toward him. Unfortunately for our heroes, Doom is nigh unstoppable. Not only is he a renowned scientist, he s also a sorcerer, and none of their powers are enough to defeat his magic. As a result, the body count is pretty high at the end of the film it s just unclear who s fully part of it. Let s break it down. Dead Dead By our count, these are the people who were definitely declared dead or we watched it with our own eyes and did not miraculously reappear: Thor: He was pretty much run through with Doom s magic after getting distracted by the face under Doom s mask. Thor (Chris Hemsworth) put up a good fight, but after mourning that he wouldn t make it home to his daughter Love, he evaporated into Odinforce shimmers and disappeared. Ant-Man : Scott Lang (Paul Rudd) valiantly sacrificed himself to destroy one of Doctor Doom s cannons. He shrank down to get inside, but it could only be disconnected the
+
+### Avengers: Doomsday Earns First Ever $100 Million-Plus Friday at U.S. Box Office
+Sat, 19 Dec 2026 16:08:03 +0000 — https://www.thewrap.com/creative-content/movies/avengers-doomsday-first-100-million-plus-box-office-friday/
+
+The records continue to fall for Disney/Marvel Studios Avengers: Doomsday, which now stands as the first film in U.S./Canada box office history to gross more than $100 million on its opening Friday. Not including the record $75 million from Thursday preview screenings, the fifth Avengers film earned a staggering $105 million from 4,020 locations, bringing its domestic total to $180 million. By comparison, Sony/Marvel Studios Spider-Man: Brand New Day grossed $169.8 million by the end of its opening Friday with $72 million from previews, putting Doomsday on pace to pass that film s all-time domestic record $360 million opening with an industry estimated $377 million. With more than $185 million in presales just for this domestic opening weekend, Avengers: Doomsday is set to turn a huge quarter-making profit for Disney even given the film s astronomic price tag, which is said to be north of $550 million in combined production and marketing costs. It is also set to lead what is expected to be a windfall finale for the 2026 box office, pushing annual totals past $10 billion for the first time since the COVID-19 pandemic. Internationally, Doomsday has already earned $353 million, putting it in the top 10 highest overseas launches in history even before Saturday grosses have been counted and taking the worldwide total to $533 million as it chases the $937 million global opening of Spider-Man: Brand New Day and mounts a bid to join the $2 billion box office club. But even though rem
 
 ### Tom Cruise Cheerfully Promotes Dunesday Despite No Formal Ties to Either Film
 Sat, 19 Dec 2026 04:05:37 +0000 — https://www.thewrap.com/creative-content/movies/tom-cruise-cheerfully-promotes-dunesday-despite-no-connection-to-either-film/
@@ -257,85 +287,55 @@ Sat, 19 Dec 2026 01:36:49 +0000 — https://www.thewrap.com/media-platforms/poli
 
 President Donald Trump claimed that, despite Congress overwhelmingly voting to override his veto of the Epstein Transparency Act II, numerous Republican lawmakers privately called to thank him for vetoing the bill. During a Friday press conference, the president said he was more popular now than I’ve ever been with the Republican Party. A reporter then questioned how that could be the case when the House voted 415-5 and the Senate voted 98-1 to override his veto. The legislation gives survivors of Jeffrey Epstein s abuse and other parties legal avenues to challenge the Justice Department s handling of records related to the disgraced financier. The override marked a significant bipartisan rebuke of Trump, with lawmakers from both parties joining to overturn his veto. Q: Do you think that Republicans no longer view you with the same sense of fear as they once did? Trump: I’m more popular now than I've ever been in the party Q: The override Trump: They called me and apologized. Q: You don’t see that as a rebuke? Trump: No. They called… pic.twitter.com/CrOdua7o26 &mdash; Acyn (@Acyn) December 18, 2026 “It was a big override, sir,” the reporter noted. According to Trump, he had anticipated the outcome, despite previously threatening to veto the legislation again and again if Congress resubmitted it. Under Article I, Section 7, Clause 2 of the Constitution, a president can veto a bill once, but Congress can override that veto with a two-thirds vote in both chambers, making the leg
 
-### Boston Public and Hawaii Five-0 Actor Chi McBride s Cause of Death Revealed
-Sat, 19 Dec 2026 01:21:36 +0000 — https://www.thewrap.com/culture-lifestyle/culture/chi-mcbride-cause-of-death-revealed/
-
-Hawaii Five-0 actor Chi McBride died at home of cardiovascular disease, his death certificate revealed Friday. People was the first to report his cause of death. The 66-year-old died at his Woodland Hills home on Nov. 3 . McBride’s immediate cause of death was listed as arteriosclerotic cardiovascular disease. Atherosclerosis is the buildup of fats, cholesterol and other substances in and on the artery walls, often in the heart, per the Mayo Clinic . The built-up plaque can block blood flow or even burst, creating a blood clot. Limited time &ndash; 75% off Cyber Sale Get unlimited access to TheWrap. $ 1 /week $52 billed annually &middot; Ends Dec. 31 Subscribe now Already a subscriber? Sign in Chronic kidney disease and class I obesity were listed as other significant conditions contributing to his death but not resulting in the underlying cause. His death was listed as natural. McBride s death was first reported by his son, Courtney, who shared with TMZ that his father has died unexpectedly. After a stint in guest-starring roles in the 1990s, McBride portrayed Heavy Gene in 84 episodes of “The John Larroquette Show” between 1993 and 1996, Principal Steven Harper in 84 episodes of Boston Public between 2000 and 2004, and Lou Grover in 160 episodes of “Hawaii Five-0” between 2012 and 2020. He most recently played Max Williams in Netflix s I Will Find You. His film credits included Gone in 60 Seconds, I, Robot and Draft Day. Boston Public creator David E. Kelley remembered McBr
-
-### Shudder Acquires Buddy in Exclusive Streaming Deal
-Sat, 19 Dec 2026 00:50:43 +0000 — https://www.thewrap.com/creative-content/movies/shudder-acquires-buddy-exclusive-streaming-deal/
-
-He s a unicorn from a magic land, and he ll be on Shudder for your streaming plans. Casper Kelly s hit horror movie Buddy, a delightfully demented riff on a Barney & Friends -like children s program, will stream exclusively on Shudder in the new year. The film, which premiered at Sundance before being acquired by Roadside Attractions and Saban Films, will launch on the streaming service for horror fanatics on Jan. 1. “Shudder is the home of so many of my favorite movies and I m honored that Buddy is now among them! Kelly said in a statement. Buddy follows a group of children (led by Delaney Quinn s Freddy) who inhabit the world of a 90s-themed kids show titled It s Buddy! filled with puppets, songs and mascot-like talking animals. The children, along with a woman from the real world played by Cristin Milioti, soon discover the show has a sinister bent and begin to fear the series’ titular orange unicorn (voiced by Keegan-Michael Key). Casper Kelly turned childhood nostalgia into something gloriously unhinged that horror lovers flocked to theaters to see, said IFC Entertainment Group s Mark Ward in a statement. Buddy is outrageous, hilarious and genuinely unsettling, delivering the kind of fearless, boundary-pushing horror that Shudder audiences crave. We couldn t be more excited to bring this twisted crowd-pleaser to the service.” Buddy marks the feature directorial debut for Kelly, who s made a name for himself in the nostalgia-soaked horror space with shorts and TV like The
-
-### Pamela Greenwalt to Exit SAG-AFTRA Executive Role for Senior Adviser Post
-Sat, 19 Dec 2026 00:17:43 +0000 — https://www.thewrap.com/culture-lifestyle/culture/pamela-greenwalt-exits-sag-aftra-chief-communications-marketing-officer-role/
-
-Pamela Greenwalt, SAG-AFTRA s chief communications and marketing officer, is transitioning to a senior strategic adviser role next February, the union shared on Friday. In her new role, Greenwalt will support Duncan Crabtree-Ireland, the national executive director & chief executive officer, and the marketing and communications department while exploring new creative and professional opportunities. Greenwalt joined the organization in 2007, going on to help shape its voice through consequential moments in history, including the 2012 merger of SAG and AFTRA. She also served as strike manager, campaign strategist and communications lead during SAG-AFTRA’s 2023 motion picture, television and streaming strike. “Pamela has been the voice and creative force behind some of the most important moments in our union’s history,” Crabtree-Ireland said in a statement Friday. “She has brought sound judgment and extraordinary expertise to our toughest decisions, built a truly remarkable team and helped our members’ stories reach the world. She has led with integrity, courage and heart. We are deeply grateful for her two decades of service and delighted that we will continue to benefit from her counsel.” Limited time &ndash; 75% off Cyber Sale Get unlimited access to TheWrap. $ 1 /week $52 billed annually &middot; Ends Dec. 31 Subscribe now Already a subscriber? Sign in “It has been the honor of my career to tell the stories of SAG-AFTRA’s members and to build a communications and marketing t
-
-### Avengers: Doomsday Ending Explained And What It Means for Secret Wars
-Sat, 19 Dec 2026 00:08:24 +0000 — https://www.thewrap.com/creative-content/movies/avengers-doomsday-ending-explained-secret-wars/
-
-If you just got out of Avengers: Doomsday , you might still be piecing some of it together. I think most of us are. The Russo Brothers return to the Marvel Cinematic Universe is one of the franchise s biggest entries yet, uniting four teams across three worlds for a multiversal threat that could destroy all reality. And it s a lot. After a universe-shifting ending, viewers will likely walk out of Doomsday with at least a few questions about what happened in the third act of this MCU event — and, I have to be honest, I m still piecing a few of these together myself. Here s everything we know about the ending of Avengers: Doomsday. Warning: This article contains spoilers for Avengers: Doomsday. What is Doom s plan? The multiverse is an abomination. These words, uttered by Robert Downey Jr. s Doctor Doom (and perhaps a not-so-subtle nod to some audiences wariness of the current state of multiverse stories), lay out his grand plan in Avengers: Doomsday — to bring things back down to a single, contained universe. Doom sought to destroy the multiverse after Steve Rogers (Chris Evans) and Peggy Carter (Hayley Atwell) came to his home universe, the Fantastic Four s Earth-828, to avoid their timeline being reset by the TVA. This trip brought over multiversal energy that affected a science experiment of Doom s, scarring his face and killing his wife and child. So Doom tore out the World Heart from Yggdrasil, killing Loki and the multiverse itself. This caused the cascading incursions t
-
-### What the Heck Was That Avengers: Doomsday Post-Credits Scene? Let Us Explain
-Fri, 18 Dec 2026 23:00:00 +0000 — https://www.thewrap.com/creative-content/movies/what-the-heck-was-that-avengers-doomsday-post-credits-scene-let-us-explain/
-
-If you left Avengers: Doomsday early — or just didn t go to an Infinity Vision screening — you probably missed the final post-credits scene. Even if you stayed, you might be a bit confused. The Russo Brothers event film, starring Robert Downey Jr. as Doctor Doom, ends with a massive shake-up to the Marvel Cinematic Universe. After the credits roll, audiences get a little peek at the new status quo — and it is weird . So here s everything you need to know about the Avengers: Doomsday post-credits scene. Warning: This article obviously contains some spoilers . What is the post-credits scene? Since not all of us have Infinity Vision money, here s what happens at the end of Avengers: Doomsday. Any person who saw the movie will see that the film ends with Doctor Doom destroying the multiverse and creating a single new planet in its wake: Battleworld. This world is a hodgepodge creation, lumping in incongruous segments of various realities from throughout the multiverse. In the post-credits scene, we see just how strange this new reality is. But what exactly does that post-credits scene show? Long story short: We see a Red Hulk riding a red dinosaur on Battleworld, with other Hulks on T-Rexes stomping into frame. Actually, it s not that long of a story. It s pretty much just Hulks and T-Rexes. Clearly, this material was too good for the common, non-Infinity Vision folks to get it for their price of admission. Is this the same Red Hulk from Captain America: Brave New World ? You may
-
-### Anya Taylor-Joy Pitched a Famous ‘Dune’ Scene to Denis Villeneuve — and He Kept It
-Fri, 18 Dec 2026 22:28:07 +0000 — https://www.thewrap.com/creative-content/movies/anya-taylor-joy-pitched-dune-scene-denis-villeneuve/
-
-Warning: This article contains spoilers for Dune: Part Three. When Anya Taylor-Joy dove into the role of St. Alia of the Knife, there s one scene from Dune : Messiah that helped her discover everything she needed to know about Frank Herbert s wonderfully strange character. If you re a fan of Messiah, you probably know which scene she s talking about. Without Taylor-Joy, this scene — or, at least, a version of this scene — wouldn t have made it to the screen. The disrobing was my idea, the Dune: Part Three star told TheWrap. When I first read the book, you’re first introduced to adult Alia and she’s naked and performing this insane training sequence. As a fan, as a character introduction, I was like, ‘Wait, this tells me so much about who this person is.’ In the film directed by Denis Villeneuve, who co-wrote it with Brian K. Vaughan, Alia kills a collection of Edric the Guild Navigator s attendants. Covered in blood, she then goes to visit the recently-arrived Hayt, the resurrected Duncan Idaho (played in Dune: Part Three by Jason Momoa). Alia then takes her blood-soaked garments off in front of Hayt, interrogating him in the nude. I sent Denis a text — which, as I sent it, I was like, ‘This is either going to go really well or really really badly’ — and I was like, ‘Hey, I know this sounds strange. I don’t want to show anything, I don’t want anything seen , but I think this scene is an opportunity to give you an insight into her,’ Taylor-Joy said. Jason Momoa and Anya Taylor
-
 ## Collider
 
-### 10 Genuinely Perfect Thriller Movies, Ranked
-Sat, 19 Dec 2026 15:28:12 GMT — https://collider.com/perfect-thriller-movies-ranked/
+### Marvel's Failed Disney+ Series Had a Better Setup for the Avengers Than 'Doomsday'
+Sat, 19 Dec 2026 19:38:12 GMT — https://collider.com/disney-plus-marvel-secret-invasion-better-setup-avengers-doomsday/
 
-There’s nothing like a good thriller . It’s the type of movie that quickens the pulse and raises the hairs on the back of one’s neck. Whether a supernatural thriller, a crime thriller, a psychological thriller, or any of the other countless sub-genres, any quality film with the thriller distinction is designed to evoke chills . The really well done ones, well, they inspire goosebumps that can last a lifetime .
+With Avengers: Doomsday in theaters, audiences are finally introduced to one of Marvel's most iconic villains — Doctor Doom . But compared to the previous Avengers' villain, Thanos, Doom hasn't had the same setup. After Avengers: Endgame in 2019, some fans worried that the next stages of the Marvel Cinematic Universe weren't established enough, and Doomsday might have confirmed their worries.
 
-### ‘Avengers: Doomsday’ Officially Makes Box Office History With a Record-Breaking Debut
-Sat, 19 Dec 2026 15:00:12 GMT — https://collider.com/avengers-doomsday-box-office-biggest-domestic-opening-weekend-record/
+### Snoopy Is ‘A Charlie Brown Christmas’ Biggest Problem
+Sat, 19 Dec 2026 19:38:12 GMT — https://collider.com/a-charlie-brown-christmas-snoopy-problem-apple-tv/
 
-Marvel could make a What If episode set in an alternate universe where Avengers: Doomsday received great reviews, because the movie is already setting box-office records despite mixed reactions from critics and audiences . Not only has this disappointing reception reportedly affected walk-in business this weekend, but it will also impact the film's legs. Movies with weaker audience scores — Doomsday received a worryingly low CinemaScore grade — tend to have a more difficult time in the long run. But with early numbers this high, Doomsday proves that Marvel's audience remains as loyal as ever. It boggles the mind to imagine how massive it could have been armed with the kind of support that Avengers: Endgame opened to.
+From the moment the first Peanuts strip hit newspapers on October 2, 1950, the dynamic between Charlie Brown and Snoopy has been an interesting one. In many ways, there are no two characters more dissimilar: Charlie Brown is insecure, ill-fated, and sensitive, whereas Snoopy is joyful, imaginative, and lives in the moment. Yet they're always there for each other . Charlie Brown is there to give Snoopy the basics of life, and Snoopy is always available as a confidante in return. That makes what happens in A Charlie Brown Christmas all the more puzzling , as it's the former that is front and center. It's a Snoopy problem that no one talks about.
 
-### 10 Best Horror Movies About Real-Life Serial Killers, Ranked
-Sat, 19 Dec 2026 14:41:12 GMT — https://collider.com/horror-movies-real-serial-killers-best-ranked/
+### Toni Collette’s Very Twisted Christmas Horror Movie Is Officially a Streaming Hit
+Sat, 19 Dec 2026 19:30:12 GMT — https://collider.com/toni-collette-krampus-netflix-global-top-10-december-2026/
 
-Plenty of horror films claim to be “based on true events”, but that doesn’t always mean there’s much truth behind them. Take The Blair Witch Project , for example. Daniel Myrick and Eduardo Sánchez’s groundbreaking found-footage horror follows three film students who venture into the Appalachian Mountains to document a local legend known as the Blair Witch. Its ingenious marketing campaign listed the actors as either “missing” or “deceased”, while a dedicated website featured fake police reports and documentary-style interviews, convincing plenty of people that what they were watching was actually real. Of course, it wasn’t (and we’re certainly not about to go looking for the Blair Witch ourselves). Elsewhere, films such as Paranormal Activity, Cannibal Holocaust and The Strangers have all played with the idea of being based on real events, despite having little more than a loose connection to reality.
+The gingerbread men in Krampus are a good argument for buying your Christmas cookies. By the time they turn up, Sarah ( Toni Collette ) and Tom ( Adam Scott ) already have enough to deal with. Their relatives are over for Christmas, a blizzard has knocked out the power, and their son Max ( Emjay Anthony ) has given up on the holiday altogether. Unfortunately for everybody in the house, something was listening.
 
-### ‘Landman’ Can Wait, Taylor Sheridan Has a New No. 1 Show on Streaming
-Sat, 19 Dec 2026 14:30:12 GMT — https://collider.com/taylor-sheridan-frisco-king-paramount-plus-number-1-streaming-debut/
+### 28 Years Later, Disney’s 8-Part Supernatural Series Is a Streaming Hit
+Sat, 19 Dec 2026 19:00:12 GMT — https://collider.com/charmed-streaming-hit-disney-plus-december-2026/
 
-If there's anyone who can go up against Avengers: Doomsday and Dune: Part Three , it's Taylor Sheridan . While the two tentpoles are taking the domestic box office to record-breaking heights, Sheridan's loyal audience made sure to tune in to his latest series. The new show wraps up a typically crowded year for Sheridan, who continues to work at an impressive pace at Paramount+ even though he is poised to switch studios.
+It won't be long before the world is once again consumed by the biggest fantasy franchise of the past 30 years. HBO is risking a lot on its new Harry Potter adaptation , including an eight-episode first season with a reported $200 million budget, production using 4,198 crew members, and 658,000 square feet of sets. The show has been "fairly responsibly made," according to HBO boss Casey Bloys , but the reaction of Potterheads remains the biggest determining factor of the show's success.
 
-### 5 Thriller Shows That Are Even Better Than the Books, Ranked
-Sat, 19 Dec 2026 14:02:12 GMT — https://collider.com/thriller-shows-better-than-books-ranked/
+### ‘Avengers: Doomsday’ Just Broke a 14-Year Franchise Streak
+Sat, 19 Dec 2026 18:59:58 GMT — https://collider.com/avengers-doomsday-cinemascore/
 
-Thriller books are more difficult to adapt for TV than they might seem. On the page, the tension often lives inside a character's head, in the paranoid thoughts and second guesses readers get to share. Put that same story on screen, and all of that inner noise disappears. That can leave even the most brilliant of plots feeling thin, rushed, or just underwhelming. This is also why so many thriller adaptations end up feeling like watered-down versions of the book.
+Marvel spent the last minutes of Avengers: Infinity War making its opening-night audience watch half the universe disappear. Then it sent everybody home to wait a year. The movie still earned an A CinemaScore , the same grade audiences gave Age of Ultron three years earlier. When Endgame finally paid off that cliffhanger in 2019, it earned an A+, matching the grade that moviegoers gave the original Avengers in 2012 .
 
-### ‘The Incredibles’ Director’s New Sci-Fi Detective Movie Is Officially a Netflix Streaming Hit
-Sat, 19 Dec 2026 14:00:12 GMT — https://collider.com/netflix-ray-gunn-brad-bird-animated-sci-fi-movie-streaming-debut/
+### Apple TV’s Sci-Fi Masterpiece Has One of TV’s Most Disturbing Premieres
+Sat, 19 Dec 2026 18:48:12 GMT — https://collider.com/apple-tv-masterpiece-sci-fi-series-pluribus-disturbing-apocalypse-premiere/
 
-It takes courage to counter-program against two surefire mega-hits, but that's what Netflix is doing this week with a new animated offering that's seemingly targeted at a similar demographic. The movie is going up against not only competition on the streamer but also the big-ticket tentpoles Avengers: Doomsday and Dune: Part Three . Combined, the two theatrical releases are poised to generate more than $500 million at the domestic box office this weekend. Meanwhile, those who chose to stay at home are tuning into the new Netflix film, which is going up against a word-of-mouth sensation and an original comedy, both of which debuted a week ago.
+In most TV apocalypses, the people coming for you want you dead. In Pluribus , they want you to be happy . The Apple TV sci-fi series created by Vince Gilligan follows protagonist Carol Sturka ( Rhea Seehorn ) as she struggles with her new life as someone immune to the alien virus that has turned most of humanity into a hivemind that is always deeply concerned with her happiness and well-being. As nice as it may seem, however, Carol is pretty distressed by the whole thing, especially considering how the apocalypse itself — or "the Joining," as the hivemind calls it — takes place in the series premiere . It's one of TV's most chilling apocalypse sequences, and the scariest part is how cheerful everyone is .
 
-### 8 Classic Adventure Books That Are Still Perfect From Start to Finish
-Sat, 19 Dec 2026 13:46:12 GMT — https://collider.com/classic-adventure-books-perfect-start-to-finish/
+### The Stephen King Adaptation That Rivals ‘The Shining’ Is Leaving Free Streaming
+Sat, 19 Dec 2026 18:30:12 GMT — https://collider.com/john-cusack-stephen-king-1408-leaving-tubi-january-2027/
 
-A treasure map is a dangerous thing to leave lying around an inn. So is a fortune buried on a mysterious island, a gentleman's outrageous wager, or an invitation to recover a kingdom from a dragon. The best adventure stories have a wonderful talent for making terrible decisions sound irresistible. Their heroes leave home expecting excitement and discover that survival involves considerably more discomfort, betrayal, and emotional damage than the original invitation suggested.
+The perennially prolific Stephen King is coming off one of the most eventful periods of his career, as far as adaptations of his books are concerned. In 2025, he saw the release of the HBO series It: Welcome to Derry , and four movies — The Long Walk , The Monkey , The Life of Chuck , and The Running Man . This year, his frequent collaborator Mike Flanagan unveiled the highly anticipated Carrie limited series on Prime Video. In addition to a regular stream of new releases, several past adaptations of King's books remain popular on home video. One of the most underrated entries in the King back catalog is on the verge of being removed from its free streaming home.
 
-### Harrison Ford’s Big-Budget Sci-Fi Adaptation Is Being Cut From Free Streaming
-Sat, 19 Dec 2026 13:45:12 GMT — https://collider.com/harrison-ford-sci-fi-enders-game-leaving-tubi-january-2027/
+### The 5 Greatest Books That Were Originally Rejected by Publishers
+Sat, 19 Dec 2026 18:11:12 GMT — https://collider.com/near-perfect-masterpieces-publishers-originally-rejected/
 
-During the heyday of young-adult adaptations on the big screen, the landscape was flooded with movie after movie based on books from a variety of genres, from fantasy to sci-fi. While the Harry Potter franchise and the Twilight Saga led the way, The Hunger Games series wasn't far behind. There were, however, several would-be franchises that didn't take off. Movies like the entirely unrelated The 5th Wave and I Am Number Four couldn't secure sequels, nor could the poorly received Artemis Fowl adaptation. Another movie in this category is a sci-fi adaptation that is currently streaming for free in the United States, but only for a little while longer.
+There's a reason some of the most popular books in recent memory have been eviscerating critiques of the publishing world. There's Josh Silver's Fruit Fly , in which a washed-up novelist stumbles upon a supposed recipe for a bestseller: Go gay. Go sad. Go dark. In Percival Everett's Erasure , a book given a second life by its film adaptation, American Fiction , a black writer pens a deliberately terrible novel full of the very stereotypes the publishing industry seems to want of him. And they lap it up. Because, for all their self-professed ability to find the pulse of the literary world, publishers have a habit of killing greatness. William Golding's Lord of the Flies failed to impress them for years. Frank Herbert wound up publishing Dune with a company better known for its automotive repair manuals. Toni Morrison was fielding rejections for The Bluest Eye while working on publishing herself. And John Kennedy Toole wouldn't live to see A Confederacy of Dunces published, let alone win the Pulitzer Prize. God knows how many great books never made it to print.
 
-### Jon Snow Returns to Westeros in a New ‘Game of Thrones’ Release in 2027
-Sat, 19 Dec 2026 13:30:12 GMT — https://collider.com/game-of-thrones-jon-snow-return-2027-war-for-westeros/
+### The 10 Greatest Dystopian Games of All Time, Ranked
+Sat, 19 Dec 2026 18:09:12 GMT — https://collider.com/best-dystopian-games-all-time-ranked/
 
-Game of Thrones fans have a lot to be excited about as the page turns to 2027. At the start of 2026, HBO released the debut season of A Knight of the Seven Kingdoms , and the studio has already announced that Season 2 will be released in February. Over the summer, HBO also brought back House of the Dragon for its third season, and while it has been renewed for Season 4, it likely won’t be released until 2028 as production ramps up in 2027. It was confirmed earlier this year that Warner Bros. is developing a live-action Game of Thrones movie centered around Aegon’s Conquest, but the movie isn’t coming to theaters until the summer of 2029 .
+Video games are a way for players to escape, and the stunning worlds allow them to do it. From exploring the awe-inspiring cosmos in Mass Effect to adventuring across a fantastical new land of wonder in The Legend of Zelda: Breath of the Wild , these games achieve it perfectly. However, not all games do it, with some of the greatest video games of all time set in dystopian worlds .
 
-### The 10 Best YouTubers of All Time, Ranked
-Sat, 19 Dec 2026 13:27:12 GMT — https://collider.com/best-youtubers-all-time-ranked/
+### ‘Avengers: Doomsday’ Sends Marvel’s Best Recent Action Thriller Back Up the Streaming Charts
+Sat, 19 Dec 2026 18:00:12 GMT — https://collider.com/florence-pugh-thunderbolts-streaming-hit-disney-plus-december-2026/
 
-Movies and TV shows are great, but in the current day and age, they aren't nearly as popular as they once were. This is because of YouTube and other free platforms where fans can log on and watch real people record their daily lives, or them playing video games, or other crazy ideas. This platform is bigger than anything else, and the youth today have become completely enamoured with this style of storytelling.
+After years of waiting, Avengers: Doomsday is here, and box office records are ready to be broken. Alongside Dune: Part Three , Doomsday is projected to make more than $1.1 billion in its opening frame in a double feature driving as much excitement as the "Barbenheimer" phenomenon. Marvel's biggest collection of heroes yet, going head-to-head with Doctor Doom ( Robert Downey Jr. ) might prove a financial success, but the film has far from impressed critics.
 

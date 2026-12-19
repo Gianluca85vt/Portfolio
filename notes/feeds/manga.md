@@ -1,22 +1,19 @@
-# Manga — harvested 2026-12-19T15:36:06.796Z
+# Manga — harvested 2026-12-19T19:58:00.774Z
 
 ## Anime News Network
 
-### Grand Blue Dreaming Season 3 Anime Series Review
-Thu, 17 Dec 2026 12:00:00 -0500 — https://www.animenewsnetwork.com/review/grand-blue-dreaming-season-3/anime-series/.243617
-
-If you thought this show was stupid and crass before, then, well, it still is. And, more or less, you’ve seen it twice over by now.
-
-### Giant Ojosama Anime Reveals Cast Member, Ending Theme Song
-Thu, 17 Dec 2026 11:18:31 -0500 — https://www.animenewsnetwork.com/news/2026-12-17/giant-ojosama-anime-reveals-cast-member-ending-theme-song/.244926
-
-Hiroki Tōchi plays Orihito Fujido in January 11 anime
+_Nothing in the last 48 hours._
 
 ## Crunchyroll News
 
 _Nothing in the last 48 hours._
 
 ## Anime Corner
+
+### Demon Slayer Gets New Galaxy Edition Trading Card Collection Featuring Holographic and One-of-a-Kind Cards by EPOCH
+Sat, 19 Dec 2026 16:55:00 GMT — https://animecorner.me/demon-slayer-gets-new-galaxy-edition-trading-card-collection-featuring-holographic-and-one-of-a-kind-cards-by-epoch/
+
+EPOCH is expanding its Demon Slayer: Kimetsu no Yaiba collectible trading card lineup with&hellip;
 
 ### Love Live! Hasunosora Anime Releases Story Teaser Trailer
 Sat, 19 Dec 2026 13:02:50 GMT — https://animecorner.me/love-live-hasunosora-anime-releases-story-teaser-trailer/
@@ -72,11 +69,6 @@ Girl Meets Rock anime revealed its teaser trailer first main cast, Aki Toyosaki 
 Sat, 19 Dec 2026 04:04:16 GMT — https://animecorner.me/oblivion-battery-season-2-reveals-new-key-visual-ahead-of-april-2027-premiere/
 
 Oblivion Battery Season 2 revealed a new key visual at the anime show's panel&hellip;
-
-### Phantom Busters Anime Reveals Character Trailer, Visual
-Sat, 19 Dec 2026 03:13:01 GMT — https://animecorner.me/phantom-busters-anime-reveals-character-trailer-visual/
-
-Phantom Busters anime revealed at character trailer and visual at Jump Festa 2027. Chika&hellip;
 
 ## MyAnimeList News
 

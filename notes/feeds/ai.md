@@ -1,4 +1,4 @@
-# AI — harvested 2026-12-19T15:36:06.796Z
+# AI — harvested 2026-12-19T19:58:00.774Z
 
 ## OpenAI
 
@@ -37,11 +37,6 @@ Fri, 18 Dec 2026 00:00:00 GMT — https://openai.com/index/faster-inference-with
 
 OpenAI models sped up inference on Etched chips. In 28 hours, they built and optimized a Kimi-K3 kernel to reach 97% of its estimated performance ceiling.
 
-### Global post-election report
-Thu, 17 Dec 2026 17:00:00 GMT — https://openai.com/index/global-post-election-report
-
-OpenAI reviews how ChatGPT helped voters find reliable information in 2026. The report covers efforts to curb AI misuse and protect election systems.
-
 ## Hugging Face
 
 ### Arabic ASR with NVIDIA Nemotron 3.5 Transcribe: Why the Prompt Language Matters
@@ -49,12 +44,6 @@ Fri, 18 Dec 2026 05:00:13 GMT — https://huggingface.co/blog/nvidia/nemotron-tr
 
 ### The finest Qwen4 harness adapters: a single LoRA adapter for efficient agentic coding at every reasoning level
 Fri, 18 Dec 2026 00:00:00 GMT — https://huggingface.co/blog/qwen4-harness-adapters
-
-### Adding segmentation and text-free pointing to vLLM for Molmo 3
-Thu, 17 Dec 2026 19:24:18 GMT — https://huggingface.co/blog/allenai/molmo3-vllm
-
-### Granite Switch 4.1.2: Augmenting Frontier Models with Granite Switch
-Thu, 17 Dec 2026 17:52:43 GMT — https://huggingface.co/blog/ibm-granite/granite-switch-4-1-2
 
 ## Google DeepMind
 

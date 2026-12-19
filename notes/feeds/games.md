@@ -1,6 +1,11 @@
-# Games — harvested 2026-12-19T15:36:06.796Z
+# Games — harvested 2026-12-19T19:58:00.774Z
 
 ## Eurogamer
+
+### BioShock remake passes 1 million wishlists less than a week after its Game Awards reveal
+Sat, 19 Dec 2026 16:31:10 +0000 — https://www.eurogamer.net/bioshock-remake-1-million-wishlists
+
+The ground-up remake of BioShock has passed 1 million wishlists, less than a week after it was revealed at The Game Awards . Read more
 
 ### Call of Duty: Modern Warfare 4 is free to play this weekend, including the full DMZ mode
 Sat, 19 Dec 2026 15:20:50 +0000 — https://www.eurogamer.net/call-of-duty-modern-warfare-4-free-trial-weekend-dmz
@@ -57,11 +62,6 @@ Fri, 18 Dec 2026 15:56:50 +0000 — https://www.eurogamer.net/were-finally-getti
 
 Nintendo has announced a Legend of Zelda Direct - which will show us our first proper looking at the upcoming 2027 film - which will debut on Tuesday, 22nd December 22 at 5pm GMT, 6am PT, and 9am ET. Read more
 
-### 007 First Light sequel confirmed with developer IOI to stay on, as Amazon praises studio as "an outstanding partner"
-Fri, 18 Dec 2026 15:03:10 +0000 — https://www.eurogamer.net/007-first-light-sequel-confirmed-ioi-developer
-
-007 First Light is officially getting a sequel, with Hitman developer IO Interactive kept on board by James Bond license holder Amazon MGM Studios. Read more
-
 ## GamesIndustry.biz
 
 ### Xbox partners with Skydance for Halo movie and Warcraft TV series
@@ -94,16 +94,21 @@ Fri, 18 Dec 2026 09:22:40 +0000 — https://www.gamesindustry.biz/the-game-award
 
 The Game Awards 2026 broke viewership records once again, attracting 205 milllion global livestreams representing an increase of 20% over last year. Read more
 
-### GTA 6 stole the most players from Minecraft
-Thu, 17 Dec 2026 17:51:10 +0000 — https://www.gamesindustry.biz/gta-6-stole-the-most-players-from-minecraft
-
-The analytics firm Ampere Analysis has conducted a study of the games that players switched over from to play Grand Theft Auto 6 on its launch in November. Read more
-
 ## VG247
 
 _Nothing in the last 48 hours._
 
 ## Push Square
+
+### This Is an Inside Job : PS5 s Social Engineering Scandal Gets Bleaker by the Day
+Sat, 19 Dec 2026 18:30:00 GMT — https://www.pushsquare.com/news/2026/12/this-is-an-inside-job-ps5s-social-engineering-scandal-gets-bleaker-by-the-day
+
+Accusations of user info being leaked or sold. We’ve known all year that PlayStation has a huge problem with social engineering , but I think this issue gets bleaker as more information comes to light. The most remarkable thing to me is that it keeps happening, despite many prominent users in the PlayStation community bringing it to the public’s attention this year. Read the full article on pushsquare.com
+
+### PS5 s Most Pre-Ordered 2027 Games Puts God of War Laufey on Top
+Sat, 19 Dec 2026 18:00:00 GMT — https://www.pushsquare.com/news/2026/12/ps5s-most-pre-ordered-2027-games-puts-god-of-war-laufey-on-top
+
+No Kratos? No problem. Even with a new playable protagonist, God of War Laufey looks set to dominate the PS5 in 2027, as Alinea Analytics tips the title to be the most pre-ordered release heading into the New Year. As always with the research firm, it’s worth noting that its numbers are not official, and are just estimates based on its own internal algorithm. It hasn’t communicated officially how it tracks this data, although it certainly doesn’t have access to official information on Sony’s backend. Read the full article on pushsquare.com
 
 ### Guide: These 9+ PS5 & PS Plus Games Are Coming Out Next Week (21st-27th December)
 Sat, 19 Dec 2026 12:00:00 GMT — https://www.pushsquare.com/guides/these-9plus-ps5-and-ps-plus-games-are-coming-out-next-week-21st-27th-december
@@ -155,16 +160,6 @@ Fri, 18 Dec 2026 01:00:00 GMT — https://www.pushsquare.com/news/2026/12/ps5s-m
 
 A big year ahead. Sony’s released a two-minute hype trailer for what’s already shaping up to be another packed year of PS5 games. The trailer spotlights a dozen or so different titles, from both first-party and third-party, and will presumably run as ad roll over the holiday period. Read the full article on pushsquare.com
 
-### Sony CEO Says Human Stories Are Key to PlayStation s Success
-Thu, 17 Dec 2026 20:00:00 GMT — https://www.pushsquare.com/news/2026/12/sony-ceo-says-human-stories-are-key-to-playstations-success
-
-"Think about why publishers keep bringing their major titles". Sony famously convinced the industry’s biggest publishers to join its PS1 project by treating them like rockstars, a lesson it learned from sister subsidiary Sony Music. And in an investors interview , CEO Hiroki Totoki has hinted that human relationships remain at the very core of its gaming business, as it continues to work hard to covet the industry’s biggest names for its consoles. Read the full article on pushsquare.com
-
-### There Has to Be Something Special : Sony CEO Seems Open-Minded But Sceptical of AI
-Thu, 17 Dec 2026 18:30:00 GMT — https://www.pushsquare.com/news/2026/12/there-has-to-be-something-special-sony-ceo-seems-open-minded-but-sceptical-of-ai
-
-"People are drawn to the stories of the artists". Sony is increasingly positioning itself as an entertainment company, and you’d hope it would understand the importance of human creativity as a result. In an insightful investors interview with Mizuho Securities analyst Yasuo Nakane, CEO Hiroki Totoki seemed open-minded about the potential of AI – but also sceptical at the same time. Read the full article on pushsquare.com
-
 ## Game Developer
 
 ### 007 First Light sequel announced in conjunction with Amazon MGM
@@ -186,26 +181,6 @@ Masayoshi Yokoyama says he doesn’t want to pander to any gender, but for some 
 Fri, 18 Dec 2026 16:03:06 GMT — https://www.gamedeveloper.com/programming/give-yourself-a-game-security-primer-with-gdc-s-anti-cheat-report
 
 GDC's new report shares insights from studios and publishers on the front lines of combatting hackers and cheaters.
-
-### Head of Halo Studios Pierre Hintze is departing the company
-Thu, 17 Dec 2026 19:45:00 GMT — https://www.gamedeveloper.com/console/report-head-of-halo-studios-pierre-hintze-is-departing-the-company
-
-Update: Hintze is being replaced by Halo Studios executive producer Damon Conn and director of operations Angela Hession.
-
-### Myst creator Rand Miller retires, Cyan Worlds taps new CEO
-Thu, 17 Dec 2026 19:01:00 GMT — https://www.gamedeveloper.com/business/myst-creator-rand-miller-retires-cyan-worlds-taps-new-ceo
-
-Rand co-founded the company in 1987 and has been its CEO ever since.
-
-### GameMaker restructures, lays off undisclosed number of staff
-Thu, 17 Dec 2026 17:31:00 GMT — https://www.gamedeveloper.com/business/gamemaker-restructures-lays-off-undisclosed-number-of-staff
-
-The company behind the long-running engine is laying off workers as a "necessary step" in changing its business model.
-
-### Blackbird Interactive unionizes with CWA Canada
-Thu, 17 Dec 2026 16:08:39 GMT — https://www.gamedeveloper.com/pc/blackbird-interactive-unionizes-with-cwa-canada
-
-The studio behind Hardspace: Shipbreaker and Minecraft Legends unionizes with over 90 percent of the vote in some provinces.
 
 ## VGC
 
@@ -261,6 +236,31 @@ We’d like to take players’ feedback into account as we consider what to do" 
 
 ## Polygon
 
+### Megabonk Creator Finally Reveals Their Secret Identity
+Sat, 19 Dec 2026 19:41:29 GMT — https://www.polygon.com/megabonk-vedinad-creator-dani-revealed/
+
+The roguelike-action bullet-heaven indie Megabonk was released in summer 2025, and it quickly went viral, amassing thousands of players and positive reviews. Although it's a 3D game, it's quite similar to Vampire Survivors , another popular roguelike game.
+
+### This is why he sounds so familiar...
+Sat, 19 Dec 2026 17:48:19 GMT — https://www.polygon.com/video/this-is-why-he-sounds-so-familiar/
+
+Jimmie Yamaguchi from Fire Emblem: Fortune's Weave discusses how he got into the character of Fabio.
+
+### My Hero Academia's Next Movie Is Doing Something Very Unexpected
+Sat, 19 Dec 2026 16:23:24 GMT — https://www.polygon.com/my-hero-academia-new-movie-original-story/
+
+A new movie based on My Hero Academia has been announced, and it's set to chart new territory for the franchise by telling a brand-new story unrelated to any existing manga or anime arc. It still doesn't have a title, but it already sounds like one of the most interesting My Hero Academia movies yet.
+
+### Picking a Game Release Date Is 'So Bad Now It Almost Doesn't Matter'
+Sat, 19 Dec 2026 16:00:17 GMT — https://www.polygon.com/indie-release-date-gta-6-murals/
+
+It's been brought to the forefront by the recent release of Grand Theft Auto 6 , which sent games of every kind scattering from prime October and November dates either forward into September or back in 2027. Sometimes, planners don't have the luxury of advance warning ; when Hollow Knight: Silksong 's September 2025 release date was announced with just a couple of weeks' notice, it played havoc with the plans of other indie games . Some developers moved their titles; others couldn't. But there's a wider crisis of discoverability, with over 20,000 games released on Steam in 2025, and over 30,000 in 2026.
+
+### Naruto Officially Returns With New Manga Release In 2027
+Sat, 19 Dec 2026 15:44:16 GMT — https://www.polygon.com/naruto-shadow-rising-2027/
+
+In October, we learned that the Naruto franchise is coming back with new anime, manga, and games. At Jump Festa 2027 last night, we got more updates on some of these projects, including the new Naruto: Shadow Rising manga series. We won't have to wait much longer to read it, as it'll start publishing next year.
+
 ### Jujutsu Kaisen Season 4 Teases Its Release Month With Flashy New Trailer
 Sat, 19 Dec 2026 15:13:19 GMT — https://www.polygon.com/jujutsu-kaisen-season-4-release-date/
 
@@ -286,32 +286,37 @@ Sat, 19 Dec 2026 14:00:17 GMT — https://www.polygon.com/5-best-team-ups-in-ave
 
 One of the big thrills of Avengers movies — particularly Avengers movies with additional teams beyond just the Avengers — is the interesting team-ups of disparate Marvel characters. In Avengers: Infinity War , Thor (Chris Hemsworth) teaming up with the Guardians of the Galaxy created a really fun dynamic that both advanced the plot and led to truly hilarious moments. In Avengers: Endgame , Bruce Banner (Mark Ruffalo) having a conversation with the Ancient One (Tilda Swinton) about the nature of the Infinity Stones and their importance to the universe was a really fascinating way to drop some much-needed exposition. And for Avengers: Doomsday , directors Joe and Anthony Russo use the convergence of three different Marvel universes to create some fantastic interactions .
 
-### Quentin Tarantino’s Most Iconic Movie Is About to Disappear From Streaming
-Sat, 19 Dec 2026 13:45:16 GMT — https://www.polygon.com/pulp-fiction-leaving-paramount-plus-december-2026/
-
-If you've been meaning to revisit the movie that made Quentin Tarantino a household name, the clock is ticking. Pulp Fiction is scheduled to leave Paramount Plus on Dec. 31, giving subscribers a little over a week to watch it before it exits the service.
-
-### The Star Wars Sequel Trilogy Officially Returns in 2027, but There’s a Catch
-Sat, 19 Dec 2026 13:00:17 GMT — https://www.polygon.com/star-wars-sequel-trilogy-returns-2027-the-legacy-of-skywalker/
-
-When Disney’s Star Wars sequel trilogy kicked off in 2015 with The Force Awakens , there was renewed hope that the House of Mouse knew exactly what it was doing with the franchise's next era. The result, however, quickly proved otherwise, as the next two movies, The Last Jedi and The Rise of Skywalker , underwent feverish changes in direction and directors.
-
-### 'Pluribus' Season 2 Will 'Reward Everybody's Patience,' Creator Says
-Sat, 19 Dec 2026 12:30:16 GMT — https://www.polygon.com/pluribus-season-2-update-vince-gilligan-apple-tv/
-
-Recently, Vince Gilligan joined Polygon for a conversation about “Paper Hearts,” a 1996 episode of The X-Files he wrote well before he became a household name as the creator of Breaking Bad and Better Call Saul . While talking with him, we couldn’t help but ask for an update on Pluribus , his Apple TV show which is currently filming season 2.
-
-### Nintendo Finally Cracks Down on Slop as Professor Layton Embraces It
-Sat, 19 Dec 2026 12:00:17 GMT — https://www.polygon.com/switchboard-nintendo-eshop-ai-slop-professor-layton/
-
-Switchboard is Polygon's weekly newsletter for all things Nintendo, sent on Thursdays and published on the site on Saturdays. You can subscribe here .
-
-### 26 Years Later, Charlie Brown's Final Quote Is Still a Comic Strip Classic
-Sat, 19 Dec 2026 11:07:16 GMT — https://www.polygon.com/charlie-brown-final-peanuts-line-explained/
-
-Charles Schulz's retirement took the world by surprise. After a period of failing health, Schulz announced on Dec. 14, 1999, that he would end Peanuts . He could no longer see clearly and had been diagnosed with colon cancer. He needed to focus on his health. As a result, Peanuts came to a relatively sudden end nine weeks, after newspapers had worked through Schulz's existing backlog.
-
 ## PC Gamer
+
+### The Witcher 4 is still all about cool sidequests: 'This is something that people really like in our games'
+Sat, 19 Dec 2026 18:43:29 +0000 — https://www.pcgamer.com/games/the-witcher/the-witcher-4-is-still-all-about-cool-sidequests-this-is-something-that-people-really-like-in-our-games/
+
+Speaking to PCG US editor-in-chief Tyler Wilde at The Game Awards, The Witcher 4 narrative director Philipp Weber spoke about the team's approach to side content and meeting the high standard CD Projekt Red set in its prior games. It sounds like we can expect more reactivity and agency even with TW4's next-gen production values, and Weber's words reminded me of one of my favorite quests the studio has done. Weber's words at the end made me think of Carnal Sins, a standout Witcher 3 quest where Geralt hunts down a serial killer. There comes a point where you encounter a man who may be the killer in flagrante delicto with his next victim, and you are presented with a snap decision to kill him on the spot or hear him out. Turns out, he's an unrelated serial killer, a professional peer of the guy you're actually hunting. If you paid close enough attention to the clues, you'll probably be more inclined to hear him out first, and be pointed toward your actual target. If you kill him on impulse, though, the quest will wrap up on a high note, as if you'd caught the actual guy. The real killer escapes the city to start over somewhere else, sending you a taunting letter later in the game. I love this twist to an already-great quest, and would appreciate seeing more like it from CDPR. Cyberpunk and The Witcher generally have great reactivity and variability in the overall arcs of their stories, but not within individual quests⁠—maybe just a binary choice at the end. I'm not knocking it:
+
+### How one of the world's first internet gaming services came to own one of Japan's most famous developers
+Sat, 19 Dec 2026 18:00:00 +0000 — https://www.pcgamer.com/gaming-industry/how-one-of-the-worlds-first-internet-gaming-services-came-to-own-one-of-japans-most-famous-developers/
+
+Weird Weekend Weird Weekend is our regular Saturday column where we celebrate PC gaming oddities: peculiar games, strange bits of trivia, forgotten history. Pop back every weekend to find out what Jeremy, Josh, Rick and Ted have become obsessed with this time, whether it's the canon height of Thief's Garrett or that time someone in the Vatican pirated Football Manager . Remember that bit in Metal Gear Solid 2: Sons of Liberty , where we discover that Liquid Snake survived his apparent demise in Metal Gear Solid through his disembodied arm, which then proceeds to assume control of Revolver Ocelot after the gunslinging villain has it surgically attached to his body? Of course you do! It's one of gaming's most famous twists, renowned for its gleefully preposterous nature. Preposterous, that is, unless you happen to be a Japanese telecommunications company, in which case it's a pretty good allegory for how you've survived the last 30 years. The company in question is Dwango, the awkward acronym for the profoundly more awkward Dial-up Wide-Area Network Game Operation. (Image credit: Konami) Today, Dwango is a multibillion-dollar operation located in Tokyo. But its origins lie on the other side of the world, in an early online gaming service created by Texan businessman Bob Huntley (known as Dwango Bob) and his partner Kee Kimbrell. Dwango emerged during the Cambrian explosion of PC gaming in the 1990s and, like so many other offshoots of that explosion, it owes its existence to Do
+
+### Metal Gear Solid 1 gets 60fps rendering as heroic fans hit a new mod milestone
+Sat, 19 Dec 2026 18:00:00 +0000 — https://www.pcgamer.com/games/action/metal-gear-solid-1-gets-60fps-rendering-as-heroic-fans-hit-a-new-mod-milestone/
+
+I've said it before, and I'll say it again: the Metal Gear Solid Master Collection Vol 1 is in a great state now. Fire up any of the included games and go, and you're gonna have a good time. But that doesn't mean there isn't still work to do, tweaks to make. MGSM2Fix—the premiere graphic fixpack for Metal Gear Solid 1 (though it supports a few other games too)—has hit a big new milestone. It's reached 4.0, bringing with it the overarching title of "You've got a great butt". No one writes romance like Hideo Kojima. The headline item here is that MGS1's Master Collection version can now, with the patch, render at a whole 60 frames per second. Ordinarily, you're restricted to 30fps, or even 25fps if you choose to play the game's PAL version. Now, you can get a buttery smooth Solid Snake with the magic of interpolation—"game speed is unchanged", says mod creator nuggslet. Interestingly enough, if you're dead-set on playing the game's PAL version, the mod also creates a new, 60hz rendering mode for them , meaning they will render at a much-nicer-feeling 30fps over their default 25. In addition, the mod now adds a widescreen (ie not stretched out) HUD, moving in first-person mode, and various fixes. You can check out the full patch notes here . The 4.0 patch has gotten more than a few updates since it released earlier this week, mind you, so don't download that version. At the time of writing, the most recent version is MGSM2Fix 4.0.5 . I'd have a check of the mod's GitHub to make 
+
+### The best game I played all year was a puzzling horror fever dream full of clowns, musicals, and legally-distinct Animal Crossing characters
+Sat, 19 Dec 2026 18:00:00 +0000 — https://www.pcgamer.com/games/horror/the-best-game-i-played-all-year-was-a-puzzling-horror-fever-dream-full-of-clowns-musicals-and-legally-distinct-animal-crossing-characters/
+
+Personal Pick (Image credit: Future) In addition to our main Game of the Year Awards 2026 , each member of the PC Gamer team is shining a spotlight on a game they loved this year. We'll post new personal picks each day throughout the rest of the month. You can find them all here . There's a killer on the loose, and the only police officer in Timesville is dead. I found him slumped over his desk, eyes gouged out and blood dripping from every orifice. So it's all up to me, a small boy who just recently got his eyes, arms, and mouth back, to solve the case and save all of these kind-of-but-not-really Animal Crossing characters from what will likely be an equally gruesome death. How am I going to do this? With the help of a telescope, some termites, a turtle with a golden tooth, and my own quick wit. That's to say I have no idea what's going on, but whatever I'm doing is working, which in a nutshell is why I love Endacopia so much. (Image credit: Andyland) Endacopia is primarily a point-and-click game, but it also has puzzles, horror, romance, a parry system, fishing, a nine-to-five job, and some really catchy musical interludes. You play as Mellow (short for Marshmellow), a young lad who escaped from a dangerous house and a lizard called Henry. In your escape, you fell into an even stranger world. With the help of Tip, a sentient signpost, you need to first find your mouth, hands, and eyes (which fell off in a fall), and then figure out how to make the most of this adventure. En
+
+### Of course The Blood of Dawnwalker won Best RPG at The Game Awards—it's the conventional pick
+Sat, 19 Dec 2026 17:00:00 +0000 — https://www.pcgamer.com/games/rpg/of-course-the-blood-of-dawnwalker-won-best-rpg-at-the-game-awards-its-the-conventional-pick/
+
+Dungeon Master (Image credit: Future) Welcome to Dungeon Master , PC Gamer's regular RPG column, where Online Editor Fraser Brown delves into PC gaming's most beloved and enduring genre. Grab a seat in our badly-lit tavern and please ignore the goblin puke. Big Geoff's Game Awards Extravaganza 2026 has done RPGs dirty (but at least it's not as bad as the strategy category). This year saw The Blood of Dawnwalker go up against a bunch of big JRPGs and one SRPG and take home the award. This is some classic TGA bullshit. The Game Awards is a deeply homogenised, corporate, shallow show—but so are most award ceremonies. I'm not throwing shade at the nominees—they are, for the most part, deserving, if dreadfully vanilla, picks. But they don't remotely reflect the vibrancy of the genre. (Image credit: Rebel Wolves) Indies, as always, get the short shrift. With only the occasional exception, your best bet as an indie developer is to hope you'll be nominated for Best Independent Game or the broad, barely-thought-out Games for Impact. Most categories aren't just dominated by blockbuster games, they're filled with them exclusively . GOTY, Best Game Direction, Best Narrative, Best Audio Design, Best Performance, Best Ongoing and all the genre awards—not a single indie game among them. It's shockingly bad. It's also not entirely The Game Awards' fault. These nominations come from a jury made up of games media and influencers, including PC Gamer. When you get 100 outlets and influencers put
+
+### My Christmas list of dream MMOs that'll probably never happen
+Sat, 19 Dec 2026 16:00:00 +0000 — https://www.pcgamer.com/games/mmo/my-christmas-list-of-dream-mmos-thatll-probably-never-happen/
+
+Terminally Online (Image credit: Future) This is Terminally Online : PC Gamer's very own MMO column. Every other week, I'll be sharing my thoughts on the genre, interviewing fellow MMO-heads like me, taking a deep-dive into mechanics we've all taken for granted, and, occasionally, bringing in guest writers to talk about their MMO of choice. Like our own Lincoln Carpenter, who's been enjoying a version of the galaxy far, far away from a long time ago. New MMOs are kind of a non-starter—I mean, sure, there's a couple in the pipeline like Guild Wars 3, but the industry's in a dire spot, which means that MMOs (which are expensive, time-consuming to make, and never a sure bet) are in a rough spot as well. But humour me for a moment: What if they weren't? What if we were in the same golden age boom we were when every game and their mom was getting an MMO? I'm talking about the era that gave us Star Wars: The Old Republic, The Matrix Online, Warhammer Online, Lord of the Rings Online: There was a time where if there was a property, there was a genuine, actual chance it'd be turned into an MMO. So here's my Christmas list—full of impossibilities, a wish upon a star. Deadlock By far the highest on my list for MMO Santa—so much so that I've literally already written an article about it —but Deadlock's worldbuilding and setting is just ripe to be expanded upon. Tucked between the occult annals of character biographies and voicelines is a world I'm just dying to actually explore. (Image 
 
 ### Doom's game director thinks there's still potential in the series' current design philosophy: 'There's definitely another one in there for sure, probably two or six'
 Sat, 19 Dec 2026 13:52:23 +0000 — https://www.pcgamer.com/games/fps/dooms-game-director-thinks-theres-still-potential-in-the-series-current-design-philosophy-theres-definitely-another-one-in-there-for-sure-probably-two-or-six/
@@ -342,36 +347,6 @@ Just a few weeks after cancelling the Steam Next Fest planned for February , Val
 Fri, 18 Dec 2026 20:04:21 +0000 — https://www.pcgamer.com/games/sim/ace-combat-8-wings-of-theve-launches-a-free-demo-on-steam/
 
 Ace Combat 8: Wings of Theve is great: We gave it a towering 92% score in our September review , calling it "a masterpiece of arcade flight action." And if that's not enough to convince you to climb in the cockpit, maybe the new demo that's now available on Steam will do the job. The Ace Combat 8 demo contains the first four missions of the full game, which sees players become the legendary pilot known as the Wings of Theve, leading the legendary Joker Flight squadron into battle against the Federation of Central Usea. If you try the demo and dig it enough to jump into the whole thing—and that 92% review score suggests you might—your progress will carry over, although if you're digging it that much you might want to start afresh anyway. The thing I find intriguing about Ace Combat 8 is the way it apparently interweaves anime melodrama into its arcade flight action. I was big into the flight sim thing, back in the days when Chuck Yeager and Microprose were big names on the scene, but they were fairly dry, technical affairs, with character interactions typically limited to stuff like this: (Image credit: Microprose) Ace Combat 8 is a full-on soap opera by comparison, packed with chatty weirdos who collectively make Top Gun look like a Royal Air Force training film. It sounds strange to me, but apparently it works: Reviewer Nova Wright praised the "consistently high quality of both writing and dialogue across Ace Combat 8's campaign that I think even series veterans will find su
-
-### 'We messed something up,' Epic says, as it removes Palworld from its store just 3 days after launch and cancels a planned Fortnite crossover
-Fri, 18 Dec 2026 18:10:17 +0000 — https://www.pcgamer.com/software/platforms/we-messed-something-up-epic-says-as-it-removes-palworld-from-its-store-just-3-days-after-launch-and-cancels-a-planned-fortnite-crossover/
-
-This is a strange one: Just a few days after Palworld launched on the Epic Games Store, and literally hours before a planned Fortnite collaboration was set to kick off, the game has been removed, and the collaboration cancelled. Palworld launched on the Epic store on December 15, and everyone who purchased the game was promised the Depress Outfit and Depresso's Espresso emote as a free reward. The items were slated to be delivered at 7 pm ET on December 17, but two hours after that deadline Epic called a surprise halt to the whole thing by way of a cryptic message on the Epic Games Store's X account: (Image credit: Epic Games Store (Twitter)) "We messed something up on our end and cannot deliver the Depresso outfit to our players as promised," Epic said. "For players who purchased Palworld while it was available, Epic is refunding the purchase and gifting the game to you for free." Palworld's Epic store page is still up, but it's now listed as "coming soon." Numerous replies to Epic's message point the finger at the studio's embrace of AI. Epic said in October that its updated store launcher was " vibe coded ," and subsequently made clear that it wasn't joking . If anything, the studio has doubled down on the power of AI-powered software development, such as making wild claims about how, in 2027, AI will be able to create GTA 6-level games in just a few months . Epic has said nothing beyond "we messed something up," though, and Pocketpair hasn't said anything at all—even Pock
-
-### The spirit of '90s FMV games is alive and well in China
-Fri, 18 Dec 2026 18:00:00 +0000 — https://www.pcgamer.com/games/adventure/the-spirit-of-90s-fmv-games-is-alive-and-well-in-china/
-
-Personal Pick (Image credit: Future) In addition to our main Game of the Year Awards 2026 , each member of the PC Gamer team is shining a spotlight on a game they loved this year. We'll post new personal picks each day throughout the rest of the month. You can find them all here . There was a time when the western games industry felt like it oscillated with real-life actors doing the real-life cheesiest performances ever committed to film. We had Wing Commander, we had Command and Conquer, we had that Gabriel Knight game starring the barista from Frasier. Our cups runnethed over with 240p cutscenes featuring Actual Dudes. These days? Wales Interactive and studios like it continue to do noble work, but the FMV game is a diminished presence, a relic of a lost age. That is, until you turn your eye to China, and realise that FMV is not dead, it has simply moved house. I don't know what they've got in the water over there, but China's game studios keep producing absurdly lavish interactive cinema at a rate which suggests they get tax breaks for it. I had a grand time with Breakout 13 , for instance, and last year's Road To Empress 1 brought much fun and lethal soup. Now, Road To Empress 2 is here to conclude the tale of Empress Wu Zetian—China's only undisputed female ruler—and her rise to power. Drama! Intrigue! Supernaturally beautiful people! Is it historically accurate? Assuredly not, but let's say 'yes, absolutely' anyway. Where RTE1 was about navigating imperial politics as 
-
-### Hipfire is the best-fire: How 'aim-down-sights' made shooters boring
-Fri, 18 Dec 2026 17:51:53 +0000 — https://www.pcgamer.com/games/fps/hipfire-is-the-best-fire-how-aim-down-sights-made-shooters-boring/
-
-Welcome back to FOV 90 , the only FPS column that shoots from the hip. One of the joys of growing up is learning the skill of liking things. I spent my late twenties opening my mind to entertainment that didn't come naturally as a kid. This led to getting into my first sport (baseball) as well as catching up on films, TV shows, and videogames older than me. FOV 90 (Image credit: Future) Welcome to FOV 90 , an FPS column from staff writer Morgan Park. Every other week, I cover topics relevant to first-person shooter enjoyers, spanning everything from multiplayer and singleplayer to the old and the new. The experience has been intellectually nutritious, socially enriching, and most of all fun. I've become a person with a favorite Star Trek TNG season (three), a favorite Martin Brest movie (Midnight Run), and a least favorite MLB player (Manny Machado, screw that guy). It's thanks to this ongoing exercise that complaints about modern media from an older crowd that I used to write off as nostalgia-goggled silliness now ring very true, such as how more shows should go back to 22-episode seasons, or how weird it is that so many movies look straight-up bad now . It's difficult to notice a cultural backslide when you lack the context, but once you do see the uncorrected error, it's even harder to let it go. Looking backward at the FPS has brought similar complaints to the surface, one of which I inflict upon you now: Aim-down-sights is the most overused and overrated mechanic in FPS 
-
-### CD Projekt will introduce whole new monsters in The Witcher 4 and is redesigning the old ones: 'We've made the entire beauty pass over them'
-Fri, 18 Dec 2026 17:20:22 +0000 — https://www.pcgamer.com/games/the-witcher/cd-projekt-will-introduce-whole-new-monsters-in-the-witcher-4-and-is-redesigning-the-old-ones-weve-made-the-entire-beauty-pass-over-them/
-
-The Witcher 4 's story has three key elements: Ciri, witcher schools , and the Conjunction of the Spheres. This latter feature is an astronomical phenomenon that reshaped the Witcher's world 1,500 years before the events of the novels, and will do so again in CD Projekt's latest fantasy adventure. This has all kinds of grand ramifications for the experiences we might have in The Witcher 4, but it also facilitates a far more pragmatic feature for CD Projekt's sequel—new monsters. The conjunction is partly responsible for all the weird critters Geralt fights in the original trilogy (and for the world needing witchers in the first place, to some extent), and according to The Witcher 4's game director Sebastian Kalemba, a second conjunction means there's gonna be all new monsters to deal with. "[The conjunction] touches everything, including monsters, the way they behave, the way they populate the world. But obviously one of the goals was that, with new [world] hubs we also have to introduce new monsters," Kalemba explained. "Even the monsters that are coming back from the previous games, these monsters like drowners … are completely reskinned, and we've made the entire beauty pass over them to make them even more visceral, to make them even more grounded." But CD Projekt isn't just expanding the series' bestiary and giving existing monsters a visual refresh. The studio also wants to make the experience of monster hunting feel more immersive. "We really put a lot of attention to 
-
-### The producer behind Cregger's Resident Evil film and the distributor of Exit 8 are joining forces with Red Barrels for an Outlast film
-Fri, 18 Dec 2026 17:01:25 +0000 — https://www.pcgamer.com/movies-tv/the-producer-behind-creggers-resident-evil-film-and-the-distributor-of-exit-8-are-joining-forces-with-red-barrels-for-an-outlast-film/
-
-I'm thriving in the age of great videogame adaptations. Cyberpunk: Edgerunners, Arcane, and the recent Resident Evil film are just some of my favourites. But what do you do with a game so grotesque that it's a miracle it's even able to be a videogame? I guess we're going to find out, because Outlast is coming to the silver screen. Neon has acquired the worldwide rights to Outlast (via Deadline ). The plan is to make a film based on the survival horror series alongside producer Roy Lee of Vertigo Entertainment, who recently worked on Zach Cregger's Resident Evil film. The indie developer Red Barrels will be working on the film as well as a partner. (Image credit: Red Barrels) This is a pretty bold move. Resident Evil was a huge success, but it's tame in comparison to Outlast. Just a couple of months ago, I was talking to Red Barrel's co-founder about how they're able to walk right up to the line with its gore without going too far. It's not an easy thing to do—I don't think any other dev team would be capable of pulling it off. Luckily, JT Petty, the primary writer for Outlast since the first game released, will be writing the film's script. Petty brought us iconic dialogues, such as the Necrophiliac from the first Outlast, who shames us for looking at him doing, well, you can probably guess what. This is a huge relief, because, as I said before, I don't think anyone else could pull off the super dark yet kind of funny world of Outlast. If I could ask for one thing, though, fr
-
-### Queen's Domain, 2026's best metroidvania, has sold half a million copies
-Fri, 18 Dec 2026 16:11:57 +0000 — https://www.pcgamer.com/games/rpg/queens-domain-2026s-best-metroidvania-has-sold-half-a-million-copies/
-
-It's remarkable that, in the avalanche of games during the run-up to Grand Theft Auto 6 , one that stood out the most is a game nobody was talking about beforehand. That game is Queen's Domain, a lo-fi RPG throwback made by just two developers that sneaked onto Steam right at the end of October. Queen's Domain couldn't have arrived at a less ideal time, yet it captured the imaginations of players and the PC Gamer crew alike. That widespread fascination has converted into financial success for developer Freshly Baked Games, which just announced that Queen's domain has sold half a million copies. "We're dropping by to celebrate a major milestone with you," Freshly Baked Games said in a short but sweet Steam post. "We've officially sold 500,000 copies! Thank you so much for your support!" The announcement was accompanied by an 'accolades trailer', with Freshly Baked Games showing off all its lofty review scores." As for why Queen's Domain has stolen players' hearts, it's basically a giant fantasy rabbit hole that you go tumbling and tumbling and tumbling down, its strange, lo-fi world crammed with secrets, shortcuts, alternate pathways all connecting countless places to explore. It's a feature that PC Gamer's Ted Litchfield highlighted in his Queen's Domain review: "Queen's Domain isn't concerned if players see every cool thing it has to offer, but it has so many moments of serendipitous discovery, this potential for surprise and wonder, you have strong odds of stumbling across 
 
 ## GameSpot
 
@@ -437,6 +412,21 @@ GTA 6 has dozens of tricks up its metaphorical sleeve, but don't expect to sling
 
 ## Rock Paper Shotgun
 
+### Moonblade: The Goddess of the Abyss is a 3DS-looking metroidvania set in a hollowed out earth hidden behind a door that's been closed for 20,000 years
+Sat, 19 Dec 2026 18:54:00 +0000 — https://www.rockpapershotgun.com/moonblade-the-goddess-of-the-abyss-is-a-3ds-looking-metroidvania-set-in-a-hollowed-out-earth-hidden-behind-a-door-thats-been-closed-for-20000-years
+
+I'm going to share a take with you all, and you need to be normal about it, alright? Okay, thank you. I think that outside of the PS2, the greatest era of graphics belongs to the Nintendo 3DS. This is obviously a flattening statement that presupposes all 3DS games look the same, so I should clarify that I do mean this in the sense of how the limitations of the console informed how models had to be designed in order to be readable on a (all things considered) small screen. Read more
+
+### Raft's first expansion The Deep looks like a thalassophobic nightmare and perfect for those with a penchant for sunken cities
+Sat, 19 Dec 2026 17:55:10 +0000 — https://www.rockpapershotgun.com/rafts-first-expansion-the-deep-looks-like-a-thalassophobic-nightmare-and-perfect-for-those-with-a-penchant-for-sunken-cities
+
+As a child myself and a friend were treated to a trip to Legoland by my parents. I got my drivers licence, I waited as my friend and dad went on a rollercoaster (I chickened out), and I went&hellip; on a log flume. As all log flumes start, it was a peaceful experience that slowly brought us towards the big drop. By the time I got there, it was too late. Everything went white. I had died. Read more
+
+### Valve say no to devs wanting to set up their own Steam Next Fest style events citing their ongoing backlog problem they won't say is probably due to AI still
+Sat, 19 Dec 2026 16:52:00 +0000 — https://www.rockpapershotgun.com/valve-say-no-to-devs-wanting-to-set-up-their-own-steam-next-fest-style-events-citing-their-ongoing-backlog-problem-they-wont-say-is-probably-due-to-ai-still
+
+Last month, Valve shared that they were cancelling the upcoming February edition of their now fairly regular Steam Next Fest. At one point in time the event was quite a useful way of getting demos in front of more eyeballs, but in recent years (as in the years where genAI has become an increasingly difficult to ignore problem) the event has been flooded with submission, drastically reducing visibility. Valve cited the reason for the cancellation being the large backlog of submissions they're having to deal with, and now as a result of this ongoing issue, they've shared how they're changing third-party events. Namely, you can't do your own take on Steam Next Fest. Read more
+
 ### Marathon's bold design and lore outshines even Bungie's legendary gunplay
 Sat, 19 Dec 2026 12:00:00 +0000 — https://www.rockpapershotgun.com/marathons-bold-design-and-lore-outshines-even-bungies-legendary-gunplay
 
@@ -481,19 +471,4 @@ Well, that's bound to have done it. The 'Oh for Pete's sake Paradox'ometer, stra
 Fri, 18 Dec 2026 12:00:20 +0000 — https://www.rockpapershotgun.com/star-wars-galactic-racer-let-me-finally-live-my-dream-of-driving-intergalactic-junk-heaps
 
 A long time ago in a galaxy far, far away, some absolute crocks are smashing into each other for their pilots' respective space clout. It's Star Wars: Galactic Racer ! Read more
-
-### Denshattack's biggest update in months adds Rhythm Showdown mode, a musical note-matcher based on the campaign's Guitar Hero tribute level
-Fri, 18 Dec 2026 11:31:10 +0000 — https://www.rockpapershotgun.com/denshattacks-biggest-update-in-months-adds-rhythm-showdown-mode-a-musical-note-matcher-based-on-the-campaigns-guitar-hero-tribute-level
-
-Fresh off its thumping RPS Advent Calendar success &ndash; eighth from top, hell yeah &ndash; stunty train-flipper Denshattack has given itself the Christmas pressie of its first major update since September. It&rsquo;s a nice one too, expanding - into a full standalone mode - one of the game&rsquo;s most memorable story stages, a gleefully bonkers Guitar Hero pastiche in which you plough your locomotive though shining note markers in time with a beat. Read more
-
-### Dave the Diver is getting official mod support in 2027, though the chaser to that shot is the Like a Dragon and Godzilla DLCs being delisted this month
-Fri, 18 Dec 2026 08:01:00 +0000 — https://www.rockpapershotgun.com/dave-the-diver-is-getting-official-mod-support-in-2027-though-the-chaser-to-that-shot-is-the-like-a-dragon-and-godzilla-dlcs-being-delisted-this-month
-
-Dave the Diver is no stranger to outside influences, what with DLCs based on Dredge , Like a Dragon , Godzilla , and even an upcoming crossover with fellow seabound adventure Subnautica 2 . Starting next year, that toybox mentality will be enshrined in official modding support via the Dave the Diver mod kit, which developer Mintrocket describes as being "built together with CurseForge" - the 'official' mod platform of choice for games like Minecraft and World of Warcraft . Read more
-
-### Sword Hero is a grim open world RPG inspired by Gothic that's much more intriguing than its tepid title suggests
-Thu, 17 Dec 2026 17:45:00 +0000 — https://www.rockpapershotgun.com/sword-hero-is-a-grim-open-world-rpg-inspired-by-gothic-thats-much-more-intriguing-than-its-tepid-title-suggests
-
-Sword Hero is an open world fantasy RPG inspired by the crusty Gothic series, in which you explore a weather-beaten island contested by three factions. You'll visit hardscrabble medieval towns, roam a wilderness of burnable vegetation, and poke into the catacombs. You'll build a reputation with NPCs who follow their own routines across a day-night cycle. You'll break laws and reap the fallout. You'll pick locks in cutaway 3D view, and work out how to dispose of corpses that will eventually vanish through "natural" means. You'll master a directional combat system, sprouting scars and potentially losing limbs. You'll become a landlord, if you must. It's got many strings to its Wolfshredder Bow, based on the marketing blurb at least, which makes it even funnier that developers ForestWare have encumbered it with such a boring title. The boringness doesn't appear to be a joke. I look forward to the modern-day sequel "Gun Protagonist", and the prequel farming sim "Spade Haver". In fairness, I have a similar relationship with article headlines. They're usually the last thing I bolt together, and honestly, who cares anymore. Read more
 
