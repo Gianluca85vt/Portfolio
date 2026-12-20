@@ -2009,5 +2009,10 @@
     "at": "2026-12-18T16:35:54.263Z",
     "facebookError": "1098893486828059/feed -> HTTP 400 Error validating access token: The session has been invalidated because the user changed their password or Facebook has changed the session for security reasons.",
     "bluesky": "at://did:plc:jphedra6dqvi3ylpnenvbsch/app.bsky.feed.post/3n4xgh4alk62m"
+  },
+  "dune-part-three-no-ai-definition": {
+    "at": "2026-12-20T19:25:32.423Z",
+    "facebookError": "1098893486828059/feed -> HTTP 400 Error validating access token: The session has been invalidated because the user changed their password or Facebook has changed the session for security reasons.",
+    "bluesky": "at://did:plc:jphedra6dqvi3ylpnenvbsch/app.bsky.feed.post/3n54quc6i4m25"
   }
 }
