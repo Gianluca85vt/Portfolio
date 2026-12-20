@@ -35,6 +35,11 @@ lands hardest on are not directors.
 
 ## What the word covers now
 
+<figure>
+  <img src="/img/blog/dune-part-three-no-ai-definition/shot-02.jpg" loading="lazy" width="1440" height="810" alt="" />
+  <figcaption>Denis Villeneuve photographed at Dune: Part Three events, by Elyot Boudart and SkywalkerEccleston (CC BY-SA 4.0) and Raph_PH (CC BY 2.0), via Wikimedia Commons</figcaption>
+</figure>
+
 Open a modern renderer and the denoiser in it is a neural network. Intel's Open
 Image Denoise and NVIDIA's OptiX denoiser were both trained on pairs of noisy
 and converged ray-traced frames, and they ship inside Arnold, Redshift, Karma
