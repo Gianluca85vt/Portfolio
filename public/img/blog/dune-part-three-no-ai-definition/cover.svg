@@ -1,0 +1,14 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1200 900" width="1200" height="900" role="img" aria-label="No AI in Dune 3, and no definition of AI">
+  <defs>
+    <linearGradient id="bg" x1="0" y1="0" x2="0.6" y2="1">
+      <stop offset="0" stop-color="#18011F"/>
+      <stop offset="1" stop-color="#5B3FBF"/>
+    </linearGradient>
+  </defs>
+  <rect width="1200" height="900" fill="url(#bg)"/>
+  <text x="80" y="150" font-family="Helvetica, Arial, sans-serif" font-size="34" fill="#C9BBF0" letter-spacing="6">FILM &amp; TV</text>
+  <text x="80" y="330" font-family="Helvetica, Arial, sans-serif" font-size="150" font-weight="700" fill="#FFFFFF">NO AI</text>
+  <text x="80" y="430" font-family="Helvetica, Arial, sans-serif" font-size="58" font-weight="600" fill="#FFFFFF">and no definition of it</text>
+  <text x="80" y="520" font-family="Helvetica, Arial, sans-serif" font-size="38" fill="#D6CCF5">Dune: Part Three, in cinemas 18 December 2026</text>
+  <rect x="80" y="580" width="420" height="4" fill="#C9BBF0" opacity="0.5"/>
+</svg>
