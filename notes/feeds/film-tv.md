@@ -1,4 +1,4 @@
-# Film & TV — harvested 2026-12-20T10:24:46.637Z
+# Film & TV — harvested 2026-12-20T15:50:08.796Z
 
 ## Variety
 
@@ -173,11 +173,6 @@ Sat, 19 Dec 2026 23:59:02 +0000 — https://beforesandafters.com/2026/12/20/goll
 
 Watch this official making of featurette, and find out how to get the upcoming magazine. Plus, don t miss the special issue of befores afters magazine looking back at the trilogy. Coming soon! Subscribe to DIGITAL now to get the issue as soon as it s out. The post Gollum featurette released for LOTR anniversary appeared first on befores & afters .
 
-### Coming soon! A very special issue of the magazine on 25 years of The Lord of the Rings
-Fri, 18 Dec 2026 10:44:36 +0000 — https://beforesandafters.com/2026/12/18/coming-soon-a-very-special-issue-of-the-magazine-on-25-years-of-the-lord-of-the-rings/
-
-Out soon in PRINT and DIGITAL. Subscribe here to get the issue in DIGITAL as soon as it s out. Twenty-five years ago, audiences were transported to Middle-earth in a way that few films had ever managed. Peter Jackson’s The Lord of the Rings trilogy was an extraordinary undertaking, one that began with an ambitious vision to bring J.R.R. Tolkien’s beloved world to the screen, but quickly grew into one of the most remarkable filmmaking achievements in cinema history. Made in New Zealand, across an unprecedented production spanning three films, it was a project that would not only redefine fantasy filmmaking but put the country’s creative and technical talent firmly on the world stage. To celebrate this 25th anniversary, befores & afters will soon be releasing an in-depth magazine in print and digital. Over a number of days at Wētā FX and Wētā Workshop in Miramar, Wellington, New Zealand, befores & afters spoke with nearly 30 members of the team who had worked on films in the original trilogy, and who are still very much part of the Wētā FX and Wētā Workshop families today. Here s a special look at the table of contents for the issue: A quarter century of Wētā artistry Philippa Boyens ‘accidentally’ became a screenwriter on The Lord of the Rings The passion of Richard Taylor Finding Gollum: Joe Letteri on coming on board ‘Rings’ Then and now: ‘The Lord of the Rings’ lives on at Wētā FX Planning for an epic fantasy Wētā Digital takes on a trilogy Gollum: the art and tech behind t
-
 ## IndieWire
 
 ### Timothée Chalamet Calls for Guardrails on AI During Fiery SNL Speech: We All Don t Want to F***ing Die
@@ -214,21 +209,6 @@ Guadagnino sits down with IndieWire to talk about what he left out of "Artificia
 Fri, 18 Dec 2026 16:39:27 +0000 — https://www.indiewire.com/news/box-office/box-office-avengers-doomsday-record-breaking-75-million-in-previews-dune-3-1235238067/
 
 "Dune: Part Three" grosses $20 million in previews and early screenings as cinemas brace for a busy weekend.
-
-### Emmanuel Lubezki Braved Freezing Cold and Remote Locations to Shoot The Revenant — but Digger Was Even Harder
-Fri, 18 Dec 2026 14:30:00 +0000 — https://www.indiewire.com/features/craft/emmanuel-lubezki-digger-inarritu-interview-1235235467/
-
-The director of photography tells IndieWire about reuniting with his "Birdman" and "Revenant" director Alejandro G. Iñárritu for their VistaVision epic.
-
-### Costume Design Guild Award 2027 Nominees Include Project Hail Mary Spacesuits and The Odyssey Armor
-Fri, 18 Dec 2026 14:00:00 +0000 — https://www.indiewire.com/awards/results/costume-design-guild-awards-nominees-2027-full-list-1235237919/
-
-Nominees in nine film and television categories include "I Love Boosters," "Wicker," "Widow's Bay," and "The Gilded Age."
-
-### Frisco King Review: Taylor Sheridan Unleashes (Samuel L. Jackson) on the Suburbs
-Fri, 18 Dec 2026 13:00:00 +0000 — https://www.indiewire.com/criticism/shows/frisco-king-review-samuel-l-jackson-taylor-sheridan-series-1235237380/
-
-In an official spinoff of "Tulsa King" and an unofficial continuation of "Taylor Sheridan Complains About City Folk," Samuel L. Jackson plays an aging gangster looking to start a new hustle in the highly fleeceable fringes of Dallas, Texas.
 
 ## The Wrap
 
@@ -284,53 +264,53 @@ China has cancelled the Beijing premiere and advance screenings of Dune: Part Th
 
 ## Collider
 
-### 36 Years Later, Kevin Costner’s Very Personal Western Is Officially Leaving Free Streaming
-Sun, 20 Dec 2026 10:20:12 GMT — https://collider.com/kevin-costner-western-dances-with-wolves-leaving-tubi-january-2027/
+### 10 Essential Sebastian Stan Movies, Ranked
+Sun, 20 Dec 2026 15:33:12 GMT — https://collider.com/sebastian-stan-movies-essential-ranked/
 
-Kevin Costner 's methods of securing financing for his passion projects may be unusual by Hollywood standards, but here's the thing: he's been doing this for decades. Years before he partially self-funded the first couple of installments of his ambitious Horizon: An American Saga franchise, he used a similar strategy for an equally ambitious Western released in 1990. The movie, currently streaming for free in the United States, was deemed an irresponsible financial bet because the industry had started viewing Westerns as obsolete, and so Costner secured financing for the film by selling international distribution rights prior to filming a single scene.
+Sebastian Stan has been one of the few actors who are able to balance his blockbuster exploits with the more indie or arthouse starring roles. Just this year alone, Stan is starring in the acclaimed Fjord and one of the biggest movies of all time, Avengers: Doomsday . He first started gaining recognition when he starred in the original Gossip Girl series as the occasionally recurring Carter Baizen, as well as supporting roles in movies like Black Swan .
 
-### Before ‘MobLand,’ Tom Hardy and Guy Ritchie Teamed Up in Prime Video’s Newest Streaming Hit
-Sun, 20 Dec 2026 10:00:12 GMT — https://collider.com/tom-hardy-guy-ritchie-rocknrolla-streaming-prime-video-december-2026/
+### Jim Caviezel’s Military Thriller Sets Digital Release Date After Being Removed From 2,500 Theaters
+Sun, 20 Dec 2026 15:00:12 GMT — https://collider.com/jim-caviezel-ghost-soldier-digital-release-date/
 
-2026 has been somewhat quiet for Tom Hardy , who only starred in one project, but that one series pulled more viewers than many other stars will get all year. After some controversy earlier in the year, Hardy returned to his role as Harry Da Souza in the sophomore season of MobLand on Paramount Plus, and it’s already been confirmed that he will reprise his role in Season 3 as well, which was announced not long ago.
+Florence Pugh and David Harbour aren't the only actors with multiple major movies in theaters right now. The group also includes Jim Caviezel , who stars as King Herod in the recently released biblical drama Zero A.D.: The Birth of Christ . The movie has so far grossed a healthy $20 million at the domestic box office, and, in the process, has overtaken Caviezel's other recent theatrical release. The movie in question is now headed to home video, where it'll no doubt find a larger audience after having lost more than 2,500 theaters during the course of its theatrical run.
 
-### Jane Austen’s 10/10 Miniseries Is a Prime Video Hit as Netflix’s Version Soars
-Sun, 20 Dec 2026 09:40:12 GMT — https://collider.com/pride-and-prejudice-1995-streaming-hit-prime-video-december-2026/
+### 9 Smartest 'Far Side' Comic Strips of All Time, Ranked
+Sun, 20 Dec 2026 14:41:12 GMT — https://collider.com/far-side-comic-strips-smartest-ranked/
 
-The year after the world celebrated Jane Austen 's 250th birthday, audiences were treated to not one but two shiny new adaptations of her biggest novels. Normal People 's Daisy Edgar-Jones , Pond Life 's Esmé Creed-Miles , and Outlander 's Caitríona Balfe brought to life Austen's first-ever novel, Sense and Sensibility , earning almost $50 million at the box office. Collider's Therese Lacson awarded the movie a near-perfect 9/10 , calling it "a masterpiece Austen adaptation."
+Newspaper comic strips are meant to be simple. Oftentimes, they consist of basic drawings and standard jokes. In Garfield , all he wants is to eat and sleep. In Hi and Lois, it's a husband in some sort of short-term drama. For Beetle Bailey , the titular soldier's laziness gets him in trouble. The list goes on.
 
-### John Grisham’s ‘Taken’-Style Thriller Is Officially Outselling Freida McFadden’s Latest Hit
-Sun, 20 Dec 2026 09:20:11 GMT — https://collider.com/john-grisham-the-french-illusion-freida-mcfadden-the-witch-bestseller/
+### 6 Elite Video Games That Defined the 2010s
+Sun, 20 Dec 2026 14:31:12 GMT — https://collider.com/video-games-defined-the-2010s/
 
-Paul and Chelsea Tanner go to Paris for their honeymoon, and the trouble starts when they decide to spend a day out of the city. The newlyweds are kidnapped in the French countryside, leaving investigators to figure out why anyone would have wanted to take them in the first place. Then comes the discovery that makes the case a lot bigger than two missing Americans . Something like this has happened before.
+As the video game medium continues to expand, more and more gamers are experiencing its glory, and this took a big leap during the 2010s. After the past few decades of technical enhancement and design improvement, this decade was the ultimate culmination where games still felt fresh and innovative, but also technically impressive. From immersive masterpieces such as Red Dead Redemption 2 to narrative sensations like God of War , this decade was abundant with must-play video games.
 
-### Netflix’s 6-Part True-Crime Series Is a Global Streaming Sensation
-Sun, 20 Dec 2026 09:00:12 GMT — https://collider.com/the-murder-of-jonbenet-ramsey-streaming-hit-netflix-december-2026/
+### ‘Club Kid’ Officially Gets a Second Life on Digital This Week
+Sun, 20 Dec 2026 14:30:12 GMT — https://collider.com/a24-club-kid-digital-release-date-december-2026/
 
-Netflix and true-crime stories form a partnership with a long and successful history. From fascinating docuseries to fictional retellings, some of the biggest shows on the platform are based on harrowing true events. The Murder of JonBenét Ramsey is the latest in this long line of success stories, as creators Harrison Query, Tommy Wallach , and Richard LaGravenese tackle one of the most high-profile and baffling cases in modern American history.
+Several talented filmmakers have made their feature directorial debuts this year. In fact, they've made many of the year's best-reviewed movies. Marine Atlan 's coming-of-age drama La Gradiva holds a "Certified Fresh" 96% score on the aggregator website Rotten Tomatoes. Backrooms , directed by Kane Parsons , made more than $400 million at the worldwide box office on the back of excellent reviews. Former President Barack Obama 's best-of-the-year list included Is God Is , which holds a 97% score on Rotten Tomatoes. And now, another critically acclaimed directorial debut given a shout-out by Obama is on its way home.
 
-### 7 Years Later, Sydney Sweeney’s 90-Minute Drama Is Still Her Masterclass Performance
-Sun, 20 Dec 2026 06:07:12 GMT — https://collider.com/sydney-sweeney-clementine-romantic-drama-watch-on-tubi/
+### 80 Years After ‘It’s a Wonderful Life,’ Jimmy Stewart’s Biopic Officially Comes Home
+Sun, 20 Dec 2026 14:00:12 GMT — https://collider.com/jimmy-movie-digital-release-date-december-2026/
 
-Sydney Sweeney 's body of work is fairly polarizing, to say the least. Her roles in romantic comedies like Anyone But You and the erotic thriller The Housemaid have been praised, with the latter even securing a sequel . On the other hand, there's the existence of Madame Web , and the immensely cringe-worthy final season of Euphoria . Sweeney's showing no signs of slowing down, as her next projects include Hollow (a self-proclaimed "reimagining" of Sleepy Hollow ) and Netflix's upcoming live-action adaptation of Gundam . Her best role, however, is in an indie romance that very few people have seen .
+Blockbusters have taken over from biopics in theaters, with Avengers: Doomsday and Dune: Part Three dominating the box office . Until recently, however, three biopics were vying for the audience's attention. All three are now entering the second phase of their runs: two have already landed on digital platforms, and the third is lined up for a home-video release in a few days. These movies did modest business theatrically, but playing on the big screen generated the awareness they require to attract audiences at home.
 
-### 8 Most Quotable Movies of the 2010s, Ranked
-Sun, 20 Dec 2026 04:39:12 GMT — https://collider.com/most-quotable-movies-2010s-ranked/
+### Netflix’s New Action Thriller Starring a ‘Dutton Ranch’ Alum Is a Global Streaming Smash
+Sun, 20 Dec 2026 13:45:12 GMT — https://collider.com/cameron-diaz-bad-day-streaming-hit-netflix-december-2026/
 
-The 2010s produced many unforgettable movie quotes, but in order for a movie as a whole to deserve the label of "highly quotable," its dialogue needs to be truly razor-sharp. A real quotable movie is one that produces not just a couple, but several memorable pieces of dialogue that go on to live in the mainstream public consciousness for years. Indeed, over the course of the 2010s, the world was treated to many films full of memorable lines.
+2026 has been another strong year for Netflix original movies. Director Chandler Levack and writers Jimmy Fowlie and Ceara O'Sullivan teamed up for the hilarious Gen-Z comedy Roommates ; Taron Egerton went viral with an Aussie accent in Apex ; Ben Affleck and Matt Damon reunited for the pulse-racing thriller The Rip ; Alan Ritchson took on a Predator -esque mission in War Machine ; and the story of Cillian Murphy ’s Tommy Shelby came to an end in Peaky Blinders: The Immortal Man .
 
-### 18 Years Later, Russell Crowe’s Netflix Action Thriller Is Still a Perfect Rewatch
-Sun, 20 Dec 2026 04:03:11 GMT — https://collider.com/russell-crowe-ridley-scott-body-of-lies-netflix-streaming-december-2026/
+### 10 Forgotten Western TV Crossovers You Didn't Even Know Existed
+Sun, 20 Dec 2026 13:43:12 GMT — https://collider.com/forgotten-western-tv-crossovers/
 
-Two acting heavyweights collide in 2008's Body of Lies , director Ridley Scott’s tense thriller about two men at different levels of influence in the CIA ( Russell Crowe and Leonardo DiCaprio ) on the hunt for a terrorist working in the Middle East. While the subject matter made the movie topical at the time, nearly 20 years on, it still delights audiences on Netflix thanks to the questions posed by both stars’ performances, as well as the grand stage Scott sets for them.
+When it comes to classic Western television shows, everyone has their favorite. Do you prefer long-running classics like Gunsmoke , Bonanza , or The Virginian , or would you rather watch often overlooked horse operas like Sugarfoot or Colt .45 ? Perhaps you're a die-hard fan of Have Gun — Will Travel or The Life and Legend of Wyatt Earp . Whichever old-school Western series is your fancy, you may have forgotten that some of them crossover — either in an official capacity or otherwise.
 
-### ‘Lost’ Meets Taylor Sheridan’s ‘1923’ in HBO's Twisted 2-Season Fantasy Series
-Sun, 20 Dec 2026 03:40:12 GMT — https://collider.com/carnivale-show-hbo-fantasy-lost-meets-taylor-sheridan-1923/
+### ‘The Witcher 4’ Star’s Forgotten Fantasy Video Game Movie Says Goodbye to Streaming
+Sun, 20 Dec 2026 13:30:12 GMT — https://collider.com/travis-fimmel-warcraft-leaving-tubi-january-2027/
 
-One of HBO’s earliest original series was one of its most daring. Combining the labyrinthine storytelling of Lost with the harsh brutality of a developing U.S. nation in the period piece 1923 , Carnivàle remains one of HBO’s most underrated shows . A brilliant series that buckled under the weight of its own potential , Carnivàle is remembered by fans who stuck with it as an original work with few comparable shows since.
+At the intersection of fantasy epic cinema and video game adaptations lies a decade-old film that was positioned as a franchise-starter, which, despite grossing a handsome $440 million worldwide, didn't lead to a sequel. It's now streaming for free in the United States, but only for a little while longer. The movie arrived in the wake of Game of Thrones ' massive popularity on HBO, but also found itself in the middle of arguably the least forgiving period for video game adaptations. This was the era of the Assassin's Creed movie starring Michael Fassbender and the Max Payne adaptation with Mark Wahlberg as the lead.
 
-### 7 Reasons It’s Hard To Watch Harry Potter Today
-Sun, 20 Dec 2026 02:33:12 GMT — https://collider.com/harry-potter-hard-watch-today/
+### ‘Only Murders in the Building’ Meets ‘Big Little Lies’ in Apple TV’s Twisty 2-Part Series
+Sun, 20 Dec 2026 13:20:12 GMT — https://collider.com/bad-sisters-apple-tv-comedy-thriller-seriess/
 
-Love it or hate it, you can’t deny that the Harry Potter film series is a significant and influential pop culture landmark. Over the course of a decade and eight installments, the film series built a global fanbase that numbers in the millions and brought in a combined box office gross in the billions. Though it’s been years since the release of the final film, Harry Potter and the Deathly Hallows – Part 2 , the movies are still fresh in our cultural memory and frequently rewatched by fans. However, as nostalgic as it is to revisit these childhood favorites, it’s also hard to ignore their flaws, particularly in comparison to the books. (And that's not even mentioning all of J. K. Rowling 's anti-trans rhetoric .)
+Combining the complicated female relationships in Big Little Lies and the wacky murder-mysteries of Only Murders in the Building , Apple TV's Bad Sisters is a dark comedy with serious thriller vibes that offers both wild twists and some truly hilarious moments. The two-season series follows a loving, tight-knit group of five sisters named The Garveys , who live in Ireland. One of the sisters, Grace ( Anne-Marie Duff ), is married to a world-class jerk named John Paul ( Claes Bang ), who the rest of the sisters clearly hate; they've even given him the appropriate nickname "The Prick." Behind Grace's back, the sisters all joke about different ways they'd love to kill John Paul. Then, in a shocking flash-forward, we realize that someone has actually made good on their wish to off him.
 

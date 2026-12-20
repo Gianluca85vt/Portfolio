@@ -1,4 +1,4 @@
-# Manga — harvested 2026-12-20T10:24:46.637Z
+# Manga — harvested 2026-12-20T15:50:08.796Z
 
 ## Anime News Network
 
@@ -9,6 +9,11 @@ _Nothing in the last 48 hours._
 _Nothing in the last 48 hours._
 
 ## Anime Corner
+
+### Though I Am an Inept Villainess Cour 2 Reveals Main Trailer Featuring Ending Song
+Sun, 20 Dec 2026 12:09:42 GMT — https://animecorner.me/though-i-am-an-inept-villainess-cour-2-reveals-main-trailer-featuring-ending-song/
+
+Though I Am an Inept Villainess Cour 2 revealed a pre-broadcast trailer that features&hellip;
 
 ### Dark Gathering Season 2 Kyoto Operation Bellflower Regicide Arc Teaser Trailer Released
 Sun, 20 Dec 2026 09:48:40 GMT — https://animecorner.me/dark-gathering-season-2-kyoto-operation-bellflower-regicide-arc-teaser-trailer-released/
@@ -65,12 +70,17 @@ Sun, 20 Dec 2026 04:21:32 GMT — https://animecorner.me/mashle-season-3-reveals
 
 MASHLE: MAGIC AND MUSCLES Season 3 revealed a new trailer featuring the opening and&hellip;
 
-### Chainsaw Man: Assassins Arc TV Anime Reveals Trailer, Summer 2027 Release
-Sun, 20 Dec 2026 03:37:00 GMT — https://animecorner.me/chainsaw-man-assassins-arc-tv-anime-reveals-trailer-summer-2027-release/
-
-Chainsaw Man: Assassins Arc anime revealed a trailer, along with confirming its format to&hellip;
-
 ## MyAnimeList News
+
+### Black Torch Creator Launches New Manga VATZ
+Sun, 20 Dec 2026 07:28:13 -0800 — https://myanimelist.net/news/75073547?_location=rss
+
+Tsuyoshi Takaki, the creator of Black Torch, began serializing a new manga, titled VATZ, on a new platform, 6B, on Monday. Takaki serialized the action supernatural manga in Jump SQ. from December 2016 to March 2018 before switching to Shounen Jump+ the following month and ending it in July 2018. Shueisha published the fifth and final volume in August 2018. Produced by 100studio, the 12-episode anime series aired in Summer 2026. Crunchyroll simulcast the series with multiple subtitles and dubs....
+
+### Tank Chair Gets Second Season in 2027
+Sun, 20 Dec 2026 06:51:46 -0800 — https://myanimelist.net/news/75073450?_location=rss
+
+The 12th and final episode of Tank Chair ended with an announcement on Sunday that a second season is in production. The official site also revealed an announcement visual (pictured) and promo. The second season will premiere in 2027. Produced by Polygon Pictures, the television anime adapting Manabu Yashiro s action super power manga, premiered on October 4. Amazon Prime Video simulcast the series with multiple subtitles and dubs. Yashiro originally began drawing the manga on the Magazine...
 
 ### Manga Egao no Taenai Shokuba desu. , Amayo no Tsuki Enter Hiatus
 Sun, 20 Dec 2026 01:49:57 -0800 — https://myanimelist.net/news/75072839?_location=rss
@@ -121,16 +131,6 @@ The Boku no Hero Academia (My Hero Academia) Jump Super Stage at Jump Festa 2027
 Fri, 18 Dec 2026 23:51:50 -0800 — https://myanimelist.net/news/75069587?_location=rss
 
 The Jujutsu Kaisen Jump Super Stage at Jump Festa 2027 revealed additional cast, staff, and the first promotional video for the fourth season on Saturday. The new season is scheduled to premiere in October 2027. Voice actors Ami Koshimizu (Yasei no Last Boss ga Arawareta!) and Miyuki Sawashiro (Fate/Apocrypha) are both joining the cast as Hana Kurusu. Staff Director: Takeru Satou (Chainsaw Man episode director) NEW Assistant Director: Shouta Goshozono (Jujutsu Kaisen 2nd Season director) NEW Se...
-
-### Nue no Onmyouji Reveals Additional Cast Pair, Teaser Promo
-Fri, 18 Dec 2026 23:07:18 -0800 — https://myanimelist.net/news/75069499?_location=rss
-
-The Nue no Onmyouji (Nue s Exorcist) presentation at Jump Festa 2027 s Jump Studio stage revealed an additional cast pair and a teaser promotional video on Saturday. The anime series adapting Kouta Kawae s supernatural action manga is scheduled to premiere on TV Asahi s nationwide network in Summer 2027. Voice actors Shuu Uchida (Asobi Aso-base) and Youhei Azakami (Bungou Stray Dogs 4th Season) are joining the cast as Shiroha Fujino and Kyoukotsu, respectively. Hiroyuki Hash...
-
-### Boukyaku Battery 2nd Season Announces Supporting Cast
-Fri, 18 Dec 2026 19:56:20 -0800 — https://myanimelist.net/news/75069199?_location=rss
-
-The Boukyaku Battery (Oblivion Battery) Jump Super Stage at Jump Festa 2027 revealed four supporting cast members and a key visual (pictured) for the second season on Saturday. The anime series adapting Eco Mikawa s baseball manga will premiere on TV Tokyo in April 2027. Cast Toshiyuki Kuga: Hiroya Egashira (Youkoso Jitsuryoku Shijou Shugi no Kyoushitsu e 4th Season) Shigemitsu Masumura: Seiichirou Yamashita (Horimiya) Kyouji Sengoku: Kenji Akabane (Kusuriya no Hitorigoto) Shinobu Kozato: T...
 
 ## Otaku USA
 

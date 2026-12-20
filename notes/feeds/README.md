@@ -1,4 +1,4 @@
-# Source feeds — harvested 2026-12-20T10:24:46.637Z
+# Source feeds — harvested 2026-12-20T15:50:08.796Z
 
 Fetched by GitHub Actions, which is not behind the writer's egress proxy.
 One file per category. Each item is what the publisher syndicates in its
@@ -14,9 +14,6 @@ own feed: headline, link, date, and their summary.
 Already aired, so a round-up rather than a preview:
 
 - Eurogamer — BioShock remake passes 1 million wishlists less than a week after its Game Awards reveal
-- Eurogamer — We're finally getting our first Legend of Zelda trailer, courtesy of a dedicated Nintendo Direct next week
-- VGC — A Nintendo Direct focused on The Legend of Zelda movie will be broadcast next week
-- PC Gamer — Of course The Blood of Dawnwalker won Best RPG at The Game Awards—it's the conventional pick
 
 > **A dated showcase gets two articles, not one.** A preview before it
 > airs, carrying the stream link and the start time in Italian time, and a
@@ -39,12 +36,12 @@ silently skipping it.
 ## Feeds
 
 - [Manga](manga.md) **owed** — 25 items
-- [Film & TV](film-tv.md) **owed** — 64 items
-- [Games](games.md) — 88 items
-- [Tech](tech.md) — 82 items
-- [3D](3d.md) — 16 items
-- [AI](ai.md) — 1 items
+- [Film & TV](film-tv.md) **owed** — 60 items
+- [Games](games.md) — 68 items
+- [Tech](tech.md) — 70 items
+- [3D](3d.md) — 7 items
+- [AI](ai.md) — 0 items
 
-Total: 276 items.
+Total: 230 items.
 
 Feeds that did not answer: VentureBeat AI (HTTP 429).
