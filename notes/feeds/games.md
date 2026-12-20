@@ -1,4 +1,4 @@
-# Games — harvested 2026-12-19T19:58:00.774Z
+# Games — harvested 2026-12-20T10:24:46.637Z
 
 ## Eurogamer
 
@@ -89,16 +89,26 @@ Fri, 18 Dec 2026 11:22:30 +0000 — https://www.gamesindustry.biz/paradox-intera
 
 Paradox Interactive has reportedly made generative AI "a company direction, not a personal choice" with a new policy mandating its use among employees. Read more
 
-### The Game Awards 2026 attracts 205m global livestreams, up 20% from last year's figures
-Fri, 18 Dec 2026 09:22:40 +0000 — https://www.gamesindustry.biz/the-game-awards-2026-attracts-205-million-global-livestreams-up-20-from-last-years-figures
-
-The Game Awards 2026 broke viewership records once again, attracting 205 milllion global livestreams representing an increase of 20% over last year. Read more
-
 ## VG247
 
 _Nothing in the last 48 hours._
 
 ## Push Square
+
+### Sony Preparing Enhanced Shopping Experience in 2027 as Many Pre-Orders Get Cancelled
+Sun, 20 Dec 2026 01:00:00 GMT — https://www.pushsquare.com/news/2026/12/sony-preparing-enhanced-shopping-experience-in-2027-as-many-pre-orders-get-cancelled
+
+Laufey's Collector's Box and FlexStrike among them. Sony says it will launch an “enhanced shopping experience” on PS Direct in 2027, but several pre-orders have seemingly been cancelled in the process. God of War Laufey’s Collector’s Box and the PS5’s perpetually delayed arcade stick FlexStrike are among the products caught in the crossfire. Read the full article on pushsquare.com
+
+### This Modded Version of PS2 s The Getaway Shows How Groundbreaking It Was
+Sat, 19 Dec 2026 21:00:00 GMT — https://www.pushsquare.com/news/2026/12/this-modded-version-of-ps2s-the-getaway-shows-how-groundbreaking-it-was
+
+You won't Adam & Eve it. A prominent Pro Evolution Soccer kit creator is taking a break from football shirts to re-texture a modded version of Team Soho’s The Getaway – and it looks great. While still popular among fans, the London-based open world rarely gets the attention it deserves. Read the full article on pushsquare.com
+
+### Feature: Going Platinum: God of War Ragnarok, a Tremendous Sequel and a Pleasure to Plat
+Sat, 19 Dec 2026 20:00:00 GMT — https://www.pushsquare.com/features/going-platinum-god-of-war-ragnarok-a-tremendous-sequel-and-a-pleasure-to-plat
+
+Thor winner. Platinum Trophy #41: God of War Ragnarok Date Earned: 21st November 2022 Read the full article on pushsquare.com
 
 ### This Is an Inside Job : PS5 s Social Engineering Scandal Gets Bleaker by the Day
 Sat, 19 Dec 2026 18:30:00 GMT — https://www.pushsquare.com/news/2026/12/this-is-an-inside-job-ps5s-social-engineering-scandal-gets-bleaker-by-the-day
@@ -144,21 +154,6 @@ There will be Tears (of the Kingdom). Sony’s live action The Legend of Zelda m
 Fri, 18 Dec 2026 14:15:00 GMT — https://www.pushsquare.com/news/2026/12/007-first-light-sequel-announced-in-development-now
 
 "The best is yet to come". IO Interactive and Amazon MGM Studios have confirmed a sequel to 007 First Light is now officially in development. Having sold over five million copies of the base game, the two companies jointly revealed the follow-up shall "expand on everything players loved about Bond’s first adventure: a globe-trotting cinematic story, memorable characters, action set-pieces, gadgets, and creative approach at the heart of the gameplay". Read the full article on pushsquare.com
-
-### CD Projekt Red Has an Entire Team Dedicated to Witcher 4 Side Content
-Fri, 18 Dec 2026 13:30:00 GMT — https://www.pushsquare.com/news/2026/12/cd-projekt-red-has-an-entire-team-dedicated-to-witcher-4-side-content
-
-As it focuses on more natural exploration. It seems CD Projekt Red is placing a considerable focus on The Witcher 4's optional content and also how you discover those quests and activities, according to new quotes from development leads at the studio. In conversation with Bloomberg , narrative director Philipp Weber and game director Sebastian Kalemba teased a much more freeform and natural approach to finding side missions. Read the full article on pushsquare.com
-
-### Ace Combat 8 PS5 Demo Lets You Sample One of 2026 s Best Games for Free
-Fri, 18 Dec 2026 10:15:00 GMT — https://www.pushsquare.com/news/2026/12/ace-combat-8-ps5-demo-lets-you-sample-one-of-2026s-best-games-for-free
-
-Cleared for takeoff. In a fantastic year for games, Ace Combat 8: Wings of Theve is among the best, though it still feels like it hasn't quite cut through as much as it deserves. It's the fastest-selling entry in Bandai Namco's historic fighter jet action series, but clearly the publisher wants to get it into more players' hands as it has just released a playable demo on PS Store . Read the full article on pushsquare.com
-
-### PS5 s Massive 2027 Hyped in 2-Minute Montage Trailer
-Fri, 18 Dec 2026 01:00:00 GMT — https://www.pushsquare.com/news/2026/12/ps5s-massive-2027-hyped-in-2-minute-montage-trailer
-
-A big year ahead. Sony’s released a two-minute hype trailer for what’s already shaping up to be another packed year of PS5 games. The trailer spotlights a dozen or so different titles, from both first-party and third-party, and will presumably run as ad roll over the holiday period. Read the full article on pushsquare.com
 
 ## Game Developer
 
@@ -229,64 +224,84 @@ Fri, 18 Dec 2026 11:39:15 +0000 — https://www.videogameschronicle.com/guide/gt
 
 A new fastest car has been found in Grand Theft Auto 6, here's where to find the Fathom FR36… Source
 
-### Sony president and CEO says there s no need to aggressively push PS6 yet, as memory shortages continue to raise costs
-Fri, 18 Dec 2026 09:55:17 +0000 — https://www.videogameschronicle.com/news/sony-president-and-ceo-says-theres-no-need-to-aggressively-push-ps6-yet-as-memory-shortages-continue-to-raise-costs/
-
-We’d like to take players’ feedback into account as we consider what to do" Source
-
 ## Polygon
+
+### 'Avengers: Doomsday' Hides a Dark Marvel Comics Clue About the Fantastic Four
+Sun, 20 Dec 2026 10:00:16 GMT — https://www.polygon.com/avengers-doomsday-fantastic-four-malice-explained/
+
+In Avengers: Doomsday , Doctor Victor von Doom (Robert Downey Jr.) comes from the same universe as the Fantastic Four and attended MIT with Reed Richards (Pedro Pascal). Reed turns to his old friend for help when a multiversal incursion threatens to destroy the world, though, unsurprisingly, the dark wizard dictator turns out to be pretty untrustworthy. The movie pits Doom against an enormous cast of heroes from across the Marvel Cinematic Universe and the 20th Century Fox X-Men films, but the Fantastic Four have a special place in Doom’s plans.
+
+### Review: Brandon Sanderson’s New Epic Fantasy Novel Ditches LOTR for ACOTAR
+Sun, 20 Dec 2026 09:04:17 GMT — https://www.polygon.com/fires-of-december-brandon-sanderson-review/
+
+Brandon Sanderson is best known for his complex magic systems and worldbuilding, but the prolific author has always had a penchant for fairy-tale romance. His first book , Elantris , ends with the happy reunion of Prince Raoden and his betrothed, Princess Sarene. His second, Warbreaker , follows Princess Siri as she falls in love with the supposedly tyrannical God King after realizing he’s a captive of his own priesthood. In the first Mistborn book, the thief and spy Vin falls in love with the heir to a powerful noble house while posing as one of the nobility .
+
+### Jason Statham's 10/10 Action Thriller Officially Scores New Streaming Home Ahead of Sequel
+Sun, 20 Dec 2026 09:04:17 GMT — https://www.polygon.com/the-beekeeper-jason-statham-perfect-action-movie-free-on-tubi/
+
+Jason Statham is arguably one of the hardest-working actors in the action genre. For over 20 years, he's managed to build a steady career starring in long-running action franchises, including the Transporter trilogy and the Fast and Furious movies. He also has a talent for selling some of the most over-the-top premises; who else could sell the sheer insanity of Crank ? One of Statham's more grounded movies, The Beekeeper , is now free to stream on Tubi, and it's worth checking out because it balances the high-octane action you'd expect from Statham's filmography with a surprisingly emotional story.
+
+### 8 Near-Perfect Fantasy Miniseries That Hook You in the First Episode
+Sun, 20 Dec 2026 03:15:16 GMT — https://www.polygon.com/fantasy-miniseries-that-hook-you-in-the-first-episode/
+
+Fantasy television has given us some of the most imaginative stories ever told, transporting viewers to magical kingdoms, mysterious alternate realities, and worlds filled with creatures that shouldn't exist. Shows like Game of Thrones and The Lord of the Rings: Rings of Power dominate the conversation, pushing some of the genre's best storytelling to the forefront, but there’s something to be said for the smaller productions and shorter stories.
+
+### 10 Greatest Biographies That Read Like Page-Turning Novels
+Sun, 20 Dec 2026 03:01:17 GMT — https://www.polygon.com/best-biographies-page-turners/
+
+What makes someone worthy of a biography ? Is a remarkable achievement enough? What about a fascinating life during which nothing of particular note was achieved? Though the later can certainly be entertaining, the best biographies are a balance of both excitement and accomplishment, likely anecdote and verifiable legacy. Well-researched fact that reads like both the most well-plotted and exciting fiction.
+
+### Pokémon Free-To-Play Game Officially Shutting Down in 2027
+Sun, 20 Dec 2026 02:15:16 GMT — https://www.polygon.com/pokemon-unite-shutting-down-2027/
+
+Pokémon games come in all shapes and forms. There are the mainline Pokémon games, where players must collect 'em all and engage in battle with other trainers. But these pocket monsters have appeared in other video game genres as part of several series spin-offs. For example, Pokémon Unite is a MOBA similar to League of Legends but with Pokémon. The concept is fun, and the fact that it's free-to-play caught the attention of many. Unfortunately, its servers will soon shut down permanently.
+
+### Phantom Blade Zero Officially Getting Physical Release on PS5 in 2027
+Sat, 19 Dec 2026 23:10:16 GMT — https://www.polygon.com/phantom-blade-zero-physical-release-ps5-2027/
+
+With an increasing number of video game publishers moving away from physical releases, fans were worried that this would be the case with Phantom Blade Zero . Well, there's good news and bad news. The good news is that Phantom Blade Zero will, in fact, get a physical release. However, it will only be available a few months after launch.
+
+### 'Avengers: Doomsday's 3 Best Fights Are Masterpieces, but the 3 Worst Are a Letdown
+Sat, 19 Dec 2026 23:00:17 GMT — https://www.polygon.com/avengers-doomsday-best-worst-fights/
+
+Avengers: Doomsday begins at full speed, throwing us onto a crumbling planet. Within minutes, the cameos start pouring in, as an iconic mix of characters we’ve known for decades suddenly start fighting. This is what epic crossovers are all about.
+
+### Dear CD Projekt Red: Put Chappell Roan in the Cyberpunk 2077 Sequel
+Sat, 19 Dec 2026 21:00:17 GMT — https://www.polygon.com/cd-projekt-red-cyberpunk-2077-sequel-chappell-roan/
+
+As record-breaking as The Game Awards were in 2026, leaks and years of watching the show made the event fairly predictable overall. Before you shoot: Grand Theft Auto 6 absolutely deserved all those wins. Did it make it easier for us all to guess who would win each category? Absolutely. However, The Game Awards also had numerous reveals that left me hooting and hollering. One reveal in particular was the celebrity who appeared at the very end of that The Witcher 4 trailer… Helloooo Lady Gaga!
 
 ### Megabonk Creator Finally Reveals Their Secret Identity
 Sat, 19 Dec 2026 19:41:29 GMT — https://www.polygon.com/megabonk-vedinad-creator-dani-revealed/
 
 The roguelike-action bullet-heaven indie Megabonk was released in summer 2025, and it quickly went viral, amassing thousands of players and positive reviews. Although it's a 3D game, it's quite similar to Vampire Survivors , another popular roguelike game.
 
-### This is why he sounds so familiar...
-Sat, 19 Dec 2026 17:48:19 GMT — https://www.polygon.com/video/this-is-why-he-sounds-so-familiar/
-
-Jimmie Yamaguchi from Fire Emblem: Fortune's Weave discusses how he got into the character of Fabio.
-
-### My Hero Academia's Next Movie Is Doing Something Very Unexpected
-Sat, 19 Dec 2026 16:23:24 GMT — https://www.polygon.com/my-hero-academia-new-movie-original-story/
-
-A new movie based on My Hero Academia has been announced, and it's set to chart new territory for the franchise by telling a brand-new story unrelated to any existing manga or anime arc. It still doesn't have a title, but it already sounds like one of the most interesting My Hero Academia movies yet.
-
-### Picking a Game Release Date Is 'So Bad Now It Almost Doesn't Matter'
-Sat, 19 Dec 2026 16:00:17 GMT — https://www.polygon.com/indie-release-date-gta-6-murals/
-
-It's been brought to the forefront by the recent release of Grand Theft Auto 6 , which sent games of every kind scattering from prime October and November dates either forward into September or back in 2027. Sometimes, planners don't have the luxury of advance warning ; when Hollow Knight: Silksong 's September 2025 release date was announced with just a couple of weeks' notice, it played havoc with the plans of other indie games . Some developers moved their titles; others couldn't. But there's a wider crisis of discoverability, with over 20,000 games released on Steam in 2025, and over 30,000 in 2026.
-
-### Naruto Officially Returns With New Manga Release In 2027
-Sat, 19 Dec 2026 15:44:16 GMT — https://www.polygon.com/naruto-shadow-rising-2027/
-
-In October, we learned that the Naruto franchise is coming back with new anime, manga, and games. At Jump Festa 2027 last night, we got more updates on some of these projects, including the new Naruto: Shadow Rising manga series. We won't have to wait much longer to read it, as it'll start publishing next year.
-
-### Jujutsu Kaisen Season 4 Teases Its Release Month With Flashy New Trailer
-Sat, 19 Dec 2026 15:13:19 GMT — https://www.polygon.com/jujutsu-kaisen-season-4-release-date/
-
-Jump Festa 2027 is taking place in Japan this weekend, so we're getting a lot of anime news. That includes a new trailer for Jujutsu Kaisen , which confirmed that The Culling Game Part 2 will premiere next October. There's already a lot of hype for it too, as the trailer has accrued over 5 million views in less than 12 hours.
-
-### Crimson Desert Franchise Could Expand Beyond Games Says Insider
-Sat, 19 Dec 2026 15:00:17 GMT — https://www.polygon.com/crimson-desert-sequel-future/
-
-The team at Pearl Abyss has spent much of 2026 expanding the already-epic scale they debuted in Crimson Desert in March. The South Korean team has pushed out a steady stream of updates since the March 19 launch date, including new story content, dialogue, cutscenes, and gameplay features. No one was surprised when the studio nabbed a Game Awards nomination for Best Community Support, and fewer were surprised when it won earlier in December . But the developer may have even bigger ambitions for the open-world adventure.
-
-### Halo Movie, Warcraft Show Are On The Way From Xbox And Skydance
-Sat, 19 Dec 2026 14:39:15 GMT — https://www.polygon.com/halo-movie-warcraft-show/
-
-It has been reported for a while that Xbox wants to expand its franchises into TV and film more aggressively, and a new announcement offers a first step towards that. We've learned that Xbox is partnering with Skydance and Kilter Films on some new adaptations based on the Halo and Warcraft franchises. More specifically, a Halo movie and Warcraft TV show are in the works.
-
-### Amber Glenn is serious about Magic: The Gathering | Shelf Quest
-Sat, 19 Dec 2026 14:36:21 GMT — https://www.polygon.com/video/amber-glenn-is-serious-about-magic-the-gathering-shelf-quest/
-
-Team USA figure skater and Dancing With the Stars finalist Amber Glenn finally has time to play video games. After a childhood spent competing at the highest level, she just bought a gaming PC and she's sitting down to play.
-
-### 5 Best Team-Ups in 'Avengers: Doomsday,' Ranked
-Sat, 19 Dec 2026 14:00:17 GMT — https://www.polygon.com/5-best-team-ups-in-avengers-doomsday/
-
-One of the big thrills of Avengers movies — particularly Avengers movies with additional teams beyond just the Avengers — is the interesting team-ups of disparate Marvel characters. In Avengers: Infinity War , Thor (Chris Hemsworth) teaming up with the Guardians of the Galaxy created a really fun dynamic that both advanced the plot and led to truly hilarious moments. In Avengers: Endgame , Bruce Banner (Mark Ruffalo) having a conversation with the Ancient One (Tilda Swinton) about the nature of the Infinity Stones and their importance to the universe was a really fascinating way to drop some much-needed exposition. And for Avengers: Doomsday , directors Joe and Anthony Russo use the convergence of three different Marvel universes to create some fantastic interactions .
-
 ## PC Gamer
+
+### Ken Levine says he's 'not meaningfully involved' with the BioShock remake, 'But I'm psyched to check it out'
+Sun, 20 Dec 2026 00:19:38 +0000 — https://www.pcgamer.com/games/fps/ken-levine-says-hes-not-meaningfully-involved-with-the-bioshock-remake-but-im-psyched-to-check-it-out/
+
+The remastered versions of the original BioShock games were recently rebranded as "Legacy Editions" , which led some folks to speculate that full remakes might be on the way. (It's me, I'm some folks.) And wouldn't you know it, at The Game Awards—alongside the reveal of series continuation BioShock Memento Mori—a "complete ground-up remake" of BioShock was announced . BioShock's remake is being developed by Certain Affinity and Lightkeeper, a studio headed by Rod Fergusson, who was executive vice president of development on BioShock Infinite. Fergusson went out of his way to mention that BioShock originator Ken Levine was approached and asked what he wished he could have done better in the original game . In a new interview with IGN , Levine has clarified that he didn't have a conversation with Fergusson personally, "But we did have a half-hour conversation with some people at 2K. I think they're already in development on it, but they asked me what were things I might fix. But there's only so much...You can't really be involved at [a] half-an-hour level. I appreciate that they asked me, but I'm not really involved with it. But those guys know what they're doing and it sort of looked pretty to me. I'm not meaningfully involved in it. But I'm psyched to check it out." Though fondly remembered by plenty of players, there were absolutely parts of BioShock that could be improved. It's exactly the kind of game I'd rather see remade with a free hand than just remastered again. "Look
+
+### The Halo show and Warcraft movie went nowhere, so Xbox announces a Halo movie and Warcraft show instead
+Sat, 19 Dec 2026 22:50:57 +0000 — https://www.pcgamer.com/movies-tv/the-halo-show-and-warcraft-movie-went-nowhere-so-xbox-announces-a-halo-movie-and-warcraft-show-instead/
+
+The Halo TV show was cancelled after two seasons , and the Warcraft movie was a smash hit in China , but never did get a follow-up. Why not try them the other way round? A news post on Xbox Wire from Kayleen Walters, president of Xbox XP, has announced, "Halo will be developed into the first-ever Halo feature film and Warcraft into a television series. The Warcraft series will be executive produced by Kilter Films' Jonathan Nolan, Lisa Joy, and Athena Wickham." Kilter Films are the folks behind the excellent Fallout TV show, which is promising. Tough to imagine what they'll do with Warcraft, though. I know plenty of people love its storytelling, but generic fantasy is a tough sell for a wider audience, and obviously it's a wider audience they'll be trying to reach. Xbox XP is a division focused on licensing out videogame adaptations and merchandise , and before she was its president Kayleen Walters ran Mojang and was executive producer on A Minecraft Movie. (She was also vice president of franchise marketing and integrated planning at Lucasfilm.) That's the kind of success Microsoft is obviously hoping to repeat. As Walters wrote, "This builds on work already underway across XBOX franchises with Skydance. On July 23, 2027, Skydance’s Warner Bros. and XBOX will release 'A Minecraft Movie Squared,' the sequel to the smash 2025 hit 'A Minecraft Movie,' which set a new record for the largest opening weekend for a video game adaptation and finished 2025 as the #1 movie at the dome
+
+### Persona 4 Revival's new graphics come with some beefy recommended hardware
+Sat, 19 Dec 2026 22:41:42 +0000 — https://www.pcgamer.com/games/rpg/persona-4-revivals-new-graphics-come-with-some-beefy-recommended-hardware/
+
+Are you old and gray? Do you remember when games were around the file size of a text email? Is the greatest high you've ever felt from that time you got Doom running on your workplace smart fridge? Well, you'll be whatever the opposite of chuffed is to know that Persona 4 Revival's system specs are out on the game's Steam page , and they're a little intense given that this is technically a remake of a PlayStation 2 game. Persona 4 Revival recommended hardware Processor: Intel Core i7-12700K or AMD Ryzen 7 7700X Memory: 16 GB RAM Graphics: NVIDIA GeForce RTX 3070Ti, 8 GB or AMD Radeon RX 6750 XT, 12 GB Storage: 65 GB available space Persona 4 Revival recommends you show up with at least an NVIDIA GeForce RTX 3070Ti or AMD Radeon RX 6750 XT for 60 fps at 1080p "Quality" settings. It's not exactly bleeding edge—it's a five-year-old card, and the most popular GPU on Steam per November's Steam hardware survey is the RTX 5070 (with plenty of the runners up being comparable or better to the 3070Ti), so it won't be out of range for the bulk of players buying new games from big studios. Persona 4 Revival minimum hardware Processor: Intel Core i7-10700K or AMD Ryzen 5 3600 Memory: 16 GB RAM Graphics: NVIDIA GeForce GTX 1070, 8 GB or AMD Radeon RX 590, 8 GB Storage: 65 GB available space That said, JRPG fans in particular might be mildly put off by this. The genre tends to be a little lighter on system specs than other triple-A fare, with Final Fantasy 7 Rebirth only recommending an RTX
+
+### The Witcher 4's game director is still grieving the death of BioWare: 'It's a big loss to me and to the industry'
+Sat, 19 Dec 2026 22:41:17 +0000 — https://www.pcgamer.com/games/the-witcher/the-witcher-4s-game-director-is-still-grieving-the-death-of-bioware-its-a-big-loss-to-me-and-to-the-industry/
+
+PC Gamer news writer Joshua Wolens recently spoke to The Witcher 4 game director Sebastian Kalemba about the highly-anticipated RPG. While in Warsaw, Josh asked Kalemba about the recent death of BioWare: What it means, what lessons can be learned, and whether the studio can live on through the developers it inspired. CD Projekt's history is closely intertwined with that of BioWare, beyond the clear inspiration BioWare's RPGs have had on the Polish developer. Before The Witcher, CD Projekt's primary business was in localizing foreign games for the Polish market, including BioWare and Black Isle RPGs. Before CD Projekt was a tech powerhouse, it licensed BioWare's storied Aurora Engine (Neverwinter Nights) and heavily modified it to create the original Witcher game in 2007. I feel for Kalemba's refusal to deliver some practical takeaway about BioWare's demise. Whatever you're inclined to believe about acquisitions, staff retention, and project management as it regards BioWare's last ten years, it doesn't change the fact that the storied studio is gone, and it sucks. But BioWare will live on through its influence on RPG design, with modern titans like CDPR, Larian, and Owlcat all owing something to the Edmonton institution. That's to say nothing of indies like Esoteric Ebb or Skald , as well as individual developers working across disparate genres and disciplines who were inspired by BioWare. In the immediate aftermath of BioWare's closure, PCG lead SEO editor Lauren Morton spoke
+
+### Guild Wars 3 reveals final playable race: glowing elves with a 'sorrowful' history that ended 'well before the age of Guild Wars 1 and 2'
+Sat, 19 Dec 2026 20:09:16 +0000 — https://www.pcgamer.com/games/mmo/guild-wars-3-reveals-final-playable-race-glowing-elves-with-a-sorrowful-history-that-ended-well-before-the-age-of-guild-wars-1-and-2/
+
+I always felt that Guild Wars 2's lineup of playable races seemed like a gallery of intentional trope reversals. The humans were not a glorious empire, but the shadow of one, abandoned by their gods. The orc-like, feline charr weren't brutish and stupid, but instead technologically advanced, secular, and organized. A fan favorite, the sylvari, were like elves if instead of being super old and wise they were super young and naive—as a species, they had just come into existence a couple decades before the game takes place. With Guild Wars 3 on the way, it's time for a new gaggle of playable peoples. If you found yourself longing for that classic vision of a vaguely magical hottie with pointed ears and a storied, magical history, you may want to give a look to the final species to be unveiled for the game: the vahti. If you're a sylvari fan disappointed that these guys aren't plants, hey, at least they're still bioluminescent. Still, it sounds like from the above spotlight video that there is an attempt being made to differentiate these guys from the stock fantasy elf. "We're really striving to avoid that one-note pitfall of the 'beautiful fantasy race,'" said ArenaNet concept artist Lexxy Douglass in the video. "Being beautiful should be the least interesting thing about this new species. Their story is a sorrowful one, and it ends well before the age of Guild Wars 1 and 2." If you haven't been keeping up with the other playable options in Guild Wars 3, they will be familiar if
 
 ### The Witcher 4 is still all about cool sidequests: 'This is something that people really like in our games'
 Sat, 19 Dec 2026 18:43:29 +0000 — https://www.pcgamer.com/games/the-witcher/the-witcher-4-is-still-all-about-cool-sidequests-this-is-something-that-people-really-like-in-our-games/
@@ -322,31 +337,6 @@ Terminally Online (Image credit: Future) This is Terminally Online : PC Gamer's 
 Sat, 19 Dec 2026 13:52:23 +0000 — https://www.pcgamer.com/games/fps/dooms-game-director-thinks-theres-still-potential-in-the-series-current-design-philosophy-theres-definitely-another-one-in-there-for-sure-probably-two-or-six/
 
 I've thoroughly enjoyed the way id Software has approached the last few Doom games, bringing a Mario-esque inventiveness to reworking the fundamentals of blasting the innards out of demons. I appreciate how Doom Eternal and Doom: The Dark Ages riff on the 2016 reboot in very different ways, as well as the mini reinvention that defined the The Dark Ages' Revelations DLC. Id Software recently announced it is working on a game, and there's been speculation over whether the studio would continue making Doom or switch focus to something else, like a new Quake game or a completely different project. Thus far, id Software hasn't confirmed one way or the other, but Doom's game director Hugo Martin does believe that Doom still has potential to mine. Speaking to IGN , Martin was asked whether he still thinks there's mileage in his current directorial approach after three Doom games, to which he responded "100%. I've talked about this on my stream." Martin went on to explain that he had "multiple" ideas about what a new Doom game might look like. "[There are] two specifically that come to mind. But one in particular, absolutely. Yeah. Another iteration on a new combat loop inside of the Doom universe. We have something in mind in particular, and we've talked about it on stream, different ways we could approach it now because we did the high-flying stuff, we did the run-and-gun, the jump-and-shoot, the stand-and-fight. There's definitely another one in there for sure, probably two or six
-
-### Four years since it left early access, popular survival sim Raft is getting its first expansion
-Sat, 19 Dec 2026 12:16:41 +0000 — https://www.pcgamer.com/games/survival-crafting/four-years-since-it-left-early-access-popular-survival-sim-raft-is-getting-its-first-expansion/
-
-Over four years since it launched out of Steam early access, popular survival sim Raft is getting an expansion. Simply titled Raft: The Deep, the DLC will see players venture further beneath the waves, exploring the ocean floor and strange underwater facilities in Raft's post-apocalyptic world. Developer Redbeet Interactive announced the expansion with a short trailer, showing a group of survivors descending into the depths inside a diving bell and exploring new subaquatic biomes. "Let the diving bell submerse you and take you to waters filled with untold tales, perilous puzzles, and the sunken ruins of a hopeful past," the studio teased in a Steam post . Redbeet has been very quiet since the 1.0 launch of Raft in 2022, with The Deep representing the studio's first major announcement in that time. There seems to be no underlying reason for this, apart from the fact that Redbeet is a very small studio. But it is unusual relative to Raft's popularity. At the time of writing, Raft has over 14,000 Steam concurrents according to SteamDB. While significantly lower than its 1.0 launch, is still impressive for a game that's been virtually radio silent for years. I'm curious about how Raft's underwater adventure will fare compared to the dedicated subaquatic exploration of Subnautica 2 . Raft does feature some underwater exploration already, but I wouldn't say it's where the game is at its strongest, so it'll be interesting to see how the DLC expands and refines this. At the very leas
-
-### Vampire Survivors dev surprise launches a party game where you throw rocks as each other, and it's free until Sunday
-Sat, 19 Dec 2026 11:00:27 +0000 — https://www.pcgamer.com/games/vampire-survivors-dev-surprise-launches-a-party-game-where-you-throw-rocks-as-each-other-and-its-free-until-sunday/
-
-Vampire Survivors developer poncle has an early Christmas gift for players—a madcap multiplayer party game all about throwing stuff at one another, and it's free over the weekend. Dropping unexpectedly from Steam's rafters on Friday, Vampire Party is a couch-competitive party game in which up to four players battle brawl by proxy through chucking objects. Any object that litters the battlefield can be used, from garlic-shaped rocks to explosive rockets. The 18 playable characters also have special weapons and can even use other opponents as projectiles. In a Steam post , poncle explained the origins of this peculiar spinoff: "As a fan of local and multiplayer couch co-op games, I've been wanting to make something like Vampire Party for over 20 years" the developer wrote, citing PS1 party games like Crash Bash and Poy Poy as inspirations. Vampire Party started out as an experiment at the studio. But it was seemingly placed to one side as poncle focussed on bigger projects like Vampire Crawlers . The developer has grown enormously since the release of Vampire Survivors back in 2022. Having opened numerous satellite studios in countries like Italy and Japan, poncle had over 15 projects on the go as of April this year (including DLC and updates) as of April this year. At some point, poncle retrieved Vampire Party from the prototype bin and handed it to one of these studios. "Over the years we've accumulated quite a few prototypes and rogue projects," poncle explained. "With sever
-
-### Dean Hall has a new submarine management game out, and a new games store to launch it on
-Sat, 19 Dec 2026 00:11:02 +0000 — https://www.pcgamer.com/games/survival-crafting/dean-hall-has-a-new-submarine-management-game-out-and-a-new-games-platform-to-launch-it-on/
-
-Back in 2023 I met DayZ creator Dean Hall at the Game Developers Conference in San Francisco to catch up on the latest updates to Icarus, RocketWerkz' 2021 survival game. We also talked about a couple other RocketWerkz games: Art of the Rail, the upcoming transportation tycoon game, and Stationeers, the 2017 co-op base-builder. But Hall is one of the busiest people I've ever met so I wasn't all that surprised to find out he was working on yet another game he hadn't announced. Torpedia, a submarine management game, has been in development for almost nine years—Hall built it to test fluid simulations for Stationeers and then just kept working on it—and as of this week it's finally out in early access. Great timing for me: I played an early build of Torpedia a few years ago and was delighted at all the grisly and funny ways I managed to die underwater , so I'm ready to dive back in over the holiday break. You can see the trailer above: it's like RimWorld on a leaky sub. You'll probably notice the trailer doesn't say "Out Now on Steam" but "Out Now on Ahwoo." That's another project Hall has been working on: a new games platform built using BRUTAL, a C# framework that Hall, also recently, made open source . Like I said, he's a busy guy. "Storefronts take thirty percent, a rate set when digital distribution was new," Ahwoo says . "Their discovery systems rank this week's uploads above a decade of work. Ten thousand games release each year with no curation between them." One way Ahw
-
-### Steam won't allow third-party events to fill in for the cancelled Next Fest because of the same 'build review process and backlog' that caused the Next Fest to be cancelled in the first place
-Fri, 18 Dec 2026 22:18:01 +0000 — https://www.pcgamer.com/software/platforms/steam-wont-allow-third-party-events-to-fill-in-for-the-cancelled-next-fest-because-of-the-same-build-review-process-and-backlog-that-caused-the-next-fest-to-be-cancelled-in-the-first-place/
-
-Just a few weeks after cancelling the Steam Next Fest planned for February , Valve is also updating its policies for third-party events on Steam. The goal, Valve said in today's announcement , is to make submissions for events smoother and ensure that such events "bring the most value to customers on Steam." But another big factor driving the change is the same thing that caused the cancellation of the Next Fest—although, once again, Valve didn't actually name it. Third-party events are sales or showcases held on Steam that are curated and hosted by, as the name implies, third parties. As an example, Hooded Horse is currently in the midst of its own Winter Sale on Steam, while Iam8bit and Double Fine have a Day of the Devs showcase going. There are all kinds of them, put on by small indie collections and massive publishers alike. But the rules for those events are changing: Valve said that, as it's previously done with the Steam storefront and Discounts and Events page , it is "updating how third-party events get surfaced to customers as part of our overall work to show customers the discounts and events they're likeliest to love." How those events will appear on the store is still being worked out, but it's also making adjustments to how it reviews and approves applications for them. "Our goals are to make the process itself smoother, while also prioritizing hosting third-party events that bring the most value to customers on Steam," Valve explained. "On the most basic level
-
-### Ace Combat 8: Wings of Theve launches a free demo on Steam
-Fri, 18 Dec 2026 20:04:21 +0000 — https://www.pcgamer.com/games/sim/ace-combat-8-wings-of-theve-launches-a-free-demo-on-steam/
-
-Ace Combat 8: Wings of Theve is great: We gave it a towering 92% score in our September review , calling it "a masterpiece of arcade flight action." And if that's not enough to convince you to climb in the cockpit, maybe the new demo that's now available on Steam will do the job. The Ace Combat 8 demo contains the first four missions of the full game, which sees players become the legendary pilot known as the Wings of Theve, leading the legendary Joker Flight squadron into battle against the Federation of Central Usea. If you try the demo and dig it enough to jump into the whole thing—and that 92% review score suggests you might—your progress will carry over, although if you're digging it that much you might want to start afresh anyway. The thing I find intriguing about Ace Combat 8 is the way it apparently interweaves anime melodrama into its arcade flight action. I was big into the flight sim thing, back in the days when Chuck Yeager and Microprose were big names on the scene, but they were fairly dry, technical affairs, with character interactions typically limited to stuff like this: (Image credit: Microprose) Ace Combat 8 is a full-on soap opera by comparison, packed with chatty weirdos who collectively make Top Gun look like a Royal Air Force training film. It sounds strange to me, but apparently it works: Reviewer Nova Wright praised the "consistently high quality of both writing and dialogue across Ace Combat 8's campaign that I think even series veterans will find su
 
 ## GameSpot
 
@@ -412,6 +402,21 @@ GTA 6 has dozens of tricks up its metaphorical sleeve, but don't expect to sling
 
 ## Rock Paper Shotgun
 
+### The Sunday Papers
+Sun, 20 Dec 2026 10:00:00 +0000 — https://www.rockpapershotgun.com/the-sunday-papers-841
+
+Freed from the shackles of the working year, I bounce with a fiddle-de-dee and a toodle-ooo to the top of the nearest Xmas tree, wrapping myself in green tinsel, that I may gaze merrily at all the other poor saps who have to carry on labouring for a few more days. What is this feeling I am feeling? This fizzing in my veins and reddening of my cheeks? Is it seasonal goodwill and love for all humankind? No! It is rage and envy. Bitterness and spite, endless and unreasonable. Other writers! How I hate them. How I despise their eloquence and insight. How I loathe their principle and rigour. Let&rsquo;s list a few, in the penultimate Sunday Papers of 2026. Read more
+
+### Vampire Party is the latest Vampire Survivors spin-off that is seemingly, of all things, an homage to a PS1 party game from Konami you probably haven't heard of
+Sat, 19 Dec 2026 22:55:00 +0000 — https://www.rockpapershotgun.com/vampire-party-is-the-latest-vampire-survivors-spin-off-that-is-seemingly-of-all-things-an-homage-to-a-ps1-party-game-from-konami-you-probably-havent-heard-of
+
+I have to wonder if the mission statement of Vampire Survivors developer poncle is just something along the lines of "wouldn't it be funny if we did [insert random thing here]?" You know, like cart racing , or pretending a piece of DLC is the final update to their very popular game , or, uh, making a "couch-like" party game that is, for some reason, an indie version of Konami's slightly niche PS1 game Poy Poy. This is, against all odds, what Vampire Party is, a game where "accidents happen while up to 4 players throw rocks at each other." Read more
+
+### Your life is literally your money in Coinflict, a competitive Pokemon influenced roguelite RPG about betting it all on the contents of your wallet
+Sat, 19 Dec 2026 21:33:00 +0000 — https://www.rockpapershotgun.com/your-life-is-literally-your-money-in-coinflict-a-competitive-pokemon-influenced-roguelite-rpg-about-betting-it-all-on-the-contents-of-your-wallet
+
+Money, unfortunately, is life. Without it, you can't have a life, but with it, it controls your life! You already hate capitalism though I'm sure, so I don't need to explain this to you. In Coinflict, by contrast, however, money is quite literally your life, as in this roguelite RPG, every coin you have represents your health, and if you want to make any progress, you gotta spend that moola. Read more
+
 ### Moonblade: The Goddess of the Abyss is a 3DS-looking metroidvania set in a hollowed out earth hidden behind a door that's been closed for 20,000 years
 Sat, 19 Dec 2026 18:54:00 +0000 — https://www.rockpapershotgun.com/moonblade-the-goddess-of-the-abyss-is-a-3ds-looking-metroidvania-set-in-a-hollowed-out-earth-hidden-behind-a-door-thats-been-closed-for-20000-years
 
@@ -456,19 +461,4 @@ Fri, 18 Dec 2026 15:27:50 +0000 — https://www.rockpapershotgun.com/bond-romp-0
 Fri, 18 Dec 2026 14:00:00 +0000 — https://www.rockpapershotgun.com/every-female-like-a-dragon-player-ditching-the-series-would-be-fine-as-long-as-plenty-of-blokes-stick-around-rgg-studio-head-says-for-reasons-i-cant-fathom
 
 'That's no way he's actually said that, right? It has to be a mistranslation.' That's been my immediate reaction to a couple of things that Masayoshi Yokoyama, head of Like A Dragon makers RGG Studio, is reported to have said this year. Sayings such as how he didn't intend the studio's recent casting choices to "take the spotlight and overshadow everything else", when that's exactly what's happened , or when he yapped about sicking Tupac's likeness in the upcoming Stranger Than Heaven so that game can explore the dead rapper's "potential future" . Now, Yokoyama's intimated that he'd be perfectly fine with every woman who enjoys the Like A Dragon games ditching the series, as long as they were replaced by blokes so the sales numbers don't take a hit. Read more
-
-### PS1 classic RPG Alundra finally hits PC as a cynical cash-in mired in accusations of generative AI use and creative theft
-Fri, 18 Dec 2026 13:28:00 +0000 — https://www.rockpapershotgun.com/ps1-classic-rpg-alundra-finally-hits-pc-as-a-cynical-cash-in-mired-in-accusations-of-generative-ai-use-and-creative-theft
-
-Venerable PS1 RPG Alundra, one of my own childhood favourites, is being re-released on Steam with some updated graphics and controls. Except... Except that the people behind the PC remaster aren't original creators Matrix Corporation, and don't seem to have been in touch with publishers Sony. The project's screens are riddled with graphical errors such as characters appearing on top of fences and walls, together with weirdly upscaled, smoothed-out portraits; predictably, they've attracted accusations of generative AI use. The developers, meanwhile, are on the warpath in the Steam forums, deleting posts accusing them of running a slopcomp port or asking about their links to Alundra's creators. The whole thing feels like an obvious case of pouncing on an old gem and bolting together an unofficial remaster to cash in on the nostalgia. Read more
-
-### Paradox reportedly tell staff genAI use is a "company direction" rather than a "personal choice" in what sounds like the most boneheaded presentation ever given
-Fri, 18 Dec 2026 12:15:00 +0000 — https://www.rockpapershotgun.com/paradox-reportedly-tell-staff-genai-use-is-a-company-direction-rather-than-a-personal-choice-in-what-sounds-like-the-most-boneheaded-presentation-ever-given
-
-Well, that's bound to have done it. The 'Oh for Pete's sake Paradox'ometer, strained at various points over the years by underdelivering expansions and crappy management-level decision making from the company behind Crusader Kings , might finally be broken. I'm planning to verify the damage in a bit, but first I've got to relay to you the contents of this Vertical Slice report, on the strategy game publishers' internal approach to using generative AI, that seems all but certain to have pushed the poor machine over the edge. Read more
-
-### Star Wars: Galactic Racer let me finally live my dream of driving intergalactic junk heaps
-Fri, 18 Dec 2026 12:00:20 +0000 — https://www.rockpapershotgun.com/star-wars-galactic-racer-let-me-finally-live-my-dream-of-driving-intergalactic-junk-heaps
-
-A long time ago in a galaxy far, far away, some absolute crocks are smashing into each other for their pilots' respective space clout. It's Star Wars: Galactic Racer ! Read more
 

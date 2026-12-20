@@ -1,4 +1,4 @@
-# Manga — harvested 2026-12-19T19:58:00.774Z
+# Manga — harvested 2026-12-20T10:24:46.637Z
 
 ## Anime News Network
 
@@ -10,77 +10,112 @@ _Nothing in the last 48 hours._
 
 ## Anime Corner
 
-### Demon Slayer Gets New Galaxy Edition Trading Card Collection Featuring Holographic and One-of-a-Kind Cards by EPOCH
-Sat, 19 Dec 2026 16:55:00 GMT — https://animecorner.me/demon-slayer-gets-new-galaxy-edition-trading-card-collection-featuring-holographic-and-one-of-a-kind-cards-by-epoch/
+### Dark Gathering Season 2 Kyoto Operation Bellflower Regicide Arc Teaser Trailer Released
+Sun, 20 Dec 2026 09:48:40 GMT — https://animecorner.me/dark-gathering-season-2-kyoto-operation-bellflower-regicide-arc-teaser-trailer-released/
 
-EPOCH is expanding its Demon Slayer: Kimetsu no Yaiba collectible trading card lineup with&hellip;
+The previously announced Dark Gathering Season 2 Kyoto Operation Bellflower Regicide Arc revealed a&hellip;
 
-### Love Live! Hasunosora Anime Releases Story Teaser Trailer
-Sat, 19 Dec 2026 13:02:50 GMT — https://animecorner.me/love-live-hasunosora-anime-releases-story-teaser-trailer/
+### Akane-banashi Season 2 Reveals Main Trailer Featuring Theme Songs
+Sun, 20 Dec 2026 09:45:33 GMT — https://animecorner.me/akane-banashi-season-2-reveals-main-trailer-featuring-theme-songs/
 
-Love Live! Hasunosora Girls’ High School Idol Club anime released a story teaser trailer&hellip;
+Akane-banashi Season 2 revealed a main trailer that features the opening and ending theme&hellip;
 
-### Seven Sleeping Beauties Reveals Teaser Visual and Trailer
-Sat, 19 Dec 2026 11:58:32 GMT — https://animecorner.me/seven-sleeping-beauties-reveals-teaser-visual-and-trailer/
+### One Piece Film God Valley Reveals Teaser Trailer, August 6, 2027 Premiere
+Sun, 20 Dec 2026 08:54:17 GMT — https://animecorner.me/one-piece-film-god-valley-reveals-teaser-trailer-august-6-2027-premiere/
 
-Seven Sleeping Beauties anime revealed a teaser visual and trailer on Friday. The anime&hellip;
+The upcoming ONE PIECE FILM GOD VALLEY anime movie revealed the first teaser trailer and an August 6, 2027 premiere date for Japan.
 
-### Good Day to You, How About a Game? Anime Reveals Teaser Visual, Trailer, Main Cast
-Sat, 19 Dec 2026 09:33:29 GMT — https://animecorner.me/good-day-to-you-how-about-a-game-anime-reveals-teaser-visual-trailer-main-cast/
+### BLEACH Creator Tite Kubo Draws New Illustration for BLEACH EX. II Exhibition, Sets July 2027 Opening
+Sun, 20 Dec 2026 07:01:12 GMT — https://animecorner.me/bleach-creator-tite-kubo-draws-new-illustration-for-bleach-ex-ii-exhibition-sets-july-2027-opening/
 
-Good Day to You, How About a Game? anime revealed a teaser visual and&hellip;
+BLEACH manga creator Tite Kubo has revealed a newly drawn key visual for the&hellip;
 
-### Naruto: Shadow Rising New Manga Begins in 2027
-Sat, 19 Dec 2026 09:14:55 GMT — https://animecorner.me/naruto-shadow-rising-new-manga-begins-in-2027/
+### BLEACH High School Spin-Off DON'T BLEACH MY FIST Gets Manga Adaptation in Spring 2027
+Sun, 20 Dec 2026 06:52:08 GMT — https://animecorner.me/bleach-high-school-spin-off-dont-bleach-my-fist-gets-manga-adaptation-in-spring-2027/
 
-The new NARUTO manga titled NARUTO: SHADOW RISING manga will begin its serialization in&hellip;
+The official BLEACH school-life spin-off novel DON'T BLEACH MY FIST is getting a manga adaptation, as announced at Jump Festa 2027.
 
-### My Hero Academia New Movie Announced
-Sat, 19 Dec 2026 07:47:23 GMT — https://animecorner.me/my-hero-academia-movie-announced/
+### Witch Watch Season 2 Reveals Teaser Trailer, October 2027 Premiere Date
+Sun, 20 Dec 2026 05:33:13 GMT — https://animecorner.me/witch-watch-season-2-reveals-teaser-trailer-october-2027-premiere-date/
 
-My Hero Academia anime announced a new movie at Jump Festa 2027 as the&hellip;
+Witch Watch Season 2 revealed a teaser trailer and an October 2027 premiere at&hellip;
 
-### Jujutsu Kaisen Season 4 Trailer, October 2027 Premiere Revealed
-Sat, 19 Dec 2026 06:52:40 GMT — https://animecorner.me/jujutsu-kaisen-season-4-trailer-october-2027-premiere-revealed/
+### SPY x FAMILY The Movie 2 Reveals Super Teaser Visual, Winter 2027 Release Date
+Sun, 20 Dec 2026 05:28:23 GMT — https://animecorner.me/spy-x-family-the-movie-2-reveals-super-teaser-visual-winter-2027-release-date/
 
-JUJUTSU KAISEN Season 4, titled The Culling Game Arc Part, revealed a trailer along&hellip;
+The previously announced SPY x FAMILY The Movie 2 revealed a super teaser visual&hellip;
 
-### Nue’s Exorcist Reveals New Trailer, Additional Cast
-Sat, 19 Dec 2026 06:34:53 GMT — https://animecorner.me/nues-exorcist-reveals-new-trailer-additional-cast/
+### SPY x FAMILY Season 4 Premieres October 2027
+Sun, 20 Dec 2026 05:17:41 GMT — https://animecorner.me/spy-x-family-season-4-premieres-october-2027/
 
-Nue’s Exorcist anime revealed a teaser trailer along with two additional cast. Shu Uchida&hellip;
+SPY x FAMILY Season 4 announced an October 2027 premiere date at Jump Festa&hellip;
 
-### Sakamoto Days Season 2 Unveils New Visual, Main Trailer
-Sat, 19 Dec 2026 06:11:26 GMT — https://animecorner.me/sakamoto-days-season-2-unveils-new-visual-main-trailer/
+### Dan Da Dan Season 3 Reveals New Visual, July 2027 Release Date
+Sun, 20 Dec 2026 04:37:35 GMT — https://animecorner.me/dan-da-dan-season-3-reveals-new-visual-july-2027-release-date/
 
-Sakamoto Days Season 2 unveiled a visual and trailer featuring the ending theme song&hellip;
+DAN DA DAN Season 3 revealed a new visual and a July 2027 release&hellip;
 
-### World Trigger Reboot Premieres October 2027
-Sat, 19 Dec 2026 05:16:33 GMT — https://animecorner.me/world-trigger-reboot-premieres-october-2027/
+### Dan Da Dan Announces Movie For 2028
+Sun, 20 Dec 2026 04:37:21 GMT — https://animecorner.me/dan-da-dan-announces-movie-in-2028/
 
-The previously announced World Trigger Season 1 Reboot is set to premiere in October&hellip;
+Dan Da Dan is getting an anime movie slated to release in 2028. The&hellip;
 
-### Girl Meets Rock Anime Reveals Teaser Trailer, Main Cast
-Sat, 19 Dec 2026 04:07:15 GMT — https://animecorner.me/girl-meets-rock-anime-reveals-teaser-trailer-main-cast/
+### Mashle Season 3 Reveals New Trailer Featuring Theme Songs Ahead of January 9 Premiere
+Sun, 20 Dec 2026 04:21:32 GMT — https://animecorner.me/mashle-season-3-reveals-new-trailer-featuring-theme-songs-ahead-of-january-9-premiere/
 
-Girl Meets Rock anime revealed its teaser trailer first main cast, Aki Toyosaki as&hellip;
+MASHLE: MAGIC AND MUSCLES Season 3 revealed a new trailer featuring the opening and&hellip;
 
-### Oblivion Battery Season 2 Reveals New Key Visual Ahead of April 2027 Premiere
-Sat, 19 Dec 2026 04:04:16 GMT — https://animecorner.me/oblivion-battery-season-2-reveals-new-key-visual-ahead-of-april-2027-premiere/
+### Chainsaw Man: Assassins Arc TV Anime Reveals Trailer, Summer 2027 Release
+Sun, 20 Dec 2026 03:37:00 GMT — https://animecorner.me/chainsaw-man-assassins-arc-tv-anime-reveals-trailer-summer-2027-release/
 
-Oblivion Battery Season 2 revealed a new key visual at the anime show's panel&hellip;
+Chainsaw Man: Assassins Arc anime revealed a trailer, along with confirming its format to&hellip;
 
 ## MyAnimeList News
+
+### Manga Egao no Taenai Shokuba desu. , Amayo no Tsuki Enter Hiatus
+Sun, 20 Dec 2026 01:49:57 -0800 — https://myanimelist.net/news/75072839?_location=rss
+
+The official X (formerly Twitter) account for Kuzushiro&rsquo;s Egao no Taenai Shokuba desu. (A Mangaka s Weirdly Wonderful Workplace) and Amayo no Tsuki (The Moon on a Rainy Night) announced that both manga will be going on hiatus due to the author s poor health. The statement confirmed that serialization of both titles will be suspended for the time being, with plans to resume around February 2027. The details regarding its return schedule will be announced through the official X ac...
+
+### Dark Gathering: Kyoto - Shiigyaku Kikyou-hen Reveals Additional Cast, Staff, Teaser Promo for Summer 2027
+Sun, 20 Dec 2026 00:18:19 -0800 — https://myanimelist.net/news/75072631?_location=rss
+
+The Dark Gathering Jump Studio stage revealed additional cast, staff, and a teaser promo for the second season on Sunday. The new season, subtitled Kyoto - Shiigyaku Kikyou-hen (Kyoto Operation Bellflower Regicide Arc), will premiere in Summer 2027. Voice actor Akira Ishida (Yomi no Tsugai) is joining the cast as Jinja no Ojisan (Man at the Shrine). Staff Director: Hiroshi Ikehata (Kaya-chan wa Kowakunai) Series Composition: Shigeru Murakoshi (Apocalypse Hotel) NEW Character Design: Yuuri Ichino...
+
+### Haikyuu!! Movie: vs. Chiisana Kyojin Announces Additional Cast
+Sat, 19 Dec 2026 22:51:10 -0800 — https://myanimelist.net/news/75072432?_location=rss
+
+The Haikyuu!! Jump Super Stage at Jump Festa 2027 revealed additional cast and a third teaser promotional video for the second part of the two-part movie, Haikyuu!! Movie: vs. Chiisana Kyojin, on Sunday. The movie will open in theatres in Japan on June 4, 2027. Cast Gao Hakuba: Takanori Miyazaku Aikichi Suwa: Ryunosuke Watanuki (Blue Lock) Izuru Nozawa: Tatsumaru Tachibana (Ao Ashi) Keiichirou Kambayashi: Chiharu Sawashiro (Wind Breaker) Kazuyoshi Bessho: Genta Nakamura (Seihantai na Kimi to Bok...
+
+### Dandadan Gets Movie in 2028, 3rd Season Airs in Summer 2027
+Sat, 19 Dec 2026 21:06:24 -0800 — https://myanimelist.net/news/75072236?_location=rss
+
+The Dandadan Jump Super Stage at Jump Festa 2027 unveiled an anime movie, its main staff, visual (pictured below right) two additional cast, staff, and a key visual (pictured top right) for the third anime season on Sunday. The anime series adapting Yukinobu Tatsu s supernatural comedy manga will air in July 2027, with the sequel movie slated for a 2028 premiere. Staff Director: Tetsuya Wakano (Donten ni Warau Gaiden) NEW Series Composition, Script: Hiroshi Seko (Dorohedoro) Music: Kensuke...
+
+### Chainsaw Man: Shikaku-hen Unveils Supporting Cast, Third Teaser Promo for Summer 2027
+Sat, 19 Dec 2026 19:50:25 -0800 — https://myanimelist.net/news/75072092?_location=rss
+
+The Jump Super Stage for Chainsaw Man: Shikaku-hen (Chainsaw Man: Assassins Arc) at Jump Festa 2027 revealed five supporting cast and a third teaser promotional video on Sunday. The anime series adapting Tatsuki Fujimoto s action fantasy manga will air in Summer 2027. Cast Hirofumi Yoshida: Yuuma Uchida (Jujutsu Kaisen) Elder Brother: Ryoutarou Okiayu (Bleach) Master: Mamiko Noto (Re:Zero kara Hajimeru Isekai Seikatsu) Quanxi: Yuu Kobayashi (Dorohedoro) Santa Claus: Jin Urayama (Summertime...
+
+### Haikyuu!! Bakemono-tachi no Iku Tokoro Reveals Cast Pair, Teaser Promo
+Sat, 19 Dec 2026 19:25:59 -0800 — https://myanimelist.net/news/75072040?_location=rss
+
+The Haikyuu!! Jump Super Stage at Jump Festa 2027 revealed an additional cast pair and a teaser promotional video for the special short anime, Haikyuu!! Bakemono-tachi no Iku Tokoro on Sunday. The special will premiere in 2027. Voice Actors Fukushi Ochiai (One Piece) and Yuuma Uchida (Medalist) are joining the cast as Wakatsu Kiryuu and Michiru Usuri, respectively. Susumu Mitsunaka (Haikyuu!! Karasuno Koukou vs. Shiratorizawa Gakuen Koukou) is directing the special and writing the script at Pro...
+
+### Manga Katekyou Hitman Reborn! Gets New Anime Project
+Sat, 19 Dec 2026 19:16:43 -0800 — https://myanimelist.net/news/75072027?_location=rss
+
+The Jump Studio special stage commemorating the 20th anniversary of the Katekyou Hitman Reborn! (Reborn!) anime series announced a new anime project for Akira Amano s action comedy manga on Sunday. Amano originally published Reborn! as a one shot, later retitled Katekyo Hitman Reborn!, in Weekly Shounen Jump in November 2003. The manga began regular serialization in May 2004, concluding in November 2012. Shueisha published the 42nd and final volume in March 2013. As of July 2016, the manga...
 
 ### Gokigen You, Ikkyoku Ikaga? Reveals Main Cast Pair, Staff, Teaser Promo, 2027 Debut
 Sat, 19 Dec 2026 01:22:56 -0800 — https://myanimelist.net/news/75069736?_location=rss
 
-The official website for the television anime adaptation of Tsukasa Unohana s Gokigen You Ikkyoku Ikaga (Good Day to You, How About a Game?) revealed the main cast pair, additional staff, a teaser visual (pictured), and a teaser promotional video on Saturday. The anime series is scheduled to premiere in 2027. Voice actors Kana Hanaiwa and Yurie Funato (Hoshikuzu Telepath) are starring as Sae Kitaoji and Chise Kannami, respectively. Staff Art Director: Masanori Nishiyama (Aishiteru Game wo O...
+The official website for the television anime adaptation of Tsukasa Unohana s Gokigen You Ikkyoku Ikaga (Good Day to You, How About a Game?) revealed the main cast pair, additional staff, a teaser visual (pictured), and a teaser promotional video on Saturday. The anime series is scheduled to premiere in 2027. Voice actors Kana Hanaiwa and Yurie Funato (Hoshikuzu Telepath) are starring as Sae Kitaouji and Chise Kannami, respectively. Staff Art Director: Masanori Nishiyama (Aishiteru Game wo...
 
 ### Fifth Boku no Hero Academia Anime Movie Announced
 Sat, 19 Dec 2026 00:18:52 -0800 — https://myanimelist.net/news/75069606?_location=rss
 
-The Boku no Hero Academia (My Hero Academia) Jump Super Stage at Jump Festa 2027 announced the fifth anime movie on Saturday, revealing the main staff and an announcement promotional video. Staff Director: Kenji Nagasaki (Boku no Hero Academia) Character Design: Yoshihiko Umakoshi (Majo Minarai wo Sagashite) Chief Executive Supervision: Kouhei Horikoshi Production Supervision: Bones Studio: Bones Film Horikoshi will serve as the chief executive supervisor for the first time. The new movie shows...
+The Boku no Hero Academia (My Hero Academia) Jump Super Stage at Jump Festa 2027 announced the fifth anime movie on Saturday, revealing the main staff and an announcement promotional video. Staff Director: Kenji Nagasaki (Boku no Hero Academia) Character Design: Yoshihiko Umakoshi (Majo Minarai wo Sagashite) Chief Executive Supervision: Kouhei Horikoshi Production Supervision: Bones Studio: Bones Film Horikoshi will serve as the chief executive supervisor for the first time. The new movie will...
 
 ### Jujutsu Kaisen: Shimetsu Kaiyuu - Kouhen Reveals Main Staff, Cast Pair, First Promo, Fall 2027 Premiere
 Fri, 18 Dec 2026 23:51:50 -0800 — https://myanimelist.net/news/75069587?_location=rss
@@ -96,36 +131,6 @@ The Nue no Onmyouji (Nue s Exorcist) presentation at Jump Festa 2027 s Jump Stud
 Fri, 18 Dec 2026 19:56:20 -0800 — https://myanimelist.net/news/75069199?_location=rss
 
 The Boukyaku Battery (Oblivion Battery) Jump Super Stage at Jump Festa 2027 revealed four supporting cast members and a key visual (pictured) for the second season on Saturday. The anime series adapting Eco Mikawa s baseball manga will premiere on TV Tokyo in April 2027. Cast Toshiyuki Kuga: Hiroya Egashira (Youkoso Jitsuryoku Shijou Shugi no Kyoushitsu e 4th Season) Shigemitsu Masumura: Seiichirou Yamashita (Horimiya) Kyouji Sengoku: Kenji Akabane (Kusuriya no Hitorigoto) Shinobu Kozato: T...
-
-### Kagurabachi Reveals Additional Staff, First Promo
-Fri, 18 Dec 2026 19:44:04 -0800 — https://myanimelist.net/news/75069182?_location=rss
-
-The Kagurabachi Jump Super Stage at Jump Festa 2027 revealed additional staff, the first key visual (pictured), and first promotional video on Saturday. The anime series adapting Takeru Hokazono s action fantasy manga will premiere on April 3, 2027 at 10:30 p.m. on TV Tokyo s new DoAni programming block. Staff Assistant Director: Shuuhei Fuchimoto (World Is Dancing) Series Composition, Script: Oki Murayama (The iDOLM@STER Cinderella Girls: U149) Action Director: Tooru Iwazawa (Sousou n...
-
-### Web Manga Last Boss Shoujo Akari Gets TV Anime
-Fri, 18 Dec 2026 17:01:41 -0800 — https://myanimelist.net/news/75068788?_location=rss
-
-The Jumptoon booth at Jump Festa 2027 announced a television anime adaptation of Kiraku Kishima and Aru Sakamine s Last Boss Shoujo Akari (Akari The Final Boss Girl) web manga on Saturday, revealing the main cast, staff, a teaser visual (pictured), and an announcement promo. Voice actress Yoshino Aoyama (Cheat Fuyo) is starring as Akari Yamamoto. Staff Director: Naoko Takeichi (Kono Kaisha ni Suki na Hito ga Imasu) Series Composition, Script: Michiko Yokote (Yofukashi no Uta) Character Desi...
-
-### Winter 2027 Preview
-Fri, 18 Dec 2026 08:24:09 -0800 — https://myanimelist.net/news/75067521?_location=rss
-
-In this thread, you ll find a comprehensive list of Winter 2027 titles with an accompanying promotional video, commercial, teaser, or trailer. This post will be updated to include a video for titles that are missing one, leading up to the start of the season. Titles that already have a video embedded will instead have their newly released videos added to the video tab in their respective entries. For convenience, the video tab can be accessed via the additional videos link next to the embed...
-
-### 7-nin no Nemurihime Reveals Additional Cast, Staff, Teaser Promo
-Fri, 18 Dec 2026 03:42:45 -0800 — https://myanimelist.net/news/75067044?_location=rss
-
-The official website for the television anime adaptation of Lee Fiok s 7-nin no Nemurihime (Seven Sleeping Beauties) revealed additional cast, staff and the teaser promotional video on Friday. The anime is scheduled to premiere in April 2027 on TV Tokyo and other stations. Voice actor Mamiko Noto (Sakamoto Days) is joining the cast as Lucia. Staff Assistant Director: Hotaka Kuramoto (Silent Witch: Chinmoku no Majo no Kakushigoto episode director) Cheif Animation Director: Miyabi Ozeki (Cla...
-
-### Everyday Host Season 2 Reveals Additional Cast, Theme Song, Main Promo, Winter 2027 Debut
-Fri, 18 Dec 2026 02:06:13 -0800 — https://myanimelist.net/news/75066938?_location=rss
-
-The official website for the short television anime adaptation of Gotounimo s 4-koma manga revealed additional cast, theme song, a key visual (pictured) and the main promotional video for the second season on Friday. The second season is scheduled to premiere on January 14 at 12.26 a.m. on TV Tokyo, followed by BS Nippon Television. Voice actors Shun Horie (Yuusha-kei ni Shosu: Choubatsu Yuusha 9004-tai Keimu Kiroku) and Soungdok (Dorohedoro) are starring as Shoga Kurenai and Nishioka Sosu,...
-
-### Kekkaishi no Ichirinka Reveals Supporting Cast, Ending Theme, Second Promo
-Fri, 18 Dec 2026 01:46:52 -0800 — https://myanimelist.net/news/75066917?_location=rss
-
-The official website of the Kekkaishi no Ichirinka (Bride of the Barrier Master) television anime revealed the supporting cast, second visual (pictured), ending theme song, and second promotional video on Friday. The anime series adapting Kureha s romantic supernatural novel is scheduled to premiere on January 6 at 11:00 p.m. on Tokyo MX, followed by BS Nippon Television, Sun TV, KBS Kyoto, and other stations. The first episode will air as a one-hour special. A preview screening event feat...
 
 ## Otaku USA
 

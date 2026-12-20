@@ -1,58 +1,98 @@
-# Film & TV — harvested 2026-12-19T19:58:00.774Z
+# Film & TV — harvested 2026-12-20T10:24:46.637Z
 
 ## Variety
 
-### Justin Timberlake ‘Didn’t Have Final Cut’ of His Documentary and Wasn’t ‘Happy’ When He First Watched It, Says Director: ‘He Definitely Wanted Some Things Out’
-Sat, 19 Dec 2026 19:00:30 +0000 — https://variety.com/2026/music/news/justin-timberlake-final-cut-documentary-wasnt-happy-1236979910/
+### Timothée Chalamet Delivers Passionate Anti-AI Speech During ‘SNL’ Goodnights: ‘We Don’t All Want to F ing Die’
+Sun, 20 Dec 2026 06:07:43 +0000 — https://variety.com/2026/tv/news/snl-timothee-chalamet-anti-ai-speech-1236980485/
 
-From confessions about Britney Spears’ abortion to retreading his Super Bowl incident with Janet Jackson, Justin Timberlake’s buzzy new Apple TV docuseries, “Timberlake,” has been making waves since its release earlier this month. But according to the doc’s director, Fisher Stevens, the former NSYNC member might not be thrilled with everything that made it into [ ]
+Timothée Chalamet closed out his latest Saturday Night Live hosting gig with a surprise rally against artificial intelligence and demand for guardrails on the technology. Hey, I want to say one thing, Chalamet said while surrounded by the SNL cast, musical guest Charli XCX, and his Dune: Part Three co-stars Anya Taylor-Joy and Jason Momoa. [ ]
 
-### How ‘Dune 3’ Used a Pig’s Head to Make Robert Pattinson’s Gross, Shape-Shifting Sounds as Scytale
-Sat, 19 Dec 2026 18:30:00 +0000 — https://variety.com/2026/artisans/news/dune-3-robert-pattinson-scytale-shape-shifting-pig-head-1236975917/
+### Timothée Chalamet and Pete Davidson Reunite Their Rap Duo Xan Mob on SNL for Variety s Actors on Actors Parody
+Sun, 20 Dec 2026 05:43:44 +0000 — https://variety.com/2026/film/news/timothee-chalamet-pete-davidson-rap-xan-mob-snl-1236980451/
 
-In “Dune: Part Three,” Robert Pattinson plays Scytale, a shape-shifting assassin who conspires to overthrow Emperor Paul Atreides (Timothée Chalamet). He’s able to physically alter his appearance to become other characters. Sound designer Richard King explains that director Denis Villeneuve wanted the sound to be “very internal. You needed to get the sense of Scytale s [ ]
+Timothée Chalamet revived fan-favorite “Saturday Night Live” character, brainless rapper $mokeCheddaThaAssGetta, alongside his partner, Pete Davidson’s Guaplord — and it all took place during a parody of Variety’s Actors on Actors. Chalamet was paired opposite Colman Domingo, played by Kenan Thompson, who was celebrating his role as Joseph Jackson in “Michael.” Meanwhile, Chalamet’s $mokeCheddaThaAssGetta has been [ ]
 
-### ‘Avengers: Doomsday’ Gets B CinemaScore, Tying ‘The Marvels and ‘Ant-Man and the Wasp: Quantumania’
-Sat, 19 Dec 2026 17:47:39 +0000 — https://variety.com/2026/film/news/avengers-doomsday-b-cinemascore-marvel-eternals-ant-man-1236979899/
+### Timothée Chalamet s SNL Monologue Crashed by Michael B. Jordan, Tina Fey and Jason Momoa; Dune Star Recaps Getting Feelings Hurt at The Oscars
+Sun, 20 Dec 2026 05:12:52 +0000 — https://variety.com/2026/tv/news/timothee-chalamets-snl-monologue-michael-b-jordan-tina-fey-1236980439/
 
-“Avengers: Doomsday” has earned a “B” CinemaScore, tying with “The Marvels,” “Eternals” and “Ant-Man and the Wasp: Quantumania” as the lowest-scoring Marvel film — and marking the first time an “Avengers” movie hasn’t earned an A rank. In contrast to “Doomsday,” prior entries in the “Avengers” franchise have maintained a pristine streak on CinemaScore. 2015’s [ ]
+Timothée Chalamet opened the last “Saturday Night Live” of 2026 by reliving his highs and lows of the year amid cameos from Michael B. Jordan, Tina Fey and Jason Momoa. “This is my fourth time hosting SNL, and man, so much has happened since the last time I was here,” Chalamet said from the Studio [ ]
 
-### Curry Barker and Chris Rock on What Comedy and Horror Have in Common and Why ‘Movies Are Like Sex’
-Sat, 19 Dec 2026 17:00:00 +0000 — https://variety.com/2026/film/features/curry-barker-chris-rock-obsession-movies-sex-1236976868/
+### Pete Davidson Returns to SNL as Howard Lutnick, Mocks Trump: Once the Epstein Files Are Released, His Privates Will Be Public
+Sun, 20 Dec 2026 04:53:38 +0000 — https://variety.com/2026/tv/news/pete-davidson-snl-howard-lutnick-mocks-trump-1236980437/
 
-Not many people can understand the whirlwind success that 27-year-old “Obsession” filmmaker Curry Barker is experiencing right now. But Chris Rock does — he was around the same age when he shot to stardom on “Saturday Night Live” in the early 1990s. “Holy cow, you look so young!” Barker says to Rock, 61, when the [ ]
+Pete Davidson has returned to Studio 8H. During the cold open of the Dec. 19 episode of “Saturday Night Live,” Davidson portrayed United States Secretary of Commerce Howard Lutnick discussing Jensen Huang and Nvidia during Dec. 17’s Senate Banking Committee hearing. “I am Howard Lutnick, secretary of commerce, former CEO of Cantor Fitzgerald and the [ ]
 
-### Box Office: ‘Avengers: Doomsday’ Breaks Opening Day Record with $180 Million on Friday, Unseating Spider-Man: Brand New Day
-Sat, 19 Dec 2026 16:39:13 +0000 — https://variety.com/2026/film/box-office/box-office-avengers-doomsday-breaks-opening-day-record-1236979886/
+### Dan Da Dan Heads to Theaters With Zuma Arc Movie in 2028, Sets July Launch for Season 3
+Sun, 20 Dec 2026 04:40:00 +0000 — https://variety.com/2026/film/news/dan-da-dan-zuma-arc-movie-2028-season-3-july-2027-1236979000/
 
-The Avengers have assembled once again, and the result was a record-breaking opening day. Avengers: Doomsday, Marvel and Disney’s long-awaited blockbuster, took the top spot on Friday with $180 million from 4,020 North American locations, shattering the previous domestic opening-day record that “Spider-Man: Brand New Day” set with $168 million. The superhero extravaganza should bring [ ]
+Hit occult anime Dan Da Dan is getting its first standalone feature film, an adaptation of the manga s fan-favorite Zuma Arc, which will reach theaters in 2028. Season 3 of the TV series will start airing in July 2027. Both projects were unveiled at Jump Festa 2027, where the production also confirmed that Science Saru, [ ]
 
-### Jujutsu Kaisen Season 4 Trailer Leads Toho s Jump Festa Slate With Madhouse s Ultimate Exorcist Kiyoshi, Phantom Busters
-Sat, 19 Dec 2026 09:52:09 +0000 — https://variety.com/2026/tv/news/jujutsu-kaisen-season-4-trailer-toho-jump-festa-anime-slate-1236979750/
+### Denis Villeneuve Says Dune 3 Has ‘No AI,’ But He Doesn’t Judge Directors Who Use It: If It s ‘An Extension of Human Creativity, That’s OK’
+Sun, 20 Dec 2026 01:08:40 +0000 — https://variety.com/2026/film/news/denis-villeneuve-dune-3-uses-no-ai-1236980286/
 
-Season 4 of Jujutsu Kaisen got a new trailer at Jump Festa, where Toho also showed the first footage from Madhouse s Ultimate Exorcist Kiyoshi and gave fans their first listen to the cast of supernatural comedy Phantom Busters. The Jujutsu Kaisen trailer introduces Hana Kurusu, a new character voiced by Koshimizu Ami and Sawashiro Miyuki. [ ]
+Denis Villeneuve is doubling down on his anti-AI stance. In a new interview with the Los Angeles Times, the “Dune: Part Three” director discussed not using the technology for the franchise s third film, and why it would be counterproductive to his practice as a filmmaker if he did. “There’s no AI in the film. There’s [ ]
 
-### My Hero Academia Sets New Post-Finale Movie With Creator Horikoshi Kohei as Chief Executive Producer
-Sat, 19 Dec 2026 09:32:30 +0000 — https://variety.com/2026/film/news/my-hero-academia-post-finale-film-creator-horikoshi-kohei-1236979746/
+### Zendaya Sent Denis Villeneuve an Episode of ‘Euphoria’ Before Auditioning for Dune : ‘I Know I Did Disney Before, But I Can Do Other Things!’
+Sun, 20 Dec 2026 00:32:47 +0000 — https://variety.com/2026/film/news/zendaya-dune-denis-villeneuve-euphoria-auditioning-disney-1236980202/
 
-Toho has unveiled a fifth My Hero Academia theatrical feature, an original story set after the end of the superhero franchise, with manga creator Horikoshi Kohei on board as chief executive producer. The project was unveiled at the My Hero Academia Jump Stage at Jump Festa, where fans were shown early details along with a [ ]
+Today, Zendaya is one of Gen Z’s definitive leading ladies. But when it came time to audition for Denis Villeneuve’s first “Dune” film, the actress was still largely seen as a Disney star who hadn t yet broken out into a more grown-up role. Luckily for her, HBO’s “Euphoria,” which would go on to become a [ ]
 
-### Dune: Part Three China Premiere With Denis Villeneuve Canceled
-Sat, 19 Dec 2026 08:50:38 +0000 — https://variety.com/2026/film/news/dune-part-three-china-premiere-denis-villeneuve-canceled-1236979734/
+### John Leguizamo Didn’t Watch ‘You Can See Everything’ Because It’s ‘Journalistically Compromised’ and Elizabeth Holmes Is a ‘Sociopath’
+Sat, 19 Dec 2026 22:36:54 +0000 — https://variety.com/2026/film/news/john-leguizamo-you-can-see-everything-elizabeth-holmes-sociopath-1236980017/
 
-The China premiere of Dune: Part Three, which director Denis Villeneuve had been set to attend in Beijing on Dec. 21–22, has been canceled, a day after advance screenings were pulled across the country amid a row over costume designer Jacqueline West s Dalai Lama remarks. The film s official Weibo account announced the cancellation of the [ ]
+John Leguizamo isn’t holding back his feelings about “You Can See Everything,” A24’s buzzy Elizabeth Holmes-focused documentary. In a new interview with The Guardian, the actor explained his contempt for the Lance Oppenheim and Nathan Feilder-directed film. “I didn’t see it, because I’m very moralistic,” he said of the doc. “Holmes shouldn’t be normalized: she’s [ ]
 
-### Dune: Part Three China Advance Screenings Canceled Amid Dalai Lama Controversy
-Sat, 19 Dec 2026 07:52:56 +0000 — https://variety.com/2026/film/news/dune-part-three-china-previews-canceled-dalai-lama-row-1236978753/
+### Here s Where to Watch Devin Haney vs. Liam Paro Welterweight Unification Title Boxing Match Live Online
+Sat, 19 Dec 2026 22:00:00 +0000 — https://variety.com/2026/shopping/news/how-to-watch-haney-vs-paro-dazn-boxing-live-online-1236976083/
 
-China s film regulator has halted all promotion for Dune: Part Three, according to an industry source, after weekend advance screenings were canceled amid online speculation linking the move to costume designer Jacqueline West s remarks that star Timothee Chalamet s look in the film drew on the Dalai Lama. The first round of previews had been scheduled [ ]
+This weekend, promoters Top Rank Boxing travels to California for unification title bout between two prime fighters. In the welterweight championships main event, American Devin Haney takes on Australian boxer Liam Paro with Haney s WBO and Paro s IBF titles on the line. The bout is scheduled for 12 rounds. On Saturday, Dec. 19, Haney [ ]
 
-### Miike Takashi, Sato Sakichi s Amnesia Crime-Comedy The Chain of Roses Boarded by Low Light Films, Clip Unveiled (EXCLUSIVE)
-Sat, 19 Dec 2026 03:00:00 +0000 — https://variety.com/2026/film/news/miike-takashi-sato-sakichi-chain-of-roses-sales-clip-1236977982/
+### Scarlett Johansson Signed on for ‘Batman 2’ Because She’d ‘Been Trying’ to Work With Robert Pattinson ‘For a Long Time’ and Said: ‘Maybe This Is Our Moment’
+Sat, 19 Dec 2026 20:39:04 +0000 — https://variety.com/2026/film/news/scarlett-johansson-batman-2-robert-pattinson-1236979917/
 
-Japanese filmmaker Miike Takashi ( Audition, 13 Assassins ) takes a substantial acting role in Sato Sakichi s The Chain of Roses, and he appears in a new promo clip that Variety is debuting exclusively. Barcelona-based Low Light Films has taken on worldwide sales of the film outside Japan. The film also stars Maruyama Ryuhei, Sawajiri Erika and [ ]
+While Scarlett Johansson has been tight-lipped about her involvement in “The Batman Part II” thus far, she recently explained that part of the reason she wanted to join the film was because of Robert Pattinson. Speaking with Vanity Fair alongside Adam Driver, with whom she co-stars in “Paper Tiger,” the “Lost in Translation” actress explained [ ]
 
 ## The Hollywood Reporter
+
+### Timothée Chalamet Calls for Guardrails on AI During SNL Goodnights
+Sun, 20 Dec 2026 06:18:55 +0000 — https://www.hollywoodreporter.com/tv/tv-news/timothee-chalamet-guardrails-ai-snl-1236780876/
+
+"Those that are actually in power with this thing, please put some guardrails on, if those are what the experts are saying, because we don't all want to f***ing die," the Oscar nominee said.
+
+### Timothée Chalamet Addresses Opera, Ballet Controversy in Buzzy SNL Monologue as Michael B. Jordan, Tina Fey and Jason Momoa Make Cameos
+Sun, 20 Dec 2026 04:53:58 +0000 — https://www.hollywoodreporter.com/tv/tv-news/timothee-chalamet-snl-ballet-opera-michael-b-jordan-tina-fey-1236780797/
+
+Pete Davidson popped up in the cold open for a surprise appearance; he and Chalamet later reprised their viral SoundCloud rapper characters for a sketch.
+
+### Kat Dennings Says Nick and Norah’s Infinite Playlist Studio Wanted Her Upper Arms Covered in Costume To Make Sure I Didn’t Look Too Fat
+Sun, 20 Dec 2026 02:42:25 +0000 — https://www.hollywoodreporter.com/movies/movie-news/kat-dennings-nick-norahs-infinite-playlist-studio-upper-arms-1236780815/
+
+The actress said an unnamed woman, who told Dennings she was "from the studio," was present during her fitting and was "really critiquing my body."
+
+### Aaron Taylor-Johnson Reveals Extreme Werwulf Preparation: 500-Calorie Diet, Six-Week Vow of Silence and More
+Sun, 20 Dec 2026 01:31:08 +0000 — https://www.hollywoodreporter.com/movies/movie-news/aaron-taylor-johnson-werwulf-preparation-diet-silence-1236780760/
+
+The actor detailed the physical and psychological transformation behind his starring role in Robert Eggers' horror film, releasing in theaters on Christmas Day.
+
+### Caleb Hearon Urges Studios to Stop Paying People $25 Million Per Movie: Actors Can Counter High Offers by Saying Pay Me Less and the Crew Better
+Sun, 20 Dec 2026 00:20:41 +0000 — https://www.hollywoodreporter.com/movies/movie-news/caleb-hearon-stop-paying-actors-25-million-crew-pay-better-1236780789/
+
+The actor-comedian is calling out the "psychotic paychecks" some actors are being offered while crew members "get no backend."
+
+### Where to Stream Timothée Chalamet s 2026 SNL Christmas Episode Live Online
+Sat, 19 Dec 2026 23:00:00 +0000 — https://www.hollywoodreporter.com/tv/tv-news/watch-timothee-chalamet-snl-christmas-episode-dec-2026-free-1236780502/
+
+Musical guest Charli xcx joins the fourth time host in the final 'Saturday Night Live' episode of the year.
+
+### The Perfect K-pop Songs for Your Christmas Playlist
+Sat, 19 Dec 2026 22:41:04 +0000 — https://www.hollywoodreporter.com/lists/kpop-music-playlist-bts-aespa-exo-red-velvet/
+
+From the Red Velvet and aespa collaboration “Beautiful Christmas” to Stray Kids’ instant classic “Christmas EveL,” these are the best K-pop songs to add to your holiday playlist.
+
+### Scarlett Johansson Says She Wanted to Work With Robert Pattinson for Years Before Joining The Batman Part II : Maybe This Is Our Moment
+Sat, 19 Dec 2026 22:14:46 +0000 — https://www.hollywoodreporter.com/movies/movie-news/why-scarlett-johansson-joined-the-batman-2-robert-pattinson-1236780739/
+
+"I've been trying to find something to do with Rob for a long time," the actress said of boarding Matt Reeves' upcoming DC sequel.
 
 ### 25 Years Before Nvidia, Enron Enthralled Us With Corporate Scandal
 Sat, 19 Dec 2026 19:00:00 +0000 — https://www.hollywoodreporter.com/business/business-news/nvidia-enron-corporate-scandal-1236777388/
@@ -64,47 +104,57 @@ Sat, 19 Dec 2026 18:00:00 +0000 — https://www.hollywoodreporter.com/movies/mov
 
 Screenwriter Stephen Beresford dissects the moment when the AIDS-afflicted theater legend played by Andrew Scott persuades his doctor he can play Hamlet.
 
-### Hawaii Five-0 Star Chi McBride s Cause of Death Revealed
-Sat, 19 Dec 2026 17:58:03 +0000 — https://www.hollywoodreporter.com/news/general-news/hawaii-five-0-star-chi-mcbride-cause-of-death-1236780645/
-
-The actor, best known for playing Capt. Lou Grover on the CBS series, died Nov. 30 at 66.
-
-### I Used to Work On Reality TV Sets. Now Jobs Are All In Branded Content
-Sat, 19 Dec 2026 16:51:22 +0000 — https://www.hollywoodreporter.com/business/business-news/reality-tv-branded-content-producer-1236778274/
-
-After a decade-plus building a résumé with shows like 'Dancing With the Stars,' a producer reckons with the new norm for gigs. The work is now at fashion houses, athletic brands and even Wall Street firms.
-
-### Avengers: Doomsday Flies to Record $180M Opening Day, Topping Spider-Man: Brand New Day
-Sat, 19 Dec 2026 16:23:54 +0000 — https://www.hollywoodreporter.com/movies/movie-news/avengers-doomsday-box-office-opening-day-record-spider-man-1236780686/
-
-Dunesday is living up to expectations, as 'Dune: Part Three' also launches as part of the historic weekend.
-
-### The Question Marvel Must Ask Itself Now
-Sat, 19 Dec 2026 14:15:00 +0000 — https://www.hollywoodreporter.com/movies/movie-features/the-question-marvel-must-ask-itself-now-1236780385/
-
-'Avengers: Doomsday' has some audiences wringing their hands, but they shouldn't worry, writes columnist Richard Newby. Instead, they should have faith that Marvel is already asking the right questions for its future slate — including 'Secret Wars.'
-
-### How a Two-Line Audition Led Jamie Roy to His Leading Man Turn in Outlander: Blood of My Blood
-Sat, 19 Dec 2026 14:00:00 +0000 — https://www.hollywoodreporter.com/tv/tv-features/jamie-roy-outlander-blood-of-my-blood-interview-1236780141/
-
-The 33-year-old Scottish actor was determined to be on 'Outlander' and that eventually led to the perfect role for him: "The two line-audition that I did planted the seeds for something much bigger."
-
-### Clive Owen Unpacks the Ending of The Murder of JonBenét Ramsey Netflix Series: We Don t Know What Happened
-Sat, 19 Dec 2026 13:35:00 +0000 — https://www.hollywoodreporter.com/tv/tv-features/the-murder-of-jonbenet-ramsey-netflix-clive-owen-interview-1236780590/
-
-Owen plays JonBenét's father, John Bennett Ramsey, in the six-part scripted series revisiting the horrific, unsolved 1996 murder that continues to fascinate the nation. "It’s not a whodunnit. It’s an absolutely tragedy," he says in a chat with THR about his biggest concerns, scenes he still can't shake and the Ramsey family's reaction.
-
-### ‘Dune: Part Three’ China Release Plunged Into Deeper Doubt as Beijing Premiere Is Canceled
-Sat, 19 Dec 2026 12:48:09 +0000 — https://www.hollywoodreporter.com/movies/movie-news/dune-part-three-china-release-deeper-doubt-beijing-premiere-canceled-1236780674/
-
-Director Denis Villeneuve’s planned promotional appearances in Beijing on Monday and Tuesday have been scrapped amid mounting political fallout over the revelation that one of Timothée Chalamet’s costumes was inspired by the Dalai Lama.
-
-### Skydance to Make Halo Movie, Warcraft TV Series
-Sat, 19 Dec 2026 01:59:17 +0000 — https://www.hollywoodreporter.com/movies/movie-news/skydance-halo-movie-warcraft-tv-series-1236780621/
-
-While there is no creative team on the former, 'Warcraft' will be executive produced by Jonathan Nolan, Lisa Joy and Athena Wickham of Kilter Films, who have found success with 'Fallout.'
-
 ## Deadline
+
+### Timothée Chalamet Uses SNL Curtain Call To Urge Govt To Put Some Guardrails On AI Because We Don t All Wanna F*cking Die
+Sun, 20 Dec 2026 06:11:39 +0000 — https://deadline.com/2026/12/timothee-chalamet-snl-curtain-guardrails-ai-1237255132/
+
+As Timothée Chalamet was joined by his Dune family during his Saturday Night Live curtain call, he used the platform to speak on an important issue. On tonight s episode of the NBC sketch comedy show, the four-time Oscar nominee dropped an F-bomb in an impassioned plea to the government to put some guardrails on AI [ ]
+
+### Michael Che Tricks Colin Jost Into Taking Shot On SNL s Final Weekend Update Of 2026: Don t Tell The FCC
+Sun, 20 Dec 2026 06:00:12 +0000 — https://deadline.com/2026/12/michael-che-tricks-colin-jost-taking-shot-snl-weekend-update-1237255172/
+
+As Colin Jost and Michael Che delivered the final Weekend Update of the year, they toasted the end of 2026. While the pair s annual joke swap didn t happen as usual on tonight s Saturday Night Live, it appeared Che played at least one prank on his co-host when Jost was made to take a shot of [ ]
+
+### Timothée Chalamet s SNL Monologue Gets Crashed By Tina Fey, Jason Momoa Michael B. Jordan
+Sun, 20 Dec 2026 04:57:46 +0000 — https://deadline.com/2026/12/timothee-chalamet-snl-monologue-tina-fey-jason-momoa-michael-b-jordan-1237255148/
+
+As Saturday Night Live delivered one last show this year, Studio 8H was graced with a myriad of Lorne Michaels pals to help ring in 2027. On tonight s episode of the NBC sketch comedy show, Tina Fey, Jason Momoa and Michael B. Jordan made surprise appearances during host Timothée Chalamet s opening monologue. You know, I [ ]
+
+### Pete Davidson Returns To Saturday Night Live To Play Howard Lutnick As He Absurdly Shifts Blame For Nvidia Scandal
+Sun, 20 Dec 2026 04:56:43 +0000 — https://deadline.com/2026/12/saturday-night-live-open-pete-davidson-howard-lutnick-1237255137/
+
+Saturday Night Live returned to a Senate Banking Committee hearing for its cold open tonight, this time featuring Pete Davidson as Secretary of Commerce Howard Lutnick as he tried to shift blame for the Nvidia scandal. The real Lutnick was in the hot seat Thursday, with senators of both parties expressing skepticism as he pointed [ ]
+
+### Caleb Hearon Wants Actors To Stop Getting Psychotic Paychecks, Urges Studios To Be More Generous With Crew Or It Will All Die
+Sun, 20 Dec 2026 03:50:42 +0000 — https://deadline.com/2026/12/caleb-hearon-actors-stop-getting-psychotic-paychecks-1237255127/
+
+As Hollywood faces a reckoning amid studio mergers and AI startups, Caleb Hearon wants to see the industry take better care of its below the line talent. The Trash Mountain actor recently urged studios to stop paying actors these psychotic paychecks and get more generous immediately with crew members by offering them some of the [ ]
+
+### Danny Boyle Explains Sony Wants A Little Bit Of A Gap Before 28 Years Later III After Releasing Bone Temple Too Quickly
+Sun, 20 Dec 2026 00:53:38 +0000 — https://deadline.com/2026/12/danny-boyle-sony-wants-gap-before-28-years-later-iii-1237255113/
+
+With a script completed for the concluding installment in his 28 Years Later trilogy, Danny Boyle hopes it won t take another three decades to make. The Oscar winner noted that Alex Garland has written another wonderful script for the next sequel but Sony wants a little bit of a gap between this year s 28 Weeks [ ]
+
+### Donnie Darko Writer/Director Says Sequel Book Has Three Movies Worth Of Material, Would Bring Back Entire Original Cast
+Sun, 20 Dec 2026 00:04:33 +0000 — https://deadline.com/2026/12/donnie-darko-sequel-book-three-movies-worth-material-1237255107/
+
+After 25 years, Donnie Darko creator Richard Kelly is ready to turn back the doomsday clock for a sequel. The writer/director of the 2001 sci-fi thriller noted that his new follow-up novel, The Philosophy of Time Travel, which he wrote after development on a sequel stalled, contains three movies worth of material for future movies, [ ]
+
+### Zendaya Felt Inherently Protective Playing Mother Of Teens In Dune: Part Three : It Wasn t Hard At All
+Sat, 19 Dec 2026 23:34:37 +0000 — https://deadline.com/2026/12/zendaya-inherently-protective-mother-teens-dune-part-three-1237255102/
+
+With a time jump in Dune: Part Three, Zendaya had to get in touch with her maternal side to reprise her role as Chani. The Golden Globe winner noted that it wasn t hard at all playing a mother to teenage twin characters Ghanima (Ida Brooke) and Leto II (Nakoa-Wolf Momoa), despite being only 30 in [ ]
+
+### Willie Geist Says Goodbye To Joe Mika In Final Morning Joe Segment: Twenty Years Is Not A Job, It’s A Life
+Sat, 19 Dec 2026 21:08:06 +0000 — https://deadline.com/2026/12/willie-geist-morning-joe-final-appearance-1237255070/
+
+Willie Geist said goodbye to Morning Joe yesterday in a segment that saw his MS NOW colleagues, including, of course, Joe Scarborough and Mika Brzezinski gathering for the send-off. Everything good that s happened in my life professionally started right her, co-anchor Geist said at the end of the segment. Thank you Joe, thank you, Mika. [ ]
+
+### Boston Blue Creator Explains Casting Change As Amaury Nolasco Takes Role
+Sat, 19 Dec 2026 20:14:18 +0000 — https://deadline.com/2026/12/boston-blue-amaury-nolasco-recast-1237255052/
+
+Boston Blue creator Brandon Sonnier is explaining the show s recasting of the Arturo Muñoz character earlier this month, chalking the move up to five years in prison. In an exclusive interview with Us magazine, Sonnier spoke about the decision to cast Amaury Nolasco in the role that had previously been played on Blue Bloods by [ ]
 
 ### Avengers: Doomsday $533M Global Cume Already Ahead Of Force Awakens Opening; Dune 3 At $92M+ WW Box Office Update
 Sat, 19 Dec 2026 19:00:00 +0000 — https://deadline.com/2026/12/box-office-international-avengers-doomsday-1237253293/
@@ -116,57 +166,12 @@ Sat, 19 Dec 2026 18:22:22 +0000 — https://deadline.com/2026/12/broadway-shows-
 
 The holiday season offers Broadway last-chancers the opportunity to grab a seat for one of the six shows closing immediately after the New Year’s weekend. More shows will be closing later in the month — watch for January 10 and 17 for a couple additional batches, but for now, here’s the rundown of the soonest-to-exit [ ]
 
-### Young Mazino Christopher Eccleston Topline Sci-Fi Thriller Starfish
-Sat, 19 Dec 2026 17:30:00 +0000 — https://deadline.com/2026/12/young-mazino-christopher-eccleston-sci-fi-movie-starfish-1237254282/
-
-EXCLUSIVE: Emmy nominee Young Mazino (Beef, The Last Of Us) and International Emmy winner Christopher Eccleston (The Leftovers, Doctor Who) will topline independent science-fiction thriller Starfish, directed by Micah Groenevelt (Honey Bee). Mazino will star as Jonah, a grief-stricken scientist pressured by his investor into cloning his deceased wife. As the cloned child grows, he’s [ ]
-
-### Avengers: Doomsday Besting Brand New Day With New All-Time $370M+ U.S. Opening Record, Lands B CinemaScore; Dune 3 $80M-$85M
-Sat, 19 Dec 2026 16:20:00 +0000 — https://deadline.com/2026/12/box-office-avengers-doomsday-dune-3-1237254065/
-
-SATURDAY AM: As expected, Disney/Marvel Studio s Avengers: Doomsday posted the biggest opening day ever at the domestic box office with $180M, which is pointing to a new all-time opening record in North America of $370M+. The previous champ in both instances was July s Spider-Man: Brand New Day which had a first day/previews of $169.8M and [ ]
-
-### Dune 3 China Controversy: Denis Villeneuve No Longer Traveling As Beijing Premiere Press Are Canceled
-Sat, 19 Dec 2026 16:09:00 +0000 — https://deadline.com/2026/12/dune-3-china-ban-1237254423/
-
-UPDATE: Dune: Part Three Beijing premiere is no longer happening, and as a result the pic’s director Denis Villeneuve is no longer traveling to China for what was scheduled to be a bulk of press activities on Monday and Tuesday. This comes in the wake of China s film authorities pulling preview screenings of the Timothee [ ]
-
-### Sandra Bullock Rules: While You Were Sleeping Is A Christmas Movie
-Sat, 19 Dec 2026 15:59:28 +0000 — https://deadline.com/2026/12/sandra-bullock-while-you-were-sleeping-christmas-movie-1237254957/
-
-Ghosts of Die Hard debates past? The is it a Christmas movie or is it not debate has engulfed While You Were Sleeping, the 1995 PG-rated rom-com starring Sandra Bullock and Bill Pullman. In case you need a refresher: Directed Jon Turteltaub s While You Were Sleeping starred Bullock as a Chicago transit worker who rescues [ ]
-
-### Channing Wilroy Dies: John Waters Dreamlander Who Appeared In Pink Flamingos , Female Trouble Others Was 86
-Sat, 19 Dec 2026 15:03:34 +0000 — https://deadline.com/2026/12/channing-wilroy-dead-1237254944/
-
-Channing Wilroy, the Baltimore native who fell in with another son of the so-called Charm City, John Waters, became a part of Waters Dreamlanders acting ensemble and appeared in nine of the director s classic, early films including Pink Flamingos and Female Trouble, died Tuesday, December 15, at his home in Provincetown, Massachusetts. He was 86. [ ]
-
-### King Charles III Recalls Meeting The Spice Girls In New Netflix Film
-Sat, 19 Dec 2026 10:00:00 +0000 — https://deadline.com/2026/12/king-charles-meeting-spice-girls-netflix-doc-1237254280/
-
-King Charles III will recall the time he spiced up his life and met the Spice Girls in a new Netflix feature doc. Presented by Idris Elba, The Trust will launch Boxing Day and see the monarch think back to many big moments meeting international superstars. Elba will discuss his late father and growing up [ ]
-
-### Nikki Glaser Sends Flowers To Celebs She Roasts At Golden Globes: It Was The Right Thing To Do
-Sat, 19 Dec 2026 03:18:00 +0000 — https://deadline.com/2026/12/nikki-glaser-sends-flowers-celebs-she-roasts-golden-globes-1237254915/
-
-As Nikki Glaser prepares to host the Golden Globe Awards for the third year, she s keeping her florist on standby. The comedian recently revealed that she began sending flowers to the celebrities she jokes about at the awards show as she considers it the right thing to do since her success relies on them. At [ ]
-
-### The Circle Season 8 Crowns Winner On Hulu
-Sat, 19 Dec 2026 02:15:48 +0000 — https://deadline.com/2026/12/the-circle-season-8-winner-hulu-1237254770/
-
-SPOILER ALERT: This post contains details on The Circle Season 8 finale, which streamed on Friday, December 18. Hulu s first season of The Circle (Season 8 overall) has ended, and a winner has been crowned. The competition hosted by Tinx had 15 contestants, a mix of celebrities and civilians, vying for the cash prize of [ ]
-
-### Justin Timberlake Doc Director Notes Star Didn t Have Final Cut But Definitely Wanted Parts Cut: That Was Our Deal
-Sat, 19 Dec 2026 02:07:22 +0000 — https://deadline.com/2026/12/justin-timberlake-didnt-have-final-cut-doc-wanted-parts-cut-1237254880/
-
-As Justin Timberlake elicits strong reactions to his docuseries, director Fisher Stevens admitted the musician and actor wasn t thrilled with the final cut. The Timberlake director noted that the NSYNC alum definitely wanted some parts cut from the four-part Apple TV series but he didn’t have final cut as part of their deal, adding that [ ]
-
-### Skydance Sets Halo Feature Warcraft Series In Deal With Xbox; Kilter Films To Produce TV Show
-Sat, 19 Dec 2026 01:55:08 +0000 — https://deadline.com/2026/12/halo-feature-warcraft-series-skydance-xbox-kilter-films-1237254839/
-
-Skydance and Xbox have struck a deal for screen adaptations of top game franchises Halo and Warcraft. The Warcraft series will be executive produced by Kilter Films’ Jonathan Nolan, Lisa Joy and Athena Wickham, executive producers on another video game-based series, Prime Video s Fallout. Halo, previously turned into a TV series by Showtime/Paramount+, will now [ ]
-
 ## befores & afters
+
+### Gollum featurette released for LOTR anniversary
+Sat, 19 Dec 2026 23:59:02 +0000 — https://beforesandafters.com/2026/12/20/gollum-featurette-released-for-lotr-anniversary/
+
+Watch this official making of featurette, and find out how to get the upcoming magazine. Plus, don t miss the special issue of befores afters magazine looking back at the trilogy. Coming soon! Subscribe to DIGITAL now to get the issue as soon as it s out. The post Gollum featurette released for LOTR anniversary appeared first on befores & afters .
 
 ### Coming soon! A very special issue of the magazine on 25 years of The Lord of the Rings
 Fri, 18 Dec 2026 10:44:36 +0000 — https://beforesandafters.com/2026/12/18/coming-soon-a-very-special-issue-of-the-magazine-on-25-years-of-the-lord-of-the-rings/
@@ -174,6 +179,11 @@ Fri, 18 Dec 2026 10:44:36 +0000 — https://beforesandafters.com/2026/12/18/comi
 Out soon in PRINT and DIGITAL. Subscribe here to get the issue in DIGITAL as soon as it s out. Twenty-five years ago, audiences were transported to Middle-earth in a way that few films had ever managed. Peter Jackson’s The Lord of the Rings trilogy was an extraordinary undertaking, one that began with an ambitious vision to bring J.R.R. Tolkien’s beloved world to the screen, but quickly grew into one of the most remarkable filmmaking achievements in cinema history. Made in New Zealand, across an unprecedented production spanning three films, it was a project that would not only redefine fantasy filmmaking but put the country’s creative and technical talent firmly on the world stage. To celebrate this 25th anniversary, befores & afters will soon be releasing an in-depth magazine in print and digital. Over a number of days at Wētā FX and Wētā Workshop in Miramar, Wellington, New Zealand, befores & afters spoke with nearly 30 members of the team who had worked on films in the original trilogy, and who are still very much part of the Wētā FX and Wētā Workshop families today. Here s a special look at the table of contents for the issue: A quarter century of Wētā artistry Philippa Boyens ‘accidentally’ became a screenwriter on The Lord of the Rings The passion of Richard Taylor Finding Gollum: Joe Letteri on coming on board ‘Rings’ Then and now: ‘The Lord of the Rings’ lives on at Wētā FX Planning for an epic fantasy Wētā Digital takes on a trilogy Gollum: the art and tech behind t
 
 ## IndieWire
+
+### Timothée Chalamet Calls for Guardrails on AI During Fiery SNL Speech: We All Don t Want to F***ing Die
+Sun, 20 Dec 2026 07:17:12 +0000 — https://www.indiewire.com/news/general-news/timothee-chalamet-guardrails-ai-snl-1235238315/
+
+The "Dune: Part Three" star used his fourth time hosting "Saturday Night Live" to take aim at artificial intelligence.
 
 ### Do You Really Need to See Dune: Part Three in IMAX 70mm?
 Sat, 19 Dec 2026 16:30:00 +0000 — https://www.indiewire.com/features/craft/dune-part-three-formats-compared-imax-70-mm-1235238282/
@@ -220,22 +230,42 @@ Fri, 18 Dec 2026 13:00:00 +0000 — https://www.indiewire.com/criticism/shows/fr
 
 In an official spinoff of "Tulsa King" and an unofficial continuation of "Taylor Sheridan Complains About City Folk," Samuel L. Jackson plays an aging gangster looking to start a new hustle in the highly fleeceable fringes of Dallas, Texas.
 
-### Josephine Editing Leaned Into the Unscripted to Capture an 8-Year-Old s Traumatized Descent — Watch
-Fri, 18 Dec 2026 02:00:00 +0000 — https://www.indiewire.com/features/craft/josephine-editor-craft-roundtables-1235237849/
-
-Editor Anisha Acharya joined IndieWire's Craft Roundtables to talk about Beth de Araújo's haunting coming-of-age story.
-
-### Why the Editing in La Bola Negra Couldn t Be Invisible Across the Film s Three Timelines — Watch
-Fri, 18 Dec 2026 01:30:00 +0000 — https://www.indiewire.com/features/craft/la-bola-negra-editing-craft-roundtables-1235237830/
-
-Alberto Gutiérrez talks about shaping Los Javis' massive epic during IndieWire's Craft Roundtables.
-
-### The Michael Editor Explains How He Kept Audiences Engaged After Losing Half the Movie — Watch
-Fri, 18 Dec 2026 01:00:00 +0000 — https://www.indiewire.com/features/craft/michael-editor-craft-roundtables-1235237695/
-
-At IndieWire's recent Craft Roundtables, John Ottman recalled the legal problems that dramatically changed the movie he thought he was cutting.
-
 ## The Wrap
+
+### Timothée Chalamet Drops F-Bomb on SNL With Impassioned Plea for Guardrails on AI: We Don t All Want To F–king Die
+Sun, 20 Dec 2026 06:13:30 +0000 — https://www.thewrap.com/creative-content/tv-shows/timothee-chalamet-f-bomb-snl-impassioned-plea-guardrails-ai/
+
+Timothée Chalamet closed out his time hosting with “Saturday Night Live” with an impassion plea to put guardrails on AI where he dropped the f-bomb. Standing with the SNL cast in the final moments of the last show of the year, Chalamet thanked musical guest Charli XCX and his Dune: Part Three co-stars Jason Momoa and Anya Taylor-Joy for coming to support him. But instead of closing out the show then, he turned his attention to AI, saying I m not trying to dampen the mood — this is a big platform. I m no expert on this subject. I got no moral high ground, Chalamet said. But the people that are experts on this artificial intelligence stuff, they re saying we need guardrails. I m no expert on this — I basically have no clue what I m talking about, he continued. But those that are actually in power with this thing, please put some guardrails on if those are what the experts are saying, because we don t all want to f king die. So please put something in. His comments come in the wake of the scandal surrounding AI company Nvidia, which SNL has poked fun at over the past few weeks, including in Saturday s cold open . Chalamet waited until the end of the show to address the matter, with his monologue touching on buzzy subjects like his controversial comments about ballet last year as well as his lack of Academy Awards — with some help from a FaceTime from Michael B. Jordan, who won the Oscar for best actor last year for Sinners over Chalamet. I am honored to be back. This is my fourt
+
+### SNL : Michael B. Jordan Crashes Monologue to Joke About Winning Oscar Over Timothée Chalamet
+Sun, 20 Dec 2026 05:25:00 +0000 — https://www.thewrap.com/creative-content/tv-shows/snl-michael-b-jordan-crashes-timothee-chalamet-monologue-oscar/
+
+As Timothée Chalamet took the “Saturday Night Live” stage to host the last show of the year, Michael B. Jordan crashed Chalamet s monologue, where he made a tongue-in-cheek joke about the Oscar he won over Chalamet. [I] had kind of a crazy year, Chalamet said as he opened his monologue. Some of you may remember I got my feelings hurt at the Oscars, but the good news is I m still a great actor and a beautiful, beautiful boy. And honestly, that s enough. Chalamet paused as he picked up a FaceTime call from Jordan, who complimented Chalamet on his SNL monologue. Hey, thank you, bro. I m feeling blessed and got everything I ever wanted, Chalamet responded, while Jordan asked, Really? Everything? Still ain t got that Oscar though, Jordan said with a laugh. You re killing it, love you bro! Chalamet has been nominated for a best actor Academy Award three times for “Call Me By Your Name,” “A Complete Unknown” and “Marty Supreme,” but hasn’t taken the award home yet. Most recently, Jordan won the Oscar for his performance in “Sinners.” Jordan wasn’t the only one to crash Chalamet’s monologue, with his “Dune” co-star Jason Momoa and “SNL” alum Tina Fey also making an appearance. “The New York Knicks won the NBA Finals — I was actually at a few of the games. You might not know that because I try to be very low key there. But I did get in trouble for man-spreading next to Tina Fey,” Chalamet said. “So, Tina Fey, wherever you are in the world, I just want to say I m sorry for crowding you
+
+### SNL : Pete Davidson Returns to Roast Howard Lutnick s Senate Hearing in Cold Open
+Sun, 20 Dec 2026 04:44:22 +0000 — https://www.thewrap.com/creative-content/tv-shows/snl-pete-davidson-returns-roast-howard-lutnick-senate-hearing-cold-open/
+
+Pete Davidson returned to “Saturday Night Live” to roast Howard Lutnick s Senate hearing in Saturday night s cold open. Opening with Kenan Thompson standing in as Senator Tim Scott at this week’s senate hearing, viewers were greeted by Davidson s familiar face — just with less hair — as he portrayed the Commerce Secretary. I am Howard Lutnick, Secretary of Commerce, former CEO of Cantor Fitzgerald, and the first person to have every length of hair at the same time, Davidson s Lutnick said. I will not sit here quiet while I am called soft on national security, when it comes to national security, I m rock hauled, just like I was on Epstein s island. And by the way, why am I testifying in front of the committee when Jensen Huang was having an affair with an Asian woman? Am I right? Every question you ask me, I m either gonna say that s not fair, or bring up that I lost people in 9/11, because I believe if you lost someone in 9/11, you should get to do whatever you want, he continued. I think you should be able to keep your job for six to seven years, even if you show up late or mess up some wine — and maybe you should be allowed to come back as a guest once in a while. Davidson s Lutnick rid himself of all guilt when asked if he told his department not to enforce export laws on Nvidia chips. Of course not. Jensen Huang personally texted me saying my enforcement costs his company $40 billion, Davidson said. Then he texted me, Can men get HPV? Then he texted, LOL, sorry, thought I
+
+### Justin Timberlake Was Unhappy With Parts of His Doc, But Had No Final Cut
+Sun, 20 Dec 2026 00:44:09 +0000 — https://www.thewrap.com/creative-content/tv-shows/justin-timberlake-was-unhappy-with-parts-of-his-doc-but-had-no-final-cut/
+
+Justin Timberlake wasn t entirely pleased with what he saw when he first watched his new documentary series, Timberlake, according to director Fisher Stevens. In an interview with Entertainment Tonight , Stevens recalled feeling particularly anxious before screening the project for Timberlake, who was seeing his life and career assembled into a four-part documentary for the first time. When asked if Timberlake was happy with what he saw for the first time, the director said he wasn t thrilled. I wouldn t say he was happy, Stevens said of the singer s reaction. I think he was kind of like blown away, but not necessarily in a great way, but like to watch your life like this. Stevens said he and his editor were nervous about showing Timberlake the finished project, particularly because the series included material the singer would have preferred to leave out. Timberlake, however, had agreed before production that he would not have final cut, which was a boundary Stevens said he maintained. There were things he didn t like, the director said. He definitely wanted some things out. And I said, no. Timberlake ultimately accepted the decision, Stevens recalled, telling the filmmaker, All right, I trusted you. I trusted you. Despite the difficult viewing experience, Stevens believes the documentary had a lasting impact on its subject. I think it had a profound effect on him, he said. Timberlake has sparked plenty of conversation online about the pop star, drawing both praise and criti
+
+### JD Vance Faces Boos and Hecklers at Turning Point USA s AmericaFest
+Sat, 19 Dec 2026 22:48:29 +0000 — https://www.thewrap.com/media-platforms/politics/jd-vance-booed-heckled-turning-point-americafest/
+
+Vice President JD Vance faced a hostile reception from some attendees at Turning Point USA s AmericaFest in Phoenix, Ariz., on Saturday, as hecklers interrupted his remarks and security removed protesters from the crowd. Speaking at the conservative organization s annual gathering, Vance pushed back against hecklers in the audience, challenging them to stop disrupting his remarks and address him directly. “Rather than interrupt the speech that all these thousands of people came to hear, why don’t you get your a on up here and speak for yourself?” Vance said. He dismissed the demonstrators as ankle biters as security escorted several young men out of the venue. The vice president s X account also posted the video of Vance confronting the hecklers. Vice President to heckler in the crowd: "Rather than interrupt the speech that all these thousands of people came to hear, why don't you get your ass on up here and speak for yourself?" pic.twitter.com/obonkfabml &mdash; Vice President JD Vance (@VP) December 19, 2026 The confrontation came as Vance addressed a gathering that has become an important platform for the next generation of conservative activists. According to The Wall Street Journal , TPUSA organizers say one-third of attendees to the four-day AmericaFest are under age 26. But, the event also carries added significance as Republicans begin looking toward the 2028 presidential election and the question of who will inherit President Donald Trump s MAGA movement. Vance ackno
+
+### BTS Members Share Message of Condolence for Jacky Liang
+Sat, 19 Dec 2026 21:16:37 +0000 — https://www.thewrap.com/creative-content/music/bts-members-pay-tribute-chef-jacky-liang/
+
+BTS joined the international response to the death of Brooklyn chef Jie Cai Jacky Liang on Saturday, with all seven members of the K-pop group sharing a message of condolence following his fatal subway assault. The group addressed Liang s death in a statement published on Instagram Stories in both Korean and English on the band s official account . RM, Jin, Suga, J-Hope, Jimin, V and Jungkook also shared the message on their individual Instagram Stories. “We extend our heartfelt condolences to all those who have lost a loved one. No life should ever be taken by senseless violence. We stand with all those who are grieving,” the statement read. While RM added a personal message to his post , writing Rest In Peace Jacky. The show of support came after mourners gathered on Friday in Brooklyn to remember Liang, a 42-year-old chef who had been working toward opening his own restaurant with his cousin. His funeral drew family members who traveled from China, public officials, including Mayor Zohran Mamdani, and community members who came to pay their respects. The chef died Dec. 4, nine days after he was attacked during his commute home on a New York City subway. According to prosecutors , Liang was commuting home after an 11-hour restaurant shift when prosecutors say he was harassed by a group of teenagers aboard a Brooklyn subway train. The confrontation continued after he exited at Fort Hamilton Parkway, where two teens allegedly assaulted him. He suffered severe head injuries, i
+
+### Chevy Chase Misses Christmas Vacation Screening After Last-Minute Health Issue
+Sat, 19 Dec 2026 20:15:45 +0000 — https://www.thewrap.com/creative-content/movies/chevy-chase-christmas-vacation-screening-health-issue/
+
+Chevy Chase was forced to miss a public appearance celebrating one of his best-known films after a last-minute health setback disrupted a planned holiday event in Virginia. The actor, 83, was scheduled to appear for a screening of National Lampoon s Christmas Vacation at the Berglund Performing Arts Theatre in Roanoke on Thursday. The evening was also set to include a live conversation and audience Q&A about the making of the 1989 holiday classic. Chase ultimately did not attend. The screening went forward without him, according to reports, while ticket holders were informed that refunds would be issued. In a statement to People , the theatre confirmed health issues where behind Chase pulling out: “We are disappointed to share that, due to a sudden illness, Chevy Chase was unable to travel to Roanoke for this performance.” The theatre wrote that it working with Chase s agents in hopes of rescheduling the appearance. While, TMZ reported that Chase had come down with the flu and was taking precautions rather than attending the gathering. They added that he was doing well. The cancellation came during a busy stretch of holiday appearances tied to the film, which has remained a seasonal favorite almost four decades after its release. Earlier this month, Chase reunited with former castmates Beverly D Angelo and Randy Quaid for another Christmas Vacation screening and fan Q&A at Foxwoods Resort Casino in Mashantucket, Connecticut. Chase s recent appearances have also drawn attentio
 
 ### Melania Trump Fires Back at Thomas Massie Over Epstein Files Speculation: Learn to Tell the Truth
 Sat, 19 Dec 2026 19:11:34 +0000 — https://www.thewrap.com/media-platforms/politics/melania-trump-thomas-massie-epstein-files-response/
@@ -252,90 +282,55 @@ Sat, 19 Dec 2026 18:03:18 +0000 — https://www.thewrap.com/creative-content/mov
 
 China has cancelled the Beijing premiere and advance screenings of Dune: Part Three, raising questions about whether Denis Villeneuve s sci-fi epic will make its planned theatrical debut in the country. The film s official account on Chinese social media platform Weibo announced Saturday that the Beijing premiere, which Villeneuve was expected to attend, and accompanying events scheduled for Dec. 21 and 22 would no longer take place, citing adjustments to event arrangements. The China National Film Museum also canceled its scheduled preview screenings. The moves comes after costume designer Jacqueline West made comments about the inspiration behind one of the film’s central costumes. In an interview published Dec. 10 with W Magazine , West revealed that a monk-like robe worn by Timothée Chalamet s Paul Atreides character was inspired by a design she had seen the Dalai Lama wear. It’s inspired by a design I saw the Dalai Lama wear, but it was hand-woven in Italy, West told the magazine. The Dalai Lama, the spiritual leader of Tibetan Buddhism, has lived in exile in India since fleeing Tibet in 1959. Beijing considers him a separatist, making public references to the religious leader particularly sensitive in China. The Hollywood Reporter first reported that China s Film Bureau had instructed local cinemas to cancel the weekend s advance screenings, with sources telling the publication that a “red line” had been crossed. The report linked the decision to West s wardrobe comment
 
-### The 15 Most Scene-Stealing MCU Performances With the Least Screen Time, Ranked
-Sat, 19 Dec 2026 18:00:00 +0000 — https://www.thewrap.com/creative-content/movies/best-mcu-performances-small-roles-cameos/
-
-This article is part of TheWrap’s series “The Road to ‘ Avengers: Doomsday ,’” looking back at the history of the MCU . The MCU is headlined by the very biggest names in Hollywood, but that doesn t mean those are the most eye-catching performances. There are a number of actors who really took advantage of their limited screen time throughout these many movies and shows and absolutely knocked it out of the park. When we re looking at what exactly qualified as minor roles, it became a bit nebulous; sometimes it was one very brief scene with a few lines of dialogue, and other times – like for shows – it was only getting a scene here or there per episode at most. Regardless, these actors were not given a ton to work with and decided to bring their A++ game anyway. As time runs out on the road to “ Avengers: Doomsday ,” TheWrap is looking back at the first 19 years of the MCU. Here are the 15 best minor performances in the Marvel Cinematic Universe movies and shows. Niyi Akin in Spider-Man: Brand New Day (Sony Pictures Entertainment/YouTube) 15. Niyi Akin as That Guy in Spider-Man: Brand New Day Nobody on this list does as much as Niyi Akin in “ Spider-Man: Brand New Day ” with as little screen time. Akin appears in only one scene, portraying a bystander possessed by Jean Grey (spoilers!) who taunts Spider-Man in the wake of his new transformations. The internet quickly latched onto Akin’s performance — and for good reason! He completely commands the screen with every precious sec
-
-### Who Actually Died in Avengers: Doomsday ? Let s Discuss
-Sat, 19 Dec 2026 17:00:00 +0000 — https://www.thewrap.com/creative-content/movies/avengers-doomsday-who-dies-and-who-lives-doom-collection/
-
-Note: Major spoilers ahead for Avengers: Doomsday Avengers: Doomsday is now in theaters, and yes, there are quite a few casualties. But, somehow, there are both more and fewer than you think. So who actually died in this movie? The Marvel film sees heroes from three different universes The Avengers Universe, The Fantastic Four Universe and The X-Men Universe team up to try and stop an incursion between their worlds. At first they fight each other, purely out of survival instinct, before eventually learning that it s Doctor Doom who caused these incursions, and turning their focus toward him. Unfortunately for our heroes, Doom is nigh unstoppable. Not only is he a renowned scientist, he s also a sorcerer, and none of their powers are enough to defeat his magic. As a result, the body count is pretty high at the end of the film it s just unclear who s fully part of it. Let s break it down. Dead Dead By our count, these are the people who were definitely declared dead or we watched it with our own eyes and did not miraculously reappear: Thor: He was pretty much run through with Doom s magic after getting distracted by the face under Doom s mask. Thor (Chris Hemsworth) put up a good fight, but after mourning that he wouldn t make it home to his daughter Love, he evaporated into Odinforce shimmers and disappeared. Ant-Man : Scott Lang (Paul Rudd) valiantly sacrificed himself to destroy one of Doctor Doom s cannons. He shrank down to get inside, but it could only be disconnected the
-
-### Avengers: Doomsday Earns First Ever $100 Million-Plus Friday at U.S. Box Office
-Sat, 19 Dec 2026 16:08:03 +0000 — https://www.thewrap.com/creative-content/movies/avengers-doomsday-first-100-million-plus-box-office-friday/
-
-The records continue to fall for Disney/Marvel Studios Avengers: Doomsday, which now stands as the first film in U.S./Canada box office history to gross more than $100 million on its opening Friday. Not including the record $75 million from Thursday preview screenings, the fifth Avengers film earned a staggering $105 million from 4,020 locations, bringing its domestic total to $180 million. By comparison, Sony/Marvel Studios Spider-Man: Brand New Day grossed $169.8 million by the end of its opening Friday with $72 million from previews, putting Doomsday on pace to pass that film s all-time domestic record $360 million opening with an industry estimated $377 million. With more than $185 million in presales just for this domestic opening weekend, Avengers: Doomsday is set to turn a huge quarter-making profit for Disney even given the film s astronomic price tag, which is said to be north of $550 million in combined production and marketing costs. It is also set to lead what is expected to be a windfall finale for the 2026 box office, pushing annual totals past $10 billion for the first time since the COVID-19 pandemic. Internationally, Doomsday has already earned $353 million, putting it in the top 10 highest overseas launches in history even before Saturday grosses have been counted and taking the worldwide total to $533 million as it chases the $937 million global opening of Spider-Man: Brand New Day and mounts a bid to join the $2 billion box office club. But even though rem
-
-### Tom Cruise Cheerfully Promotes Dunesday Despite No Formal Ties to Either Film
-Sat, 19 Dec 2026 04:05:37 +0000 — https://www.thewrap.com/creative-content/movies/tom-cruise-cheerfully-promotes-dunesday-despite-no-connection-to-either-film/
-
-Tom Cruise loves going to the movies, even if his own movie isn t playing! The actor on Friday tweeted a message inviting audiences to watch Dune: Part Three and/or Avengers: Doomsday, despite not having any formal connection to either sequel film. Duneday, Cruise wrote, using a portmanteau of the two biggest releases this week. Let the holidays begin. I am all in! Dunesday. Let the holidays begin. I am all in! Who’s coming with me…?! pic.twitter.com/HS8okFJwtR &mdash; Tom Cruise (@TomCruise) December 18, 2026 Cruise is seen holding two tickets stubs while posing against Dune and Doomsday backdrops. His most recent film, Digger, was released domestically on Oct. 2. Though it didn t fare well at the box office and largely wrapped up its theatrical run by November, it has received some critical praise, with Cruise earning a Golden Globe nomination for best actor in a motion picture musical or comedy and Alejandro González Iñárritu a best director nomination. Cruise has costarred with several Dune actors, notably Rebecca Ferguson, who plays Lady Jessica. Ferguson has appeared in three Mission: Impossible films as Ilsa Faust. Cruise has also worked with Javier Bardem (Stilgar) in Collateral. Cruise also has a strategic partnership with Warner Bros., which distributed Digger, and he supported Paramount s acquisition of Warner Bros. under Skydance. Of course, Cruise famously shared the screen with Doomsday s Robert Downey Jr. in 2008 s Tropic Thunder, in which he played a smarmy st
-
-### Jordan Firstman Pushes Gen Z to Fight ‘Flop Mentality’ and Look Beyond a Movie’s Box Office
-Sat, 19 Dec 2026 03:04:58 +0000 — https://www.thewrap.com/creative-content/movies/jordan-firstman-pushes-gen-z-to-fight-flop-mentality-look-beyond-box-office/
-
-Actor/director Jordan Firstman is challenging Gen Z audiences to challenge flop mentality and look beyond box office figures in determining a film s success. The Club Kid filmmaker joined fellow directors for The Envelope s Oscar Directors Roundtable when the discussion turned to art versus commercial success through the Gen Z lens. I see with Gen Z a lot of flop mentality. I follow my pop girls, and it s like, if Ariana [Grande] outsold Selena [Gomez], then she s a flop, Firstman said. They re seeing that with movies now. I m seeing so much about grosses. Teenagers are like, It cost this much to make and it only made a 15% margin.' I think it s making people think a good movie equals making money. And I think that s a bad way to frame art, he added. If you look at the indies of the 90s, they weren t there to make $100 million. They were there to hopefully break even or make two or three million. But everything is being made into this, It has to make $100 million or it s considered a failure, which I think is just a horrible way to look at it. Jordan Firstman says Gen Z treats movies like pop stars Firstman: "I see with Gen Z a lot the flop mentality. I follow my pop girls, and it's like, if Ariana outsold Selena, then she's a flop. They're seeing that with movies now. I'm seeing so much about grosses. Teenagers are… pic.twitter.com/hsyr8BqtHt &mdash; Abdouuu_ftw (@abdouuuvibes) December 18, 2026 That s incredible, responded Jesse Eisenberg, who directed The Debut. I didn t r
-
-### Skydance, Xbox Expand Partnership for Halo Movie, Warcraft TV Series
-Sat, 19 Dec 2026 01:49:52 +0000 — https://www.thewrap.com/media-platforms/tv/skydance-xbox-partnership-halo-film-warcraft-tv/
-
-Skydance and Xbox will expand their partnership for upcoming adaptations of Halo and Warcraft, David Ellison revealed Friday. Iconic franchises Halo and Warcraft have shaped gaming for generations — and their best stories are still ahead of us, Ellison wrote in a Friday X post. Today @asha_shar and I are excited to expand the @Skydance and @XBOX partnership, bringing Halo to film and Warcraft to TV, with Jonathan Nolan, Lisa Joy and Athena Wickham of Kilter Films executive producing Warcraft. As a player, I love these worlds and we re going to work hard to get them right. Hang Em High. Overshield. Rocket launcher. Invis. IYKYK. Together with Minecraft and Call of Duty, we have a lot to look forward to. Fans of these two franchises will note that this is a bit of a flip flop. Warcraft, which is now becoming a TV series, already got a film adaptation in 2016, a big-budget fantasy film based on the Blizzard Entertainment strategy and MMORPG franchise helmed by Duncan Jones. Halo, meanwhile, had a live-action series from Kyle Killen and Steven Kane that ran for two seasons on Paramount+ before this upcoming cinematic adaptation. Skydance and XBOX entered into an agreement to develop a feature film set in the Halo universe! current Halo developer Activision said on X. It’s early, but we’re excited to take the next step and develop something that both the Halo community and movie fans alike will celebrate. More to come. Skydance and XBOX entered into an agreement to develop a featu
-
-### Donald Trump Insists Numerous Republican Lawmakers Thanked Him for Vetoing the Epstein Bill
-Sat, 19 Dec 2026 01:36:49 +0000 — https://www.thewrap.com/media-platforms/politics/donald-trump-republican-lawmakers-thanked-him-for-epstein-bill-veto/
-
-President Donald Trump claimed that, despite Congress overwhelmingly voting to override his veto of the Epstein Transparency Act II, numerous Republican lawmakers privately called to thank him for vetoing the bill. During a Friday press conference, the president said he was more popular now than I’ve ever been with the Republican Party. A reporter then questioned how that could be the case when the House voted 415-5 and the Senate voted 98-1 to override his veto. The legislation gives survivors of Jeffrey Epstein s abuse and other parties legal avenues to challenge the Justice Department s handling of records related to the disgraced financier. The override marked a significant bipartisan rebuke of Trump, with lawmakers from both parties joining to overturn his veto. Q: Do you think that Republicans no longer view you with the same sense of fear as they once did? Trump: I’m more popular now than I've ever been in the party Q: The override Trump: They called me and apologized. Q: You don’t see that as a rebuke? Trump: No. They called… pic.twitter.com/CrOdua7o26 &mdash; Acyn (@Acyn) December 18, 2026 “It was a big override, sir,” the reporter noted. According to Trump, he had anticipated the outcome, despite previously threatening to veto the legislation again and again if Congress resubmitted it. Under Article I, Section 7, Clause 2 of the Constitution, a president can veto a bill once, but Congress can override that veto with a two-thirds vote in both chambers, making the leg
-
 ## Collider
 
-### Marvel's Failed Disney+ Series Had a Better Setup for the Avengers Than 'Doomsday'
-Sat, 19 Dec 2026 19:38:12 GMT — https://collider.com/disney-plus-marvel-secret-invasion-better-setup-avengers-doomsday/
+### 36 Years Later, Kevin Costner’s Very Personal Western Is Officially Leaving Free Streaming
+Sun, 20 Dec 2026 10:20:12 GMT — https://collider.com/kevin-costner-western-dances-with-wolves-leaving-tubi-january-2027/
 
-With Avengers: Doomsday in theaters, audiences are finally introduced to one of Marvel's most iconic villains — Doctor Doom . But compared to the previous Avengers' villain, Thanos, Doom hasn't had the same setup. After Avengers: Endgame in 2019, some fans worried that the next stages of the Marvel Cinematic Universe weren't established enough, and Doomsday might have confirmed their worries.
+Kevin Costner 's methods of securing financing for his passion projects may be unusual by Hollywood standards, but here's the thing: he's been doing this for decades. Years before he partially self-funded the first couple of installments of his ambitious Horizon: An American Saga franchise, he used a similar strategy for an equally ambitious Western released in 1990. The movie, currently streaming for free in the United States, was deemed an irresponsible financial bet because the industry had started viewing Westerns as obsolete, and so Costner secured financing for the film by selling international distribution rights prior to filming a single scene.
 
-### Snoopy Is ‘A Charlie Brown Christmas’ Biggest Problem
-Sat, 19 Dec 2026 19:38:12 GMT — https://collider.com/a-charlie-brown-christmas-snoopy-problem-apple-tv/
+### Before ‘MobLand,’ Tom Hardy and Guy Ritchie Teamed Up in Prime Video’s Newest Streaming Hit
+Sun, 20 Dec 2026 10:00:12 GMT — https://collider.com/tom-hardy-guy-ritchie-rocknrolla-streaming-prime-video-december-2026/
 
-From the moment the first Peanuts strip hit newspapers on October 2, 1950, the dynamic between Charlie Brown and Snoopy has been an interesting one. In many ways, there are no two characters more dissimilar: Charlie Brown is insecure, ill-fated, and sensitive, whereas Snoopy is joyful, imaginative, and lives in the moment. Yet they're always there for each other . Charlie Brown is there to give Snoopy the basics of life, and Snoopy is always available as a confidante in return. That makes what happens in A Charlie Brown Christmas all the more puzzling , as it's the former that is front and center. It's a Snoopy problem that no one talks about.
+2026 has been somewhat quiet for Tom Hardy , who only starred in one project, but that one series pulled more viewers than many other stars will get all year. After some controversy earlier in the year, Hardy returned to his role as Harry Da Souza in the sophomore season of MobLand on Paramount Plus, and it’s already been confirmed that he will reprise his role in Season 3 as well, which was announced not long ago.
 
-### Toni Collette’s Very Twisted Christmas Horror Movie Is Officially a Streaming Hit
-Sat, 19 Dec 2026 19:30:12 GMT — https://collider.com/toni-collette-krampus-netflix-global-top-10-december-2026/
+### Jane Austen’s 10/10 Miniseries Is a Prime Video Hit as Netflix’s Version Soars
+Sun, 20 Dec 2026 09:40:12 GMT — https://collider.com/pride-and-prejudice-1995-streaming-hit-prime-video-december-2026/
 
-The gingerbread men in Krampus are a good argument for buying your Christmas cookies. By the time they turn up, Sarah ( Toni Collette ) and Tom ( Adam Scott ) already have enough to deal with. Their relatives are over for Christmas, a blizzard has knocked out the power, and their son Max ( Emjay Anthony ) has given up on the holiday altogether. Unfortunately for everybody in the house, something was listening.
+The year after the world celebrated Jane Austen 's 250th birthday, audiences were treated to not one but two shiny new adaptations of her biggest novels. Normal People 's Daisy Edgar-Jones , Pond Life 's Esmé Creed-Miles , and Outlander 's Caitríona Balfe brought to life Austen's first-ever novel, Sense and Sensibility , earning almost $50 million at the box office. Collider's Therese Lacson awarded the movie a near-perfect 9/10 , calling it "a masterpiece Austen adaptation."
 
-### 28 Years Later, Disney’s 8-Part Supernatural Series Is a Streaming Hit
-Sat, 19 Dec 2026 19:00:12 GMT — https://collider.com/charmed-streaming-hit-disney-plus-december-2026/
+### John Grisham’s ‘Taken’-Style Thriller Is Officially Outselling Freida McFadden’s Latest Hit
+Sun, 20 Dec 2026 09:20:11 GMT — https://collider.com/john-grisham-the-french-illusion-freida-mcfadden-the-witch-bestseller/
 
-It won't be long before the world is once again consumed by the biggest fantasy franchise of the past 30 years. HBO is risking a lot on its new Harry Potter adaptation , including an eight-episode first season with a reported $200 million budget, production using 4,198 crew members, and 658,000 square feet of sets. The show has been "fairly responsibly made," according to HBO boss Casey Bloys , but the reaction of Potterheads remains the biggest determining factor of the show's success.
+Paul and Chelsea Tanner go to Paris for their honeymoon, and the trouble starts when they decide to spend a day out of the city. The newlyweds are kidnapped in the French countryside, leaving investigators to figure out why anyone would have wanted to take them in the first place. Then comes the discovery that makes the case a lot bigger than two missing Americans . Something like this has happened before.
 
-### ‘Avengers: Doomsday’ Just Broke a 14-Year Franchise Streak
-Sat, 19 Dec 2026 18:59:58 GMT — https://collider.com/avengers-doomsday-cinemascore/
+### Netflix’s 6-Part True-Crime Series Is a Global Streaming Sensation
+Sun, 20 Dec 2026 09:00:12 GMT — https://collider.com/the-murder-of-jonbenet-ramsey-streaming-hit-netflix-december-2026/
 
-Marvel spent the last minutes of Avengers: Infinity War making its opening-night audience watch half the universe disappear. Then it sent everybody home to wait a year. The movie still earned an A CinemaScore , the same grade audiences gave Age of Ultron three years earlier. When Endgame finally paid off that cliffhanger in 2019, it earned an A+, matching the grade that moviegoers gave the original Avengers in 2012 .
+Netflix and true-crime stories form a partnership with a long and successful history. From fascinating docuseries to fictional retellings, some of the biggest shows on the platform are based on harrowing true events. The Murder of JonBenét Ramsey is the latest in this long line of success stories, as creators Harrison Query, Tommy Wallach , and Richard LaGravenese tackle one of the most high-profile and baffling cases in modern American history.
 
-### Apple TV’s Sci-Fi Masterpiece Has One of TV’s Most Disturbing Premieres
-Sat, 19 Dec 2026 18:48:12 GMT — https://collider.com/apple-tv-masterpiece-sci-fi-series-pluribus-disturbing-apocalypse-premiere/
+### 7 Years Later, Sydney Sweeney’s 90-Minute Drama Is Still Her Masterclass Performance
+Sun, 20 Dec 2026 06:07:12 GMT — https://collider.com/sydney-sweeney-clementine-romantic-drama-watch-on-tubi/
 
-In most TV apocalypses, the people coming for you want you dead. In Pluribus , they want you to be happy . The Apple TV sci-fi series created by Vince Gilligan follows protagonist Carol Sturka ( Rhea Seehorn ) as she struggles with her new life as someone immune to the alien virus that has turned most of humanity into a hivemind that is always deeply concerned with her happiness and well-being. As nice as it may seem, however, Carol is pretty distressed by the whole thing, especially considering how the apocalypse itself — or "the Joining," as the hivemind calls it — takes place in the series premiere . It's one of TV's most chilling apocalypse sequences, and the scariest part is how cheerful everyone is .
+Sydney Sweeney 's body of work is fairly polarizing, to say the least. Her roles in romantic comedies like Anyone But You and the erotic thriller The Housemaid have been praised, with the latter even securing a sequel . On the other hand, there's the existence of Madame Web , and the immensely cringe-worthy final season of Euphoria . Sweeney's showing no signs of slowing down, as her next projects include Hollow (a self-proclaimed "reimagining" of Sleepy Hollow ) and Netflix's upcoming live-action adaptation of Gundam . Her best role, however, is in an indie romance that very few people have seen .
 
-### The Stephen King Adaptation That Rivals ‘The Shining’ Is Leaving Free Streaming
-Sat, 19 Dec 2026 18:30:12 GMT — https://collider.com/john-cusack-stephen-king-1408-leaving-tubi-january-2027/
+### 8 Most Quotable Movies of the 2010s, Ranked
+Sun, 20 Dec 2026 04:39:12 GMT — https://collider.com/most-quotable-movies-2010s-ranked/
 
-The perennially prolific Stephen King is coming off one of the most eventful periods of his career, as far as adaptations of his books are concerned. In 2025, he saw the release of the HBO series It: Welcome to Derry , and four movies — The Long Walk , The Monkey , The Life of Chuck , and The Running Man . This year, his frequent collaborator Mike Flanagan unveiled the highly anticipated Carrie limited series on Prime Video. In addition to a regular stream of new releases, several past adaptations of King's books remain popular on home video. One of the most underrated entries in the King back catalog is on the verge of being removed from its free streaming home.
+The 2010s produced many unforgettable movie quotes, but in order for a movie as a whole to deserve the label of "highly quotable," its dialogue needs to be truly razor-sharp. A real quotable movie is one that produces not just a couple, but several memorable pieces of dialogue that go on to live in the mainstream public consciousness for years. Indeed, over the course of the 2010s, the world was treated to many films full of memorable lines.
 
-### The 5 Greatest Books That Were Originally Rejected by Publishers
-Sat, 19 Dec 2026 18:11:12 GMT — https://collider.com/near-perfect-masterpieces-publishers-originally-rejected/
+### 18 Years Later, Russell Crowe’s Netflix Action Thriller Is Still a Perfect Rewatch
+Sun, 20 Dec 2026 04:03:11 GMT — https://collider.com/russell-crowe-ridley-scott-body-of-lies-netflix-streaming-december-2026/
 
-There's a reason some of the most popular books in recent memory have been eviscerating critiques of the publishing world. There's Josh Silver's Fruit Fly , in which a washed-up novelist stumbles upon a supposed recipe for a bestseller: Go gay. Go sad. Go dark. In Percival Everett's Erasure , a book given a second life by its film adaptation, American Fiction , a black writer pens a deliberately terrible novel full of the very stereotypes the publishing industry seems to want of him. And they lap it up. Because, for all their self-professed ability to find the pulse of the literary world, publishers have a habit of killing greatness. William Golding's Lord of the Flies failed to impress them for years. Frank Herbert wound up publishing Dune with a company better known for its automotive repair manuals. Toni Morrison was fielding rejections for The Bluest Eye while working on publishing herself. And John Kennedy Toole wouldn't live to see A Confederacy of Dunces published, let alone win the Pulitzer Prize. God knows how many great books never made it to print.
+Two acting heavyweights collide in 2008's Body of Lies , director Ridley Scott’s tense thriller about two men at different levels of influence in the CIA ( Russell Crowe and Leonardo DiCaprio ) on the hunt for a terrorist working in the Middle East. While the subject matter made the movie topical at the time, nearly 20 years on, it still delights audiences on Netflix thanks to the questions posed by both stars’ performances, as well as the grand stage Scott sets for them.
 
-### The 10 Greatest Dystopian Games of All Time, Ranked
-Sat, 19 Dec 2026 18:09:12 GMT — https://collider.com/best-dystopian-games-all-time-ranked/
+### ‘Lost’ Meets Taylor Sheridan’s ‘1923’ in HBO's Twisted 2-Season Fantasy Series
+Sun, 20 Dec 2026 03:40:12 GMT — https://collider.com/carnivale-show-hbo-fantasy-lost-meets-taylor-sheridan-1923/
 
-Video games are a way for players to escape, and the stunning worlds allow them to do it. From exploring the awe-inspiring cosmos in Mass Effect to adventuring across a fantastical new land of wonder in The Legend of Zelda: Breath of the Wild , these games achieve it perfectly. However, not all games do it, with some of the greatest video games of all time set in dystopian worlds .
+One of HBO’s earliest original series was one of its most daring. Combining the labyrinthine storytelling of Lost with the harsh brutality of a developing U.S. nation in the period piece 1923 , Carnivàle remains one of HBO’s most underrated shows . A brilliant series that buckled under the weight of its own potential , Carnivàle is remembered by fans who stuck with it as an original work with few comparable shows since.
 
-### ‘Avengers: Doomsday’ Sends Marvel’s Best Recent Action Thriller Back Up the Streaming Charts
-Sat, 19 Dec 2026 18:00:12 GMT — https://collider.com/florence-pugh-thunderbolts-streaming-hit-disney-plus-december-2026/
+### 7 Reasons It’s Hard To Watch Harry Potter Today
+Sun, 20 Dec 2026 02:33:12 GMT — https://collider.com/harry-potter-hard-watch-today/
 
-After years of waiting, Avengers: Doomsday is here, and box office records are ready to be broken. Alongside Dune: Part Three , Doomsday is projected to make more than $1.1 billion in its opening frame in a double feature driving as much excitement as the "Barbenheimer" phenomenon. Marvel's biggest collection of heroes yet, going head-to-head with Doctor Doom ( Robert Downey Jr. ) might prove a financial success, but the film has far from impressed critics.
+Love it or hate it, you can’t deny that the Harry Potter film series is a significant and influential pop culture landmark. Over the course of a decade and eight installments, the film series built a global fanbase that numbers in the millions and brought in a combined box office gross in the billions. Though it’s been years since the release of the final film, Harry Potter and the Deathly Hallows – Part 2 , the movies are still fresh in our cultural memory and frequently rewatched by fans. However, as nostalgic as it is to revisit these childhood favorites, it’s also hard to ignore their flaws, particularly in comparison to the books. (And that's not even mentioning all of J. K. Rowling 's anti-trans rhetoric .)
 
