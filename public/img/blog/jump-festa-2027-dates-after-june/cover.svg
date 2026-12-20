@@ -1,0 +1,14 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1200 900" width="1200" height="900" role="img" aria-label="Jump Festa 2027: 12 of 14 dates land after June">
+  <defs>
+    <linearGradient id="bg" x1="0" y1="0" x2="0.6" y2="1">
+      <stop offset="0%" stop-color="#18011F"/>
+      <stop offset="100%" stop-color="#7A2E8C"/>
+    </linearGradient>
+  </defs>
+  <rect width="1200" height="900" fill="url(#bg)"/>
+  <text x="80" y="150" font-family="Helvetica, Arial, sans-serif" font-size="34" fill="#D9A7E6" letter-spacing="6">JUMP FESTA 2027</text>
+  <text x="80" y="330" font-family="Helvetica, Arial, sans-serif" font-size="210" font-weight="700" fill="#FFFFFF">12 of 14</text>
+  <text x="80" y="415" font-family="Helvetica, Arial, sans-serif" font-size="62" font-weight="600" fill="#F0D6F7">dates land after June</text>
+  <text x="80" y="495" font-family="Helvetica, Arial, sans-serif" font-size="34" fill="#C98FD9">Two windows: summer 2027, October 2027</text>
+  <rect x="80" y="560" width="1040" height="2" fill="#8E4BA0"/>
+</svg>
