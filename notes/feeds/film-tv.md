@@ -1,58 +1,83 @@
-# Film & TV — harvested 2026-12-20T15:50:08.796Z
+# Film & TV — harvested 2026-12-20T20:17:17.983Z
 
 ## Variety
+
+### SNL Makes Its French Debut With Political Jabs, Poop Jokes and Plenty of Profanity
+Sun, 20 Dec 2026 19:49:13 +0000 — https://variety.com/2026/tv/global/saturday-night-live-french-debut-political-jabs-profanity-1236980513/
+
+Excuse my French! While Timothée Chalamet made headlines for dropping the F-bomb on Saturday Night Live during a fiery plea for AI guardrails, the show’s new French cousin debuted that same night on pay-TV channel Canal+ with plenty of profanity and a distinctly Gallic brand of humor. Lorne Michaels’ advice to the producers to make [ ]
+
+### Marvel Fans Push Back Against ‘Avengers: Doomsday’ Earning the MCU’s Lowest Rotten Tomatoes Score: ‘Don’t Believe These Critics’
+Sun, 20 Dec 2026 19:23:22 +0000 — https://variety.com/2026/film/news/avengers-doomsday-marvel-fans-rotten-tomatoes-reactions-1236980603/
+
+Ask any Marvel fan going to see “Avengers: Doomsday” this weekend about their most exhilarating moviegoing experience, and you’ll find that the answer is almost a foregone conclusion. They’ll speak in the same cadence as one might describe a spiritual awakening when recounting their first time seeing 2019’s “Avengers: Endgame,” the decade-long culmination of Marvel’s [ ]
+
+### Kat Dennings Says a Studio Exec Oversaw Her ‘Nick Norah s Infinite Playlist’ Costume Fitting to ‘Make Sure I Didn’t Look Too Fat’: ‘They Didn’t Want’ My ‘Upper Arms’ On Screen
+Sun, 20 Dec 2026 18:49:40 +0000 — https://variety.com/2026/film/news/kat-dennings-nick-norahs-infinite-playlist-costume-fat-1236980610/
+
+“2 Broke Girls” star Kat Dennings recently revealed that while filming the 2008 rom-com “Nick Norah s Infinite Playlist,” a studio executive was “instructed” to oversee her wardrobe fitting to “make sure” the actresses “didn’t look too fat.” In the film, Dennings starred opposite Michael Cera as two music-obsessed teens who spend the night searching [ ]
+
+### ‘Dune: Part Three’ Artisans Built a 300-Foot Sandworm in the Abu Dhabi Desert
+Sun, 20 Dec 2026 18:24:00 +0000 — https://variety.com/2026/artisans/features/dune-3-300-foot-sandworm-1236978188/
+
+Sandworms are back! As Denis Villeneuve’s “Dune” trilogy concludes, the filmmaker wanted the finale, “Dune: Part Three,” to feel completely new and fresh. That was his directive to the artisans. Production designer Patrice Vermette, who had previously built sandworm skins on motion bases and collaborated with the film’s visual effects supervisor to bring the creatures [ ]
+
+### Willie Geist Delivers Emotional Goodbye to ‘Morning Joe’ After 20 Years: It s ‘Not a Job, It’s a Life’
+Sun, 20 Dec 2026 17:31:49 +0000 — https://variety.com/2026/tv/news/willie-geist-emotional-goodbye-morning-joe-20-years-1236980552/
+
+After nearly 20 years, Willie Geist has said goodbye to “Morning Joe” and his longtime MS Now colleagues, Joe Scarborough and Mika Brzezinski. “Everything good that’s happened in my life professionally started right here,” Geist said near the end of his farewell segment. “Thank you, Joe, thank you, Mika. I love you.” The three co-hosts [ ]
+
+### Box Office: Avengers: Doomsday Assembles Second-Biggest Global Debut Ever With $975 Million
+Sun, 20 Dec 2026 17:23:44 +0000 — https://variety.com/2026/film/box-office/avengers-doomsday-global-box-office-opening-second-biggest-1236980539/
+
+Now those are some heroic ticket sales. Disney and Marvel s Avengers: Doomsday powered to $975 million worldwide in its first weekend of release, including a record-breaking $365 million in North America and $610 million overseas. Those ticket sales register as the second-biggest global debut of all time, behind only 2019 s Avengers: Endgame with $1.2 billion [ ]
+
+### Avengers: Doomsday and Dune 3 Obliterate Record for Biggest Weekend in Box Office History With $465 Million
+Sun, 20 Dec 2026 17:00:02 +0000 — https://variety.com/2026/film/box-office/avengers-doomsday-dune-3-record-biggest-weekend-box-office-1236973849/
+
+Three cheers for Dunesday. Avengers: Doomsday and Dune: Part Three just powered the biggest collective weekend in box office history with an estimated $465 million across all movies, according to Rentrak. The combined force of these two blockbusters has obliterated the prior record, set earlier this year as “Spider-Man: Brand New Day” and “The Odyssey” [ ]
+
+### Box Office: Avengers: Doomsday Shatters Opening Weekend Records With $365 Million, Dune 3 Launches to $78 Million
+Sun, 20 Dec 2026 16:38:43 +0000 — https://variety.com/2026/film/box-office/avengers-doomsday-box-office-opening-weekend-record-dune-3-debut-1236980530/
+
+The Avengers are rewriting box office record books again. Over the weekend, Disney and Marvel s Avengers: Doomsday delivered a staggering, unprecedented $365 million from 4,020 North American theaters. It s the biggest debut in domestic box office history, beating the record set earlier this year by another Marvel sequel, Spider-Man: Brand New Day, with $360 million. [ ]
 
 ### Timothée Chalamet Delivers Passionate Anti-AI Speech During ‘SNL’ Goodnights: ‘We Don’t All Want to F ing Die’
 Sun, 20 Dec 2026 06:07:43 +0000 — https://variety.com/2026/tv/news/snl-timothee-chalamet-anti-ai-speech-1236980485/
 
-Timothée Chalamet closed out his latest Saturday Night Live hosting gig with a surprise rally against artificial intelligence and demand for guardrails on the technology. Hey, I want to say one thing, Chalamet said while surrounded by the SNL cast, musical guest Charli XCX, and his Dune: Part Three co-stars Anya Taylor-Joy and Jason Momoa. [ ]
+Timothée Chalamet closed out his latest Saturday Night Live hosting gig with a surprise rally against artificial intelligence and a demand for guardrails on the technology. Hey, I want to say one thing, Chalamet said while surrounded by the SNL cast, musical guest Charli XCX and his Dune: Part Three co-stars Anya Taylor-Joy and Jason [ ]
 
 ### Timothée Chalamet and Pete Davidson Reunite Their Rap Duo Xan Mob on SNL for Variety s Actors on Actors Parody
 Sun, 20 Dec 2026 05:43:44 +0000 — https://variety.com/2026/film/news/timothee-chalamet-pete-davidson-rap-xan-mob-snl-1236980451/
 
 Timothée Chalamet revived fan-favorite “Saturday Night Live” character, brainless rapper $mokeCheddaThaAssGetta, alongside his partner, Pete Davidson’s Guaplord — and it all took place during a parody of Variety’s Actors on Actors. Chalamet was paired opposite Colman Domingo, played by Kenan Thompson, who was celebrating his role as Joseph Jackson in “Michael.” Meanwhile, Chalamet’s $mokeCheddaThaAssGetta has been [ ]
 
-### Timothée Chalamet s SNL Monologue Crashed by Michael B. Jordan, Tina Fey and Jason Momoa; Dune Star Recaps Getting Feelings Hurt at The Oscars
-Sun, 20 Dec 2026 05:12:52 +0000 — https://variety.com/2026/tv/news/timothee-chalamets-snl-monologue-michael-b-jordan-tina-fey-1236980439/
-
-Timothée Chalamet opened the last “Saturday Night Live” of 2026 by reliving his highs and lows of the year amid cameos from Michael B. Jordan, Tina Fey and Jason Momoa. “This is my fourth time hosting SNL, and man, so much has happened since the last time I was here,” Chalamet said from the Studio [ ]
-
-### Pete Davidson Returns to SNL as Howard Lutnick, Mocks Trump: Once the Epstein Files Are Released, His Privates Will Be Public
-Sun, 20 Dec 2026 04:53:38 +0000 — https://variety.com/2026/tv/news/pete-davidson-snl-howard-lutnick-mocks-trump-1236980437/
-
-Pete Davidson has returned to Studio 8H. During the cold open of the Dec. 19 episode of “Saturday Night Live,” Davidson portrayed United States Secretary of Commerce Howard Lutnick discussing Jensen Huang and Nvidia during Dec. 17’s Senate Banking Committee hearing. “I am Howard Lutnick, secretary of commerce, former CEO of Cantor Fitzgerald and the [ ]
-
-### Dan Da Dan Heads to Theaters With Zuma Arc Movie in 2028, Sets July Launch for Season 3
-Sun, 20 Dec 2026 04:40:00 +0000 — https://variety.com/2026/film/news/dan-da-dan-zuma-arc-movie-2028-season-3-july-2027-1236979000/
-
-Hit occult anime Dan Da Dan is getting its first standalone feature film, an adaptation of the manga s fan-favorite Zuma Arc, which will reach theaters in 2028. Season 3 of the TV series will start airing in July 2027. Both projects were unveiled at Jump Festa 2027, where the production also confirmed that Science Saru, [ ]
-
-### Denis Villeneuve Says Dune 3 Has ‘No AI,’ But He Doesn’t Judge Directors Who Use It: If It s ‘An Extension of Human Creativity, That’s OK’
-Sun, 20 Dec 2026 01:08:40 +0000 — https://variety.com/2026/film/news/denis-villeneuve-dune-3-uses-no-ai-1236980286/
-
-Denis Villeneuve is doubling down on his anti-AI stance. In a new interview with the Los Angeles Times, the “Dune: Part Three” director discussed not using the technology for the franchise s third film, and why it would be counterproductive to his practice as a filmmaker if he did. “There’s no AI in the film. There’s [ ]
-
-### Zendaya Sent Denis Villeneuve an Episode of ‘Euphoria’ Before Auditioning for Dune : ‘I Know I Did Disney Before, But I Can Do Other Things!’
-Sun, 20 Dec 2026 00:32:47 +0000 — https://variety.com/2026/film/news/zendaya-dune-denis-villeneuve-euphoria-auditioning-disney-1236980202/
-
-Today, Zendaya is one of Gen Z’s definitive leading ladies. But when it came time to audition for Denis Villeneuve’s first “Dune” film, the actress was still largely seen as a Disney star who hadn t yet broken out into a more grown-up role. Luckily for her, HBO’s “Euphoria,” which would go on to become a [ ]
-
-### John Leguizamo Didn’t Watch ‘You Can See Everything’ Because It’s ‘Journalistically Compromised’ and Elizabeth Holmes Is a ‘Sociopath’
-Sat, 19 Dec 2026 22:36:54 +0000 — https://variety.com/2026/film/news/john-leguizamo-you-can-see-everything-elizabeth-holmes-sociopath-1236980017/
-
-John Leguizamo isn’t holding back his feelings about “You Can See Everything,” A24’s buzzy Elizabeth Holmes-focused documentary. In a new interview with The Guardian, the actor explained his contempt for the Lance Oppenheim and Nathan Feilder-directed film. “I didn’t see it, because I’m very moralistic,” he said of the doc. “Holmes shouldn’t be normalized: she’s [ ]
-
-### Here s Where to Watch Devin Haney vs. Liam Paro Welterweight Unification Title Boxing Match Live Online
-Sat, 19 Dec 2026 22:00:00 +0000 — https://variety.com/2026/shopping/news/how-to-watch-haney-vs-paro-dazn-boxing-live-online-1236976083/
-
-This weekend, promoters Top Rank Boxing travels to California for unification title bout between two prime fighters. In the welterweight championships main event, American Devin Haney takes on Australian boxer Liam Paro with Haney s WBO and Paro s IBF titles on the line. The bout is scheduled for 12 rounds. On Saturday, Dec. 19, Haney [ ]
-
-### Scarlett Johansson Signed on for ‘Batman 2’ Because She’d ‘Been Trying’ to Work With Robert Pattinson ‘For a Long Time’ and Said: ‘Maybe This Is Our Moment’
-Sat, 19 Dec 2026 20:39:04 +0000 — https://variety.com/2026/film/news/scarlett-johansson-batman-2-robert-pattinson-1236979917/
-
-While Scarlett Johansson has been tight-lipped about her involvement in “The Batman Part II” thus far, she recently explained that part of the reason she wanted to join the film was because of Robert Pattinson. Speaking with Vanity Fair alongside Adam Driver, with whom she co-stars in “Paper Tiger,” the “Lost in Translation” actress explained [ ]
-
 ## The Hollywood Reporter
+
+### Colman Domingo Reacts to Kenan Thompson’s SNL Impression of Him: I Am Laughing
+Sun, 20 Dec 2026 19:47:50 +0000 — https://www.hollywoodreporter.com/tv/tv-news/colman-domingo-reacts-kenan-thompson-snl-impression-1236780962/
+
+Thompson portrayed Domingo during a sketch with host Timothée Chalamet for the final episode of 2026.
+
+### The Joys of Flying (Semi) Private
+Sun, 20 Dec 2026 19:00:00 +0000 — https://www.hollywoodreporter.com/lifestyle/lifestyle-news/joys-flying-semi-private-1236777756/
+
+As commercial travel becomes ever more inconvenient, what was once a luxury can save time, aggravation and, yes, even money — especially if you have a dog
+
+### Why Is Hollywood So Hot for Tech Villains?
+Sun, 20 Dec 2026 18:00:00 +0000 — https://www.hollywoodreporter.com/business/digital/hollywood-tech-villains-1236777612/
+
+From Elizabeth Holmes to Sam Bankman-Fried, the industry is finding sympathy for tech’s fallen titans. But how much humanizing is too much?
+
+### Cynthia Nixon Discusses Her Gilded Age Evolution
+Sun, 20 Dec 2026 17:53:35 +0000 — https://www.hollywoodreporter.com/tv/tv-news/cynthia-nixon-gilded-age-season-4-interview-1236780891/
+
+The actress shares her takes on the slow-burn HBO drama, her wish for one more season of 'And Just Like That...' and her new gig nominating judges.
+
+### Avengers: Doomsday Scores Biggest Weekend Ever With $365M, Beating Spider-Man: Brand New Day
+Sun, 20 Dec 2026 16:39:24 +0000 — https://www.hollywoodreporter.com/movies/movie-news/avengers-doomsday-box-office-record-opening-spider-man-dune-1236780889/
+
+Along with setting the domestic box office record, the Marvel blockbuster delivered the second-best global debut ever. Meanwhile, 'Dune: Part Three' also drew audiences amid the buzzy Dunesday frame.
 
 ### Timothée Chalamet Calls for Guardrails on AI During SNL Goodnights
 Sun, 20 Dec 2026 06:18:55 +0000 — https://www.hollywoodreporter.com/tv/tv-news/timothee-chalamet-guardrails-ai-snl-1236780876/
@@ -79,32 +104,42 @@ Sun, 20 Dec 2026 00:20:41 +0000 — https://www.hollywoodreporter.com/movies/mov
 
 The actor-comedian is calling out the "psychotic paychecks" some actors are being offered while crew members "get no backend."
 
-### Where to Stream Timothée Chalamet s 2026 SNL Christmas Episode Live Online
-Sat, 19 Dec 2026 23:00:00 +0000 — https://www.hollywoodreporter.com/tv/tv-news/watch-timothee-chalamet-snl-christmas-episode-dec-2026-free-1236780502/
-
-Musical guest Charli xcx joins the fourth time host in the final 'Saturday Night Live' episode of the year.
-
-### The Perfect K-pop Songs for Your Christmas Playlist
-Sat, 19 Dec 2026 22:41:04 +0000 — https://www.hollywoodreporter.com/lists/kpop-music-playlist-bts-aespa-exo-red-velvet/
-
-From the Red Velvet and aespa collaboration “Beautiful Christmas” to Stray Kids’ instant classic “Christmas EveL,” these are the best K-pop songs to add to your holiday playlist.
-
-### Scarlett Johansson Says She Wanted to Work With Robert Pattinson for Years Before Joining The Batman Part II : Maybe This Is Our Moment
-Sat, 19 Dec 2026 22:14:46 +0000 — https://www.hollywoodreporter.com/movies/movie-news/why-scarlett-johansson-joined-the-batman-2-robert-pattinson-1236780739/
-
-"I've been trying to find something to do with Rob for a long time," the actress said of boarding Matt Reeves' upcoming DC sequel.
-
-### 25 Years Before Nvidia, Enron Enthralled Us With Corporate Scandal
-Sat, 19 Dec 2026 19:00:00 +0000 — https://www.hollywoodreporter.com/business/business-news/nvidia-enron-corporate-scandal-1236777388/
-
-The collapse of Kenneth Lay’s energy company spawned an Alex Gibney doc, a CBS movie and a Broadway show — and cost Elizabeth Holmes’ dad his job.
-
-### The Invented Scene That Clinched the ‘Elsinore’ Script
-Sat, 19 Dec 2026 18:00:00 +0000 — https://www.hollywoodreporter.com/movies/movie-features/scene-elsinore-script-1236777610/
-
-Screenwriter Stephen Beresford dissects the moment when the AIDS-afflicted theater legend played by Andrew Scott persuades his doctor he can play Hamlet.
-
 ## Deadline
+
+### Annie Potts Asks Why California Govt Not Helping Out More Amid Production Exodus, Points To Young Sheldon Workers Driving Ubers
+Sun, 20 Dec 2026 19:59:36 +0000 — https://deadline.com/2026/12/annie-potts-why-govt-not-helping-more-production-exodus-1237255299/
+
+Nearly three years after the Young Sheldon finale, Annie Potts has seen Hollywood become a barren wasteland for industry folk. The Golden Globe nominee recently questioned why the California government is not helping out more to keep production in the state, noting there were crickets and tumbleweeds at Warner Bros. the last time she filmed [ ]
+
+### Indian Sneaker Fest Apologizes, Opens Investigation After Chainsmokers Andrew Taggart Hit With Unauthorized Drone
+Sun, 20 Dec 2026 18:25:08 +0000 — https://deadline.com/2026/12/indian-sneaker-fest-chainsmokers-andrew-taggart-hit-drone-1237255268/
+
+While performing at the Indian Sneaker Festival, The Chainsmokers were joined by an unexpected guest. In a video the electronic duo posted from Saturday s set, a small drone crashed into the back of Andrew Taggart s head as he continued performing Sick Boy in confusion. Was that a drone? he mouthed to someone on the stage. [ ]
+
+### ‘The Debut’ Tops $1 Million On Second Weekend In Limited Release Specialty Box Office
+Sun, 20 Dec 2026 18:21:56 +0000 — https://deadline.com/2026/12/indie-film-box-office-the-debut-tops-one-million-dollars-1237255235/
+
+A24’s The Debut continued its terrific limited run in week two with $258k on five screens, topping $1 million (at $1,000,865). The Jesse Eisenberg community theater comedy starring Julianne Moore and Paul Giamatti, which had the year’s best limited opening last weekend, is Certified Fresh on Rotten Tomatoes, with stellar exits. Heads into a limited [ ]
+
+### Colman Domingo Praises Kenan Thompson s SNL Impression Of Him: Beyond Honored Tickled
+Sun, 20 Dec 2026 17:57:26 +0000 — https://deadline.com/2026/12/colman-domingo-praises-kenan-thompson-snl-impression-1237255251/
+
+While Saturday Night Live has been known to ruffle some feathers with its celebrity impressions, Colman Domingo was all laughs. Following this weekend s episode, the 2x Oscar nominee praised SNL cast member Kenan Thompson I am [crying emoji] laughing. Brilliant. Kenan is a treasure. Timmy is wild. Love it, wrote Domingo on X, adding in [ ]
+
+### Denis Villeneuve Used No AI In Making Dune: Part Three But Says I Don t Judge Filmmakers Who Do
+Sun, 20 Dec 2026 17:20:22 +0000 — https://deadline.com/2026/12/denis-villeneuve-used-no-ai-making-dune-part-three-1237255242/
+
+As Hollywood continues to embrace AI, Denis Villeneuve opted to complete his Dune trilogy the old-fashioned way. While discussing Dune: Part Three, the 4x Oscar nominee ensured that although there s a lot of computer-generated images in the concluding installment of his cinematic saga, there s no AI in the film. I don t judge filmmakers who are [ ]
+
+### Avengers: Doomsday $975M WW Is 2nd Highest Opening Of All-Time Behind Endgame ; Dune 3 $181M WW Global Box Office Update
+Sun, 20 Dec 2026 16:30:00 +0000 — https://deadline.com/2026/12/box-office-international-avengers-doomsday-1237253293/
+
+SUNDAY AM: Disney/Marvel s Avengers: Doomsday just pushed Sony/Marvel s Spider-Man: Brand New Day out of the way, with the Russo Brothers directed movie now the No. 2 opening of all-time with $975M worldwide, behind the duo s Avengers: Endgame which prevails in the top spot with $1.22B. Brand New Day s bowed to a global of $932M. Meanwhile, [ ]
+
+### Avengers: Doomsday Edges Out Brand New Day With All-Time $365M U.S. Opening Record, Lands B CinemaScore; Dune 3 $78M Sunday Update
+Sun, 20 Dec 2026 16:17:00 +0000 — https://deadline.com/2026/12/box-office-avengers-doomsday-dune-3-1237254065/
+
+SUNDAY AM: When you get into business with Dr. Doom, life can have its ups and downs. There is a chance this weekend, that Disney/Marvel s Avengers: Doomsday may not beat Sony/Marvel s Spider-Man: Brand New Day s all-time opening domestic record of $360M and we ll know more tomorrow AM. Right now, Disney is calling the all-time record [ ]
 
 ### Timothée Chalamet Uses SNL Curtain Call To Urge Govt To Put Some Guardrails On AI Because We Don t All Wanna F*cking Die
 Sun, 20 Dec 2026 06:11:39 +0000 — https://deadline.com/2026/12/timothee-chalamet-snl-curtain-guardrails-ai-1237255132/
@@ -131,41 +166,6 @@ Sun, 20 Dec 2026 03:50:42 +0000 — https://deadline.com/2026/12/caleb-hearon-ac
 
 As Hollywood faces a reckoning amid studio mergers and AI startups, Caleb Hearon wants to see the industry take better care of its below the line talent. The Trash Mountain actor recently urged studios to stop paying actors these psychotic paychecks and get more generous immediately with crew members by offering them some of the [ ]
 
-### Danny Boyle Explains Sony Wants A Little Bit Of A Gap Before 28 Years Later III After Releasing Bone Temple Too Quickly
-Sun, 20 Dec 2026 00:53:38 +0000 — https://deadline.com/2026/12/danny-boyle-sony-wants-gap-before-28-years-later-iii-1237255113/
-
-With a script completed for the concluding installment in his 28 Years Later trilogy, Danny Boyle hopes it won t take another three decades to make. The Oscar winner noted that Alex Garland has written another wonderful script for the next sequel but Sony wants a little bit of a gap between this year s 28 Weeks [ ]
-
-### Donnie Darko Writer/Director Says Sequel Book Has Three Movies Worth Of Material, Would Bring Back Entire Original Cast
-Sun, 20 Dec 2026 00:04:33 +0000 — https://deadline.com/2026/12/donnie-darko-sequel-book-three-movies-worth-material-1237255107/
-
-After 25 years, Donnie Darko creator Richard Kelly is ready to turn back the doomsday clock for a sequel. The writer/director of the 2001 sci-fi thriller noted that his new follow-up novel, The Philosophy of Time Travel, which he wrote after development on a sequel stalled, contains three movies worth of material for future movies, [ ]
-
-### Zendaya Felt Inherently Protective Playing Mother Of Teens In Dune: Part Three : It Wasn t Hard At All
-Sat, 19 Dec 2026 23:34:37 +0000 — https://deadline.com/2026/12/zendaya-inherently-protective-mother-teens-dune-part-three-1237255102/
-
-With a time jump in Dune: Part Three, Zendaya had to get in touch with her maternal side to reprise her role as Chani. The Golden Globe winner noted that it wasn t hard at all playing a mother to teenage twin characters Ghanima (Ida Brooke) and Leto II (Nakoa-Wolf Momoa), despite being only 30 in [ ]
-
-### Willie Geist Says Goodbye To Joe Mika In Final Morning Joe Segment: Twenty Years Is Not A Job, It’s A Life
-Sat, 19 Dec 2026 21:08:06 +0000 — https://deadline.com/2026/12/willie-geist-morning-joe-final-appearance-1237255070/
-
-Willie Geist said goodbye to Morning Joe yesterday in a segment that saw his MS NOW colleagues, including, of course, Joe Scarborough and Mika Brzezinski gathering for the send-off. Everything good that s happened in my life professionally started right her, co-anchor Geist said at the end of the segment. Thank you Joe, thank you, Mika. [ ]
-
-### Boston Blue Creator Explains Casting Change As Amaury Nolasco Takes Role
-Sat, 19 Dec 2026 20:14:18 +0000 — https://deadline.com/2026/12/boston-blue-amaury-nolasco-recast-1237255052/
-
-Boston Blue creator Brandon Sonnier is explaining the show s recasting of the Arturo Muñoz character earlier this month, chalking the move up to five years in prison. In an exclusive interview with Us magazine, Sonnier spoke about the decision to cast Amaury Nolasco in the role that had previously been played on Blue Bloods by [ ]
-
-### Avengers: Doomsday $533M Global Cume Already Ahead Of Force Awakens Opening; Dune 3 At $92M+ WW Box Office Update
-Sat, 19 Dec 2026 19:00:00 +0000 — https://deadline.com/2026/12/box-office-international-avengers-doomsday-1237253293/
-
-SATURDAY AM: B CinemaScore? 84% Rotten Tomatoes audience score? It doesn t matter because Dr. Doom is laughing all the way to the bank and fans around the world are rushing to see what happens as Marvel superheroes en masse are put into peril. Already, the Russo Brothers-directed Disney/Marvel Studios movie, Avengers: Doomsday, is counting a [ ]
-
-### Broadway Shows Closing After The Holidays: Last Chance To See These Six Productions
-Sat, 19 Dec 2026 18:22:22 +0000 — https://deadline.com/2026/12/broadway-shows-closing-after-holidays-1237254971/
-
-The holiday season offers Broadway last-chancers the opportunity to grab a seat for one of the six shows closing immediately after the New Year’s weekend. More shows will be closing later in the month — watch for January 10 and 17 for a couple additional batches, but for now, here’s the rundown of the soonest-to-exit [ ]
-
 ## befores & afters
 
 ### Gollum featurette released for LOTR anniversary
@@ -174,6 +174,21 @@ Sat, 19 Dec 2026 23:59:02 +0000 — https://beforesandafters.com/2026/12/20/goll
 Watch this official making of featurette, and find out how to get the upcoming magazine. Plus, don t miss the special issue of befores afters magazine looking back at the trilogy. Coming soon! Subscribe to DIGITAL now to get the issue as soon as it s out. The post Gollum featurette released for LOTR anniversary appeared first on befores & afters .
 
 ## IndieWire
+
+### Box Office: Ebenezer Crosses $150 Million Globally, Cementing Johnny Depp s Major Studio Comeback
+Sun, 20 Dec 2026 17:24:11 +0000 — https://www.indiewire.com/news/box-office/box-office-ebenezer-crosses-150-million-johnny-depp-comeback-1235238351/
+
+Produced for $38 million, the Christmas film will turn a nice profit for Paramount.
+
+### Dunesday Smashes Records, Earning Astounding $1.16 Billion at Global Box Office
+Sun, 20 Dec 2026 16:50:32 +0000 — https://www.indiewire.com/news/box-office/dunesday-smashes-records-1-billion-global-box-office-dune-3-avengers-doomsday-1235238340/
+
+The combined firepower of "Dune: Part Three" and "Avengers: Doomsday" led to a record-breaking weekend.
+
+### Box Office: Avengers: Doomsday Shattered Records With Massive $975 Million Global Debut. But Did It Solve the MCU s Problems or Expose Them?
+Sun, 20 Dec 2026 16:24:14 +0000 — https://www.indiewire.com/news/box-office/box-office-avengers-doomsday-breaks-records-975-million-debut-mcu-problem-1235238331/
+
+With a B CinemaScore, bruising reviews, and a skittish reaction on Wall Street, why does a box office phenomenon seem like a cause for concern as well as celebration?
 
 ### Timothée Chalamet Calls for Guardrails on AI During Fiery SNL Speech: We All Don t Want to F***ing Die
 Sun, 20 Dec 2026 07:17:12 +0000 — https://www.indiewire.com/news/general-news/timothee-chalamet-guardrails-ai-snl-1235238315/
@@ -190,27 +205,32 @@ Fri, 18 Dec 2026 21:43:51 +0000 — https://www.indiewire.com/awards/consider-th
 
 The "Dune" Oscar winner, who works at home, waited for increasingly detailed versions of shots to arrive on his computer.
 
-### Read the Screenplay for Your Mother Your Mother Your Mother, Which Leads This Year s Indie Spirit Noms
-Fri, 18 Dec 2026 20:00:00 +0000 — https://www.indiewire.com/features/general/read-your-mother-your-mother-your-mother-screenplay-awards-1235238085/
-
-Exclusive: Read Bassam Tariq's screenplay for "Your Mother Your Mother Your Mother," which was nominated for seven 2027 Independent Spirit Awards.
-
-### How John Cassavetes Inspired La Gradiva Director Marine Atlan s Approach to Improvisation
-Fri, 18 Dec 2026 19:20:20 +0000 — https://www.indiewire.com/features/interviews/la-gradiva-director-marine-atlan-cassavetes-influence-1235237842/
-
-Director Marine Atlan tells IndieWire about helping her company of actors become a high school class, with the aid of some overlapping sound.
-
-### Luca Guadagnino on Bigger Splash Director s Cut, Why AI in Filmmaking Creates a Missed Opportunity, and Surviving After the Hunt Reviews
-Fri, 18 Dec 2026 18:46:33 +0000 — https://www.indiewire.com/features/interviews/luca-guadagnino-ai-bigger-splash-directors-cut-artificial-1235238075/
-
-Guadagnino sits down with IndieWire to talk about what he left out of "Artificial," gay onscreen villains, his relationship with Amazon after they dropped the film, and more.
-
-### Box Office: Avengers: Doomsday Earns Record-Breaking $75 Million in Previews
-Fri, 18 Dec 2026 16:39:27 +0000 — https://www.indiewire.com/news/box-office/box-office-avengers-doomsday-record-breaking-75-million-in-previews-dune-3-1235238067/
-
-"Dune: Part Three" grosses $20 million in previews and early screenings as cinemas brace for a busy weekend.
-
 ## The Wrap
+
+### Thomas Massie Doubles Down on Claim of Really Embarrassing Epstein Files About Melania Trump
+Sun, 20 Dec 2026 19:32:41 +0000 — https://www.thewrap.com/media-platforms/politics/thomas-massie-melania-trump-epstein-files-claims/
+
+Rep. Thomas Massie (R-Ky.) isn t backing away from his allegations that the Jeffrey Epstein files contain potentially embarrassing information about Melania Trump. During an appearance Sunday on NBC s Meet the Press, the Kentucky Republican defended his remarks he made Friday on Theo Von’s This Past Weekend podcast about the first lady, who publicly challenged him to produce evidence for his claims or apologize. Asked by host Kristen Welker whether he owed Melania Trump an apology after saying he believed there was something really embarrassing about her in the Epstein files, Massie dismissed the controversy as an attempt to divert attention from President Donald Trump s failed effort to block legislation compelling the release of the records. This is a distraction from the legislative beatdown that Donald Trump took this week, Massie said. They want it to be anything about — anything except for justice for these survivors and transparency. Massie maintained the claim that the files contain material embarrassing to the president and first lady, though he did not identify a specific document or previously unreleased passage substantiating his allegation. Welker pressed the congressman on whether it was responsible to make such a claim without presenting evidence of what he suggested could be damaging information about Melania Trump. Massie responded by questioning the first lady s decision in April to hold a surprise press conference at the White House addressing the Epstein c
+
+### The 20 Best MCU Fight Scenes, Ranked
+Sun, 20 Dec 2026 19:00:00 +0000 — https://www.thewrap.com/creative-content/movies/marvel-mcu-fight-scenes-ranked/
+
+This article is part of TheWrap’s series “The Road to ‘ Avengers: Doomsday ,’” looking back at the history of the MCU . The MCU is known for its big action set pieces but there are some that far outstrip the others. The beauty of the ever-growing expanded universe is that not only are the movies and shows honing in on just what makes a good fight scene but there is also plenty of variety. Captain America: The Winter Soldier is a high mark for bone cracking hand-to-hand combat and fight choreography, while the Guardians of the Galaxy franchise has dropped one pitch-perfect needle-drop fight montage per film at a minimum. As time runs out on the road to “ Avengers: Doomsday ,” TheWrap is looking back at the first 19 years of the MCU. Here are the 20 best fight scenes in the Marvel Cinematic Universe movies. Guardians of the Galaxy (Credit: Marvel Studios) 20. Fight for the Orb Guardians of the Galaxy Some fights are bursting with character and this early fight for the orb that houses the Power Stone tells us so much about Peter, Rocket, Groot and Gamora. It’s a bumbling affair that follows the classic comic credo: “Our Heroes Must Fight Before They Team Up.” All four of the eventual Guardians come off as competent fighters but also true blue losers – from Rocket and Groot arguing to Peter high-kneeing out of a sack and making a run for it. It’s far from the most impressive fight in the MCU, but it does so much legwork introducing us further into the characters that will make up
+
+### Andrew Garfield Curses Out Tech Billionaire’s Arrogance for Pursuing Immortality: Don t F— With God
+Sun, 20 Dec 2026 18:32:41 +0000 — https://www.thewrap.com/media-platforms/journalism/andrew-garfield-mother-death-grief-immortality-tech-billionaires/
+
+Andrew Garfield has a message for wealthy tech people hoping to cheat death: Don t f— with God. The actor took aim at the pursuit of immortality during an appearance on The New York Times The Interview podcast. When asked by host David Marchese whether his mother s passing made him a different artist, Garfield, who has been open about the impact of his mother s death on him, said the experience fundamentally changed him as a person, describing grief as an initiation that allows people to become more fully themselves. It s an initiation, right, that experience of that kind of loss, Garfield said. You grow in initiation. You expand. You become more of you in an initiation. So it made me more of me and therefore I think it made me more of me as an actor and as a creative person. The conversation then turned to mortality and the human tendency to believe we are somehow exempt from death. For Garfield, the inevitability of loss is not something to overcome but an essential part of what makes life meaningful. It s a strange thing that we can delude ourselves that these things are not meant to happen to us, he said. This illusion that we re somehow exempt from the thing that actually binds us all and makes life meaningful is the shortness and sacredness of it. That deeply held belief also informs his disdain for the idea of preserving human consciousness indefinitely, a concept he characterized as both arrogant and deeply offensive. I m like, don t f— with God, man. Don t f— with th
+
+### The 3 Best Movies to Watch on HBO Max This Week
+Sun, 20 Dec 2026 17:00:00 +0000 — https://www.thewrap.com/creative-content/what-to-watch/best-movies-hbo-max-dec-21-27/
+
+The best movies on HBO Max this week were easy pickings considering the time of year. With the holiday season in full swing, it seemed like an obvious time to revisit one of the very best Christmas movies of all time. If you want to pull off a complete pivot from Christmas cheer, the streamer is also offering one of the spookiest movies of the year. And if you were living under a rock, Dune: Part Three drops this week and that means it is the perfect time to revisit the first two parts of Denis Villeneuve s sci-fi epic. These are the HBO Max movies to check out on the streamer this week. Warner Bros. National Lampoon s Christmas Vacation Tis the season and nothing screams Christmas like “National Lampoon’s Christmas Vacation.” The film is a staple for thousands of families getting into the holiday spirit, so this is likely more of a rewatch suggestion than checking it out for the first time (though if you have missed out on the movie, this should be your first Christmas stop). The Griswold family Christmas perfectly captures the complete chaos of hosting around this time of year. It’s also endlessly quotable. This is more of a reminder of where the movie is streaming so you can dive in. A24 Backrooms “Backrooms” was one of the big horror hits of the summer, and it’s finally streaming. The film was helmed by 20-year-old Kane Parsons and expanded on his popular YouTube series exploring the lore and concepts of the titular backrooms – a place apart from reality where things and 
+
+### Avengers: Doomsday Leads Biggest Box Office Weekend Ever With $975 Million Global Opening
+Sun, 20 Dec 2026 16:18:17 +0000 — https://www.thewrap.com/culture-lifestyle/culture/avengers-doomsday-975-million-global-opening/
+
+For the second time in less than five months, the record for the largest opening weekend ever at the U.S./Canada box office is on the verge of being broken. After Marvel Studios Spider-Man: Brand New Day broke the seven-year record of Avengers: Endgame with $357 million, Avengers: Doomsday is closing in on setting the record with industry estimates projecting a $365 million launch as part of an enormous $975 million global opening. It will come down to Monday actuals to determine whether Doomsday is indeed the new record holder. Heading into the weekend, exhibitors and rival studios had expected it to top Brand New Day by a comfortable margin due to the $185 million in opening weekend presales it had racked up in North America alone. But as the film has received mixed audience word-of-mouth far below the glowing praise of past Avengers films including a B on CinemaScore and 3/5 on PostTrak from audiences that margin has narrowed. Walk-up ticket sales for the film, while still historically strong, have slowed enough that Brand New Day could still keep the record if Sunday turnout is below what estimates are predicting. Record or not, Disney and movie theaters worldwide have plenty of reasons to celebrate what is unquestionably the highest grossing overall weekend in box office history before inflation adjustment as Avengers: Doomsday stands with the second highest global launch ever behind the $1.2 million of Avengers: Endgame in 2019. Warner Bros. is also smiling, as Legendar
 
 ### Timothée Chalamet Drops F-Bomb on SNL With Impassioned Plea for Guardrails on AI: We Don t All Want To F–king Die
 Sun, 20 Dec 2026 06:13:30 +0000 — https://www.thewrap.com/creative-content/tv-shows/timothee-chalamet-f-bomb-snl-impassioned-plea-guardrails-ai/
@@ -237,80 +257,55 @@ Sat, 19 Dec 2026 22:48:29 +0000 — https://www.thewrap.com/media-platforms/poli
 
 Vice President JD Vance faced a hostile reception from some attendees at Turning Point USA s AmericaFest in Phoenix, Ariz., on Saturday, as hecklers interrupted his remarks and security removed protesters from the crowd. Speaking at the conservative organization s annual gathering, Vance pushed back against hecklers in the audience, challenging them to stop disrupting his remarks and address him directly. “Rather than interrupt the speech that all these thousands of people came to hear, why don’t you get your a on up here and speak for yourself?” Vance said. He dismissed the demonstrators as ankle biters as security escorted several young men out of the venue. The vice president s X account also posted the video of Vance confronting the hecklers. Vice President to heckler in the crowd: "Rather than interrupt the speech that all these thousands of people came to hear, why don't you get your ass on up here and speak for yourself?" pic.twitter.com/obonkfabml &mdash; Vice President JD Vance (@VP) December 19, 2026 The confrontation came as Vance addressed a gathering that has become an important platform for the next generation of conservative activists. According to The Wall Street Journal , TPUSA organizers say one-third of attendees to the four-day AmericaFest are under age 26. But, the event also carries added significance as Republicans begin looking toward the 2028 presidential election and the question of who will inherit President Donald Trump s MAGA movement. Vance ackno
 
-### BTS Members Share Message of Condolence for Jacky Liang
-Sat, 19 Dec 2026 21:16:37 +0000 — https://www.thewrap.com/creative-content/music/bts-members-pay-tribute-chef-jacky-liang/
-
-BTS joined the international response to the death of Brooklyn chef Jie Cai Jacky Liang on Saturday, with all seven members of the K-pop group sharing a message of condolence following his fatal subway assault. The group addressed Liang s death in a statement published on Instagram Stories in both Korean and English on the band s official account . RM, Jin, Suga, J-Hope, Jimin, V and Jungkook also shared the message on their individual Instagram Stories. “We extend our heartfelt condolences to all those who have lost a loved one. No life should ever be taken by senseless violence. We stand with all those who are grieving,” the statement read. While RM added a personal message to his post , writing Rest In Peace Jacky. The show of support came after mourners gathered on Friday in Brooklyn to remember Liang, a 42-year-old chef who had been working toward opening his own restaurant with his cousin. His funeral drew family members who traveled from China, public officials, including Mayor Zohran Mamdani, and community members who came to pay their respects. The chef died Dec. 4, nine days after he was attacked during his commute home on a New York City subway. According to prosecutors , Liang was commuting home after an 11-hour restaurant shift when prosecutors say he was harassed by a group of teenagers aboard a Brooklyn subway train. The confrontation continued after he exited at Fort Hamilton Parkway, where two teens allegedly assaulted him. He suffered severe head injuries, i
-
-### Chevy Chase Misses Christmas Vacation Screening After Last-Minute Health Issue
-Sat, 19 Dec 2026 20:15:45 +0000 — https://www.thewrap.com/creative-content/movies/chevy-chase-christmas-vacation-screening-health-issue/
-
-Chevy Chase was forced to miss a public appearance celebrating one of his best-known films after a last-minute health setback disrupted a planned holiday event in Virginia. The actor, 83, was scheduled to appear for a screening of National Lampoon s Christmas Vacation at the Berglund Performing Arts Theatre in Roanoke on Thursday. The evening was also set to include a live conversation and audience Q&A about the making of the 1989 holiday classic. Chase ultimately did not attend. The screening went forward without him, according to reports, while ticket holders were informed that refunds would be issued. In a statement to People , the theatre confirmed health issues where behind Chase pulling out: “We are disappointed to share that, due to a sudden illness, Chevy Chase was unable to travel to Roanoke for this performance.” The theatre wrote that it working with Chase s agents in hopes of rescheduling the appearance. While, TMZ reported that Chase had come down with the flu and was taking precautions rather than attending the gathering. They added that he was doing well. The cancellation came during a busy stretch of holiday appearances tied to the film, which has remained a seasonal favorite almost four decades after its release. Earlier this month, Chase reunited with former castmates Beverly D Angelo and Randy Quaid for another Christmas Vacation screening and fan Q&A at Foxwoods Resort Casino in Mashantucket, Connecticut. Chase s recent appearances have also drawn attentio
-
-### Melania Trump Fires Back at Thomas Massie Over Epstein Files Speculation: Learn to Tell the Truth
-Sat, 19 Dec 2026 19:11:34 +0000 — https://www.thewrap.com/media-platforms/politics/melania-trump-thomas-massie-epstein-files-response/
-
-First lady Melania Trump fired back at Rep. Thomas Massie (R-Ky.) on Saturday after the congressman suggested that the newly enacted Epstein files transparency legislation could expose potentially embarrassing information about the first lady. Your accusations and innuendo are lies, Massie, Melania wrote in a post on X . My statement regarding this issue has been public for months. Read it. Learn to tell the truth. Your accusations and innuendo are lies, Massie. My statement regarding this issue has been public for months. Read it. Learn to tell the truth. You have millions of pages at your disposal. Quote a single passage that proves your point about me if you actually stand behind… https://t.co/A03pmQpJjP &mdash; First Lady Melania Trump (@FLOTUS) December 19, 2026 The exchange comes just days after Congress overrode President Donald Trump’s veto of the Epstein Files Transparency Act II, making the legislation law on Thursday. The measure, which Massie helped champion, gives state attorneys general, Epstein survivors and members of Congress a legal avenue to sue the Justice Department over records they believe have been improperly withheld. Massie discussed the files during an appearance on Theo Von’s This Past Weekend podcast, which aired Friday. I think there’s something really embarrassing to Melania in there, and Trump doesn’t want that out, he said. What do you mean? Like, she has a mole or something somewhere? Von asked Massie. No. Like, maybe she worked for some of t
-
-### Avengers: Doomsday : There s a Comics Explanation for That Weird Vibe Between Namor and Sue Storm
-Sat, 19 Dec 2026 19:00:00 +0000 — https://www.thewrap.com/creative-content/movies/avengers-doomsday-sue-storm-namor-relationship-explained/
-
-Avengers: Doomsday has a lot going on in the two-and-a-half-hour runtime, but one of the sneakiest big developments is the first encounter between Namor and Sue Storm. As Doom and The Fantastic Four hatch their plan to stop the three universes from being destroyed in a final incursion event, they split up and head to places with significant power sources to plant their machines to help push the world s apart. On the Avengers Universe, that s at Atlantis and along with a few of Earth s Mightiest Heroes is Sue Storm to oversee things. It s there that she meets Namor, the Sub-Mariner. Throughout the film, Namor steals more than a few lingering glances at Sue. The two work together to eventually stop the machine from destroying the Avengers Universe itself once Doom does his heel flip. The two not only work well together, but by the end Sue has one or two glances stolen the Atlantean s way too. The pair don t have much time together, but it s clear it is building and teasing a history to come. There s a lot of history from the comics to flesh out that comic MCU history as one has been pining for the other for decades in pages and panels of a variety of runs. Here s what you need to know about Namor and Sue s almost romantic history if you were catching a vibe while watching Avengers: Doomsday . When did both characters first appear? On the comic side of the aisle, Namor remains one of Marvel s earliest creations, debuting way back in 1939. As for Sue Storm, she first appeared in 
-
-### China Pulls Dune: Part Three Premiere and Screenings After Dalai Lama Costume Controversy
-Sat, 19 Dec 2026 18:03:18 +0000 — https://www.thewrap.com/creative-content/movies/dune-part-three-china-premiere-canceled-dalai-lama-wardrobe/
-
-China has cancelled the Beijing premiere and advance screenings of Dune: Part Three, raising questions about whether Denis Villeneuve s sci-fi epic will make its planned theatrical debut in the country. The film s official account on Chinese social media platform Weibo announced Saturday that the Beijing premiere, which Villeneuve was expected to attend, and accompanying events scheduled for Dec. 21 and 22 would no longer take place, citing adjustments to event arrangements. The China National Film Museum also canceled its scheduled preview screenings. The moves comes after costume designer Jacqueline West made comments about the inspiration behind one of the film’s central costumes. In an interview published Dec. 10 with W Magazine , West revealed that a monk-like robe worn by Timothée Chalamet s Paul Atreides character was inspired by a design she had seen the Dalai Lama wear. It’s inspired by a design I saw the Dalai Lama wear, but it was hand-woven in Italy, West told the magazine. The Dalai Lama, the spiritual leader of Tibetan Buddhism, has lived in exile in India since fleeing Tibet in 1959. Beijing considers him a separatist, making public references to the religious leader particularly sensitive in China. The Hollywood Reporter first reported that China s Film Bureau had instructed local cinemas to cancel the weekend s advance screenings, with sources telling the publication that a “red line” had been crossed. The report linked the decision to West s wardrobe comment
-
 ## Collider
 
-### 10 Essential Sebastian Stan Movies, Ranked
-Sun, 20 Dec 2026 15:33:12 GMT — https://collider.com/sebastian-stan-movies-essential-ranked/
+### Taylor Sheridan’s New ‘Tulsa King’ Spin-Off Suffers a Major Setback
+Sun, 20 Dec 2026 20:00:12 GMT — https://collider.com/taylor-sheridan-frisco-king-rotten-tomatoes-score-samuel-l-jackson/
 
-Sebastian Stan has been one of the few actors who are able to balance his blockbuster exploits with the more indie or arthouse starring roles. Just this year alone, Stan is starring in the acclaimed Fjord and one of the biggest movies of all time, Avengers: Doomsday . He first started gaining recognition when he starred in the original Gossip Girl series as the occasionally recurring Carter Baizen, as well as supporting roles in movies like Black Swan .
+When we first met Dwight Manfredi ( Sylvester Stallone ) back in 2022, he was understandably a little put out at the prospect of having to move to Oklahoma as a reward for spending 25 years in prison, and keeping his mouth shut on behalf of his employers. Four years later, Dwight's doing sufficiently well for himself now that he's in the business of sending other people off to parts of the United States in which they've got absolutely no interest in living.
 
-### Jim Caviezel’s Military Thriller Sets Digital Release Date After Being Removed From 2,500 Theaters
-Sun, 20 Dec 2026 15:00:12 GMT — https://collider.com/jim-caviezel-ghost-soldier-digital-release-date/
+### 5 Prime Video Thriller Shows With No Bad Seasons, Ranked
+Sun, 20 Dec 2026 19:33:12 GMT — https://collider.com/prime-video-thriller-shows-no-bad-seasons-ranked/
 
-Florence Pugh and David Harbour aren't the only actors with multiple major movies in theaters right now. The group also includes Jim Caviezel , who stars as King Herod in the recently released biblical drama Zero A.D.: The Birth of Christ . The movie has so far grossed a healthy $20 million at the domestic box office, and, in the process, has overtaken Caviezel's other recent theatrical release. The movie in question is now headed to home video, where it'll no doubt find a larger audience after having lost more than 2,500 theaters during the course of its theatrical run.
+There's nothing worse than sitting through a thriller TV show that grabs your attention early on, then takes one turn too many and loses its way. Even some of the most iconic series, like Homeland and 24 , had a couple of bumpy seasons. While that didn't prevent either show from being a massive hit, it does make rewatching them slightly less appealing.
 
-### 9 Smartest 'Far Side' Comic Strips of All Time, Ranked
-Sun, 20 Dec 2026 14:41:12 GMT — https://collider.com/far-side-comic-strips-smartest-ranked/
+### ‘The Witcher’ Officially Confirms Geralt of Rivia’s Return in New 2028 Release
+Sun, 20 Dec 2026 19:30:11 GMT — https://collider.com/geralt-of-rivia-return-the-witcher-4-release-window-2028/
 
-Newspaper comic strips are meant to be simple. Oftentimes, they consist of basic drawings and standard jokes. In Garfield , all he wants is to eat and sleep. In Hi and Lois, it's a husband in some sort of short-term drama. For Beetle Bailey , the titular soldier's laziness gets him in trouble. The list goes on.
+Fans of The Witcher have had a lot to be excited about this year, despite Netflix not releasing the fifth and final season of the hit fantasy series on streaming. CD Projekt Red releases another next-generation update for The Witcher 3: Wild Hunt free of charge, which comes before the final expansion next year, Songs of the Past .
 
-### 6 Elite Video Games That Defined the 2010s
-Sun, 20 Dec 2026 14:31:12 GMT — https://collider.com/video-games-defined-the-2010s/
+### The 10 Most Disturbing Fantasy Books of All Time, Ranked
+Sun, 20 Dec 2026 19:11:12 GMT — https://collider.com/most-disturbing-fantasy-books-ranked/
 
-As the video game medium continues to expand, more and more gamers are experiencing its glory, and this took a big leap during the 2010s. After the past few decades of technical enhancement and design improvement, this decade was the ultimate culmination where games still felt fresh and innovative, but also technically impressive. From immersive masterpieces such as Red Dead Redemption 2 to narrative sensations like God of War , this decade was abundant with must-play video games.
+When it comes to fantasy literature, readers generally expect, grand adventures, a clear good vs. evil narrative, and a certain degree of discretion in terms of what the story depicts. This isn't always the case though, as there is a subgenre called grimdark fantasy. Grimdark is a subgenre in which pretty much every character is morally awful, and where the worst traits of humanity are on full display.
 
-### ‘Club Kid’ Officially Gets a Second Life on Digital This Week
-Sun, 20 Dec 2026 14:30:12 GMT — https://collider.com/a24-club-kid-digital-release-date-december-2026/
+### Removed From 200 Theaters, Quentin Tarantino’s New Movie Officially Hits Netflix This Week
+Sun, 20 Dec 2026 19:00:12 GMT — https://collider.com/quentin-tarantino-cliff-booth-netflix-streaming-release-december-2026/
 
-Several talented filmmakers have made their feature directorial debuts this year. In fact, they've made many of the year's best-reviewed movies. Marine Atlan 's coming-of-age drama La Gradiva holds a "Certified Fresh" 96% score on the aggregator website Rotten Tomatoes. Backrooms , directed by Kane Parsons , made more than $400 million at the worldwide box office on the back of excellent reviews. Former President Barack Obama 's best-of-the-year list included Is God Is , which holds a 97% score on Rotten Tomatoes. And now, another critically acclaimed directorial debut given a shout-out by Obama is on its way home.
+With Dune: Part Three having commandeered most of the IMAX screens across the United States, The Further Mis-Adventures of Cliff Booth has concluded its run and is poised to debut on Netflix in a few days. The streamer gave the movie a two-week IMAX run in its newfound appreciation for theatrical exhibition. Previously, Netflix had given a handful of movies Oscar-qualifying runs in theaters, but only a select few were released for extended periods on big screens. This changed in 2026, with La Bola Negra and The Mosquito Coast 's theatrical runs paving the way for Cliff Booth.
 
-### 80 Years After ‘It’s a Wonderful Life,’ Jimmy Stewart’s Biopic Officially Comes Home
-Sun, 20 Dec 2026 14:00:12 GMT — https://collider.com/jimmy-movie-digital-release-date-december-2026/
+### David Lynch's 18-Episode Thriller Masterpiece Is the Strangest Show on TV
+Sun, 20 Dec 2026 18:58:11 GMT — https://collider.com/twin-peaks-the-return-david-lynch-thriller-masterpiece-hard-binge/
 
-Blockbusters have taken over from biopics in theaters, with Avengers: Doomsday and Dune: Part Three dominating the box office . Until recently, however, three biopics were vying for the audience's attention. All three are now entering the second phase of their runs: two have already landed on digital platforms, and the third is lined up for a home-video release in a few days. These movies did modest business theatrically, but playing on the big screen generated the awareness they require to attract audiences at home.
+Few television shows have ever ended with as significant a cliffhanger as the original Twin Peaks , which ended its two-season run with a shocking finale in which Agent Dale Cooper ( Kyle MacLachlan ) was revealed to be possessed by the evil spirit known as “Bob” ( Frank Silva ) . Fans were desperate for answers, and they were only more confused one year later when David Lynch released the prequel film Twin Peaks: Fire Walk With Me , which explored the events leading up to the original show, focusing on the last week in the life of Laura Palmer ( Sheryl Lee ). The announcement that Lynch would be returning to make a third season, known as Twin Peaks: The Return , sparked both excitement and trepidation, given that 25 years of theories had accumulated since the original series. Thankfully, Twin Peaks: The Return is a subversion of nostalgia that utilizes the mythology of the original show to craft a deeper and darker mystery.
 
-### Netflix’s New Action Thriller Starring a ‘Dutton Ranch’ Alum Is a Global Streaming Smash
-Sun, 20 Dec 2026 13:45:12 GMT — https://collider.com/cameron-diaz-bad-day-streaming-hit-netflix-december-2026/
+### ‘Sunrise on the Reaping’ Sets Digital Release Date After Being Removed from 1,000 Theaters
+Sun, 20 Dec 2026 18:30:11 GMT — https://collider.com/the-hunger-games-sunrise-on-the-reaping-digital/
 
-2026 has been another strong year for Netflix original movies. Director Chandler Levack and writers Jimmy Fowlie and Ceara O'Sullivan teamed up for the hilarious Gen-Z comedy Roommates ; Taron Egerton went viral with an Aussie accent in Apex ; Ben Affleck and Matt Damon reunited for the pulse-racing thriller The Rip ; Alan Ritchson took on a Predator -esque mission in War Machine ; and the story of Cillian Murphy ’s Tommy Shelby came to an end in Peaky Blinders: The Immortal Man .
+With fresh competition from Avengers: Doomsday and Dune: Part Three this week, The Hunger Games: Sunrise on the Reaping dropped to the third spot on the domestic box-office chart but passed a major milestone . The movie has been playing in theaters for four weeks and is already eyeing a second inning on the PVOD market. But with a few days left until its home-video release, the movie has the potential to push past a few more milestones, and perhaps even challenge the lifetime global haul of The Hunger Games: Mockingjay — Part 2 .
 
-### 10 Forgotten Western TV Crossovers You Didn't Even Know Existed
-Sun, 20 Dec 2026 13:43:12 GMT — https://collider.com/forgotten-western-tv-crossovers/
+### 6 Near-Perfect Thriller Books That Defined the 1990s
+Sun, 20 Dec 2026 18:03:12 GMT — https://collider.com/thriller-books-1990s-near-perfect/
 
-When it comes to classic Western television shows, everyone has their favorite. Do you prefer long-running classics like Gunsmoke , Bonanza , or The Virginian , or would you rather watch often overlooked horse operas like Sugarfoot or Colt .45 ? Perhaps you're a die-hard fan of Have Gun — Will Travel or The Life and Legend of Wyatt Earp . Whichever old-school Western series is your fancy, you may have forgotten that some of them crossover — either in an official capacity or otherwise.
+The 1990s were a golden age of reinvention for the thriller genre , shifting suspense away from Cold War espionage into bold new directions. The best thriller books from this decade begin with all manner of juicy premises: a bag of cash in a crashed plane; a job offer from a law firm that pays a little too well; an island full of dinosaurs that are supposed to be incapable of breeding.
 
-### ‘The Witcher 4’ Star’s Forgotten Fantasy Video Game Movie Says Goodbye to Streaming
-Sun, 20 Dec 2026 13:30:12 GMT — https://collider.com/travis-fimmel-warcraft-leaving-tubi-january-2027/
+### Ben Stiller’s ‘Meet the Parents’ Sequel Officially Sets Digital Release Date
+Sun, 20 Dec 2026 18:00:12 GMT — https://collider.com/ben-stiller-focker-in-law-digital/
 
-At the intersection of fantasy epic cinema and video game adaptations lies a decade-old film that was positioned as a franchise-starter, which, despite grossing a handsome $440 million worldwide, didn't lead to a sequel. It's now streaming for free in the United States, but only for a little while longer. The movie arrived in the wake of Game of Thrones ' massive popularity on HBO, but also found itself in the middle of arguably the least forgiving period for video game adaptations. This was the era of the Assassin's Creed movie starring Michael Fassbender and the Max Payne adaptation with Mark Wahlberg as the lead.
+Currently in the middle of a modest box-office run, the comedy film Focker In-Law has set an official digital release date. In the years since the franchise's previous installment, the theatrical landscape has changed drastically for studio comedies. They're now primarily seen as home-video titles, which explains — at least partially — why Focker In-Law hasn't been able to match the success of its predecessors. The comedy franchise began in 2000, paving the way for subsequent studio comedy blockbusters such as The Hangover and Ted .
 
-### ‘Only Murders in the Building’ Meets ‘Big Little Lies’ in Apple TV’s Twisty 2-Part Series
-Sun, 20 Dec 2026 13:20:12 GMT — https://collider.com/bad-sisters-apple-tv-comedy-thriller-seriess/
+### 10 Greatest Easter Eggs in 'Avengers: Doomsday,' Ranked
+Sun, 20 Dec 2026 17:06:12 GMT — https://collider.com/best-avengers-doomsday-easter-eggs-ranked/
 
-Combining the complicated female relationships in Big Little Lies and the wacky murder-mysteries of Only Murders in the Building , Apple TV's Bad Sisters is a dark comedy with serious thriller vibes that offers both wild twists and some truly hilarious moments. The two-season series follows a loving, tight-knit group of five sisters named The Garveys , who live in Ireland. One of the sisters, Grace ( Anne-Marie Duff ), is married to a world-class jerk named John Paul ( Claes Bang ), who the rest of the sisters clearly hate; they've even given him the appropriate nickname "The Prick." Behind Grace's back, the sisters all joke about different ways they'd love to kill John Paul. Then, in a shocking flash-forward, we realize that someone has actually made good on their wish to off him.
+Spoiler Alert: This list contains spoilers for Avengers: Doomsday. Whether one likes or dislikes Avengers: Doomsday , there's no denying that it is filled to the brim with references to the comics , easter eggs, and what one would call "nostalgia bait" (a marketing tactic that uses people's nostalgia as a way to get them invested in something). There are some truly great Easter eggs and references packed into Avengers: Doomsday 's two and a half hour runtime. All of which are pretty great.
 

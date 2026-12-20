@@ -1,4 +1,4 @@
-# Manga — harvested 2026-12-20T15:50:08.796Z
+# Manga — harvested 2026-12-20T20:17:17.983Z
 
 ## Anime News Network
 
@@ -72,6 +72,11 @@ MASHLE: MAGIC AND MUSCLES Season 3 revealed a new trailer featuring the opening 
 
 ## MyAnimeList News
 
+### One Piece Film: God Valley Reveals Main Staff, Teaser Trailer for August 6 Opening
+Sun, 20 Dec 2026 09:06:00 -0800 — https://myanimelist.net/news/75073792?_location=rss
+
+The One Piece Jump Super Stage at Jump Festa 2027 revealed the main staff, a teaser visual (pictured), and a teaser trailer for the upcoming movie One Piece Film: God Valley on Sunday. The new anime movie is scheduled to open in theaters on August 6, 2027. Yasunori Koyama (One Piece) is directing the movie, while Tomohiro Nakayama (Tousouchuu: Great Mission) is handling the screenplay. Eiichiro Oda is credited as the executive producer. The first movie of the One Piece franchise premiered in Mar...
+
 ### Black Torch Creator Launches New Manga VATZ
 Sun, 20 Dec 2026 07:28:13 -0800 — https://myanimelist.net/news/75073547?_location=rss
 
@@ -126,11 +131,6 @@ The official website for the television anime adaptation of Tsukasa Unohana s Go
 Sat, 19 Dec 2026 00:18:52 -0800 — https://myanimelist.net/news/75069606?_location=rss
 
 The Boku no Hero Academia (My Hero Academia) Jump Super Stage at Jump Festa 2027 announced the fifth anime movie on Saturday, revealing the main staff and an announcement promotional video. Staff Director: Kenji Nagasaki (Boku no Hero Academia) Character Design: Yoshihiko Umakoshi (Majo Minarai wo Sagashite) Chief Executive Supervision: Kouhei Horikoshi Production Supervision: Bones Studio: Bones Film Horikoshi will serve as the chief executive supervisor for the first time. The new movie will...
-
-### Jujutsu Kaisen: Shimetsu Kaiyuu - Kouhen Reveals Main Staff, Cast Pair, First Promo, Fall 2027 Premiere
-Fri, 18 Dec 2026 23:51:50 -0800 — https://myanimelist.net/news/75069587?_location=rss
-
-The Jujutsu Kaisen Jump Super Stage at Jump Festa 2027 revealed additional cast, staff, and the first promotional video for the fourth season on Saturday. The new season is scheduled to premiere in October 2027. Voice actors Ami Koshimizu (Yasei no Last Boss ga Arawareta!) and Miyuki Sawashiro (Fate/Apocrypha) are both joining the cast as Hana Kurusu. Staff Director: Takeru Satou (Chainsaw Man episode director) NEW Assistant Director: Shouta Goshozono (Jujutsu Kaisen 2nd Season director) NEW Se...
 
 ## Otaku USA
 

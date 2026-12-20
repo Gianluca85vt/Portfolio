@@ -1,6 +1,11 @@
-# Games — harvested 2026-12-20T15:50:08.796Z
+# Games — harvested 2026-12-20T20:17:17.983Z
 
 ## Eurogamer
+
+### Just 10 percent of Steam playtime in 2026 went to new releases, as players stick with older games
+Sun, 20 Dec 2026 17:18:10 +0000 — https://www.eurogamer.net/steam-replay-2026-new-releases-10-percent-playtime
+
+Just 10 percent of all playtime on Steam this year went to games released in 2026. Read more
 
 ### Megabonk developer Vedinad was YouTuber Dani all along, and he made the viral hit to prove he could do it without his audience
 Sun, 20 Dec 2026 15:22:40 +0000 — https://www.eurogamer.net/megabonk-developer-vedinad-danidev-reveal
@@ -51,16 +56,6 @@ RGG Studio head Masayoshi Yokoyama has said he won't change the Like a Dragon se
 Sat, 19 Dec 2026 10:39:10 +0000 — https://www.eurogamer.net/what-weve-been-playing-i-liked-the-talking-frogs
 
 Hello and welcome back to our regular feature where we get together for a natter about the games we've been playing this week. Read more
-
-### BioShock co-creator Ken Levine reckons AI can remove "incredibly tedious steps" of game dev, but is less interested in the tech as a creative tool
-Fri, 18 Dec 2026 20:01:20 +0000 — https://www.eurogamer.net/bioshock-ken-levine-ai-remove-tedious-steps
-
-Original BioShock co-creator and Judas director Ken Levine has chimed in on the AI debate, explaining that the tech can be useful for bypassing the "incredibly tedious" parts of game development, though he seems less enthusiastic about using AI for anything creative. Read more
-
-### Vampire Survivors maker releases a surprise party game about throwing rocks at friends, and it's free for a short time
-Fri, 18 Dec 2026 18:36:00 +0000 — https://www.eurogamer.net/vampire-survivors-party-game-free
-
-Vampire Survivors and Vampire Crawlers developer poncle has rounded out its trilogy of vampire-less vampire games with a seemingly delightful Christmas treat: Vampire Party. Read more
 
 ## GamesIndustry.biz
 
@@ -120,43 +115,40 @@ Sat, 19 Dec 2026 00:00:00 GMT — https://www.pushsquare.com/features/talking-po
 
 Like the white winged dove. It’s the last WAYP before Xmas, so let’s make this a very special issue. I’m sure some of you will have already finished work for the year, but if you haven’t, I hope you have time to relax and enjoy some games this weekend. Graham Banas Now that classes are over, I've earned a well-deserved break. Which means it's time to finally sit down and finish Control Resonant . I've played a bit already, and I love it, but I want to really get into it. Read the full article on pushsquare.com
 
-### Stranger Than Heaven s PS5 Demo Roasted, as RGG Studio Boss Is Put on Blast
-Fri, 18 Dec 2026 18:45:00 GMT — https://www.pushsquare.com/news/2026/12/stranger-than-heavens-ps5-demo-roasted-as-rgg-studio-boss-is-put-on-blast
-
-A tough 24 hours. Stranger Than Heaven’s PS5 demo, released earlier this week alongside Snoop Dogg and Ado’s anticipated song , has received an extremely mixed reception. And controversial comments from RGG Studio boss Masayoshi Yokoyama have certainly not helped matters. Read the full article on pushsquare.com
-
-### Feature: PS Plus Members Should Consider These 20+ PS5 Deals Before PS Store s January Sale
-Fri, 18 Dec 2026 16:15:00 GMT — https://www.pushsquare.com/features/ps-plus-members-should-consider-these-20plus-ps5-deals-before-ps-stores-january-sale
-
-Prepare those wallets. There's still a little bit of December left to go, but Sony is looking ahead to the new year with its upcoming January sale on PS Store . It'll undoubtedly be a gigantic sale with countless price cuts across PS5 and PS4 games, and it all kicks off pretty soon, starting on 21st December. Read the full article on pushsquare.com
-
 ## Game Developer
 
-### 007 First Light sequel announced in conjunction with Amazon MGM
-Fri, 18 Dec 2026 19:30:00 GMT — https://www.gamedeveloper.com/business/007-first-light-sequel-announced-in-conjunction-with-amazon-mgm
-
-A sequel to the 2026 title has already been announced, developed by IO Interactive in cooperation with Amazon MGM.
-
-### Sony CEO says the company is not rushing its next-generation consoles
-Fri, 18 Dec 2026 18:42:07 GMT — https://www.gamedeveloper.com/business/sony-ceo-says-the-company-is-not-rushing-to-next-generation
-
-Despite all indications that a PlayStation 6 is in the works, Sony's CEO is making statements that the company is choosing to take a generational transition more slowly.
-
-### 'It's fine if they all leave:' RGG studio head dismisses growing female fanbase in livestream appearance
-Fri, 18 Dec 2026 16:45:00 GMT — https://www.gamedeveloper.com/marketing/-it-s-fine-if-they-all-leave-rgg-studio-head-dismisses-growing-female-fanbase-in-livestream-appearance
-
-Masayoshi Yokoyama says he doesn’t want to pander to any gender, but for some reason singled out women in doing so.
-
-### Give yourself a game security primer with GDC's anti-cheat report
-Fri, 18 Dec 2026 16:03:06 GMT — https://www.gamedeveloper.com/programming/give-yourself-a-game-security-primer-with-gdc-s-anti-cheat-report
-
-GDC's new report shares insights from studios and publishers on the front lines of combatting hackers and cheaters.
+_Nothing in the last 48 hours._
 
 ## VGC
 
 _Nothing in the last 48 hours._
 
 ## Polygon
+
+### Xbox Game Pass Officially Gets the Most Terrifying Dating Sim Ever Made
+Sun, 20 Dec 2026 19:00:17 GMT — https://www.polygon.com/xbox-game-pass-doki-doki-literature-club/
+
+More often than not, video games with a dating mechanic are an all-you-can-eat buffet. Picture it: you're the aloof transfer student who's somehow managed to mesmerize everyone from the class president to the captain of the basketball team in a matter of days. Or the hero who's out to save the world from mortal peril with the power of stunning good looks and friendship.
+
+### Avengers: Doomsday Officially Has The Highest-Grossing Domestic Box Office Opening Weekend Of All Time
+Sun, 20 Dec 2026 17:03:51 GMT — https://www.polygon.com/avengers-doomsday-opening-weekend-box-office/
+
+The first estimates for Avengers: Doomsday's opening weekend gross are in, and it has clinched the record for the highest domestic opening of all time from Spider-Man: Brand New Day . While Avengers: Doomsday didn't approach the $400 million heights some analysts hoped for, Deadline reports it still made a wildly impressive $365 million.
+
+### We Used to Be a Proper Country With Glorious Arcades — Here’s Proof
+Sun, 20 Dec 2026 17:00:17 GMT — https://www.polygon.com/atlas-arcadia-database-interview-1980s-arcades/
+
+Across America, countless third spaces like shopping malls, all-ages clubs, movie theaters, and arcades have disappeared over the last couple of decades due to a surge in digital alternatives and rising real estate costs. Now, a trio of games industry veterans is working to preserve the history of one of those vanishing spaces — arcades.
+
+### Dan Da Dan Will Officially Receive The Feature Film Treatment In 2028
+Sun, 20 Dec 2026 16:21:15 GMT — https://www.polygon.com/dan-da-dan-movie-season-3/
+
+At Jump Festa 2027, Dan Da Dan fans got some great news. Not only is the show coming back for a third season very soon, but we also got confirmation that a feature film based on the popular manga and anime is in the works for 2028.
+
+### What free games are on Epic Games Store today (Dec. 20)?
+Sun, 20 Dec 2026 16:10:23 GMT — https://www.polygon.com/epic-games-store-free-games-december-2026-download/
+
+Epic gets generous this time of year, giving away a great new free PC game each day until the end of the year. They're always a mystery, and are only available to claim for 24 hours. Today's game is a much-loved RPG.
 
 ### Chainsaw Man Anime Returns For The Thrilling Assassins Arc Next Summer
 Sun, 20 Dec 2026 15:43:05 GMT — https://www.polygon.com/chainsaw-man-assassins-arc-release-window/
@@ -183,32 +175,37 @@ Sun, 20 Dec 2026 14:30:17 GMT — https://www.polygon.com/legend-of-zelda-movie-
 
 Several years after its initial announcement, we’re finally getting our first official look at The Legend of Zelda ’s upcoming live-action movie. Nintendo revealed that it’s hosting a Nintendo Direct livestream for the film soon.
 
-### Marvel Must Bury Steve Rogers
-Sun, 20 Dec 2026 14:00:16 GMT — https://www.polygon.com/avengers-doomsday-marvel-must-bury-steve-rogers/
-
-For years, the post- Endgame era of the MCU has felt like a studio spinning its wheels, terrified to fully commit to the new status quo it spent an entire decade building toward. In the wake of the poor reception of Ant-Man and the Wasp: Quantumania and the real-world baggage left behind by Jonathan Majors, it makes total sense why the directors of Avengers: Doomsday would play it safe to some degree. Yet breaking the emergency glass and dragging Steve Rogers (Chris Evans) out of retirement isn’t something I, or many other fans, had in mind.
-
-### Anthony Mackie and Jamie Dornan Didn’t Do Their Homework!?
-Sun, 20 Dec 2026 13:59:43 GMT — https://www.polygon.com/video/anthony-mackie-and-jamie-dornan-didn-t-do-their-homework/
-
-Anthony Mackie and Jamie Dornan break down how they prepared and researched their roles in 12 12 12.
-
-### Rush Of Ikorr Is Kicking Off 2027 With A Closed Beta For Its All-New Digital Experience
-Sun, 20 Dec 2026 13:00:17 GMT — https://www.polygon.com/rush-of-ikorr-dxp-beta-january-1-2027/
-
-This article was produced in collaboration with our sponsor, Upper Deck.
-
-### Sony Just Gave Us the Best Christmas Present: No PS6
-Sun, 20 Dec 2026 13:00:17 GMT — https://www.polygon.com/patch-notes-ps6-sony-delay-holiday-2026/
-
-Patch Notes is a weekly newsletter bringing you the best of Polygon, sent on Fridays and published on the site on Sundays. You can subscribe here .
-
-### When EVERYTHING about your game is a secret
-Sun, 20 Dec 2026 12:08:17 GMT — https://www.polygon.com/video/when-everything-about-your-game-is-a-secret/
-
-Ben Starr and Alix Regan share a moment from when they realized they were playing a character in the Knights of the Old Republic remake.
-
 ## PC Gamer
+
+### The Witcher 4's director says there are clues about the new Lynx School in its latest trailer you'd have to watch '20 times' to even notice
+Sun, 20 Dec 2026 19:59:36 +0000 — https://www.pcgamer.com/games/the-witcher/the-witcher-4s-director-says-there-are-clues-about-the-new-lynx-school-in-its-latest-trailer-youd-have-to-watch-20-times-to-even-notice/
+
+On a recent trip to CD Projekt HQ in Warsaw, PCG news writer Joshua Wolens spoke to The Witcher 4 game director Sebastian Kalemba about the upcoming game. We all want to know more about the School of the Lynx, the new (or at least new to us) Witcher order Ciri is somehow associated with now. Kalemba first no-selled Josh by telling him, "You'll find out in the game," but had a bit more to offer when our intrepid interviewer pointed out that it would be weird for Ciri to have a school all to herself. Here's what Kalemba had to say: The leg shot Kalemba mentions comes just 16 seconds into The Witcher 4's latest trailer from The Game Awards 2026. Blink and you'll miss it, but yep, the medallion appears to be cinched to Ciri's belt and resting on her leg. "Kelpie," by the way, was Ciri's horse in the books⁠. Unclear if this is the OG or Ciri just likes the name, as with Geralt and Roach. CD Projekt Red CD Projekt Red At 1:06 of the trailer, you can see the amulet on Ciri at the same spot, seemingly earlier in her adventure⁠—her outfit resembles her default appearance in The Witcher 3. It's similarly visible in the same location at 1:50 onwards as Ciri fights various monsters. The bit Kalemba mentions about Ciri holding the medallion and looking over at a scene of worship? That comes at 1:25 in the trailer. Kalemba was likely referring to the original meaning of a scapegoat as a burnt offering. She finds a Lynx medallion (hers? Someone else's?) in the snow at the end of the trailer
+
+### The Witcher review (2007)
+Sun, 20 Dec 2026 18:00:00 +0000 — https://www.pcgamer.com/games/the-witcher/the-witcher-review-2007/
+
+Special commentary on this classic PC Gamer review provided by: From the archives: The review below appears as originally written, with only minor changes in formatting and screenshots. By Alec Meer. The Witcher review - PC Gamer #182 (Christmas 2007) Make a wishlist of everything you'd hope to see in an RPG. Dark, twisty plot? Ceck. Moral dilemmas? Check. Sex scenes with pictures of boobies and everything? Check. Non-linear world? Check. Albino Viggo Mortensen? Check. This action-RPG certainly tries to give the people what they want. But then, so does a pop band formed by the votes of a TV show audience. The plot? Oh, must I? Evil-hunting, potion-swilling, mutant magic dude Albino Viggo Mortensen becomes some Fantasy World's greatest hero, disappears mysteriously, returns several years later with, oh yes, amnesia (another mandatory entity on the 'Is This An RPG? Checklist), sets about saving Some Fantasy World and sleeps with lots of red-haired ladies. IUn other words, charmless, cutscene-bloated nonsense, throwing out the occasional nice idea (eg, dwarves and elves are societal outcasts because more or less every human is a thumping great racist). But it's never enough to compensate for the charisma-free lead character. (Image credit: Future) This review was originally published in PC Gamer #182 (UK, Christmas 2007) . You can still subscribe to PC Gamer to get new issues of the magazine (in print!) every month. This is a reasonable time-passer but never a memorable one. Sta
+
+### What's your top videogame track of 2026?
+Sun, 20 Dec 2026 18:00:00 +0000 — https://www.pcgamer.com/games/whats-your-top-videogame-track-of-2026/
+
+Critical Hit (Image credit: Future) Welcome to Critical Hit , where I (or someone else on the PC Gamer team) celebrate and lament all things videogame music, audio design, and the ways our favourite games make our ears tingle. Good grief, where did the year go? It's hard to believe that 2026 is almost finished—it's simultaneously felt like both the longest and shortest year yet. Like, what do you mean Crimson Desert and Resident Evil Requiem were games that were released this year? They feel like a distant memory, or at least in the case of my experience with Crimson Desert, a bit of a fever dream. The new year approaching is a great time to reflect on the months that came before it, though, and I'm here to ask you about your fave videogame tracks of the year. Though we had a relatively quiet launch period in the latter half of the year— especially for those of us on PC, thanks Rockstar— there've still been some fantastic games with banger soundtracks to pleasantly tickle our ears. I'll be corralling the PC Gamer team to share their own favourites in the coming weeks, but right now I wanna hear all about your personal videogame music picks for 2026. Were you endeared to Mewgenics' cat-themed cacophony ? Though Highguard existed for a mere 45 days, did its soundtrack stick with you? Are you as obsessed with the music of Queen's Domain as our resident sicko Ted Litchfield is? I took a quick glean through our 2026 PC games release calendar and there have been some cracking games
+
+### Nighthawks is a vampire RPG that understands the value of one properly haunting quest that stays with you
+Sun, 20 Dec 2026 18:00:00 +0000 — https://www.pcgamer.com/games/rpg/nighthawks-is-a-vampire-rpg-that-understands-the-value-of-one-properly-haunting-quest-that-stays-with-you/
+
+Personal Pick (Image credit: Future) In addition to our main Game of the Year Awards 2026 , each member of the PC Gamer team is shining a spotlight on a game they loved this year. We'll post new personal picks each day throughout the rest of the month. You can find them all here . Horror games are often quite short. The original Silent Hills could be wrapped in under 10 hours apiece, and even the expanded remake of Silent Hill 2 barely scratched at the edge of 20 hours. Which is fine. I don't want to spend more time than that in a town where skinless dogs might eat me. Horror loses its impact with familiarity. So it's a surprise how much I loved Nighthawks, a text-based RPG about vampires that I happily played for more than 30 hours. The idea is you're a fledgling vampire in a world that's only recently discovered blood-chuggers exist, and various factions are squabbling to determine their place in this new society. The mortal fanatics who want to see the undead staked and strung up are obviously your enemy, but there's no solidarity on the other side of death. There are vampires who want to integrate peacefully and will only drink bottled blood if it's been ethically sourced, and there are vampires who want to rule the night from a skyscraper like it's a gothic castle only you can send for peasants on DoorDash, and then there's everyone else somewhere in between. From the vampire side of things, finding your place in this world doesn't sound that scary, but Nighthawks manage
+
+### Witch Beam's Wren Brier discusses the design behind Unpacking's heartbreaking boyfriend level: 'He wasn't meant to be this much of a jerk, but game design necessitated it'
+Sun, 20 Dec 2026 18:00:00 +0000 — https://www.pcgamer.com/gaming-industry/witch-beams-wren-brier-discusses-the-design-behind-unpackings-heartbreaking-boyfriend-level-he-wasnt-meant-to-be-this-much-of-a-jerk-but-game-design-necessitated-it/
+
+Disk Cleanup (Image credit: Future) Welcome to Disk Cleanup , our regular weekend feature delving into the PCs of PC gaming luminaries. Come back every weekend to read a new interview, digging into the important questions, like "How tidy is your desktop?" and "What game will you never uninstall?" Wren Brier's childhood encounters with PC gaming were on a "very old computer" stationed in her little brother's room. The games ranged from PC staples like Wolfenstein 3D to less famous titled like the 1989 platformer Bumpy . But the game that sticks out most in Brier's memory is Mixed-Up Mother Goose . "It's an early Roberta Williams game," Brier says. "You basically do a series of little quests based on nursery rhymes." As an artist and game developer, Brier worked on Fruit Ninja and Jetpack Joyride before becoming involved with Australian studio Witch Beam. There, she served as Creative Director on Unpacking, 2021's hugely successful "zen puzzle game" about a life told through the medium of unpacking boxes in new homes. Since Unpacking was released, Brier has been on an extended break. But she's slowly begun returning to game development, working intermittently on a side project. "In the last few days, I've been thinking about it a bit more again and looking at my old design docs," she says. "It's in really early stages, but I think my break is ending pretty soon." Brier put her new project aside to help me rummage through the whirring black box of her PC. What treasured titles l
+
+### Silksong’s Sea of Sorrow isn’t just the best DLC Team Cherry's made—it’s the easiest
+Sun, 20 Dec 2026 16:00:00 +0000 — https://www.pcgamer.com/games/action/silksongs-sea-of-sorrow-isnt-just-the-best-dlc-team-cherrys-made-its-the-easiest/
+
+Play This Right Now Welcome to Play This Right Now, the site version of our weekly newsletter in which we celebrate a new game, update, or DLC that we think is well worth checking out. You can subscribe to the newsletter at the link if you want to get our thoughts about a new videogame happening direct to your inbox every Thursday. Despite kicking my ass most of last year, Silksong was one of my favorite games of 2025—a bold statement when said year also contained Kingdom Come: Deliverance 2, Nightreign, and Arc Raiders. But Silksong, and its forebear Hollow Knight, are such uniquely charming games, even in spite of the often aggravating difficulty which took centre stage in the sequel. I've always considered the number of players who persevered with Silksong a testament to how enticing it is. Like any good Metroidvania , its interconnected world is made more meaningful by the trials you undertake to explore it further, but also the way it rewards you for remembering some dusty tunnel or locked door from three hours back as you delve deeper into its biomes and bug nests. Team Cherry Team Cherry Team Cherry For those of us obsessed with that Dark Souls pairing of tough boss battles and exploration, it's exceptionally moreish. And now there's more of it. Silksong's free Sea of Sorrow expansion is a short swashbuckling adventure which has you set sail on Pharloom's high (actually low I guess) underseas. It's also one of the best free content updates I've ever played. Sea of Sorr
 
 ### Dang, League of Legends players sure do love ARAM Mayehm
 Sun, 20 Dec 2026 15:00:00 +0000 — https://www.pcgamer.com/games/moba/dang-league-of-legends-players-sure-do-love-aram-mayehm/
@@ -240,72 +237,12 @@ Sat, 19 Dec 2026 22:50:57 +0000 — https://www.pcgamer.com/movies-tv/the-halo-s
 
 The Halo TV show was cancelled after two seasons , and the Warcraft movie was a smash hit in China , but never did get a follow-up. Why not try them the other way round? A news post on Xbox Wire from Kayleen Walters, president of Xbox XP, has announced, "Halo will be developed into the first-ever Halo feature film and Warcraft into a television series. The Warcraft series will be executive produced by Kilter Films' Jonathan Nolan, Lisa Joy, and Athena Wickham." Kilter Films are the folks behind the excellent Fallout TV show, which is promising. Tough to imagine what they'll do with Warcraft, though. I know plenty of people love its storytelling, but generic fantasy is a tough sell for a wider audience, and obviously it's a wider audience they'll be trying to reach. Xbox XP is a division focused on licensing out videogame adaptations and merchandise , and before she was its president Kayleen Walters ran Mojang and was executive producer on A Minecraft Movie. (She was also vice president of franchise marketing and integrated planning at Lucasfilm.) That's the kind of success Microsoft is obviously hoping to repeat. As Walters wrote, "This builds on work already underway across XBOX franchises with Skydance. On July 23, 2027, Skydance’s Warner Bros. and XBOX will release 'A Minecraft Movie Squared,' the sequel to the smash 2025 hit 'A Minecraft Movie,' which set a new record for the largest opening weekend for a video game adaptation and finished 2025 as the #1 movie at the dome
 
-### Persona 4 Revival's new graphics come with some beefy recommended hardware
-Sat, 19 Dec 2026 22:41:42 +0000 — https://www.pcgamer.com/games/rpg/persona-4-revivals-new-graphics-come-with-some-beefy-recommended-hardware/
-
-Are you old and gray? Do you remember when games were around the file size of a text email? Is the greatest high you've ever felt from that time you got Doom running on your workplace smart fridge? Well, you'll be whatever the opposite of chuffed is to know that Persona 4 Revival's system specs are out on the game's Steam page , and they're a little intense given that this is technically a remake of a PlayStation 2 game. Persona 4 Revival recommended hardware Processor: Intel Core i7-12700K or AMD Ryzen 7 7700X Memory: 16 GB RAM Graphics: NVIDIA GeForce RTX 3070Ti, 8 GB or AMD Radeon RX 6750 XT, 12 GB Storage: 65 GB available space Persona 4 Revival recommends you show up with at least an NVIDIA GeForce RTX 3070Ti or AMD Radeon RX 6750 XT for 60 fps at 1080p "Quality" settings. It's not exactly bleeding edge—it's a five-year-old card, and the most popular GPU on Steam per November's Steam hardware survey is the RTX 5070 (with plenty of the runners up being comparable or better to the 3070Ti), so it won't be out of range for the bulk of players buying new games from big studios. Persona 4 Revival minimum hardware Processor: Intel Core i7-10700K or AMD Ryzen 5 3600 Memory: 16 GB RAM Graphics: NVIDIA GeForce GTX 1070, 8 GB or AMD Radeon RX 590, 8 GB Storage: 65 GB available space That said, JRPG fans in particular might be mildly put off by this. The genre tends to be a little lighter on system specs than other triple-A fare, with Final Fantasy 7 Rebirth only recommending an RTX
-
-### The Witcher 4's game director is still grieving the death of BioWare: 'It's a big loss to me and to the industry'
-Sat, 19 Dec 2026 22:41:17 +0000 — https://www.pcgamer.com/games/the-witcher/the-witcher-4s-game-director-is-still-grieving-the-death-of-bioware-its-a-big-loss-to-me-and-to-the-industry/
-
-PC Gamer news writer Joshua Wolens recently spoke to The Witcher 4 game director Sebastian Kalemba about the highly-anticipated RPG. While in Warsaw, Josh asked Kalemba about the recent death of BioWare: What it means, what lessons can be learned, and whether the studio can live on through the developers it inspired. CD Projekt's history is closely intertwined with that of BioWare, beyond the clear inspiration BioWare's RPGs have had on the Polish developer. Before The Witcher, CD Projekt's primary business was in localizing foreign games for the Polish market, including BioWare and Black Isle RPGs. Before CD Projekt was a tech powerhouse, it licensed BioWare's storied Aurora Engine (Neverwinter Nights) and heavily modified it to create the original Witcher game in 2007. I feel for Kalemba's refusal to deliver some practical takeaway about BioWare's demise. Whatever you're inclined to believe about acquisitions, staff retention, and project management as it regards BioWare's last ten years, it doesn't change the fact that the storied studio is gone, and it sucks. But BioWare will live on through its influence on RPG design, with modern titans like CDPR, Larian, and Owlcat all owing something to the Edmonton institution. That's to say nothing of indies like Esoteric Ebb or Skald , as well as individual developers working across disparate genres and disciplines who were inspired by BioWare. In the immediate aftermath of BioWare's closure, PCG lead SEO editor Lauren Morton spoke
-
-### Guild Wars 3 reveals final playable race: glowing elves with a 'sorrowful' history that ended 'well before the age of Guild Wars 1 and 2'
-Sat, 19 Dec 2026 20:09:16 +0000 — https://www.pcgamer.com/games/mmo/guild-wars-3-reveals-final-playable-race-glowing-elves-with-a-sorrowful-history-that-ended-well-before-the-age-of-guild-wars-1-and-2/
-
-I always felt that Guild Wars 2's lineup of playable races seemed like a gallery of intentional trope reversals. The humans were not a glorious empire, but the shadow of one, abandoned by their gods. The orc-like, feline charr weren't brutish and stupid, but instead technologically advanced, secular, and organized. A fan favorite, the sylvari, were like elves if instead of being super old and wise they were super young and naive—as a species, they had just come into existence a couple decades before the game takes place. With Guild Wars 3 on the way, it's time for a new gaggle of playable peoples. If you found yourself longing for that classic vision of a vaguely magical hottie with pointed ears and a storied, magical history, you may want to give a look to the final species to be unveiled for the game: the vahti. If you're a sylvari fan disappointed that these guys aren't plants, hey, at least they're still bioluminescent. Still, it sounds like from the above spotlight video that there is an attempt being made to differentiate these guys from the stock fantasy elf. "We're really striving to avoid that one-note pitfall of the 'beautiful fantasy race,'" said ArenaNet concept artist Lexxy Douglass in the video. "Being beautiful should be the least interesting thing about this new species. Their story is a sorrowful one, and it ends well before the age of Guild Wars 1 and 2." If you haven't been keeping up with the other playable options in Guild Wars 3, they will be familiar if
-
-### The Witcher 4 is still all about cool sidequests: 'This is something that people really like in our games'
-Sat, 19 Dec 2026 18:43:29 +0000 — https://www.pcgamer.com/games/the-witcher/the-witcher-4-is-still-all-about-cool-sidequests-this-is-something-that-people-really-like-in-our-games/
-
-Speaking to PCG US editor-in-chief Tyler Wilde at The Game Awards, The Witcher 4 narrative director Philipp Weber spoke about the team's approach to side content and meeting the high standard CD Projekt Red set in its prior games. It sounds like we can expect more reactivity and agency even with TW4's next-gen production values, and Weber's words reminded me of one of my favorite quests the studio has done. Weber's words at the end made me think of Carnal Sins, a standout Witcher 3 quest where Geralt hunts down a serial killer. There comes a point where you encounter a man who may be the killer in flagrante delicto with his next victim, and you are presented with a snap decision to kill him on the spot or hear him out. Turns out, he's an unrelated serial killer, a professional peer of the guy you're actually hunting. If you paid close enough attention to the clues, you'll probably be more inclined to hear him out first, and be pointed toward your actual target. If you kill him on impulse, though, the quest will wrap up on a high note, as if you'd caught the actual guy. The real killer escapes the city to start over somewhere else, sending you a taunting letter later in the game. I love this twist to an already-great quest, and would appreciate seeing more like it from CDPR. Cyberpunk and The Witcher generally have great reactivity and variability in the overall arcs of their stories, but not within individual quests⁠—maybe just a binary choice at the end. I'm not knocking it:
-
-### How one of the world's first internet gaming services came to own one of Japan's most famous developers
-Sat, 19 Dec 2026 18:00:00 +0000 — https://www.pcgamer.com/gaming-industry/how-one-of-the-worlds-first-internet-gaming-services-came-to-own-one-of-japans-most-famous-developers/
-
-Weird Weekend Weird Weekend is our regular Saturday column where we celebrate PC gaming oddities: peculiar games, strange bits of trivia, forgotten history. Pop back every weekend to find out what Jeremy, Josh, Rick and Ted have become obsessed with this time, whether it's the canon height of Thief's Garrett or that time someone in the Vatican pirated Football Manager . Remember that bit in Metal Gear Solid 2: Sons of Liberty , where we discover that Liquid Snake survived his apparent demise in Metal Gear Solid through his disembodied arm, which then proceeds to assume control of Revolver Ocelot after the gunslinging villain has it surgically attached to his body? Of course you do! It's one of gaming's most famous twists, renowned for its gleefully preposterous nature. Preposterous, that is, unless you happen to be a Japanese telecommunications company, in which case it's a pretty good allegory for how you've survived the last 30 years. The company in question is Dwango, the awkward acronym for the profoundly more awkward Dial-up Wide-Area Network Game Operation. (Image credit: Konami) Today, Dwango is a multibillion-dollar operation located in Tokyo. But its origins lie on the other side of the world, in an early online gaming service created by Texan businessman Bob Huntley (known as Dwango Bob) and his partner Kee Kimbrell. Dwango emerged during the Cambrian explosion of PC gaming in the 1990s and, like so many other offshoots of that explosion, it owes its existence to Do
-
-### The best game I played all year was a puzzling horror fever dream full of clowns, musicals, and legally-distinct Animal Crossing characters
-Sat, 19 Dec 2026 18:00:00 +0000 — https://www.pcgamer.com/games/horror/the-best-game-i-played-all-year-was-a-puzzling-horror-fever-dream-full-of-clowns-musicals-and-legally-distinct-animal-crossing-characters/
-
-Personal Pick (Image credit: Future) In addition to our main Game of the Year Awards 2026 , each member of the PC Gamer team is shining a spotlight on a game they loved this year. We'll post new personal picks each day throughout the rest of the month. You can find them all here . There's a killer on the loose, and the only police officer in Timesville is dead. I found him slumped over his desk, eyes gouged out and blood dripping from every orifice. So it's all up to me, a small boy who just recently got his eyes, arms, and mouth back, to solve the case and save all of these kind-of-but-not-really Animal Crossing characters from what will likely be an equally gruesome death. How am I going to do this? With the help of a telescope, some termites, a turtle with a golden tooth, and my own quick wit. That's to say I have no idea what's going on, but whatever I'm doing is working, which in a nutshell is why I love Endacopia so much. (Image credit: Andyland) Endacopia is primarily a point-and-click game, but it also has puzzles, horror, romance, a parry system, fishing, a nine-to-five job, and some really catchy musical interludes. You play as Mellow (short for Marshmellow), a young lad who escaped from a dangerous house and a lizard called Henry. In your escape, you fell into an even stranger world. With the help of Tip, a sentient signpost, you need to first find your mouth, hands, and eyes (which fell off in a fall), and then figure out how to make the most of this adventure. En
-
 ## GameSpot
 
 ### New Halo Movie And Warcraft TV Series Announced By Skydance
 Sat, 19 Dec 2026 11:28:15 +0000 — https://www.gamespot.com/articles/new-halo-movie-and-warcraft-tv-series-announced-by-skydance/
 
 Skydance and Xbox announced a deal on Friday to expand their existing partnership with a new Halo movie and a Warcraft TV series. Skydance was already working with Xbox on the Call of Duty movie , and Skydance also now owns the A Minecraft Movie series by way of its acquisition of Warner Bros. Discovery. The expansion of the Xbox deal comes not long after Skydance, led by CEO David Ellison, made headline-grabbing news for its new deals with Leonardo DiCaprio's Appian Way and Avatar director James Cameron. Almost nothing is known about the new Halo movie, but the Skydance press release states that Fallout's Jonathan Nolan and Lisa Joy will be executive producers via Kilter Films, along with Athena Wickham. "Halo and Warcraft are extraordinary worlds that mean a great deal to millions of people, including me," Ellison said. "They've been built over decades by exceptional creators and sustained by communities who care deeply about them. We take that responsibility seriously. Our commitment is to work closely with the creative talent behind these franchises to make films and television that are worthy of the worlds they've built and the fans who love them." A Halo movie is coming from Skydance. A long time ago, Microsoft tried to make a Halo movie with The Lord of the Rings director Peter Jackson, but the project ultimately, and infamously, fell apart-- out of the ashes of that project rose District 9 . Skydance said the new Halo film will "draw from" Halo's "rich universe," and 
-
-### Spligate Dev Teases New Games After Last Projects Failed, And They Won t Be Live-Service
-Fri, 18 Dec 2026 19:07:55 +0000 — https://www.gamespot.com/articles/spligate-dev-teases-new-games-after-last-projects-failed-and-they-wont-be-live-service/
-
-Developer 1047 Games has teased what it's making next, and it's not going to be anything like the studio's past games, it appears. In a statement , the studio said it is currently prototyping multiple games in different genres, and they are "much smaller than anything" the studio has made before. None of them are competitive live-service shooters like 1047's best-known game, Splitgate. The new projects will be "indie games" that will likely sell for under $10 and can be purchased once and owned forever, 1047 says. "They’re all peer-to-peer, with no live-service roadmap, and none of them depend on a large playerbase to be fun," the studio said. Following the struggles of 1047's Splitgate series, the developer laid off staff and scaled back in other ways. Today, 1047 is a "small team with no server costs," the studio said, adding that this means whatever comes next won't need to sell millions of copies. "We can just focus on making and playtesting whatever our devs think is fun," 1047 said. The developer previously disclosed that the Splitgate 2 servers cost $280,000 per month, and $700,000 monthly at launch. More details on 1047's future projects will be revealed in 2027. 1047 released this teaser just after it published a lengthy statement about its past struggles , including the "Make FPS Great Again" controversy and crashing player numbers for the latest version of Splitgate. In addition to whatever is coming next for 1047, the studio is making some changes to its latest li
-
-### Vampire Survivors Dev s New Party Game Is Free For A Limited Time
-Fri, 18 Dec 2026 18:03:44 +0000 — https://www.gamespot.com/articles/vampire-survivor-devs-new-party-game-is-free-for-a-limited-time/
-
-The studio behind the mega-hit Vampire Survivors has surprise-launched a new game, and it's free for a limited time. Vampire Party is now available on Steam and is free through December 20. The regular price, which was briefly displayed before Poncle adjusted it to be free, appears to be $2. Vampire Party is a simple game modeled after classic N64 and PlayStation-era party games. You pick your survivor, pick a weapon, and run around a small arena throwing things at each other. Some objects include rocks and rockets, along with your chosen weapon, and you can pick up other players and toss them as well. Treasure chests randomly appear to give gems and other goodies. Vampire Party is based largely on the characters and stages from Vampire Survivors and its recent spin-off, Vampire Crawlers, so you'll see a lot of familiar faces and places. Except this time they're rendered in fabulous early polygonal glory, which lends them a little extra personality from their pixel-art origins. Vampire Party Poncle says Vampire Party is meant to be "a little time-waster to play with friends" and should only take 2-3 hours to see all the content. You can play in-person or host a match with a code, but there is no built-in matchmaking, so Poncle recommends joining its Discord to find online matches. It's a very goofy little holiday season surprise, and you can't beat the price. Vampire Survivors was an indie blockbuster that set in motion a wave of survivor-likes, aka the cursed genre name "bul
-
-### GTA 6 Players Are Getting Very Serious About Their Mafia Role-Playing
-Fri, 18 Dec 2026 17:11:37 +0000 — https://www.gamespot.com/articles/gta-6-players-are-getting-very-serious-about-their-mafia-role-playing/
-
-GTA 6 might be a low-key sequel to The Sims, because as many players have discovered, it's pretty easy to do a little role-playing in Vice City. From being a remorseless six-star criminal to pretending that you're the Punisher , all the tools you need to enjoy this third space are waiting to be discovered, and for some players, the digital dream is to inhabit the Italian loafers of a Mafiaso-- capisce ? Lately, the GTA 6 forums and threads have seen a small number of well-groomed made men and ladies appear online. This role-playing is based on your stereotypical Mafia goon, as players are dressing the part, smoking in-game cigarettes, and starting fights as they collect "protection" fees around Vice City. For example, Realm Breaker has a video up that details how the key to success in pretending to be part of the mob is to make sure that you're always aura-farming: https://youtu.be/aAI4Zm1t78U In this video, Kujees has embraced the idea of a luxury-focused mafia lifestyle--funded entirely by legitimate enterprises, we assume--with a night out on the town that's full of upscale vehicles, mob-boss aesthetics, and a side of chaos: https://youtu.be/dS7etB-V4hw Not content to slip under the radar of the law, Angelo Valentino has adopted the Martin Scorsese method of bullets, swears, and stylish jump-cuts: https://youtu.be/9nFJ5nvxnjg And one player is pretty much just recreating scenes from The Godfather at this point. Leave the gun, take the cannoli: https://twitter.com/SynthPota
-
-### The Best Co-Op Games Of 2026 According To Metacritic
-Fri, 18 Dec 2026 17:00:30 +0000 — https://www.gamespot.com/articles/the-best-co-op-games-of-2026-according-to-metacritic/
-
-Video games have made for some of the best social experiences for decades, and in 2026, grabbing a controller and a friend for some high-resolution chaos felt better than ever. Looking back at the year in co-op games, several trends have emerged. For starters, there was heavy reliance on upgrades, ports, and 1.0 graduations, as roughly half of the highest-rated co-op experiences aren't brand-new standalone releases. Instead, enhanced versions of Super Mario Bros. Wonder, Elden Ring, Ghost of Yotei, and Pikmin 4 have popped up, while games like Enshrouded, Valheim, and Mycopunk left early access. More Metacritic lists Best RPGs of 2026 Best Shooter Games of 2026 Best Xbox Games of 2026 Best PS5 Games of 2026 Best Nintendo Switch Games of 2026 Best PC Games of 2026 The Switch 2 continues to create a third space with waves of local and wireless co-op titles, bundled multiplayer expansions, and portable ports of massive action-RPGs, accounting for a sizable share of the year's top co-op scores. After years of online-only multiplayer dominance, several standout 2026 titles deliberately prioritized couch co-op, and several of the year's highest-rated co-op games are actually single-player titles with strong co-op modes. Nostalgia and franchise revivals also carry significant weight on this list, with the top scores being split across series like Gears of War, Ace Combat, and classic re-releases. Here's a closer look at 2026's best co-op experiences. Big Walk https://www.youtube.com
-
-### 007 First Light Studio Embraces AI For Workflows, But Stresses Importance Of Humanity In Making Games
-Fri, 18 Dec 2026 16:40:02 +0000 — https://www.gamespot.com/articles/007-first-light-studio-embraces-ai-for-workflows-but-stresses-importance-of-humanity-in-making-games/
-
-007 First Light used "zero AI," but developer IO Interactive is interested in using the technology to improve workflows to make games more efficiently, according to IO CEO Hakan Abrak. He told IGN that First Light was "completely done without AI." At the same time, Abrak said it's "difficult to underestimate or ignore the boosts for workflows" of using artificial intelligence systems in some ways. "This is something we continuously talk about internally. We are R&Ding a lot of workflows and figuring out how we can boost some workflows, but it's extremely important for us that everything we do is with a soul and is original," Abrak said. https://www.youtube.com/watch?v=6F0U-Avxfu0 He went on to say that IO, as a company, is imbued with "nerve," "soul," and "humanity," and its games will always strive for this essence. "So I think if you're going to use AI to boost workflows and whatnot, it's still going to be very important for us that it's [made] with a human heart,” he said. IO has multiple new projects currently in development, including a 007 First Light sequel and a fantasy game. Earlier this year, IO laid off staff in the wake of losing the support of an external partner for the fantasy game , though the developer remains committed to releasing the game one day. IO's new 007 game is not connected to the upcoming James Bond film starring Robert Pattinson.
-
-### 007 First Light Sequel Not Connected At All To New Robert Pattinson James Bond Movie
-Fri, 18 Dec 2026 16:18:46 +0000 — https://www.gamespot.com/articles/007-first-light-sequel-not-connected-at-all-to-new-robert-pattinson-james-bond-movie/
-
-The newly announced 007 First Light sequel from IO Interactive and Amazon MGM Studios is not connected to the upcoming James Bond movie starring Robert Pattinson . IO boss Hakan Abrak said in an interview IO's game and Denis Villeneuve's movie are "two completely different things." Abrak told Variety that he believes Pattinson is an "amazing choice" for Bond and that he's excited by Villeneuve directing. "I am confident that they are going to knock it out of the ballpark," Abrak said. However, IO's James Bond game is "Bond for the gamers," so it's a different thing. Similarly, the Tomb Raider TV show for Prime Video is also not connected directly to Amazon's upcoming Tomb Raider video games, Legacy of Atlantis and Catalyst . For IO's First Light sequel, Abrak said, "We want all the crumbs and all the things we kind of put forward that could--some people died, some people survived--some of these things that are pointing towards potential future plots and story points when the first one ended," he said. "So the idea for us is to continue the story." In First Light, James Bond "encountered the harsh world of espionage," and the goal with the second game is to "see how he evolves." "Maybe things are going to get even harder. So it’s going to be very, very exciting to see how he still keeps his north star and his inner values intact," Abrak said. Also in the interview, Abrak said IO making the First Light sequel "in close collaboration with Amazon" and the two companies are "havin
 
 ## Rock Paper Shotgun
 
@@ -353,14 +290,4 @@ Today's door isn't a door. It's a cocoon, and you're on the inside. Synthsilk th
 Sat, 19 Dec 2026 08:00:00 +0000 — https://www.rockpapershotgun.com/what-are-we-all-playing-this-weekend-413
 
 Things are winding down for the holiday break here in the Treehouse. Most of the team finished for the holidays yesterday, packing up their suitcases with gaming-related knick knacks and heading out into the cold winter winds to spend time with their "loved ones". Those of us that are left will keep the fires stoked until Christmas Eve and then we're closing the shutters until January 4th. There will still be scheduled articles going out over the holidays. Everyone's been hard at work putting together their selection boxes, picking their most anticipated games for new year year, and the RPS 100: Reader Edition will start going up on Boxing Day. There may even be a Christmas cracker or two&hellip; But, while we may be away, we've also prepared 'What are we all playing this weekend?' posts to go out over the break. (Last year, I only put up the one for the holidays without realising it meant there was nowhere for you all to share what you were up to with each other.) I hope you all have a wonderful Christmas and find ways to relax in what can also be quite a stressful time of year. Read more
-
-### Rand Miller is leaving Cyan Worlds, after 40 years - he will be Myst
-Fri, 18 Dec 2026 17:47:40 +0000 — https://www.rockpapershotgun.com/rand-miller-is-leaving-cyan-worlds-after-40-years-he-will-be-myst
-
-Original Myst co-creator Rand Miller is retiring from Cyan Worlds, 40 years after the company's founding, and around 25 years after The Sims finally broke Myst's record as the best-selling PC game ever. His last day will be 1st January 2027, with Hannah Gamiel succeeding him as chief executive officer, and Eric A. Anderson taking on the mantle of chief creative officer. Read more
-
-### Hooded Horse release new trailer for long-awaited space RTS Falling Frontier, with the devs now working on a demo after a "huge and productive" 2026
-Fri, 18 Dec 2026 16:37:40 +0000 — https://www.rockpapershotgun.com/hooded-horse-release-new-trailer-for-long-awaited-space-rts-falling-frontier-with-the-devs-now-working-on-a-demo-after-a-very-productive-2026
-
-Of all the many strategy games massing in the gravity well of publishers Hooded Horse, Falling Frontier is the most alluring&hellip; and the most frustrating, because it's been six years since Australian developer Stutter Fox announced it, and we still don't have a firm release date. It's an interplanetary RTS with a tactical dollop of simulated physics, sexy camera zoom, and a thoughtful emphasis on reconnaissance. It seems very systems-heavy. Shots may richochet from hulls, for example, striking other vessels. You can hide entire fleets behind moons, ambushing the enemy's supply lines. You can use gas giants to mask your heat signature. Or so we have long been told. Once due for release in 2022, the game has been pushed back repeatedly. Last November, Stutter Fox and Hooded Horse said it would arrive in 2026, but yeah, that's not happening anymore, although studio founder Todd D'Arcy says it's been a "huge and productive year". Apparently, the game's procedural worlds are "200 times" larger now. I'm not sure they get credit for that: this is an outer space game, right? Isn't it just a question of moving the planets further apart? Anyway: here's a new trailer, to put some vim back in your warp drive. Read more
 

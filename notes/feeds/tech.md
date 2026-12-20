@@ -1,4 +1,4 @@
-# Tech — harvested 2026-12-20T15:50:08.796Z
+# Tech — harvested 2026-12-20T20:17:17.983Z
 
 ## Ars Technica
 
@@ -42,27 +42,12 @@ Fri, 18 Dec 2026 20:48:59 +0000 — https://arstechnica.com/gadgets/2026/12/stat
 
 According to an internal memo obtained by Reuters on Thursday , the US State Department has taken some of its systems offline after an undisclosed "potential security incident." The memo confirms that an investigation by the department's Cyber Incident Response Team is ongoing. An updated Reuters report says affected systems are expected to stay offline during the investigation and remediation process. In response to the Reuters report, a State Department spokesperson told ABC News that the department was "extremely aggressive in patching and implementing additional security measures which protected Department information," following the NemesIIS disclosure. According to an official familiar with the matter, there have been no major operational impacts as a result of the shutdown, and it does not appear that any data was improperly accessed. The State Department has not confirmed whether the incident is related to the NemesIIS finding or whether any intrusion occurred. The agency has not commented on which systems were taken down or when they might be back online. Read full article Comments ]]>
 
-### Foxfire is the key to this wooden necklace s green glow
-Fri, 18 Dec 2026 19:40:03 +0000 — https://arstechnica.com/science/2026/12/this-green-glowing-necklace-is-made-from-bioluminescent-wood/
-
-Aristotle recorded the earliest known observation of the foxfire phenomenon—the bioluminescent glow produced by certain species of fungi glomming onto decaying wood—around 382 BCE, referring to a light that was cold to the touch. Swiss scientists have developed a special biohybrid glowing wood that exploits the foxfire effect, even fashioning a simple necklace out of the wood, according to a new paper published in the journal Matter & Light. This latest work builds upon a 2024 study that incubated balsa wood with the white-rot fungus Desarmillaria tabescens to produce bioluminescence. For the new work, the authors selected four wood species with different lignin composition, wood density, cellular architecture, and moisture retention: European ash, European beech, Norway maple, and Scots pine. They then infected blocks of each wood species with D. tabescens , which branched and proliferated deep inside the wood blocks. It took a few months for bioluminescence to emerge, with each type of wood reaching maximum brightness within three to four months. "If you see it live, it's very mystic," said co-author Francis Schwarze of the Empa Research Institute in Switzerland. "Under the right conditions, the glow can last years." But the same phenomenon giving rise to bioluminescence—fungi feasting on wood—comes with a cost: the wood blocks lost mass and became weaker over time due to the fungal feeding frenzy. Beechwood lost the most mass, while pine lost the least. Read full article C
-
-### Dozens of ICE critics may be unmasked as judge declines to block data demands
-Fri, 18 Dec 2026 18:41:54 +0000 — https://arstechnica.com/tech-policy/2026/12/dozens-of-ice-critics-may-be-unmasked-as-judge-declines-to-block-data-demands/
-
-The Trump administration appears close to unmasking dozens, if not hundreds, of anonymous ICE critics online, the American Civil Liberties Union warned Thursday. In November, four social media users filed a proposed class action , alleging that Trump-appointed officials at the Department of Justice and Department of Homeland Security were abusing grand jury subpoenas to retaliate against ICE protestors. Documents showed officials cited posts criticizing ICE when demanding real names of social media users as part of a supposed criminal investigation into threats of violence against ICE. Allegedly, the government’s ultimate goal is to force Bluesky, X, and Meta to regularly expose users and help compile an ICE “agitator” watchlist . Read full article Comments ]]>
-
-### Drone swarm talks like dolphins to hide military comms while hunting subs
-Fri, 18 Dec 2026 17:59:32 +0000 — https://arstechnica.com/ai/2026/12/drone-swarm-talks-like-dolphins-to-hide-military-comms-while-hunting-subs/
-
-Underwater drone swarms capable of mimicking dolphin communication could begin patrolling subsea cables near Europe in 2027 while keeping an eye out for lurking military submarines and explosive naval mines. The Greyshark autonomous underwater vehicle , designed for stealthy surveillance missions, was developed by Euroatlas, a Bremen-based defense technology company in Germany, in partnership with the Berlin-based company EvoLogics . First customers include two unnamed European governments, which are expecting their first Greyshark deliveries before the end of 2026. “When they communicate between themselves, they don't reveal their position, and that's very important if you perform an anti-submarine warfare operation,” Verineia Codrean, chief strategy and partnerships officer at Euroatlas, told Ars. “If they communicate in a swarm, then that is an encrypted language that is mimicking the dolphin language, so it is not divulging where they are or what they found.” Read full article Comments ]]>
-
-### Reminder: Donate to win swag in our annual Charity Drive sweepstakes
-Fri, 18 Dec 2026 17:45:32 +0000 — https://arstechnica.com/gaming/2026/12/reminder-donate-to-win-swag-in-our-annual-charity-drive-sweepstakes-20/
-
-If you've been too busy to join this year's Ars Technica Charity Drive sweepstakes , don't worry. You still have time to donate to a good cause and get a chance to win your share of nearly $4,000 worth of swag (no purchase necessary to win). In the first few days of this year's drive, over 100 readers have contributed over $14,000 to either the Electronic Frontier Foundation or Child's Play as part of the charity drive (the EFF has a roughly 60/40 donation lead at the moment). That's a long way from 2020's record haul of over $58,000 , but there's still plenty of time until the Charity Drive wraps up on Monday, January 4, 2027. That doesn't mean you should put your donation off, though. Do yourself and the charities involved a favor and give now while you're thinking about it. Read full article Comments ]]>
-
 ## The Verge
+
+### The Verge’s 2026 holiday gift guide
+2026-12-20T13:00:00-05:00 — https://www.theverge.com/gadgets/1026041/holiday-gift-guide-2026
+
+Gift-giving isn't just about grabbing something solid under a determined spending limit. It's an expression of love, a way to show someone how well you really know them. That doesn't mean you have to do it all on your own, though. Sometimes you just need a push in the right direction to get things rolling. Open this post in the browser to view the embed. This year, we spent hours collecting our favorites to help you get ahead of your holiday shopping. This list has everything: minimalist smart rings , Play-Doh flowers , slick beat machines - you name it. Whatever your needs, no matter how demanding the recipient, you'll find something exceptio … Read the full story at The Verge. ]]>
 
 ### Sonos’ original Ace headphones are a great buy at $120 off
 2026-12-20T09:00:00-05:00 — https://www.theverge.com/gadgets/1059387/sonos-ace-noise-canceling-headphones-holiday-2026-deal-sale
@@ -109,12 +94,42 @@ Finding your name in a TV’s firmware is a surprising occurrence. | Image: Rtin
 
 Hi, friends! Welcome to Installer No. 156, your guide to the best and Verge -iest stuff in the world. (If you're new here, welcome, stay warm, and also you can read all the old editions at the Installer homepage .) This week, I've been reading about Mira Murati and AI computers and professional stone skimmers , watching Gary Gulman's excellent new stand-up special , becoming surprisingly emotional at an XKCD comic , turning my Xteink reader into an MP3 player with Crossfade , listening to ProPublica's excellent Paper Trail podcast, wondering how in the world to pronounce Arqorem , and once again getting dangerously close to buying an iPhone Duo . … Read the full story at The Verge. ]]>
 
-### Linux app support fixes one of the Googlebooks’ biggest problems
-2026-12-18T18:47:42-05:00 — https://www.theverge.com/gadgets/1059753/googlebooks-linux-chrome-apps-lab
-
-Googlebooks finally have something they should have launched with: a full desktop version of Chrome. When we tested the first handful of Googlebooks earlier this year, they were limited to mobile browsers. The version of Chrome for Android that they shipped with had support for extensions, but lacked other important desktop features, like the option to have multiple Chrome profiles. With yesterday's release of Apps Lab , there's finally a solution to that. I'm writing this on the Asus Googlebook 14, using the Linux version of Chrome, complete with my personal and work profiles, all my usual extensions, and the desktop-style new tab page and … Read the full story at The Verge. ]]>
-
 ## Tom's Hardware
+
+### XGIMI built a laser engraver with a projector inside
+Sun, 20 Dec 2026 20:00:00 +0000 — https://www.tomshardware.com/maker-stem/xgimi-built-a-laser-engraver-with-a-projector-inside-dual-60w-makezen-laser-ditches-vague-red-dots-debuts-at-ces-2027
+
+A company that makes home theater projectors is trying its hand at MOPA and diode lasers. Sounds weird? Not really. XGIMI is an expert at crafting light sources and says it will expand from projecting home entertainment to projecting creativity. The company had noticed customers were using its projectors to help with image positioning and would use pencils to trace images onto project surfaces before setting out to cut or engrave them. The new MakeZen laser , a dual 60W MOPA and 60W diode laser, solves the positioning problem. Instead of relying on vague red dots or a faint red framing rectangle, this laser has a built-in projector to give a clear image of your project on the material before you hit send. The galvo laser will feature a roomy 305 x 305 mm work area inside a large safety enclosure, making this a Class 1 laser that doesn’t require additional safety goggles. Its 60W MOPA can etch, carve, and color-engrave metals. Since MOPA lasers are primarily tuned to work with metals and plastic, dual-laser machines are often paired with a less powerful diode to handle organic materials like paper, wood, or leather. MakeZen is doubling down with a 60W diode, which should be able to easily slice rather thick chunks of wood. The machine will have a “full-area” autofocus to adjust the focal distance across irregularly shaped materials or jobs with multiple workpieces that are not the same size and height. This could be a game changer, as many lasers need to lock in on a single fo
+
+### Axiloop MC8 hands-on — $1,499 eight-tool Klipper 3D printer undercuts Bambu Lab's H3C by $1,000
+Sun, 20 Dec 2026 19:00:00 +0000 — https://www.tomshardware.com/3d-printing/axiloop-mc8-hands-on-usd1-499-eight-tool-klipper-3d-printer-undercuts-bambu-labs-h3c-by-usd1-000
+
+I first ran into the Axiloop at Formnext 2026 where it was one of many new tool changers hitting the market this year. Its eight tool heads combined with a fully enclosed 300 x 300 x 300 mm build volume and a Kickstarter launch price of $1,499 make the Axiloop MC8 Pro a tantalizing bargain. Tom’s Hardware was invited to check out the Axiloop MC8, but was unexpectedly shipped a very early “alpha” dev unit. For that reason, I can not give you a full review of the Axiloop – the machine you see on my counter is lacking not only the Pro enclosure, but also the automatic filament feeders. I’m also told the motors will be swapped out for improved parts, a larger touch screen is on order, and AI monitoring will be switched on once the system comes online. What I can show you is more of a preview of what we can expect from the Kickstarter. At the time of writing, this machine has 463 backers, with over $726,684 in pledged funding. The Kickstarter will end Dec. 27. Units are scheduled to ship in March. Kickstarter Promises The Kickstarter campaign promises “near-zero waste switching,” which is true. This is a tool changer, and like any other tool changer, each spool has a dedicated filament path and nozzle. When compared to a single-nozzle 3D printer, the Axiloop reduces waste by an amazing amount. But so do tool changers from Bambu, Snapmaker, Prusa, Creality, and Flashforge. If you’re curious, you can find out how we rank our favorite multicolor machines on our list of Best Multicolo
+
+### US blacklists three Nvidia-backed Japanese AI firms for chip smuggling, adds them to Entity List
+Sun, 20 Dec 2026 16:31:45 +0000 — https://www.tomshardware.com/tech-industry/policy/us-blacklists-three-nvidia-backed-japanese-ai-firms-for-chip-smuggling-adds-them-to-entity-list-move-comes-amid-scrutiny-of-nvidia-commerce-sec-lutnick-for-chip-smuggling
+
+Ubitus, Visual Technology, and NHP Solution, Japanese AI firms based in Tokyo, have just been added by the U.S. Department of Commerce to its Entity List, meaning they could no longer easily acquire controlled technologies like the highly coveted Nvidia B300 chips. The three companies are part of the larger batch of 47 entities added to the Washington blacklist, reports NHK World-Japan . The agency says that the companies have been involved in AI chip diversion, although it did not disclose which transactions or where the alleged AI chip shipments eventually ended up. The move comes a day after Commerce Sec. Howard Lutnick’s intense three-hour session in front of the Senate Banking Committee, where he was accused of not adding companies to the Entity List for 13 months — the longest time that it wasn’t updated since 2008. It also called on several Nvidia board members to testify publicly, asking them to confirm their appearance before committee by the end of the year. Visual Technology and NHP Solution build AI servers, HPC systems and their underlying infrastructure, while Ubitus offers cloud services such as AI processing and GPU infrastructure. Ubitus received an investment from Nvidia in 2024 and was also awarded a grant by the Japanese Ministry of Economy, Trade, and Industry to build a data center in Maizuru, Kyoto Prefecture using Nvidia chips. This isn’t the first time that Japan was involved in AI chip smuggling activities, with Taiwanese prosecutors revealing in the
+
+### New PC power supplies include a built-in battery to keep your PC running during outages and blackouts
+Sun, 20 Dec 2026 16:25:00 +0000 — https://www.tomshardware.com/pc-components/power-supplies/new-pc-power-supplies-include-a-built-in-battery-to-keep-your-pc-running-during-outages-and-blackouts-65w-usb-pd-port-keeps-your-display-on-during-blackouts-batteries-can-keep-a-550w-system-running-an-extra-10-minutes-after-the-lights-go-out
+
+Taiwanese power supply specialist FSP has released a new range of PC PSUs designed to keep your desktop running after a power outage or blackout. The EnerXCube 450-M and EnerXCube 550-M look like traditional ATX PSUs but include a 15.2Wh LiFePO4 battery backup. Product data sheets indicate these battery cells could keep a PC system consuming 550W running for another 10 minutes (or for much longer in lighter workloads). That’s surely enough for you to save work and safely shut down and wait for resumption of service. FSP cheekily suggests our golden AI age is one of the reasons that EnerXCube PSUs exist. Power systems with battery backup (BBU) and solutions like uninterruptable power supplies (UPS) are increasingly essential due to “the rapid development of artificial intelligence computing power, frequent extreme weather events, and increasingly severe challenges from insufficient power grid resilience in various countries,” says the firm’s press release. Why not use a UPS instead, if you are in an area with unstable or intermittent power? FSP reckons the all-in-one EnerXCube 450-M and 550-M solutions cut down on installation space, complexity, and offer efficient pure DC backup. FPS claims its DC/DC tech also works “achieving zero-millisecond, zero-interruption switching.” Some thought has been put into this PSU design, which also features a 65W USB PD power port. That’s been integrated to simultaneously drive a display during power outages. FSP chose LiFePO4 rechargable cel
+
+### Get 70% off Meshy 7.5 — create detailed 3D game models that go easy on your GPU
+Sun, 20 Dec 2026 16:15:00 +0000 — https://www.tomshardware.com/software/get-70-percent-off-meshy-7-5-create-detailed-3d-game-models-that-go-easy-on-your-gpu
+
+Detailed 3D models look amazing in games, but your graphics card has to render every single one of them. Meshy 7.5, the newest version of Meshy's AI 3D model generation, tackles that problem, and you can get 70% off your first month with the exclusive Tom's Hardware code TOMESHY70 . That brings the Pro plan from $20 down to just $6. Check out the Meshy 7.5 deal on Meshy The biggest addition to Meshy 7.5 is the Add Low-Poly feature, which lets a single generation deliver two versions of the same object to the user. They get the full-detail model and a lightweight variant that is built specifically for games. Meshy says the whole process takes less than two minutes. It may not sound like a big deal, but it is a feature that benefits game creators. 3D models are made of many polygons, and more detail means more work for your graphics card. Meshy's lightweight version has about 2% of the full-detail model's polygons, or roughly 50X fewer, so the rendering workload is lighter. It looks almost the same under lighting because the AI model paints detail onto the lightweight surface. Game creators used to do this by hand in software such as Blender. However, Meshy 7.5 changes that. You get a full-detail model and a lightweight version from a single generation with Meshy 7.5. Use code TOMESHY70 to get 70% off for the first month. View Deal Meshy also has a free holiday extra for all. The Christmas Game Party event lets users claim a holiday game starring their own photo. The exclusive 
+
+### Ukraine airdrops explosive ground robots from aerial drones to blow up Russian dugouts
+Sun, 20 Dec 2026 16:05:00 +0000 — https://www.tomshardware.com/tech-industry/drones/ukraine-airdrops-explosive-ground-robots-from-aerial-drones-to-blow-up-russian-dugouts-10-month-operation-whale-recaptures-over-300-square-miles-across-a-45-mile-frontline
+
+Ukrainian forces have started using airborne drones to deploy ground-based attack drones to destroy Russian emplacements. United24 Media reports that the country used this technique during Operation Whale, a ten-month counteroffensive that started in late January and resulted in Ukraine recapturing over 300 square miles of territory from Russian invaders across an approximately 45-mile frontline. Russia’s invasion of its smaller neighbor saw the widespread use of small- and medium-sized drones in active combat, with both sides developing new drone-warfare techniques to counter the other. We’ve seen several innovations, like the first deployments of fiber-optic drones to combat radio jamming and interference, Ukraine’s use of “flying modems” after its Starlink receivers were limited from offensive operations, and the use of a heavy-lift hexacopter to evacuate a battlefield casualty. Although drones have long been used for ground-attack missions, including dropping small explosives on exposed positions, the noise from their engines or motors and propellers means that the targets could hear them and take cover before getting hit. Defending forces could also shoot at incoming drones and destroy some of the attacking units. This technique instead lets airborne drones drop their payload at a distance, allowing ground units to deploy much faster and bypass obstacles. The presumably quieter and potentially smaller ground units would then cover the final stretch to the target on tires
+
+### be quiet! Dark Power Pro 14 IO 1600W power supply review: Pricey, but reasonable for its class
+Sun, 20 Dec 2026 16:00:00 +0000 — https://www.tomshardware.com/pc-components/power-supplies/be-quiet-dark-power-pro-14-io-1600w-power-supply-review
+
+be quiet! is the PC components brand of Listan GmbH, a company based in Glinde, just outside of Hamburg, and it has been around since 2002. The brand was born out of power supplies designed around a single idea: low noise, and only later expanded into CPU coolers and fans in 2008, cases in 2014, and liquid coolers shortly after that. Like nearly every PSU brand in the market, be quiet! does not manufacture its own units. The products are designed and specified in Germany and then built by OEM partners, and the Dark Power Pro series has long been the showcase of what the company can do when cost is not the primary concern. We take a closer look at the Dark Power Pro 14 IO to see if it deserves a spot in our best power supplies list. It is the newest flagship series, offered in 1300W and 1600W versions. It is the first be quiet! power supply family that works with the company's IO Center software. The platform is built by Channel Well Technology (CWT). It is fully compliant with the ATX 3.1 design guide, and the 1600W version comes with two native 12V-2x6 connectors. It is certified 80 PLUS Titanium by CLEAResult, while Cybenetics rates it Titanium at 115 VAC and Platinum at 230 VAC, with an A noise rating at both input voltages. The unit we are reviewing here targets the very top of the market, meaning workstations and high end gaming systems with the most power hungry graphics cards available. It is backed by a ten-year warranty and retails for $480, which places it firmly in
 
 ### EFF blocks Google Search AI overviews with an open-source, human-made browser extension
 Sun, 20 Dec 2026 15:45:00 +0000 — https://www.tomshardware.com/tech-industry/artificial-intelligence/eff-blocks-google-search-ai-overviews-with-an-open-source-human-made-browser-extension-just-the-links-runs-in-all-major-browsers-and-doesnt-ruin-the-search-results
@@ -141,42 +156,17 @@ Sun, 20 Dec 2026 14:30:00 +0000 — https://www.tomshardware.com/video-games/pc-
 
 Diagnosing in-game frame spikes takes more time and effort than it should, even with tools like PresentMon. Now, a new open-source tool called Stuttometer flips the diagnostic process on its head with real-time micro-stutter, frame pacing, and audio-glitch diagnosis for Windows 10 and Windows 11 . Stuttometer runs in the background, utilizing just 23-24MB of RAM in CLI mode, and writes stutter events into structured JSON reports that list which background tasks or drivers may be responsible for the issue. Plus, Stuttometer observes and captures activity through Windows ETW without DLL injection or custom kernel drivers; it appears to be safe for anti-cheat in online games. Stuttometer runs a rolling "flight recorder" in memory, using 48-50MB of RAM in GUI mode or the aforementioned 24MB in CLI. When it detects a frame spike, compositor glitch, or other issues, it freezes a 280 ms capture window around the event and checks for any system activity or background tasks that may correlate with it. These activities and background tasks are compiled into a JSON report and ranked by probable cause, meaning that gamers can quickly identify and fix whatever problem they're experiencing (after checking whether a problem is actually fixable, of course, as some things are not). Stuttometer detecting frame spikes in Cyberpunk2077. (Image credit: Github / xdr0p ) The open-source tool's passive workflow is a far cry from recording a full system trace with WPR (xperf), reading through a multi
 
-### Redditor says a stranger keeps remotely hijacking their 3D printer, starting rogue Christmas prints
-Sun, 20 Dec 2026 14:00:00 +0000 — https://www.tomshardware.com/3d-printing/redditor-says-a-stranger-keeps-hijacking-their-3d-printer-creality-k2-combo-factory-reset-fails-to-stop-rogue-christmas-prints-blocking-alibaba-cloud-buys-eight-quiet-hours
-
-A Redditor with a rogue Creality K2 Combo asked for tech help yesterday on r/Creality , claiming a mysterious outsider was hijacking their machine. The K2 was purchased new from Costco, which only started selling 3D printers this summer. The user explained this was their first 3D printer, and they were scared to switch it back on after someone remotely canceled their print job and sent a print of knitted Christmas decor, which attempted to print in the middle of the previous print on the build plate. They changed the Creality Cloud password and performed a factory reset, but the machine was hacked again. The user’s partner later checked the Wi-Fi traffic and found the machine was communicating with Alibaba Cloud. Access was blocked, and the printer went a full eight hours without another incident, though it’s unclear if this was the actual source of the problem. “I bought my printer 2 months ago NIB from Costco. It's been smooth sailing all along until this week. Suddenly, I keep having to log back into my printer. Models I've never downloaded are appearing in my local files. I'll be halfway through a big print and find someone else has canceled it mid-print, and the machine is beeping and loudly colliding with my half-finished model because the machine is trying to do its pre-print calibration and leveling. It's happened twice in the past three days.” [Haas] Stranger is stealing my K2 from r/Creality The user asked the community if it was possible for someone to log onto the
-
-### Drones achieved 12-hour flight time using ground-based 225W laser power
-Sun, 20 Dec 2026 13:40:00 +0000 — https://www.tomshardware.com/tech-industry/drones/drones-achieved-12-hour-flight-time-using-ground-based-225w-laser-power-japanese-startup-solanika-demonstrated-world-record-flight-endurance-feat-earlier-this-month
-
-Japanese startup SolaNika has claimed a 'world record' flight endurance feat, with its electric drones remaining airborne for 12 hours straight [machine translation]. While the drones only had small capacity batteries, they took power from an energy-receiving panel mounted below them, targeted by a precision tracked laser. SolaNika’s demonstration , while impressive, took place within certain constraints. Notably, the demos were completed in a large tunnel, with drones flying at a modest range of between 330 and 500 feet (100m and 150m). “This is the world's first public demonstration of maintaining continuous flight for more than 12 hours using only a laser power supply from a point more than 100m away to a drone whose distance between the transmitting and receiving light sources changes during flight,” boasted a press release from SolaNika, published on Friday. Prior public R&D of laser wireless power drones has been limited to long-duration at very close range (approx 30ft or so) and over shorter durations. This makes the R&D efforts of the 12-person SolaNika, only established in May 2025, all the more impressive. These laser-powered drones were demonstrated twice this month. At the beginning of December, long-duration flights were completed for SolaNika’s own research and development purposes. On December 17, the firm asked approximately 30 people from government agencies, investors, and businesses to visit the tunnel site for a public demonstration. SolaNika SolaNika The
-
-### MSI’s Doctor Doom RTX 5070 hits the U.S. at $939.99 — just $10 more than the standard Ventus 2X OC, with a 12 cm Doom figure included
-Sun, 20 Dec 2026 13:10:00 +0000 — https://www.tomshardware.com/pc-components/gpus/msis-doctor-doom-rtx-5070-hits-the-u-s-at-usd939-99-just-usd10-more-than-the-standard-ventus-2x-oc-with-a-12-cm-doom-figure-included
-
-Newegg is now selling MSI's GeForce RTX 5070 12G Doctor Doom Edition OC graphics card for $939.99 . It features a Doctor Doom-themed design with a black shroud, green fan blades, and a matching metallic green backplate. A 12 cm Doctor Doom figure is included. Buy the GeForce RTX 5070 12G Doctor Doom Edition OC at Newegg MSI partnered with Marvel Studios to make the GeForce RTX 5070 12G Doctor Doom Edition OC to tie in with the recently launched Avengers: Doomsday movie. MSI launched the graphics card in Taiwan on December 16, two days before the blockbuster movie, but it has finally arrived in the U.S. market thanks to Newegg. MSI's tie-in graphics cards with films typically launch in select regions and in limited quantities, so the U.S. launch of the GeForce RTX 5070 12G Doctor Doom Edition OC is notable. Under the black-and-green paint is a standard GeForce RTX 5070 , currently one of the best graphics cards . At the end of the day, you still get the GB205 Blackwell chip with 61,440 CUDA cores and 12GB of 28 Gbps GDDR7 memory on a 192-bit memory bus for 672 GB/s of memory bandwidth. The GeForce RTX 5070 delivers great gaming performance at 1080p (1920x1080) and 1440p (2560x1440) with some compromises in image quality. The GeForce RTX 5070 12G Doctor Doom Edition OC matches every specification of MSI's value-focused GeForce RTX 5070 12G Ventus 2X OC. They share the same clock speeds, 250W power rating, single 16-pin power connector, and dimensions (9.3 x 5.0 x 2.0 inches). H
-
-### AMD runs DeepSeek’s 763-billion-parameter AI model on a single 192GB Ryzen chip
-Sun, 20 Dec 2026 12:50:00 +0000 — https://www.tomshardware.com/tech-industry/artificial-intelligence/amd-runs-deepseeks-massive-763-billion-parameter-flash-ai-model-on-a-single-192gb-ryzen-chip-by-keeping-a-135gb-lookup-table-on-the-ssd-hits-up-to-32-tokens-per-second-with-a-drafter
-
-AMD has announced support for DeepSeek’s newest 763-billion-parameter V4.1 Flash AI model on PCs with its Ryzen AI Max PRO 400 chips. These chips, when configured with the maximum 192GB of unified memory shared by the CPU and GPU, can operate the model at lower precision with the 135GB lookup table offloaded to an NVMe SSD. Performance, at up to 32 tokens per second with a drafter model in AMD’s own test on a single Ryzen AI Max+ PRO 495, is satisfactory to run this open model at home. The main part of V4.1 Flash is a 552-billion-parameter mixture-of-experts (MoE) model, which splits into many small specialists, or experts, only a few of which are needed for work on any one token, that is, a word or part of one. In this case, about 8 billion parameters are used while reading a prompt and 16 billion while writing. After that is the Engram table, at 196 billion parameters, which stores learned values that the model can look up from the last few tokens of text, saving compute. Each token only needs a few rows, so the table can be stored on an SSD, which is slower than system RAM and VRAM. This offloading is a key part of making such a large model work on limited hardware. The last part is the 14-billion-parameter drafter, which is a small helper model that guesses the next few tokens. The larger model then checks those guesses in a single pass, which saves time and increases the token rate. (Image credit: AMD) AMD used a compressed 2-bit version of the model with the help of Uns
-
-### Students use a robotic arm controlling a mouse to play an aim trainer
-Sun, 20 Dec 2026 12:30:00 +0000 — https://www.tomshardware.com/tech-industry/robotics/students-make-a-robotic-arm-control-a-mouse-to-play-an-aim-trainer-open-source-so-101-hits-100-percent-accuracy-and-beats-its-creators-without-ai
-
-Students at the University of Texas at Dallas built a robotic arm for an aim-training game. The project uses computer vision and some code to make the robot move the mouse to the targets. The project is part of the robotics class in the Intelligent Robotics and Vision Lab, led by former Nvidia research scientist Yu Xiang, which focuses on AI-driven robotics. The students, Harsha Addagada, Joshua Cabebe, Natiq Ghafoor, and Varun Mange, known as Team 11 in the CS6341 Fall 2026 class, are the ones responsible for the creation. In their presentation , they showcase an SO-101 robotic arm playing Gridshot , an aim training task in Aim Crane presumably inspired by the Aimlabs Gridshot task. The SO-101 is an open-source 6-degree-of-freedom arm that only costs about $200 and is meant for Hugging Face’s LeRobot ecosystem. Their professor, Yu Xiang, posted their work on X, showing the robotic arm in action. It’s clamped to a table with a 3D-printed mouse holder and a finger to click the left mouse button. While slow, the robot manages target acquisition, moves to the target, micro-corrects, and clicks. It takes its time, taking 629ms per target, but it achieved 100% accuracy. However, the code guarantees this, as the near-pixel-perfect computer vision won’t click until the crosshair and target are centered. Students built a $200 robot arm that physically moves a computer mouse instead of running software.While everyone argues about virtual computer-use agents, students in @YuXiang_IRVL'
-
-### Flipper Zero used as a live GPU monitor to monitor stats
-Sun, 20 Dec 2026 12:25:00 +0000 — https://www.tomshardware.com/pc-components/gpus/flipper-zero-used-as-a-live-gpu-monitor-for-linux-users-the-handy-gadgets-display-can-toggle-between-stats-and-charts-for-up-to-four-gpus
-
-A popular pocket-sized hardware hacking and electronics multitool has been demonstrated working as a handy GPU monitoring gadget. Software engineer Juan Quirino (1quirino on GitHub) recently released flipper-nvtop under the permissive MIT license, and it delivers a "live nvtop-style GPU monitor on a Flipper Zero plugged into a Linux machine over USB." Its diminutive display can be used to monitor up to four GPUs, with the directional pad used to toggle through the stats and charts pages for each one. The Flipper Zero was designed for interacting with a diverse range of electronic gadgets and gizmos, so it isn't that surprising to see its use here. But there's something about it being used for GPU status monitoring that warms our hardware. Though this device gained a (sometimes undesirable) reputation for its hacking-friendly feature set, using it as a GPU status display is an undeniably white-hat application. In the GitHub readme, Quirino shares a brief video clip of the Flipper Zero with its scrolling live-update charts. The status screen provides the following live data, from top to bottom: Top line: GPU index, utilization %, temperature (C), power draw (W) Bars: UTL (GPU utilization), MEM (VRAM used / total), PWR (power draw / power limit) Footer: VRAM in GB (used/total), host CPU% and RAM% Bottom: 64-sample rolling GPU utilization sparkline (1 sample/sec) Using the Zero's controls, pushing lef/right on the pad cycles through your multiple GPUs , if you are lucky enough to
-
-### Unofficial GTA 6 Linux port clears 30 FPS
-Sun, 20 Dec 2026 12:10:00 +0000 — https://www.tomshardware.com/video-games/pc-gaming/unofficial-gta-6-linux-port-clears-30-fps-could-let-gamers-play-the-game-on-handhelds-before-the-official-rockstar-release-project-marked-97-2-percent-playable
-
-Despite Take-Two’s efforts to stop unofficial GTA VI PC ports , it seems one developer has managed to run the game on Linux at more than 30 fps. The PortWatch VI website , a community-run tracker that monitors various efforts, has put the PengVIn project in the top position, with a claimed 97.2% playable rating. About half of the testers achieved around 35 fps — although this isn’t a mind-blowing result, it should be good enough for casual gameplay. It has been tested on AMD GPUs, with Nvidia support reportedly coming later, but what’s more remarkable is that it’s built for Linux. The top tests we saw on the leaderboard all used desktop AMD GPUs, but because this build is designed to run on RDNA graphics, it could potentially run on AMD-powered handhelds, too. And because many of these units run Linux-based operating systems, intrepid gamers may try to play GTA VI on their handheld gaming PCs. The PengVIn Radicle Network page says that Windows is not and will not be supported. Other projects support both Windows and Linux, but their average frame rates haven’t exceeded 30 fps. A few other Windows-only projects have broken this milestone, but PengVIn still has the highest playable score. The next-ranked project behind it is vodka, which runs on both Windows and Linux and has a playable rating of 93.6%. After that, we have larp-more-better, which is only marked for Windows and Nvidia and also has a 93.6% playable rating. These two projects just have an average frame rate of 29.
-
 ## Phoronix
+
+### CXL 3.0 s Back-Invalidate "BI" & HDM-DB Features Ready For Linux 7.5
+Sun, 20 Dec 2026 15:02:14 -0500 — https://www.phoronix.com/news/CXL-3.0-Back-Invalidate-Linux
+
+The Compute Express Link (CXL) subsystem updates have been submitted ahead of the Linux 7.5 merge window with the most notable addition being CXL 3.0 Back-Invalidate support...
+
+### KSMBD Brings Some Very Nice Performance Improvements For Linux 7.5
+Sun, 20 Dec 2026 13:55:57 -0500 — https://www.phoronix.com/news/Linux-7.5-KSMBD
+
+For those making use of Linux's KSMBD as the in-kernel SMB/CIFS server implementation, in the new year with Linux 7.5 are some rather nice performance optimizations...
 
 ### Oxygen Labs Project Experimenting With New KDE Styling Concepts
 Sun, 20 Dec 2026 06:35:22 -0500 — https://www.phoronix.com/news/KDE-Oxygen-Labs-Styling
@@ -228,83 +218,116 @@ Sat, 19 Dec 2026 08:24:15 -0500 — https://www.phoronix.com/news/Linux-7.5-Btrf
 
 Btrfs continues seeing more performance improvements with the upstream Linux kernel. The upcoming Linux 7.5 merge window is set to land some more enhancements for delivering better Btrfs performance in 2027...
 
-### GNOME Settings Finally Has An Option For Setting Default Terminal
-Sat, 19 Dec 2026 06:10:26 -0500 — https://www.phoronix.com/news/GNOME-Settings-Default-Terminal
-
-A new feature for GNOME ahead of the holidays is that GNOME Settings finally allows changing the default terminal...
-
-### AMD Sends In Last Minute Fixes & New Hardware Updates For Linux 7.5
-Sat, 19 Dec 2026 06:02:00 -0500 — https://www.phoronix.com/news/Linux-7.5-Last-Minute-AMDGPU
-
-Earlier this month was the last planned AMDGPU and AMDKFD feature changes for Linux 7.5 with the Direct Rendering Manager cut-off of new material for the next kernel typically being around -rc6 of the current cycle. But for Linux 7.5, AMD is now trying to get some last minute changes into this next kernel version...
-
 ## The Register
 
-_Nothing in the last 48 hours._
+### Go vs. Rust: PlanetScale programmer helps you pick your poison
+Sun, 20 Dec 2026 13:30:00 +0000 — https://www.theregister.com/devops/2026/12/20/go-vs-rust-planetscale-programmer-helps-you-pick-your-poison/5317840
+
+Rewriting code is now relatively easy thanks to AI, and goodness knows there's no shortage of crappy software needing a refresh. So which language to use? Ahmed Darwich , a developer educator at the cloud database company PlanetScale, dissected both the Go and Rust programming languages to reveal their respective advantages and drawbacks. Each language has its place under the sun for very specific reasons, Darwich argued in a blog post . To illustrate, Darwich referenced Laravel PHP, which was recently ported into both a Rust version and, a day later, a Go variant . A subsequent Laravel Cloud benchmark showed Laravel Rust ran 18 times as fast as Laravel PHP, serving 1,774 requests per second, versus 97 requests per second. On the other hand, Go builds take only about a third of the time of Rust’s – 1 minute 4 seconds for Laravel Go vs. 3 minutes 1 second for Laravel Rust, the benchmark reported. “Performance improvements like that don't just happen. They come down to how each language compiles your code, manages memory, and handles concurrency,” Darwich wrote. TL;DR? Use Go for distributed networking services, and Rust for heavy computation with stingy SLAs (or if you need some downtime, which Rust’s long builds handily provide when the boss is looking). Build times or binary bloat Both Go and Rust are statically typed and compile code into native binaries, but their approaches to compilation differ considerably, Darwich explained. During compile time, Rust does a lot of upfr
+
+### Never-before-seen cyberweapon used in US water system attacks
+Sat, 19 Dec 2026 10:39:00 +0000 — https://www.theregister.com/security/2026/12/19/never-before-seen-cyberweapon-used-in-us-water-system-attacks/5317848
+
+The number of known malware strains designed to disrupt critical industrial systems hit double digits this year, with a newly discovered cyberweapon used in Iran-linked attacks on US water systems. Operational technology (OT) security firm Dragos spotted the tenth known strain of industrial control system (ICS) malware and named it Turntag. “Turntag can be used against all controllers, anywhere, indiscriminately, as long as they don't have security controls enabled, and it can be reached from the internet, which the ones that they targeted were,” Dragos’ adversary hunter Jay Deen told The Register . Deen focuses on Middle Eastern threat groups targeting OT infrastructure worldwide and describes Turntag as a relatively “low-sophistication” piece of malware: just two Python scripts totaling 400 lines of code. “It could be written by hand, but they probably did use an LLM to help them build it,” he told us. But low sophistication doesn’t make it ineffective. The malware doesn’t require any vulnerability to exploit, nor does it need controller management credentials. It searches for industrial controllers reachable from the internet and abuses the same native industrial protocol functions that legitimate operators use. In July 2026, a new threat group that Dragos calls Struvite targeted more than 2,000 internet-exposed Rockwell Automation programmable logic controllers (PLCs) across multiple countries, including the US, in a campaign that involved its Turntag malware. “What we sa
+
+### British space worms splash down to help long-term space missions
+Sat, 19 Dec 2026 09:19:00 +0000 — https://www.theregister.com/science/2026/12/19/british-space-worms-splash-down-to-help-long-term-space-missions/5317706
+
+British space worms have returned to Earth in time for Christmas in the hope that they carry important information about how humans can better cope with long-range space missions. Millimeter-long C. elegans worms have been inhabiting the International Space Station for the last seven months after a project led by the University of Exeter, with engineering from the University of Leicester and funding by the UK Space Agency, launched a miniature lab into space in April. The study is designed to uncover how biological organisms respond to the extreme conditions faced by astronauts. Space Minister Liz Lloyd said: "Space worms might sound like science fiction, but this is a very real Christmas homecoming worth celebrating. "British innovation is making space experiments smaller, and this mission will open up new opportunities that can help scientists unearth discoveries to keep astronauts healthy on the Moon," she said. The miniature laboratory, dubbed The Fluorescent Deep Space Petripods (FDSPP), was carried into space by NASA's Northrop Grumman CRS-24 Mission from the Kennedy Space Center in Florida. In April, a robotic arm installed it on the outside of the International Space Station (ISS). It remained there until September, when it was brought back inside to be packaged for its journey home. Having splashed down in the Pacific Ocean earlier this month, Exeter University’s Dr Tim Etheridge is working at Ohio University to dismantle the equipment, carry out tests and gather the
+
+### Perplexity's new agent collaborates with a medley of models
+Fri, 18 Dec 2026 21:24:17 +0000 — https://www.theregister.com/ai-and-ml/2026/12/18/perplexitys-new-agent-collaborates-with-a-medley-of-models/5317816
+
+AI biz Perplexity has rolled out a coding agent called Perplexity for Engineering, promising the ability to work with multiple models on any machine, from anywhere. But there are caveats. Positioned as a competitor to Anthropic's Claude Code, OpenAI's Codex, and Google's Antigravity, Perplexity for Engineering is designed to orchestrate AI models across Perplexity's Mac app, cloud, CLI (macOS and Linux), and devices connected via the CLI . Software tools run on the designated machine, which is where commands and file edits occur. But they're managed in the cloud, where Perplexity's agent resides and keeps track of task context, so it can switch models and environments as needed. "Perplexity Computer launched as a cloud agent inside a sandbox," said co-founder and CEO Aravind Srinivas in a social media post . "Adoption was fast, except among serious developers including our own engineers. The main blocker was the mismatch between a cloud sandbox and dev environments, where they have credentials and tinker locally or on custom dev machines." Perplexity for Engineering is based on Perplexity Computer, the company's agentic AI assistant for general purpose work. Perplexity for Engineering, which Srinivas confusingly refers to as simply Perplexity, is more focused on developer-oriented tasks. But there's some capability overlap. Perplexity for Engineering is notable for its ability to switch between different models like Claude, GPT, and Gemini without losing the contextual conver
+
+### Open-weight models as good as frontier LLMs for diagnosing outages
+Fri, 18 Dec 2026 20:47:01 +0000 — https://www.theregister.com/ai-and-ml/2026/12/18/open-weight-models-as-good-as-frontier-llms-for-diagnosing-outages/5317820
+
+To find the root cause of an outage, you might think you'd need a frontier model, but researchers claim that open-weight LLMs can do just as good a job. According to Netdata CEO and founder Costa Tsaousis, comparatively small open-weight models, like GLM-5.3-Flash, running on a pair of RTX Pro 6000s, were able to identify the root cause of outages with 100 percent accuracy in testing. The trick, he tells El Reg , is feeding the right context into the model from the get-go. The open source observability platform is no stranger to machine learning-assisted incident analysis. In 2021, it introduced machine learning-based anomaly detection to help analysts cut incident response times by flagging anomalous behavior. However, Tsaousis emphasizes "that this requires an experienced eye." These models simply track the behavior of individual metrics over time. When metrics start to deviate beyond that baseline, they're flagged for further analysis. In 2025, Netdata took the next step by exposing these capabilities as model context protocol (MCP) plugins, enabling AI agents like Claude Code to retrieve data from them directly. However, this didn't go as well as Netdata hoped. The problem with exposing the tools via MCP was that there was no guarantee the model would actually call the right ones, potentially leaving key clues to the root cause out of its context. "The problem that it has is that Claude will never get 250 kilobytes of text from a tool and read it," he explained. The model
 
 ## Engadget
 
-### Which discs does the Xbox Series X support? Here's what you need to know
-Sun, 20 Dec 2026 15:45:00 +0000 — https://www.engadget.com/2345417/which-discs-xbox-series-x-support/
+### 5 signs you need to replace your home security camera
+Sun, 20 Dec 2026 20:00:00 +0000 — https://www.engadget.com/2345339/signs-you-need-to-replace-security-camera/
 
-Microsoft did a good job making the disc version of the Series X backward compatible, but not every single game ever made for an Xbox console will work.
+Is your security camera actually protecting you? Grainy video and critical security gaps are five clear signs it's time to upgrade your system.
 
-### How to clear your browser cache on Google Chrome and what happens when you do?
-Sun, 20 Dec 2026 15:30:00 +0000 — https://www.engadget.com/2345414/how-to-clear-chrome-browser-cache/
+### 5 underrated Xbox Series X features you'll want to use
+Sun, 20 Dec 2026 19:45:00 +0000 — https://www.engadget.com/2345346/underrated-xbox-series-x-features/
 
-Cache helps speed up browsing by saving webpage data on your device, but hanging onto too much of it can slow things down. Here's how to clear it on Chrome.
+The ability to play GTA6 may be your Xbox Series X's most important feature, but Microsoft's console has a few smaller tricks up its sleeve.
 
-### These Ring devices will stop getting security updates after 2027
-Sun, 20 Dec 2026 15:15:00 +0000 — https://www.engadget.com/2346884/ring-devices-stop-getting-security-updates-2027/
+### 3 cool AI features you can try on your Apple Watch
+Sun, 20 Dec 2026 19:30:00 +0000 — https://www.engadget.com/2345350/cool-ai-features-for-apple-watch/
 
-Ring cameras and accessories don't last forever. Find out when yours will lose support, as it might be sooner than you'd expect.
+Apple Intelligence has made its way to the Apple Watch. Here are three AI features to try on the latest models and what you need to run them.
 
-### What the little satellite icon means on your iPhone
-Sun, 20 Dec 2026 15:15:00 +0000 — https://www.engadget.com/2345412/what-little-satellite-icon-means-iphone/
+### Before you replace your Wi-Fi router, do this first
+Sun, 20 Dec 2026 19:15:00 +0000 — https://www.engadget.com/2345356/before-replace-wifi-router-do-this-first/
 
-Apple's off-grid tech works best outdoors, yet comes with catches. See who qualifies, how long access stays free and where limits begin.
+Don't replace your Wi-Fi router yet. Learn how placement, frequency bands, channel congestion and traffic settings can fix dead zones and slow speeds.
 
-### Here's what the Parallel Port on older PCs was used for
-Sun, 20 Dec 2026 15:00:00 +0000 — https://www.engadget.com/2345409/parallel-port-on-older-pcs-uses/
+### How to hide your notification previews on Mac
+Sun, 20 Dec 2026 19:00:00 +0000 — https://www.engadget.com/2345364/hide-notification-previews-on-mac/
 
-They were used for more than just printers.
+If you're sharing your screen, giving a presentation or simply working in public, you may not want every incoming iMessage to pop up for people to read.
 
-### Are Uber drivers allowed to have cameras in their cars, and can they legally record you?
-Sun, 20 Dec 2026 14:45:00 +0000 — https://www.engadget.com/2343086/uber-drivers-cameras-in-cars-recording-laws/
+### This common mistake could be eating gigabytes of your MacBook's storage
+Sun, 20 Dec 2026 18:45:00 +0000 — https://www.engadget.com/2345380/this-common-mistake-could-be-eating-gigabytes-of-your-macbooks-storage/
 
-Are Uber drivers legally allowed to record passengers? It depends on what they're recording and where.
+Clear up some space by checking a storage category you might've overlooked.
 
-### How a Nest thermostat can help explain your energy bill
-Sun, 20 Dec 2026 14:30:00 +0000 — https://www.engadget.com/2345400/nest-thermostat-help-explain-energy-bill/
+### 3 ways to reduce cord clutter in your car
+Sun, 20 Dec 2026 18:30:00 +0000 — https://www.engadget.com/2337875/car-cord-clutter-management-tips/
 
-Utility spending is hard to pin down. Find out where the money goes and which small tweaks could keep household budgets in check.
+You can tell a lot about a person by how organized the inside of their car is. Here are some ways to make a more put-together first impression.
 
-### Change these Outlook settings to make it more like Gmail
-Sun, 20 Dec 2026 14:15:00 +0000 — https://www.engadget.com/2345397/change-these-outlook-settings-make-more-like-gmail/
+### What are those white squares on top of traffic lights actually for?
+Sun, 20 Dec 2026 18:15:00 +0000 — https://www.engadget.com/2345408/traffic-light-white-squares-purpose/
 
-There are many new ways you can modify your Microsoft Outlook interface to make it look and feel like a personal Gmail account.
+You might assume the mysterious white squares on top of traffic lights are watching us. And in a way, they are, but not for the reasons you think.
 
-### 5 helpful MacBook Pro features you've probably never heard of
-Sun, 20 Dec 2026 14:00:00 +0000 — https://www.engadget.com/2345394/macbook-pro-helpful-features-probably-never-heard-of/
+### Those black boxes mounted near traffic lights serve a little-known purpose
+Sun, 20 Dec 2026 18:00:00 +0000 — https://www.engadget.com/2345416/black-boxes-mounted-near-traffic-lights-little-known-purpose/
 
-How old were you when you found out that highlighting a file in Finder and hitting spacebar lets you see it without actually opening it?
+Not every black box near a traffic signal is the same. Get the explanation of how they work, what they detect, where they struggle and how to tell them apart.
 
-### You can easily set your Apple TV to automatically update
-Sun, 20 Dec 2026 13:45:00 +0000 — https://www.engadget.com/2345390/set-up-automatic-apple-tv-software-updates/
+### Change these settings on your Blink security cameras right away
+Sun, 20 Dec 2026 17:45:00 +0000 — https://www.engadget.com/2345423/change-these-settings-blink-security-cameras-right-away/
 
-Apple's streaming box gets a new version of tvOS every year with some smaller patches in between. Here's how to get these automatically when they come out.
+Ensure your footage is secure, and stop your camera from draining its battery.
 
-### 9 cool Googlebook tricks new owners should know
-Sun, 20 Dec 2026 13:30:00 +0000 — https://www.engadget.com/2345374/googlebook-tricks-new-owners-should-know/
+### How to turn off the MacBook Pro glowing LED logo
+Sun, 20 Dec 2026 17:30:00 +0000 — https://www.engadget.com/2345429/how-to-turn-off-macbook-pro-proled-xdr-display-led-logo/
 
-Here are the basics to get the most out of your new Googlebook.
+After a decade of non-glowing Apple logos, the back of the new MacBook Pro lights up again. But if you find that a bit flashy, there's a solution.
 
-### Why are long-lasting electronics rarely sold these days?
-Sun, 20 Dec 2026 13:15:00 +0000 — https://www.engadget.com/2345025/why-long-lasting-electronics-rarely-sold/
+### 11 Gmail alternatives with better privacy protections
+Sun, 20 Dec 2026 17:15:00 +0000 — https://www.engadget.com/2345102/gmail-alternatives-better-privacy-protections/
 
-Planned obsolescence is often the first reason given for short-lived electronics, but there's more to this issue.
+If you don't want your email to come at the expense of your privacy, give these alternative email services a look.
 
 ## TechCrunch
+
+### The underrated pleasures of an internet radio
+Sun, 20 Dec 2026 18:34:00 +0000 — https://techcrunch.com/2026/12/20/the-underrated-pleasures-of-an-internet-radio/
+
+For anyone suffering digital burnout, an internet radio offers a screenless way to listen to thousands of stations worldwide
+
+### Timothée Chalamet closes SNL with a plea for AI guardrails
+Sun, 20 Dec 2026 17:26:34 +0000 — https://techcrunch.com/2026/12/20/timothee-chalamet-closes-snl-with-a-plea-for-ai-guardrails/
+
+Timothée Chalamet ended his fourth stint hosting “Saturday NIght Live” with an F-bomb and a plea to the AI industry.
+
+### TechCrunch Mobility: From a beer run to a driverless truck business
+Sun, 20 Dec 2026 17:05:00 +0000 — https://techcrunch.com/2026/12/20/techcrunch-mobility-from-a-beer-run-to-a-driverless-truck-business/
+
+Welcome back to TechCrunch Mobility, your hub for the future of transportation and, now more than ever, the role AI is playing in it.
+
+### a16z s Martin Casado has been so successful in AI, he s building his own Westworld
+Sun, 20 Dec 2026 16:10:00 +0000 — https://techcrunch.com/2026/12/20/a16zs-martin-casado-has-been-so-successful-in-ai-hes-building-his-own-westworld/
+
+Martin Casado has gone so all-in on AI that he's building a persistent world inspired by Westworld, and he's turned his house over to Grokbot and letting it build a "Weird Science" home.
 
 ### Kathy Hochul’s veto looks like good news for NYC surveillance pricing ban
 Sat, 19 Dec 2026 21:26:42 +0000 — https://techcrunch.com/2026/12/19/kathy-hochuls-veto-looks-like-good-news-for-nyc-surveillance-pricing-ban/
@@ -345,24 +368,4 @@ The dire wolf story is coming apart.
 Fri, 18 Dec 2026 23:43:27 +0000 — https://techcrunch.com/2026/12/18/a16z-star-martin-casado-on-why-we-shouldnt-fear-an-ai-security-apocalypse/
 
 Andreessen Horowitz's star AI investor Martin Casado says of all the things that bother him about AI (and he has his list), cybersecurity doesn't scare him.
-
-### Sequoia’s returns hold up, most of its peers do not, UC’s portfolio indicates
-Fri, 18 Dec 2026 22:30:13 +0000 — https://techcrunch.com/2026/12/18/sequoias-returns-hold-up-most-of-its-peers-do-not-ucs-portfolio-indicates/
-
-In venture, one great fund rarely guarantees the next, and breaking up with a manager is a lot harder than it sounds.
-
-### EFF calls on Google to let everyone turn off AI in Search, launches an AI-removing extension
-Fri, 18 Dec 2026 22:19:44 +0000 — https://techcrunch.com/2026/12/18/eff-calls-on-google-to-let-everyone-turn-off-ai-in-search-launches-an-ai-removing-extension/
-
-The digital rights group also introduced a free browser extension that removes AI-generated summaries from Google and Bing.
-
-### Anthropic wants to pace AI development. Wall Street is betting on acceleration.
-Fri, 18 Dec 2026 20:48:26 +0000 — https://techcrunch.com/2026/12/18/anthropic-wants-to-pace-ai-development-wall-street-is-betting-on-acceleration/
-
-Wall Street projects trillion-dollar revenues for Anthropic, even as the AI company, safety researchers, and lawmakers push for restrictions on the pace of development of increasingly powerful AI models.
-
-### TechCrunch’s 2027 event calendar features Austin, Miami, NYC, and more along the road to Disrupt
-Fri, 18 Dec 2026 19:29:10 +0000 — https://techcrunch.com/2026/12/18/techcrunchs-2027-event-calendar-features-austin-miami-nyc-and-more-along-the-road-to-disrupt/
-
-In 2027, all roads will lead to Disrupt, as we gather founders, innovators, and investors across a wider range of cities than we have in years.
 
