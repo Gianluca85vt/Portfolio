@@ -16,7 +16,6 @@ artistView:
     - "Art direction: a universe whose founding event was a war against thinking machines gives the production design a hard rule to obey, and by reported accounts no screen appears anywhere in the trilogy's eight-plus hours."
   misses:
     - "Pipeline transparency: no vendor list, no tool list, no statement of which definition of AI was used, on a film that just made its absence a selling point."
-draft: true
 ---
 
 Dune: Part Three opened in North America on **18 December 2026**, two days
