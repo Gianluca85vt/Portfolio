@@ -2014,5 +2014,10 @@
     "at": "2026-12-20T19:25:32.423Z",
     "facebookError": "1098893486828059/feed -> HTTP 400 Error validating access token: The session has been invalidated because the user changed their password or Facebook has changed the session for security reasons.",
     "bluesky": "at://did:plc:jphedra6dqvi3ylpnenvbsch/app.bsky.feed.post/3n54quc6i4m25"
+  },
+  "tank-chair-season-2-polygon-pictures-2027": {
+    "at": "2026-12-21T07:12:37.291Z",
+    "facebookError": "1098893486828059/feed -> HTTP 400 Error validating access token: The session has been invalidated because the user changed their password or Facebook has changed the session for security reasons.",
+    "bluesky": "at://did:plc:jphedra6dqvi3ylpnenvbsch/app.bsky.feed.post/3n55yenvws32l"
   }
 }
