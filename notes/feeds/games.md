@@ -1,6 +1,31 @@
-# Games — harvested 2026-12-20T20:17:17.983Z
+# Games — harvested 2026-12-21T12:20:25.733Z
 
 ## Eurogamer
+
+### New 007 First Light game won't be linked to the new Robert Pattinson Bond films, IOI says
+Mon, 21 Dec 2026 12:01:50 +0000 — https://www.eurogamer.net/007-first-light-sequel-not-related-to-robert-pattinson-movies
+
+IO Interactive boss Hakan Abrak has emphasised that the James Bond films and games remain "completely different things", as Hollywood actor Robert Pattinson becomes the next cinematic Bond and slides the famous vodka Martini-drenched tuxedo on. Read more
+
+### Two of PlayStation's most pre-ordered 2027 games come from Xbox
+Mon, 21 Dec 2026 11:45:00 +0000 — https://www.eurogamer.net/playstation-ps5-2027-most-pre-ordered-games-xbox
+
+Xbox is bringing two of its biggest releases to PlayStation 5 in 2027, and many owners of Sony's console are clearly eager to buy them. Xbox's Fable, and Forza Horizon 6 , both ranked highly on a list of the most pre-ordered games for 2027 on PS5. Read more
+
+### "The Legend Will Never Die" - Soul Calibur 30th anniversary message sends fans in a spin as hopes erupt for a series revival
+Mon, 21 Dec 2026 10:18:30 +0000 — https://www.eurogamer.net/soul-calibur-30th-anniversary-fans-want-new-game
+
+A celebratory social media post from the official Soul Calibur has reignited the beloved fighting game series' fanbase, leading to renewed calls for a new entry in the series. Read more
+
+### Teamwork and joyful determination conquered a seemingly impossible challenge in Big Walk, and it's the most fun I've had all year
+Mon, 21 Dec 2026 10:00:00 +0000 — https://www.eurogamer.net/big-walk-best-of-2026
+
+As 2026 draws to a close, Eurogamer is celebrating another stellar year of releases with a look at some of our favourite video game moments from the last 12 months. Today, Bertie recollects the joys of a Big Walk and a tough climb shared with friends. Read more
+
+### Judge says consumers aren't owed US tariff refunds, dismissing lawsuit and ruling in Sony's favour
+Mon, 21 Dec 2026 09:29:10 +0000 — https://www.eurogamer.net/sony-playstation-us-tariff-refunds-case-judge-ruling
+
+Sony has won in the lawsuit brought against it by consumers requesting it pass on tariff refunds it received from the US government. Read more
 
 ### Just 10 percent of Steam playtime in 2026 went to new releases, as players stick with older games
 Sun, 20 Dec 2026 17:18:10 +0000 — https://www.eurogamer.net/steam-replay-2026-new-releases-10-percent-playtime
@@ -37,27 +62,17 @@ Sat, 19 Dec 2026 15:20:50 +0000 — https://www.eurogamer.net/call-of-duty-moder
 
 Call of Duty: Modern Warfare 4 is free to play from now until 21st December. Read more
 
-### Halo is finally getting a movie, and Fallout's producers are making a Warcraft TV series, as Xbox expands its Skydance deal
-Sat, 19 Dec 2026 13:02:40 +0000 — https://www.eurogamer.net/halo-movie-warcraft-tv-series-skydance-xbox
-
-Halo is getting its first feature film and Warcraft is being turned into a TV series as part of an expanded partnership between Xbox and Skydance. Read more
-
-### An Outlast movie is once again in the works
-Sat, 19 Dec 2026 12:05:00 +0000 — https://www.eurogamer.net/outlast-movie-neon-jt-petty
-
-An Outlast movie is in the works with JT Petty, who wrote the games, writing the script. Read more
-
-### RGG Studio boss says it would be "fine" if Like a Dragon's growing female fanbase disappeared
-Sat, 19 Dec 2026 11:33:50 +0000 — https://www.eurogamer.net/like-a-dragon-rgg-yokoyama-female-fans
-
-RGG Studio head Masayoshi Yokoyama has said he won't change the Like a Dragon series to cater to its growing number of female fans, and that it would be "fine" if they all left. Read more
-
-### What we've been playing - "I liked the talking frogs"
-Sat, 19 Dec 2026 10:39:10 +0000 — https://www.eurogamer.net/what-weve-been-playing-i-liked-the-talking-frogs
-
-Hello and welcome back to our regular feature where we get together for a natter about the games we've been playing this week. Read more
-
 ## GamesIndustry.biz
+
+### "We're a small team with no server costs, we don't need to sell millions" – Splitgate dev 1047 Games abandons live-service titles to focus on budget-priced indies
+Mon, 21 Dec 2026 11:19:20 +0000 — https://www.gamesindustry.biz/were-a-small-team-with-no-server-costs-we-dont-need-to-sell-millions-splitgate-dev-1047-games-abandons-live-service-titles-to-focus-on-budget-priced-indies
+
+Splitgate developer 1047 Games is abandoning live-service multiplayer titles to focus on budget-priced indie games. Read more
+
+### Ready or Not dev Void Interactive is the latest indie to launch a publishing label, starting with spinoff Warrants: A Ready or Not Story
+Mon, 21 Dec 2026 10:10:40 +0000 — https://www.gamesindustry.biz/ready-or-not-dev-void-interactive-is-the-latest-indie-to-launch-a-publishing-label-starting-with-spinoff-warrants-a-ready-or-not-story
+
+Void Interactive has formed a new publishing label, expanding beyond its self-published tactical FPS Ready or Not to publish games developed by external studios, including original IP. Read more
 
 ### Xbox partners with Skydance for Halo movie and Warcraft TV series
 Sat, 19 Dec 2026 12:23:20 +0000 — https://www.gamesindustry.biz/xbox-partners-with-skydance-for-halo-movie-and-warcraft-tv-series
@@ -69,6 +84,11 @@ Xbox has announced a deal with Skydance to produce a Halo feature film and a War
 _Nothing in the last 48 hours._
 
 ## Push Square
+
+### Guide: These 9+ PS5 & PS Plus Games Are Coming Out This Week (21st-27th December)
+Mon, 21 Dec 2026 12:00:00 GMT — https://www.pushsquare.com/guides/these-9plus-ps5-and-ps-plus-games-are-coming-out-this-week-21st-27th-december
+
+DungeonBox! Merge Match March! Creature Kitchen! This week is the final week before Xmas, so you’d expect the PS Store to take a break. And it is – kinda. There are a few new titles making their way out, but the highlight is probably the remaining PS Plus Extra additions for subscribers in the UK, USA, and Japan. Read the full article on pushsquare.com
 
 ### PS5 Gets Cosy with New Animated Wallpaper, Complete with ASMR Sounds
 Sun, 20 Dec 2026 15:15:00 GMT — https://www.pushsquare.com/news/2026/12/ps5-gets-cosy-with-new-animated-wallpaper-complete-with-asmr-sounds
@@ -105,146 +125,154 @@ Sat, 19 Dec 2026 18:00:00 GMT — https://www.pushsquare.com/news/2026/12/ps5s-m
 
 No Kratos? No problem. Even with a new playable protagonist, God of War Laufey looks set to dominate the PS5 in 2027, as Alinea Analytics tips the title to be the most pre-ordered release heading into the New Year. As always with the research firm, it’s worth noting that its numbers are not official, and are just estimates based on its own internal algorithm. It hasn’t communicated officially how it tracks this data, although it certainly doesn’t have access to official information on Sony’s backend. Read the full article on pushsquare.com
 
-### Guide: These 9+ PS5 & PS Plus Games Are Coming Out Next Week (21st-27th December)
-Sat, 19 Dec 2026 12:00:00 GMT — https://www.pushsquare.com/guides/these-9plus-ps5-and-ps-plus-games-are-coming-out-next-week-21st-27th-december
-
-DungeonBox! Merge Match March! Creature Kitchen! Next week is the final week before Xmas, so you’d expect the PS Store to take a break. And it is – kinda. There are a few new titles making their way out, but the highlight is probably the remaining PS Plus Extra additions for subscribers in the UK, USA, and Japan. Read the full article on pushsquare.com
-
-### Talking Point: What Are You Playing This Weekend? - Issue 663
-Sat, 19 Dec 2026 00:00:00 GMT — https://www.pushsquare.com/features/talking-point-what-are-you-playing-this-weekend-issue-663
-
-Like the white winged dove. It’s the last WAYP before Xmas, so let’s make this a very special issue. I’m sure some of you will have already finished work for the year, but if you haven’t, I hope you have time to relax and enjoy some games this weekend. Graham Banas Now that classes are over, I've earned a well-deserved break. Which means it's time to finally sit down and finish Control Resonant . I've played a bit already, and I love it, but I want to really get into it. Read the full article on pushsquare.com
-
 ## Game Developer
 
 _Nothing in the last 48 hours._
 
 ## VGC
 
-_Nothing in the last 48 hours._
+### Cliff Bleszinski says the vast majority of devs he knows use AI but it’s a scarlet letter so nobody admits it
+Mon, 21 Dec 2026 11:26:23 +0000 — https://www.videogameschronicle.com/news/cliff-bleszinski-says-the-vast-majority-of-devs-he-knows-use-ai-but-its-a-scarlet-letter-so-nobody-admits-it/
+
+The Gears of War designer says "the genie's out of the bottle" Source
+
+### Sony doesn t have to pay back PlayStation customers for tariff refunds from the US government, judge rules
+Mon, 21 Dec 2026 10:34:52 +0000 — https://www.videogameschronicle.com/news/sony-doesnt-have-to-pay-back-playstation-customers-for-tariff-refunds-from-the-us-government-judge-rules/
+
+A lawsuit argued that Sony should have to pay back the difference after Trump's tariffs were struck down… Source
 
 ## Polygon
 
-### Xbox Game Pass Officially Gets the Most Terrifying Dating Sim Ever Made
-Sun, 20 Dec 2026 19:00:17 GMT — https://www.polygon.com/xbox-game-pass-doki-doki-literature-club/
+### The 50 Best Video Games of 2026
+Mon, 21 Dec 2026 11:01:17 GMT — https://www.polygon.com/best-games-2026/
 
-More often than not, video games with a dating mechanic are an all-you-can-eat buffet. Picture it: you're the aloof transfer student who's somehow managed to mesmerize everyone from the class president to the captain of the basketball team in a matter of days. Or the hero who's out to save the world from mortal peril with the power of stunning good looks and friendship.
+But 2026 was also, in many ways, the year of generative AI. Yes, the technology has been around for a few years. In 2026, it finally caught up to the industry in a real way, as executives across the field extolled the virtues of how such tools could “cut costs” and “improve efficiency.” Players responded in kind. Games caught with obvious AI use sparked calls for boycott, waves of review-bombing, and post-launch patches to remove corrupted assets. Even well-meaning indies who crafted games with clear artistic intent caught heat for openly disclosing minimal use of genAI tools.
 
-### Avengers: Doomsday Officially Has The Highest-Grossing Domestic Box Office Opening Weekend Of All Time
-Sun, 20 Dec 2026 17:03:51 GMT — https://www.polygon.com/avengers-doomsday-opening-weekend-box-office/
+### Alien’s Gnarliest Sequel Is Officially Back on HBO Max
+Mon, 21 Dec 2026 11:01:17 GMT — https://www.polygon.com/alien-romulus-streaming-hbo-max-gnarly-sci-fi/
 
-The first estimates for Avengers: Doomsday's opening weekend gross are in, and it has clinched the record for the highest domestic opening of all time from Spider-Man: Brand New Day . While Avengers: Doomsday didn't approach the $400 million heights some analysts hoped for, Deadline reports it still made a wildly impressive $365 million.
+Sci-fi horror comes in many flavors. An isolated research group in The Arctic battles intense paranoia in The Thing , aliens known as “pod people” rapidly replace humans in Invasion of the Body Snatchers , and a fog-covered town teems with otherworldly monsters in The Mist . Sci-fi horror can transform even the most mundane settings into living nightmares, where people might turn against one another and expose the real nature of their humanity … or lack thereof.
 
-### We Used to Be a Proper Country With Glorious Arcades — Here’s Proof
-Sun, 20 Dec 2026 17:00:17 GMT — https://www.polygon.com/atlas-arcadia-database-interview-1980s-arcades/
+### Classic Peter Griffin Finally Comes to Fortnite
+Mon, 21 Dec 2026 10:46:54 GMT — https://www.polygon.com/fortnite-family-guy-classic-peter-griffin-skin/
 
-Across America, countless third spaces like shopping malls, all-ages clubs, movie theaters, and arcades have disappeared over the last couple of decades due to a surge in digital alternatives and rising real estate costs. Now, a trio of games industry veterans is working to preserve the history of one of those vanishing spaces — arcades.
+Back in Chapter 1, there were only a handful of character models in Fortnite , so there wasn't much to work with. As time went on and collaboration opportunities appeared, Epic Games had to create more models. The only complication that kept coming up was accommodating characters whose proportions didn't fit the standard character model.
 
-### Dan Da Dan Will Officially Receive The Feature Film Treatment In 2028
-Sun, 20 Dec 2026 16:21:15 GMT — https://www.polygon.com/dan-da-dan-movie-season-3/
+### 10 Funniest 'Calvin and Hobbes' Comics About Snowball Fights
+Mon, 21 Dec 2026 09:00:16 GMT — https://www.polygon.com/10-funniest-calvin-and-hobbes-snowball-fights/
 
-At Jump Festa 2027, Dan Da Dan fans got some great news. Not only is the show coming back for a third season very soon, but we also got confirmation that a feature film based on the popular manga and anime is in the works for 2028.
+Winter was always a special time of year for the Calvin and Hobbes comic strip. An image of Calvin and Hobbes aboard a sled is always a fun image to look at, and, in the case of the final comic strip , a heartwarming one (even in the bitter cold). During this time of year, we also often got to see Calvin’s darkly creative side , as he’d create horrifying sculptures of snowmen dying and killing each other.
 
-### What free games are on Epic Games Store today (Dec. 20)?
-Sun, 20 Dec 2026 16:10:23 GMT — https://www.polygon.com/epic-games-store-free-games-december-2026-download/
+### Who Dies in 'Avengers: Doomsday,' and Who Makes It Out Alive?
+Mon, 21 Dec 2026 04:00:17 GMT — https://www.polygon.com/avengers-doomsday-deaths-who-dies-who-lives/
 
-Epic gets generous this time of year, giving away a great new free PC game each day until the end of the year. They're always a mystery, and are only available to claim for 24 hours. Today's game is a much-loved RPG.
+Doomsday is finally here, and Marvel fans are already itching to find out what comes next. With Avengers: Secret Wars slated to hit theaters at the tail end of next year, the latest MCU crossover event offers enticing hints at the future of the franchise, especially when it comes to which familiar faces might make it out alive. The arrival of Doctor Doom (Robert Downey Jr.) flips the entire universe on its head, but not every character gets the same chance of survival.
 
-### Chainsaw Man Anime Returns For The Thrilling Assassins Arc Next Summer
-Sun, 20 Dec 2026 15:43:05 GMT — https://www.polygon.com/chainsaw-man-assassins-arc-release-window/
+### 5 Best Detective TV Shows to Binge This Winter
+Mon, 21 Dec 2026 03:01:17 GMT — https://www.polygon.com/best-detective-shows-binge-winter/
 
-Chainsaw Man fans got great news at Jump Festa 2027, as the release window for the Assassins Arc TV anime was announced. The latest teaser trailer has already hit 3 million views too, as it offers up an early look at the beautiful animation MAPPA is working on.
+Whatever the case, iconic detective shows like Columbo and The X-Files have paved the path for varying genre flavors, some of which are perfect for binge-watching from the comfort of your home. Polygon has chosen five excellent detective shows that are both cozy and highly engrossing, especially during the colder months.
 
-### Control Resonant’s Creators on Why Trans Fans See Themselves in Dylan
-Sun, 20 Dec 2026 15:11:42 GMT — https://www.polygon.com/control-resonant-dylan-trans-theories/
+### 'High School Musical' Meets 'Shaun of the Dead' in This Bloody Brilliant Christmas Horror Movie
+Mon, 21 Dec 2026 02:00:16 GMT — https://www.polygon.com/anna-and-the-apocalyps-estreaming-free-pluto-tv-december-2026/
 
-Could Control Resonant be read as a story about a transgender person discovering who they are? That interpretation has been made rounds since the game’s September release thanks to main character Dylan Faden, whose identity and relationship to his sister Jesse are all tangled up in questions of selfhood.
+The 21st century has been a golden age for zombie media. It was arguably kicked off by Paul W. S. Anderson's inexplicably popular Resident Evil adaptations, then cemented into place by Zack Snyder's 2004 Dawn of the Dead remake and the success of AMC's The Walking Dead . For some reason , stories about hordes of monsters that do nothing but eat everything they see seem to resonate with modern audiences.
 
-### 5 Most Unsettling Christmas Horror Movies of All Time, Ranked
-Sun, 20 Dec 2026 15:00:17 GMT — https://www.polygon.com/best-christmas-horror-movies-ranked/
+### 8 Perfect Games You Can Beat in One Night for People With Real-Life Schedules
+Sun, 20 Dec 2026 22:00:17 GMT — https://www.polygon.com/short-story-games-real-life-schedules/
 
-Christmas horror movies feature some classic titles. Key among them are Christmas Evil (1980), Gremlins (1984), The Day of the Beast (1995), and Silent Night, Deadly Night (1984). We also have films that technically count as Christmas horror, like the carnage-heavy Terrifier 3 (2024) and the gritty thriller P2 (2007). Although these are strong candidates, none are truly unsettling despite embracing various degrees of shock value, satire, camp, and fear.
+In the April 1846 issue of Graham's Magazine , Edgar Allan Poe explained how he built "The Raven." He started with length. A poem, he decided, should run about a hundred lines. Any work too long to finish in one sitting loses something vital, he argued. That’s because the moment you set it down, daily life barges in and the spell breaks. His rule was written for poems and prose tales. It also fits a certain genre of video game with uncanny precision.
 
-### One Piece's Next Movie Gets An Official Japanese Release Date
-Sun, 20 Dec 2026 14:56:57 GMT — https://www.polygon.com/one-piece-film-god-valley/
+### 63 Years Later, the Best 'Peanuts' Sally Line Is Still an Iconic Comic Strip Quote
+Sun, 20 Dec 2026 21:20:17 GMT — https://www.polygon.com/peanuts-sally-brown-best-quotes-charlie-brown/
 
-One Piece Film: God Valley got its first teaser trailer at Jump Festa 2027, an event that has also featured announcements for franchises like Naruto , My Hero Academia , and Jujutsu Kaisen . The most exciting part of the trailer was the confirmation of the One Piece animation's Japanese theatrical release date at the end.
+Charlie Brown might be the unluckiest character in the Western canon. The degree to which the universe conspires to dump misfortune directly on his head over and over is the beating heart of Charles Schulz's Peanuts . If you've got any problems at all, you can check in on good ol' Charlie Brown and be slightly cheered up by the knowledge that at least you've got it better than him.
 
-### How to Watch The Legend of Zelda Movie Direct and What to Expect
-Sun, 20 Dec 2026 14:30:17 GMT — https://www.polygon.com/legend-of-zelda-movie-nintendo-direct-when-date-time/
+### Epic Games Set to Ban AI Training on Its Products in Ironic Twist
+Sun, 20 Dec 2026 21:03:51 GMT — https://www.polygon.com/epic-games-terms-of-service-update-ai-training/
 
-Several years after its initial announcement, we’re finally getting our first official look at The Legend of Zelda ’s upcoming live-action movie. Nintendo revealed that it’s hosting a Nintendo Direct livestream for the film soon.
+Epic Games has begun sending out email notices about changes to its Terms of Service taking effect in January. These terms will apply to all of its games, such as Fortnite , Rocket League , and Fall Guys . Most fans usually brush off Terms of Service update, but these might be of interest.
 
 ## PC Gamer
+
+### Lance Henriksen, actor in Aliens, The Terminator and Mass Effect, has died
+Mon, 21 Dec 2026 11:52:37 +0000 — https://www.pcgamer.com/movies-tv/lance-henriksen-actor-in-aliens-the-terminator-and-mass-effect-has-died/
+
+Lance Henriksen, the actor notable for his roles in Aliens and The Terminator, and who appeared numerous times in games like Mass Effect and Call of Duty: Modern Warfare 2 , has died. Henriksen's family announced that the actor died on Thursday, in Washington state where he had been living since his retirement (via The Hollywood Reporter ). Born in 1940, Henriksen worked initially as a muralist and a labourer on ships before entering the film industry as a set designer, through which he earned his first acting role as an uncredited extra in 1961's The Outsider. A prolific actor, Henriksen appeared in more than 250 films, TV shows, and games. He had several early roles in the Sidney Lumet films Dog Day Afternoon, Network and Prince of the City, and later appeared in Steven Spielberg's Close Encounter of the Third Kind, and the horror sequel Damien – Omen 2. But Henriksen is best known for his performances in James Cameron's sci-fi films The Terminator and Aliens. In The Terminator, Henriksen played detective Hal Vukovich, and was originally envisioned as the cyborg assassin by Cameron before the role went to Arnold Schwarzenegger. Henriksen would later play a synthetic human of a different kind in Aliens as the understated android Bishop, a role he reprised in Alien 3 seven years later. https://t.co/HdZOcT4olp December 21, 2026 While primarily a supporting actor, the '90s saw Henriksen land the starring role in the TV series Millennium, playing the FBI agent Frank Black. Creat
+
+### TIL: My Christmas tree may have been vulnerable to cyberattack, as security flaw affecting 37 million Govee smart devices exposed
+Mon, 21 Dec 2026 11:30:39 +0000 — https://www.pcgamer.com/hardware/lighting/til-my-christmas-tree-may-have-been-vulnerable-to-cyberattack-as-security-flaw-affecting-37-million-govee-smart-devices-exposed/
+
+As a PC gamer through and through, even my Christmas tree lights come from Govee. The company has gained an enviable reputation not just for excellent gaming desk lights , but for all sorts of smart devices around the home. However, a security researcher has discovered a now-fixed flaw said to affect 37 million Govee devices, which is making me eye my smart-controlled festive lighting with suspicion. Barcelona-based researcher Sammy Azdoufal discovered that a hard-coded symmetric key in the Govee Home app was set to, err, GoveeHome, which made gaining remote access to the company's smart devices rather trivial (via Malwarebytes ). "Even a 14-year-old kid can find this one," Azdoufal told The Verge . Yikes. To prove that Govee smart devices could be easily breached and remotely controlled , Azdoufal wrote "I See You" on Verge writer Jen Tuohy's backyard Christmas lighting display, while also turning off her main outdoor lights and activating her Govee electric kettle in the kitchen. Azdoufal was also able to turn on a backyard hose with a Govee Smart Water Timer. I'm the sort of person who checks the taps multiple times before I leave the house, so this is doing wonderful things for my anxiety. Azdoufal told The Verge they could have accessed 37 million devices and collected 14.7 million email addresses, and that an insecure password reset feature also means they could have taken over customer accounts entirely. The researcher was also able to pinpoint addresses by cross-refer
+
+### Turns out 'StarCraft with words' is so good I've played it for 109 hours in one month
+Mon, 21 Dec 2026 10:00:00 +0000 — https://www.pcgamer.com/games/towers-of-babble-impressions-2026/
+
+A small-but-mighty word game from a family game studio ended up being one of my most-played of 2026. Towers of Babble plays like turn-based StarCraft with words. You fight waves of menacing symbols (the natural enemies of words) on a gridded Scrabble board dotted with wood, ore, and crystal resource nodes. Onto this map you place static towers and harvesters, each of which are words you form from a rack of Scrabble-style tiles. The longer and trickier the word, the more powerful—the letters BURB might make an average tower, but SU BURB ANITE makes a deadlier one that dishes splash or crit damage. It's a clever formula. Like any tower defense game, you're making meaningful decisions about positioning on simple maps that contain water, walls, and other basic obstacles, but with some linguistic complications that make Towers of Babble as brain-wracking as the best word games. Personal Pick (Image credit: Future) In addition to our main Game of the Year Awards 2026 , each member of the PC Gamer team is shining a spotlight on a game they loved this year. We'll post new personal picks each day throughout the rest of the month. You can find them all here . One of these wrinkles are meta-words, the opportunity to form words out of the words that you place, which themselves confer bonuses. The first letter of each word you play places that letter on the board. So APPLES, PEARS, and ECHO form three separate towers, but I can connect those A-, P-, and E-words in a row to form the meta-w
+
+### PS1 classics show up on Steam without mention of their original creators, players accuse them of being 'low effort vibe coded' ports
+Mon, 21 Dec 2026 01:05:14 +0000 — https://www.pcgamer.com/software/ai/ps1-classics-show-up-on-steam-without-mention-of-their-original-creators-players-accuse-them-of-being-low-effort-vibe-coded-ports/
+
+Two weeks ago, a YouTuber who goes by AnotherFunkingGamer spotted an oddity. Team Buddies, a PS1 game made by Psygnosis, was released on Steam. The developers are listed as Kaeru Interactive and Hiroshi Shimizu, with Kaeru Interactive also credited as publisher. Neither Psygnosis nor Sony rate a mention. And, while there's no AI disclosure on the store page , players have noticed signs of AI upscaling on textures, entire cutscenes replaced by AI-generated versions, and a bunch of leftovers from the PS1 original like TV screen adjustment. It seems to be a vibecoded recomp of the original game, with Steamworks integration like an achievement system bolted on top. Kaeru Interactive has one other credit on Steam, a page for Alundra with a release date of December, 2026. Like Team Buddies, Alundra's a PS1–exclusive that never received a PC port, and was distributed in Europe by Psygnosis. A look at SteamDB shows that, until two days ago, original creator Matrix Software was listed as the developer. Now, there's no mention of them. Screenshots show the protagonist in front of a fence they should be standing behind, while the trailer, which repeats footage from a handful of locations, makes it seem like something's gone wrong with the hit detection. Posts on Alundra's Steam forum accuse it of being a "low effort vibe coded recomp" and suggest anyone who wants to play it today just download an emulator instead. In October, Shaun Prescott pointed out that Wonder Boy in Monster Land ha
+
+### Witcher 4 director says there is 'a promise' to the shot of Ciri fighting alongside newcomer Zayin: 'There is some light and hope in the people that we are coping with'
+Sun, 20 Dec 2026 22:13:44 +0000 — https://www.pcgamer.com/games/the-witcher/witcher-4-director-says-there-is-a-promise-to-the-shot-of-ciri-fighting-alongside-newcomer-zayin-there-is-some-light-and-hope-in-the-people-that-we-are-coping-with/
+
+On a recent trip to CD Projekt HQ in Warsaw, PCG news writer Joshua Wolens asked Witcher 4 director Sebastian Kalemba about the people joining Ciri on her Witcher Path. The series has always offered a winning ensemble cast alongside previous protagonist Geralt, but he worked alone most of the time. How will Ciri do things differently? "I don't know how to give you an answer to not spoil much. But there is definitely a promise behind the shot, for example, of Ciri and Zayin coping together," said Kalemba. "There is some promise, but obviously the internal stake in this game for Ciri is something that she has to take care of by herself." For context, Zayin is the new Griffin School Witcher played by actor Travis Fimmel⁠—he (Zayin, not Fimmel) and Ciri fight side-by-side in The Witcher 4's latest trailer . Kalemba didn't commit either way, but I took from this that we should expect a similar level of cast involvement to CDPR's prior games. In The Witcher 3, characters like Letho, Lambert, Yennefer, and Roche frequently dropped into Geralt's story for specific quests and plotlines, but you couldn't ring them up for help at any time like a Skyrim companion. "Even Geralt, he has his companions, he has his friends, like Dandelion⁠—who's absolutely on the different spectrum of things," said Kalemba. "Part of the Witcher universe in general is that in this grim, dark world, at the end of the day, there is some light and hope in the people that we are coping with. From from that angle,
+
+### Hooded Horse execs say any success for a niche genre helps everyone: 'We don't really see other companies as rivals'
+Sun, 20 Dec 2026 21:27:12 +0000 — https://www.pcgamer.com/games/strategy/hooded-horse-execs-say-any-success-for-a-niche-genre-helps-everyone-we-dont-really-see-other-companies-as-rivals/
+
+If you like strategy games, you're probably at least aware of Hooded Horse, the genre's midrange monarch. The publisher's put out oodles of well-received spins on strategy on Steam, many of which cost around $30-40: games like Corsair Cove, Manor Lords, and Against the Storm. You might think that, for a company like that, publishers like Paradox are the Goliath to its David—but a senior exec has recently said that's not quite the case. In an interview with Automaton Media during Tokyo Game Show 2026 , Hooded Horse CMO Abhishek Chaudhry said competition tends to be good in such a niche genre, since what it really needs is new blood. "Even if there are publishers who might look like competitors from the outside, we’re actually working together indirectly," Chaudhry said. "If their games do very well and bring new players into the genre, those people will then think, “Next, let’s check out some Hooded Horse games.” It’s a great example of the saying 'a rising tide lifts all boats.'" In the same interview, CCO James Gardiner echoed Chaudhry's sentiment. "If someone plays a 4X game from another publisher, there’s a higher chance that Steam will recommend our Terra Invicta or Endless Legend 2 to that player … so no, we don't really see other companies as rivals." Gardiner said there's a "kind of interplay" that allows growing interest in the genre to lead newbies down the endless rabbit hole. It starts as a casual dip into Crusader Kings 3 on a free weekend, and before you know it,
+
+### The Pearl Abyss game that looks like a creature collecting GTA re-emerges after 5 years to confirm a 2028 release window
+Sun, 20 Dec 2026 20:41:10 +0000 — https://www.pcgamer.com/games/adventure/the-pearl-abyss-game-that-looks-like-a-creature-collecting-gta-re-emerges-after-5-years-to-confirm-a-2028-release-window/
+
+When Pearl Abyss's whimsical open-world game DokeV first appeared, PC Gamer articles were throwing around the phrase "GTA: Babies," and honestly, that appraisal seems to be holding up pretty well so far. A new trailer just dropped to show off some fresh footage and confirm the game is still alive and on track for a 2028 release date—the first sign of real activity we've seen from the project in years. As the trailer explains, the game takes place in a world where there are spirits, dokebi, which can only be seen by children. Somehow that escalates into said children roaming unsupervised with magical firearms, fighting animated traffic cones and giant bears in a GTA-style open world with skateboards and minigames. It looked pretty neat when it first surfaced and still does, perhaps moreso now that Crimson Desert has proven such a popular pillar of K-content . The highlight of the new trailer, aside from that release window, is the wealth of minigames that were shown off. Baseball, whack-a-mole, bowling, darts, arcade basketball, soccer, and billiards were just a few of the side activities given a spotlight, and while they seemingly have nothing to do with the titular creatures, they seem to signal that Crimson Desert's staggering variety was not a one-off. Beyond that it's not exactly clear what sort of game DokeV will be—"open-world action-adventure" leaves a lot to the imagination—but it certainly stands out from the pack (and from Pearl Abyss's past games) with its garish c
 
 ### The Witcher 4's director says there are clues about the new Lynx School in its latest trailer you'd have to watch '20 times' to even notice
 Sun, 20 Dec 2026 19:59:36 +0000 — https://www.pcgamer.com/games/the-witcher/the-witcher-4s-director-says-there-are-clues-about-the-new-lynx-school-in-its-latest-trailer-youd-have-to-watch-20-times-to-even-notice/
 
 On a recent trip to CD Projekt HQ in Warsaw, PCG news writer Joshua Wolens spoke to The Witcher 4 game director Sebastian Kalemba about the upcoming game. We all want to know more about the School of the Lynx, the new (or at least new to us) Witcher order Ciri is somehow associated with now. Kalemba first no-selled Josh by telling him, "You'll find out in the game," but had a bit more to offer when our intrepid interviewer pointed out that it would be weird for Ciri to have a school all to herself. Here's what Kalemba had to say: The leg shot Kalemba mentions comes just 16 seconds into The Witcher 4's latest trailer from The Game Awards 2026. Blink and you'll miss it, but yep, the medallion appears to be cinched to Ciri's belt and resting on her leg. "Kelpie," by the way, was Ciri's horse in the books⁠. Unclear if this is the OG or Ciri just likes the name, as with Geralt and Roach. CD Projekt Red CD Projekt Red At 1:06 of the trailer, you can see the amulet on Ciri at the same spot, seemingly earlier in her adventure⁠—her outfit resembles her default appearance in The Witcher 3. It's similarly visible in the same location at 1:50 onwards as Ciri fights various monsters. The bit Kalemba mentions about Ciri holding the medallion and looking over at a scene of worship? That comes at 1:25 in the trailer. Kalemba was likely referring to the original meaning of a scapegoat as a burnt offering. She finds a Lynx medallion (hers? Someone else's?) in the snow at the end of the trailer
 
-### The Witcher review (2007)
-Sun, 20 Dec 2026 18:00:00 +0000 — https://www.pcgamer.com/games/the-witcher/the-witcher-review-2007/
+### Nighthawks is a vampire RPG that understands the value of one properly haunting quest that stays with you
+Sun, 20 Dec 2026 18:00:00 +0000 — https://www.pcgamer.com/games/rpg/nighthawks-is-a-vampire-rpg-that-understands-the-value-of-one-properly-haunting-quest-that-stays-with-you/
 
-Special commentary on this classic PC Gamer review provided by: From the archives: The review below appears as originally written, with only minor changes in formatting and screenshots. By Alec Meer. The Witcher review - PC Gamer #182 (Christmas 2007) Make a wishlist of everything you'd hope to see in an RPG. Dark, twisty plot? Ceck. Moral dilemmas? Check. Sex scenes with pictures of boobies and everything? Check. Non-linear world? Check. Albino Viggo Mortensen? Check. This action-RPG certainly tries to give the people what they want. But then, so does a pop band formed by the votes of a TV show audience. The plot? Oh, must I? Evil-hunting, potion-swilling, mutant magic dude Albino Viggo Mortensen becomes some Fantasy World's greatest hero, disappears mysteriously, returns several years later with, oh yes, amnesia (another mandatory entity on the 'Is This An RPG? Checklist), sets about saving Some Fantasy World and sleeps with lots of red-haired ladies. IUn other words, charmless, cutscene-bloated nonsense, throwing out the occasional nice idea (eg, dwarves and elves are societal outcasts because more or less every human is a thumping great racist). But it's never enough to compensate for the charisma-free lead character. (Image credit: Future) This review was originally published in PC Gamer #182 (UK, Christmas 2007) . You can still subscribe to PC Gamer to get new issues of the magazine (in print!) every month. This is a reasonable time-passer but never a memorable one. Sta
+Personal Pick (Image credit: Future) In addition to our main Game of the Year Awards 2026 , each member of the PC Gamer team is shining a spotlight on a game they loved this year. We'll post new personal picks each day throughout the rest of the month. You can find them all here . Horror games are often quite short. The original Silent Hills could be wrapped in under 10 hours apiece, and even the expanded remake of Silent Hill 2 barely scratched at the edge of 20 hours. Which is fine. I don't want to spend more time than that in a town where skinless dogs might eat me. Horror loses its impact with familiarity. So it's a surprise how much I loved Nighthawks, a text-based RPG about vampires that I happily played for more than 30 hours. The idea is you're a fledgling vampire in a world that's only recently discovered blood-chuggers exist, and various factions are squabbling to determine their place in this new society. The mortal fanatics who want to see the undead staked and strung up are obviously your enemy, but there's no solidarity on the other side of death. There are vampires who want to integrate peacefully and will only drink bottled blood if it's been ethically sourced, and there are vampires who want to rule the night from a skyscraper like it's a gothic castle only you can send for peasants on DoorDash, and then there's everyone else somewhere in between. From the vampire side of things, finding your place in this world doesn't sound that scary, but Nighthawks manage
 
 ### What's your top videogame track of 2026?
 Sun, 20 Dec 2026 18:00:00 +0000 — https://www.pcgamer.com/games/whats-your-top-videogame-track-of-2026/
 
 Critical Hit (Image credit: Future) Welcome to Critical Hit , where I (or someone else on the PC Gamer team) celebrate and lament all things videogame music, audio design, and the ways our favourite games make our ears tingle. Good grief, where did the year go? It's hard to believe that 2026 is almost finished—it's simultaneously felt like both the longest and shortest year yet. Like, what do you mean Crimson Desert and Resident Evil Requiem were games that were released this year? They feel like a distant memory, or at least in the case of my experience with Crimson Desert, a bit of a fever dream. The new year approaching is a great time to reflect on the months that came before it, though, and I'm here to ask you about your fave videogame tracks of the year. Though we had a relatively quiet launch period in the latter half of the year— especially for those of us on PC, thanks Rockstar— there've still been some fantastic games with banger soundtracks to pleasantly tickle our ears. I'll be corralling the PC Gamer team to share their own favourites in the coming weeks, but right now I wanna hear all about your personal videogame music picks for 2026. Were you endeared to Mewgenics' cat-themed cacophony ? Though Highguard existed for a mere 45 days, did its soundtrack stick with you? Are you as obsessed with the music of Queen's Domain as our resident sicko Ted Litchfield is? I took a quick glean through our 2026 PC games release calendar and there have been some cracking games
 
-### Nighthawks is a vampire RPG that understands the value of one properly haunting quest that stays with you
-Sun, 20 Dec 2026 18:00:00 +0000 — https://www.pcgamer.com/games/rpg/nighthawks-is-a-vampire-rpg-that-understands-the-value-of-one-properly-haunting-quest-that-stays-with-you/
+### The Witcher review (2007)
+Sun, 20 Dec 2026 18:00:00 +0000 — https://www.pcgamer.com/games/the-witcher/the-witcher-review-2007/
 
-Personal Pick (Image credit: Future) In addition to our main Game of the Year Awards 2026 , each member of the PC Gamer team is shining a spotlight on a game they loved this year. We'll post new personal picks each day throughout the rest of the month. You can find them all here . Horror games are often quite short. The original Silent Hills could be wrapped in under 10 hours apiece, and even the expanded remake of Silent Hill 2 barely scratched at the edge of 20 hours. Which is fine. I don't want to spend more time than that in a town where skinless dogs might eat me. Horror loses its impact with familiarity. So it's a surprise how much I loved Nighthawks, a text-based RPG about vampires that I happily played for more than 30 hours. The idea is you're a fledgling vampire in a world that's only recently discovered blood-chuggers exist, and various factions are squabbling to determine their place in this new society. The mortal fanatics who want to see the undead staked and strung up are obviously your enemy, but there's no solidarity on the other side of death. There are vampires who want to integrate peacefully and will only drink bottled blood if it's been ethically sourced, and there are vampires who want to rule the night from a skyscraper like it's a gothic castle only you can send for peasants on DoorDash, and then there's everyone else somewhere in between. From the vampire side of things, finding your place in this world doesn't sound that scary, but Nighthawks manage
+Special commentary on this classic PC Gamer review provided by: From the archives: The review below appears as originally written, with only minor changes in formatting and screenshots. By Alec Meer. The Witcher review - PC Gamer #182 (Christmas 2007) Make a wishlist of everything you'd hope to see in an RPG. Dark, twisty plot? Ceck. Moral dilemmas? Check. Sex scenes with pictures of boobies and everything? Check. Non-linear world? Check. Albino Viggo Mortensen? Check. This action-RPG certainly tries to give the people what they want. But then, so does a pop band formed by the votes of a TV show audience. The plot? Oh, must I? Evil-hunting, potion-swilling, mutant magic dude Albino Viggo Mortensen becomes some Fantasy World's greatest hero, disappears mysteriously, returns several years later with, oh yes, amnesia (another mandatory entity on the 'Is This An RPG? Checklist), sets about saving Some Fantasy World and sleeps with lots of red-haired ladies. IUn other words, charmless, cutscene-bloated nonsense, throwing out the occasional nice idea (eg, dwarves and elves are societal outcasts because more or less every human is a thumping great racist). But it's never enough to compensate for the charisma-free lead character. (Image credit: Future) This review was originally published in PC Gamer #182 (UK, Christmas 2007) . You can still subscribe to PC Gamer to get new issues of the magazine (in print!) every month. This is a reasonable time-passer but never a memorable one. Sta
 
 ### Witch Beam's Wren Brier discusses the design behind Unpacking's heartbreaking boyfriend level: 'He wasn't meant to be this much of a jerk, but game design necessitated it'
 Sun, 20 Dec 2026 18:00:00 +0000 — https://www.pcgamer.com/gaming-industry/witch-beams-wren-brier-discusses-the-design-behind-unpackings-heartbreaking-boyfriend-level-he-wasnt-meant-to-be-this-much-of-a-jerk-but-game-design-necessitated-it/
 
 Disk Cleanup (Image credit: Future) Welcome to Disk Cleanup , our regular weekend feature delving into the PCs of PC gaming luminaries. Come back every weekend to read a new interview, digging into the important questions, like "How tidy is your desktop?" and "What game will you never uninstall?" Wren Brier's childhood encounters with PC gaming were on a "very old computer" stationed in her little brother's room. The games ranged from PC staples like Wolfenstein 3D to less famous titled like the 1989 platformer Bumpy . But the game that sticks out most in Brier's memory is Mixed-Up Mother Goose . "It's an early Roberta Williams game," Brier says. "You basically do a series of little quests based on nursery rhymes." As an artist and game developer, Brier worked on Fruit Ninja and Jetpack Joyride before becoming involved with Australian studio Witch Beam. There, she served as Creative Director on Unpacking, 2021's hugely successful "zen puzzle game" about a life told through the medium of unpacking boxes in new homes. Since Unpacking was released, Brier has been on an extended break. But she's slowly begun returning to game development, working intermittently on a side project. "In the last few days, I've been thinking about it a bit more again and looking at my old design docs," she says. "It's in really early stages, but I think my break is ending pretty soon." Brier put her new project aside to help me rummage through the whirring black box of her PC. What treasured titles l
 
-### Silksong’s Sea of Sorrow isn’t just the best DLC Team Cherry's made—it’s the easiest
-Sun, 20 Dec 2026 16:00:00 +0000 — https://www.pcgamer.com/games/action/silksongs-sea-of-sorrow-isnt-just-the-best-dlc-team-cherrys-made-its-the-easiest/
-
-Play This Right Now Welcome to Play This Right Now, the site version of our weekly newsletter in which we celebrate a new game, update, or DLC that we think is well worth checking out. You can subscribe to the newsletter at the link if you want to get our thoughts about a new videogame happening direct to your inbox every Thursday. Despite kicking my ass most of last year, Silksong was one of my favorite games of 2025—a bold statement when said year also contained Kingdom Come: Deliverance 2, Nightreign, and Arc Raiders. But Silksong, and its forebear Hollow Knight, are such uniquely charming games, even in spite of the often aggravating difficulty which took centre stage in the sequel. I've always considered the number of players who persevered with Silksong a testament to how enticing it is. Like any good Metroidvania , its interconnected world is made more meaningful by the trials you undertake to explore it further, but also the way it rewards you for remembering some dusty tunnel or locked door from three hours back as you delve deeper into its biomes and bug nests. Team Cherry Team Cherry Team Cherry For those of us obsessed with that Dark Souls pairing of tough boss battles and exploration, it's exceptionally moreish. And now there's more of it. Silksong's free Sea of Sorrow expansion is a short swashbuckling adventure which has you set sail on Pharloom's high (actually low I guess) underseas. It's also one of the best free content updates I've ever played. Sea of Sorr
-
-### Dang, League of Legends players sure do love ARAM Mayehm
-Sun, 20 Dec 2026 15:00:00 +0000 — https://www.pcgamer.com/games/moba/dang-league-of-legends-players-sure-do-love-aram-mayehm/
-
-Earlier this year, I finally caved and allowed myself to be dragged into League of Legends by my friends. They mercifully only threw me to the smaller wolves of regular ol' ARAM, sparing me the absolute brain overload that would've been a freshly born MOBA player unleashed upon ARAM Mayhem's item vomit. Though that mode might not have been the friendliest choice for me, it's proven to be the most popular for League players at large by quite the margin according to third party stat site YearIn.LoL . It's got a whole bunch of year-in-review numbers to crunch—which patch was the most played, how much time people spent playing League overall (484,378.9 years, for the record), and which game mode saw the most plays all round. ARAM Mayhem outranks every other game mode in League by a shocking amount when you look at the global numbers. A whopping 496,576,047 ARAM Mayhem games were played—regular-degular ARAM came in at just under 10% of that at 48,546,913, while Summoner's Rift saw 84,326,988 games played. (Image credit: Riot Games) As for which regions are mad for Mayhem, it looks like it's highly favoured over in Japan, Korea, and North America. The distribution evens out quite surprisingly when you look at Western Europe, with Ranked Solo/Duo being the more popular mode by just a little bit—71,283,510 games versus ARAM Mayhem's 68,606,550 in the region. It doesn't surprise me to see just how popular ARAM Mayhem is, even as someone who was only briefly exposed to the game. It's t
-
-### The creators of Command & Conquer: Renegade X just released a free follow up inspired by Tiberian Sun, and it looks spectacularly ambitious
-Sun, 20 Dec 2026 14:19:48 +0000 — https://www.pcgamer.com/games/fps/the-creators-of-command-and-conquer-renegade-x-just-released-a-free-follow-up-inspired-by-tiberian-sun-and-it-looks-spectacularly-ambitious/
-
-Earlier this year, developer Totem Arts finally wrapped development on Command & Conquer: Renegade X, a spiritual successor to EA's hybrid FPS/Strategy game that had been in development since 2007. You would think that, after such a long and challenging project, Totem Arts might treat themselves to a break. Instead, they've gone and made a second game in the Renegade mould, this one inspired by 2000's Command & Conquer: Tiberian Sun. Released on Friday, Firestorm is a free, 48 player blend of FPS and RTS set in the C&C universe, in which the GDI and NOD square off in large-scale, combined-arms battles. Yet despite the superficial similarities, Totem Arts says the nuts & bolts are quite different from its previous work. "Renegade X was more of a one-to-one remake of C&C Renegade; with its arcade style and a few extra features," Totem Arts explains. "Firestorm is something else entirely. The gunplay is much more modern; the character classes are fewer and more customisable, the levels and battles are larger, there is base-building and a tier system, you spawn via drop pods and spawn points around the map; not all weapons are point-and-shoot; the economy works differently, there are dogfights in the air; and much, much more." The scale and variety of Firestorm are evident in the five-minute launch trailer that Totem Arts released. Pilotable units range from dune buggies and motorcycles to building-sized, quadrupedal mechs, while players can also deploy devastating superweapons l
-
-### Megabonk's secretive creator revealed to be YouTuber DaniDev, who made the action roguelike to prove that his games aren't popular because he is
-Sun, 20 Dec 2026 12:41:58 +0000 — https://www.pcgamer.com/games/roguelike/megabonks-secretive-creator-revealed-to-be-youtuber-danidev-who-made-the-action-roguelike-to-prove-that-his-games-arent-popular-because-he-is/
-
-Megabonk was the surprise Steam sensation of last autumn, a Vampire Survivors clone that augmented poncle's design with 3D levels and skateboarding skeletons. Arriving out of nowhere, it sold a million copies within two weeks of launch, with its mysterious solo developer vedinad saying "I'll be eating spaghetti with EXTRA sauce tonight." But Megabonk's developer is no longer mysterious, as vedinad has revealed himself to be none other than popular YouTuber DaniDev . Honestly, we probably should have figured that out sooner. For the unfamiliar, DaniDev (who also goes by just 'Dani'), is a YouTuber who designs games based upon self-imposed challenges—such as the Squid Game-inspired Crab Game , building a channel that's rapidly approaching four million subscribers. After several years of inactivity on his channel, Dani recently posted a new video called "I secretly made a viral game" (via IGN ) in which he reveals himself as Megabonk's creator and explains how and why he made it. Regarding the why, Dani says it was a reaction to claims that his games are only popular because of his existing following. Citing a comment on one of his YouTube videos as the trigger for this (incredibly successful) harebrained scheme, Dani set himself the challenge of making a hit game under a secret identity, using none of his existing following to promote or market it. To achieve this, Dani opted to capitalise on the popularity of Survivors-style action roguelike by making a 3D game within the genr
-
-### Arrowhead Games is finally addressing Helldivers 2's most annoying pair of problems: 'these systems were starting to crumble under their own weight'
-Sun, 20 Dec 2026 11:09:28 +0000 — https://www.pcgamer.com/games/third-person-shooter/arrowhead-games-is-finally-addressing-helldivers-2s-most-annoying-pair-of-problems-these-systems-were-starting-to-crumble-under-their-own-weight/
-
-If you've played Helldivers 2 in the last year or so, you may have noticed certain aspects of Arrowhead's shooter haven't been working in the way that they should. Perhaps that stratagem you called down didn't land where you directed it, or maybe the hellpod you arrived in was locked into a direct, uncontrollable descent. Both are long-running annoyances. But Arrowhead has been preoccupied with larger problems like overhauling the game's entire galactic war . Now that's done, however, Arrowhead is finally addressing the twin problems of stratagem bouncing and hellpod steering. In a recent Steam post , Arrowhead explained that, although these problems might resemble bugs, they're actually deliberately implemented failsafes intended to stop stratagems and hellpods interfering with the game in specific scenarios. Examples include support stratagems landing in inaccessible locations, and hellpods blocking objectives or interactable items. In other words, they were added to make the experience smoother. But as Helldivers 2's live-service operation expanded, they began to cause problems. "As Helldivers 2 grew following its launch it became clear these systems were starting to crumble under their own weight," Arrowhead explains. "More objects were added, maps grew denser, and the impact of these systems became more common and cluttered." Arrowhead cites the addition of dense urban areas like megafactories and megacities as compounding these issues. "This had the inadvertent effect o
-
-### Ken Levine says he's 'not meaningfully involved' with the BioShock remake, 'But I'm psyched to check it out'
-Sun, 20 Dec 2026 00:19:38 +0000 — https://www.pcgamer.com/games/fps/ken-levine-says-hes-not-meaningfully-involved-with-the-bioshock-remake-but-im-psyched-to-check-it-out/
-
-The remastered versions of the original BioShock games were recently rebranded as "Legacy Editions" , which led some folks to speculate that full remakes might be on the way. (It's me, I'm some folks.) And wouldn't you know it, at The Game Awards—alongside the reveal of series continuation BioShock Memento Mori—a "complete ground-up remake" of BioShock was announced . BioShock's remake is being developed by Certain Affinity and Lightkeeper, a studio headed by Rod Fergusson, who was executive vice president of development on BioShock Infinite. Fergusson went out of his way to mention that BioShock originator Ken Levine was approached and asked what he wished he could have done better in the original game . In a new interview with IGN , Levine has clarified that he didn't have a conversation with Fergusson personally, "But we did have a half-hour conversation with some people at 2K. I think they're already in development on it, but they asked me what were things I might fix. But there's only so much...You can't really be involved at [a] half-an-hour level. I appreciate that they asked me, but I'm not really involved with it. But those guys know what they're doing and it sort of looked pretty to me. I'm not meaningfully involved in it. But I'm psyched to check it out." Though fondly remembered by plenty of players, there were absolutely parts of BioShock that could be improved. It's exactly the kind of game I'd rather see remade with a free hand than just remastered again. "Look
-
-### The Halo show and Warcraft movie went nowhere, so Xbox announces a Halo movie and Warcraft show instead
-Sat, 19 Dec 2026 22:50:57 +0000 — https://www.pcgamer.com/movies-tv/the-halo-show-and-warcraft-movie-went-nowhere-so-xbox-announces-a-halo-movie-and-warcraft-show-instead/
-
-The Halo TV show was cancelled after two seasons , and the Warcraft movie was a smash hit in China , but never did get a follow-up. Why not try them the other way round? A news post on Xbox Wire from Kayleen Walters, president of Xbox XP, has announced, "Halo will be developed into the first-ever Halo feature film and Warcraft into a television series. The Warcraft series will be executive produced by Kilter Films' Jonathan Nolan, Lisa Joy, and Athena Wickham." Kilter Films are the folks behind the excellent Fallout TV show, which is promising. Tough to imagine what they'll do with Warcraft, though. I know plenty of people love its storytelling, but generic fantasy is a tough sell for a wider audience, and obviously it's a wider audience they'll be trying to reach. Xbox XP is a division focused on licensing out videogame adaptations and merchandise , and before she was its president Kayleen Walters ran Mojang and was executive producer on A Minecraft Movie. (She was also vice president of franchise marketing and integrated planning at Lucasfilm.) That's the kind of success Microsoft is obviously hoping to repeat. As Walters wrote, "This builds on work already underway across XBOX franchises with Skydance. On July 23, 2027, Skydance’s Warner Bros. and XBOX will release 'A Minecraft Movie Squared,' the sequel to the smash 2025 hit 'A Minecraft Movie,' which set a new record for the largest opening weekend for a video game adaptation and finished 2025 as the #1 movie at the dome
-
 ## GameSpot
 
-### New Halo Movie And Warcraft TV Series Announced By Skydance
-Sat, 19 Dec 2026 11:28:15 +0000 — https://www.gamespot.com/articles/new-halo-movie-and-warcraft-tv-series-announced-by-skydance/
+### Lance Henriksen, Star Of Aliens And Voice Of Mass Effect s Admiral Hackett, Dies At 86
+Mon, 21 Dec 2026 10:36:38 +0000 — https://www.gamespot.com/articles/lance-henriksen-star-of-aliens-and-voice-of-mass-effects-admiral-hackett-dies-at-86/
 
-Skydance and Xbox announced a deal on Friday to expand their existing partnership with a new Halo movie and a Warcraft TV series. Skydance was already working with Xbox on the Call of Duty movie , and Skydance also now owns the A Minecraft Movie series by way of its acquisition of Warner Bros. Discovery. The expansion of the Xbox deal comes not long after Skydance, led by CEO David Ellison, made headline-grabbing news for its new deals with Leonardo DiCaprio's Appian Way and Avatar director James Cameron. Almost nothing is known about the new Halo movie, but the Skydance press release states that Fallout's Jonathan Nolan and Lisa Joy will be executive producers via Kilter Films, along with Athena Wickham. "Halo and Warcraft are extraordinary worlds that mean a great deal to millions of people, including me," Ellison said. "They've been built over decades by exceptional creators and sustained by communities who care deeply about them. We take that responsibility seriously. Our commitment is to work closely with the creative talent behind these franchises to make films and television that are worthy of the worlds they've built and the fans who love them." A Halo movie is coming from Skydance. A long time ago, Microsoft tried to make a Halo movie with The Lord of the Rings director Peter Jackson, but the project ultimately, and infamously, fell apart-- out of the ashes of that project rose District 9 . Skydance said the new Halo film will "draw from" Halo's "rich universe," and 
+Actor Lance Henriksen, the face and voice behind several iconic pop culture characters, has died at age 86. News of Henriksen's passing was shared through his official Facebook page . "Family and friends will remember his generous spirit, his impish and often irreverent sense of humor, and his fearless heart. He was--and will remain--larger than life," a statement on his page read. With hundreds of acting credits to his name, Henriksen appeared in films, TV shows, and video games throughout his long career. Well-known for his gravelly voice and intense performances, the actor shot to fame in the '80s with roles in The Terminator, Nightmares, and, of course, James Cameron's Aliens. After playing the android Bishop in the 1986 film, Henriksen would reprise the role in 1992's Alien 3--as well as Bishop's designer, Michael Weyland--and he played Charles Bishop Weyland, the man upon whom Bishop was based, in 2004's Aliens vs. Predator. In addition to the Aliens and Predator franchises, Henriksen also played memorable characters in movies like Hard Target, The Quick and the Dead, and Escape from Absolom. He also made his mark on TV with dozens of appearances, including the cult-classic Millennium from X-Files creator Chris Carter, where he played Frank Black, a freelance consultant who could see inside criminals' minds and was employed by the secretive Millennium Group. Beyond film and TV, Henriksen was also a prolific voice actor. His signature voice brought several characters to 
 
 ## Rock Paper Shotgun
+
+### Zero Parades is this year's best videogame bazaar
+Mon, 21 Dec 2026 12:00:00 +0000 — https://www.rockpapershotgun.com/zero-parades-is-this-years-best-videogame-bazaar
+
+I once played a spy RPG. It was brilliant, erratic, cursed. An anti-personnel mine in videogame form. Its enemies, that whole sick crew , called it a cynical counterfeit and an insult to the memory of Disco Elysium . Certainly, it has baggage to spare , and creative debts that are obvious from the opening cinematic. But somewhere along the road of treachery and Balkanisation , the project became something distinctive, something special. It became... Zero Parades: For Dead Spies. Read more
+
+### Strategy game Terror: Endless Night asks the age-old maritime question: when is it okay to start eating your crew?
+Mon, 21 Dec 2026 10:31:50 +0000 — https://www.rockpapershotgun.com/strategy-game-terror-endless-night-asks-the-age-old-maritime-question-when-is-it-okay-to-start-eating-your-crew
+
+Spare a thought for the first sailor to suggest cannibalism when aboard a ship lost at sea. Can you imagine how difficult it is to pick the right moment to say to your friends, 'Look lads, we're all hungry. Perhaps, for the benefit of everyone, we consider eating Gerry.' Pick the moment right and you'll be met with choruses of agreement. You might even have people come up to you later to privately commend you on being brave enough to say it. Not Gerry, of course. He'll be seething. Judge it wrong, though, and suddenly you're forever the guy who wanted to eat their mates because they got a little peckish. That's a reputation that will follow you around for your whole career. Well, in the maritime strategy game Terror: Endless Night, you're going to have to make that choice for yourself and live with the virtual consequences. Read more
 
 ### The Hitman influences helped, but 007 First Light was a spy story all of Bond's own
 Sun, 20 Dec 2026 12:00:00 +0000 — https://www.rockpapershotgun.com/the-hitman-influences-helped-but-007-first-light-was-a-spy-story-all-of-bonds-own
@@ -280,14 +308,4 @@ As a child myself and a friend were treated to a trip to Legoland by my parents.
 Sat, 19 Dec 2026 16:52:00 +0000 — https://www.rockpapershotgun.com/valve-say-no-to-devs-wanting-to-set-up-their-own-steam-next-fest-style-events-citing-their-ongoing-backlog-problem-they-wont-say-is-probably-due-to-ai-still
 
 Last month, Valve shared that they were cancelling the upcoming February edition of their now fairly regular Steam Next Fest. At one point in time the event was quite a useful way of getting demos in front of more eyeballs, but in recent years (as in the years where genAI has become an increasingly difficult to ignore problem) the event has been flooded with submission, drastically reducing visibility. Valve cited the reason for the cancellation being the large backlog of submissions they're having to deal with, and now as a result of this ongoing issue, they've shared how they're changing third-party events. Namely, you can't do your own take on Steam Next Fest. Read more
-
-### Marathon's bold design and lore outshines even Bungie's legendary gunplay
-Sat, 19 Dec 2026 12:00:00 +0000 — https://www.rockpapershotgun.com/marathons-bold-design-and-lore-outshines-even-bungies-legendary-gunplay
-
-Today's door isn't a door. It's a cocoon, and you're on the inside. Synthsilk threads strain against you as you push through the skin of your prison. You tear and part the threads, and eventually you are free! Your synthetic wings unfurl in triumph. You turn around, and behold the bold lettering printed across the outside of the cocoon skin. Sekiguchi Genetics. It's Marathon ! Read more
-
-### What are we all playing this weekend?
-Sat, 19 Dec 2026 08:00:00 +0000 — https://www.rockpapershotgun.com/what-are-we-all-playing-this-weekend-413
-
-Things are winding down for the holiday break here in the Treehouse. Most of the team finished for the holidays yesterday, packing up their suitcases with gaming-related knick knacks and heading out into the cold winter winds to spend time with their "loved ones". Those of us that are left will keep the fires stoked until Christmas Eve and then we're closing the shutters until January 4th. There will still be scheduled articles going out over the holidays. Everyone's been hard at work putting together their selection boxes, picking their most anticipated games for new year year, and the RPS 100: Reader Edition will start going up on Boxing Day. There may even be a Christmas cracker or two&hellip; But, while we may be away, we've also prepared 'What are we all playing this weekend?' posts to go out over the break. (Last year, I only put up the one for the holidays without realising it meant there was nowhere for you all to share what you were up to with each other.) I hope you all have a wonderful Christmas and find ways to relax in what can also be quite a stressful time of year. Read more
 

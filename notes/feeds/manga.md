@@ -1,4 +1,4 @@
-# Manga — harvested 2026-12-20T20:17:17.983Z
+# Manga — harvested 2026-12-21T12:20:25.733Z
 
 ## Anime News Network
 
@@ -9,6 +9,31 @@ _Nothing in the last 48 hours._
 _Nothing in the last 48 hours._
 
 ## Anime Corner
+
+### MyGO and Ave Mujica Anime Sequel Releases Two Commercials
+Mon, 21 Dec 2026 10:41:17 GMT — https://animecorner.me/mygo-and-ave-mujica-anime-sequel-releases-two-commercials/
+
+BanG Dream! released two commercials for the upcoming MyGO and Ave Mujica anime sequel&hellip;
+
+### Tank Chair Season 2 Anime Announced for 2027, Reveals Trailer and Visual by Manga Creator
+Mon, 21 Dec 2026 08:15:47 GMT — https://animecorner.me/tank-chair-season-2-anime-announced-for-2027-reveals-trailer-and-visual-by-manga-creator/
+
+TANK CHAIR anime has officially announced Season 2, which is scheduled to premiere in 2027. The news arrived immediately after Season 1 finished.
+
+### Hunter x Hunter Chimera Ant Arc Stage Play Reveals 8 New Visuals Ahead of January 2027 Premiere
+Mon, 21 Dec 2026 04:42:45 GMT — https://animecorner.me/hunter-x-hunter-chimera-ant-arc-stage-play-reveals-8-new-visuals-ahead-of-january-2027-premiere/
+
+HUNTER x HUNTER THE STAGE 4 has revealed a collection of eight new visuals featuring characters from the Chimera Ant Arc.
+
+### One Piece Reveals Official Birthdays for Xebec and 7 Other Rocks Pirates Members Ahead of God Valley Movie
+Mon, 21 Dec 2026 04:20:22 GMT — https://animecorner.me/one-piece-reveals-official-birthdays-for-xebec-and-7-other-rocks-pirates-members-ahead-of-god-valley-movie/
+
+ONE PIECE has officially revealed the birthdays of eight members of the Rocks Pirates, including their captain, Rocks D. Xebec.
+
+### Black Clover Season 2 Reveals Episode 13 (Finale) Preview, Confirms December 26 Broadcast Time Change
+Mon, 21 Dec 2026 03:43:17 GMT — https://animecorner.me/black-clover-season-2-reveals-episode-13-finale-preview-confirms-december-26-broadcast-time-change/
+
+Black Clover Season 2 released the Episode 13 preview images, synopsis (Episode 183 overall & season finale) ahead of its December 26 premiere.
 
 ### Though I Am an Inept Villainess Cour 2 Reveals Main Trailer Featuring Ending Song
 Sun, 20 Dec 2026 12:09:42 GMT — https://animecorner.me/though-i-am-an-inept-villainess-cour-2-reveals-main-trailer-featuring-ending-song/
@@ -45,32 +70,12 @@ Sun, 20 Dec 2026 05:33:13 GMT — https://animecorner.me/witch-watch-season-2-re
 
 Witch Watch Season 2 revealed a teaser trailer and an October 2027 premiere at&hellip;
 
-### SPY x FAMILY The Movie 2 Reveals Super Teaser Visual, Winter 2027 Release Date
-Sun, 20 Dec 2026 05:28:23 GMT — https://animecorner.me/spy-x-family-the-movie-2-reveals-super-teaser-visual-winter-2027-release-date/
-
-The previously announced SPY x FAMILY The Movie 2 revealed a super teaser visual&hellip;
-
-### SPY x FAMILY Season 4 Premieres October 2027
-Sun, 20 Dec 2026 05:17:41 GMT — https://animecorner.me/spy-x-family-season-4-premieres-october-2027/
-
-SPY x FAMILY Season 4 announced an October 2027 premiere date at Jump Festa&hellip;
-
-### Dan Da Dan Season 3 Reveals New Visual, July 2027 Release Date
-Sun, 20 Dec 2026 04:37:35 GMT — https://animecorner.me/dan-da-dan-season-3-reveals-new-visual-july-2027-release-date/
-
-DAN DA DAN Season 3 revealed a new visual and a July 2027 release&hellip;
-
-### Dan Da Dan Announces Movie For 2028
-Sun, 20 Dec 2026 04:37:21 GMT — https://animecorner.me/dan-da-dan-announces-movie-in-2028/
-
-Dan Da Dan is getting an anime movie slated to release in 2028. The&hellip;
-
-### Mashle Season 3 Reveals New Trailer Featuring Theme Songs Ahead of January 9 Premiere
-Sun, 20 Dec 2026 04:21:32 GMT — https://animecorner.me/mashle-season-3-reveals-new-trailer-featuring-theme-songs-ahead-of-january-9-premiere/
-
-MASHLE: MAGIC AND MUSCLES Season 3 revealed a new trailer featuring the opening and&hellip;
-
 ## MyAnimeList News
+
+### Sudachi no Maoujou Reveals Additional Cast
+Mon, 21 Dec 2026 01:30:50 -0800 — https://myanimelist.net/news/75076478?_location=rss
+
+The official website for the television anime adaptation of Makoto Morishita s Sudachi no Maoujou (The Fledgling Demon Lord s Starter Shop) manga revealed additional cast members on Monday. The anime is scheduled to premiere on January 4 at 11.30 p.m. on TOKYO MX and BS11, followed by MBS. Cast Mole: Taiten Kusunoki (Mushoku Tensei II: Isekai Ittara Honki Dasu) Village Chief: Nobuyuki Hiyama (Gachiakuta) Lira: Mariya Ise (Marriagetoxin) Charite: Minori Fujidera (Akane-banashi) Jun Tai...
 
 ### One Piece Film: God Valley Reveals Main Staff, Teaser Trailer for August 6 Opening
 Sun, 20 Dec 2026 09:06:00 -0800 — https://myanimelist.net/news/75073792?_location=rss
@@ -122,24 +127,14 @@ Sat, 19 Dec 2026 19:16:43 -0800 — https://myanimelist.net/news/75072027?_locat
 
 The Jump Studio special stage commemorating the 20th anniversary of the Katekyou Hitman Reborn! (Reborn!) anime series announced a new anime project for Akira Amano s action comedy manga on Sunday. Amano originally published Reborn! as a one shot, later retitled Katekyo Hitman Reborn!, in Weekly Shounen Jump in November 2003. The manga began regular serialization in May 2004, concluding in November 2012. Shueisha published the 42nd and final volume in March 2013. As of July 2016, the manga...
 
-### Gokigen You, Ikkyoku Ikaga? Reveals Main Cast Pair, Staff, Teaser Promo, 2027 Debut
-Sat, 19 Dec 2026 01:22:56 -0800 — https://myanimelist.net/news/75069736?_location=rss
-
-The official website for the television anime adaptation of Tsukasa Unohana s Gokigen You Ikkyoku Ikaga (Good Day to You, How About a Game?) revealed the main cast pair, additional staff, a teaser visual (pictured), and a teaser promotional video on Saturday. The anime series is scheduled to premiere in 2027. Voice actors Kana Hanaiwa and Yurie Funato (Hoshikuzu Telepath) are starring as Sae Kitaouji and Chise Kannami, respectively. Staff Art Director: Masanori Nishiyama (Aishiteru Game wo...
-
-### Fifth Boku no Hero Academia Anime Movie Announced
-Sat, 19 Dec 2026 00:18:52 -0800 — https://myanimelist.net/news/75069606?_location=rss
-
-The Boku no Hero Academia (My Hero Academia) Jump Super Stage at Jump Festa 2027 announced the fifth anime movie on Saturday, revealing the main staff and an announcement promotional video. Staff Director: Kenji Nagasaki (Boku no Hero Academia) Character Design: Yoshihiko Umakoshi (Majo Minarai wo Sagashite) Chief Executive Supervision: Kouhei Horikoshi Production Supervision: Bones Studio: Bones Film Horikoshi will serve as the chief executive supervisor for the first time. The new movie will...
-
 ## Otaku USA
 
 _Nothing in the last 48 hours._
 
 ## Anime UK News
 
-### Secondhand Sisters Volumes 2 and 3 Review
-Sat, 19 Dec 2026 10:00:00 +0000 — https://animeuknews.net/2026/12/secondhand-sisters-volumes-2-and-3-review/
+### Anime UK News Review of 2026 Part 1: Anime
+Mon, 21 Dec 2026 10:00:21 +0000 — https://animeuknews.net/2026/12/anime-uk-news-review-of-2026-part-1-anime/
 
-Battan's engrossing family drama continues in these two volumes that cast light on how Jun, Ran and Rikkun have ended up in this troublesome situation...
+So many new anime series have streamed in 2026 – but has the standard begun to slip? And good to see more anime in cinemas across the UK. The Anime UK News writers look back over the year’s offerings and look forward to 2027…
 

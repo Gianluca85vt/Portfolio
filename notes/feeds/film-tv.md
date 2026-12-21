@@ -1,172 +1,177 @@
-# Film & TV — harvested 2026-12-20T20:17:17.983Z
+# Film & TV — harvested 2026-12-21T12:20:25.733Z
 
 ## Variety
 
-### SNL Makes Its French Debut With Political Jabs, Poop Jokes and Plenty of Profanity
-Sun, 20 Dec 2026 19:49:13 +0000 — https://variety.com/2026/tv/global/saturday-night-live-french-debut-political-jabs-profanity-1236980513/
+### Stockfish Festival Bows Residency and Looks to Latin America Under New Industry Head Tania Zarak Quintana
+Mon, 21 Dec 2026 12:10:31 +0000 — https://variety.com/2026/film/global/stockfish-festival-residency-mexico-u-s-iceland-1236980741/
 
-Excuse my French! While Timothée Chalamet made headlines for dropping the F-bomb on Saturday Night Live during a fiery plea for AI guardrails, the show’s new French cousin debuted that same night on pay-TV channel Canal+ with plenty of profanity and a distinctly Gallic brand of humor. Lorne Michaels’ advice to the producers to make [ ]
+Iceland’s Stockfish Film Industry Festival, a non-profit run by Iceland s professional filmmaking associations, has launched the Reykjavík Residency, a new international program meant for established and mid-career filmmakers. Led by its newly appointed head of industry, Mexican film executive and producer Tania Zarak Quintana, the new residency, taking place April 14–18, is an immersive [ ]
 
-### Marvel Fans Push Back Against ‘Avengers: Doomsday’ Earning the MCU’s Lowest Rotten Tomatoes Score: ‘Don’t Believe These Critics’
-Sun, 20 Dec 2026 19:23:22 +0000 — https://variety.com/2026/film/news/avengers-doomsday-marvel-fans-rotten-tomatoes-reactions-1236980603/
+### ‘The Ground Beneath Our Feet’ Review: Icelandic Documentary Is an Intimate, Impressionistic Look at the Last Phase of Life
+Mon, 21 Dec 2026 10:44:39 +0000 — https://variety.com/2026/film/reviews/the-ground-beneath-our-feet-review-1236973287/
 
-Ask any Marvel fan going to see “Avengers: Doomsday” this weekend about their most exhilarating moviegoing experience, and you’ll find that the answer is almost a foregone conclusion. They’ll speak in the same cadence as one might describe a spiritual awakening when recounting their first time seeing 2019’s “Avengers: Endgame,” the decade-long culmination of Marvel’s [ ]
+In Reykjavik’s Grund senior home, auxiliary nurse/filmmaker Yrsa Roca Fannberg (“The Last Autumn”) turns a sensitive eye on those she cares for as well as cares about in “The Ground Beneath Our Feet,” Iceland’s first-ever documentary submission for the International Feature Oscar. Shot over two years, it’s an intimate, impressionist work focusing on the weathered [ ]
 
-### Kat Dennings Says a Studio Exec Oversaw Her ‘Nick Norah s Infinite Playlist’ Costume Fitting to ‘Make Sure I Didn’t Look Too Fat’: ‘They Didn’t Want’ My ‘Upper Arms’ On Screen
-Sun, 20 Dec 2026 18:49:40 +0000 — https://variety.com/2026/film/news/kat-dennings-nick-norahs-infinite-playlist-costume-fat-1236980610/
+### Squid Game Star Lee Jung-jae s Artist Company Teams With Former Alibaba Entertainment Chief Fan Luyuan on Korea-China Joint Venture
+Mon, 21 Dec 2026 10:02:28 +0000 — https://variety.com/2026/film/news/squid-game-lee-jung-jae-ex-alibaba-chief-fan-luyuan-china-jv-1236981173/
 
-“2 Broke Girls” star Kat Dennings recently revealed that while filming the 2008 rom-com “Nick Norah s Infinite Playlist,” a studio executive was “instructed” to oversee her wardrobe fitting to “make sure” the actresses “didn’t look too fat.” In the film, Dennings starred opposite Michael Cera as two music-obsessed teens who spend the night searching [ ]
+Squid Game star Lee Jung-jae s Artist Company is launching a joint venture with Fan Luyuan, who used to be chair and CEO of Alibaba s entertainment arm. The venture will make and distribute film and video content for global audiences. The two sides signed a memorandum of understanding in Beijing earlier this month. The company s name, [ ]
 
-### ‘Dune: Part Three’ Artisans Built a 300-Foot Sandworm in the Abu Dhabi Desert
-Sun, 20 Dec 2026 18:24:00 +0000 — https://variety.com/2026/artisans/features/dune-3-300-foot-sandworm-1236978188/
+### Korea Box Office: Avengers: Doomsday Captures 75% Market Share Ahead of Dune: Part Three
+Mon, 21 Dec 2026 08:19:53 +0000 — https://variety.com/2026/film/box-office/korea-box-office-avengers-doomsday-75-percent-market-share-1236981164/
 
-Sandworms are back! As Denis Villeneuve’s “Dune” trilogy concludes, the filmmaker wanted the finale, “Dune: Part Three,” to feel completely new and fresh. That was his directive to the artisans. Production designer Patrice Vermette, who had previously built sandworm skins on motion bases and collaborated with the film’s visual effects supervisor to bring the creatures [ ]
+Marvel Studios tentpole Avengers: Doomsday stormed into South Korean cinemas over the weekend of Dec. 18–20, claiming a massive 75.52% share of theatrical receipts in a blockbuster pre-Christmas showdown with Dune: Part Three. According to data from KOBIS, the tracking service operated by the Korean Film Council, the superhero event grossed $13.9 million from 1,725,246 [ ]
 
-### Willie Geist Delivers Emotional Goodbye to ‘Morning Joe’ After 20 Years: It s ‘Not a Job, It’s a Life’
-Sun, 20 Dec 2026 17:31:49 +0000 — https://variety.com/2026/tv/news/willie-geist-emotional-goodbye-morning-joe-20-years-1236980552/
+### China Box Office: Avengers: Doomsday Storms to $119 Million Debut as Dune: Part Three Faces Release Uncertainty
+Mon, 21 Dec 2026 07:52:53 +0000 — https://variety.com/2026/film/box-office/china-box-office-avengers-doomsday-1236981162/
 
-After nearly 20 years, Willie Geist has said goodbye to “Morning Joe” and his longtime MS Now colleagues, Joe Scarborough and Mika Brzezinski. “Everything good that’s happened in my life professionally started right here,” Geist said near the end of his farewell segment. “Thank you, Joe, thank you, Mika. I love you.” The three co-hosts [ ]
+Disney’s Marvel tentpole Avengers: Doomsday stormed to the top of the mainland China box office during the Dec. 18–20 weekend, grossing RMB442.8 million ($66.1 million) over the three-day frame, according to data from Artisan Gateway. Following its Wednesday, Dec. 16 opening, the superhero crossover event has already amassed a cumulative haul of $119.6 million, instantly [ ]
 
-### Box Office: Avengers: Doomsday Assembles Second-Biggest Global Debut Ever With $975 Million
-Sun, 20 Dec 2026 17:23:44 +0000 — https://variety.com/2026/film/box-office/avengers-doomsday-global-box-office-opening-second-biggest-1236980539/
+### How a Comedian Scammed the Monarchy and Became Prince of Cambodia
+Mon, 21 Dec 2026 04:35:00 +0000 — https://variety.com/2026/tv/news/oobah-butler-prince-of-cambodia-1236980449/
 
-Now those are some heroic ticket sales. Disney and Marvel s Avengers: Doomsday powered to $975 million worldwide in its first weekend of release, including a record-breaking $365 million in North America and $610 million overseas. Those ticket sales register as the second-biggest global debut of all time, behind only 2019 s Avengers: Endgame with $1.2 billion [ ]
+In his HBO series “Scams for a Better Tomorrow,” comedian and gonzo journalist Oobah Butler exposes — and exploits — the bullshit clogging American industries. He develops a skin serum made from “ethically sourced” children’s tears to stick it to the wellness world, and he uses mind tricks to fool top sommeliers into endorsing smoke-tainted wine. His [ ]
 
-### Avengers: Doomsday and Dune 3 Obliterate Record for Biggest Weekend in Box Office History With $465 Million
-Sun, 20 Dec 2026 17:00:02 +0000 — https://variety.com/2026/film/box-office/avengers-doomsday-dune-3-record-biggest-weekend-box-office-1236973849/
+### Frankie Valli, Singer With The Four Seasons Who Had Hits With Sherry, Big Girls Don t Cry, Dies at 92
+Mon, 21 Dec 2026 04:15:10 +0000 — https://variety.com/2026/music/news/frankie-valli-dead-dies-four-seasons-singer-1236981048/
 
-Three cheers for Dunesday. Avengers: Doomsday and Dune: Part Three just powered the biggest collective weekend in box office history with an estimated $465 million across all movies, according to Rentrak. The combined force of these two blockbusters has obliterated the prior record, set earlier this year as “Spider-Man: Brand New Day” and “The Odyssey” [ ]
+Singer Frankie Valli, whose three-and-a-half-octave range and skyrocketing falsetto animated a lengthy run of hits by the New Jersey vocal group the Four Seasons, has died. He was 92. No cause of death was given. Valli s family released a statement on Dec. 20 on his official social media accounts announcing the news. Frankie lived his [ ]
 
-### Box Office: Avengers: Doomsday Shatters Opening Weekend Records With $365 Million, Dune 3 Launches to $78 Million
-Sun, 20 Dec 2026 16:38:43 +0000 — https://variety.com/2026/film/box-office/avengers-doomsday-box-office-opening-weekend-record-dune-3-debut-1236980530/
+### Randeep Hooda Makes South Indian Debut With Kannada Film Paraak Opposite Sriimurali (EXCLUSIVE)
+Mon, 21 Dec 2026 03:30:00 +0000 — https://variety.com/2026/film/news/randeep-hooda-south-indian-debut-kannada-film-paraak-1236980507/
 
-The Avengers are rewriting box office record books again. Over the weekend, Disney and Marvel s Avengers: Doomsday delivered a staggering, unprecedented $365 million from 4,020 North American theaters. It s the biggest debut in domestic box office history, beating the record set earlier this year by another Marvel sequel, Spider-Man: Brand New Day, with $360 million. [ ]
+Randeep Hooda is set to make his first South Indian film with Paraak, a Kannada-language feature in which he plays a character inspired by Ashwatthama, the immortal warrior of the Hindu epic the Mahabharata. Kannada star Sriimurali co-stars in the film, which is the directorial debut of Halesh Kogundi. Brand Studios is producing. The mythology [ ]
 
-### Timothée Chalamet Delivers Passionate Anti-AI Speech During ‘SNL’ Goodnights: ‘We Don’t All Want to F ing Die’
-Sun, 20 Dec 2026 06:07:43 +0000 — https://variety.com/2026/tv/news/snl-timothee-chalamet-anti-ai-speech-1236980485/
+### Lance Henriksen, Star of Aliens, Millennium, Dies at 86
+Mon, 21 Dec 2026 03:07:35 +0000 — https://variety.com/2026/film/news/lance-henriksen-dead-aliens-millennium-1236981004/
 
-Timothée Chalamet closed out his latest Saturday Night Live hosting gig with a surprise rally against artificial intelligence and a demand for guardrails on the technology. Hey, I want to say one thing, Chalamet said while surrounded by the SNL cast, musical guest Charli XCX and his Dune: Part Three co-stars Anya Taylor-Joy and Jason [ ]
+Lance Henriksen, who played the android Bishop in the Alien franchise, starred in Fox s cult hit series Millennium and played the police detective in the original The Terminator, died Dec. 17. He was 86. His obit was posted on his official Facebook page. Family and friends will remember his generous spirit, his impish and often [ ]
 
-### Timothée Chalamet and Pete Davidson Reunite Their Rap Duo Xan Mob on SNL for Variety s Actors on Actors Parody
-Sun, 20 Dec 2026 05:43:44 +0000 — https://variety.com/2026/film/news/timothee-chalamet-pete-davidson-rap-xan-mob-snl-1236980451/
+### ‘The Gilded Age’ Bosses on Why Oscar and Enid Wouldn’t Adopt Marian’s Baby, Ada’s Heartbreak and Switching Showrunners for Season 5: ‘The Show Has Never Been Stronger’
+Mon, 21 Dec 2026 03:00:00 +0000 — https://variety.com/2026/tv/news/the-gilded-age-season-4-finale-julian-fellowes-1236978163/
 
-Timothée Chalamet revived fan-favorite “Saturday Night Live” character, brainless rapper $mokeCheddaThaAssGetta, alongside his partner, Pete Davidson’s Guaplord — and it all took place during a parody of Variety’s Actors on Actors. Chalamet was paired opposite Colman Domingo, played by Kenan Thompson, who was celebrating his role as Joseph Jackson in “Michael.” Meanwhile, Chalamet’s $mokeCheddaThaAssGetta has been [ ]
+SPOILER ALERT: This story contains plot details from “Break the Glass,” the Season 4 finale of “The Gilded Age,” now streaming on HBO Max. The sun has now set on another season of “The Gilded Age,” and true to an action-packed installment of HBO’s hit costume drama, this finale had everything: A shotgun wedding! Marital [ ]
 
 ## The Hollywood Reporter
 
-### Colman Domingo Reacts to Kenan Thompson’s SNL Impression of Him: I Am Laughing
-Sun, 20 Dec 2026 19:47:50 +0000 — https://www.hollywoodreporter.com/tv/tv-news/colman-domingo-reacts-kenan-thompson-snl-impression-1236780962/
+### La Bola Negra Lifts Spain s Atresmedia to Record Box Office
+Mon, 21 Dec 2026 09:58:28 +0000 — https://www.hollywoodreporter.com/movies/movie-news/la-bola-negra-distributor-atresmedia-record-box-office-1236781264/
 
-Thompson portrayed Domingo during a sketch with host Timothée Chalamet for the final episode of 2026.
+The Spanish distributor has taken in more than $85 million from 11 million admissions this year, more than half from 'La Bola Negra.'
 
-### The Joys of Flying (Semi) Private
-Sun, 20 Dec 2026 19:00:00 +0000 — https://www.hollywoodreporter.com/lifestyle/lifestyle-news/joys-flying-semi-private-1236777756/
+### Frankie Valli, Four Seasons Frontman With That Famed Falsetto, Dies at 92
+Mon, 21 Dec 2026 04:04:17 +0000 — https://www.hollywoodreporter.com/music/music-news/frankie-valli-dead-four-seasons-1236781214/
 
-As commercial travel becomes ever more inconvenient, what was once a luxury can save time, aggravation and, yes, even money — especially if you have a dog
+The singer had hits with “Sherry,” “Big Girls Don’t Cry,” “Walk Like a Man,” “Rag Doll” and “Grease,” and he and his group’s origin story, ‘Jersey Boys,’ was a Broadway sensation.
 
-### Why Is Hollywood So Hot for Tech Villains?
-Sun, 20 Dec 2026 18:00:00 +0000 — https://www.hollywoodreporter.com/business/digital/hollywood-tech-villains-1236777612/
+### The Gilded Age Star Denée Benton on Peggy’s Boom Season, Making TV History and Saying Goodbye to One Showrunner After Season 4
+Mon, 21 Dec 2026 03:11:34 +0000 — https://www.hollywoodreporter.com/tv/tv-features/the-gilded-age-season-4-finale-peggy-denee-benton-interview-1236781192/
 
-From Elizabeth Holmes to Sam Bankman-Fried, the industry is finding sympathy for tech’s fallen titans. But how much humanizing is too much?
+Following the season finale, Benton also speaks on behind the scenes developments, namely departing co-showrunner Sonja Warfield’s impact and what excites her about season five co-showrunner Davita Scarlett following in Warfield’s footsteps alongside the show’s creator Julian Fellowes.
 
-### Cynthia Nixon Discusses Her Gilded Age Evolution
-Sun, 20 Dec 2026 17:53:35 +0000 — https://www.hollywoodreporter.com/tv/tv-news/cynthia-nixon-gilded-age-season-4-interview-1236780891/
+### The Gilded Age Finale: Showrunners Julian Fellowes and Sonja Warfield on Why They Chose to Tackle Racism and Unwed Pregnancy Amid Excitement of Statue of Liberty’s Arrival in Season 4
+Mon, 21 Dec 2026 03:00:00 +0000 — https://www.hollywoodreporter.com/tv/tv-features/the-gilded-age-season-4-finale-showrunners-interview-1236781169/
 
-The actress shares her takes on the slow-burn HBO drama, her wish for one more season of 'And Just Like That...' and her new gig nominating judges.
+Fellowes and Warfield share why they chose to address unwed pregnancy with Marian and Larry, Agnes and Ada’s sibling dynamic, interracial dating, and the Statue of Liberty’s New York City arrival, among other topics in the fourth season of HBO's hit drama, which now looks ahead to season five.
 
-### Avengers: Doomsday Scores Biggest Weekend Ever With $365M, Beating Spider-Man: Brand New Day
-Sun, 20 Dec 2026 16:39:24 +0000 — https://www.hollywoodreporter.com/movies/movie-news/avengers-doomsday-box-office-record-opening-spider-man-dune-1236780889/
+### Lance Henriksen, Actor in Aliens and Millennium, Dies at 86
+Mon, 21 Dec 2026 02:35:07 +0000 — https://www.hollywoodreporter.com/movies/movie-news/lance-henriksen-dead-aliens-millennium-1236781165/
 
-Along with setting the domestic box office record, the Marvel blockbuster delivered the second-best global debut ever. Meanwhile, 'Dune: Part Three' also drew audiences amid the buzzy Dunesday frame.
+Deeply committed to his work, he also was memorable in ‘Pumpkinhead,’ ‘Near Dark,’ ‘Hard Target’ and lots more.
 
-### Timothée Chalamet Calls for Guardrails on AI During SNL Goodnights
-Sun, 20 Dec 2026 06:18:55 +0000 — https://www.hollywoodreporter.com/tv/tv-news/timothee-chalamet-guardrails-ai-snl-1236780876/
+### Avengers: Doomsday : Who Dies in the Marvel Blockbuster
+Mon, 21 Dec 2026 00:32:15 +0000 — https://www.hollywoodreporter.com/lists/avengers-doomsday-character-deaths-who-died/
 
-"Those that are actually in power with this thing, please put some guardrails on, if those are what the experts are saying, because we don't all want to f***ing die," the Oscar nominee said.
+But is anyone ever really dead in the MCU?
 
-### Timothée Chalamet Addresses Opera, Ballet Controversy in Buzzy SNL Monologue as Michael B. Jordan, Tina Fey and Jason Momoa Make Cameos
-Sun, 20 Dec 2026 04:53:58 +0000 — https://www.hollywoodreporter.com/tv/tv-news/timothee-chalamet-snl-ballet-opera-michael-b-jordan-tina-fey-1236780797/
+### New York Cinema Hilariously Re-Creates Avengers: Doomsday Post-Credits Scene After Disney Draws Backlash From Moviegoers
+Sun, 20 Dec 2026 23:26:47 +0000 — https://www.hollywoodreporter.com/movies/movie-news/fake-avengers-doomsday-post-credits-scene-disney-backlash-1236781028/
 
-Pete Davidson popped up in the cold open for a surprise appearance; he and Chalamet later reprised their viral SoundCloud rapper characters for a sketch.
+Fans were upset at the revelation that the official post-credits scene would be shown only at Infinity Vision screenings, so one theater came up with an alternative.
 
-### Kat Dennings Says Nick and Norah’s Infinite Playlist Studio Wanted Her Upper Arms Covered in Costume To Make Sure I Didn’t Look Too Fat
-Sun, 20 Dec 2026 02:42:25 +0000 — https://www.hollywoodreporter.com/movies/movie-news/kat-dennings-nick-norahs-infinite-playlist-studio-upper-arms-1236780815/
+### RHOBH Star Bozoma Saint John Airlifted to Hospital After Devastating Fall During Honeymoon
+Sun, 20 Dec 2026 22:14:41 +0000 — https://www.hollywoodreporter.com/news/general-news/rhobh-bozoma-saint-john-injured-fall-honeymoon-hospital-1236781012/
 
-The actress said an unnamed woman, who told Dennings she was "from the studio," was present during her fitting and was "really critiquing my body."
+"Every doctor and nurse has said that it's a miracle I survived the fall at all," she said on social media.
 
-### Aaron Taylor-Johnson Reveals Extreme Werwulf Preparation: 500-Calorie Diet, Six-Week Vow of Silence and More
-Sun, 20 Dec 2026 01:31:08 +0000 — https://www.hollywoodreporter.com/movies/movie-news/aaron-taylor-johnson-werwulf-preparation-diet-silence-1236780760/
+### Why Marshals Star Brecken Merrill Says It Doesn t Feel Like He s Playing Tate Dutton Anymore: I Just Play Myself
+Sun, 20 Dec 2026 20:56:58 +0000 — https://www.hollywoodreporter.com/tv/tv-news/marshals-brecken-merrill-doesnt-feel-playing-tate-dutton-1236780997/
 
-The actor detailed the physical and psychological transformation behind his starring role in Robert Eggers' horror film, releasing in theaters on Christmas Day.
+The 18-year-old has been playing Luke Grimes' onscreen son since the first season of 'Yellowstone' in 2018.
 
-### Caleb Hearon Urges Studios to Stop Paying People $25 Million Per Movie: Actors Can Counter High Offers by Saying Pay Me Less and the Crew Better
-Sun, 20 Dec 2026 00:20:41 +0000 — https://www.hollywoodreporter.com/movies/movie-news/caleb-hearon-stop-paying-actors-25-million-crew-pay-better-1236780789/
+### Denis Villeneuve Says He Doesn t Judge Filmmakers Using AI, But Didn t Use Technology in Dune Films
+Sun, 20 Dec 2026 20:18:16 +0000 — https://www.hollywoodreporter.com/movies/movie-news/denis-villeneuve-no-ai-dune-3-doesnt-judge-filmmakers-1236780988/
 
-The actor-comedian is calling out the "psychotic paychecks" some actors are being offered while crew members "get no backend."
+"As long as it is a tool, an extension of human creativity, that’s OK. But if it replaces human creativity, then there’s a problem," the filmmaker said.
 
 ## Deadline
 
-### Annie Potts Asks Why California Govt Not Helping Out More Amid Production Exodus, Points To Young Sheldon Workers Driving Ubers
-Sun, 20 Dec 2026 19:59:36 +0000 — https://deadline.com/2026/12/annie-potts-why-govt-not-helping-more-production-exodus-1237255299/
+### BBC Breakfast Announces Tina Daheley As Naga Munchetty s Successor
+Mon, 21 Dec 2026 11:33:16 +0000 — https://deadline.com/2026/12/bbc-breakfast-tina-daheley-naga-munchetty-replacement-1237255558/
 
-Nearly three years after the Young Sheldon finale, Annie Potts has seen Hollywood become a barren wasteland for industry folk. The Golden Globe nominee recently questioned why the California government is not helping out more to keep production in the state, noting there were crickets and tumbleweeds at Warner Bros. the last time she filmed [ ]
+BBC Breakfast is welcoming a new presenter to the red sofa. BBC One s flagship morning show has named Tina Daheley as the successor to Naga Munchetty, who exited after 17 years to become the host of Radio 5 Live s breakfast show. Daheley will join BBC Breakfast in January, having previously presented news bulletins on Radio [ ]
 
-### Indian Sneaker Fest Apologizes, Opens Investigation After Chainsmokers Andrew Taggart Hit With Unauthorized Drone
-Sun, 20 Dec 2026 18:25:08 +0000 — https://deadline.com/2026/12/indian-sneaker-fest-chainsmokers-andrew-taggart-hit-drone-1237255268/
+### Equity Loses Court Appeal To Classify UK Casting Directory Spotlight As Acting Agency
+Mon, 21 Dec 2026 11:11:46 +0000 — https://deadline.com/2026/12/equity-loses-appeal-casting-directory-spotlight-agency-1237255550/
 
-While performing at the Indian Sneaker Festival, The Chainsmokers were joined by an unexpected guest. In a video the electronic duo posted from Saturday s set, a small drone crashed into the back of Andrew Taggart s head as he continued performing Sick Boy in confusion. Was that a drone? he mouthed to someone on the stage. [ ]
+UK acting union Equity has suffered another defeat in its legal battle with casting directory Spotlight. England and Wales Court of Appeal has upheld a landmark High Court ruling dismissing Equity’s claim that Spotlight should be classed as an employment agency. With about 100,000 actors and performers on its books, Spotlight is used by casting [ ]
 
-### ‘The Debut’ Tops $1 Million On Second Weekend In Limited Release Specialty Box Office
-Sun, 20 Dec 2026 18:21:56 +0000 — https://deadline.com/2026/12/indie-film-box-office-the-debut-tops-one-million-dollars-1237255235/
+### Harry Potter Star Janet McTeer Voices Deep Support For Trans Community Ahead Of HBO Series
+Mon, 21 Dec 2026 09:28:04 +0000 — https://deadline.com/2026/12/harry-potter-janet-mcteer-deeply-supportive-trans-community-1237255512/
 
-A24’s The Debut continued its terrific limited run in week two with $258k on five screens, topping $1 million (at $1,000,865). The Jesse Eisenberg community theater comedy starring Julianne Moore and Paul Giamatti, which had the year’s best limited opening last weekend, is Certified Fresh on Rotten Tomatoes, with stellar exits. Heads into a limited [ ]
+The new Professor McGonagall has voiced her backing for the transgender community amid continued controversy over J.K. Rowling s views on gender diversity. In an interview with The Guardian newspaper, Janet McTeer said she was deeply supportive of transgender individuals, describing the debate about trans rights as very emotional. McTeer suggested that she had been able [ ]
 
-### Colman Domingo Praises Kenan Thompson s SNL Impression Of Him: Beyond Honored Tickled
-Sun, 20 Dec 2026 17:57:26 +0000 — https://deadline.com/2026/12/colman-domingo-praises-kenan-thompson-snl-impression-1237255251/
+### Kelley Curran Talks Enid s The Gilded Age Glow-Up Across 4 Seasons, Her Character s Baby Fever Going Toe-To-Toe With Carrie Coon
+Mon, 21 Dec 2026 05:44:17 +0000 — https://deadline.com/2026/12/kelley-curran-the-gilded-age-seasons-4-finale-interview-1237255452/
 
-While Saturday Night Live has been known to ruffle some feathers with its celebrity impressions, Colman Domingo was all laughs. Following this weekend s episode, the 2x Oscar nominee praised SNL cast member Kenan Thompson I am [crying emoji] laughing. Brilliant. Kenan is a treasure. Timmy is wild. Love it, wrote Domingo on X, adding in [ ]
+SPOILER ALERT: The following reveals major plot points from tonight s The Gilded Age Season 4 finale. Kelley Curran s The Gilded Age character Enid has proven her worth many times across the show s four seasons, more than any person should have to. Finally, in Season 4, viewers start to see the fruits of her labor, going [ ]
 
-### Denis Villeneuve Used No AI In Making Dune: Part Three But Says I Don t Judge Filmmakers Who Do
-Sun, 20 Dec 2026 17:20:22 +0000 — https://deadline.com/2026/12/denis-villeneuve-used-no-ai-making-dune-part-three-1237255242/
+### Frankie Valli Dies: The Four Seasons Lead Singer, Solo Star Jersey Boys Subject Was 92
+Mon, 21 Dec 2026 04:09:59 +0000 — https://deadline.com/2026/12/frankie-valli-dead-1237255472/
 
-As Hollywood continues to embrace AI, Denis Villeneuve opted to complete his Dune trilogy the old-fashioned way. While discussing Dune: Part Three, the 4x Oscar nominee ensured that although there s a lot of computer-generated images in the concluding installment of his cinematic saga, there s no AI in the film. I don t judge filmmakers who are [ ]
+Frankie Valli, the singer who led The Four Seasons to become one of early rock n roll s biggest groups, had a hitmaking solo career and was among the subjects of the smash Broadway musical and 2014 film Jersey Boys, died today. The Valli family and The Four Seasons Organization confirmed the news to People. He [ ]
 
-### Avengers: Doomsday $975M WW Is 2nd Highest Opening Of All-Time Behind Endgame ; Dune 3 $181M WW Global Box Office Update
-Sun, 20 Dec 2026 16:30:00 +0000 — https://deadline.com/2026/12/box-office-international-avengers-doomsday-1237253293/
+### The Gilded Age Star Cynthia Nixon Talks Ada s Forbidden Love Story In Season 4; Sonja Warfield On Picking Ada For Interracial Storyline
+Mon, 21 Dec 2026 03:34:19 +0000 — https://deadline.com/2026/12/the-gilded-age-cynthia-nixon-interracial-love-interview-1237255407/
 
-SUNDAY AM: Disney/Marvel s Avengers: Doomsday just pushed Sony/Marvel s Spider-Man: Brand New Day out of the way, with the Russo Brothers directed movie now the No. 2 opening of all-time with $975M worldwide, behind the duo s Avengers: Endgame which prevails in the top spot with $1.22B. Brand New Day s bowed to a global of $932M. Meanwhile, [ ]
+SPOILER ALERT: The following reveals major plot points from tonight s The Gilded Age Season 4 finale. HBO s The Gilded Age s fourth season brought love again to Ada Forte s (Cynthia Nixon) front door by way of a handsome gentleman named Dr. Reginald Harris (Dennis Haysbert). Harris, a mentor of Dr. William Kirkland s (Jordan Donica), shared a [ ]
 
-### Avengers: Doomsday Edges Out Brand New Day With All-Time $365M U.S. Opening Record, Lands B CinemaScore; Dune 3 $78M Sunday Update
-Sun, 20 Dec 2026 16:17:00 +0000 — https://deadline.com/2026/12/box-office-avengers-doomsday-dune-3-1237254065/
+### Lance Henriksen Dies: Millennium, Aliens Right Stuff Actor Was 86
+Mon, 21 Dec 2026 03:17:35 +0000 — https://deadline.com/2026/12/lance-henriksen-dead-millennium-actor-1237255414/
 
-SUNDAY AM: When you get into business with Dr. Doom, life can have its ups and downs. There is a chance this weekend, that Disney/Marvel s Avengers: Doomsday may not beat Sony/Marvel s Spider-Man: Brand New Day s all-time opening domestic record of $360M and we ll know more tomorrow AM. Right now, Disney is calling the all-time record [ ]
+Lance Henriksen, the intense actor who often stole scenes from bigger stars in projects such as Aliens, Millennium and The X-Files, has died. The news of his passing on December 17 was announced in a post to the actor s X account. He was 86. In director James Cameron s Aliens, Henriksen played the android Bishop. He [ ]
 
-### Timothée Chalamet Uses SNL Curtain Call To Urge Govt To Put Some Guardrails On AI Because We Don t All Wanna F*cking Die
-Sun, 20 Dec 2026 06:11:39 +0000 — https://deadline.com/2026/12/timothee-chalamet-snl-curtain-guardrails-ai-1237255132/
+### Blake Ritson Talks The Gilded Age Season 4 Surprise Ending For Oscar, Finding Love In Lavender Marriage His Character s Possible Bisexuality
+Mon, 21 Dec 2026 03:09:25 +0000 — https://deadline.com/2026/12/blake-ritson-the-gilded-age-season-4-finale-interview-1237255372/
 
-As Timothée Chalamet was joined by his Dune family during his Saturday Night Live curtain call, he used the platform to speak on an important issue. On tonight s episode of the NBC sketch comedy show, the four-time Oscar nominee dropped an F-bomb in an impassioned plea to the government to put some guardrails on AI [ ]
+SPOILER ALERT: The following reveals major plot points for The Gilded Age s Season 4 finale titled Break the Glass. Blake Ritson was still riding high when he spoke to Deadline last week about the Season 4 finale of HBO s hit period drama The Gilded Age, in which he brings to life the character of Oscar [ ]
 
-### Michael Che Tricks Colin Jost Into Taking Shot On SNL s Final Weekend Update Of 2026: Don t Tell The FCC
-Sun, 20 Dec 2026 06:00:12 +0000 — https://deadline.com/2026/12/michael-che-tricks-colin-jost-taking-shot-snl-weekend-update-1237255172/
+### Peter Gallagher Joins The Gilded Age Cast For Season 5, Talks Surprise Season 4 Finale Cameo Reuniting With Christine Baranski Cynthia Nixon
+Mon, 21 Dec 2026 03:00:00 +0000 — https://deadline.com/2026/12/peter-gallagher-the-gilded-age-cast-season-5-interview-1237254730/
 
-As Colin Jost and Michael Che delivered the final Weekend Update of the year, they toasted the end of 2026. While the pair s annual joke swap didn t happen as usual on tonight s Saturday Night Live, it appeared Che played at least one prank on his co-host when Jost was made to take a shot of [ ]
+We have the first major cast addition for Season 5 of HBO s hit series The Gilded Age Peter Gallagher. After The O.C. alum made a surprise cameo at the end of the Season 4 finale of the period drama, he confirmed to Deadline that he will be back next season in a big [ ]
 
-### Timothée Chalamet s SNL Monologue Gets Crashed By Tina Fey, Jason Momoa Michael B. Jordan
-Sun, 20 Dec 2026 04:57:46 +0000 — https://deadline.com/2026/12/timothee-chalamet-snl-monologue-tina-fey-jason-momoa-michael-b-jordan-1237255148/
+### ‘The Gilded Age’ Co-Showrunners Break Down Season 4 Finale Episode From Couples Joy Heartbreak To Season 5 s European Implications
+Mon, 21 Dec 2026 03:00:00 +0000 — https://deadline.com/2026/12/the-gilded-age-season-4-ending-explained-interview-season-5-1237255097/
 
-As Saturday Night Live delivered one last show this year, Studio 8H was graced with a myriad of Lorne Michaels pals to help ring in 2027. On tonight s episode of the NBC sketch comedy show, Tina Fey, Jason Momoa and Michael B. Jordan made surprise appearances during host Timothée Chalamet s opening monologue. You know, I [ ]
+SPOILER ALERT: This post spoils major plot points for The Gilded Age Season 4 finale episode. Another season of HBO s The Gilded Age has come to a close with a packed finale episode. Several tense relationships have mended, and the construction of The Statue of Liberty reached its climax. The action pinged between Peggy s speech, [ ]
 
-### Pete Davidson Returns To Saturday Night Live To Play Howard Lutnick As He Absurdly Shifts Blame For Nvidia Scandal
-Sun, 20 Dec 2026 04:56:43 +0000 — https://deadline.com/2026/12/saturday-night-live-open-pete-davidson-howard-lutnick-1237255137/
+### Kat Dennings Recalls Studio Executive Sat In On Her Fitting To Make Sure I Didn t Look Too Fat
+Mon, 21 Dec 2026 01:56:01 +0000 — https://deadline.com/2026/12/kat-dennings-studio-executive-too-fat-1237255381/
 
-Saturday Night Live returned to a Senate Banking Committee hearing for its cold open tonight, this time featuring Pete Davidson as Secretary of Commerce Howard Lutnick as he tried to shift blame for the Nvidia scandal. The real Lutnick was in the hot seat Thursday, with senators of both parties expressing skepticism as he pointed [ ]
+Kat Dennings recently took to social media to air her grievances, specifically one she s says has been bothering her for 15 years. When I was younger in my 20s, I miraculously got a lead role in a movie called Smig Smorah’s Minchfanist Maylist, said the actress, who starred in the 2008 film Nick [ ]
 
-### Caleb Hearon Wants Actors To Stop Getting Psychotic Paychecks, Urges Studios To Be More Generous With Crew Or It Will All Die
-Sun, 20 Dec 2026 03:50:42 +0000 — https://deadline.com/2026/12/caleb-hearon-actors-stop-getting-psychotic-paychecks-1237255127/
+### Tom Cruise Supports Dunesday With Cinema Double Feature: I Am All In
+Sun, 20 Dec 2026 23:42:14 +0000 — https://deadline.com/2026/12/tom-cruise-supports-dunesday-cinema-double-feature-1237255364/
 
-As Hollywood faces a reckoning amid studio mergers and AI startups, Caleb Hearon wants to see the industry take better care of its below the line talent. The Trash Mountain actor recently urged studios to stop paying actors these psychotic paychecks and get more generous immediately with crew members by offering them some of the [ ]
+As the cinematic event of the year hits the theaters, the box office king Tom Cruise is showing his support. The 3x Golden Globe winner participated in the Dunesday opening weekend madness, posing at the entrances of Dune: Part Three and Avengers: Doomsday with his tickets in hand. Dunesday. Let the holidays begin, wrote Cruise [ ]
 
 ## befores & afters
+
+### Here s how actual footage from ‘Rocky’ was used in ‘I Play Rocky’
+Mon, 21 Dec 2026 11:28:21 +0000 — https://beforesandafters.com/2026/12/21/heres-how-actual-footage-from-rocky-was-used-in-i-play-rocky/
+
+Behind Phosphene’s seamless work in incorporating original footage from the 1976 movie into this new making of film (including the orange thrown at Rocky). Directed by Peter Farrelly, I Play Rocky tells the true story behind the making of the 1976 film Rocky , following a young Sylvester Stallone (Anthony Ippolito) as he struggles to establish himself as an actor and screenwriter in Hollywood. After writing a screenplay about an underdog boxer given an unlikely shot at the heavyweight championship, Stallone becomes determined not only to sell the story but to play its central character himself. Despite mounting financial pressures and studio resistance, he refuses to relinquish the role, betting everything on his belief that he can bring Rocky Balboa to life. Bringing the story to life also meant revisiting some of the most recognizable moments from the original Rocky . Farrelly and his filmmaking team painstakingly recreated key sequences, from the boxing match with Apollo Creed to Rocky s encounters around Philadelphia, using a combination of carefully staged live-action photography and visual effects. In some particularly ambitious sequences, actors were composited into scenes taken directly from the original Rocky negative, with New York-based visual effects studio Phosphene seamlessly integrating the new performances into the existing footage. Here at befores & afters , we take an exclusive look at how Phosphene achieved that work, alongside special clips from the film. 
 
 ### Gollum featurette released for LOTR anniversary
 Sat, 19 Dec 2026 23:59:02 +0000 — https://beforesandafters.com/2026/12/20/gollum-featurette-released-for-lotr-anniversary/
@@ -174,6 +179,11 @@ Sat, 19 Dec 2026 23:59:02 +0000 — https://beforesandafters.com/2026/12/20/goll
 Watch this official making of featurette, and find out how to get the upcoming magazine. Plus, don t miss the special issue of befores afters magazine looking back at the trilogy. Coming soon! Subscribe to DIGITAL now to get the issue as soon as it s out. The post Gollum featurette released for LOTR anniversary appeared first on befores & afters .
 
 ## IndieWire
+
+### The Gilded Age Showrunners Break Down the Season 4 Finale: From George s Confrontation to Marian s Revelation
+Mon, 21 Dec 2026 03:00:00 +0000 — https://www.indiewire.com/features/interviews/gilded-age-season-4-finale-showrunners-ending-different-1235238012/
+
+The Statue of Liberty gets christened as the HBO series ties up a lot of loose ends... and introduces Peter Gallagher's hunky widower. Loosen those corsets, ladies!
 
 ### Box Office: Ebenezer Crosses $150 Million Globally, Cementing Johnny Depp s Major Studio Comeback
 Sun, 20 Dec 2026 17:24:11 +0000 — https://www.indiewire.com/news/box-office/box-office-ebenezer-crosses-150-million-johnny-depp-comeback-1235238351/
@@ -200,112 +210,107 @@ Sat, 19 Dec 2026 16:30:00 +0000 — https://www.indiewire.com/features/craft/dun
 
 Without Infinity Vision to guide us, we were left to test the formats ourselves.
 
-### How Editor Joe Walker Wrangled the Massive Dune: Part Three Into Submission
-Fri, 18 Dec 2026 21:43:51 +0000 — https://www.indiewire.com/awards/consider-this/dune-part-three-editor-joe-walker-1235238145/
-
-The "Dune" Oscar winner, who works at home, waited for increasingly detailed versions of shots to arrive on his computer.
-
 ## The Wrap
 
-### Thomas Massie Doubles Down on Claim of Really Embarrassing Epstein Files About Melania Trump
-Sun, 20 Dec 2026 19:32:41 +0000 — https://www.thewrap.com/media-platforms/politics/thomas-massie-melania-trump-epstein-files-claims/
+### Frankie Valli, The Four Seasons Frontman, Dies at 92
+Mon, 21 Dec 2026 04:08:11 +0000 — https://www.thewrap.com/creative-content/music/frankie-valli-dead-the-four-seasons-lead-singer/
 
-Rep. Thomas Massie (R-Ky.) isn t backing away from his allegations that the Jeffrey Epstein files contain potentially embarrassing information about Melania Trump. During an appearance Sunday on NBC s Meet the Press, the Kentucky Republican defended his remarks he made Friday on Theo Von’s This Past Weekend podcast about the first lady, who publicly challenged him to produce evidence for his claims or apologize. Asked by host Kristen Welker whether he owed Melania Trump an apology after saying he believed there was something really embarrassing about her in the Epstein files, Massie dismissed the controversy as an attempt to divert attention from President Donald Trump s failed effort to block legislation compelling the release of the records. This is a distraction from the legislative beatdown that Donald Trump took this week, Massie said. They want it to be anything about — anything except for justice for these survivors and transparency. Massie maintained the claim that the files contain material embarrassing to the president and first lady, though he did not identify a specific document or previously unreleased passage substantiating his allegation. Welker pressed the congressman on whether it was responsible to make such a claim without presenting evidence of what he suggested could be damaging information about Melania Trump. Massie responded by questioning the first lady s decision in April to hold a surprise press conference at the White House addressing the Epstein c
+Frankie Valli, the famed frontman for The Four Seasons, died Sunday at the age of 92. A cause of death was not immediately shared. “It is with profound sadness and immeasurable love that The Valli Family and The Four Seasons Organization announce the passing of Frankie Valli,” a statement to media noted. “Frankie was known around the world for a voice unlike any other, a voice that became part of the soundtrack of generations. To us, he was so much more. He was family, a loyal friend, a mentor, and a man whose heart was every bit as extraordinary as the music he gave the world.” The statement continued: For more than seven decades, Frankie walked onto stages and gave audiences everything he had. He never took their love for granted. The connection he shared with his fans meant more to him than words could ever express. Their loyalty carried him through an extraordinary life and career, and he carried their stories, their memories, and their affection with him always. As Valli s family went on, they reflected on the impact of his music, noting how the music of Frankie Valli and The Four Seasons has lived through first loves, weddings, heartbreaks, celebrations, long drives, family gatherings, and countless moments in people’s lives. Limited time &ndash; 75% off Cyber Sale Get unlimited access to TheWrap. $ 1 /week $52 billed annually &middot; Ends Dec. 31 Subscribe now Already a subscriber? Sign in Songs such as ‘Can’t Take My Eyes Off You,’ ‘Sherry,’ ‘Big Girls Don’t Cry,’ ‘D
 
-### The 20 Best MCU Fight Scenes, Ranked
-Sun, 20 Dec 2026 19:00:00 +0000 — https://www.thewrap.com/creative-content/movies/marvel-mcu-fight-scenes-ranked/
+### Lance Henriksen, Star of ‘Aliens’ and ‘Millennium,’ Dies at 86
+Mon, 21 Dec 2026 03:22:00 +0000 — https://www.thewrap.com/culture-lifestyle/culture/lance-henriksen-dead-aliens-millennium-actor/
 
-This article is part of TheWrap’s series “The Road to ‘ Avengers: Doomsday ,’” looking back at the history of the MCU . The MCU is known for its big action set pieces but there are some that far outstrip the others. The beauty of the ever-growing expanded universe is that not only are the movies and shows honing in on just what makes a good fight scene but there is also plenty of variety. Captain America: The Winter Soldier is a high mark for bone cracking hand-to-hand combat and fight choreography, while the Guardians of the Galaxy franchise has dropped one pitch-perfect needle-drop fight montage per film at a minimum. As time runs out on the road to “ Avengers: Doomsday ,” TheWrap is looking back at the first 19 years of the MCU. Here are the 20 best fight scenes in the Marvel Cinematic Universe movies. Guardians of the Galaxy (Credit: Marvel Studios) 20. Fight for the Orb Guardians of the Galaxy Some fights are bursting with character and this early fight for the orb that houses the Power Stone tells us so much about Peter, Rocket, Groot and Gamora. It’s a bumbling affair that follows the classic comic credo: “Our Heroes Must Fight Before They Team Up.” All four of the eventual Guardians come off as competent fighters but also true blue losers – from Rocket and Groot arguing to Peter high-kneeing out of a sack and making a run for it. It’s far from the most impressive fight in the MCU, but it does so much legwork introducing us further into the characters that will make up
+Lance Henriksen, the star of Aliens and Fox s Millennium, died Thursday at the age of the age of 86. A cause of death was not immediately shared. Though, Henriksen s family confirmed to TheWrap that the actor, best known for playing the synthetic android Bishop in 1986 s Aliens, 1992 s Alien3 and later Charles Bishop Weyland in 2004 s Alien vs. Predator, passed away in Washington, where he s been residing since his retirement. “Lance James Henriksen passed away on Dec. 17, 2026, leaving the rest of us to marvel at his journey,” his family s official statement read. “As a young man growing up in New York, Lance saw a biopic film that set him on a course. The film made him realize he didn’t want to live a simple three-act story; he wanted to live ‘a thousand lifetimes.’ Over the course of 86 years, that’s what he did.” The statement continued: “As a committed film actor, an obsessive poet and a natural-born storyteller, Lance was always eager to take on new adventures, and he was uniquely capable of surrendering to each new moment and project. He love taking creative risks and, although he was fiercely independent, he loved conspiring to collaborate with his fellow artists.” Limited time &ndash; 75% off Cyber Sale Get unlimited access to TheWrap. $ 1 /week $52 billed annually &middot; Ends Dec. 31 Subscribe now Already a subscriber? Sign in The actor’s online obituary went on to tout his many credits, including “Aliens,” “The Terminator” and “Near Dark,” as well as the aforemen
 
-### Andrew Garfield Curses Out Tech Billionaire’s Arrogance for Pursuing Immortality: Don t F— With God
-Sun, 20 Dec 2026 18:32:41 +0000 — https://www.thewrap.com/media-platforms/journalism/andrew-garfield-mother-death-grief-immortality-tech-billionaires/
+### ‘The Gilded Age’ Bosses Explain Season 4’s Happy Ending, That Firing and Why One of Them Is Stepping Back
+Mon, 21 Dec 2026 03:00:00 +0000 — https://www.thewrap.com/creative-content/tv-shows/the-gilded-age-season-4-episode-8-ending-explained-showrunners-interview/
 
-Andrew Garfield has a message for wealthy tech people hoping to cheat death: Don t f— with God. The actor took aim at the pursuit of immortality during an appearance on The New York Times The Interview podcast. When asked by host David Marchese whether his mother s passing made him a different artist, Garfield, who has been open about the impact of his mother s death on him, said the experience fundamentally changed him as a person, describing grief as an initiation that allows people to become more fully themselves. It s an initiation, right, that experience of that kind of loss, Garfield said. You grow in initiation. You expand. You become more of you in an initiation. So it made me more of me and therefore I think it made me more of me as an actor and as a creative person. The conversation then turned to mortality and the human tendency to believe we are somehow exempt from death. For Garfield, the inevitability of loss is not something to overcome but an essential part of what makes life meaningful. It s a strange thing that we can delude ourselves that these things are not meant to happen to us, he said. This illusion that we re somehow exempt from the thing that actually binds us all and makes life meaningful is the shortness and sacredness of it. That deeply held belief also informs his disdain for the idea of preserving human consciousness indefinitely, a concept he characterized as both arrogant and deeply offensive. I m like, don t f— with God, man. Don t f— with th
+“The Gilded Age” made it through quite a few tense hurdles in its Season 4 finale, landing on a happy ending for most of the HBO period drama’s noteworthy characters — including (finally) Marian Brook and Larry Russell. Episode 8, which premiered Sunday, kicked off with Marian (Louisa Jacobson) deciding to leave New York intent on starting a new life in Philadelphia so she could keep the baby she was expecting out of wedlock. But her aunts Agnes (Christine Baranski) and Ada (Cynthia Nixon) learned her plans in time to find the Russells and get baby daddy Larry (Harry Richardson) to find her at the train station and profess his love to her once again. That secured their love for each other and ended with their wedding and subsequent honeymoon in Europe — a place where they could welcome their child in peace. That means that the Russells and the van Rhijns, once the central families in the new-money-versus-old-money rivalry on “The Gilded Age,” are now officially one big, happy family. “Marian was always going to keep that baby,” co-showrunner Sonja Warfield told TheWrap. “After all the problems that these two had, they loved each other but kept getting in each other’s way. That baby brought them together.” Louisa Jacobson in The Gilded Age. (HBO) That finale union culminated a seasons-long courtship between Marian and Larry, one that has sparked much debate among the growing fans of the HBO drama. Some took issue with Marian’s frustrating choice to distance herself after a cou
 
-### The 3 Best Movies to Watch on HBO Max This Week
-Sun, 20 Dec 2026 17:00:00 +0000 — https://www.thewrap.com/creative-content/what-to-watch/best-movies-hbo-max-dec-21-27/
+### Hollywood s Production Exodus Is Leaving Crew Members Behind, Annie Potts Says
+Mon, 21 Dec 2026 01:29:57 +0000 — https://www.thewrap.com/culture-lifestyle/culture/hollywood-production-exodus-annie-potts-crew-jobs/
 
-The best movies on HBO Max this week were easy pickings considering the time of year. With the holiday season in full swing, it seemed like an obvious time to revisit one of the very best Christmas movies of all time. If you want to pull off a complete pivot from Christmas cheer, the streamer is also offering one of the spookiest movies of the year. And if you were living under a rock, Dune: Part Three drops this week and that means it is the perfect time to revisit the first two parts of Denis Villeneuve s sci-fi epic. These are the HBO Max movies to check out on the streamer this week. Warner Bros. National Lampoon s Christmas Vacation Tis the season and nothing screams Christmas like “National Lampoon’s Christmas Vacation.” The film is a staple for thousands of families getting into the holiday spirit, so this is likely more of a rewatch suggestion than checking it out for the first time (though if you have missed out on the movie, this should be your first Christmas stop). The Griswold family Christmas perfectly captures the complete chaos of hosting around this time of year. It’s also endlessly quotable. This is more of a reminder of where the movie is streaming so you can dive in. A24 Backrooms “Backrooms” was one of the big horror hits of the summer, and it’s finally streaming. The film was helmed by 20-year-old Kane Parsons and expanded on his popular YouTube series exploring the lore and concepts of the titular backrooms – a place apart from reality where things and 
+Hollywood s production exodus is taking an increasingly personal toll on the people who make movies and television shows, with Annie Potts saying former colleagues are struggling to find work as productions continue moving outside California. The Young Sheldon actress recently offered a sobering account of what the industry s changing production landscape looks like for workers who once depended on a steady stream of Hollywood projects. I know people that I worked with in Young Sheldon, they re driving Ubers and tending bar, and people are losing their insurance, Potts told Entertainment Weekly . It’s just got to change. Her comments highlight a growing concern throughout the entertainment business as studios take productions to other states and countries in search of more favorable financial incentives. This leaves behind workers who traditionally made up Hollywood s production workforce and now need to find alternative ways to make a living. The exodus has been driven by a combination of factors, including aggressive tax incentives elsewhere, rising production costs and studios efforts to control budgets and cut costs. States such as New York, Georgia and New Jersey have positioned themselves as attractive alternatives, while international markets have also competed for major productions. I don t understand why the government is not helping out more, Potts told EW. They re flocking [to New York] because of the incentives How about home court advantage? Where are those who w
 
-### Avengers: Doomsday Leads Biggest Box Office Weekend Ever With $975 Million Global Opening
-Sun, 20 Dec 2026 16:18:17 +0000 — https://www.thewrap.com/culture-lifestyle/culture/avengers-doomsday-975-million-global-opening/
+### Sebastian Stan, Letitia Wright Say Russo Brothers Gave Them Conflicting Directions
+Mon, 21 Dec 2026 00:39:05 +0000 — https://www.thewrap.com/creative-content/movies/russo-brothers-opposing-directions-sebastian-stan-letitia-wright/
 
-For the second time in less than five months, the record for the largest opening weekend ever at the U.S./Canada box office is on the verge of being broken. After Marvel Studios Spider-Man: Brand New Day broke the seven-year record of Avengers: Endgame with $357 million, Avengers: Doomsday is closing in on setting the record with industry estimates projecting a $365 million launch as part of an enormous $975 million global opening. It will come down to Monday actuals to determine whether Doomsday is indeed the new record holder. Heading into the weekend, exhibitors and rival studios had expected it to top Brand New Day by a comfortable margin due to the $185 million in opening weekend presales it had racked up in North America alone. But as the film has received mixed audience word-of-mouth far below the glowing praise of past Avengers films including a B on CinemaScore and 3/5 on PostTrak from audiences that margin has narrowed. Walk-up ticket sales for the film, while still historically strong, have slowed enough that Brand New Day could still keep the record if Sunday turnout is below what estimates are predicting. Record or not, Disney and movie theaters worldwide have plenty of reasons to celebrate what is unquestionably the highest grossing overall weekend in box office history before inflation adjustment as Avengers: Doomsday stands with the second highest global launch ever behind the $1.2 million of Avengers: Endgame in 2019. Warner Bros. is also smiling, as Legendar
+Sebastian Stan and Letitia Wright have learned that when it comes to taking direction from Anthony and Joe Russo, sometimes it s best not to choose sides. During an interview published Thursday with BBC Radio 1 s Ali Plumb alongside the cast of Avengers: Doomsday, the actors recalled instances in which the directing brothers gave them conflicting instructions on set, with one filmmaker seemingly undoing the other s notes. Stan, who plays Bucky Barnes in the Marvel Cinematic Universe, described an occasional back-and-forth with the brothers that left him caught between two different approaches to a scene. Anthony Russo coming up to me and going, I think what we want here is this,' Stan said. And then I m doing it and then Joe coming in and giving me the opposite thing and me going, Well, Anthony just said that. And he goes, Yeah, don t worry about that.' Paul Rudd, who was seated alongside Stan, appeared to have been in the situation himself before, nodded in agreement before adding, Don t listen to him. Wright had a similar experience working with the filmmaking duo, who previously directed her in Avengers: Infinity War and Avengers: Endgame. The actress, who returns as Shuri in Avengers: Doomsday, said she quickly discovered that following one brother s instructions didn t necessarily mean the other would agree. I d have one Russo come up to me and tell me to do one thing and the other Russo would come over like, Don t listen to him. Do it like this,' Wright recalled. Her so
 
-### Timothée Chalamet Drops F-Bomb on SNL With Impassioned Plea for Guardrails on AI: We Don t All Want To F–king Die
-Sun, 20 Dec 2026 06:13:30 +0000 — https://www.thewrap.com/creative-content/tv-shows/timothee-chalamet-f-bomb-snl-impassioned-plea-guardrails-ai/
+### Colman Domingo Praises Kenan Thompson’s SNL Impression of Him
+Sun, 20 Dec 2026 23:17:12 +0000 — https://www.thewrap.com/creative-content/tv-shows/colman-domingo-reacts-kenan-thompson-snl-impression-actors-on-actors/
 
-Timothée Chalamet closed out his time hosting with “Saturday Night Live” with an impassion plea to put guardrails on AI where he dropped the f-bomb. Standing with the SNL cast in the final moments of the last show of the year, Chalamet thanked musical guest Charli XCX and his Dune: Part Three co-stars Jason Momoa and Anya Taylor-Joy for coming to support him. But instead of closing out the show then, he turned his attention to AI, saying I m not trying to dampen the mood — this is a big platform. I m no expert on this subject. I got no moral high ground, Chalamet said. But the people that are experts on this artificial intelligence stuff, they re saying we need guardrails. I m no expert on this — I basically have no clue what I m talking about, he continued. But those that are actually in power with this thing, please put some guardrails on if those are what the experts are saying, because we don t all want to f king die. So please put something in. His comments come in the wake of the scandal surrounding AI company Nvidia, which SNL has poked fun at over the past few weeks, including in Saturday s cold open . Chalamet waited until the end of the show to address the matter, with his monologue touching on buzzy subjects like his controversial comments about ballet last year as well as his lack of Academy Awards — with some help from a FaceTime from Michael B. Jordan, who won the Oscar for best actor last year for Sinners over Chalamet. I am honored to be back. This is my fourt
+Colman Domingo is giving Kenan Thompson his flowers after the Saturday Night Live star took on the role of the Oscar-nominated actor in a parody of Variety s Actors on Actors series. Domingo took to X to share his love for the sketch, which aired during Timothée Chalamet s fourth hosting stint on the NBC comedy show Saturday. “I am laughing. Brilliant. Keenan is a treasure. Timmy is wild. Love it,” Domingo wrote. I am laughing. Brilliant. Keenan is a treasure. Timmy is wild. Love it. https://t.co/7FqAX01BxA &mdash; Colman Domingo (@colmandomingo) December 20, 2026 Thompson portrayed Domingo opposite Chalamet s returning rapper character, $mokeCheddaThaAssGetta, in a sendup of the popular interview series. Domingo’s character was there to talk about his role as Joseph Jackson in Michael, while Chalamet s character had traded his rap moniker for Marshall John William III, and now earning acclaim for his performance in the fictional period drama The Bonds of Love. The contrast gave Thompson plenty of room to capture Domingo s measured delivery, while having a growing exasperation as Marshall struggled to explain his sudden transition from music to acting. At one point, Domingo s patience began to wear thin when Marshall casually described how easy it was to become a lauded actor, contrasting his seemingly effortless entrance into Hollywood with the decades Domingo spent building his career. Decades of hard work, hundreds of plays, musicals, auditions, Thompson’s Domingo explaine
 
-### SNL : Michael B. Jordan Crashes Monologue to Joke About Winning Oscar Over Timothée Chalamet
-Sun, 20 Dec 2026 05:25:00 +0000 — https://www.thewrap.com/creative-content/tv-shows/snl-michael-b-jordan-crashes-timothee-chalamet-monologue-oscar/
+### Avengers: Doomsday Premium Format Box Office Share Matches Endgame Thanks to Infinity Vision
+Sun, 20 Dec 2026 22:07:11 +0000 — https://www.thewrap.com/creative-content/movies/avengers-doomsday-infinity-vision-box-office/
 
-As Timothée Chalamet took the “Saturday Night Live” stage to host the last show of the year, Michael B. Jordan crashed Chalamet s monologue, where he made a tongue-in-cheek joke about the Oscar he won over Chalamet. [I] had kind of a crazy year, Chalamet said as he opened his monologue. Some of you may remember I got my feelings hurt at the Oscars, but the good news is I m still a great actor and a beautiful, beautiful boy. And honestly, that s enough. Chalamet paused as he picked up a FaceTime call from Jordan, who complimented Chalamet on his SNL monologue. Hey, thank you, bro. I m feeling blessed and got everything I ever wanted, Chalamet responded, while Jordan asked, Really? Everything? Still ain t got that Oscar though, Jordan said with a laugh. You re killing it, love you bro! Chalamet has been nominated for a best actor Academy Award three times for “Call Me By Your Name,” “A Complete Unknown” and “Marty Supreme,” but hasn’t taken the award home yet. Most recently, Jordan won the Oscar for his performance in “Sinners.” Jordan wasn’t the only one to crash Chalamet’s monologue, with his “Dune” co-star Jason Momoa and “SNL” alum Tina Fey also making an appearance. “The New York Knicks won the NBA Finals — I was actually at a few of the games. You might not know that because I try to be very low key there. But I did get in trouble for man-spreading next to Tina Fey,” Chalamet said. “So, Tina Fey, wherever you are in the world, I just want to say I m sorry for crowding you
+When Disney/Marvel Studios Avengers: Doomsday moved into the Dec. 18, 2026 release date held by Dune: Part Three, it gave up having Imax screens as part of its release. But despite that, premium formats remained as much of a part of its record $365 million domestic opening weekend as they were for Avengers: Endgame thanks in large part to Disney s Infinity Vision campaign. Disney reports that approximately 21% of the domestic opening weekend grosses for Doomsday, or $77 million, came from premium formats certified by Infinity Vision, including Dolby Cinema, ScreenX and 4DX. For comparison, 20% of the $357 million opening for Avengers: Endgame in 2019 came from premium formats, including Imax. This suggests that the Infinity Vision campaign was successful in steering hardcore Marvel fans who usually would have sought out advance tickets to Imax screenings towards other premium formats. Formats that met certain standards in terms of screen size, illumination and sound quality were promoted on Disney s Infinity Vision website , providing an extra boost to the film s gross totals through PLF surcharges. The campaign has also coincided with a surge in revenue for theater chains around the world thanks to hit films like Michael, Toy Story 5, and The Odyssey, which gave many chains extra funds to upgrade some auditoriums to premium formats that fit the Infinity Vision standards. Companies like CJ/4DPlex, which operates the ScreenX and 4DX formats, have also worked to expand their au
 
-### SNL : Pete Davidson Returns to Roast Howard Lutnick s Senate Hearing in Cold Open
-Sun, 20 Dec 2026 04:44:22 +0000 — https://www.thewrap.com/creative-content/tv-shows/snl-pete-davidson-returns-roast-howard-lutnick-senate-hearing-cold-open/
+### The 13 Best TV Episodes of 2026
+Sun, 20 Dec 2026 22:00:00 +0000 — https://www.thewrap.com/creative-content/tv-shows/best-tv-episodes-of-2026/
 
-Pete Davidson returned to “Saturday Night Live” to roast Howard Lutnick s Senate hearing in Saturday night s cold open. Opening with Kenan Thompson standing in as Senator Tim Scott at this week’s senate hearing, viewers were greeted by Davidson s familiar face — just with less hair — as he portrayed the Commerce Secretary. I am Howard Lutnick, Secretary of Commerce, former CEO of Cantor Fitzgerald, and the first person to have every length of hair at the same time, Davidson s Lutnick said. I will not sit here quiet while I am called soft on national security, when it comes to national security, I m rock hauled, just like I was on Epstein s island. And by the way, why am I testifying in front of the committee when Jensen Huang was having an affair with an Asian woman? Am I right? Every question you ask me, I m either gonna say that s not fair, or bring up that I lost people in 9/11, because I believe if you lost someone in 9/11, you should get to do whatever you want, he continued. I think you should be able to keep your job for six to seven years, even if you show up late or mess up some wine — and maybe you should be allowed to come back as a guest once in a while. Davidson s Lutnick rid himself of all guilt when asked if he told his department not to enforce export laws on Nvidia chips. Of course not. Jensen Huang personally texted me saying my enforcement costs his company $40 billion, Davidson said. Then he texted me, Can men get HPV? Then he texted, LOL, sorry, thought I
+This year was another strong year for television. The first half of 2026 saw the debut of Widow s Bay, Apple TV s Emmy-winning, acclaimed freshman horror comedy, as well as the returns of established juggernauts like Netflix s Beef, HBO Max s The Pitt, HBO s Industry and Hulu s Tell Me Lies, the latter of which wrapped up its three-season run in February. The final six months of the year, meanwhile, were punctuated by the premieres of breakout hits like East of Eden, Youth and Furious. Those debuts came in a year that also saw HBO roll out its second Game of Thrones spin-off and Apple TV bring back one of its most creative sci-fi originals. 2026, in other words, gave us plenty to choose from when looking back at the year s greatest hits. But here are the 13 best of the best. Beef Season 2, Episode 4 (Netflix) Beef Season 2, Episode 4 — Oh, the Comfort, the Inexpressible Comfort There was, perhaps, no Emmy snub more surprising or disappointing this past summer than Cailee Spaeny going overlooked for her performance in Beef Season 2. The actress anchors Oh, the Comfort, the Inexpressible Comfort, the fourth and best installment of the Netflix anthology series sophomore season. A bottle episode set in a dingy, overcrowded Los Angeles emergency room, Beef Season 2, Episode 4 follows Spaeny s Ashley as her pain is widely ignored, downplayed and, at one point, used as a bargaining chip by Oscar Isaac s smug Josh. Simultaneously an indictment of America s healthcare system and a cha
 
-### Justin Timberlake Was Unhappy With Parts of His Doc, But Had No Final Cut
-Sun, 20 Dec 2026 00:44:09 +0000 — https://www.thewrap.com/creative-content/tv-shows/justin-timberlake-was-unhappy-with-parts-of-his-doc-but-had-no-final-cut/
+### Bozoma Saint John Suffers Devastating and Severe Injuries in Three-Story Honeymoon Fall
+Sun, 20 Dec 2026 21:26:04 +0000 — https://www.thewrap.com/culture-lifestyle/culture/bozoma-saint-john-three-story-honeymoon-fall-icu/
 
-Justin Timberlake wasn t entirely pleased with what he saw when he first watched his new documentary series, Timberlake, according to director Fisher Stevens. In an interview with Entertainment Tonight , Stevens recalled feeling particularly anxious before screening the project for Timberlake, who was seeing his life and career assembled into a four-part documentary for the first time. When asked if Timberlake was happy with what he saw for the first time, the director said he wasn t thrilled. I wouldn t say he was happy, Stevens said of the singer s reaction. I think he was kind of like blown away, but not necessarily in a great way, but like to watch your life like this. Stevens said he and his editor were nervous about showing Timberlake the finished project, particularly because the series included material the singer would have preferred to leave out. Timberlake, however, had agreed before production that he would not have final cut, which was a boundary Stevens said he maintained. There were things he didn t like, the director said. He definitely wanted some things out. And I said, no. Timberlake ultimately accepted the decision, Stevens recalled, telling the filmmaker, All right, I trusted you. I trusted you. Despite the difficult viewing experience, Stevens believes the documentary had a lasting impact on its subject. I think it had a profound effect on him, he said. Timberlake has sparked plenty of conversation online about the pop star, drawing both praise and criti
+Bozoma Saint John was airlifted to an intensive care unit after falling three stories during the first day of her honeymoon, The Real Housewives of Beverly Hills star revealed Sunday. Saint John shared a video on Instagram documenting the accident, including footage of her honeymoon accommodations before the fall and graphic images of her bloodied body in the hospital afterward. The marketing executive narrated the video, recounting how the trip with new-husband, Keely Watson, quickly turned into a very serious medical emergency. After our gorgeous wedding, we set off on what was supposed to be our dream honeymoon, Saint John said in the start of the video. The couple had been staying in a three-story penthouse when the accident happened. According to Saint John, she was attempting to make her way down from the primary suite on the third floor when she reached for the glass staircase railing to steady herself. It gave way, she explained. The glass barrier broke and took me down a free fall down the center of the stairway shaft three stories down. Saint John said she landed on concrete and remembered nearly every moment of the descent, although she did not remember the impact itself. I do remember Keely’s screams for help as pools of blood gathered around me and the immediate pain in every inch of my body, she said. The reality star said medical professionals told her that surviving the fall was a miracle. She sustained what she described as devastating and severe injuries thr
 
-### JD Vance Faces Boos and Hecklers at Turning Point USA s AmericaFest
-Sat, 19 Dec 2026 22:48:29 +0000 — https://www.thewrap.com/media-platforms/politics/jd-vance-booed-heckled-turning-point-americafest/
+### Avengers: Doomsday Earns Lowest CinemaScore for Any $1 Billion Box Office Hit
+Sun, 20 Dec 2026 20:23:47 +0000 — https://www.thewrap.com/creative-content/movies/avengers-doomsday-lowest-cinemascore-billion-dollar-box-office-hit/
 
-Vice President JD Vance faced a hostile reception from some attendees at Turning Point USA s AmericaFest in Phoenix, Ariz., on Saturday, as hecklers interrupted his remarks and security removed protesters from the crowd. Speaking at the conservative organization s annual gathering, Vance pushed back against hecklers in the audience, challenging them to stop disrupting his remarks and address him directly. “Rather than interrupt the speech that all these thousands of people came to hear, why don’t you get your a on up here and speak for yourself?” Vance said. He dismissed the demonstrators as ankle biters as security escorted several young men out of the venue. The vice president s X account also posted the video of Vance confronting the hecklers. Vice President to heckler in the crowd: "Rather than interrupt the speech that all these thousands of people came to hear, why don't you get your ass on up here and speak for yourself?" pic.twitter.com/obonkfabml &mdash; Vice President JD Vance (@VP) December 19, 2026 The confrontation came as Vance addressed a gathering that has become an important platform for the next generation of conservative activists. According to The Wall Street Journal , TPUSA organizers say one-third of attendees to the four-day AmericaFest are under age 26. But, the event also carries added significance as Republicans begin looking toward the 2028 presidential election and the question of who will inherit President Donald Trump s MAGA movement. Vance ackno
+Avengers: Doomsday is breaking box office records while earning some of the worst audience scores in Marvel history. The latest installment in Marvel Studios blockbuster franchise received a B CinemaScore from audiences this weekend, marking a significant drop from the A or A+ grades awarded to each of the four previous Avengers films. The grade also puts Doomsday among the lowest-rated Marvel movies on the audience polling metric. Doomsday opened to $975 million worldwide and is expected to cross the $1 billion mark Monday. When it does, it will become the first film to reach that milestone with a CinemaScore below a B+. Only three other films have crossed $1 billion worldwide with a B+ CinemaScore: Pirates of the Caribbean: On Stranger Tides in 2011, followed by Joker and “Star Wars: The Rise of Skywalker” in 2019. The numbers are similarly challenging on Rotten Tomatoes , where Doomsday currently holds a 40% critics score, the lowest for any MCU film. Its audience score is considerably stronger at 83%, though other recent superhero releases have generated more enthusiastic responses from moviegoers. On PostTrak, 62% of audiences gave Doomsday the highest possible rating of definite recommend. That trails the 83% recorded by Avengers: Endgame and the 88% earned by “Spider-Man: Brand New Day.” However, the disappointing word-of-mouth is unlikely to prevent Doomsday from becoming another massive commercial success. The film is expected to join three of the previous four Aveng
 
 ## Collider
 
-### Taylor Sheridan’s New ‘Tulsa King’ Spin-Off Suffers a Major Setback
-Sun, 20 Dec 2026 20:00:12 GMT — https://collider.com/taylor-sheridan-frisco-king-rotten-tomatoes-score-samuel-l-jackson/
+### We Officially Ranked the 20 Best Movie Performances of All Time
+Mon, 21 Dec 2026 12:20:12 GMT — https://collider.com/best-movie-performances-all-time-ranked/
 
-When we first met Dwight Manfredi ( Sylvester Stallone ) back in 2022, he was understandably a little put out at the prospect of having to move to Oklahoma as a reward for spending 25 years in prison, and keeping his mouth shut on behalf of his employers. Four years later, Dwight's doing sufficiently well for himself now that he's in the business of sending other people off to parts of the United States in which they've got absolutely no interest in living.
+Nothing captures the magic of movies quite like a transcendent screen performance. Despite all the planning, finances, resources, and infrastructure that go into making a feature film, casting and the work the stars do in front of the camera often define the audience's most cherished memories. From iconic legends of the medium to under-the-radar thespians, ranked below are the 20 finest movie performances of all time.
 
-### 5 Prime Video Thriller Shows With No Bad Seasons, Ranked
-Sun, 20 Dec 2026 19:33:12 GMT — https://collider.com/prime-video-thriller-shows-no-bad-seasons-ranked/
+### Keegan Michael-Key’s New IMAX Space Adventure Officially Debuts First Trailer
+Mon, 21 Dec 2026 12:15:12 GMT — https://collider.com/keegan-michael-key-einsteins-incredible-universe-trailer/
 
-There's nothing worse than sitting through a thriller TV show that grabs your attention early on, then takes one turn too many and loses its way. Even some of the most iconic series, like Homeland and 24 , had a couple of bumpy seasons. While that didn't prevent either show from being a massive hit, it does make rewatching them slightly less appealing.
+There aren't many names in the Hollywood field who have as sterling of a reputation when it comes to comedy as Keegan-Michael Key . While he's best known for his work with Jordan Peele on the Key & Peele show, he can also be seen in other projects such as Only Murders in the Building and The Super Mario Galaxy Movie , bringing his all with performances that inspire laughs and a range of other emotions. He also has a slew of exciting projects in the works, including the long-awaited Romy and Michele sequel, which is in post-production and expected in theaters next year on April 8. Details about his role are being kept under wraps for now, but the movie also features some other big stars like Alan Cumming , Lisa Kudrow , and Patrick Warburton .
 
-### ‘The Witcher’ Officially Confirms Geralt of Rivia’s Return in New 2028 Release
-Sun, 20 Dec 2026 19:30:11 GMT — https://collider.com/geralt-of-rivia-return-the-witcher-4-release-window-2028/
+### 6 Shows Like 'NCIS,' but Better
+Mon, 21 Dec 2026 12:11:12 GMT — https://collider.com/shows-like-ncis-but-better/
 
-Fans of The Witcher have had a lot to be excited about this year, despite Netflix not releasing the fifth and final season of the hit fantasy series on streaming. CD Projekt Red releases another next-generation update for The Witcher 3: Wild Hunt free of charge, which comes before the final expansion next year, Songs of the Past .
+It might seem wild to think there are 21st-century-started network dramas that still exist. The longevity means audiences simply can’t get enough. Like NCIS . Since 2003, the 24-season series has followed a team of Naval Criminal Investigative Service special agents based in Washington, D.C., as they investigate high-stakes crimes, including murder, espionage, and terrorism, connected to U.S. Navy and Marine Corps personnel. If you’ve worn out NCIS and its franchise, we have six similar shows that are better.
 
-### The 10 Most Disturbing Fantasy Books of All Time, Ranked
-Sun, 20 Dec 2026 19:11:12 GMT — https://collider.com/most-disturbing-fantasy-books-ranked/
+### ‘Dune: Part Three’ Outperforms Its Predecessor in Previews Despite a Smaller Release
+Mon, 21 Dec 2026 12:00:12 GMT — https://collider.com/dune-3-box-office-theater-count-drop-part-two/
 
-When it comes to fantasy literature, readers generally expect, grand adventures, a clear good vs. evil narrative, and a certain degree of discretion in terms of what the story depicts. This isn't always the case though, as there is a subgenre called grimdark fantasy. Grimdark is a subgenre in which pretty much every character is morally awful, and where the worst traits of humanity are on full display.
+It's a little strange to think that, of the three occasions on which Denis Villeneuve has taken us to Arrakis, the easiest time we've had finding somewhere to watch one of his Dune movies was in the middle of a global pandemic . Back in October 2021, you didn't even need to leave the house to see what all the fuss was about, much to the annoyance of the Canadian filmmaker, as Warner Bros. had made the decision to release the movie on HBO Max the same day it arrived in theaters. And if you did fancy seeing Timothée Chalamet on the biggest screen you could find, you had plenty of options there, too.
 
-### Removed From 200 Theaters, Quentin Tarantino’s New Movie Officially Hits Netflix This Week
-Sun, 20 Dec 2026 19:00:12 GMT — https://collider.com/quentin-tarantino-cliff-booth-netflix-streaming-release-december-2026/
+### 6 Essential Thriller Books of the 2000s, Ranked
+Mon, 21 Dec 2026 11:32:12 GMT — https://collider.com/thriller-books-2000s-essential/
 
-With Dune: Part Three having commandeered most of the IMAX screens across the United States, The Further Mis-Adventures of Cliff Booth has concluded its run and is poised to debut on Netflix in a few days. The streamer gave the movie a two-week IMAX run in its newfound appreciation for theatrical exhibition. Previously, Netflix had given a handful of movies Oscar-qualifying runs in theaters, but only a select few were released for extended periods on big screens. This changed in 2026, with La Bola Negra and The Mosquito Coast 's theatrical runs paving the way for Cliff Booth.
+The 2000s were a pretty diverse decade for thriller writing. You could choose between Southern Gothic murder investigations or twisty character studies, code-breaking blockbusters like The Da Vinci Code or existential noir like No Country for Old Men . In general, the trend of this decade was away from traditional police procedurals and toward darker, more psychologically complex territory.
 
-### David Lynch's 18-Episode Thriller Masterpiece Is the Strangest Show on TV
-Sun, 20 Dec 2026 18:58:11 GMT — https://collider.com/twin-peaks-the-return-david-lynch-thriller-masterpiece-hard-binge/
+### Taylor Sheridan Confirms Quentin Tarantino Influence on New Crime Series
+Mon, 21 Dec 2026 11:30:12 GMT — https://collider.com/taylor-sheridan-frisco-king-quentin-tarantino-pulp-fiction-influence/
 
-Few television shows have ever ended with as significant a cliffhanger as the original Twin Peaks , which ended its two-season run with a shocking finale in which Agent Dale Cooper ( Kyle MacLachlan ) was revealed to be possessed by the evil spirit known as “Bob” ( Frank Silva ) . Fans were desperate for answers, and they were only more confused one year later when David Lynch released the prequel film Twin Peaks: Fire Walk With Me , which explored the events leading up to the original show, focusing on the last week in the life of Laura Palmer ( Sheryl Lee ). The announcement that Lynch would be returning to make a third season, known as Twin Peaks: The Return , sparked both excitement and trepidation, given that 25 years of theories had accumulated since the original series. Thankfully, Twin Peaks: The Return is a subversion of nostalgia that utilizes the mythology of the original show to craft a deeper and darker mystery.
+When we last saw Jules Winnfield , he was planning on giving up his life of crime and walking the Earth, much to the bemusement of his good friend and colleague, Vincent Vega. Now, given what ultimately became of Vincent, we'd argue that Jules was probably onto something there. What we've never been entirely clear on, however, is what Samuel L. Jackson 's character was going to do for money once he'd gotten all of that walking out of his system. Well, as it happens, Taylor Sheridan has given that particular matter some thought.
 
-### ‘Sunrise on the Reaping’ Sets Digital Release Date After Being Removed from 1,000 Theaters
-Sun, 20 Dec 2026 18:30:11 GMT — https://collider.com/the-hunger-games-sunrise-on-the-reaping-digital/
+### 'Avengers: Doomsday' Just Set Up 7 Unexpected 'Secret Wars' Mysteries
+Mon, 21 Dec 2026 11:11:12 GMT — https://collider.com/avengers-doomsday-secret-wars-mysteries/
 
-With fresh competition from Avengers: Doomsday and Dune: Part Three this week, The Hunger Games: Sunrise on the Reaping dropped to the third spot on the domestic box-office chart but passed a major milestone . The movie has been playing in theaters for four weeks and is already eyeing a second inning on the PVOD market. But with a few days left until its home-video release, the movie has the potential to push past a few more milestones, and perhaps even challenge the lifetime global haul of The Hunger Games: Mockingjay — Part 2 .
+Spoiler Alert: This list contains spoilers for Avengers: Doomsday. Avengers: Doomsday is here. Doctor Doom ( Robert Downey Jr. ) has arrived to give the Avengers , Fantastic Four, and X-Men the fight of their lives, and boy has he done so. After the absolute butt whooping he served them with, Doom has set up the world for quite a rollerocaster going into Avengers: Secret Wars come next year.
 
-### 6 Near-Perfect Thriller Books That Defined the 1990s
-Sun, 20 Dec 2026 18:03:12 GMT — https://collider.com/thriller-books-1990s-near-perfect/
+### Marvel’s X-Men Are Officially Facing a Major Leadership Shake-Up
+Mon, 21 Dec 2026 11:00:12 GMT — https://collider.com/x-men-new-leader-marvel-comics-43/
 
-The 1990s were a golden age of reinvention for the thriller genre , shifting suspense away from Cold War espionage into bold new directions. The best thriller books from this decade begin with all manner of juicy premises: a bag of cash in a crashed plane; a job offer from a law firm that pays a little too well; an island full of dinosaurs that are supposed to be incapable of breeding.
+We've spent a good chunk of the last 26 years complaining about the treatment of James Marsden 's Cyclops in the X-Men movies. Growing up watching X-Men: The Animated Series , we were well aware that Scott Summers and Wolverine weren't always going to see eye to eye, particularly where Jean Grey was concerned. What we hadn't anticipated was that, by the time we got around to the third movie, Scott would have about as much screen time as we did. So you'll forgive us for getting a little excited about the prospect of seeing Marsden back in charge of the X-Men in Avengers: Doomsday .
 
-### Ben Stiller’s ‘Meet the Parents’ Sequel Officially Sets Digital Release Date
-Sun, 20 Dec 2026 18:00:12 GMT — https://collider.com/ben-stiller-focker-in-law-digital/
+### ‘Teenage Mutant Ninja Turtles’ Officially Confirms Its Next Franchise Expansion
+Mon, 21 Dec 2026 10:30:12 GMT — https://collider.com/teenage-mutant-ninja-turtles-april-oneil-spin-off-comic-release-date/
 
-Currently in the middle of a modest box-office run, the comedy film Focker In-Law has set an official digital release date. In the years since the franchise's previous installment, the theatrical landscape has changed drastically for studio comedies. They're now primarily seen as home-video titles, which explains — at least partially — why Focker In-Law hasn't been able to match the success of its predecessors. The comedy franchise began in 2000, paving the way for subsequent studio comedy blockbusters such as The Hangover and Ted .
+As journalists ourselves, we've always had a tremendous amount of respect for the work of April O'Neil. That being said, had we been fortunate enough to stumble across four enormous talking turtles living in the sewers of New York City, we'd have had a considerably harder time keeping that particular story to ourselves. We'd also imagine that, at some point, somebody in the newsroom at Channel 6 might have started to wonder why April was the only reporter in the city who could get ahold of them. Mind you, we'd be lying if we said we hadn't been guilty of being a little protective of our own sources over the years.
 
-### 10 Greatest Easter Eggs in 'Avengers: Doomsday,' Ranked
-Sun, 20 Dec 2026 17:06:12 GMT — https://collider.com/best-avengers-doomsday-easter-eggs-ranked/
+### 9 'The Far Side' Comics That Are Perfect Without a Single Word
+Mon, 21 Dec 2026 10:11:12 GMT — https://collider.com/far-side-comics-perfect-without-words/
 
-Spoiler Alert: This list contains spoilers for Avengers: Doomsday. Whether one likes or dislikes Avengers: Doomsday , there's no denying that it is filled to the brim with references to the comics , easter eggs, and what one would call "nostalgia bait" (a marketing tactic that uses people's nostalgia as a way to get them invested in something). There are some truly great Easter eggs and references packed into Avengers: Doomsday 's two and a half hour runtime. All of which are pretty great.
+If you were reading newspaper comics in the 1980s and 1990s, you saw firsthand how different Gary Larson 's The Far Side was from everything else on the pages. While nearly every other comic was made up of multiple panels, The Far Side always limited itself to just one. This meant Larson had to say a lot in a very restrained space.
 

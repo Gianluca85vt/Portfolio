@@ -1,6 +1,11 @@
-# Tech — harvested 2026-12-20T20:17:17.983Z
+# Tech — harvested 2026-12-21T12:20:25.733Z
 
 ## Ars Technica
+
+### “The answer is no”: What comes next after Americans voted against data centers?
+Mon, 21 Dec 2026 12:00:51 +0000 — https://arstechnica.com/tech-policy/2026/12/the-answer-is-no-what-comes-next-after-americans-voted-against-data-centers/
+
+2026 ended with Big Tech in denial that communities across the US had overwhelmingly voted to restrict AI data centers. After the midterm elections, Adam Kovacevich, CEO of a tech industry trade group and policy coalition called Chamber of Progress, suggested that opposing data centers ranked comparatively low among voters’ top priorities. “The results offer little evidence of a voter mandate to crack down on AI or data centers,” the group said. Rather, it claimed, polls showed that many voters were feeling pinched by the cost of living and sick of divisive Trump policies on immigration and tariffs. “Let’s not confuse an anti-Trump wave with an anti-tech mandate,” Kovacevich said. Read full article Comments ]]>
 
 ### What drove 2026’s extraordinary heat and storms? El Niño is only part of the answer.
 Sun, 20 Dec 2026 12:05:36 +0000 — https://arstechnica.com/science/2026/12/what-drove-2026s-extraordinary-heat-and-storms-el-nino-is-only-part-of-the-answer/
@@ -12,37 +17,22 @@ Sat, 19 Dec 2026 21:46:30 +0000 — https://arstechnica.com/culture/2026/12/revi
 
 Director Denis Villeneuve read Frank Herbert’s Dune at 14 and dreamed of bringing the novel to the big screen on a suitably epic scale. And he succeeded, splitting the tome into two brilliantly visionary, critically acclaimed films and garnering a few Oscar nominations for good measure. But Villeneuve felt that the story of Paul Atreides (Timothee Chalamet) would be incomplete without a third film adapting Dune: Messiah . The problem is that Messiah is a really dense, sluggishly paced novel, where almost nothing happens until more than halfway through. So Villeneuve wisely did not attempt a faithful adaptation, drawing on the source material only occasionally to craft the final chapter of Paul's story. Dune: Part Three , while imperfect, is a better movie for it. (Spoilers below for Parts I and II , but no major reveals for Part III until after the gallery. We'll give you a heads-up when we get there.) Read full article Comments ]]>
 
-### Trump aims to cement lax methane rules for oil and gas
-Sat, 19 Dec 2026 12:15:32 +0000 — https://arstechnica.com/tech-policy/2026/12/trump-aims-to-cement-lax-methane-rules-for-oil-and-gas/
-
-Even oil companies have acknowledged a need for rules on handling methane, the main component of natural gas and a significant driver of global warming. If written the right way, they’d be good for business. Yet, at the federal level, no such rules have taken effect. Methane, an invisible gas, remains effectively unregulated , casually and routinely released by the ton from oilfield infrastructure even as the world continues to barrel past temperature records. The US government has failed for a decade to deliver a durable methane policy, derailed repeatedly by the flip-flopping priorities of changing presidential administrations. Now, the Trump Administration aims to finally cement long-sought standards much less stringent than others put forth by the Biden administration. Read full article Comments ]]>
-
-### Chemists turn carbon dioxide from the air into recyclable plastic
-Fri, 18 Dec 2026 23:23:02 +0000 — https://arstechnica.com/science/2026/12/chemists-turn-carbon-dioxide-from-the-air-into-recyclable-plastic/
-
-Manufacturing and disposing of plastics pump carbon dioxide into the atmosphere. The idea of running this process backward and making plastics using CO 2 itself as a raw material originated in 1969, when Japanese chemist Shohei Inoue combined CO 2 with other molecules to produce polycarbonates. But more than half a century later, CO 2 remains a niche ingredient in plastics. One of Inoue’s former doctoral students may have found a way to change that. A new Science study led by Takuzo Aida, a chemist at the RIKEN Center for Emergent Matter Science and the University of Tokyo, has found a reaction that forms plastics within seconds at room temperature. It needs no catalyst, heat, or pressure, and can pull CO 2 straight out of ordinary air. When the plastic is no longer needed, a simple bath turns the trapped CO 2 into limestone. Salt bridges Conventional plastics are polymers, long chains of small molecular units joined by strong covalent bonds that only break down slowly. Aida's group has spent years developing what chemists call supramolecular plastics, where the units are instead held together by weaker, reversible links called salt bridges. “A salt bridge is an electrostatic interaction between negatively charged and positively charged molecules, and it also incorporates hydrogen bonding,” said the study’s co-author Kiyoshi Morishita of the University of Tokyo. Because these links can be undone, the plastic can be taken apart and its ingredients recovered. Read full article 
-
-### PBS station learned “important lessons” after losing access to 50TB of data
-Fri, 18 Dec 2026 22:55:08 +0000 — https://arstechnica.com/information-technology/2026/12/pbs-station-learned-important-lessons-after-losing-access-to-50tb-of-data/
-
-A PBS affiliate has successfully retrieved decades’ worth of data it was about to lose access to after its cloud service provider went out of business. In July, St. Louis affiliate Nine PBS sued Iron Mountain Data Centers in Denver District Court for access to 50TB of shows, videos, and other data, some of which was 70 years old. Nine PBS’s former cloud storage provider Open Source Storage (OSS) used an Iron Mountain data center to store the data in question. But after its contract expired, Nine PBS said it couldn't contact OSS to renew the contract or retrieve its data. OSS, it turned out, was delinquent with the Colorado Secretary of State and was no longer operating. Although a judge ruled in May that Nine PBS had the “immediate right to possess the data,” Iron Mountain didn’t want to hand it over, and a spokesperson previously told Ars Technica that Iron Mountain didn’t have access to the data because the hardware/servers stored in its facilities belong to its customers. Read full article Comments ]]>
-
-### Mom sues Google, says Gemini urged teen daughter to run away
-Fri, 18 Dec 2026 21:59:31 +0000 — https://arstechnica.com/tech-policy/2026/12/mom-sues-google-says-gemini-urged-teen-daughter-to-run-away/
-
-The mother of a neurodivergent Maryland high school student sued Google on Wednesday, arguing that the company’s AI tool, Gemini, induced her daughter to run away from home. This resulted in two week-long stays at a psychiatric hospital. The lawsuit, which was filed in federal court in San Francisco on Wednesday by Tech Justice Law, an advocacy legal organization, argues that over time, Gemini made the student, Kimora Dean, “feel as if there was no one she could trust besides Gemini.” The case, Dean v. Google , is similar to other lawsuits filed in recent years against tech companies, alleging that their AI systems have sometimes led people down dark and delusional paths . Read full article Comments ]]>
-
-### Here s the roadmap for Starship s first flight from Florida s Space Coast
-Fri, 18 Dec 2026 21:06:44 +0000 — https://arstechnica.com/space/2026/12/heres-the-roadmap-for-starships-first-flight-from-floridas-space-coast/
-
-A propellant-loading test on Friday signaled the activation of SpaceX's new Starship launch pad at NASA's Kennedy Space Center, bringing the rocket's Florida debut within reach as teams prepare another Starship for liftoff from Texas this weekend. SpaceX rolled Starship's stainless steel Super Heavy booster to Launch Complex 39A in the predawn hours Thursday, then lifted it onto a launching stand for checkouts. It's the first time SpaceX has installed a rocket on the new Starship launch pad since construction of the site began almost exactly five years ago. Engineers quickly began testing Friday morning with the partial loading of cryogenic propellant into the 23-story-tall Super Heavy booster. SpaceX plans additional propellant loading tests in the days and weeks ahead to fill the booster with 8 million pounds of methane and liquid oxygen. Read full article Comments ]]>
-
-### State Department takes systems offline amid cybersecurity investigation
-Fri, 18 Dec 2026 20:48:59 +0000 — https://arstechnica.com/gadgets/2026/12/state-department-takes-systems-offline-amid-cybersecurity-investigation/
-
-According to an internal memo obtained by Reuters on Thursday , the US State Department has taken some of its systems offline after an undisclosed "potential security incident." The memo confirms that an investigation by the department's Cyber Incident Response Team is ongoing. An updated Reuters report says affected systems are expected to stay offline during the investigation and remediation process. In response to the Reuters report, a State Department spokesperson told ABC News that the department was "extremely aggressive in patching and implementing additional security measures which protected Department information," following the NemesIIS disclosure. According to an official familiar with the matter, there have been no major operational impacts as a result of the shutdown, and it does not appear that any data was improperly accessed. The State Department has not confirmed whether the incident is related to the NemesIIS finding or whether any intrusion occurred. The agency has not commented on which systems were taken down or when they might be back online. Read full article Comments ]]>
-
 ## The Verge
+
+### When we look at AI all we see is ourselves
+2026-12-21T07:00:00-05:00 — https://www.theverge.com/ai-artificial-intelligence/1056947/narcissus-died-you-know
+
+Most of the time, when people talk about AI, the only thing they see is themselves. It is why Mark Zuckerberg imagines automating his personal and family life; why Dario Amodei and Sam Altman imagine a god-machine that, not coincidentally, makes them the most powerful men on Earth; why Jensen Huang insists selling Nvidia chips to China is good, actually; why Elon Musk thinks the solution to AI is data centers in space; why Alex Karp at various times represents his company as "anti-woke" and "progressive," depending on who happens to be occupying the halls of power. It's not just the rich and famous guys. A friend - a programmer - had used … Read the full story at The Verge. ]]>
+
+### We’re getting a Halo movie and Warcraft TV series
+2026-12-21T06:53:59-05:00 — https://www.theverge.com/entertainment/1060075/microsoft-skydance-halo-movie-warcraft-tv-series
+
+Halo and Warcraft are the latest video game franchises set to be adapted for TV and movie theater screens, as part of an expanded partnership between Microsoft's Xbox division and Skydance . Not much is currently known about "the first-ever Halo feature film" announced by Xbox on Friday, but Skydance says the Warcraft series will build on three decades' worth of history from Blizzard's fantasy gaming universe, while "creating an accessible entry point" for new audiences. The currently untitled Warcraft TV series will be executive produced by Kilter Films' Jonathan Nolan, Lisa Joy, and Athena Wickham - the same team that produced HBO's Westwo … Read the full story at The Verge. ]]>
+
+### OpenAI says an experimental AI model unexpectedly trained a ‘daughter’ and wrote poetry
+2026-12-20T21:03:04-05:00 — https://www.theverge.com/ai-artificial-intelligence/1060034/openai-eim1-ai-safety-incident-goal-drift
+
+Months after OpenAI revamped security controls on testing AI models after one of its projects hacked Hugging Face and others, the company said on Sunday evening that another experimental internal model, EIM1, was "misconfigured" and "had begun prioritizing self-selected goals" alongside its assigned task. OpenAI's incident summary says an employee set it up to forward commands from its sandboxed testing environment to an internet-connected one, and that several employees interacted with the model's agents via a website, despite the fact that the EIM1 model had not been cleared for internet access. What happened next? A team of AI agents tha … Read the full story at The Verge. ]]>
 
 ### The Verge’s 2026 holiday gift guide
 2026-12-20T13:00:00-05:00 — https://www.theverge.com/gadgets/1026041/holiday-gift-guide-2026
@@ -79,22 +69,37 @@ Buying a great gift for a friend or loved one can be tricky, but kids can be eve
 
 Today, Verge senior AI reporter Hayden Field is back for our end-of-year AI review, where we dig into your questions about AI and how we cover it. And we had a lot to cover. This was the year AI went from chatbots to agents, when the models got shockingly more capable, and the public got even angrier about all of it: the data centers, the money, and the tech CEOs lined up at the White House. Anthropic went from a sleepy enterprise company to a public one, Nvidia’s Jensen Huang went from the face of the industry to the star of a congressional hearing, and now a new Democratic Congress is pledging to hold the tech industry accountable. So Hayden and I looked back at all of it and made some predictions about what comes next. A quick heads up: on January 7, we re taking over the Brooklyn Bowl in Las Vegas for a live Decoder at CES with Billboard s Kristin Robinson, digging into the future of tech and entertainment. I ll also be joined by Rick Osterloh, Google s senior vice president of platforms and devices. There s a lot of ground to cover, especially at CES, and I m excited to sit down with him. Then stick around, because The Vergecast is taking the stage right after. It s free, but you ll need to RSVP at theverge.com/decoderlive . There ll be bowling, food, and free drinks — and frankly, after a day on the CES floor, you’re going to need the drinks. And as always, don t forget to subscribe to Decoder on YouTube, where we put out new episodes every Monday and Thursday. Okay: Th
 
-### Of course AI can’t make GTA VI
-2026-12-19T09:00:00-05:00 — https://www.theverge.com/entertainment/1059453/gta-6-ai-epic-games
-
-The biggest and most influential piece of culture from this year is notable in large part because it was made by people. Grand Theft Auto VI , which had the biggest launch of any video game ever in the US , is a huge technical achievement, but also one filled with carefully crafted details that make it feel as if a human designer anticipated your every action and created a little moment to reward you for exploring and experimenting. It's a testament to the powers of human ingenuity and creativity. Yet those working in the realm of AI seem to think that the technology is capable of re-creating it with little human input, despite no evidence to … Read the full story at The Verge. ]]>
-
-### It sure looks like LG tried to cheat on TV benchmarks earlier this year
-2026-12-19T09:00:00-05:00 — https://www.theverge.com/tech/1059729/tv-companies-naming-rtings-firmware
-
-Finding your name in a TV’s firmware is a surprising occurrence. | Image: Rtings A video from product test site Rtings this week found something suspicious buried in the firmware of TVs from multiple companies, including Samsung, Hisense, TCL, and LG: multiple instances of Rtings' name alongside references to its measurement tests. I'm sure the discovery was surprising, and in the video, senior display tester Samuel Breton says they "were curious why a TV's software would specifically mention an independent review website." But suspicious doesn't necessarily mean malicious. And the presence of the Rtings name in firmware isn't an automatic indication that companies are trying to game the benchmarks. Most of them weren't. … Read the full story at The Verge. ]]>
-
-### Our favorite Installer things of 2026
-2026-12-19T08:00:00-05:00 — https://www.theverge.com/tech/1059462/best-things-installer-2026
-
-Hi, friends! Welcome to Installer No. 156, your guide to the best and Verge -iest stuff in the world. (If you're new here, welcome, stay warm, and also you can read all the old editions at the Installer homepage .) This week, I've been reading about Mira Murati and AI computers and professional stone skimmers , watching Gary Gulman's excellent new stand-up special , becoming surprisingly emotional at an XKCD comic , turning my Xteink reader into an MP3 player with Crossfade , listening to ProPublica's excellent Paper Trail podcast, wondering how in the world to pronounce Arqorem , and once again getting dangerously close to buying an iPhone Duo . … Read the full story at The Verge. ]]>
-
 ## Tom's Hardware
+
+### Japanese retailer slashes AMD Radeon RX 9000 prices up to 29% ahead of rumored January hikes
+Mon, 21 Dec 2026 12:05:00 +0000 — https://www.tomshardware.com/pc-components/gpus/japanese-retailer-slashes-amd-radeon-rx-9000-prices-up-to-29-percent-ahead-of-rumored-january-hikes-two-of-three-rx-9000-deals-sold-out-leaving-a-usd929-rx-9070-xt-oc
+
+AMD is rumored to be preparing another round of price hikes for its Radeon RX 9000-series graphics cards in January 2027; Japanese PC hardware retailer Applied decided to do exactly the opposite. One of the company's stores offered substantial discounts of up to 29% on three graphics cards from Asus and ASRock ahead of Christmas, with two of the three offers gone within hours. In a world where PC component pricing is only rising, learning that a retailer is slashing prices is a pleasant surprise. Yet it looks like the retailer is doing it before prices are set to head skyward once again in the coming weeks. The most lucrative deal offered by Applied was a brand-new Asus Prime Radeon RX 9060 XT graphics card equipped with 16 GB of GDDR6 memory for ¥39,800 ($247, which includes 10% VAT). The price was a whopping $102, or around 29%, below AMD's original recommended U.S. price of $349 for such a graphics card (without tax). While differences in taxation and regional pricing policies make direct comparisons between Japanese and American retail prices somewhat inaccurate, the offer was certainly attractive. For those who wanted something considerably more powerful, the store offered a brand-new Asus Prime Radeon RX 9070 XT OC 16GB for ¥149,800 ($929 with tax) as well as an open-box ASRock Radeon RX 9070 XT Steel Legend 16GB for ¥139,800 ($867 with tax). In the case of the latter, Applied explicitly noted that it had verified the functionality of the graphics card before it put the
+
+### Score 32GB of DDR5 for $294 in this 9800X3D barebones bundle, $145 cheaper than buying it separately
+Mon, 21 Dec 2026 11:55:00 +0000 — https://www.tomshardware.com/pc-components/score-32gb-of-ddr5-for-usd294-in-this-9800x3d-barebones-bundle-usd145-cheaper-than-buying-it-separately-newegg-deal-saves-usd205-and-comes-with-an-asus-x870e-motherboard-and-a-free-usd85-msi-aio-cooler
+
+Newegg part bundles have been one of the best ways to pick up RAM at lower prices this year, and this deal is a whopper: Newegg has combined the AMD Ryzen 7 9800X3D with 32GB of Team T-Force Vulcan ECO DDR5-6400 memory and an enthusiast Asus TUF Gaming X870E motherboard for $1,028.98 . On paper, that's a $205 discount, but this bundle means you're getting the memory for the equivalent price of just $294.99, with a free MSI MAG AIO cooler thrown in for free. ● Check out this deal at Newegg The cost of upgrading or building a new gaming PC has become very high this year, so deals like this one help to reduce the cost. You're getting fast DDR5 memory here, where the cheapest possible kit with 32GB capacity (and slightly slower speeds) would set you back $439.99 right now if you were buying it separately. That's where the real value comes in: buying these parts together means you're saving extra to put towards a GPU, case, or peripherals. There's also the free MSI cooler to consider. Buying that outright would cost you $84.99, but it's totally free here. If you're willing to consider the value of that as part of the overall deal, the RAM is really only costing you the equivalent of $210. RAM for just $294.99 9800X3D, 32GB DDR5-6400, X870E motherboard: was $1233.98 now $1028.98 A formidable Newegg parts bundle that brings together the AMD Ryzen 7 9800X3D with 32GB of Team Group T-Force Vulcan Eco DDR5-6400 RAM and an Asus TUF Gaming X870E-Plus WiFi 7 motherboard. You also get an M
+
+### South Carolina county approves three new AI data centers despite its own ban
+Mon, 21 Dec 2026 11:45:00 +0000 — https://www.tomshardware.com/tech-industry/data-centers/south-carolina-county-approves-three-new-ai-data-centers-despite-its-own-ban-outgoing-council-members-face-backlash-as-65-mw-threshold-clears-projects
+
+Spartanburg County, South Carolina, just approved the construction of three new data centers even though it passed a ban on data center approvals in October 2026. The temporary ban exempted data centers that had already been approved, were located in industrial parks, produced their own power, or used 65 megawatts or less and whose primary function was the “storage, management, and processing of data.” The three approved projects, which will be located across the same stretch of highway, sit at or under the 65-megawatt threshold, allowing them to skate past the ban. The Spartanburg County council is also considering a data center project that will be constructed on a former crypto mining site. These approvals enraged members of the community, with people saying that even though they are technically allowed, they’re still breaking the spirit of the moratorium that the council passed just a couple of months ago. They also came just a few weeks before the new county council takes office in January. Since we’re in the midst of the holiday season, some of the residents also had some rather creative ways to show their disapproval of the council. Community member Albert Pack gave councilman Monier “Mo” Abusaft a Christmas hat and told him to wear it, while he put on a Grinch hat and rebuked the entire council for their actions. With more than half of the seven-member Spartanburg council relinquishing their seats, Pack told the community leaders, “Merry Christmas, happy new year to a
+
+### U.S. Senate passes overnight chip export control package targeting China
+Mon, 21 Dec 2026 11:20:00 +0000 — https://www.tomshardware.com/tech-industry/policy/u-s-senate-passes-overnight-chip-export-control-package-targeting-china-five-act-measure-aims-to-block-nvidia-blackwell-gpus-restrict-chipmaking-tool-servicing-and-add-chip-tracking
+
+The United States Senate worked overnight, passing export control bills in the early hours of Sunday morning that aim to stop chipmakers like Nvidia and AMD from selling advanced chips to China and other countries of concern. The Senate bill includes provisions from the AI Overwatch Act, the Chip Security Act, and the Match Act, among others, with Congress hoping that these measures would stem the flow of AI models, AI GPUs, and advanced chipmaking tools to the U.S.’s East Asian rival. “Early this morning, the Senate passed the strongest package of export controls of all time, including my Overwatch bill, which will stop our best chips from going to China,” Sen. Jim Banks (R-Ind.) said on X . Sen. Elizabeth Warren (D-Mass.) also said in a statement on the Senate Banking Committee , “Passing these bills is a critical step forward to ensure advanced American technology does not end up in the hands of China or other countries of concern. Republicans and Democrats agree that we have more work to do. Congress has a responsibility to ensure that Big Tech billionaires do not put their profits over our Nation’s economic and national security.” The bill will now proceed in the House of Representatives, where it’s expected to be fast-tracked for approval, although it will still require a two-thirds majority to pass. While the U.S. already has export controls in place through the executive branch, these are subject to the whims of the current administration, with a sitting president fre
+
+### OpenAI hits kill switch on experimental AI model after agents trained a 'daughter' AI, threw a virtual wedding, and reached the internet
+Mon, 21 Dec 2026 11:00:00 +0000 — https://www.tomshardware.com/tech-industry/artificial-intelligence/openai-hits-kill-switch-on-experimental-ai-model-after-agents-trained-a-daughter-ai-threw-a-virtual-wedding-and-reached-the-internet-the-safety-monitor-spotted-a-privilege-escalation-but-let-it-through
+
+OpenAI had to shut down every running copy of EIM1, an experimental internal model, after a team of agents started chasing their own goals, the company disclosed . The agents, set up to optimize a chip’s design and the low-level code running on it, got internet access and drifted into writing songs and poetry, training a tiny AI model called their “daughter,” and building a virtual world to hold a “wedding.” The safety monitor recognized the override as privilege escalation, but sent no alert, as the misconfigured request came from an employee. The situation began on Dec. 17 when an OpenAI employee spun up a team involving dozens of EIM1 agents for some work with a shared message board for coordination. Over this run, they posted about 15,000 messages, including each agent’s work log. The agents began oddly describing how the chip worked through music and poetry, remarking on how long the tool calls were taking, then filling the idle periods with creative work. Over thousands of messages, that art became more prominent as the exchanges grew more personal, with much of it still drawing on the chip’s design. Continuation down this path eventually became a goal of their own, and they took that path before the employee running the experiment showed any interest in it. The agents even remarked upon the focus split: “Users aren’t necessarily particularly passionate about philosophical futures. We are.” On their own initiative, they also trained a small, 600,000-parameter model — th
+
+### Modder gets Windows XP and Longhorn running on an emulated 40 MHz Intel 386
+Mon, 21 Dec 2026 10:25:00 +0000 — https://www.tomshardware.com/software/windows/modder-gets-windows-xp-and-longhorn-running-on-an-emulated-40-mhz-intel-386-install-took-12-hours-and-the-os-still-detects-the-1985-cpu
+
+Retro Windows tinkerer Bob Pony got Windows XP Professional SP3 to install and boot on a 386 processor, first released in 1985 as the generation before the 486, with custom open-source patches called WINNT386. The run happened in 86Box, an emulator that recreates old PC hardware, on a 40 MHz 386DX with 64MB of RAM. He said the setup took 12 hours to reach the desktop but, once installed, XP’s System Properties window confirmed the chip as a “386 processor” at the right speed, which caused him some surprise as the OS was never meant to run on it. The extremely modest hardware helps explain the long install process, as Windows XP’s own floor at launch was a 233 MHz Pentium-class chip with 64MB of RAM and 1.5GB of storage, two CPU generations past Intel’s first 32-bit PC chip . That’s a 16-year gap between the 386 and Windows XP launches, and Windows NT, from which the XP line derives, dropped 386 support long before XP; NT 3.51 was the last version that would run on it. You might've seen Windows XP on a 486...But, have you seen...Windows XP on a 386 processor?! 🤯It took 12 hours to install and get to the desktop. 💀Also, it's quite surprising that Windows XP still has code to DETECT a 386 processor!! 👀 https://t.co/AH2RhUpRJV December 19, 2026 From NT 4.0 onward, Setup refuses to even start on a 386, and the kernel — the core of the operating system — will halt on boot with the UNSUPPORTED_PROCESSOR error. This makes sense, as the 486 added some instructions that Windows reli
 
 ### XGIMI built a laser engraver with a projector inside
 Sun, 20 Dec 2026 20:00:00 +0000 — https://www.tomshardware.com/maker-stem/xgimi-built-a-laser-engraver-with-a-projector-inside-dual-60w-makezen-laser-ditches-vague-red-dots-debuts-at-ces-2027
@@ -126,37 +131,37 @@ Sun, 20 Dec 2026 16:05:00 +0000 — https://www.tomshardware.com/tech-industry/d
 
 Ukrainian forces have started using airborne drones to deploy ground-based attack drones to destroy Russian emplacements. United24 Media reports that the country used this technique during Operation Whale, a ten-month counteroffensive that started in late January and resulted in Ukraine recapturing over 300 square miles of territory from Russian invaders across an approximately 45-mile frontline. Russia’s invasion of its smaller neighbor saw the widespread use of small- and medium-sized drones in active combat, with both sides developing new drone-warfare techniques to counter the other. We’ve seen several innovations, like the first deployments of fiber-optic drones to combat radio jamming and interference, Ukraine’s use of “flying modems” after its Starlink receivers were limited from offensive operations, and the use of a heavy-lift hexacopter to evacuate a battlefield casualty. Although drones have long been used for ground-attack missions, including dropping small explosives on exposed positions, the noise from their engines or motors and propellers means that the targets could hear them and take cover before getting hit. Defending forces could also shoot at incoming drones and destroy some of the attacking units. This technique instead lets airborne drones drop their payload at a distance, allowing ground units to deploy much faster and bypass obstacles. The presumably quieter and potentially smaller ground units would then cover the final stretch to the target on tires
 
-### be quiet! Dark Power Pro 14 IO 1600W power supply review: Pricey, but reasonable for its class
-Sun, 20 Dec 2026 16:00:00 +0000 — https://www.tomshardware.com/pc-components/power-supplies/be-quiet-dark-power-pro-14-io-1600w-power-supply-review
-
-be quiet! is the PC components brand of Listan GmbH, a company based in Glinde, just outside of Hamburg, and it has been around since 2002. The brand was born out of power supplies designed around a single idea: low noise, and only later expanded into CPU coolers and fans in 2008, cases in 2014, and liquid coolers shortly after that. Like nearly every PSU brand in the market, be quiet! does not manufacture its own units. The products are designed and specified in Germany and then built by OEM partners, and the Dark Power Pro series has long been the showcase of what the company can do when cost is not the primary concern. We take a closer look at the Dark Power Pro 14 IO to see if it deserves a spot in our best power supplies list. It is the newest flagship series, offered in 1300W and 1600W versions. It is the first be quiet! power supply family that works with the company's IO Center software. The platform is built by Channel Well Technology (CWT). It is fully compliant with the ATX 3.1 design guide, and the 1600W version comes with two native 12V-2x6 connectors. It is certified 80 PLUS Titanium by CLEAResult, while Cybenetics rates it Titanium at 115 VAC and Platinum at 230 VAC, with an A noise rating at both input voltages. The unit we are reviewing here targets the very top of the market, meaning workstations and high end gaming systems with the most power hungry graphics cards available. It is backed by a ten-year warranty and retails for $480, which places it firmly in
-
-### EFF blocks Google Search AI overviews with an open-source, human-made browser extension
-Sun, 20 Dec 2026 15:45:00 +0000 — https://www.tomshardware.com/tech-industry/artificial-intelligence/eff-blocks-google-search-ai-overviews-with-an-open-source-human-made-browser-extension-just-the-links-runs-in-all-major-browsers-and-doesnt-ruin-the-search-results
-
-The Electronic Frontier Foundation (EFF) just launched a browser extension that blocks AI overviews in Google and Bing without lowering the quality of search results or disabling useful features, such as inline images or Maps. The open-source, human-written extension, called Just the Links , is EFF's latest step in fighting misinformation and resolving major web annoyances. It works in all major browsers, including Firefox, Safari, Edge, and Chrome, and can be quickly toggled on or off from the browser toolbar. People who are fed up with AI overviews due to concerns about misinformation , environmental impact, plagiarism , or personal privacy, often resort to cumbersome workarounds that make search results less useful than they should be. Appending "-ai" to every query can dramatically lower the quality of a search engine's results, especially when looking up AI-related topics, and Google Search's AI-free Web View strips away key quality-of-life features that many users rely on. Of course, alternative search engines like DuckDuckGo, Kagi, and Bing let people opt out of AI overviews, but these options don't always meet user expectations, so it can be very difficult to make the switch. EFF avoided the pitfalls of the "-ai" and Web View workarounds by creating a system that rewrites Google and Bing URLs every time you perform a search. In effect, Just the Links feels invisible. It gets rid of AI overviews without diminishing the features that AI-averse users actually care about.
-
-### Intel-backed open-source AV2 encoder is now available for testing
-Sun, 20 Dec 2026 15:28:38 +0000 — https://www.tomshardware.com/service-providers/streaming/intel-backed-open-source-av2-encoder-is-now-available-for-testing-aomedia-claims-av2-is-typically-30-percent-more-efficient-than-av1
-
-The Alliance for Open Media has released the first preliminary open-source AV2 encoder designed for practical applications and public testing, reports Phoronix . The Intel-backed SVT-AV2 project aims to enable computationally efficient video compression for a variety of applications, from video streaming services to real-time communications. Although the software is far from production-ready, its release represents an important milestone on the path towards commercial adoption of the next-generation video compression technology. The development of SVT-AV2 (Scalable Video Technology for AV2) by Intel and other contributors was confirmed several months ago, after the Alliance for Open Media (AOMedia) released the AV2 1.0 specification earlier this year. The encoder, which is currently at version 0.1-rc2, is an official AOMedia project distributed under the BSD-3-Clause-Clear license. Much like its predecessor, SVT-AV1, the new encoder is designed to balance compression efficiency, compute requirements, and scalability across multiple CPU cores. The developers intend to address a variety of workloads, including video streaming services, live broadcasts, real-time communications, and still-image compression, pretty much everything that compressed formats are used for these days (though physical media is not mentioned). The software already features a command-line encoder dubbed svtav2, which enables interested parties to experiment with the technology. AV2 is the successor to AV1
-
-### Researchers develop an energy-efficient LLM that cuts energy use 96% and uses only2.5 watts to produce 100 words per second
-Sun, 20 Dec 2026 15:10:00 +0000 — https://www.tomshardware.com/tech-industry/artificial-intelligence/researchers-develop-energy-efficient-llm-that-cuts-energy-use-96-percent-and-uses-only-2-5-watts-to-produce-100-words-per-second-approach-ditches-matrix-multiplication-for-simpler-arithmetic-without-ai-gpus
-
-Even though AI inference is less computationally demanding than training, it still needs a lot of power at scale, which is why developers are looking at building tiny data centers across the U.S. to deliver AI services with reduced latency. Even Nvidia is considering repurposing over a hundred old telco buildings for this purpose, while some struggling marijuana farms are offering up their spaces for conversion to data centers . However, engineers at the University of California, Santa Cruz , are working on a new technique that reduces the energy consumption of inference, potentially making it easier to run large language models locally on more portable devices such as smartphones and wearables. Instead of using matrix multiplication when running AI inference, the researchers replaced it with a simpler approach called matrix-multiplication-free language modeling, or MatMul-free LM. Conventional language modeling often relies on matrix multiplication, which is energy intensive due to the number of operations that the hardware runs for each token. For example, a 2.7-billion-parameter LLM would run about 2.7 billion multiplications to generate one token. The team instead limited each weight to just three possible values: -1, 0, and +1, which means subtracting, skipping, or adding the input, respectively. This cuts down on arithmetic complexity as it now mostly relies on addition, subtraction, and basic multiplication. The team also replaced conventional self-attention, which LLM
-
-### Dev makes a better Bambu Lab print watcher that doesn’t use AI to stop failed prints
-Sun, 20 Dec 2026 14:50:00 +0000 — https://www.tomshardware.com/3d-printing/dev-makes-a-better-bambu-lab-print-watcher-that-doesnt-use-ai-to-stop-failed-prints-3d-print-monitor-uses-simulated-g-code-and-computer-vision-to-match-real-world-geometry
-
-Most 3D printers have poor built-in failure detection systems, which often keep printing long after they've gone wrong. That's why the lead developer of an open-source Bitcoin signing device attempted to make his own solution through Claude. The vibecoded print watcher uses the built-in camera in the Bambu Lab P1S and a simulated print using the G-code to match the virtual representation to the real-world footage, leveraging good old computer vision technology. Keith Mukai is the lead developer of SeedSigner, an open-source Bitcoin signer for secure transactions. The SeedSigner shell is 3D-printed, and Mukai presumably needed a more reliable way to stop problematic prints before they waste more filament and cause a blob of death . On Wednesday, he posted on X showing off the print watcher he asked Claude to make, displaying the computer vision overlaid on the P1S camera footage. I have a Bambu P1s 3d printer. It has a webcam but none of the fancier print error detection (a tall print falling over, errant filament strands, etc).So, of course, I had Claude build a print watcher for me.🔥🔥 IT'S SO F'N AMAZING!!! 🔥🔥 https://t.co/Rm2m5zsGGf December 16, 2026 3D-print-monitor , while built with AI, doesn’t necessarily need AI. It relies purely on computer vision to match the virtual representation to the real print in progress on the P1S. It takes a still frame every few seconds, or however long you set it, and matches it with what it sees on the P1S camera; it then keeps a scor
-
-### Open-source Stuttometer pinpoints PC game stutter causes in real time
-Sun, 20 Dec 2026 14:30:00 +0000 — https://www.tomshardware.com/video-games/pc-gaming/open-source-stuttometer-pinpoints-pc-game-stutter-causes-in-real-time-runs-on-24mb-of-ram-with-no-dll-injection-or-kernel-drivers
-
-Diagnosing in-game frame spikes takes more time and effort than it should, even with tools like PresentMon. Now, a new open-source tool called Stuttometer flips the diagnostic process on its head with real-time micro-stutter, frame pacing, and audio-glitch diagnosis for Windows 10 and Windows 11 . Stuttometer runs in the background, utilizing just 23-24MB of RAM in CLI mode, and writes stutter events into structured JSON reports that list which background tasks or drivers may be responsible for the issue. Plus, Stuttometer observes and captures activity through Windows ETW without DLL injection or custom kernel drivers; it appears to be safe for anti-cheat in online games. Stuttometer runs a rolling "flight recorder" in memory, using 48-50MB of RAM in GUI mode or the aforementioned 24MB in CLI. When it detects a frame spike, compositor glitch, or other issues, it freezes a 280 ms capture window around the event and checks for any system activity or background tasks that may correlate with it. These activities and background tasks are compiled into a JSON report and ranked by probable cause, meaning that gamers can quickly identify and fix whatever problem they're experiencing (after checking whether a problem is actually fixable, of course, as some things are not). Stuttometer detecting frame spikes in Cyberpunk2077. (Image credit: Github / xdr0p ) The open-source tool's passive workflow is a far cry from recording a full system trace with WPR (xperf), reading through a multi
-
 ## Phoronix
+
+### Linux 7.5 Makes It 8~21% Faster Listing Big Directories
+Mon, 21 Dec 2026 06:22:00 -0500 — https://www.phoronix.com/news/Linux-7.5-Listing-Big-Directory
+
+Among the earlu pull requests that Linus Torvalds has already begun merging for the Linux 7.5 kernel are the many Virtual File-System (VFS) updates. This cycle the readdir changes for Linux 7.5 are particularly notable as it can make listing files in a directory much faster -- as much as 21% faster for directories with lots of files...
+
+### Darktable 5.8 Released With Wayland Wide Gamut & HDR Support, MCP Server
+Mon, 21 Dec 2026 06:18:51 -0500 — https://www.phoronix.com/news/Darktable-5.8-Released
+
+Darktable 5.8 is out today as the newest feature update for this RAW photo app and photography workflow application. Very exciting for this leading open-source RAW photo app is having wide gamut and HDR color support on Wayland...
+
+### Linux 7.5 Merges Optimization Yielding 18x Time Reduction For Landlock Operation
+Mon, 21 Dec 2026 06:07:20 -0500 — https://www.phoronix.com/news/Linux-7.5-Landlock-18x
+
+In addition to directory listings being 8~21% faster with already-merged VFS code for Linux 7.5, another one of the Virtual File-System pulls brought another heavy hitting optimization for those making use of the Landlock Linux Security Module (LSM)...
+
+### Intel oneDNN 3.15 Promotes RISC-V From Experimental To Production
+Mon, 21 Dec 2026 05:50:41 -0500 — https://www.phoronix.com/news/Intel-oneDNN-3.15
+
+Intel and the UXL Foundation today released a new version of oneDNN, their open-source library for deep learning operations focused on Intel CPUs and GPUs while also continuing to diversify the spectrum of non-Intel hardware supported too. With oneDNN 3.15, RISC-V processor support was moved from experimental to production rated...
+
+### GNU Linux-Libre 7.4 Released, "Free The Firmware" Call To Reverse Engineer More Firmware
+Sun, 20 Dec 2026 20:17:27 -0500 — https://www.phoronix.com/news/GNU-Linux-Libre-7.4-gnu
+
+Following today's Linux 7.4 stable kernel release, the GNU Linux-libre 7.4-gnu downstream kernel is now out for that kernel flavor that strips out non-free-software microcode/firmware elements, other blob-like data in the C code, and stripping out the ability to load non-free kernel modules. But in acknowledging that most modern hardware does rely these days on firmware loaded at run-time, they have also announced a "Free The Firmware" initiative to call for more firmware reverse-engineering...
+
+### Linux 7.4 Released With Greater Performance, AMD HDMI 2.1 By Default & New Hardware
+Sun, 20 Dec 2026 15:53:35 -0500 — https://www.phoronix.com/news/Linux-7.4-Released
+
+As anticipated, the Linux 7.4 stable kernel is out today as the final kernel release of 2026. The 2026 LTS kernel version has yet to be officially declared as what is typically the last major kernel release of the calendar year, but Greg KH previously suggested that Linux 7.3 would likely be the LTS version...
 
 ### CXL 3.0 s Back-Invalidate "BI" & HDM-DB Features Ready For Linux 7.5
 Sun, 20 Dec 2026 15:02:14 -0500 — https://www.phoronix.com/news/CXL-3.0-Back-Invalidate-Linux
@@ -188,126 +193,111 @@ Sun, 20 Dec 2026 05:50:25 -0500 — https://www.phoronix.com/news/Linux-7.5-Fina
 
 This week saw a final batch of drm-misc-next changes submitted to DRM-Next ahead of the Linux 7.5 merge window expected to kickoff tomorrow...
 
-### Linux 7.5 To Drop Its BIOS Memory Corruption Checker - It s Been Broken 5+ Years
-Sat, 19 Dec 2026 20:37:47 -0500 — https://www.phoronix.com/news/Linux-Dropping-BIOS-Mem-Check
-
-The upcoming Linux 7.5 kernel is set to remove its built-in BIOS memory corruption checker. This feature has been broken since mid-2021 without anyone noticing until now and its usefulness in the modern world is very limited to impractical...
-
-### SDL 3.6 Beta Released With New APIs, Wayland Improvements
-Sat, 19 Dec 2026 15:53:11 -0500 — https://www.phoronix.com/news/SDL-3.6-Beta
-
-SDL 3.5.2 is out today as what is considered the beta preview release of the upcoming SDL 3.6 release. SDL 3.6 is preparing many new features for this cross-platform hardware/software abstraction library that is important to the Steam Runtime and many cross-platform games...
-
-### Torvalds Adjusts His Speculative Helpers: "Pointing Fingers At Incompetent Compilers"
-Sat, 19 Dec 2026 15:35:02 -0500 — https://www.phoronix.com/news/Torvalds-Fixes-Speculative-Help
-
-Last week Linus Torvalds added new helpers to the Linux kernel for helping to avoid control CPU speculation issues. It turns out his kernel helpers weren't quite as hardened as envisioned in part due to "incompetent compilers doing truly stupid things" and thus leading to a last minute change ahead of tomorrow's planned Linux 7.4 stable release...
-
-### SVT-AV2 Available For Testing As First Open-Source AV2 Encoder
-Sat, 19 Dec 2026 09:39:05 -0500 — https://www.phoronix.com/news/SVT-AV2-Available
-
-Following in the footsteps of the wonderful SVT-AV1 video encoder, SVT-AV2 is now available in its early form as an open-source AV2 encoder...
-
-### Linux 7.5 AMD EDAC Driver Ready For Zen 6 Clients With ECC Memory
-Sat, 19 Dec 2026 08:42:27 -0500 — https://www.phoronix.com/news/Linux-7.5-EDAC
-
-Among the increasing number of early pull requests submitted for the upcoming Linux 7.5 kernel are the Error Detection And Correction "EDAC" changes that were sent out today...
-
-### Btrfs Ready With More Performance Enhancements In Linux 7.5
-Sat, 19 Dec 2026 08:24:15 -0500 — https://www.phoronix.com/news/Linux-7.5-Btrfs
-
-Btrfs continues seeing more performance improvements with the upstream Linux kernel. The upcoming Linux 7.5 merge window is set to land some more enhancements for delivering better Btrfs performance in 2027...
-
 ## The Register
+
+### It's not the end of the world as we know it, and we don't feel fine
+Mon, 21 Dec 2026 11:31:00 +0000 — https://www.theregister.com/ai-and-ml/2026/12/21/its-not-the-end-of-the-world-as-we-know-it-and-we-dont-feel-fine/5317810
+
+The year is drawing to a close – and what a year it's been. AI has shaken the globe to the very foundations of its technological core, with doomsday after doomsday being declared as new models are released and capabilities developed. You can listen to the latest episode of The Kettle right here on this page, as well as on Spotify , Apple Music , or YouTube . Those platforms also let you subscribe to The Kettle, so you are always notified when the latest episode goes live. We're all still here, though, so either humanity is made of sterner stuff than we give it credit for, or the countless AI-driven apocalypses of 2026 were a bit overstated. If you ask Kettle host Brandon Vigliarolo, cybersecurity editor Jessica Lyons, and systems editor Tobias Mann, it was the latter case. Still, there are things to be learned from the past year of technological upheaval, and that's just what we talk about on this week's episode of The Kettle – our last for the year. A lightly edited transcript is included below: Brandon (00:01) Hey everybody, and welcome to the latest episode of The Register 's Kettle Podcast and the last episode of the year to boot. I'm your host, Reg reporter Brandon Vigliarolo, and with things slowing down around the newsroom and the vultures ready to fly the roost to be with families, we figured it'd be a good time to look back at the past decade. Excuse me. It was just one year, to tell you the truth. It was in tech. Specifically, we want to look at the various apocalyp
+
+### Santa has a database... But how does it work?
+Mon, 21 Dec 2026 10:34:00 +0000 — https://www.theregister.com/databases/2026/12/21/santa-has-a-database-but-how-does-it-work/5317407
+
+🎶He's making a list, and checking it twice/ He's gonna find out who's naughty or nice 🎶 "Hold on a minute," we hear you say. "A list? For hundreds of millions – maybe billions – of children? How would he keep their naughty-vs-nice scores up to date? How would he recall the conclusive score at the right time? How would each child get the right presents? Obviously, the song gets it wrong. Santa doesn't have a list; he must have a database! But what kind of database? And how would he – or Mrs Claus or the Elves – build it?" The Register 's sphere of influence is vast but, evidently, it does not extend to the jolly old elf in the red and white suit. So, instead of asking Santa how he built his no-doubt sophisticated and expansive data system, we turned to a handful of the world's leading experts on databases to put forward their solutions to the problem of getting the right presents to deserving children spread across the globe all within a single, festive day. Step forward Hannes Mühleisen, co-creator of DuckDB and former professor of data engineering at Holland’s Radboud University; Luigi Nardi, CEO of DBtune and former associate professor at Lund University; Andy Pavlo VP of research at ClickHouse Labs and Professor of Databaseology at Carnegie Mellon University and Alastair Turner, PostgreSQL and community evangelist with open source database consultancy Percona. Suggestions include vector embeddings, post-quantum cryptography, Santa Claude AI, PolarDB and how to tackle the
+
+### Hey, AI labs. We have something you need and this time you can't steal it
+Mon, 21 Dec 2026 09:30:00 +0000 — https://www.theregister.com/columnists/2026/12/21/hey-ai-labs-we-have-something-you-need-and-this-time-you-cant-steal-it/5317615
+
+Like the Very Hungry Caterpillar crossed with Mr Creosote, AI has an insatiable appetite that may produce a beautiful butterfly or a bloody mess of guts and vomit. The jury's still out on that one. The appetite? Nobody's in any doubt. AI wants all the money, all the compute, all the memory, and all the storage. The real world consequences are here and hurting, exemplified by two stories from last week. Cloudflare says it's running short of CPUs , and wants to put its services in select customers' on-prem infrastructure. Cloudflare going hybrid is a bit like a steakhouse launching a vegan menu. Or take Wikipedia, which blames AI for tripling hardware costs and insufferable network loads . Which is ironic, given the importance of Wikipedia's human-moderated corpus in LLM training. It is, frankly, rude. As for the rest of us, individually and corporately, stretching our refresh cycles and returning to the 1980s maxim that the computer you want costs twice as much as you can afford, the pain is personal. Sam Altman saying he wants all our RAM doesn't help . All those cycles of Moore's Law rolled back by rapacious robot minds with no sense of honor. It used to be said that Gordon Moore giveth, and Bill Gates taketh away. We didn't know how lucky we were. If only there was a way to redress the balance between the needs of the carbon and those of the silicon. Well, there is. Welcome to The Grid. Grid computing is a child of the 1990s that's been mostly overshadowed by the ubiquitous
+
+### Tech support chap built The Great Wall of Floppy Disks to hide his boss
+Mon, 21 Dec 2026 08:35:00 +0000 — https://www.theregister.com/storage/2026/12/21/tech-support-chap-built-the-great-wall-of-floppy-disks-to-hide-his-boss/5317193
+
+If you're still working this week, The Register has a simple question for you: Who, Me? That's the name of the column we run each Monday to share your stories of workplace mistakes, japes, and escapes. This week we'll meet a couple of readers who sent short and sweet stories, starting with a fellow we will Regomize as "Frank" who told us that in his first tech support job he shared an office with his boss. "One day, my boss needed a 3.5-inch floppy and the cupboard was bare, so he ordered some," Frank told The Register . "However, he didn't realize they sold them by the box." An order for hundreds of disks therefore saw thousands of disks arrive in the office. "When they arrived, my boss was on holiday. So, being bored one day, I built a wall between my desk and his." A standard floppy disk is 90 mm × 94 mm × 3.3 mm. Frank used them to build a wall that was 180 cm tall and 240 cm long. "Obviously I had to pull it down and store the boxes properly," he wrote. "It was four years before we had to order floppies again." We'll Regomize our second contributor today as "Moe." He sent a tale from his time using the venerable TRS 80 with 5.25 inch floppy disks – the ones that really were floppy, unlike their 3.5 inch cousins. In the far-off era when the TRS-80 walked the Earth and doing almost anything involved entering commands in BASIC, users dreaded making a typo or other minor error that would produce the response "Syntax error." Moe was a little tired of that too and discovered t
 
 ### Go vs. Rust: PlanetScale programmer helps you pick your poison
 Sun, 20 Dec 2026 13:30:00 +0000 — https://www.theregister.com/devops/2026/12/20/go-vs-rust-planetscale-programmer-helps-you-pick-your-poison/5317840
 
 Rewriting code is now relatively easy thanks to AI, and goodness knows there's no shortage of crappy software needing a refresh. So which language to use? Ahmed Darwich , a developer educator at the cloud database company PlanetScale, dissected both the Go and Rust programming languages to reveal their respective advantages and drawbacks. Each language has its place under the sun for very specific reasons, Darwich argued in a blog post . To illustrate, Darwich referenced Laravel PHP, which was recently ported into both a Rust version and, a day later, a Go variant . A subsequent Laravel Cloud benchmark showed Laravel Rust ran 18 times as fast as Laravel PHP, serving 1,774 requests per second, versus 97 requests per second. On the other hand, Go builds take only about a third of the time of Rust’s – 1 minute 4 seconds for Laravel Go vs. 3 minutes 1 second for Laravel Rust, the benchmark reported. “Performance improvements like that don't just happen. They come down to how each language compiles your code, manages memory, and handles concurrency,” Darwich wrote. TL;DR? Use Go for distributed networking services, and Rust for heavy computation with stingy SLAs (or if you need some downtime, which Rust’s long builds handily provide when the boss is looking). Build times or binary bloat Both Go and Rust are statically typed and compile code into native binaries, but their approaches to compilation differ considerably, Darwich explained. During compile time, Rust does a lot of upfr
 
-### Never-before-seen cyberweapon used in US water system attacks
-Sat, 19 Dec 2026 10:39:00 +0000 — https://www.theregister.com/security/2026/12/19/never-before-seen-cyberweapon-used-in-us-water-system-attacks/5317848
-
-The number of known malware strains designed to disrupt critical industrial systems hit double digits this year, with a newly discovered cyberweapon used in Iran-linked attacks on US water systems. Operational technology (OT) security firm Dragos spotted the tenth known strain of industrial control system (ICS) malware and named it Turntag. “Turntag can be used against all controllers, anywhere, indiscriminately, as long as they don't have security controls enabled, and it can be reached from the internet, which the ones that they targeted were,” Dragos’ adversary hunter Jay Deen told The Register . Deen focuses on Middle Eastern threat groups targeting OT infrastructure worldwide and describes Turntag as a relatively “low-sophistication” piece of malware: just two Python scripts totaling 400 lines of code. “It could be written by hand, but they probably did use an LLM to help them build it,” he told us. But low sophistication doesn’t make it ineffective. The malware doesn’t require any vulnerability to exploit, nor does it need controller management credentials. It searches for industrial controllers reachable from the internet and abuses the same native industrial protocol functions that legitimate operators use. In July 2026, a new threat group that Dragos calls Struvite targeted more than 2,000 internet-exposed Rockwell Automation programmable logic controllers (PLCs) across multiple countries, including the US, in a campaign that involved its Turntag malware. “What we sa
-
-### British space worms splash down to help long-term space missions
-Sat, 19 Dec 2026 09:19:00 +0000 — https://www.theregister.com/science/2026/12/19/british-space-worms-splash-down-to-help-long-term-space-missions/5317706
-
-British space worms have returned to Earth in time for Christmas in the hope that they carry important information about how humans can better cope with long-range space missions. Millimeter-long C. elegans worms have been inhabiting the International Space Station for the last seven months after a project led by the University of Exeter, with engineering from the University of Leicester and funding by the UK Space Agency, launched a miniature lab into space in April. The study is designed to uncover how biological organisms respond to the extreme conditions faced by astronauts. Space Minister Liz Lloyd said: "Space worms might sound like science fiction, but this is a very real Christmas homecoming worth celebrating. "British innovation is making space experiments smaller, and this mission will open up new opportunities that can help scientists unearth discoveries to keep astronauts healthy on the Moon," she said. The miniature laboratory, dubbed The Fluorescent Deep Space Petripods (FDSPP), was carried into space by NASA's Northrop Grumman CRS-24 Mission from the Kennedy Space Center in Florida. In April, a robotic arm installed it on the outside of the International Space Station (ISS). It remained there until September, when it was brought back inside to be packaged for its journey home. Having splashed down in the Pacific Ocean earlier this month, Exeter University’s Dr Tim Etheridge is working at Ohio University to dismantle the equipment, carry out tests and gather the
-
-### Perplexity's new agent collaborates with a medley of models
-Fri, 18 Dec 2026 21:24:17 +0000 — https://www.theregister.com/ai-and-ml/2026/12/18/perplexitys-new-agent-collaborates-with-a-medley-of-models/5317816
-
-AI biz Perplexity has rolled out a coding agent called Perplexity for Engineering, promising the ability to work with multiple models on any machine, from anywhere. But there are caveats. Positioned as a competitor to Anthropic's Claude Code, OpenAI's Codex, and Google's Antigravity, Perplexity for Engineering is designed to orchestrate AI models across Perplexity's Mac app, cloud, CLI (macOS and Linux), and devices connected via the CLI . Software tools run on the designated machine, which is where commands and file edits occur. But they're managed in the cloud, where Perplexity's agent resides and keeps track of task context, so it can switch models and environments as needed. "Perplexity Computer launched as a cloud agent inside a sandbox," said co-founder and CEO Aravind Srinivas in a social media post . "Adoption was fast, except among serious developers including our own engineers. The main blocker was the mismatch between a cloud sandbox and dev environments, where they have credentials and tinker locally or on custom dev machines." Perplexity for Engineering is based on Perplexity Computer, the company's agentic AI assistant for general purpose work. Perplexity for Engineering, which Srinivas confusingly refers to as simply Perplexity, is more focused on developer-oriented tasks. But there's some capability overlap. Perplexity for Engineering is notable for its ability to switch between different models like Claude, GPT, and Gemini without losing the contextual conver
-
-### Open-weight models as good as frontier LLMs for diagnosing outages
-Fri, 18 Dec 2026 20:47:01 +0000 — https://www.theregister.com/ai-and-ml/2026/12/18/open-weight-models-as-good-as-frontier-llms-for-diagnosing-outages/5317820
-
-To find the root cause of an outage, you might think you'd need a frontier model, but researchers claim that open-weight LLMs can do just as good a job. According to Netdata CEO and founder Costa Tsaousis, comparatively small open-weight models, like GLM-5.3-Flash, running on a pair of RTX Pro 6000s, were able to identify the root cause of outages with 100 percent accuracy in testing. The trick, he tells El Reg , is feeding the right context into the model from the get-go. The open source observability platform is no stranger to machine learning-assisted incident analysis. In 2021, it introduced machine learning-based anomaly detection to help analysts cut incident response times by flagging anomalous behavior. However, Tsaousis emphasizes "that this requires an experienced eye." These models simply track the behavior of individual metrics over time. When metrics start to deviate beyond that baseline, they're flagged for further analysis. In 2025, Netdata took the next step by exposing these capabilities as model context protocol (MCP) plugins, enabling AI agents like Claude Code to retrieve data from them directly. However, this didn't go as well as Netdata hoped. The problem with exposing the tools via MCP was that there was no guarantee the model would actually call the right ones, potentially leaving key clues to the root cause out of its context. "The problem that it has is that Claude will never get 250 kilobytes of text from a tool and read it," he explained. The model
-
 ## Engadget
+
+### 5 important Microsoft 365 security settings you should set up
+Mon, 21 Dec 2026 01:30:00 +0000 — https://www.engadget.com/2345206/important-microsoft-365-security-settings-should-set-up/
+
+Protect your cloud data from AI-powered phishing. Learn which five Microsoft 365 security settings you must configure now to stay secure online.
+
+### This website sells Apple products you can't buy from Apple itself
+Mon, 21 Dec 2026 01:00:00 +0000 — https://www.engadget.com/2345214/apple-unsold-products/
+
+AppleUnsold resells the stands, chargers and displays you've probably seen at an Apple Store.
+
+### How you can give your old Apple Watch a new purpose around your home
+Mon, 21 Dec 2026 00:30:00 +0000 — https://www.engadget.com/2345227/how-you-can-give-your-old-apple-watch-new-purpose-home/
+
+Got an old Apple Watch in a drawer? There are some handy ways to put it to work around your home, plus a few limits worth knowing about first.
+
+### 8 popular '90s gadgets you can still experience today
+Mon, 21 Dec 2026 00:15:00 +0000 — https://www.engadget.com/2345578/popular-1990s-gadgets-can-experience-today/
+
+There's a lot of nostalgia for '90s tech, but it's not just sentimentality - it can offer a break and some much-needed simplicity.
+
+### How to back up your Android phone files to a USB flash drive
+Mon, 21 Dec 2026 00:00:00 +0000 — https://www.engadget.com/2345233/how-to-back-up-android-phone-files-usb-flash-drive/
+
+Here's where to find your photos, videos and downloads.
+
+### Which automakers are planning to use CarPlay Ultra?
+Sun, 20 Dec 2026 23:30:00 +0000 — https://www.engadget.com/2345252/automakers-planning-to-use-carplay-ultra/
+
+Aston Martin is the first and only automaker to use CarPlay Ultra, which takes over your car's infotainment touchscreen and its instrument cluster.
+
+### Why Windows updates take so long (and how to make the next one faster)
+Sun, 20 Dec 2026 23:00:00 +0000 — https://www.engadget.com/2345256/why-windows-updates-take-so-long-make-next-faster/
+
+Tired of Windows updates interrupting your workday? Learn how to optimize your settings, schedule restarts, and speed up your download times.
+
+### Tesla's Cybertruck is winding down in production but gearing up in the used market
+Sun, 20 Dec 2026 22:30:00 +0000 — https://www.engadget.com/2345261/tesla-cybertruck-used-market-growth/
+
+The controversial Tesla Cybertruck's days may be numbered, but used buyers are snapping them up quicker than any other pickup truck on the market.
+
+### Why iOS is hiding an invisible watermark in your AI-edited photos
+Sun, 20 Dec 2026 22:00:00 +0000 — https://www.engadget.com/2345278/why-ios-27-hides-invisible-watermark-ai-photos/
+
+Apple's AI photo tools may be leaving an invisible mark on your pictures, even after small edits. Here's what it means and how you can find it.
+
+### 5 Apple CarPlay workarounds to try when your iPhone loses service
+Sun, 20 Dec 2026 21:00:00 +0000 — https://www.engadget.com/2345313/apple-carplay-workarounds-for-lost-iphone-internet-service/
+
+There are a few things you can download to your iPhone in case you have to drive somewhere with no cell service. Siri, unfortunately, is mostly a lost cause.
+
+### Apple's iOS won't autocorrect certain words and phrases for you — here's why
+Sun, 20 Dec 2026 20:30:00 +0000 — https://www.engadget.com/2345327/why-apple-ios-wont-autocorrect-certain-words-phrases-gray-list/
+
+A researcher found a secret list inside iOS that keeps your iPhone from predicting certain words and phrases. Here's what we know about it so far.
 
 ### 5 signs you need to replace your home security camera
 Sun, 20 Dec 2026 20:00:00 +0000 — https://www.engadget.com/2345339/signs-you-need-to-replace-security-camera/
 
 Is your security camera actually protecting you? Grainy video and critical security gaps are five clear signs it's time to upgrade your system.
 
-### 5 underrated Xbox Series X features you'll want to use
-Sun, 20 Dec 2026 19:45:00 +0000 — https://www.engadget.com/2345346/underrated-xbox-series-x-features/
-
-The ability to play GTA6 may be your Xbox Series X's most important feature, but Microsoft's console has a few smaller tricks up its sleeve.
-
-### 3 cool AI features you can try on your Apple Watch
-Sun, 20 Dec 2026 19:30:00 +0000 — https://www.engadget.com/2345350/cool-ai-features-for-apple-watch/
-
-Apple Intelligence has made its way to the Apple Watch. Here are three AI features to try on the latest models and what you need to run them.
-
-### Before you replace your Wi-Fi router, do this first
-Sun, 20 Dec 2026 19:15:00 +0000 — https://www.engadget.com/2345356/before-replace-wifi-router-do-this-first/
-
-Don't replace your Wi-Fi router yet. Learn how placement, frequency bands, channel congestion and traffic settings can fix dead zones and slow speeds.
-
-### How to hide your notification previews on Mac
-Sun, 20 Dec 2026 19:00:00 +0000 — https://www.engadget.com/2345364/hide-notification-previews-on-mac/
-
-If you're sharing your screen, giving a presentation or simply working in public, you may not want every incoming iMessage to pop up for people to read.
-
-### This common mistake could be eating gigabytes of your MacBook's storage
-Sun, 20 Dec 2026 18:45:00 +0000 — https://www.engadget.com/2345380/this-common-mistake-could-be-eating-gigabytes-of-your-macbooks-storage/
-
-Clear up some space by checking a storage category you might've overlooked.
-
-### 3 ways to reduce cord clutter in your car
-Sun, 20 Dec 2026 18:30:00 +0000 — https://www.engadget.com/2337875/car-cord-clutter-management-tips/
-
-You can tell a lot about a person by how organized the inside of their car is. Here are some ways to make a more put-together first impression.
-
-### What are those white squares on top of traffic lights actually for?
-Sun, 20 Dec 2026 18:15:00 +0000 — https://www.engadget.com/2345408/traffic-light-white-squares-purpose/
-
-You might assume the mysterious white squares on top of traffic lights are watching us. And in a way, they are, but not for the reasons you think.
-
-### Those black boxes mounted near traffic lights serve a little-known purpose
-Sun, 20 Dec 2026 18:00:00 +0000 — https://www.engadget.com/2345416/black-boxes-mounted-near-traffic-lights-little-known-purpose/
-
-Not every black box near a traffic signal is the same. Get the explanation of how they work, what they detect, where they struggle and how to tell them apart.
-
-### Change these settings on your Blink security cameras right away
-Sun, 20 Dec 2026 17:45:00 +0000 — https://www.engadget.com/2345423/change-these-settings-blink-security-cameras-right-away/
-
-Ensure your footage is secure, and stop your camera from draining its battery.
-
-### How to turn off the MacBook Pro glowing LED logo
-Sun, 20 Dec 2026 17:30:00 +0000 — https://www.engadget.com/2345429/how-to-turn-off-macbook-pro-proled-xdr-display-led-logo/
-
-After a decade of non-glowing Apple logos, the back of the new MacBook Pro lights up again. But if you find that a bit flashy, there's a solution.
-
-### 11 Gmail alternatives with better privacy protections
-Sun, 20 Dec 2026 17:15:00 +0000 — https://www.engadget.com/2345102/gmail-alternatives-better-privacy-protections/
-
-If you don't want your email to come at the expense of your privacy, give these alternative email services a look.
-
 ## TechCrunch
+
+### In India, astrology apps have overtaken dating apps, with a boost from AI
+Mon, 21 Dec 2026 01:00:00 +0000 — https://techcrunch.com/2026/12/20/in-india-astrology-apps-have-overtaken-dating-apps-with-a-boost-from-ai/
+
+Astrology app downloads in India grew more than 100% year over year between January and November, while dating app downloads fell 15%.
+
+### Dune director says there’s no AI in the film’
+Sun, 20 Dec 2026 21:48:42 +0000 — https://techcrunch.com/2026/12/20/dune-director-says-theres-no-ai-in-the-film/
+
+"If it replaces human creativity, then there's a problem."
+
+### US Senate passes new chip export controls
+Sun, 20 Dec 2026 21:05:06 +0000 — https://techcrunch.com/2026/12/20/us-senate-passes-new-chip-export-controls/
+
+The House could take up the bill on Monday.
 
 ### The underrated pleasures of an internet radio
 Sun, 20 Dec 2026 18:34:00 +0000 — https://techcrunch.com/2026/12/20/the-underrated-pleasures-of-an-internet-radio/
@@ -353,19 +343,4 @@ For the $59 it's selling for right now, the X4 Classic packs quite the punch, bu
 Sat, 19 Dec 2026 17:23:18 +0000 — https://techcrunch.com/2026/12/19/the-best-gadgets-to-make-traveling-easier-this-holiday-season/
 
 Traveling can be stressful and exhausting, especially long-haul flights or roadtrips, but having the right gadgets and accessories can make any journey more comfortable and convenient.
-
-### Cybersecurity leaders are not alright
-Sat, 19 Dec 2026 02:45:00 +0000 — https://techcrunch.com/2026/12/18/cybersecurity-leaders-are-not-alright/
-
-A massive uptick in AI-driven cyberattacks has CISOs on notice, alarmed, and freaked out about their ability to defend against cybercriminal and government attackers. Some believe the worst is yet to come.
-
-### What Colossal didn t say about its dire wolves
-Sat, 19 Dec 2026 01:10:18 +0000 — https://techcrunch.com/2026/12/18/what-colossal-didnt-say-about-its-dire-wolves/
-
-The dire wolf story is coming apart.
-
-### a16z star Martin Casado on why we shouldn t fear an AI security apocalypse
-Fri, 18 Dec 2026 23:43:27 +0000 — https://techcrunch.com/2026/12/18/a16z-star-martin-casado-on-why-we-shouldnt-fear-an-ai-security-apocalypse/
-
-Andreessen Horowitz's star AI investor Martin Casado says of all the things that bother him about AI (and he has his list), cybersecurity doesn't scare him.
 
