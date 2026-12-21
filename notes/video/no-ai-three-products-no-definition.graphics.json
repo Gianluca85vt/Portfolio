@@ -1,0 +1,41 @@
+[
+  { "id": "who-i-am", "kind": "lower",
+    "name": "Gianluca Scattarella",
+    "role": "3D Environment & Technical Artist",
+    "handle": "gianlucascattarella.it — Backdrop, every Monday" },
+
+  { "id": "three-claims", "kind": "beats", "title": "ONE WEEKEND",
+    "items": ["Print watcher", "Dune Part Three", "Blender add-on"],
+    "note": "Three products in roughly forty-eight hours, 19-20 December 2026, each advertising the absence of AI. Sources: Tom's Hardware, Deadline, BlenderNation." },
+
+  { "id": "the-count", "kind": "bars", "title": "WHAT GOT SPECIFIED",
+    "rows": [
+      { "label": "Shipped a no-AI claim", "value": 3, "display": "3" },
+      { "label": "Named a mechanism", "value": 2, "display": "2" },
+      { "label": "Said so in the headline", "value": 0, "display": "0" }
+    ],
+    "note": "A count of this weekend's harvest, not a survey. The two that named a mechanism did it in the body: rule-based mesh checks, and simulated G-code matched against camera frames." },
+
+  { "id": "four-questions", "kind": "beats", "title": "ONE QUESTION, FOUR ANSWERS",
+    "items": ["Pixels in frame", "Assets upstream", "Anything learned", "Who wrote tools"],
+    "note": "What 'was this made with AI' actually asks. The first is checkable from outside, the second auditable with the files, the third is yes for everyone." },
+
+  { "id": "the-chain", "kind": "timeline", "title": "WHERE THE LEARNED PARTS LIVE",
+    "stages": ["Scan", "Retopo", "UV", "Texture", "Sim", "Render", "Upscale"],
+    "markAt": 5, "markLabel": "Learned denoiser",
+    "note": "The denoiser is the oldest and least optional one. Scan cleanup, retopology, mocap solving, texture upres and the upscaler all ship learned options too." },
+
+  { "id": "two-readings", "kind": "compare", "title": "LABEL AGAINST MECHANISM",
+    "left": "What shipped on the label",
+    "right": "What it turns out to mean",
+    "rows": [
+      ["No AI in the film", "No generative pixels, plenty of CGI"],
+      ["Doesn't use AI", "No model at runtime, written by one"],
+      ["Rule-based checks, not AI", "A mechanism you can actually check"]
+    ],
+    "note": "Only the third line is a disclosure. The other two need the body of the article to mean anything at all." },
+
+  { "id": "the-line", "kind": "statement",
+    "text": "A disclosure that cannot be checked is a compliment the seller paid itself.",
+    "attribution": "Architectures of the Void — the Monday editorial" }
+]
