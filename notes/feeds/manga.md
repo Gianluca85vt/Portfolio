@@ -1,14 +1,87 @@
-# Manga — harvested 2026-12-21T12:20:25.733Z
+# Manga — harvested 2026-12-21T21:50:50.675Z
 
 ## Anime News Network
 
-_Nothing in the last 48 hours._
+### Kadokawa Partners with Mantra for Manga AI Translation Tool
+Mon, 21 Dec 2026 16:30:00 -0500 — https://www.animenewsnetwork.com/news/2026-12-21/kadokawa-partners-with-mantra-for-manga-ai-translation-tool/.245101
+
+Beta version of service launched on December 9
+
+### RisingJoy, Sockets Partner to Create &lsquo;Micro-Anime&rsquo;
+Mon, 21 Dec 2026 16:00:00 -0500 — https://www.animenewsnetwork.com/news/2026-12-21/risingjoy-sockets-partner-to-create-lsquo-micro-anime-rsquo/.245058
+
+Companies aim to release 1st titles internationally in 2027
+
+### Hello, I Am a Witch and My Crush Wants Me to Make a Love Potion! ‒ Episode 12
+Mon, 21 Dec 2026 15:30:00 -0500 — https://www.animenewsnetwork.com/review/hello-i-am-a-witch-and-my-crush-wants-me-to-make-a-love-potion/episode-12/.245097
+
+<i>Hello, I am a Witch</i> is in many ways a testament to making a twelve-episode anime series out of one novel.
+
+### Parrot Analytics: Anime Contributed US$5.04 Billion in Global Streaming Revenue to Netflix in 2025
+Mon, 21 Dec 2026 15:00:00 -0500 — https://www.animenewsnetwork.com/news/2026-12-21/parrot-analytics-anime-contributed-usd5.04-billion-in-global-streaming-revenue-to-netflix-in-2025/.245096
+
+Netflix accounted for 62.1% of US$8.1 billion in anime streaming revenue across 10 services analyzed worldwide
+
+### From Far Away ‒ Episode 12
+Mon, 21 Dec 2026 14:30:00 -0500 — https://www.animenewsnetwork.com/review/from-far-away/episode-12/.245095
+
+Rather than freeing the demon, the Awakening frees the person.
+
+### A Certain Dark Item ‒ Episode 10
+Mon, 21 Dec 2026 13:30:00 -0500 — https://www.animenewsnetwork.com/review/a-certain-dark-item/episode-10/.245072
+
+Why does everyone seem to underestimate Mugino?
+
+### Ryōichi Ikegami Launches New Manga
+Mon, 21 Dec 2026 13:15:00 -0500 — https://www.animenewsnetwork.com/news/2026-12-21/ryoichi-ikegami-launches-new-manga/.244873
+
+<cite>Ryo!</cite> debuts in summer 2027
+
+### Ranma ½ Season 3 ‒ Episode 12
+Mon, 21 Dec 2026 12:30:00 -0500 — https://www.animenewsnetwork.com/review/ranma-season-3/episode-12/.245074
+
+Bringing Shampoo back into the mix only multiplies the insanity tenfold.
+
+### Japan's Video Game Rankings, December 7-13
+Mon, 21 Dec 2026 12:15:00 -0500 — https://www.animenewsnetwork.com/news/2026-12-21/japan-video-game-rankings-december-7-13/.245046
+
+<cite>Professor Layton and The New World of Steam</cite> for Switch 2, Switch, debuts at #1, #2; <cite>Attack on Titan 3</cite> for Switch 2 debuts at #8
+
+### Mushoku Tensei: Jobless Reincarnation Volumes 7-9 Light Novel Review
+Mon, 21 Dec 2026 12:00:00 -0500 — https://www.animenewsnetwork.com/review/mushoku-tensei/jobless-reincarnation/volumes-7-9/.243824
+
+I can’t think of any other isekai fantasy series that spends three entire novel volumes exploring the consequences of non-functional genitalia.
+
+### Devils' Crest ‒ Episode 8
+Mon, 21 Dec 2026 11:30:00 -0500 — https://www.animenewsnetwork.com/review/devils-crest/episode-8/.245071
+
+From the moment our heroes were unable to log out, what was going on was pretty obvious.
+
+### Voice Actor Keiichi Noda Dies at 83
+Mon, 21 Dec 2026 11:26:26 -0500 — https://www.animenewsnetwork.com/news/2026-12-21/voice-actor-keiichi-noda-dies-at-83/.245086
+
+Noda died on December 4 due to aortic dissection
 
 ## Crunchyroll News
 
 _Nothing in the last 48 hours._
 
 ## Anime Corner
+
+### Magic Knight Rayearth 2026 Cour 2 Unveils New Visual, Trailer, Additional Cast
+Mon, 21 Dec 2026 14:00:19 GMT — https://animecorner.me/magic-knight-rayearth-2026-cour-2-unveils-new-visual-trailer-additional-cast/
+
+Magic Knight Rayearth 2026 Cour 2 unveiled a new visual and trailer along with&hellip;
+
+### Chainsaw Man, Dandadan and Spy x Family Editor Shihei Lin Launches New Manga Platform 6B With 11 Original Titles
+Mon, 21 Dec 2026 13:33:20 GMT — https://animecorner.me/chainsaw-man-dandadan-and-spy-x-family-editor-shihei-lin-launches-new-manga-platform-6b-with-11-original-titles/
+
+Manga editor Shihei Lin, known for his work on Chainsaw Man, DAN DA DAN and SPY x FAMILY, has officially launched his new manga platform, 6B.
+
+### The Apothecary Diaries Movie Surpasses 2.14 Billion Yen in 10 Days, Reveals Guide Video and New Theater Bonuses
+Mon, 21 Dec 2026 12:52:02 GMT — https://animecorner.me/the-apothecary-diaries-movie-surpasses-2-14-billion-yen-in-10-days-reveals-guide-video-and-new-theater-bonuses/
+
+The Apothecary Diaries: The Late Lady’s Treasure anime movie surpassed ¥2.14 billion yen at the Japanese box office in its first 10 days.
 
 ### MyGO and Ave Mujica Anime Sequel Releases Two Commercials
 Mon, 21 Dec 2026 10:41:17 GMT — https://animecorner.me/mygo-and-ave-mujica-anime-sequel-releases-two-commercials/
@@ -55,22 +128,12 @@ Sun, 20 Dec 2026 08:54:17 GMT — https://animecorner.me/one-piece-film-god-vall
 
 The upcoming ONE PIECE FILM GOD VALLEY anime movie revealed the first teaser trailer and an August 6, 2027 premiere date for Japan.
 
-### BLEACH Creator Tite Kubo Draws New Illustration for BLEACH EX. II Exhibition, Sets July 2027 Opening
-Sun, 20 Dec 2026 07:01:12 GMT — https://animecorner.me/bleach-creator-tite-kubo-draws-new-illustration-for-bleach-ex-ii-exhibition-sets-july-2027-opening/
-
-BLEACH manga creator Tite Kubo has revealed a newly drawn key visual for the&hellip;
-
-### BLEACH High School Spin-Off DON'T BLEACH MY FIST Gets Manga Adaptation in Spring 2027
-Sun, 20 Dec 2026 06:52:08 GMT — https://animecorner.me/bleach-high-school-spin-off-dont-bleach-my-fist-gets-manga-adaptation-in-spring-2027/
-
-The official BLEACH school-life spin-off novel DON'T BLEACH MY FIST is getting a manga adaptation, as announced at Jump Festa 2027.
-
-### Witch Watch Season 2 Reveals Teaser Trailer, October 2027 Premiere Date
-Sun, 20 Dec 2026 05:33:13 GMT — https://animecorner.me/witch-watch-season-2-reveals-teaser-trailer-october-2027-premiere-date/
-
-Witch Watch Season 2 revealed a teaser trailer and an October 2027 premiere at&hellip;
-
 ## MyAnimeList News
+
+### New Magic Knight Rayearth TV Anime Unveils Supporting Cast, Main Promo, Theme Songs for Second Cour
+Mon, 21 Dec 2026 04:47:58 -0800 — https://myanimelist.net/news/75076797?_location=rss
+
+The official website for the new Magic Knight Rayearth (Mahou Kishi Rayearth) television anime revealed the supporting cast, theme songs, a key visual (pictured right), and the main promotional video for its second cour on Monday. The second cour will begin on January 6, 2027 at 11.45 p.m. on TV Asahi s "IMAnimation W" programming block. Cast Eagle Vision: Simba Tsuchiya (Marriagetoxin) Asuka: Yuu Serizawa (Neko to Ryuu) Tarta, Tatra: Shizuka Itou (Ibitte Konai Gibo to Gishi) Pri...
 
 ### Sudachi no Maoujou Reveals Additional Cast
 Mon, 21 Dec 2026 01:30:50 -0800 — https://myanimelist.net/news/75076478?_location=rss

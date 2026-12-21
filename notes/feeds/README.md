@@ -1,4 +1,4 @@
-# Source feeds — harvested 2026-12-21T12:20:25.733Z
+# Source feeds — harvested 2026-12-21T21:50:50.675Z
 
 Fetched by GitHub Actions, which is not behind the writer's egress proxy.
 One file per category. Each item is what the publisher syndicates in its
@@ -13,7 +13,7 @@ own feed: headline, link, date, and their summary.
 
 Already aired, so a round-up rather than a preview:
 
-- Eurogamer — BioShock remake passes 1 million wishlists less than a week after its Game Awards reveal
+- PC Gamer — The Destiny 2 mobile game that was nominated at The Game Awards last year is being shut down next year
 
 > **A dated showcase gets two articles, not one.** A preview before it
 > airs, carrying the stream link and the start time in Italian time, and a
@@ -35,13 +35,13 @@ silently skipping it.
 
 ## Feeds
 
-- [Games](games.md) — 57 items
-- [Tech](tech.md) — 66 items
-- [3D](3d.md) — 12 items
-- [AI](ai.md) — 0 items
-- [Manga](manga.md) — 24 items
-- [Film & TV](film-tv.md) — 60 items
+- [Games](games.md) — 72 items
+- [Tech](tech.md) — 70 items
+- [3D](3d.md) — 16 items
+- [AI](ai.md) — 6 items
+- [Manga](manga.md) — 37 items
+- [Film & TV](film-tv.md) — 66 items
 
-Total: 219 items.
+Total: 267 items.
 
-Feeds that did not answer: VentureBeat AI (HTTP 429).
+Feeds that did not answer: The Register (HTTP 403), VentureBeat AI (HTTP 429).

@@ -1,170 +1,170 @@
-# Film & TV — harvested 2026-12-21T12:20:25.733Z
+# Film & TV — harvested 2026-12-21T21:50:50.675Z
 
 ## Variety
 
-### Stockfish Festival Bows Residency and Looks to Latin America Under New Industry Head Tania Zarak Quintana
-Mon, 21 Dec 2026 12:10:31 +0000 — https://variety.com/2026/film/global/stockfish-festival-residency-mexico-u-s-iceland-1236980741/
+### Inside SAG s Oscar-Predicting Power: 2,500 Anonymous Nominators, 122,000 Eligible Voters and an Elections Firm Counting the Ballots
+Mon, 21 Dec 2026 21:50:00 +0000 — https://variety.com/2026/film/awards/sag-actor-awards-voting-best-acting-oscar-predictor-1236981733/
 
-Iceland’s Stockfish Film Industry Festival, a non-profit run by Iceland s professional filmmaking associations, has launched the Reykjavík Residency, a new international program meant for established and mid-career filmmakers. Led by its newly appointed head of industry, Mexican film executive and producer Tania Zarak Quintana, the new residency, taking place April 14–18, is an immersive [ ]
+There’s usually a moment at an awards show when somebody thanks the accountants. The Oscars have PricewaterhouseCoopers. The Emmys have Ernst Young. The Grammys have Deloitte. The Golden Globes have KPMG. The Actor Awards Presented by SAG-AFTRA, the ceremony most of us still call the SAG Awards, have something else that no one seems [ ]
 
-### ‘The Ground Beneath Our Feet’ Review: Icelandic Documentary Is an Intimate, Impressionistic Look at the Last Phase of Life
-Mon, 21 Dec 2026 10:44:39 +0000 — https://variety.com/2026/film/reviews/the-ground-beneath-our-feet-review-1236973287/
+### Tom Holland Bashes Spider-Man: Brand New Day Test Screenings for Threatening to Make the Movie Horrendous
+Mon, 21 Dec 2026 21:03:32 +0000 — https://variety.com/2026/film/news/tom-holland-spider-man-brand-new-day-test-screenings-horrendous-1236981388/
 
-In Reykjavik’s Grund senior home, auxiliary nurse/filmmaker Yrsa Roca Fannberg (“The Last Autumn”) turns a sensitive eye on those she cares for as well as cares about in “The Ground Beneath Our Feet,” Iceland’s first-ever documentary submission for the International Feature Oscar. Shot over two years, it’s an intimate, impressionist work focusing on the weathered [ ]
+Tom Holland learned to trust his instincts during the making of Spider-Man: Brand New Day, a critical and commercial triumph that nearly got derailed by audience test screenings. Speaking to his younger brother Sam on the Grill Your Guest, podcast, Holland went into greater detail on the process. “When we watched [director Destin Daniel Cretton s] [ ]
 
-### Squid Game Star Lee Jung-jae s Artist Company Teams With Former Alibaba Entertainment Chief Fan Luyuan on Korea-China Joint Venture
-Mon, 21 Dec 2026 10:02:28 +0000 — https://variety.com/2026/film/news/squid-game-lee-jung-jae-ex-alibaba-chief-fan-luyuan-china-jv-1236981173/
+### ‘Ebenezer’ Prosthetics, Hair and Makeup Designers Break Down Johnny Depp and the Ghosts’ Looks
+Mon, 21 Dec 2026 20:12:36 +0000 — https://variety.com/2026/artisans/news/ebenezer-prosthetics-hair-makeup-johnny-depp-ghosts-1236978937/
 
-Squid Game star Lee Jung-jae s Artist Company is launching a joint venture with Fan Luyuan, who used to be chair and CEO of Alibaba s entertainment arm. The venture will make and distribute film and video content for global audiences. The two sides signed a memorandum of understanding in Beijing earlier this month. The company s name, [ ]
+“Ebenezer” isn’t like any adaptation of Charles Dickens’ “A Christmas Carol” you’ve seen before. The PG-13 take on the holiday classic is genuinely terrifying at times, with a cast of ghostly and ghastly figures led by Johnny Depp in a prosthetic-enhanced Scrooge visage. Director Ti West brought on a prosthetics, hair and makeup team to [ ]
 
-### Korea Box Office: Avengers: Doomsday Captures 75% Market Share Ahead of Dune: Part Three
-Mon, 21 Dec 2026 08:19:53 +0000 — https://variety.com/2026/film/box-office/korea-box-office-avengers-doomsday-75-percent-market-share-1236981164/
+### ‘Family Guy,’ ‘Bob’s Burgers’ and ‘American Dad’ Set 2027 Release Dates on Fox After Skipping Fall
+Mon, 21 Dec 2026 20:00:00 +0000 — https://variety.com/2026/tv/news/family-guy-bobs-burgers-american-dad-2027-release-dates-1236981624/
 
-Marvel Studios tentpole Avengers: Doomsday stormed into South Korean cinemas over the weekend of Dec. 18–20, claiming a massive 75.52% share of theatrical receipts in a blockbuster pre-Christmas showdown with Dune: Part Three. According to data from KOBIS, the tracking service operated by the Korean Film Council, the superhero event grossed $13.9 million from 1,725,246 [ ]
+Fox’s “Animation Domination” lineup of “Family Guy,” “Bob’s Burgers” and “American Dad,” which took the fall off, is back with new seasons starting Sunday, Feb. 21. Fox announced the return of all three shows as it revealed more of its Winter 2027 plans on Monday. Per the network, “Family Guy” is back with Season 25 [ ]
 
-### China Box Office: Avengers: Doomsday Storms to $119 Million Debut as Dune: Part Three Faces Release Uncertainty
-Mon, 21 Dec 2026 07:52:53 +0000 — https://variety.com/2026/film/box-office/china-box-office-avengers-doomsday-1236981162/
+### Skydance s Makan Delrahim Sets Legal Leadership Team, Says Top Priority Will Be Incorporating AI Into Our Work
+Mon, 21 Dec 2026 19:48:05 +0000 — https://variety.com/2026/tv/news/skydance-legal-leadership-team-ai-makan-delrahim-1236981627/
 
-Disney’s Marvel tentpole Avengers: Doomsday stormed to the top of the mainland China box office during the Dec. 18–20 weekend, grossing RMB442.8 million ($66.1 million) over the three-day frame, according to data from Artisan Gateway. Following its Wednesday, Dec. 16 opening, the superhero crossover event has already amassed a cumulative haul of $119.6 million, instantly [ ]
+Skydance chief legal officer Makan Delrahim, after helping to lead Paramount Global through its massive takeover of Warner Bros. Discovery, has outlined the members of the leadership team for the recently merged company. Delrahim, in a Dec. 18 memo to staff, shared the new structure for the legal organization at Skydance (read it below). He [ ]
 
-### How a Comedian Scammed the Monarchy and Became Prince of Cambodia
-Mon, 21 Dec 2026 04:35:00 +0000 — https://variety.com/2026/tv/news/oobah-butler-prince-of-cambodia-1236980449/
+### Frankie Valli s Cause of Death Revealed
+Mon, 21 Dec 2026 19:43:16 +0000 — https://variety.com/2026/music/news/frankie-valli-cause-of-death-1236981648/
 
-In his HBO series “Scams for a Better Tomorrow,” comedian and gonzo journalist Oobah Butler exposes — and exploits — the bullshit clogging American industries. He develops a skin serum made from “ethically sourced” children’s tears to stick it to the wellness world, and he uses mind tricks to fool top sommeliers into endorsing smoke-tainted wine. His [ ]
+Singer Frankie Valli died Sunday of pneumonia due to respiratory failure, a representative confirmed to People on Monday. Valli was 92. Valli s death was announced on Sunday evening on his Instagram account. It is with profound sadness and immeasurable love that The Valli Family and The Four Seasons Organization announce the passing of Frankie Valli. [ ]
 
-### Frankie Valli, Singer With The Four Seasons Who Had Hits With Sherry, Big Girls Don t Cry, Dies at 92
-Mon, 21 Dec 2026 04:15:10 +0000 — https://variety.com/2026/music/news/frankie-valli-dead-dies-four-seasons-singer-1236981048/
+### ‘Titanique’ Live Capture Movie in the Works From Universal, Bleecker Street and LD Entertainment
+Mon, 21 Dec 2026 19:03:15 +0000 — https://variety.com/2026/film/news/titanique-musical-live-capture-movie-universal-1236981538/
 
-Singer Frankie Valli, whose three-and-a-half-octave range and skyrocketing falsetto animated a lengthy run of hits by the New Jersey vocal group the Four Seasons, has died. He was 92. No cause of death was given. Valli s family released a statement on Dec. 20 on his official social media accounts announcing the news. Frankie lived his [ ]
+“Titanique” is coming to the big screen. The musical’s live capture rights have been acquired by Universal Pictures Content Group, Bleecker Street’s Crosswalk and LD Entertainment. Crosswalk and LD Entertainment will release the film in North America, and UPCG will handle the majority of international rights. The musical will be filmed in front of live [ ]
 
-### Randeep Hooda Makes South Indian Debut With Kannada Film Paraak Opposite Sriimurali (EXCLUSIVE)
-Mon, 21 Dec 2026 03:30:00 +0000 — https://variety.com/2026/film/news/randeep-hooda-south-indian-debut-kannada-film-paraak-1236980507/
+### Ben Affleck Says Lawyers Told Him to ‘Take All the AI Out’ of His ‘Animals’ Movie, but Netflix Changed Course Two Weeks Before Release
+Mon, 21 Dec 2026 18:46:06 +0000 — https://variety.com/2026/film/news/ben-affleck-netflix-ai-animals-interpositive-deal-1236981463/
 
-Randeep Hooda is set to make his first South Indian film with Paraak, a Kannada-language feature in which he plays a character inspired by Ashwatthama, the immortal warrior of the Hindu epic the Mahabharata. Kannada star Sriimurali co-stars in the film, which is the directorial debut of Halesh Kogundi. Brand Studios is producing. The mythology [ ]
+Ben Affleck has heralded his use of AI in his Netflix thriller movie “Animals” as “a good example” of how to ethically use AI in a film — but it apparently took a nearly $600 million deal to get the tech in the film. Affleck told the Atlantic s Nick Thompson during a recent podcast interview that as attorneys [ ]
 
-### Lance Henriksen, Star of Aliens, Millennium, Dies at 86
-Mon, 21 Dec 2026 03:07:35 +0000 — https://variety.com/2026/film/news/lance-henriksen-dead-aliens-millennium-1236981004/
+### Frankie Valli Reflects on His Life in an Unpublished Interview: From Landing on His Signature Falsetto by Mistake to Putting Jersey Boys in the American Firmament
+Mon, 21 Dec 2026 18:21:36 +0000 — https://variety.com/2026/music/news/frankie-valli-died-lost-interview-1236981386/
 
-Lance Henriksen, who played the android Bishop in the Alien franchise, starred in Fox s cult hit series Millennium and played the police detective in the original The Terminator, died Dec. 17. He was 86. His obit was posted on his official Facebook page. Family and friends will remember his generous spirit, his impish and often [ ]
+If big girls don t cry, and big boys either, maybe there s no better time than now for a national exemption. Frankie Valli died Sunday at 92, after maintaining a consistently active career from his professional start in 1951, on up through his final gigs in February of this year. Seventy-five years in the business — [ ]
 
-### ‘The Gilded Age’ Bosses on Why Oscar and Enid Wouldn’t Adopt Marian’s Baby, Ada’s Heartbreak and Switching Showrunners for Season 5: ‘The Show Has Never Been Stronger’
-Mon, 21 Dec 2026 03:00:00 +0000 — https://variety.com/2026/tv/news/the-gilded-age-season-4-finale-julian-fellowes-1236978163/
+### Robert Pattinson s ‘Primetime’ Sets HBO Max Streaming Release Date
+Mon, 21 Dec 2026 18:08:03 +0000 — https://variety.com/2026/film/news/primetime-hbo-max-release-date-streaming-robert-pattinson-1236930314/
 
-SPOILER ALERT: This story contains plot details from “Break the Glass,” the Season 4 finale of “The Gilded Age,” now streaming on HBO Max. The sun has now set on another season of “The Gilded Age,” and true to an action-packed installment of HBO’s hit costume drama, this finale had everything: A shotgun wedding! Marital [ ]
+You see how this looks, right? “Primetime” will be available to stream on HBO Max starting Jan. 29. Directed by Lance Oppenheim, A24’s “Primetime” follows Robert Pattinson playing Chris Hansen in the rise and fall of NBC’s hit 2000s “Dateline” segment “To Catch a Predator.” The official logline reads, “In 2006, ‘To Catch a Predator’ [ ]
 
 ## The Hollywood Reporter
 
-### La Bola Negra Lifts Spain s Atresmedia to Record Box Office
-Mon, 21 Dec 2026 09:58:28 +0000 — https://www.hollywoodreporter.com/movies/movie-news/la-bola-negra-distributor-atresmedia-record-box-office-1236781264/
+### Peter Sorel, Famed Still Photographer for Motion Pictures, Dies at 88
+Mon, 21 Dec 2026 21:46:24 +0000 — https://www.hollywoodreporter.com/movies/movie-news/peter-sorel-still-photographer-movie-sets-1236781647/
 
-The Spanish distributor has taken in more than $85 million from 11 million admissions this year, more than half from 'La Bola Negra.'
+A native of Hungary, he shot on the sets of ‘Easy Rider,’ ‘One Flew Over the Cuckoo’s Nest,’ ‘L.A. Confidential,’ ‘The China Syndrome,’ ‘Bugsy,’ ‘Die Hard’ and more.
 
-### Frankie Valli, Four Seasons Frontman With That Famed Falsetto, Dies at 92
-Mon, 21 Dec 2026 04:04:17 +0000 — https://www.hollywoodreporter.com/music/music-news/frankie-valli-dead-four-seasons-1236781214/
+### Writers Guild of Canada Inks Surprise Deal With Producers to Extend Labor Contract
+Mon, 21 Dec 2026 21:46:15 +0000 — https://www.hollywoodreporter.com/business/business-news/canadian-screenwriters-producers-extend-labor-deal-1236781653/
 
-The singer had hits with “Sherry,” “Big Girls Don’t Cry,” “Walk Like a Man,” “Rag Doll” and “Grease,” and he and his group’s origin story, ‘Jersey Boys,’ was a Broadway sensation.
+The current Independent Production Agreement was to have expired on Jan. 31, 2027.
 
-### The Gilded Age Star Denée Benton on Peggy’s Boom Season, Making TV History and Saying Goodbye to One Showrunner After Season 4
-Mon, 21 Dec 2026 03:11:34 +0000 — https://www.hollywoodreporter.com/tv/tv-features/the-gilded-age-season-4-finale-peggy-denee-benton-interview-1236781192/
+### Elon Musk Is Hiding Engagement Numbers on X and You Really Won t Like What He s Doing Next
+Mon, 21 Dec 2026 21:19:42 +0000 — https://www.hollywoodreporter.com/business/digital/x-elon-musk-hiding-engagement-numbers-1236781636/
 
-Following the season finale, Benton also speaks on behind the scenes developments, namely departing co-showrunner Sonja Warfield’s impact and what excites her about season five co-showrunner Davita Scarlett following in Warfield’s footsteps alongside the show’s creator Julian Fellowes.
+The platform's owner says post quality "is all that should matter," but critics see less transparency.
 
-### The Gilded Age Finale: Showrunners Julian Fellowes and Sonja Warfield on Why They Chose to Tackle Racism and Unwed Pregnancy Amid Excitement of Statue of Liberty’s Arrival in Season 4
-Mon, 21 Dec 2026 03:00:00 +0000 — https://www.hollywoodreporter.com/tv/tv-features/the-gilded-age-season-4-finale-showrunners-interview-1236781169/
+### Denis Villeneuve Explains Why Robert Pattinson Was His James Bond Pick After Collaborating on Dune : “He Is Willing to Take Risks”
+Mon, 21 Dec 2026 20:34:30 +0000 — https://www.hollywoodreporter.com/movies/movie-news/denis-villeneuve-robert-pattinson-james-bond-dune-1236781578/
 
-Fellowes and Warfield share why they chose to address unwed pregnancy with Marian and Larry, Agnes and Ada’s sibling dynamic, interracial dating, and the Statue of Liberty’s New York City arrival, among other topics in the fourth season of HBO's hit drama, which now looks ahead to season five.
+“Robert is an actor who is very playful and who doesn’t operate with fear,” Villeneuve said.
 
-### Lance Henriksen, Actor in Aliens and Millennium, Dies at 86
-Mon, 21 Dec 2026 02:35:07 +0000 — https://www.hollywoodreporter.com/movies/movie-news/lance-henriksen-dead-aliens-millennium-1236781165/
+### Family Guy, Bob s Burgers and American Dad! Set February Returns on Fox
+Mon, 21 Dec 2026 20:00:00 +0000 — https://www.hollywoodreporter.com/tv/tv-news/family-guy-bobs-burgers-american-dad-2027-premiere-dates-1236781500/
 
-Deeply committed to his work, he also was memorable in ‘Pumpkinhead,’ ‘Near Dark,’ ‘Hard Target’ and lots more.
+The final episodes of 'The Simpsons' current season will also air then.
 
-### Avengers: Doomsday : Who Dies in the Marvel Blockbuster
-Mon, 21 Dec 2026 00:32:15 +0000 — https://www.hollywoodreporter.com/lists/avengers-doomsday-character-deaths-who-died/
+### Glenn Leopold, Writer on ‘The Smurfs’ and Scooby-Doo Shows, Dies at 78
+Mon, 21 Dec 2026 19:40:22 +0000 — https://www.hollywoodreporter.com/tv/tv-news/glenn-leopold-dead-smurfs-scooby-doo-hanna-barbera-prowler-1236781503/
 
-But is anyone ever really dead in the MCU?
+The three-time Emmy nominee also played guitar in the 1970s folk-road band Gunhill Road and co-wrote the cult slasher film ‘The Prowler.’
 
-### New York Cinema Hilariously Re-Creates Avengers: Doomsday Post-Credits Scene After Disney Draws Backlash From Moviegoers
-Sun, 20 Dec 2026 23:26:47 +0000 — https://www.hollywoodreporter.com/movies/movie-news/fake-avengers-doomsday-post-credits-scene-disney-backlash-1236781028/
+### The 11 Buzziest Reality Shows Premiering in 2027
+Mon, 21 Dec 2026 19:15:00 +0000 — https://www.hollywoodreporter.com/lists/most-anticipated-reality-tv-shows-2027/
 
-Fans were upset at the revelation that the official post-credits scene would be shown only at Infinity Vision screenings, so one theater came up with an alternative.
+From the return of new favorites to long-running series, these are the most anticipated unscripted shows debuting in the New Year.
 
-### RHOBH Star Bozoma Saint John Airlifted to Hospital After Devastating Fall During Honeymoon
-Sun, 20 Dec 2026 22:14:41 +0000 — https://www.hollywoodreporter.com/news/general-news/rhobh-bozoma-saint-john-injured-fall-honeymoon-hospital-1236781012/
+### Dungeon Crawler Carl Movie in the Works With Taika Waititi, Universal to Join Peacock Series
+Mon, 21 Dec 2026 19:00:54 +0000 — https://www.hollywoodreporter.com/movies/movie-news/dungeon-crawler-carl-movie-taika-waititi-universal-series-1236781440/
 
-"Every doctor and nurse has said that it's a miracle I survived the fall at all," she said on social media.
+The studio is developing a feature in tandem with the television project from Seth MacFarlane's Fuzzy Door that adapts Matt Dinniman's books.
 
-### Why Marshals Star Brecken Merrill Says It Doesn t Feel Like He s Playing Tate Dutton Anymore: I Just Play Myself
-Sun, 20 Dec 2026 20:56:58 +0000 — https://www.hollywoodreporter.com/tv/tv-news/marshals-brecken-merrill-doesnt-feel-playing-tate-dutton-1236780997/
+### Skydance Reorganizes Legal Department, Puts AI Adoption on Agenda
+Mon, 21 Dec 2026 19:00:00 +0000 — https://www.hollywoodreporter.com/business/business-news/skydance-reorganizes-legal-department-ai-adoption-agenda-1236781442/
 
-The 18-year-old has been playing Luke Grimes' onscreen son since the first season of 'Yellowstone' in 2018.
+The reshuffle brings together Paramount and Warner Bros. Discovery executives, with new positions overseeing AI transformation and utilization of the technology across the production pipeline.
 
-### Denis Villeneuve Says He Doesn t Judge Filmmakers Using AI, But Didn t Use Technology in Dune Films
-Sun, 20 Dec 2026 20:18:16 +0000 — https://www.hollywoodreporter.com/movies/movie-news/denis-villeneuve-no-ai-dune-3-doesnt-judge-filmmakers-1236780988/
+### Best and Worst Viral Social Media Moments of 2026
+Mon, 21 Dec 2026 18:15:00 +0000 — https://www.hollywoodreporter.com/lists/best-worst-viral-social-media-moments-2026/
 
-"As long as it is a tool, an extension of human creativity, that’s OK. But if it replaces human creativity, then there’s a problem," the filmmaker said.
+From Europeans discovering America during the FIFA World Cup 2026 to Robert Pattinson stealing your job memes, The Hollywood Reporter rounds up the most memorable viral moments and trends this year.
 
 ## Deadline
 
-### BBC Breakfast Announces Tina Daheley As Naga Munchetty s Successor
-Mon, 21 Dec 2026 11:33:16 +0000 — https://deadline.com/2026/12/bbc-breakfast-tina-daheley-naga-munchetty-replacement-1237255558/
+### Alan Tudyk, Yellowjackets Star Sarah Desjardins Wrap On Horror Thriller Taste
+Mon, 21 Dec 2026 21:30:00 +0000 — https://deadline.com/2026/12/alan-tudyk-sarah-desjardins-wrap-taste-horror-thriller-1237253474/
 
-BBC Breakfast is welcoming a new presenter to the red sofa. BBC One s flagship morning show has named Tina Daheley as the successor to Naga Munchetty, who exited after 17 years to become the host of Radio 5 Live s breakfast show. Daheley will join BBC Breakfast in January, having previously presented news bulletins on Radio [ ]
+EXCLUSIVE: Alan Tudyk (Andor), Sarah Desjardins (Yellowjackets) and Aidan Alexander (Monster) have wrapped production on Taste, a new horror thriller from Three Legends Entertainment. Written by Dave Cohen (No One Lives) and directed by Dan Allen (Bambi: The Reckoning), Taste follows a rising young chef who receives the invitation of a lifetime: a revered culinary [ ]
 
-### Equity Loses Court Appeal To Classify UK Casting Directory Spotlight As Acting Agency
-Mon, 21 Dec 2026 11:11:46 +0000 — https://deadline.com/2026/12/equity-loses-appeal-casting-directory-spotlight-agency-1237255550/
+### ‘Until Dawn 2’ Stars Neil Newbon, Janina Gavankar Tanner Buchanan Talk Love Triangles Motion Capture; Creative Director Teases New Evil
+Mon, 21 Dec 2026 20:56:55 +0000 — https://deadline.com/2026/12/until-dawn-2-interview-cast-1237255969/
 
-UK acting union Equity has suffered another defeat in its legal battle with casting directory Spotlight. England and Wales Court of Appeal has upheld a landmark High Court ruling dismissing Equity’s claim that Spotlight should be classed as an employment agency. With about 100,000 actors and performers on its books, Spotlight is used by casting [ ]
+The ghost-hunting crew of Until Dawn 2 heads to a tropical island in search of supernatural scares, but a secret affair among its members could prove just as dangerous. During a 75-minute interactive gameplay session and Q A at the Alamo Drafthouse in Los Angeles in December, creative director Stu Tilley guided attendees through a preview [ ]
 
-### Harry Potter Star Janet McTeer Voices Deep Support For Trans Community Ahead Of HBO Series
-Mon, 21 Dec 2026 09:28:04 +0000 — https://deadline.com/2026/12/harry-potter-janet-mcteer-deeply-supportive-trans-community-1237255512/
+### ‘Project Hail Mary’: Read The Screenplay That Turned A Mission To Save Humanity Into An Intergalactic Buddy Comedy, And A Blockbuster
+Mon, 21 Dec 2026 20:45:00 +0000 — https://deadline.com/2026/12/project-hail-mary-script-read-the-screenplay-1237255646/
 
-The new Professor McGonagall has voiced her backing for the transgender community amid continued controversy over J.K. Rowling s views on gender diversity. In an interview with The Guardian newspaper, Janet McTeer said she was deeply supportive of transgender individuals, describing the debate about trans rights as very emotional. McTeer suggested that she had been able [ ]
+Deadline’s Read the Screenplay series spotlighting the year’s most talked-about scripts, continues with Amazon MGM Studios’ Project Hail Mary, written by Drew Goddard and directed by Phil Lord and Christopher Miller, starring Ryan Gosling, Sandra Hüller and James Ortiz. The sci-fi adventure was released in March and became Amazon MGM Studios biggest box office hit [ ]
 
-### Kelley Curran Talks Enid s The Gilded Age Glow-Up Across 4 Seasons, Her Character s Baby Fever Going Toe-To-Toe With Carrie Coon
-Mon, 21 Dec 2026 05:44:17 +0000 — https://deadline.com/2026/12/kelley-curran-the-gilded-age-seasons-4-finale-interview-1237255452/
+### Frankie Valli s Cause Of Death Revealed
+Mon, 21 Dec 2026 20:24:18 +0000 — https://deadline.com/2026/12/frankie-valli-cause-of-death-1237255942/
 
-SPOILER ALERT: The following reveals major plot points from tonight s The Gilded Age Season 4 finale. Kelley Curran s The Gilded Age character Enid has proven her worth many times across the show s four seasons, more than any person should have to. Finally, in Season 4, viewers start to see the fruits of her labor, going [ ]
+The cause of death has been confirmed for legendary singer Frankie Valli. Valli died of “pneumonia due to respiratory failure,” his rep confirmed to People. He was 92. The singer who led The Four Seasons to become one of early rock ‘n’ roll’s biggest groups died on Sunday, December 20. He had been admitted to [ ]
 
-### Frankie Valli Dies: The Four Seasons Lead Singer, Solo Star Jersey Boys Subject Was 92
-Mon, 21 Dec 2026 04:09:59 +0000 — https://deadline.com/2026/12/frankie-valli-dead-1237255472/
+### Skydance Legal Chief Makan Delrahim Unveils Senior Leadership Team
+Mon, 21 Dec 2026 20:07:47 +0000 — https://deadline.com/2026/12/skydance-legal-chief-makan-delrahim-unveils-senior-leadership-team-1237255893/
 
-Frankie Valli, the singer who led The Four Seasons to become one of early rock n roll s biggest groups, had a hitmaking solo career and was among the subjects of the smash Broadway musical and 2014 film Jersey Boys, died today. The Valli family and The Four Seasons Organization confirmed the news to People. He [ ]
+Skydance Chief Legal Officer Makan Delrahim unveiled the senior leadership of his legal team with current and some new executives, including former DOJ officials, and outlined priorities including leaning into AI as well as protecting IP, security and consumer privacy, among others. A top priority in our broader legal and policy group will be incorporating [ ]
 
-### The Gilded Age Star Cynthia Nixon Talks Ada s Forbidden Love Story In Season 4; Sonja Warfield On Picking Ada For Interracial Storyline
-Mon, 21 Dec 2026 03:34:19 +0000 — https://deadline.com/2026/12/the-gilded-age-cynthia-nixon-interracial-love-interview-1237255407/
+### Fox Sets New Season Winter Premiere Dates For Family Guy , Bob s Burgers , American Dad!
+Mon, 21 Dec 2026 20:00:00 +0000 — https://deadline.com/2026/12/fox-winter-release-dates-family-guy-bobs-burgers-1237255885/
 
-SPOILER ALERT: The following reveals major plot points from tonight s The Gilded Age Season 4 finale. HBO s The Gilded Age s fourth season brought love again to Ada Forte s (Cynthia Nixon) front door by way of a handsome gentleman named Dr. Reginald Harris (Dennis Haysbert). Harris, a mentor of Dr. William Kirkland s (Jordan Donica), shared a [ ]
+Fox has set winter premiere dates for new seasons of Family Guy, Bob s Burgers and Amercan Dad!, all set to debut in February. Family Guy kicks off the new Sunday night Animation Domination lineup on Sunday, February 21 with its Season 25 premiere at 8 pm. Following a new episode of The Simpsons at 8:30 [ ]
 
-### Lance Henriksen Dies: Millennium, Aliens Right Stuff Actor Was 86
-Mon, 21 Dec 2026 03:17:35 +0000 — https://deadline.com/2026/12/lance-henriksen-dead-millennium-actor-1237255414/
+### Dungeon Crawler Carl To Become Franchise As NBCUniversal Sets Theatrical Movie Directed By Taika Waititi Plans TV Universe Expansion
+Mon, 21 Dec 2026 19:10:29 +0000 — https://deadline.com/2026/12/dungeon-crawler-carl-franchise-movie-taika-waititi-tv-shows-1237255842/
 
-Lance Henriksen, the intense actor who often stole scenes from bigger stars in projects such as Aliens, Millennium and The X-Files, has died. The news of his passing on December 17 was announced in a post to the actor s X account. He was 86. In director James Cameron s Aliens, Henriksen played the android Bishop. He [ ]
+Peacock s anticipated series Dungeon Crawler Carl, executive produced by Seth MacFarlane, will not be the only screen adaptation of Matt Dinniman s books at NBCUniversal. Recognizing the books huge popularity, the company has set out to build a franchise around Carl and Donut s story across film and TV. Both areas of the company are overseen by [ ]
 
-### Blake Ritson Talks The Gilded Age Season 4 Surprise Ending For Oscar, Finding Love In Lavender Marriage His Character s Possible Bisexuality
-Mon, 21 Dec 2026 03:09:25 +0000 — https://deadline.com/2026/12/blake-ritson-the-gilded-age-season-4-finale-interview-1237255372/
+### Jackie Tohn To Host 2027 Writers Guild Awards West Coast Ceremony
+Mon, 21 Dec 2026 19:04:45 +0000 — https://deadline.com/2026/12/jackie-tohn-host-writers-guild-awards-los-angeles-ceremony-1237255865/
 
-SPOILER ALERT: The following reveals major plot points for The Gilded Age s Season 4 finale titled Break the Glass. Blake Ritson was still riding high when he spoke to Deadline last week about the Season 4 finale of HBO s hit period drama The Gilded Age, in which he brings to life the character of Oscar [ ]
+The Writers Guild of America West has tapped Nobody Wants This actress Jackie Tohn to host its 2027 awards ceremony in Los Angeles. The event will take place at the Ray Dolby Ballroom on Saturday, February 13. The ceremony will also stream live starting at 2 p.m. PT on the WGAW’s YouTube Channel (@writersguildwest). “I’m [ ]
 
-### Peter Gallagher Joins The Gilded Age Cast For Season 5, Talks Surprise Season 4 Finale Cameo Reuniting With Christine Baranski Cynthia Nixon
-Mon, 21 Dec 2026 03:00:00 +0000 — https://deadline.com/2026/12/peter-gallagher-the-gilded-age-cast-season-5-interview-1237254730/
+### Titanique : Universal, Bleecker Street LD Entertainment Acquire Screen Rights To Celine Dion-Soundtracked Musical Starring Melissa Barrera
+Mon, 21 Dec 2026 18:52:40 +0000 — https://deadline.com/2026/12/titanique-universal-deal-celine-dion-melissa-barrera-1237255849/
 
-We have the first major cast addition for Season 5 of HBO s hit series The Gilded Age Peter Gallagher. After The O.C. alum made a surprise cameo at the end of the Season 4 finale of the period drama, he confirmed to Deadline that he will be back next season in a big [ ]
+Universal Pictures Content Group, Bleecker Street’s Crosswalk and LD Entertainment have respectively acquired the majority of international and North American rights to the upcoming live capture of the Tony-nominated stage musical Titanique. Produced by World of Wonder and Eva Price for MEP, the film will be directed by Brett Sullivan, with stage direction by Tye [ ]
 
-### ‘The Gilded Age’ Co-Showrunners Break Down Season 4 Finale Episode From Couples Joy Heartbreak To Season 5 s European Implications
-Mon, 21 Dec 2026 03:00:00 +0000 — https://deadline.com/2026/12/the-gilded-age-season-4-ending-explained-interview-season-5-1237255097/
+### Robert Pattinson s Primetime Gets HBO Max Streaming Release Date
+Mon, 21 Dec 2026 18:46:19 +0000 — https://deadline.com/2026/12/primetime-robert-pattinson-hbo-max-streaming-release-date-1237255830/
 
-SPOILER ALERT: This post spoils major plot points for The Gilded Age Season 4 finale episode. Another season of HBO s The Gilded Age has come to a close with a packed finale episode. Several tense relationships have mended, and the construction of The Statue of Liberty reached its climax. The action pinged between Peggy s speech, [ ]
+A24 s Primetime, starring Robert Pattinson, begins streaming on HBO Max in the U.S. on Friday, January 28. The film will debut on HBO linear the following day, Saturday, January 30 at 8 p.m. ET. The streaming launch comes 125 days following its theatrical release. The movie, from documentary filmmaker Lance Oppenheim, follows Chris Hansen in [ ]
 
-### Kat Dennings Recalls Studio Executive Sat In On Her Fitting To Make Sure I Didn t Look Too Fat
-Mon, 21 Dec 2026 01:56:01 +0000 — https://deadline.com/2026/12/kat-dennings-studio-executive-too-fat-1237255381/
+### Pluto Film Boards Sales On Naima Mohamud’s Groundbreaking Sundance-Bound ‘Halima’
+Mon, 21 Dec 2026 18:22:13 +0000 — https://deadline.com/2026/12/pluto-film-sales-sundance-halima-1237255821/
 
-Kat Dennings recently took to social media to air her grievances, specifically one she s says has been bothering her for 15 years. When I was younger in my 20s, I miraculously got a lead role in a movie called Smig Smorah’s Minchfanist Maylist, said the actress, who starred in the 2008 film Nick [ ]
+EXCLUSIVE: Berlin-based company Pluto Film has acquired world sales rights for Naima Mohamud’s debut feature Halima ahead of its world premiere at the Sundance Film Festival in January. Set in late-1990s Finland, feature follows Halima (Iman Ali), a ten-year-old Somali girl who dreams of becoming a world-famous pop star. As she copes with frequent moves [ ]
 
-### Tom Cruise Supports Dunesday With Cinema Double Feature: I Am All In
-Sun, 20 Dec 2026 23:42:14 +0000 — https://deadline.com/2026/12/tom-cruise-supports-dunesday-cinema-double-feature-1237255364/
+### The Bible Revealed Event Series Gets Release Date At History Channel
+Mon, 21 Dec 2026 18:17:43 +0000 — https://deadline.com/2026/12/the-bible-revealed-release-date-history-channel-1237255809/
 
-As the cinematic event of the year hits the theaters, the box office king Tom Cruise is showing his support. The 3x Golden Globe winner participated in the Dunesday opening weekend madness, posing at the entrances of Dune: Part Three and Avengers: Doomsday with his tickets in hand. Dunesday. Let the holidays begin, wrote Cruise [ ]
+The Bible Revealed, History Channel s new eight-part event series, exec produced by Mark Wahlberg, will premiere on Tuesday, February 2 at 10 pm ET/PT. Utilizing AI-enhanced visualizations, expert interviews, archival material, archaeological insights and maps, the series will take viewers through the Book of Genesis and the origins of humanity; follow Abraham and his descendants [ ]
 
 ## befores & afters
 
@@ -179,6 +179,46 @@ Sat, 19 Dec 2026 23:59:02 +0000 — https://beforesandafters.com/2026/12/20/goll
 Watch this official making of featurette, and find out how to get the upcoming magazine. Plus, don t miss the special issue of befores afters magazine looking back at the trilogy. Coming soon! Subscribe to DIGITAL now to get the issue as soon as it s out. The post Gollum featurette released for LOTR anniversary appeared first on befores & afters .
 
 ## IndieWire
+
+### Sophie Okonedo on Her Banner Year with Mouse and Clarissa, and Why She s More Discerning Than Ever
+Mon, 21 Dec 2026 20:30:00 +0000 — https://www.indiewire.com/awards/consider-this/sophie-okonedo-mouse-clarissa-interview-1235238377/
+
+The veteran British theater actress launched Neon's "Clarissa" at Cannes, then saw IFC's "Mouse" win Best Supporting Actress from the New York Film Critics Circle. An Oscar nomination could follow.
+
+### No, Frank Ocean Is Not Releasing an A24 Movie to Theaters on Christmas
+Mon, 21 Dec 2026 20:11:06 +0000 — https://www.indiewire.com/news/general-news/frank-ocean-movie-not-surprise-dropping-a24-rumors-1235238475/
+
+Fans went wild with speculation after AMC Theatres posted a listing for "Untitled A24 (12/25/26)," but the real movie being screened is no mystery at all.
+
+### Indie Box Office Report Card: From You Can See Everything to Club Kid and Behemoth!, Breaking Down the Fall s Winners and Losers
+Mon, 21 Dec 2026 19:25:22 +0000 — https://www.indiewire.com/news/box-office/indie-box-office-report-card-fall-winners-losers-1235238141/
+
+For every "Wild Horse Nine" and "The Only Living Pickpocket in New York" that did surprising business, there were movies like "Charlie Harper" and "The Gallerist" that disappeared.
+
+### Titanique Live-Capture Coming to Movie Theaters in 2027 After Broadway Success
+Mon, 21 Dec 2026 17:00:00 +0000 — https://www.indiewire.com/news/business/titanique-broadway-coming-movie-theaters-1235238228/
+
+Bleecker Street will take another onstage phenom to the big screen after breaking records with "Hadestown" over the summer.
+
+### The Makeup and Hair Stylist Guild Loves Indie Darlings I Love Boosters, Obsession, and Club Kid
+Mon, 21 Dec 2026 16:52:20 +0000 — https://www.indiewire.com/awards/results/muahs-awards-nominations-i-love-boosters-digger-1235238429/
+
+Don't worry. "Wicker," "Digger," and "The Odyssey" also received MUAHS Guild award nominations.
+
+### How Clarissa Adapted Virginia Woolf s Mrs. Dalloway for a Sublime Closing One-Take Sequence
+Mon, 21 Dec 2026 15:57:30 +0000 — https://www.indiewire.com/features/interviews/how-clarissa-adapted-mrs-dalloway-ending-1235237840/
+
+Arie and Chuko Esiri tell IndieWire about adapting the final sequence of "Mrs. Dalloway" into a spectacular oner.
+
+### How Dune: Part Three Finds its Otherworldly Look
+Mon, 21 Dec 2026 15:00:00 +0000 — https://www.indiewire.com/features/craft/dune-part-three-cinematography-linus-sandgren-interview-1235235727/
+
+Cinematographer Linus Sandgren and colorist Matt Wallach talk about blending digital IMAX, 65mm film, and 16mm to find a new approach for the third film in Denis Villeneuve's sci-fi series.
+
+### The Other Bennet Sister Stars Ella Bruccoleri and Dónal Finn Tease a Christmas Special Designed to Delight
+Mon, 21 Dec 2026 14:00:00 +0000 — https://www.indiewire.com/features/interviews/the-other-bennet-sister-ella-bruccoleri-donal-finn-special-1235236541/
+
+Mere months after wrapping its smash-hit first season, the BritBox series is back with a three-episode special. Its charming stars tell IndieWire what to expect — and what they loved best.
 
 ### The Gilded Age Showrunners Break Down the Season 4 Finale: From George s Confrontation to Marian s Revelation
 Mon, 21 Dec 2026 03:00:00 +0000 — https://www.indiewire.com/features/interviews/gilded-age-season-4-finale-showrunners-ending-different-1235238012/
@@ -200,117 +240,107 @@ Sun, 20 Dec 2026 16:24:14 +0000 — https://www.indiewire.com/news/box-office/bo
 
 With a B CinemaScore, bruising reviews, and a skittish reaction on Wall Street, why does a box office phenomenon seem like a cause for concern as well as celebration?
 
-### Timothée Chalamet Calls for Guardrails on AI During Fiery SNL Speech: We All Don t Want to F***ing Die
-Sun, 20 Dec 2026 07:17:12 +0000 — https://www.indiewire.com/news/general-news/timothee-chalamet-guardrails-ai-snl-1235238315/
-
-The "Dune: Part Three" star used his fourth time hosting "Saturday Night Live" to take aim at artificial intelligence.
-
-### Do You Really Need to See Dune: Part Three in IMAX 70mm?
-Sat, 19 Dec 2026 16:30:00 +0000 — https://www.indiewire.com/features/craft/dune-part-three-formats-compared-imax-70-mm-1235238282/
-
-Without Infinity Vision to guide us, we were left to test the formats ourselves.
-
 ## The Wrap
 
-### Frankie Valli, The Four Seasons Frontman, Dies at 92
-Mon, 21 Dec 2026 04:08:11 +0000 — https://www.thewrap.com/creative-content/music/frankie-valli-dead-the-four-seasons-lead-singer/
+### Ryan Clark Strikes Multiyear NBA Content Deal 5 Months After ESPN Exit
+Mon, 21 Dec 2026 21:32:09 +0000 — https://www.thewrap.com/culture-lifestyle/sports/ryan-clark-multiyear-nba-content-deal-after-espn-exit/
 
-Frankie Valli, the famed frontman for The Four Seasons, died Sunday at the age of 92. A cause of death was not immediately shared. “It is with profound sadness and immeasurable love that The Valli Family and The Four Seasons Organization announce the passing of Frankie Valli,” a statement to media noted. “Frankie was known around the world for a voice unlike any other, a voice that became part of the soundtrack of generations. To us, he was so much more. He was family, a loyal friend, a mentor, and a man whose heart was every bit as extraordinary as the music he gave the world.” The statement continued: For more than seven decades, Frankie walked onto stages and gave audiences everything he had. He never took their love for granted. The connection he shared with his fans meant more to him than words could ever express. Their loyalty carried him through an extraordinary life and career, and he carried their stories, their memories, and their affection with him always. As Valli s family went on, they reflected on the impact of his music, noting how the music of Frankie Valli and The Four Seasons has lived through first loves, weddings, heartbreaks, celebrations, long drives, family gatherings, and countless moments in people’s lives. Limited time &ndash; 75% off Cyber Sale Get unlimited access to TheWrap. $ 1 /week $52 billed annually &middot; Ends Dec. 31 Subscribe now Already a subscriber? Sign in Songs such as ‘Can’t Take My Eyes Off You,’ ‘Sherry,’ ‘Big Girls Don’t Cry,’ ‘D
+Five months after ESPN laid him off, Ryan Clark is getting into business with a second major professional sports league. Pivot25 Productions, the media company co-founded by the former NFL safety and longtime ESPN analyst, struck a multiyear agreement with the NBA that gives it access to game footage for its studio programming and digital platforms through the 2028-29 season, the company announced Monday. The deal gives Clark, who already has a production partnership with NFL Films, a path to year-round sports programming on YouTube. The question is whether the audience he built covering football will follow him into basketball. Financial terms were not disclosed. Limited time &ndash; 75% off Cyber Sale Get unlimited access to TheWrap. $ 1 /week $52 billed annually &middot; Ends Dec. 31 Subscribe now Already a subscriber? Sign in “The Pivot Sports with Ryan Clark” will debut its NBA coverage on YouTube at 10:30 a.m. ET on Christmas Day, 90 minutes before his former employer tips off its five-game holiday slate with an NBA Finals rematch between the New York Knicks and San Antonio Spurs. “Our viewers have been vocal about wanting us to bring our perspective to basketball, and we’ve been listening,” Clark said in a statement Monday. Current and former NBA players and coaches will join the show in studio, with coverage extending to the NBA All-Star Game, playoffs and Finals. Clark has moved quickly to build out his independent media business since learning he had been laid off b
 
-### Lance Henriksen, Star of ‘Aliens’ and ‘Millennium,’ Dies at 86
-Mon, 21 Dec 2026 03:22:00 +0000 — https://www.thewrap.com/culture-lifestyle/culture/lance-henriksen-dead-aliens-millennium-actor/
+### Elon Musk and SpaceX Begin $20 Billion Stock Giveaway to Kids
+Mon, 21 Dec 2026 20:52:44 +0000 — https://www.thewrap.com/industry-news/tech/elon-musk-spacex-20-billion-stock-giveaway-trump-accounts/
 
-Lance Henriksen, the star of Aliens and Fox s Millennium, died Thursday at the age of the age of 86. A cause of death was not immediately shared. Though, Henriksen s family confirmed to TheWrap that the actor, best known for playing the synthetic android Bishop in 1986 s Aliens, 1992 s Alien3 and later Charles Bishop Weyland in 2004 s Alien vs. Predator, passed away in Washington, where he s been residing since his retirement. “Lance James Henriksen passed away on Dec. 17, 2026, leaving the rest of us to marvel at his journey,” his family s official statement read. “As a young man growing up in New York, Lance saw a biopic film that set him on a course. The film made him realize he didn’t want to live a simple three-act story; he wanted to live ‘a thousand lifetimes.’ Over the course of 86 years, that’s what he did.” The statement continued: “As a committed film actor, an obsessive poet and a natural-born storyteller, Lance was always eager to take on new adventures, and he was uniquely capable of surrendering to each new moment and project. He love taking creative risks and, although he was fiercely independent, he loved conspiring to collaborate with his fellow artists.” Limited time &ndash; 75% off Cyber Sale Get unlimited access to TheWrap. $ 1 /week $52 billed annually &middot; Ends Dec. 31 Subscribe now Already a subscriber? Sign in The actor’s online obituary went on to tout his many credits, including “Aliens,” “The Terminator” and “Near Dark,” as well as the aforemen
+Elon Musk is making millions of American children shareholders in SpaceX in what could become one of the largest philanthropic gifts in history. The world’s richest man and his aerospace company have begun distributing what could amount to more than $20 billion worth of stock through President Donald Trump’s signature investment program for children. SpaceX announced Monday that it had deposited one share of its stock into each of 9.2 million Trump accounts, with Musk personally matching the contribution. The two shares were worth roughly $300 per child as of Monday afternoon. The giveaway could ultimately reach 70 million children, bringing the value of the donation to roughly $21.3 billion based on Monday’s share price, according to the New York Times . That would put the gift second only to Warren Buffett’s 2006 pledge of roughly $31 billion worth of Berkshire Hathaway stock to the Bill and Melinda Gates Foundation, the Times reported. SpaceX said it will distribute additional shares as more families claim their children’s accounts. Children born on or before Dec. 31, 2026, are eligible for the giveaway, provided their families claim the accounts by the end of 2028. The shares generally cannot be sold for five years or until the child turns 18, whichever comes first. Musk first pledged the shares in October in a reply to his own post on X. The billionaire has long been skeptical of traditional philanthropy, arguing that nonprofits often prioritize their own financial inter
 
-### ‘The Gilded Age’ Bosses Explain Season 4’s Happy Ending, That Firing and Why One of Them Is Stepping Back
-Mon, 21 Dec 2026 03:00:00 +0000 — https://www.thewrap.com/creative-content/tv-shows/the-gilded-age-season-4-episode-8-ending-explained-showrunners-interview/
+### Glenn Leopold, The Smurfs and Scooby-Doo Writer, Dies at 78
+Mon, 21 Dec 2026 20:25:05 +0000 — https://www.thewrap.com/media-platforms/tv/glenn-leopold-dead-the-smurfs-scooby-doo-writer/
 
-“The Gilded Age” made it through quite a few tense hurdles in its Season 4 finale, landing on a happy ending for most of the HBO period drama’s noteworthy characters — including (finally) Marian Brook and Larry Russell. Episode 8, which premiered Sunday, kicked off with Marian (Louisa Jacobson) deciding to leave New York intent on starting a new life in Philadelphia so she could keep the baby she was expecting out of wedlock. But her aunts Agnes (Christine Baranski) and Ada (Cynthia Nixon) learned her plans in time to find the Russells and get baby daddy Larry (Harry Richardson) to find her at the train station and profess his love to her once again. That secured their love for each other and ended with their wedding and subsequent honeymoon in Europe — a place where they could welcome their child in peace. That means that the Russells and the van Rhijns, once the central families in the new-money-versus-old-money rivalry on “The Gilded Age,” are now officially one big, happy family. “Marian was always going to keep that baby,” co-showrunner Sonja Warfield told TheWrap. “After all the problems that these two had, they loved each other but kept getting in each other’s way. That baby brought them together.” Louisa Jacobson in The Gilded Age. (HBO) That finale union culminated a seasons-long courtship between Marian and Larry, one that has sparked much debate among the growing fans of the HBO drama. Some took issue with Marian’s frustrating choice to distance herself after a cou
+Glenn Leopold, a writer on dozens of animated projects, including The Smurfs and a number of Scooby-Doo series, has died at age 78. The Montecito-based writer died Sunday, Dec. 13, according to his obituary in the Santa Barbara Independent . The cause of death was listed as Parkinson s related illnesses. Leopold spent nearly four decades as a story editor, writer and show developer across beloved animated franchises, including The Smurfs, Scooby-Doo, Lucky Luke and SWAT Kats: The Radical Squadron. Born in Manhattan on July 26, 1948, Leopold began his career as a songwriter and founding member of the band Gunhill Road. The group found success with its 1973 song Back When My Hair Was Short, which reached No. 40 on the Billboard Hot 100. Leopold and Gunhill Road also opened for artists including Jim Croce and Bette Midler. Leopold eventually transitioned into animation, joining Hanna-Barbera, where he began developing characters and creating series. He became deeply entrenched in the Scooby-Doo franchise, writing the screenplays for Scooby-Doo and the Ghoul School and Scooby-Doo on Zombie Island, for which he also developed the story. His background as a songwriter carried over into his animation work, as he wrote lyrics for some of the most recognizable songs in the Scooby-Doo franchise, including Hex Girl, It s Terror Time Again and Earth, Wind, Fire, and Air. Leopold’s additional writing credits include Shirt Tales, Super Friends, Snorks, The Jetsons, Fantastic Four: The Anim
 
-### Hollywood s Production Exodus Is Leaving Crew Members Behind, Annie Potts Says
-Mon, 21 Dec 2026 01:29:57 +0000 — https://www.thewrap.com/culture-lifestyle/culture/hollywood-production-exodus-annie-potts-crew-jobs/
+### Tiger Woods and Rory McIlroy’s TMRW Sports Hits $1.2 Billion Valuation
+Mon, 21 Dec 2026 20:10:36 +0000 — https://www.thewrap.com/culture-lifestyle/sports/tiger-woods-rory-mcilroy-tmrw-sports-valuation/
 
-Hollywood s production exodus is taking an increasingly personal toll on the people who make movies and television shows, with Annie Potts saying former colleagues are struggling to find work as productions continue moving outside California. The Young Sheldon actress recently offered a sobering account of what the industry s changing production landscape looks like for workers who once depended on a steady stream of Hollywood projects. I know people that I worked with in Young Sheldon, they re driving Ubers and tending bar, and people are losing their insurance, Potts told Entertainment Weekly . It’s just got to change. Her comments highlight a growing concern throughout the entertainment business as studios take productions to other states and countries in search of more favorable financial incentives. This leaves behind workers who traditionally made up Hollywood s production workforce and now need to find alternative ways to make a living. The exodus has been driven by a combination of factors, including aggressive tax incentives elsewhere, rising production costs and studios efforts to control budgets and cut costs. States such as New York, Georgia and New Jersey have positioned themselves as attractive alternatives, while international markets have also competed for major productions. I don t understand why the government is not helping out more, Potts told EW. They re flocking [to New York] because of the incentives How about home court advantage? Where are those who w
+Tiger Woods and Rory McIlroy’s bet that Americans will watch professional golf in primetime has helped turn their four-year-old sports and media venture into a billion-dollar business. TMRW Sports, which the two golfers founded with former NBC Sports executive Mike McCarley in 2022, announced Monday that it closed a Series B funding round valuing the company at $1.2 billion, more than double its valuation in June 2024. Bessemer Venture Partners and returning investor Dynasty Equity co-led the round. TMRW Sports did not disclose how much money it raised. The investment comes as TMRW Sports takes its made-for-TV approach to sports beyond golf. Its flagship indoor golf league, TGL, secured a multiyear media rights extension with ESPN in October despite a decline in second-season viewership. Developed in partnership with the PGA Tour, TGL averaged 488,000 viewers in its second season, down 2% from its inaugural campaign. The decline was steeper, at 20%, when using Nielsen’s Big Data measurement for both seasons, according to Sports Media Watch . Still, ESPN says more than 30% of TGL viewers don’t regularly watch other professional golf. And Disney is giving the league more exposure on broadcast television, with ABC carrying three matches in its upcoming third season , up from one last season. The season kicks off Sunday with a doubleheader on ESPN and ABC featuring McIlroy and Woods, respectively. “As content becomes infinite, live sports command a premium,” Byron Deeter, a partn
 
-### Sebastian Stan, Letitia Wright Say Russo Brothers Gave Them Conflicting Directions
-Mon, 21 Dec 2026 00:39:05 +0000 — https://www.thewrap.com/creative-content/movies/russo-brothers-opposing-directions-sebastian-stan-letitia-wright/
+### Fox Winter Schedule: Family Guy, American Dad, Bob s Burgers Return as The Interrogator Premieres
+Mon, 21 Dec 2026 20:00:00 +0000 — https://www.thewrap.com/media-platforms/tv/fox-winter-tv-schedule-family-guy-american-dad-bobs-burgers-premieres/
 
-Sebastian Stan and Letitia Wright have learned that when it comes to taking direction from Anthony and Joe Russo, sometimes it s best not to choose sides. During an interview published Thursday with BBC Radio 1 s Ali Plumb alongside the cast of Avengers: Doomsday, the actors recalled instances in which the directing brothers gave them conflicting instructions on set, with one filmmaker seemingly undoing the other s notes. Stan, who plays Bucky Barnes in the Marvel Cinematic Universe, described an occasional back-and-forth with the brothers that left him caught between two different approaches to a scene. Anthony Russo coming up to me and going, I think what we want here is this,' Stan said. And then I m doing it and then Joe coming in and giving me the opposite thing and me going, Well, Anthony just said that. And he goes, Yeah, don t worry about that.' Paul Rudd, who was seated alongside Stan, appeared to have been in the situation himself before, nodded in agreement before adding, Don t listen to him. Wright had a similar experience working with the filmmaking duo, who previously directed her in Avengers: Infinity War and Avengers: Endgame. The actress, who returns as Shuri in Avengers: Doomsday, said she quickly discovered that following one brother s instructions didn t necessarily mean the other would agree. I d have one Russo come up to me and tell me to do one thing and the other Russo would come over like, Don t listen to him. Do it like this,' Wright recalled. Her so
+Animation will soon continue its domination of Fox s Sunday night lineup, as the network revealed its 2027 winter schedule to ring out 2026 on Monday. Family Guy (Season 25), Bob’s Burgers (Season 17) and American Dad! (Season 23) are all set to return for their season premieres on Feb. 21, alongside a new episode of The Simpsons. But first, Best Medicine and Doc will kick off Fox s winter 27 programming with their midseason premieres on Jan. 5, followed by The Masked Singer (Season 15) and the series premiere of Baywatch on Jan. 6, and Extracted (Season 3) on Jan. 7. Memory of a Killer and Murder in a Small Town will then return for their second and third seasons, respectively, on Feb. 1 ahead of the series premiere of Stephen Fry and Jenna Elfman s The Interrogator on Feb. 9. The Interrogator, an all-new psychological crime procedural starring, written and executive-produced by actor-comedian Stephen Fry, centers on former MI6 agent Conrad Henry (Fry) and his handpicked team of brilliant outsiders, per the logline. When conventional methods have failed, Henry’s quirky charm, superior intellect and mind-bending behavioral maneuvers make him the only man able to lockpick the minds of the world’s most dangerous criminals. Lisa Ann Woodrow (Elfman) oversees Henry’s cases. Once a rising star within the CIA, her career was derailed after a mission went wrong, leading her to the D.I.A., where she now serves as handler for Henry’s team. Though she challenges him and the two often c
 
-### Colman Domingo Praises Kenan Thompson’s SNL Impression of Him
-Sun, 20 Dec 2026 23:17:12 +0000 — https://www.thewrap.com/creative-content/tv-shows/colman-domingo-reacts-kenan-thompson-snl-impression-actors-on-actors/
+### Frankie Valli s Cause of Death Revealed
+Mon, 21 Dec 2026 19:41:15 +0000 — https://www.thewrap.com/creative-content/music/frankie-valli-cause-of-death-revealed/
 
-Colman Domingo is giving Kenan Thompson his flowers after the Saturday Night Live star took on the role of the Oscar-nominated actor in a parody of Variety s Actors on Actors series. Domingo took to X to share his love for the sketch, which aired during Timothée Chalamet s fourth hosting stint on the NBC comedy show Saturday. “I am laughing. Brilliant. Keenan is a treasure. Timmy is wild. Love it,” Domingo wrote. I am laughing. Brilliant. Keenan is a treasure. Timmy is wild. Love it. https://t.co/7FqAX01BxA &mdash; Colman Domingo (@colmandomingo) December 20, 2026 Thompson portrayed Domingo opposite Chalamet s returning rapper character, $mokeCheddaThaAssGetta, in a sendup of the popular interview series. Domingo’s character was there to talk about his role as Joseph Jackson in Michael, while Chalamet s character had traded his rap moniker for Marshall John William III, and now earning acclaim for his performance in the fictional period drama The Bonds of Love. The contrast gave Thompson plenty of room to capture Domingo s measured delivery, while having a growing exasperation as Marshall struggled to explain his sudden transition from music to acting. At one point, Domingo s patience began to wear thin when Marshall casually described how easy it was to become a lauded actor, contrasting his seemingly effortless entrance into Hollywood with the decades Domingo spent building his career. Decades of hard work, hundreds of plays, musicals, auditions, Thompson’s Domingo explaine
+Frankie Valli, the falsetto-singing frontman of The Four Seasons, died of pneumonia due to respiratory failure on Sunday. He was 92. Valli s rep confirmed his cause of death to People on Monday, a day after sharing that the crooner, known for hits like “Sherry” and “Big Girls Don’t Cry,” had died at home surrounded by family and close friends . “It is with profound sadness and immeasurable love that The Valli Family and The Four Seasons Organization announce the passing of Frankie Valli,” a statement to media noted late Sunday. “Frankie was known around the world for a voice unlike any other, a voice that became part of the soundtrack of generations. To us, he was so much more. He was family, a loyal friend, a mentor, and a man whose heart was every bit as extraordinary as the music he gave the world.” The statement continued: “For more than seven decades, Frankie walked onto stages and gave audiences everything he had. He never took their love for granted. The connection he shared with his fans meant more to him than words could ever express. Their loyalty carried him through an extraordinary life and career, and he carried their stories, their memories, and their affection with him always.” Limited time &ndash; 75% off Cyber Sale Get unlimited access to TheWrap. $ 1 /week $52 billed annually &middot; Ends Dec. 31 Subscribe now Already a subscriber? Sign in Valli’s passing came nearly a week after he was admitted to Cedars-Sinai Medical Center’s intensive care unit for undis
 
-### Avengers: Doomsday Premium Format Box Office Share Matches Endgame Thanks to Infinity Vision
-Sun, 20 Dec 2026 22:07:11 +0000 — https://www.thewrap.com/creative-content/movies/avengers-doomsday-infinity-vision-box-office/
+### Skydance Restructures Legal Team, Sets Plan to Incorporate AI Into Workflow
+Mon, 21 Dec 2026 19:29:54 +0000 — https://www.thewrap.com/industry-news/business/skydance-restructures-legal-team-plan-to-incorporate-ai/
 
-When Disney/Marvel Studios Avengers: Doomsday moved into the Dec. 18, 2026 release date held by Dune: Part Three, it gave up having Imax screens as part of its release. But despite that, premium formats remained as much of a part of its record $365 million domestic opening weekend as they were for Avengers: Endgame thanks in large part to Disney s Infinity Vision campaign. Disney reports that approximately 21% of the domestic opening weekend grosses for Doomsday, or $77 million, came from premium formats certified by Infinity Vision, including Dolby Cinema, ScreenX and 4DX. For comparison, 20% of the $357 million opening for Avengers: Endgame in 2019 came from premium formats, including Imax. This suggests that the Infinity Vision campaign was successful in steering hardcore Marvel fans who usually would have sought out advance tickets to Imax screenings towards other premium formats. Formats that met certain standards in terms of screen size, illumination and sound quality were promoted on Disney s Infinity Vision website , providing an extra boost to the film s gross totals through PLF surcharges. The campaign has also coincided with a surge in revenue for theater chains around the world thanks to hit films like Michael, Toy Story 5, and The Odyssey, which gave many chains extra funds to upgrade some auditoriums to premium formats that fit the Infinity Vision standards. Companies like CJ/4DPlex, which operates the ScreenX and 4DX formats, have also worked to expand their au
+Skydance announced its plan to restructure its legal team, revealing a shift towards AI for 2027. Looking ahead, a top priority in our broader legal and policy group will be incorporating AI into our work so we can serve the business units more efficiently and responsively, Makan Delrahim, Skydance s chief legal officer, wrote in a memo to staff. At the same time, as Skydance leads the shift toward a technology-forward entertainment company, protecting our intellectual property, safeguarding consumer privacy and security, and meeting evolving standards worldwide will matter more than ever. The push into AI will also include a head of Legal AI Transformation and another executive level role, which will focus on the company’s AI governance and global coordination of AI use in production and transaction support.” Skydance has announced plans to begin post-merger layoffs in February. The company is reportedly targeting up to 8,000 job cuts as it tries to make up for $6 billion in merger-related savings. The restructuring of the legal department precedes those layoffs, but Delrahim warned that a number of valued colleagues will leave as part of the company s reorganization moving forward. Janet Borelli, who served as EVP of Content (Global) & Advertising Standards & Practices, will retire at the end of the year. Delrahim also announced the full leadership team for the combined company. Some outside executives joined the team including Alex Okuliar as EVP, Deputy General Counsel an
 
-### The 13 Best TV Episodes of 2026
-Sun, 20 Dec 2026 22:00:00 +0000 — https://www.thewrap.com/creative-content/tv-shows/best-tv-episodes-of-2026/
+### Christina Ricci Says Other Actresses Give Her Really Dirty Looks When She Points Out Performative Fame
+Mon, 21 Dec 2026 18:57:54 +0000 — https://www.thewrap.com/culture-lifestyle/culture/christina-ricci-actresses-performative-fame-criticisms/
 
-This year was another strong year for television. The first half of 2026 saw the debut of Widow s Bay, Apple TV s Emmy-winning, acclaimed freshman horror comedy, as well as the returns of established juggernauts like Netflix s Beef, HBO Max s The Pitt, HBO s Industry and Hulu s Tell Me Lies, the latter of which wrapped up its three-season run in February. The final six months of the year, meanwhile, were punctuated by the premieres of breakout hits like East of Eden, Youth and Furious. Those debuts came in a year that also saw HBO roll out its second Game of Thrones spin-off and Apple TV bring back one of its most creative sci-fi originals. 2026, in other words, gave us plenty to choose from when looking back at the year s greatest hits. But here are the 13 best of the best. Beef Season 2, Episode 4 (Netflix) Beef Season 2, Episode 4 — Oh, the Comfort, the Inexpressible Comfort There was, perhaps, no Emmy snub more surprising or disappointing this past summer than Cailee Spaeny going overlooked for her performance in Beef Season 2. The actress anchors Oh, the Comfort, the Inexpressible Comfort, the fourth and best installment of the Netflix anthology series sophomore season. A bottle episode set in a dingy, overcrowded Los Angeles emergency room, Beef Season 2, Episode 4 follows Spaeny s Ashley as her pain is widely ignored, downplayed and, at one point, used as a bargaining chip by Oscar Isaac s smug Josh. Simultaneously an indictment of America s healthcare system and a cha
+Christina Ricci is fed up with Hollywood s performative aspects of fame, but said many actresses don t appreciate her calling them out, often giving her really dirty looks. During a recent appearance on Evan Ross Katz s Shut Up Evan podcast, the actress, who has been a fixture in the industry since her breakout as Wednesday Addams in 1991 s The Addams Family, said the evolution of press cycles over the last three decades has highlighted an increasing desire for fame. Katz asked Ricci what had changed, noting that press tours themselves had become weeks-long performances, requiring actors to play games, eat spicy foods and appear on an ever-growing number of podcasts. Limited time &ndash; 75% off Cyber Sale Get unlimited access to TheWrap. $ 1 /week $52 billed annually &middot; Ends Dec. 31 Subscribe now Already a subscriber? Sign in “When I was first famous and in my 20s, like the whole attitude was like, ‘We’re artists, we don’t like fame,’” the Yellowjackets star said. She then brought up the Met Gala, the annual charity fundraiser for the Metropolitan Museum of Art s Costume Institute, as an example. Over the years, the first Monday in May has become the premier fashion event of the season for celebrities. Ricci mentioned how it s become a place to see and be seen, and mainly to grab a photo op on the red carpet. “Like, we would never have done that in the late ’90s, early 2000s,” she said. “You’d be like, ‘I’m going to line up to get my picture taken. Why don’t you go f y
 
-### Bozoma Saint John Suffers Devastating and Severe Injuries in Three-Story Honeymoon Fall
-Sun, 20 Dec 2026 21:26:04 +0000 — https://www.thewrap.com/culture-lifestyle/culture/bozoma-saint-john-three-story-honeymoon-fall-icu/
+### Frankie Valli Remembered: Steven Van Zandt, Nancy Sinatra and More Mourn Singer s Death
+Mon, 21 Dec 2026 18:45:00 +0000 — https://www.thewrap.com/creative-content/music/frankie-valli-dead-four-seasons-singer-tributes/
 
-Bozoma Saint John was airlifted to an intensive care unit after falling three stories during the first day of her honeymoon, The Real Housewives of Beverly Hills star revealed Sunday. Saint John shared a video on Instagram documenting the accident, including footage of her honeymoon accommodations before the fall and graphic images of her bloodied body in the hospital afterward. The marketing executive narrated the video, recounting how the trip with new-husband, Keely Watson, quickly turned into a very serious medical emergency. After our gorgeous wedding, we set off on what was supposed to be our dream honeymoon, Saint John said in the start of the video. The couple had been staying in a three-story penthouse when the accident happened. According to Saint John, she was attempting to make her way down from the primary suite on the third floor when she reached for the glass staircase railing to steady herself. It gave way, she explained. The glass barrier broke and took me down a free fall down the center of the stairway shaft three stories down. Saint John said she landed on concrete and remembered nearly every moment of the descent, although she did not remember the impact itself. I do remember Keely’s screams for help as pools of blood gathered around me and the immediate pain in every inch of my body, she said. The reality star said medical professionals told her that surviving the fall was a miracle. She sustained what she described as devastating and severe injuries thr
+Frankie Valli died on Sunday at age 92, and the tributes honoring the late Four Seasons frontman quickly began pouring in. The iconic singer s family announced his passing on Sunday a week after he was admitted to Cedars-Sinai Medical Center’s intensive care unit for undisclosed health issues, with a rep ultimately revealing on Monday that he died from pneumonia due to respiratory failure. One of the first to mourn Valli s death was the only living member of the original Four Seasons, Bob Guadio. He remembered Valli – with whom he formed the band alongside Tommy DeVito and Nick Massi – in a heartfelt statement. “We could never have imagined where that journey would take us. Together, we experienced things most people only dream of, weathered the inevitable challenges that come with a lifetime in this business, and created music that would become part of the lives of millions of people around the world,” he told People . “As a songwriter, I was given an extraordinary gift in Frankie. His voice could take something I had imagined and turn it into something greater than I ever envisioned. There was no other voice like his, and there never will be.” Gaudio added: But beyond the music, the records, the accolades and all that we accomplished together, there was Frankie, my friend. No measure of professional success could ever equal what that friendship meant to me. Of all the agreements I have made in my lifetime, none has meant more to me than that simple handshake. I have lost my
 
-### Avengers: Doomsday Earns Lowest CinemaScore for Any $1 Billion Box Office Hit
-Sun, 20 Dec 2026 20:23:47 +0000 — https://www.thewrap.com/creative-content/movies/avengers-doomsday-lowest-cinemascore-billion-dollar-box-office-hit/
+### Dungeon Crawler Carl Film in the Works From Taika Waititi at Universal
+Mon, 21 Dec 2026 18:31:21 +0000 — https://www.thewrap.com/creative-content/movies/dungeon-crawler-carl-film-taika-waititi-to-direct-universal/
 
-Avengers: Doomsday is breaking box office records while earning some of the worst audience scores in Marvel history. The latest installment in Marvel Studios blockbuster franchise received a B CinemaScore from audiences this weekend, marking a significant drop from the A or A+ grades awarded to each of the four previous Avengers films. The grade also puts Doomsday among the lowest-rated Marvel movies on the audience polling metric. Doomsday opened to $975 million worldwide and is expected to cross the $1 billion mark Monday. When it does, it will become the first film to reach that milestone with a CinemaScore below a B+. Only three other films have crossed $1 billion worldwide with a B+ CinemaScore: Pirates of the Caribbean: On Stranger Tides in 2011, followed by Joker and “Star Wars: The Rise of Skywalker” in 2019. The numbers are similarly challenging on Rotten Tomatoes , where Doomsday currently holds a 40% critics score, the lowest for any MCU film. Its audience score is considerably stronger at 83%, though other recent superhero releases have generated more enthusiastic responses from moviegoers. On PostTrak, 62% of audiences gave Doomsday the highest possible rating of definite recommend. That trails the 83% recorded by Avengers: Endgame and the 88% earned by “Spider-Man: Brand New Day.” However, the disappointing word-of-mouth is unlikely to prevent Doomsday from becoming another massive commercial success. The film is expected to join three of the previous four Aveng
+NBCUniversal is expanding the world of Dungeon Crawler Carl across film and television, bringing on Taika Waititi. The Academy Award winner is attached to direct a new film as Universal expands the cinematic universe based on the bestselling novels. The movie will follow Carl and Princess Donut, the central duo of Matt Dinniman’s LitRPG book series. Waititi won the Oscar for best adapted screenplay for Jojo Rabbit, which he also directed. His other film credits include What We Do in the Shadows, Klara and the Sun and Thor: Ragnarok. Peacock and Universal Television will also bring the larger Dungeon Crawler world to television. When NBCUniversal first obtained the rights to the franchise, there were just four books. Now, Dinniman’s series has expanded to eight books and counting, giving the studio a breadth of stories to explore. Peacock granted Dungeon Crawler Carl a straight-to-series order in June. Hailing from Seth MacFarlane’s Fuzzy Door and Universal Global Television, the series is executive produced by MacFarlane, as well as Fuzzy Door’s Erica Huggins and Rachel Hargreaves-Heald. “Arrival” writer Eric Heisserer and Chris Yost ( The Mandalorian ) have been tapped to co-showrun the television series. Dinniman will serve as a co-executive producer on the TV adaptation, which also has Jeff Hays on board to star as Princess Donut. Hays will voice the role in both the film and television projects. The actor has served as the narrator of the audiobook versions of the series.
 
 ## Collider
 
-### We Officially Ranked the 20 Best Movie Performances of All Time
-Mon, 21 Dec 2026 12:20:12 GMT — https://collider.com/best-movie-performances-all-time-ranked/
+### The 10 Most Universally Loved Thrillers of the Last 30 Years, Ranked
+Mon, 21 Dec 2026 21:48:12 GMT — https://collider.com/most-universally-loved-thriller-movies-last-30-years-ranked/
 
-Nothing captures the magic of movies quite like a transcendent screen performance. Despite all the planning, finances, resources, and infrastructure that go into making a feature film, casting and the work the stars do in front of the camera often define the audience's most cherished memories. From iconic legends of the medium to under-the-radar thespians, ranked below are the 20 finest movie performances of all time.
+The best way to judge a thriller is by what happens to the snacks. A decent one leaves the popcorn sitting untouched in your lap for an hour. A great one makes you put the bowl on the floor, because your hands suddenly have other jobs, gripping the armrest, covering your mouth, grabbing the arm of whoever is next to you. More chips get spilled during thrillers than during every other genre combined.
 
-### Keegan Michael-Key’s New IMAX Space Adventure Officially Debuts First Trailer
-Mon, 21 Dec 2026 12:15:12 GMT — https://collider.com/keegan-michael-key-einsteins-incredible-universe-trailer/
+### 3 Elite Netflix Series to Binge This Week (Dec 21-25)
+Mon, 21 Dec 2026 21:47:12 GMT — https://collider.com/netflix-shows-binge-week-december-21-2026/
 
-There aren't many names in the Hollywood field who have as sterling of a reputation when it comes to comedy as Keegan-Michael Key . While he's best known for his work with Jordan Peele on the Key & Peele show, he can also be seen in other projects such as Only Murders in the Building and The Super Mario Galaxy Movie , bringing his all with performances that inspire laughs and a range of other emotions. He also has a slew of exciting projects in the works, including the long-awaited Romy and Michele sequel, which is in post-production and expected in theaters next year on April 8. Details about his role are being kept under wraps for now, but the movie also features some other big stars like Alan Cumming , Lisa Kudrow , and Patrick Warburton .
+Christmas is almost here, and it's time to unwind after another difficult year. What better way to make the most of the holidays than with some of the finest options on the world's biggest streamer? Netflix has delivered a smorgasbord of streaming options in 2026, ranging from Jon Bernthal and Tessa Thompson 's His & Hers and I Will Find You , starring Avatar 's Sam Worthington and Severance 's Britt Lower , to recent favorites, including Richard Madden and Jed Mercurio 's Trinity and the Melissa McCarthy - and Clive Owen -led series The Murder of JonBenét Ramsey . To help you make the most of this festive week, here are three shows you should binge-watch on Netflix .
 
-### 6 Shows Like 'NCIS,' but Better
-Mon, 21 Dec 2026 12:11:12 GMT — https://collider.com/shows-like-ncis-but-better/
+### Taylor Sheridan’s Very Brutal Crime Series Scores 439 Million Minutes Watched in 1 Week
+Mon, 21 Dec 2026 21:30:13 GMT — https://collider.com/taylor-sheridan-tulsa-king-nielsen-ratings-december-439-million-minutes-viewed/
 
-It might seem wild to think there are 21st-century-started network dramas that still exist. The longevity means audiences simply can’t get enough. Like NCIS . Since 2003, the 24-season series has followed a team of Naval Criminal Investigative Service special agents based in Washington, D.C., as they investigate high-stakes crimes, including murder, espionage, and terrorism, connected to U.S. Navy and Marine Corps personnel. If you’ve worn out NCIS and its franchise, we have six similar shows that are better.
+As Taylor Sheridan prepares to return to the big screen in 2027 with the release of his new action movie, F.A.S.T ., it’s important to remember that he’s still one of the most productive TV writers in all show business. Earlier this year, Sheridan debuted the first season of Marshals , the CBS-backed Yellowstone spin-off starring Luke Grimes , and only two months later, he used Cole Hauser and Kelly Reilly as vessels for his latest Yellowstone offshoot, Dutton Ranch . Due to Marshals being a network show, it was brought back for Season 2 within the same year, but it will likely be close to the end of 2027 before we see the second season of Dutton Ranch . Right now, the Taylor Sheridan show dominating the world is Frisco King , the Tulsa King spin-off starring Samuel L. Jackson .
 
-### ‘Dune: Part Three’ Outperforms Its Predecessor in Previews Despite a Smaller Release
-Mon, 21 Dec 2026 12:00:12 GMT — https://collider.com/dune-3-box-office-theater-count-drop-part-two/
+### Netflix’s 7-Part ‘Yellowstone’ Replacement Breaks Taylor Sheridan’s Western Formula
+Mon, 21 Dec 2026 21:24:13 GMT — https://collider.com/netflix-the-abandons-taylor-sheridan-western/
 
-It's a little strange to think that, of the three occasions on which Denis Villeneuve has taken us to Arrakis, the easiest time we've had finding somewhere to watch one of his Dune movies was in the middle of a global pandemic . Back in October 2021, you didn't even need to leave the house to see what all the fuss was about, much to the annoyance of the Canadian filmmaker, as Warner Bros. had made the decision to release the movie on HBO Max the same day it arrived in theaters. And if you did fancy seeing Timothée Chalamet on the biggest screen you could find, you had plenty of options there, too.
+Taylor Sheridan has ruled the modern Western for so long it’s easy to forget the genre existed before grumpy cowboys started monologuing about land rights and threatening their enemies with trips to a nonexistent train station. Yellowstone and its sprawling family of spin-offs have basically turned the prestige TV frontier into one giant Dutton-branded amusement park – rugged, melodramatic, and unmistakably male.
 
-### 6 Essential Thriller Books of the 2000s, Ranked
-Mon, 21 Dec 2026 11:32:12 GMT — https://collider.com/thriller-books-2000s-essential/
+### 10 Elite Anime To Binge in a Day
+Mon, 21 Dec 2026 21:05:12 GMT — https://collider.com/best-anime-shows-binge-one-day/
 
-The 2000s were a pretty diverse decade for thriller writing. You could choose between Southern Gothic murder investigations or twisty character studies, code-breaking blockbusters like The Da Vinci Code or existential noir like No Country for Old Men . In general, the trend of this decade was away from traditional police procedurals and toward darker, more psychologically complex territory.
+Anime has become one of the most popular mediums nowadays because of its creative style, gorgeous animation, and imaginative stories. Series such as One Piece and Frieren: Beyond Journey's End have pushed it even further. However, not everyone has the time to watch hundreds of episodes, which is why many fans prefer short anime that they can finish in a day or weekend.
 
-### Taylor Sheridan Confirms Quentin Tarantino Influence on New Crime Series
-Mon, 21 Dec 2026 11:30:12 GMT — https://collider.com/taylor-sheridan-frisco-king-quentin-tarantino-pulp-fiction-influence/
+### HBO’s ‘Harry Potter’ Star Addresses J.K. Rowling Controversy Ahead of Christmas Premiere
+Mon, 21 Dec 2026 21:00:13 GMT — https://collider.com/harry-potter-janet-mcteer-jk-rowling-controversy-response/
 
-When we last saw Jules Winnfield , he was planning on giving up his life of crime and walking the Earth, much to the bemusement of his good friend and colleague, Vincent Vega. Now, given what ultimately became of Vincent, we'd argue that Jules was probably onto something there. What we've never been entirely clear on, however, is what Samuel L. Jackson 's character was going to do for money once he'd gotten all of that walking out of his system. Well, as it happens, Taylor Sheridan has given that particular matter some thought.
+The doors to Hogwarts open again this week , as HBO finally debuts its adaptation of J.K. Rowling 's Harry Potter novels. The first two episodes of The Philosopher's Stone will be made available on December 25, with early responses from those lucky enough to attend the World Premiere glowing. Collider's own Steve Weintraub described the series as "excellent," telling fans they are "going to be very happy" with the first two episodes.
 
-### 'Avengers: Doomsday' Just Set Up 7 Unexpected 'Secret Wars' Mysteries
-Mon, 21 Dec 2026 11:11:12 GMT — https://collider.com/avengers-doomsday-secret-wars-mysteries/
+### The 10 Greatest Books That Follow the Hero's Journey
+Mon, 21 Dec 2026 20:41:13 GMT — https://collider.com/best-heros-journey-books/
 
-Spoiler Alert: This list contains spoilers for Avengers: Doomsday. Avengers: Doomsday is here. Doctor Doom ( Robert Downey Jr. ) has arrived to give the Avengers , Fantastic Four, and X-Men the fight of their lives, and boy has he done so. After the absolute butt whooping he served them with, Doom has set up the world for quite a rollerocaster going into Avengers: Secret Wars come next year.
+The Hero's Journey, also called a monomyth, is a very old but very tested plot structure. The basic summary is that it's a story that forces the protagonist out of the life they knew and on an adventure that sees them rise to the occasion during a moment of crisis. Thus, when they return home, they are changed on a physical and spiritual level .
 
-### Marvel’s X-Men Are Officially Facing a Major Leadership Shake-Up
-Mon, 21 Dec 2026 11:00:12 GMT — https://collider.com/x-men-new-leader-marvel-comics-43/
+### ‘Dune: Part Three’ Officially Surpasses James Cameron’s ‘Avatar’ at the Domestic Opening Weekend Box Office
+Mon, 21 Dec 2026 20:30:12 GMT — https://collider.com/dune-part-three-box-office-quadruple-ridley-scott-sci-fi-flop-dog-stars/
 
-We've spent a good chunk of the last 26 years complaining about the treatment of James Marsden 's Cyclops in the X-Men movies. Growing up watching X-Men: The Animated Series , we were well aware that Scott Summers and Wolverine weren't always going to see eye to eye, particularly where Jean Grey was concerned. What we hadn't anticipated was that, by the time we got around to the third movie, Scott would have about as much screen time as we did. So you'll forgive us for getting a little excited about the prospect of seeing Marsden back in charge of the X-Men in Avengers: Doomsday .
+Going up against Avengers: Doomsday was always going to be a challenge for Dune: Part Three , and the sci-fi three-quel's opening-weekend haul makes it seem like it felt the impact of facing off against a record-breaking blockbuster. Doomsday delivered the biggest opening-weekend haul in domestic box-office history this past weekend, grossing $365 million. Dune 3 , on the other hand, fell short of the $100 million milestone that it was projected to hit in the days leading up to its release, and eventually debuted with a still-excellent $78 million.
 
-### ‘Teenage Mutant Ninja Turtles’ Officially Confirms Its Next Franchise Expansion
-Mon, 21 Dec 2026 10:30:12 GMT — https://collider.com/teenage-mutant-ninja-turtles-april-oneil-spin-off-comic-release-date/
+### ‘Avengers: Doomsday’ Nearly Matches the Entire Domestic Debut of ‘Dune 3’ With 1 Format
+Mon, 21 Dec 2026 20:28:32 GMT — https://collider.com/avengers-doomsday-infinity-vision-box-office-dune-part-three/
 
-As journalists ourselves, we've always had a tremendous amount of respect for the work of April O'Neil. That being said, had we been fortunate enough to stumble across four enormous talking turtles living in the sewers of New York City, we'd have had a considerably harder time keeping that particular story to ourselves. We'd also imagine that, at some point, somebody in the newsroom at Channel 6 might have started to wonder why April was the only reporter in the city who could get ahold of them. Mind you, we'd be lying if we said we hadn't been guilty of being a little protective of our own sources over the years.
+When Disney made the decision to move Marvel Studios ’ Avengers: Doomsday to December 18, there was one fairly substantial problem with that particular date. Denis Villeneuve had already called dibs on it for Dune: Part Three , and he was taking all the IMAX screens in North America with him. Now, given how much money the previous two Avengers movies had made in IMAX, you could understand why Disney might have been a little concerned about that. As it turns out, they needn't have worried.
 
-### 9 'The Far Side' Comics That Are Perfect Without a Single Word
-Mon, 21 Dec 2026 10:11:12 GMT — https://collider.com/far-side-comics-perfect-without-words/
+### 3 Best Movies on Netflix This Week (Dec 21-25)
+Mon, 21 Dec 2026 20:19:12 GMT — https://collider.com/best-netflix-movies-watch-week-december-21-2026/
 
-If you were reading newspaper comics in the 1980s and 1990s, you saw firsthand how different Gary Larson 's The Far Side was from everything else on the pages. While nearly every other comic was made up of multiple panels, The Far Side always limited itself to just one. This meant Larson had to say a lot in a very restrained space.
+As expected, Avengers: Doomsday smashed box office records last weekend, setting the 2026 theatrical circuit alight one last time. From the biggest preview of all time to the biggest opening day and much more, Doomsday is performing as incredibly as expected, even if critics have been far from complimentary. With complaints about everything from pacing and dialogue to a lack of civilians in the film, Doomsday has been rated one of the MCU's worst movies in many years. In the shadow of Doomsday 's dominance, here's a look at three movies you should stream on Netflix .
 

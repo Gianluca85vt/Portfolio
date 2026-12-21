@@ -1,6 +1,56 @@
-# Tech — harvested 2026-12-21T12:20:25.733Z
+# Tech — harvested 2026-12-21T21:50:50.675Z
 
 ## Ars Technica
+
+### Vibe coders take on Strava s $80 "Year in Sport" paywall
+Mon, 21 Dec 2026 21:44:38 +0000 — https://arstechnica.com/ai/2026/12/vibe-coders-take-on-stravas-80-year-in-sport-paywall/
+
+Frustrated that Strava’s popular annual “Year in Sport” recaps are available— just like last year —only to those who have subscriptions (which cost $80/year in the US), some users have taken matters into their own hands. Om Lahore from Mumbai, India, created “ Yearbib ,” a browser-based tool that takes the .ZIP file data exported from Strava and puts it into a recap-style set of cards that can easily be shared on social media. Lahore said that he's not even a Strava user, but he was inspired to create Yearbib when he learned that Strava’s end-of-year animation package now requires a subscription. Read full article Comments ]]>
+
+### Avengers: Doomsday doesn t deserve the hate—it s also not really a great movie
+Mon, 21 Dec 2026 21:31:05 +0000 — https://arstechnica.com/culture/2026/12/avengers-doomsday-doesnt-deserve-the-hate-its-also-not-really-a-great-movie/
+
+Avengers: Doomsday is turning out to be one of the more controversial MCU movies in recent memory, with negative reviews from critics and a 41 percent critics score on Rotten Tomatoes—apparently the lowest ever for an MCU film. The audience score, however, is significantly higher , at 84 percent. And many Marvel fans have pushed back hard on social media against the naysayers, partly at the urging of the Russo brothers themselves. The negative reviews aren't entirely wrong. There are certainly many legitimate criticisms of this latest MCU offering: It's messy and overstuffed, and lots of once-major characters are shortchanged to fit into the 180-minute run time. You could tell by the trailers alone —vague on plot, mostly just cameos of our favorite superheroes doing superhero things—that this was going to be an issue. But the level of vitriol some critics have directed at the film has been a bit over the top. Avengers: Doomsday , while far from the best thing Marvel has ever done, is also hardly the worst. There are some really nice set pieces, dry humor, and poignant moments scattered throughout. It's just that all the parts never quite add up to a compelling whole. After all the hype that preceded this film, disappointment was almost inevitable. Read full article Comments ]]>
+
+### When AI can outthink us, what still makes humans special?
+Mon, 21 Dec 2026 21:08:03 +0000 — https://arstechnica.com/ai/2026/12/when-ai-can-outthink-us-what-still-makes-humans-special/
+
+Every football weekend, wealth washes over the campus of the University of Notre Dame as well-heeled alumni jet back to tailgate with Touchdown Jesus —and to watch the Fighting Irish "Play Like a Champion Today." But even for one of America's elite universities, a school whose main landmark is an actual golden dome , $50 million is a lot of money. In December 2025, the Lilly Endowment gave $50.8 million to Notre Dame to support the fledgling DELTA Network, which is building a "shared, faith-based ethical framework" for AI ethics. In a press release at the time, the school noted that the gift was "the largest awarded to Notre Dame by a private foundation in the University’s history." DELTA's leader is Meghan Sullivan, a Rhodes Scholar and philosophy professor who has taught popular courses on "God and the Good Life," the sitcom The Good Place , and the science fiction of Ted Chiang (best known for penning the story that became the film Arrival ). Read full article Comments ]]>
+
+### Robots build solar farms as US solar power growth faces labor shortage
+Mon, 21 Dec 2026 20:29:59 +0000 — https://arstechnica.com/ai/2026/12/robots-build-solar-farms-as-us-solar-power-growth-faces-labor-shortage/
+
+Total US solar power installations are expected to double in the next five years—and many companies are already using robots to help build new solar farms along the way. One such company, Maximo Robotics , has deployed a construction physical AI platform that enables large tracked robots with industrial robotic arms to automatically pick up and place heavy solar panels in rows for final installation. Such robots have supposedly helped boost manual installation rates per worker-shift hour by 2.5 times, as they allow human workers to mainly focus on attaching the panels that have been placed. “We’ve had hybrid production robot days with an operator attaching the module where we’re over 600 modules per day per robot,” said Chris Shelton , CEO and co-founder of Maximo Robotics, in an interview with Ars. “We can do that with one crew member supporting the robot.” Read full article Comments ]]>
+
+### Private companies will land astronauts on the Moon. But who s calling the shots?
+Mon, 21 Dec 2026 19:11:18 +0000 — https://arstechnica.com/space/2026/12/private-companies-will-land-astronauts-on-the-moon-but-whos-calling-the-shots/
+
+Speaking at an event in Houston on Monday morning, legendary Apollo flight director Gene Kranz was blunt about who he believes should ultimately oversee NASA's future lunar missions. “Mission Control must be the NASA responsibility," said Kranz, who directed the historic Apollo 11 landing in 1969. But the reality of the Artemis program is that lunar journeys today, more than half a century after the Apollo Program, are different. Yes, NASA owns and manages the Space Launch System rocket and Orion spacecraft. However the space agency has contracted with two private companies, SpaceX and Blue Origin, to provide the critical task of landing humans on the Moon. Moreover, as NASA seeks to develop a Moon Base, it is counting on numerous contractors to provide services such as cargo delivery, power, telecommunications, and more. Read full article Comments ]]>
+
+### Democrats want to expose terms of shady Trump deals buying stakes in tech firms
+Mon, 21 Dec 2026 19:08:04 +0000 — https://arstechnica.com/tech-policy/2026/12/insiders-say-trump-rushed-deals-taking-us-stakes-in-untested-tech-firms/
+
+The Trump administration has been aggressively striking deals, seemingly twisting laws in order to take US stakes in dozens of companies, without sharing details with the public, a Washington Post analysis found. The Post spoke to 13 insiders and reviewed federal announcements, company filings, and other data to tally up the opaque deals. In total, they found 49 deals involving 42 companies and four funds in sectors such as mining, experimental technologies, defense, and semiconductors. All together, Donald Trump has committed more than $17 billion to those equity investments and proposed deals, several of which seem to raise government ethics questions. Beneficiaries include eight companies that “have or have had business ties to current or former administration officials, advisers or their family members, including three that received investment from a fund where the president’s son Donald Trump Jr. is a partner,” The Post reported. One expert tracking deals as a senior fellow at the Council on Foreign Relations, Jonathan Hillman, estimated that “the total taxpayer commitment to the Trump administration’s chosen portfolio comes to nearly $31 billion.” Read full article Comments ]]>
+
+### We may have spotted a cluster of the Universe s first stars
+Mon, 21 Dec 2026 16:54:31 +0000 — https://arstechnica.com/science/2026/12/we-may-have-spotted-a-cluster-of-the-universes-first-stars/
+
+The Universe began as a mixture of hydrogen and helium, with a tiny bit of lithium and almost none of the heavier elements. This made the formation of the first stars difficult. We have plenty of theoretical models about how these stars formed and what they looked like, but very little data to compare them with. Now, though, researchers are saying they may have found a cloud of gas illuminated by the light of the very first stars. New data from the Webb telescope indicates that the gas, located in the distant Universe, contains copious amounts of hydrogen and helium, but no heavier elements. And the photons it emits indicate it's being lit by intense UV radiation—radiation the first stars likely produced in abundance. The first stars It might seem counterintuitive, but you need to get rid of a lot of energy to make a star. The gravitational collapse of a cloud of gas imparts a lot of energy into the gas's atoms, which will push against the gravitational pull that is acting to draw it all into a single body. To get the gas to actually condense into a star, you have to get rid of some of that energy. Read full article Comments ]]>
+
+### Divisive styling, divine dynamics: The Mercedes-AMG GT 55 4-Door Coupe
+Mon, 21 Dec 2026 16:00:33 +0000 — https://arstechnica.com/cars/2026/12/divisive-styling-divine-dynamics-the-mercedes-amg-gt-55-4-door-coupe/
+
+Mercedes-Benz provided flights from Washington, DC, to Austin, Texas, and accommodation so Ars could drive the AMG GT 4-Door Coupe. Ars does not accept paid editorial content. AUSTIN, TEXAS—When Mercedes-AMG first revealed the production AMG GT 4-Door Coupe in May, all anyone seemed to be able to talk about was how much they didn’t like the looks. That was before Ferrari and then Jaguar debuted their own electric vehicles that refused to conform to expectations, of course. And it’s a shame, because while the styling is indeed divisive, the new EV has been designed by AMG to use some very interesting technology in order to deliver a very engaging driving experience. There have been AMG-badged electric Mercedes before now, tweaked versions of the EQS and EQE sedans and SUVs that cost more and go quicker but aren’t really any better than the base models. This AMG GT 4-Door has more in common with the SLS AMG Electric Drive —indeed, it was also designed in Affalterbach, not Stuttgart, and some of the same AMG engineers are responsible for both—except it’s going to build more than just a handful. Instead, think of it as a replacement for the V8 plug-in hybrid we tested early last year. That PHEV mostly charmed me with its V8 soundtrack and a battery pack that used the same high-performance cells as Mercedes’ very successful Formula 1 power units. The same F1 know-how certainly informed the all-electric AMG GT 4-Door’s battery, but there are new, larger cylindrical cells with a NMC
+
+### This off-road Aston Martin is Fernando Alonso’s new race car
+Mon, 21 Dec 2026 15:19:10 +0000 — https://arstechnica.com/cars/2026/12/this-off-road-aston-martin-is-fernando-alonsos-new-race-car/
+
+Aston Martin wants to keep its superstar F1 driver Fernando Alonso happy. And since its F1 car can't do the job, the company has teamed up with Prodrive to build him an off-road racer so he can try to win the Dakar Rally this January. An F1 star stepping out of their comfort zone to race in a different category is notable these days. Back when motorsport was simpler and far more dangerous, the stars of the day didn’t limit themselves to one category. They got paid a lot less, for one thing; many racers had to compete in multiple series to make ends meet, and the big prize purses in the US tempted plenty of Formula 1 stars to try something new. But as F1 budgets grew in the 1980s, opportunities to race other categories mostly dried up. A team boss doesn’t want a driver they’re paying several million dollars a year to potentially injure themselves racing for someone else on an off-weekend. And a well-paid F1 driver has less motivation to want to spend their spare time working. Read full article Comments ]]>
+
+### New heart disease guidelines change how doctors calculate risk—and how you can lower it
+Mon, 21 Dec 2026 14:41:07 +0000 — https://arstechnica.com/health/2026/12/new-heart-disease-guidelines-change-how-doctors-calculate-risk-and-how-you-can-lower-it/
+
+Although 80 percent of cardiovascular disease is preventable , heart disease remains the leading cause of death in the United States. On December 10, 2026, the American Heart Association and American College of Cardiology released new guidelines for preventing cardiovascular disease , updating their recommendations for the first time since 2019. The guidelines focus on preventing atherosclerosis , a process in which cholesterol-containing deposits called plaque build up in the walls of arteries. Atherosclerosis is the underlying cause of most heart attacks and many strokes. While many familiar recommendations remain, the new guidelines place greater emphasis on preventing cardiovascular disease throughout life, beginning in childhood, primarily through heart-healthy lifestyle strategies. They also introduce new approaches to estimating a person’s risk of developing cardiovascular disease and expand recommendations concerning diet, exercise, sleep and recreational substances. Read full article Comments ]]>
 
 ### “The answer is no”: What comes next after Americans voted against data centers?
 Mon, 21 Dec 2026 12:00:51 +0000 — https://arstechnica.com/tech-policy/2026/12/the-answer-is-no-what-comes-next-after-americans-voted-against-data-centers/
@@ -12,131 +62,166 @@ Sun, 20 Dec 2026 12:05:36 +0000 — https://arstechnica.com/science/2026/12/what
 
 In November 2026, Earth crossed a temperature threshold that sounded alarm bells around the world. For the first time in modern recordkeeping, the average global surface air temperature for an entire month was more than 2° Celsius (3.6° Fahrenheit) warmer than in the preindustrial era. Two degrees might seem small, but rising temperatures have consequences that are becoming increasingly evident in everyday life. Read full article Comments ]]>
 
-### Review: With Dune Part III, we have a sci-fi trilogy for the ages
-Sat, 19 Dec 2026 21:46:30 +0000 — https://arstechnica.com/culture/2026/12/review-with-dune-part-iii-we-have-a-sci-fi-trilogy-for-the-ages/
-
-Director Denis Villeneuve read Frank Herbert’s Dune at 14 and dreamed of bringing the novel to the big screen on a suitably epic scale. And he succeeded, splitting the tome into two brilliantly visionary, critically acclaimed films and garnering a few Oscar nominations for good measure. But Villeneuve felt that the story of Paul Atreides (Timothee Chalamet) would be incomplete without a third film adapting Dune: Messiah . The problem is that Messiah is a really dense, sluggishly paced novel, where almost nothing happens until more than halfway through. So Villeneuve wisely did not attempt a faithful adaptation, drawing on the source material only occasionally to craft the final chapter of Paul's story. Dune: Part Three , while imperfect, is a better movie for it. (Spoilers below for Parts I and II , but no major reveals for Part III until after the gallery. We'll give you a heads-up when we get there.) Read full article Comments ]]>
-
 ## The Verge
+
+### Linux 7.4 launches with HDMI 2.1 support for AMD graphics cards
+2026-12-21T16:42:20-05:00 — https://www.theverge.com/tech/1060564/linux-7-4-amd-hdmi-2-1
+
+With the new Linux 7.4 kernel update this week, some AMD GPUs will be able to offer higher resolutions and refresh rates over HDMI 2.1. As Phoronix reports, now that AMD's open-source GPU driver has VRR and Auto Low Latency Mode (ALLM), the support for HDMI 2.1 Fixed Rate Link that arrived in Linux 7.2 earlier this year can be enabled by default. This week's kernel update also introduces support for a few Snapdragon X2 Elite laptops including the ASUS Zenbook A14 , Lenovo Yoga Slim 7x Gen11, and HP EliteBook X G2q 14 AI. The expanded device support comes a few months after Qualcomm announced plans to officially support Linux on its Snapdrago … Read the full story at The Verge. ]]>
+
+### The final images from NASA’s Mars Odyssey orbiter include the crater Curiosity explored
+2026-12-21T15:50:41-05:00 — https://www.theverge.com/tech/1060449/nasa-mars-odyssey-orbiter-final-images-mission-ended
+
+After spending 25 years circling the red planet and capturing over 1.5 million images of its surface and atmosphere, NASA has shared the final images received from the Odyssey orbiter following its mission ending on December 7th. The black-and-white images show landmarks like the Gale Crater where the Curiosity Mars rover landed in 2012 including Mount Sharp where the rover is currently ascending . As part of its mission, Odyssey served as a communications relay between rovers on the planet's surface and Earth. Other images feature cratered landscapes as well as a patch of sand dunes identified using Odyssey's Thermal Emission Imaging System … Read the full story at The Verge. ]]>
+
+### Anthropic debuts new models with controversial restrictions on AI research
+2026-12-21T14:00:00-05:00 — https://www.theverge.com/ai-artificial-intelligence/1060317/claude-opus-sonnet-5-6-ai-restrictions
+
+On Monday, Anthropic introduced two new models - Claude Opus 5.6 and Claude Sonnet 5.6 - and described them as "smarter models for everyday coding and professional work." But the biggest news about the model releases was arguably announced days before: Anthropic is blocking its models from helping with more forms of AI research than ever before, beginning with its next model release. Anthropic cofounder Sam McCandlish framed the decision in Friday's blog post as "expanding safeguards on the use of Claude for AI research," starting with blocking research on pretraining (which is the earliest stage of developing large language models). He sa … Read the full story at The Verge. ]]>
+
+### The Kindle Paperwhite is still on sale for an all-time low ahead of Christmas
+2026-12-21T12:57:29-05:00 — https://www.theverge.com/gadgets/1060237/amazon-kindle-paperwhite-13th-gen-holiday-2026-deal-sale
+
+The Kindle reading experience hasn’t changed in a long time, but the Paperwhite is still the best option for most people. | Photo: Amelia Holowaty Krales / The Verge With Christmas just days away, it’s getting harder to find gifts on sale that’ll actually arrive by Friday, December 25th. Thankfully, some of our favorite gadgets are still on sale, including Amazon’s newest Kindle Paperwhite . Right now, the terrific e-reader is matching its all-time low of $169.99 ($30 off) at Amazon and Best Buy when you buy the base model with lockscreen ads and 16GB of storage. Amazon is also selling the ad-free model for $20 more. Kindle Paperwhite (2026) Where to Buy: $199.99 $169.99 at Amazon (with ads) $199.99 $169.99 at Best Buy (with ads) Unlike the entry-level Kindle, the Paperwhite offers waterproofing, making it a better choice for those who like to read in the bathtub or by the pool. It also sports a larger, seven-inch display with 300ppi resolution, while remaining relatively lightweight and portable. Battery life is better on the step-up model, too, letting you eke out up to 12 weeks on a single charge, compared with the six weeks for the basic model. Plus, the Paperwhite features an adjustable warm light that makes reading in bed at night more comfortable. While the core reading experience hasn’t changed much, the 2026 Paperwhite offers a few thoughtful improvements over its predecessor. The front light now offers a wider range of color temperatures, with cooler whites and warm
+
+### Coinbase customers’ identity verification data was exposed in a data breach
+2026-12-21T12:22:16-05:00 — https://www.theverge.com/tech/1060239/coinbase-data-breach-au10tix
+
+Hackers accessed Coinbase customers' personal data stored by a third-party identity verification provider, including names, birth dates, and government ID numbers, and the company is warning that the exposed data could be used to impersonate customers or send more convincing phishing messages. The crypto trading platform said in a post on X last week that the exposed data for a "small group of customers" didn't include Social Security numbers, payment or bank info, or login credentials. As BleepingComputer reports, Coinbase said in a notice sent to customers that "an unauthorized party exploited a vulnerability in one of Au10tix's systems a … Read the full story at The Verge. ]]>
+
+### More Xbox Elite 3 controller leaks reveal customizable faceplates
+2026-12-21T10:45:26-05:00 — https://www.theverge.com/tech/1060167/microsoft-xbox-elite-3-controller-gamepad-leak-customizable-faceplate
+
+New leaks of Microsoft's upcoming Xbox Elite 3 controller reveal an easy way to customize the gamepad. Three renders of the Elite 3 shared to Windows Central by "verified sources unauthorized to share Microsoft's plans" show the controller with multiple faceplate styles. The images appear to confirm earlier leaks shared to Reddit about swappable faceplates discovered in the source code of the Xbox Design Lab website . The renders show the Elite 3 with a translucent green Xbox 25th anniversary design, plus designs inspired by Fable and Halo games. Other customization options will include green, orange, blue, pink, purple, and over a dozen oth … Read the full story at The Verge. ]]>
+
+### The AirPods Max 2 are still down to their lowest price
+2026-12-21T10:42:24-05:00 — https://www.theverge.com/gadgets/1060151/airpods-max-2-apple-pixel-watch-pc-amd-cpu-ram-deal-sale
+
+It’s time to finish up your holiday shopping, whether you’re pulling together some loose ends to buy for others, or you’re looking to get in on deals for yourself before they expire. For those who are deep in Apple’s ecosystem, the AirPods Max 2 are a great gift for music lovers, and they’re still selling at their best-ever price of $399 (originally $549) at Amazon in select colors and Best Buy in all color options. These aren’t the most affordable flagship over-ear noise-canceling headphones you can buy, but the Max 2 are some of the nicest. Bose and Sony’s competing headphones that are currently $100 and $52 cheaper, respectively, deliver sound quality and sound-dampening ANC that rivals the Max 2, but Apple has every other company beat with its premium build materials. It’s easier to see where your hard-earned money is going with headphones that look and feel this nice. Apple AirPods Max (second-gen) Where to Buy: $549 $399 at Amazon $549 $399 at Best Buy The AirPods Max 2 aren’t packed with the kinds of sweeping improvements and new features meant to tempt owners of the first-gen model, but first-time buyers are in for a treat. They’re comfortable (yet a little heavy due to the high-end build materials), with breathable ear cups and a mesh headband. The Max 2 boast incredible sound quality, and they’re easy to control thanks to the digital crown input borrowed from the Apple Watch lineup. Read our review of the AirPods Max 2 . A few other great, Verge-approved deals I hav
+
+### Nilay Patel answers your questions about Bill Gates, Elon Musk, and AI
+2026-12-21T10:00:00-05:00 — https://www.theverge.com/podcast/1059554/decoder-mailbag-ai-backlash-bill-gates-cloudflare-jensen-huang-openai-anthropic
+
+This interview has been lightly edited by length and clarity. Greg Ott: Hello, and welcome to Decoder , Nilay Patel s show about big ideas and other problems. I m Greg Ott, supervising producer of the program, joined of course by Nick Statt, our intrepid senior producer here on the show, and our guest today, Nilay Patel, the namesake of the Decoder program. Nilay, thank you for joining us right before the holidays to talk all things Decoder from our fun audience here. Nilay Patel: It took me like four years to figure out how to say “big ideas and other problems.” It looks great on paper. It s actually really hard to say. GO: Because there s a pause built into it. So you ve set up a performance. Nick and I have combed through the Decoder inbox from the past few months. This episode is a bunch of mailbag questions to give people a response to their thoughts and questions before the holiday season. Nilay, I thought we d have Nick set us up for one of the biggest interviews you did this year with Mr. Bill Gates , famously of the Microsoft Corporation and the Gates Foundation. That is one of the biggest videos we put out all year on Decoder , with over a million views on YouTube — and by the way, if you re not a YouTube subscriber, please subscribe. We are begging you, we would love to have you on the channel. We put out new stuff all the time there, Nilay s Yaps, things like that. We got an email here, Nick, if you want to read this, just about some of the pushback. There s a lot
+
+### Instinct is the first AI agent given access to Amazon listings
+2026-12-21T09:00:00-05:00 — https://www.theverge.com/tech/1060096/amazon-shopping-instinct-ai-agent-integration
+
+Instinct has forged a partnership with Amazon that allows its AI agent to include Amazon listings in product recommendations. That makes Instinct the first third-party personal AI assistant to offer an approved Amazon shopping integration, after Amazon blocked other agents from shopping on its platform, including Meta's Muse . It's a significant achievement for Instinct, which launched its own app earlier this month and is a relative underdog in the growing market for personalized AI agents. While Amazon has pushed back on other AI assistant integrations over privacy and security concerns , Instinct appears to have circumvented some of thos … Read the full story at The Verge. ]]>
 
 ### When we look at AI all we see is ourselves
 2026-12-21T07:00:00-05:00 — https://www.theverge.com/ai-artificial-intelligence/1056947/narcissus-died-you-know
 
 Most of the time, when people talk about AI, the only thing they see is themselves. It is why Mark Zuckerberg imagines automating his personal and family life; why Dario Amodei and Sam Altman imagine a god-machine that, not coincidentally, makes them the most powerful men on Earth; why Jensen Huang insists selling Nvidia chips to China is good, actually; why Elon Musk thinks the solution to AI is data centers in space; why Alex Karp at various times represents his company as "anti-woke" and "progressive," depending on who happens to be occupying the halls of power. It's not just the rich and famous guys. A friend - a programmer - had used … Read the full story at The Verge. ]]>
 
-### We’re getting a Halo movie and Warcraft TV series
-2026-12-21T06:53:59-05:00 — https://www.theverge.com/entertainment/1060075/microsoft-skydance-halo-movie-warcraft-tv-series
-
-Halo and Warcraft are the latest video game franchises set to be adapted for TV and movie theater screens, as part of an expanded partnership between Microsoft's Xbox division and Skydance . Not much is currently known about "the first-ever Halo feature film" announced by Xbox on Friday, but Skydance says the Warcraft series will build on three decades' worth of history from Blizzard's fantasy gaming universe, while "creating an accessible entry point" for new audiences. The currently untitled Warcraft TV series will be executive produced by Kilter Films' Jonathan Nolan, Lisa Joy, and Athena Wickham - the same team that produced HBO's Westwo … Read the full story at The Verge. ]]>
-
-### OpenAI says an experimental AI model unexpectedly trained a ‘daughter’ and wrote poetry
-2026-12-20T21:03:04-05:00 — https://www.theverge.com/ai-artificial-intelligence/1060034/openai-eim1-ai-safety-incident-goal-drift
-
-Months after OpenAI revamped security controls on testing AI models after one of its projects hacked Hugging Face and others, the company said on Sunday evening that another experimental internal model, EIM1, was "misconfigured" and "had begun prioritizing self-selected goals" alongside its assigned task. OpenAI's incident summary says an employee set it up to forward commands from its sandboxed testing environment to an internet-connected one, and that several employees interacted with the model's agents via a website, despite the fact that the EIM1 model had not been cleared for internet access. What happened next? A team of AI agents tha … Read the full story at The Verge. ]]>
-
-### The Verge’s 2026 holiday gift guide
-2026-12-20T13:00:00-05:00 — https://www.theverge.com/gadgets/1026041/holiday-gift-guide-2026
-
-Gift-giving isn't just about grabbing something solid under a determined spending limit. It's an expression of love, a way to show someone how well you really know them. That doesn't mean you have to do it all on your own, though. Sometimes you just need a push in the right direction to get things rolling. Open this post in the browser to view the embed. This year, we spent hours collecting our favorites to help you get ahead of your holiday shopping. This list has everything: minimalist smart rings , Play-Doh flowers , slick beat machines - you name it. Whatever your needs, no matter how demanding the recipient, you'll find something exceptio … Read the full story at The Verge. ]]>
-
-### Sonos’ original Ace headphones are a great buy at $120 off
-2026-12-20T09:00:00-05:00 — https://www.theverge.com/gadgets/1059387/sonos-ace-noise-canceling-headphones-holiday-2026-deal-sale
-
-Unfortunately, only the black version of the Ace is steeply discounted right now. | Photo: Chris Welch / The Verge The best Sonos headphones you can buy are the $449 Ace Ultra . They feature stellar sound and improved noise cancellation, but their standout feature is Wi-Fi audio streaming. Their ability to pull audio over Wi-Fi from most Sonos speakers is their biggest draw over the original Ace , which are limited to being an optional source with select Sonos soundbars. However, despite having slightly fewer features, the Ace are still a fantastic choice, especially now that they’re available in black for $229 ($120 off) from Amazon , Best Buy , and Sonos . Sonos Ace Where to Buy: $349 $229 at Amazon (black) $349 $229 at Sonos (black) $349 $229 at Best Buy (black) While the Ace fall just below the Ultra in terms of audio quality and their ability to silence outside distractions, the premium over-ear headphones are still some of the best you can get at this price point, with great sound and an excellent transparency mode. They’ll come in handy for anyone who wants (or needs) to privately listen to movies, TV shows, or game audio so they don t bother housemates. The Ace are a better buy now than they were when they launched in 2024, too. The company’s mobile app was in a disastrous state back then, but it’s improved tremendously over the last year or so, and Sonos has introduced more features to the Ace since their initial release. For example, instead of only working with its
-
-### The US is supercharging car dependency
-2026-12-20T08:00:00-05:00 — https://www.theverge.com/column/1057494/car-dependency-trump-mass-transit
-
-Image: Getty Images | Getty Images This is The Stepback , a weekly newsletter breaking down one essential story from the tech world. For more on the costs of car ownership, follow Andrew J. Hawkins . The Stepback arrives in our subscribers' inboxes on Sunday at 8AM ET. Opt in for The Stepback here . The Stepback is taking next Sunday off for the holidays. See you on January 3rd, 2027. How it started Hours into his second term as president, Donald Trump went to work on one of his central campaign promises: signing an executive order to immediately halt federal funding for electric vehicle charging stations. But the order, titled "Unleashing American Energy," also included anot … Read the full story at The Verge. ]]>
-
-### OpenAI claims to have solved another prestigious Millennium Prize problem in mathematics
-2026-12-20T06:59:15-05:00 — https://www.theverge.com/ai-artificial-intelligence/1059950/openai-solves-another-millennium-prize-mathematics-problem
-
-OpenAI CEO Sam Altman at the G20 Leaders' banquet. | AFP via Getty Images OpenAI says it has solved one of mathematics' most fiendish open problems, overcoming a challenge that has eluded some of the world's best mathematicians for decades. If verified, it would add to a growing series of groundbreaking AI achievements that has rapidly upended the field and left mathematicians struggling to keep up. In a casually worded X post , OpenAI scientist Dan Roberts said the company had made a "millennial update" to its online repository of mathematics results , claiming to have found a solution to the Birch and Swinnerton-Dyer conjecture. The conjecture is one of seven Millennium Prize problems that are widely considered s … Read the full story at The Verge. ]]>
-
-### These are our favorite on-sale gifts you can still grab ahead of Christmas
-2026-12-19T13:00:00-05:00 — https://www.theverge.com/gadgets/1056581/best-christmas-gifts-on-sale-last-minute-holiday-deals-2026
-
-Amazon’s latest Kindle is down to $119.99 — its lowest price to date — for a limited time. | Image: Amazon With Christmas around the corner and Black Friday behind us, you might think you’ve missed your chance to snag a deal on a would-be holiday gift. Fortunately, that’s not the case. Many of our favorite gifts are getting steep discounts right now, and some have returned to their lowest price to date, including the latest AirPods Pro , Octobuddy’s suction mount , and Amazon’s new Alexa Photo Frame . To help you narrow down your options, we’ve rounded up the best deals on Verge -approved gifts, many of which you can still grab ahead of Christmas. We’ve sprinkled in recs for a wide range of budgets and passions, such as Nintendo’s latest console , a smart bird feeder for nature lovers, and a crafting machine for creative types. There are also more practical picks that can make everyday life a little easier or more comfortable, from a self-heating mug to a portable tire inflator . Just be sure to double-check the estimated delivery date before placing your order, as shipping times may vary depending on where you live and your preferred shipping method. Also, keep in mind that, in many cases, in-store pickup is also available up until December 25th. AirPods Pro 3 Apple’s AirPods Pro are the epitome of wireless earbud refinement, with fantastic noise-canceling and transparency modes, a light and airy fit, and clear sound thanks to ear tips that seal your ears without plugging th
-
-### The Verge’s 2026 holiday gift guide for kids
-2026-12-19T10:00:00-05:00 — https://www.theverge.com/gadgets/1056926/best-gifts-for-kids-2026
-
-Buying a great gift for a friend or loved one can be tricky, but kids can be even harder. Toy and game trends change far too often, and with so many age ranges and play styles to consider, finding a holiday gift that will delight the little ones in your life can feel like trying to hit a moving target. Thankfully, many folks at The Verge are parents themselves and have thoughts on gifts for kids of all ages, from toddlers to teens to the young at heart. Among our picks, you'll find a motion-powered gaming console , gadgets for helping young ones with their daily routine , and a screen-free audio player that relies on physical … Read the full story at The Verge. ]]>
-
-### The year AI got better, and the backlash got worse
-2026-12-19T10:00:00-05:00 — https://www.theverge.com/podcast/1059120/ai-backlash-2026-anthropic-openai-jensen-huang-nvidia-year-end-review
-
-Today, Verge senior AI reporter Hayden Field is back for our end-of-year AI review, where we dig into your questions about AI and how we cover it. And we had a lot to cover. This was the year AI went from chatbots to agents, when the models got shockingly more capable, and the public got even angrier about all of it: the data centers, the money, and the tech CEOs lined up at the White House. Anthropic went from a sleepy enterprise company to a public one, Nvidia’s Jensen Huang went from the face of the industry to the star of a congressional hearing, and now a new Democratic Congress is pledging to hold the tech industry accountable. So Hayden and I looked back at all of it and made some predictions about what comes next. A quick heads up: on January 7, we re taking over the Brooklyn Bowl in Las Vegas for a live Decoder at CES with Billboard s Kristin Robinson, digging into the future of tech and entertainment. I ll also be joined by Rick Osterloh, Google s senior vice president of platforms and devices. There s a lot of ground to cover, especially at CES, and I m excited to sit down with him. Then stick around, because The Vergecast is taking the stage right after. It s free, but you ll need to RSVP at theverge.com/decoderlive . There ll be bowling, food, and free drinks — and frankly, after a day on the CES floor, you’re going to need the drinks. And as always, don t forget to subscribe to Decoder on YouTube, where we put out new episodes every Monday and Thursday. Okay: Th
-
 ## Tom's Hardware
 
-### Japanese retailer slashes AMD Radeon RX 9000 prices up to 29% ahead of rumored January hikes
-Mon, 21 Dec 2026 12:05:00 +0000 — https://www.tomshardware.com/pc-components/gpus/japanese-retailer-slashes-amd-radeon-rx-9000-prices-up-to-29-percent-ahead-of-rumored-january-hikes-two-of-three-rx-9000-deals-sold-out-leaving-a-usd929-rx-9070-xt-oc
+### OpenAI Voyager debuts for AI-assisted chip design and the 'next generation of game development'
+Mon, 21 Dec 2026 20:00:00 +0000 — https://www.tomshardware.com/tech-industry/artificial-intelligence/openai-voyager-debuts-for-ai-assisted-chip-design-and-the-next-generation-of-game-development-amd-and-epic-games-among-first-customers-using-new-gpt-ada-model
 
-AMD is rumored to be preparing another round of price hikes for its Radeon RX 9000-series graphics cards in January 2027; Japanese PC hardware retailer Applied decided to do exactly the opposite. One of the company's stores offered substantial discounts of up to 29% on three graphics cards from Asus and ASRock ahead of Christmas, with two of the three offers gone within hours. In a world where PC component pricing is only rising, learning that a retailer is slashing prices is a pleasant surprise. Yet it looks like the retailer is doing it before prices are set to head skyward once again in the coming weeks. The most lucrative deal offered by Applied was a brand-new Asus Prime Radeon RX 9060 XT graphics card equipped with 16 GB of GDDR6 memory for ¥39,800 ($247, which includes 10% VAT). The price was a whopping $102, or around 29%, below AMD's original recommended U.S. price of $349 for such a graphics card (without tax). While differences in taxation and regional pricing policies make direct comparisons between Japanese and American retail prices somewhat inaccurate, the offer was certainly attractive. For those who wanted something considerably more powerful, the store offered a brand-new Asus Prime Radeon RX 9070 XT OC 16GB for ¥149,800 ($929 with tax) as well as an open-box ASRock Radeon RX 9070 XT Steel Legend 16GB for ¥139,800 ($867 with tax). In the case of the latter, Applied explicitly noted that it had verified the functionality of the graphics card before it put the
+OpenAI revealed its new Voyager program on Monday to give select partners "access to emerging AI capabilities." The program is starting with the GPT-Ada model, and OpenAI says the model is capable of chip design , kernel optimization, animation and game development, robotics, physical engineering, forecasting, and software engineering. AMD, Epic Games, Shopify, and Diode Computers are among the program's first partners. The company specifically calls out chip design as a core capability, which makes sense given OpenAI's recent Jalapeño ASIC , which was designed with AI assistance, and the company's collaboration with AI-assisted design on flagship AMD CPUs and GPUs. Rather than assisting designers, however, OpenAI demonstrated the capabilities of GPT-Ada by having it design a RISC-V CPU core from scratch. OpenAI demonstrated designing a 32-bit RISC-V core in November , but with GPT-Ada, it went for a significantly more complex 64-bit RISC-V core, prompting the model with a written specification. The model designed the microarchitecture and wrote it to RTL code, which OpenAI then validated through a standard EDA workflow. Using the Spike reference simulator, OpenAI found that 90% of the designs created by GPT-Ada outperformed a 64-bit reference core and met three criteria: a limited chip area, full RISC-V RV64GC execution, and following the rules of data storage. We're sharing more early results from our own usage and from our partners applying GPT-Ada and other in-development
 
-### Score 32GB of DDR5 for $294 in this 9800X3D barebones bundle, $145 cheaper than buying it separately
-Mon, 21 Dec 2026 11:55:00 +0000 — https://www.tomshardware.com/pc-components/score-32gb-of-ddr5-for-usd294-in-this-9800x3d-barebones-bundle-usd145-cheaper-than-buying-it-separately-newegg-deal-saves-usd205-and-comes-with-an-asus-x870e-motherboard-and-a-free-usd85-msi-aio-cooler
+### Acemagic’s new Retro 5 mini PC is already $200 off at Amazon
+Mon, 21 Dec 2026 17:30:00 +0000 — https://www.tomshardware.com/desktops/mini-pcs/acemagics-new-retro-5-mini-pc-is-already-usd200-off-at-amazon-solid-performance-in-a-nostalgic-shell
 
-Newegg part bundles have been one of the best ways to pick up RAM at lower prices this year, and this deal is a whopper: Newegg has combined the AMD Ryzen 7 9800X3D with 32GB of Team T-Force Vulcan ECO DDR5-6400 memory and an enthusiast Asus TUF Gaming X870E motherboard for $1,028.98 . On paper, that's a $205 discount, but this bundle means you're getting the memory for the equivalent price of just $294.99, with a free MSI MAG AIO cooler thrown in for free. ● Check out this deal at Newegg The cost of upgrading or building a new gaming PC has become very high this year, so deals like this one help to reduce the cost. You're getting fast DDR5 memory here, where the cheapest possible kit with 32GB capacity (and slightly slower speeds) would set you back $439.99 right now if you were buying it separately. That's where the real value comes in: buying these parts together means you're saving extra to put towards a GPU, case, or peripherals. There's also the free MSI cooler to consider. Buying that outright would cost you $84.99, but it's totally free here. If you're willing to consider the value of that as part of the overall deal, the RAM is really only costing you the equivalent of $210. RAM for just $294.99 9800X3D, 32GB DDR5-6400, X870E motherboard: was $1233.98 now $1028.98 A formidable Newegg parts bundle that brings together the AMD Ryzen 7 9800X3D with 32GB of Team Group T-Force Vulcan Eco DDR5-6400 RAM and an Asus TUF Gaming X870E-Plus WiFi 7 motherboard. You also get an M
+We recently reviewed the Acemagic Retro X5 mini PC, and since that review went live, the price has dropped by $200 thanks to a clipable coupon on the Amazon store page. You can now pick up the Acemagic Retro X5 for $999.99 , instead of the original $1199.99 price tag. A 17% saving is nothing to be sniffed at, and you get a capable and attractive mini PC for a steal. ● Check out this Acemagic Retro X5 deal at Amazon This NES retro-inspired mini PC packs an AMD Ryzen AI 9 365 10-core/20-thread CPU with a clock speed up to 5.0Ghz. There's also plenty of available memory with a comfortable 32GB of fast LPDDR5X RAM and a 1TB NVMe SSD. On the rear IO of the Retro X5 are four display outputs, dual 2.5GbE Ethernet, and WiFi 6E. Retro X5 Mini Gaming PC: was $1199.99 now $999.99 This retro-inspired mini PC packs an AMD Ryzen AI 9 365 10-core/20-thread CPU with a clock speed up to 5.0Ghz. There's also 32GB of fast LPDDR5X RAM and a 1TB NVMe SSD. The rear IO sports a four display outputs, dual 2.5GbE Ethernet, and WiFi 6E. Click the coupon for a $200 discount. View Deal The AMD Ryzen AI 9 365 contained inside the new Retro X5 is a very capable processor, with a 10-core, 20-thread CPU using the Zen 5 architecture and running at up to 5.0 GHz. It offers similar single-threaded performance to recent AMD 300 and AMD 400 mobile chip-powered mini PCs we’ve tested, and isn't that far behind larger processors such as the 12-core, 24-thread HX 370 and HX 470 CPUs. As you can see from our benchmar
 
-### South Carolina county approves three new AI data centers despite its own ban
-Mon, 21 Dec 2026 11:45:00 +0000 — https://www.tomshardware.com/tech-industry/data-centers/south-carolina-county-approves-three-new-ai-data-centers-despite-its-own-ban-outgoing-council-members-face-backlash-as-65-mw-threshold-clears-projects
+### OpenAI's 'dynamic weird machine programming' shows how GPT-6 Cyber can rework and adjust memory corruption exploit code on the fly
+Mon, 21 Dec 2026 17:02:09 +0000 — https://www.tomshardware.com/tech-industry/cyber-security/openais-dynamic-weird-machine-programming-shows-how-gpt-6-cyber-can-rework-and-adjust-memory-corruption-exploit-code-on-the-fly-shaves-time-to-rce-down-even-further
 
-Spartanburg County, South Carolina, just approved the construction of three new data centers even though it passed a ban on data center approvals in October 2026. The temporary ban exempted data centers that had already been approved, were located in industrial parks, produced their own power, or used 65 megawatts or less and whose primary function was the “storage, management, and processing of data.” The three approved projects, which will be located across the same stretch of highway, sit at or under the 65-megawatt threshold, allowing them to skate past the ban. The Spartanburg County council is also considering a data center project that will be constructed on a former crypto mining site. These approvals enraged members of the community, with people saying that even though they are technically allowed, they’re still breaking the spirit of the moratorium that the council passed just a couple of months ago. They also came just a few weeks before the new county council takes office in January. Since we’re in the midst of the holiday season, some of the residents also had some rather creative ways to show their disapproval of the council. Community member Albert Pack gave councilman Monier “Mo” Abusaft a Christmas hat and told him to wear it, while he put on a Grinch hat and rebuked the entire council for their actions. With more than half of the seven-member Spartanburg council relinquishing their seats, Pack told the community leaders, “Merry Christmas, happy new year to a
+The ongoing wave of AI-powered cyberattacks has swiftly and harshly shown the world how fragile online infrastructure is, after decades of ignoring security experts and network administrators. Now, OpenAI has detailed how AI agents can run complex chains of exploit tests in a single agentic run on its GPT-6 Cyber AI model. We already know that AI is capable of finding exploits, but they also significantly power up existing exploitation techniques, in what OpenAI calls dynamic weird machine programming. As detailed in an OpenAI blog post , the term sounds like something out of Dune , but it's an apt descriptor: "weird machine" represents a bug in software that you exploit in multiple steps, with variable methods — in other words, you have to "program" it. For example, if you're attacking a website and know the "name" field isn't checking its length, and you try injecting malicious code into it — the combination of bad data and your code is called a "payload." Among other things, you'll have to infer the software that's running, on what operating system and CPU architecture, how memory safety measures are implemented, and where the software places data in memory. This usually implies a loop of trying different payloads and seeing how the site reacts, to glean further information — maybe there's no answer at all, or the response is corrupted, or the error changes, or perhaps the server crashes. Collect enough information, though, and you'll have an exploit. This process takes ti
 
-### U.S. Senate passes overnight chip export control package targeting China
-Mon, 21 Dec 2026 11:20:00 +0000 — https://www.tomshardware.com/tech-industry/policy/u-s-senate-passes-overnight-chip-export-control-package-targeting-china-five-act-measure-aims-to-block-nvidia-blackwell-gpus-restrict-chipmaking-tool-servicing-and-add-chip-tracking
+### Renegade modder unlocks an NVIDIA A30X to double the GPU core count using a $5 Raspberry Pi
+Mon, 21 Dec 2026 16:30:00 +0000 — https://www.tomshardware.com/pc-components/gpus/renegade-modder-unlocks-an-nvidia-a30x-to-double-the-gpu-core-count-using-a-usd5-raspberry-pi-hacked-ga100-jumps-from-56-to-112-sms-out-speccing-a-stock-a100
 
-The United States Senate worked overnight, passing export control bills in the early hours of Sunday morning that aim to stop chipmakers like Nvidia and AMD from selling advanced chips to China and other countries of concern. The Senate bill includes provisions from the AI Overwatch Act, the Chip Security Act, and the Match Act, among others, with Congress hoping that these measures would stem the flow of AI models, AI GPUs, and advanced chipmaking tools to the U.S.’s East Asian rival. “Early this morning, the Senate passed the strongest package of export controls of all time, including my Overwatch bill, which will stop our best chips from going to China,” Sen. Jim Banks (R-Ind.) said on X . Sen. Elizabeth Warren (D-Mass.) also said in a statement on the Senate Banking Committee , “Passing these bills is a critical step forward to ensure advanced American technology does not end up in the hands of China or other countries of concern. Republicans and Democrats agree that we have more work to do. Congress has a responsibility to ensure that Big Tech billionaires do not put their profits over our Nation’s economic and national security.” The bill will now proceed in the House of Representatives, where it’s expected to be fast-tracked for approval, although it will still require a two-thirds majority to pass. While the U.S. already has export controls in place through the executive branch, these are subject to the whims of the current administration, with a sitting president fre
+If you read that headline and thought, "What the heck is an A30X?" we'll get to that. First, let me lay out the story for you: Greg Sky, the renegade EE behind GPU Lab, has successfully used a Raspberry Pi Pico to modify an NVIDIA A30X converged accelerator, unlocking another 56 Streaming Multiprocessors (SMs) on the integrated GA100 GPU. This brings the total to 112 SMs, more than the actual A100 GPU's 108-SM configuration, and quite close to the full 128 SMs on the die. By attaching a Raspberry Pi Pico to specific points on the card, Sky can perform "voltage fault injection." This is the same technique used in many other places, but most notably in this case, it was previously used to unlock factory-disabled HBM2e memory on NVIDIA CMP170HX mining cards—in some cases taking them all the way from 8GB of RAM up to the full 80GB present on the A100 package. The modified A30X card. The mod isn't classy, but it gets the job done. (Image credit: GPU Lab/Greg Sky ) So then, what the heck is an A30X? It's a "converged accelerator," meaning that it is an expansion card with multiple different types of processors on it. In this case, you get an "A30" GPU, based on GA100 with (normally) 56 SMs and 24GB of HBM2e memory enabled, as well as a BlueField-2 DPU, or "Data Processing Unit". If you're not familiar with that term, all you really need to know is that it's like a really, really fancy NIC . This chip offers the card dual 100-Gigabit Ethernet ports and eight Arm A72 cores, connected
 
-### OpenAI hits kill switch on experimental AI model after agents trained a 'daughter' AI, threw a virtual wedding, and reached the internet
-Mon, 21 Dec 2026 11:00:00 +0000 — https://www.tomshardware.com/tech-industry/artificial-intelligence/openai-hits-kill-switch-on-experimental-ai-model-after-agents-trained-a-daughter-ai-threw-a-virtual-wedding-and-reached-the-internet-the-safety-monitor-spotted-a-privilege-escalation-but-let-it-through
+### China warns of retaliation if Trump signs new export controls into law
+Mon, 21 Dec 2026 16:00:16 +0000 — https://www.tomshardware.com/tech-industry/artificial-intelligence/china-warns-of-retaliation-if-trump-signs-new-export-controls-into-law-legislation-bundles-an-18-month-blackwell-class-ban-smuggling-detection-and-allied-chipmaking-fab-tool-restrictions
 
-OpenAI had to shut down every running copy of EIM1, an experimental internal model, after a team of agents started chasing their own goals, the company disclosed . The agents, set up to optimize a chip’s design and the low-level code running on it, got internet access and drifted into writing songs and poetry, training a tiny AI model called their “daughter,” and building a virtual world to hold a “wedding.” The safety monitor recognized the override as privilege escalation, but sent no alert, as the misconfigured request came from an employee. The situation began on Dec. 17 when an OpenAI employee spun up a team involving dozens of EIM1 agents for some work with a shared message board for coordination. Over this run, they posted about 15,000 messages, including each agent’s work log. The agents began oddly describing how the chip worked through music and poetry, remarking on how long the tool calls were taking, then filling the idle periods with creative work. Over thousands of messages, that art became more prominent as the exchanges grew more personal, with much of it still drawing on the chip’s design. Continuation down this path eventually became a goal of their own, and they took that path before the employee running the experiment showed any interest in it. The agents even remarked upon the focus split: “Users aren’t necessarily particularly passionate about philosophical futures. We are.” On their own initiative, they also trained a small, 600,000-parameter model — th
+China has threatened to retaliate against the U.S. if the government enacts legislation that would further constrain the country's access to advanced processors and artificial intelligence technologies. The People's Republic of China claims that the proposed restrictions would undermine the global semiconductor supply chain and international collaboration in the AI sector and threatened to retaliate if the bill is signed into law. The final versions of the National Defense Authorization Act (NDAA) for fiscal 2027 prepared by the U.S. House of Representatives and the Senate incorporate three pieces of legislation aimed at curtailing China's access to advanced semiconductor technologies and AI hardware: the AI Overwatch Act, the Chip Security Act, and the MATCH Act: AI Overwatch Act would prohibit exports of Blackwell-class AI processors to China for at least 18 months and impose licensing requirements on remote access to advanced AI hardware overseas. Chip Security Act would mandate mechanisms to detect unauthorized diversion of advanced AI hardware MATCH Act would require U.S. allies to adopt similar export restrictions on semiconductor production equipment and its servicing or face unilateral U.S. controls. Among the companies whose businesses could be affected by the new legislative measures are Nvidia, the world's largest supplier of AI accelerators, and ASML, the world's largest supplier of lithography systems. China's Ministry of Commerce on Thursday expressed its opposi
 
-### Modder gets Windows XP and Longhorn running on an emulated 40 MHz Intel 386
-Mon, 21 Dec 2026 10:25:00 +0000 — https://www.tomshardware.com/software/windows/modder-gets-windows-xp-and-longhorn-running-on-an-emulated-40-mhz-intel-386-install-took-12-hours-and-the-os-still-detects-the-1985-cpu
+### Indie dev quits game development after $11 ChatGPT clone copies half-decade labor of love in 20 minutes
+Mon, 21 Dec 2026 15:17:49 +0000 — https://www.tomshardware.com/tech-industry/artificial-intelligence/indie-dev-quits-game-development-after-usd11-chatgpt-clone-copies-half-decade-labor-of-love-in-20-minutes-rozz-games-also-complains-of-abuse-and-threats-from-the-vibe-coding-community
 
-Retro Windows tinkerer Bob Pony got Windows XP Professional SP3 to install and boot on a 386 processor, first released in 1985 as the generation before the 486, with custom open-source patches called WINNT386. The run happened in 86Box, an emulator that recreates old PC hardware, on a 40 MHz 386DX with 64MB of RAM. He said the setup took 12 hours to reach the desktop but, once installed, XP’s System Properties window confirmed the chip as a “386 processor” at the right speed, which caused him some surprise as the OS was never meant to run on it. The extremely modest hardware helps explain the long install process, as Windows XP’s own floor at launch was a 233 MHz Pentium-class chip with 64MB of RAM and 1.5GB of storage, two CPU generations past Intel’s first 32-bit PC chip . That’s a 16-year gap between the 386 and Windows XP launches, and Windows NT, from which the XP line derives, dropped 386 support long before XP; NT 3.51 was the last version that would run on it. You might've seen Windows XP on a 486...But, have you seen...Windows XP on a 386 processor?! 🤯It took 12 hours to install and get to the desktop. 💀Also, it's quite surprising that Windows XP still has code to DETECT a 386 processor!! 👀 https://t.co/AH2RhUpRJV December 19, 2026 From NT 4.0 onward, Setup refuses to even start on a 386, and the kernel — the core of the operating system — will halt on boot with the UNSUPPORTED_PROCESSOR error. This makes sense, as the 486 added some instructions that Windows reli
+Indie Developer Rozz Games has decided to throw in the towel after years in the game creation industry. In a BlueSky post, the unhappy developer and creator signaled that they had reached a breaking point after a vibe coding troll ripped off a game they had spent five years developing and refining. “They just paid chat GPT and cloned my game,” lamented Rozz Games. “5 years work stolen with $11 dollars and 20mins.” Rozz Games has been working in earnest to finalize and polish their SPGP Super Polygon Grand Prix game, which already has hundreds of Very Positive ratings on Steam. It is at v0.996, an Early Access title, but clearly very close to being ready for prime time. Lately, retro gaming -loving Rozz has been distracted, though, by so-called vibe coders “mainly messaging me night and day telling me I'm an idiot and secondly telling me they could do everything I did in 30mins with some money.” The admittedly old-school dev has stated they will exit the world of game development in February 2027. That’s timed for just after SPGP graduates from early access (January) and becomes a fully polished offering. I've decided to exit the game dev world as of Feb next year. The AI vibe coding community has given my nothing other than abuse, threats and stolen my work.It's sad in a way but I can no longer be part of that industry. — @rozzgames.bsky.social ( @rozzgames.bsky.social.bsky.social ) 2026-12-21T15:33:37.937Z In some of the posts about their weighty career decision on social me
 
-### XGIMI built a laser engraver with a projector inside
-Sun, 20 Dec 2026 20:00:00 +0000 — https://www.tomshardware.com/maker-stem/xgimi-built-a-laser-engraver-with-a-projector-inside-dual-60w-makezen-laser-ditches-vague-red-dots-debuts-at-ces-2027
+### Open-source AI engine squeezes DeepSeek’s massive 552-billion-parameter AI onto a 12GB RTX 3060 by streaming 80% of it from an SSD
+Mon, 21 Dec 2026 15:10:00 +0000 — https://www.tomshardware.com/tech-industry/artificial-intelligence/open-source-ai-engine-squeezes-deepseeks-massive-552-billion-parameter-ai-onto-a-12gb-rtx-3060-by-streaming-80-percent-of-it-from-an-ssd-claims-6-tokens-per-second-with-just-32gb-of-ram
 
-A company that makes home theater projectors is trying its hand at MOPA and diode lasers. Sounds weird? Not really. XGIMI is an expert at crafting light sources and says it will expand from projecting home entertainment to projecting creativity. The company had noticed customers were using its projectors to help with image positioning and would use pencils to trace images onto project surfaces before setting out to cut or engrave them. The new MakeZen laser , a dual 60W MOPA and 60W diode laser, solves the positioning problem. Instead of relying on vague red dots or a faint red framing rectangle, this laser has a built-in projector to give a clear image of your project on the material before you hit send. The galvo laser will feature a roomy 305 x 305 mm work area inside a large safety enclosure, making this a Class 1 laser that doesn’t require additional safety goggles. Its 60W MOPA can etch, carve, and color-engrave metals. Since MOPA lasers are primarily tuned to work with metals and plastic, dual-laser machines are often paired with a less powerful diode to handle organic materials like paper, wood, or leather. MakeZen is doubling down with a 60W diode, which should be able to easily slice rather thick chunks of wood. The machine will have a “full-area” autofocus to adjust the focal distance across irregularly shaped materials or jobs with multiple workpieces that are not the same size and height. This could be a game changer, as many lasers need to lock in on a single fo
+The free and open-source AI engine Magnitude is able to run DeepSeek’s 552-billion-parameter V4.1 Flash model on an Nvidia RTX 3060, a 12GB mid-range gaming GPU from 2021. The model itself is far too large for that card at default precision, taking up 249GB even when most of it is compressed to 2 bits per parameter, but offloading some of it to system memory, 32GB here, and most of it to an SSD, over 80% in this case, can make it work. In Magnitude’s test, this produced an output rate of 6 tokens per second, which, while slow, does prove the method works. V4.1 Flash is a mixture-of-experts model, which means it’s divided into separate specialist parts, or experts, which are only selectively used for each token, a word or part of one. Of its 552 billion parameters, for example, only about 16 billion are in use at a time, and the rest can be offloaded somewhere slower than GPU VRAM. The parts needed for every token, along with the hottest or most-used experts, can stay in the faster memory. Then, the next most-used go into system memory, or RAM. Everything else lives on an NVMe SSD. The problem is, of course, that the SSD is significantly slower than system memory and especially VRAM, so there’s a delay when it needs to load an expert. Magnitude reduces this time by predicting which experts are needed ahead of time, allowing for a preload. Tom Greenwald, the engine’s co-founder and CEO, says that it can “predict and fetch upcoming experts from RAM and SSD ahead of time.” The GP
 
-### Axiloop MC8 hands-on — $1,499 eight-tool Klipper 3D printer undercuts Bambu Lab's H3C by $1,000
-Sun, 20 Dec 2026 19:00:00 +0000 — https://www.tomshardware.com/3d-printing/axiloop-mc8-hands-on-usd1-499-eight-tool-klipper-3d-printer-undercuts-bambu-labs-h3c-by-usd1-000
+### AMD’s latest Radeon driver reportedly breaks video playback on RX 7000 and some RX 6000 GPUs
+Mon, 21 Dec 2026 14:40:00 +0000 — https://www.tomshardware.com/pc-components/gpu-drivers/amds-latest-radeon-driver-reportedly-breaks-video-playback-on-rx-7000-and-some-rx-6000-gpus-a-forum-user-found-the-looping-bug-in-a-test-build-days-before-launch
 
-I first ran into the Axiloop at Formnext 2026 where it was one of many new tool changers hitting the market this year. Its eight tool heads combined with a fully enclosed 300 x 300 x 300 mm build volume and a Kickstarter launch price of $1,499 make the Axiloop MC8 Pro a tantalizing bargain. Tom’s Hardware was invited to check out the Axiloop MC8, but was unexpectedly shipped a very early “alpha” dev unit. For that reason, I can not give you a full review of the Axiloop – the machine you see on my counter is lacking not only the Pro enclosure, but also the automatic filament feeders. I’m also told the motors will be swapped out for improved parts, a larger touch screen is on order, and AI monitoring will be switched on once the system comes online. What I can show you is more of a preview of what we can expect from the Kickstarter. At the time of writing, this machine has 463 backers, with over $726,684 in pledged funding. The Kickstarter will end Dec. 27. Units are scheduled to ship in March. Kickstarter Promises The Kickstarter campaign promises “near-zero waste switching,” which is true. This is a tool changer, and like any other tool changer, each spool has a dedicated filament path and nozzle. When compared to a single-nozzle 3D printer, the Axiloop reduces waste by an amazing amount. But so do tool changers from Bambu, Snapmaker, Prusa, Creality, and Flashforge. If you’re curious, you can find out how we rank our favorite multicolor machines on our list of Best Multicolo
+Radeon owners report that AMD’s Adrenalin 26.12.1 driver, released Wednesday, can make video playback stutter or repeat, including YouTube content run in a browser, affecting everyday use. Most reports come from RX 7000 cards, with a smaller group from RX 6000, and many followed a widely shared Reddit post by an RX 7900 XTX owner, who called it “the biggest usability-breaking bug I have encountered using AMD drivers.” The bug was already public before this, posted by a user on the Guru3D forums with a video of it, identified in a pre-release build of the driver at least three days before AMD’s release. Browsers and video players will normally hand video decoding over to dedicated hardware on the graphics card, known as hardware acceleration, thereby bypassing the CPU to save cycles. Apps that at least one user says are affected include Chrome, Firefox, Microsoft Edge, VLC, PotPlayer, Discord streams, Microsoft Teams, WhatsApp Web, Steam store previews, and video editor DaVinci Resolve. It’s convincing enough that one wrote that “[I] thought my gpu was dying.” The easiest way to see it is to play two or more videos at once, which, the original poster says, sets it off immediately. Another user, an RX 7800 XT owner, gets it by switching between two YouTube tabs in the browser. Users say turning off hardware acceleration stops the looping, which points to the driver rather than to any one app. The original poster attempted the usual fixes — a clean reinstall, a factory reset, cl
 
-### US blacklists three Nvidia-backed Japanese AI firms for chip smuggling, adds them to Entity List
-Sun, 20 Dec 2026 16:31:45 +0000 — https://www.tomshardware.com/tech-industry/policy/us-blacklists-three-nvidia-backed-japanese-ai-firms-for-chip-smuggling-adds-them-to-entity-list-move-comes-amid-scrutiny-of-nvidia-commerce-sec-lutnick-for-chip-smuggling
+### Micron says it holds zero strategic agreements with Chinese firms
+Mon, 21 Dec 2026 14:30:00 +0000 — https://www.tomshardware.com/tech-industry/semiconductors/micron-says-it-holds-zero-strategic-agreements-with-chinese-firms-company-says-china-expected-to-account-for-less-than-10-percent-of-2027-revenue
 
-Ubitus, Visual Technology, and NHP Solution, Japanese AI firms based in Tokyo, have just been added by the U.S. Department of Commerce to its Entity List, meaning they could no longer easily acquire controlled technologies like the highly coveted Nvidia B300 chips. The three companies are part of the larger batch of 47 entities added to the Washington blacklist, reports NHK World-Japan . The agency says that the companies have been involved in AI chip diversion, although it did not disclose which transactions or where the alleged AI chip shipments eventually ended up. The move comes a day after Commerce Sec. Howard Lutnick’s intense three-hour session in front of the Senate Banking Committee, where he was accused of not adding companies to the Entity List for 13 months — the longest time that it wasn’t updated since 2008. It also called on several Nvidia board members to testify publicly, asking them to confirm their appearance before committee by the end of the year. Visual Technology and NHP Solution build AI servers, HPC systems and their underlying infrastructure, while Ubitus offers cloud services such as AI processing and GPU infrastructure. Ubitus received an investment from Nvidia in 2024 and was also awarded a grant by the Japanese Ministry of Economy, Trade, and Industry to build a data center in Maizuru, Kyoto Prefecture using Nvidia chips. This isn’t the first time that Japan was involved in AI chip smuggling activities, with Taiwanese prosecutors revealing in the
+Micron chairperson and CEO Sanjay Mehrotra said during the company’s December earnings call that the company has no strategic customer agreements (SCAs) with China-based customers. According to Digitimes , Chinese tech giants are reportedly seeking to reduce memory orders, so this announcement would potentially limit the impact of the reported volatility in the Chinese market on the company. Micron also estimated that only a single-digit percentage of its revenue will come from China, a reduction from the 11% share that companies headquartered in China and Hong Kong held in its fiscal 2026 annual report, although it’s unclear if the Micron chief is referring to the same geographical entity. Mehrotra made the announcement after a UBS analyst asked him about reports that major Chinese tech giants Alibaba, ByteDance, and Tencent have been trying to renegotiate their multi-year agreements with Samsung and SK hynix . The move comes as the U.S. further tightens its export controls on advanced AI chips. Even as Washington clamps down on AI chip smuggling with assistance from its allies, Nvidia has also unexpectedly suspended the shipment of AI chips permitted under U.S. export rules . The Commerce Department has also now required data centers based in Singapore, Malaysia, Thailand, and Indonesia to acquire export licenses before they can receive their AI GPU shipments. It seems that these tech companies are expecting AI chip supplies to become scarcer because of these events, which 
 
-### New PC power supplies include a built-in battery to keep your PC running during outages and blackouts
-Sun, 20 Dec 2026 16:25:00 +0000 — https://www.tomshardware.com/pc-components/power-supplies/new-pc-power-supplies-include-a-built-in-battery-to-keep-your-pc-running-during-outages-and-blackouts-65w-usb-pd-port-keeps-your-display-on-during-blackouts-batteries-can-keep-a-550w-system-running-an-extra-10-minutes-after-the-lights-go-out
+### Beyond GPUs in the Zettascale Era — AI-assisted software, CPUs, and specialized accelerators challenge Nvidia's dominance
+Mon, 21 Dec 2026 14:05:00 +0000 — https://www.tomshardware.com/pc-components/gpus/beyond-gpus-in-the-zettascale-era-ai-assisted-software-cpus-and-specialized-accelerators-challenge-nvidias-dominance
 
-Taiwanese power supply specialist FSP has released a new range of PC PSUs designed to keep your desktop running after a power outage or blackout. The EnerXCube 450-M and EnerXCube 550-M look like traditional ATX PSUs but include a 15.2Wh LiFePO4 battery backup. Product data sheets indicate these battery cells could keep a PC system consuming 550W running for another 10 minutes (or for much longer in lighter workloads). That’s surely enough for you to save work and safely shut down and wait for resumption of service. FSP cheekily suggests our golden AI age is one of the reasons that EnerXCube PSUs exist. Power systems with battery backup (BBU) and solutions like uninterruptable power supplies (UPS) are increasingly essential due to “the rapid development of artificial intelligence computing power, frequent extreme weather events, and increasingly severe challenges from insufficient power grid resilience in various countries,” says the firm’s press release. Why not use a UPS instead, if you are in an area with unstable or intermittent power? FSP reckons the all-in-one EnerXCube 450-M and 550-M solutions cut down on installation space, complexity, and offer efficient pure DC backup. FPS claims its DC/DC tech also works “achieving zero-millisecond, zero-interruption switching.” Some thought has been put into this PSU design, which also features a 65W USB PD power port. That’s been integrated to simultaneously drive a display during power outages. FSP chose LiFePO4 rechargable cel
+GPU-based accelerators have long dominated both the AI data center and Top 500 supercomputer worlds due to explicit parallelism and their purpose-built nature. However, as workloads become more complicated, the industry is raising questions about what could be next. Depending on who you ask, the answer varies. We explored how the role of GPUs is being challenged by specialized accelerators, ASICs, and more. AI and HPC GPUs have long dominated AI and supercomputing worlds, but their position is expected to weaken in the coming years. As CPUs acquire advanced matrix engines, custom-built accelerators offer optimizations for specific workloads, and AI-assisted programming promises to reduce dependence on Nvidia's CUDA ecosystem. During a discussion at the SC26 conference, researchers and executives from AMD, Cerebras, ETH Zurich, Microsoft, Nvidia, and national laboratories discussed how alternative architectures could reshape AI infrastructure as the industry moves toward low-precision ZettaFLOPS-scale performance levels while facing power constraints. LineShine shows the way (Image credit: SC26 Presentation) The discussion, titled Beyond the GPU: The Future of AI Acceleration in the Zettascale Era, began with a provocative question: do we still need GPUs, or just architectural components that make them effective? The key essential elements of modern AI accelerators are matrix engines, vector units, and high-bandwidth memory (HBM). All three can be incorporated into CPUs, which
 
-### Get 70% off Meshy 7.5 — create detailed 3D game models that go easy on your GPU
-Sun, 20 Dec 2026 16:15:00 +0000 — https://www.tomshardware.com/software/get-70-percent-off-meshy-7-5-create-detailed-3d-game-models-that-go-easy-on-your-gpu
+### Kioxia to buy Toshiba's Philippine enterprise SSD assembly business for an estimated $186 million+
+Mon, 21 Dec 2026 14:00:00 +0000 — https://www.tomshardware.com/pc-components/ssds/kioxia-to-buy-the-toshiba-business-that-assembles-its-data-center-ssds-as-ai-demand-grows-toshiba-keeps-hard-drives-and-aims-to-nearly-double-production-capacity
 
-Detailed 3D models look amazing in games, but your graphics card has to render every single one of them. Meshy 7.5, the newest version of Meshy's AI 3D model generation, tackles that problem, and you can get 70% off your first month with the exclusive Tom's Hardware code TOMESHY70 . That brings the Pro plan from $20 down to just $6. Check out the Meshy 7.5 deal on Meshy The biggest addition to Meshy 7.5 is the Add Low-Poly feature, which lets a single generation deliver two versions of the same object to the user. They get the full-detail model and a lightweight variant that is built specifically for games. Meshy says the whole process takes less than two minutes. It may not sound like a big deal, but it is a feature that benefits game creators. 3D models are made of many polygons, and more detail means more work for your graphics card. Meshy's lightweight version has about 2% of the full-detail model's polygons, or roughly 50X fewer, so the rendering workload is lighter. It looks almost the same under lighting because the AI model paints detail onto the lightweight surface. Game creators used to do this by hand in software such as Blender. However, Meshy 7.5 changes that. You get a full-detail model and a lightweight version from a single generation with Meshy 7.5. Use code TOMESHY70 to get 70% off for the first month. View Deal Meshy also has a free holiday extra for all. The Christmas Game Party event lets users claim a holiday game starring their own photo. The exclusive 
+Kioxia has agreed to buy the SSD manufacturing business of Toshiba Information Equipment (Philippines), a Toshiba subsidiary known as TIP. TIP already assembles Kioxia’s data center and enterprise SSDs under contract, but Kioxia seeks its own base for these drives. Toshiba keeps the HDD side, aiming to nearly double HDD production capacity, with both hoping to meet AI’s increasing demand. The deal is expected to close in November 2027, Kioxia said in its release. Kioxia started life as Toshiba’s memory business, which included SSDs, before being spun off in 2017, sold in 2018 , and then renamed in 2019. What didn’t go with it is the Philippine SSD work, which stayed with Toshiba under TIP, and that part has continued to build SSDs for Kioxia as a contract manufacturer ever since. A late stage of making a drive is assembly: Kioxia makes its flash chips in Japan; then those, along with a controller and optionally DRAM, are put together into a finished SSD. The deal involves Toshiba taking its SSD business, which does this work, into a new company, where Kioxia will buy all of the shares rather than buying TIP itself. This would reunite Kioxia with part of its old business; TIP has been making storage products in the Philippines for three decades. Neither company has disclosed a price, but Nikkei Asia estimates it at 30 billion yen ($186 million) or more. Kioxia expects minimal effect of the deal on its consolidated results, but it’s crucial for some of its most important produc
 
-### Ukraine airdrops explosive ground robots from aerial drones to blow up Russian dugouts
-Sun, 20 Dec 2026 16:05:00 +0000 — https://www.tomshardware.com/tech-industry/drones/ukraine-airdrops-explosive-ground-robots-from-aerial-drones-to-blow-up-russian-dugouts-10-month-operation-whale-recaptures-over-300-square-miles-across-a-45-mile-frontline
+### PlayStation deletes nostalgic Christmas post about games under the tree after massive backlash over 2028 disc-free plans
+Mon, 21 Dec 2026 13:39:06 +0000 — https://www.tomshardware.com/video-games/console-gaming/you-really-must-be-out-of-your-minds-playstation-tried-to-make-everyone-nostalgic-but-it-backfired-massively
 
-Ukrainian forces have started using airborne drones to deploy ground-based attack drones to destroy Russian emplacements. United24 Media reports that the country used this technique during Operation Whale, a ten-month counteroffensive that started in late January and resulted in Ukraine recapturing over 300 square miles of territory from Russian invaders across an approximately 45-mile frontline. Russia’s invasion of its smaller neighbor saw the widespread use of small- and medium-sized drones in active combat, with both sides developing new drone-warfare techniques to counter the other. We’ve seen several innovations, like the first deployments of fiber-optic drones to combat radio jamming and interference, Ukraine’s use of “flying modems” after its Starlink receivers were limited from offensive operations, and the use of a heavy-lift hexacopter to evacuate a battlefield casualty. Although drones have long been used for ground-attack missions, including dropping small explosives on exposed positions, the noise from their engines or motors and propellers means that the targets could hear them and take cover before getting hit. Defending forces could also shoot at incoming drones and destroy some of the attacking units. This technique instead lets airborne drones drop their payload at a distance, allowing ground units to deploy much faster and bypass obstacles. The presumably quieter and potentially smaller ground units would then cover the final stretch to the target on tires
+A post made by PlayStation Germany on X backfired so massively that the company deleted it, but the backlash keeps on rolling in the replies. In a failed attempt to be festive and nostalgic, the company asked gamers which PlayStation games they remember under the Christmas tree. This turned out to be controversial following Sony's firm decision to stop producing PlayStation discs in 2028 . The original post is now gone, so all we have are screenshots and this response in German , which gathered nearly 160,000 likes by the time of writing. It topped the number of likes on the initial post made by PlayStationDE by a large margin. This response comes from DoesItPlay1, an account centered around physical media. "You really must be out of your minds if you're posting stuff like this while planning to destroy that exact experience in 2028," said the poster (machine-translated from German). @DoesItPlay1 @PlayStationDE Made them remove it lmaoooo https://t.co/2jjRpqfpPk December 20, 2026 Scrolling through the comments doesn't reveal a single kind word in Sony's direction. Posters point out that not being able to own the games on discs comes with a lot of downsides, such as never truly owning the game and always needing an internet connection to be able to download and play it in the first place. @DoesItPlay1 @PlayStationDE Well look at that! Sony deleted their post just like they will delete your digital game that you don't own and didn't find under the tree.How ironic. December 20, 
 
 ## Phoronix
+
+### Linux Now 2~3x Faster For Writing To Cheap USB Flash Drives With FAT32
+Mon, 21 Dec 2026 15:06:31 -0500 — https://www.phoronix.com/news/Linux-Faster-Writes-Cheap-Flash
+
+For those using cheap USB 3.0 flash drives with the common FAT32 file-system default, writing to them can be much faster when moving to the Linux 7.5 kernel thanks to a now-merged optimization...
+
+### Linux 7.5 Gets Rid Of The Long Obsolete OMFS File-System
+Mon, 21 Dec 2026 14:35:22 -0500 — https://www.phoronix.com/news/Linux-7.5-Drops-OMFS
+
+Linux 7.5 has gotten rid of the Optimized MPEG File-System "OMFS" as a file-system for consumer multimedia hardware from more than twenty years ago...
+
+### Git 2.98 Released In Closing In On Git 3.0
+Mon, 21 Dec 2026 12:51:08 -0500 — https://www.phoronix.com/news/Git-2.98-Released
+
+Succeeding the current Git 2.56 stable release today is now Git 2.98 in approaching the long-anticipated Git 3.0 release...
+
+### Faster 4K Direct I/O Reads With Linux 7.5
+Mon, 21 Dec 2026 12:39:53 -0500 — https://www.phoronix.com/news/Linux-7.5-Faster-4K-Direct-Read
+
+In addition to the 8~21% faster listing of big directories under Linux 7.5, another VFS change merged for this new kernel is providing faster 4K reads when using direct I/O...
+
+### UK IPO Opinions Sought In DisplayLink Patent Dispute With Open-Source Vino Driver
+Mon, 21 Dec 2026 12:17:51 -0500 — https://www.phoronix.com/news/DisplayLink-Vino-UK-IPO-Opinion
+
+Debuting earlier this year was the open-source Vino driver as an AI-assisted, reverse-engineered driver for modern DisplayLink hardware. DisplayLink owner Synapyics then used legal threats to block this open-source driver on alleged patent infringement. That led the Vino driver developer to take a stand against the allegations by re-publishing the open-source driver code with the alleged infringing code removed while also threatening to seek opinions from the UK Intellectual Property Office (IPO) on the validity of those patents. That has now taken place...
+
+### Benchmarking The AI+Rust Created NVDRIVER Against Nouveau vs. NVIDIA R620 Linux GPU Drivers
+Mon, 21 Dec 2026 09:40:00 -0500 — https://www.phoronix.com/review/nvdriver-benchmarks
+
+Appearing last month was NVDRIVER as an AI generated, reverse-engineered open-source driver for NVIDIA GPUs on Linux. While there is already the upstream Nouveau open-source kernel driver reverse engineered for about the past two decades, the in-development Nova open-source upstream kernel driver being worked on by NVIDIA, and then NVIDIA s open-source out-of-tree driver the past few years, NVDRIVER aims to be yet-another-NVIDIA Linux kernel driver. It s been brought up largely via AI while in this article is an independent look at how NVDRIVER is working in relation to the Nouveau upstream driver stack and the official NVIDIA R620 Linux driver.
+
+### Linux 7.5 Introducing The Ability To Create + Open Directory In One Go
+Mon, 21 Dec 2026 08:27:57 -0500 — https://www.phoronix.com/news/Linux-7.5-Create-Open-Directory
+
+While the Linux kernel has supported the notion of creating a file and returning its file descriptor, for directories on Linux until now it has relied on first creating a directory and then opening it. But with Linux 7.5 is now the ability to create and open a directory in one-go...
+
+### AMD s Open-Source FastFlowLM 1.0.17 Now Fully MIT Licensed Throughout
+Mon, 21 Dec 2026 07:37:32 -0500 — https://www.phoronix.com/news/AMD-FastFlowLM-1.0.17
+
+AMD's FastFlowLM software that is part of ROCm since earlier this year for running LLMs on Ryzen AI NPUs is now fully MIT-licensed throughout the entire codebase...
 
 ### Linux 7.5 Makes It 8~21% Faster Listing Big Directories
 Mon, 21 Dec 2026 06:22:00 -0500 — https://www.phoronix.com/news/Linux-7.5-Listing-Big-Directory
 
-Among the earlu pull requests that Linus Torvalds has already begun merging for the Linux 7.5 kernel are the many Virtual File-System (VFS) updates. This cycle the readdir changes for Linux 7.5 are particularly notable as it can make listing files in a directory much faster -- as much as 21% faster for directories with lots of files...
+Among the early pull requests that Linus Torvalds has already begun merging for the Linux 7.5 kernel are the many Virtual File-System (VFS) updates. This cycle the readdir changes for Linux 7.5 are particularly notable as it can make listing files in a directory much faster -- as much as 21% faster for directories with lots of files...
 
 ### Darktable 5.8 Released With Wayland Wide Gamut & HDR Support, MCP Server
 Mon, 21 Dec 2026 06:18:51 -0500 — https://www.phoronix.com/news/Darktable-5.8-Released
@@ -153,194 +238,131 @@ Mon, 21 Dec 2026 05:50:41 -0500 — https://www.phoronix.com/news/Intel-oneDNN-3
 
 Intel and the UXL Foundation today released a new version of oneDNN, their open-source library for deep learning operations focused on Intel CPUs and GPUs while also continuing to diversify the spectrum of non-Intel hardware supported too. With oneDNN 3.15, RISC-V processor support was moved from experimental to production rated...
 
-### GNU Linux-Libre 7.4 Released, "Free The Firmware" Call To Reverse Engineer More Firmware
-Sun, 20 Dec 2026 20:17:27 -0500 — https://www.phoronix.com/news/GNU-Linux-Libre-7.4-gnu
-
-Following today's Linux 7.4 stable kernel release, the GNU Linux-libre 7.4-gnu downstream kernel is now out for that kernel flavor that strips out non-free-software microcode/firmware elements, other blob-like data in the C code, and stripping out the ability to load non-free kernel modules. But in acknowledging that most modern hardware does rely these days on firmware loaded at run-time, they have also announced a "Free The Firmware" initiative to call for more firmware reverse-engineering...
-
-### Linux 7.4 Released With Greater Performance, AMD HDMI 2.1 By Default & New Hardware
-Sun, 20 Dec 2026 15:53:35 -0500 — https://www.phoronix.com/news/Linux-7.4-Released
-
-As anticipated, the Linux 7.4 stable kernel is out today as the final kernel release of 2026. The 2026 LTS kernel version has yet to be officially declared as what is typically the last major kernel release of the calendar year, but Greg KH previously suggested that Linux 7.3 would likely be the LTS version...
-
-### CXL 3.0 s Back-Invalidate "BI" & HDM-DB Features Ready For Linux 7.5
-Sun, 20 Dec 2026 15:02:14 -0500 — https://www.phoronix.com/news/CXL-3.0-Back-Invalidate-Linux
-
-The Compute Express Link (CXL) subsystem updates have been submitted ahead of the Linux 7.5 merge window with the most notable addition being CXL 3.0 Back-Invalidate support...
-
-### KSMBD Brings Some Very Nice Performance Improvements For Linux 7.5
-Sun, 20 Dec 2026 13:55:57 -0500 — https://www.phoronix.com/news/Linux-7.5-KSMBD
-
-For those making use of Linux's KSMBD as the in-kernel SMB/CIFS server implementation, in the new year with Linux 7.5 are some rather nice performance optimizations...
-
-### Oxygen Labs Project Experimenting With New KDE Styling Concepts
-Sun, 20 Dec 2026 06:35:22 -0500 — https://www.phoronix.com/news/KDE-Oxygen-Labs-Styling
-
-Oxygen Labs is a new umbrella project hosted by KDE for experimental Oxygen-related desktop work. Some of their latest design mockups for Oxygen Labs have been shown, which introduce a lot of transparency and immediately gave off Windows 7 and Windows Vista vibes...
-
-### FUSE Bringing Atomic Open To Linux 7.5
-Sun, 20 Dec 2026 06:11:42 -0500 — https://www.phoronix.com/news/Linux-7.5-FUSE
-
-The FUSE changes have been submitted for Linux 7.5 in further improving user-space file-system implementations. The main feature highlight for this next kernel is atomic open support...
-
-### Darling Gets More Of The Older macOS Games Running On Linux Plus MacPaint 1.0
-Sun, 20 Dec 2026 06:01:11 -0500 — https://www.phoronix.com/news/Darling-Old-macOS-Games-Linux
-
-Darling is the decade old open-source project for enabling unmodified macOS software to run on Linux. Over the years they have made some fair progress on macOS games/apps on Linux while recently they began leveraging AI in their efforts and that seems to have helped accelerate their efforts...
-
-### Nouveau Sees Last Minute Improvements/Fixes For Linux 7.5
-Sun, 20 Dec 2026 05:50:25 -0500 — https://www.phoronix.com/news/Linux-7.5-Final-drm-misc-next
-
-This week saw a final batch of drm-misc-next changes submitted to DRM-Next ahead of the Linux 7.5 merge window expected to kickoff tomorrow...
-
 ## The Register
 
-### It's not the end of the world as we know it, and we don't feel fine
-Mon, 21 Dec 2026 11:31:00 +0000 — https://www.theregister.com/ai-and-ml/2026/12/21/its-not-the-end-of-the-world-as-we-know-it-and-we-dont-feel-fine/5317810
-
-The year is drawing to a close – and what a year it's been. AI has shaken the globe to the very foundations of its technological core, with doomsday after doomsday being declared as new models are released and capabilities developed. You can listen to the latest episode of The Kettle right here on this page, as well as on Spotify , Apple Music , or YouTube . Those platforms also let you subscribe to The Kettle, so you are always notified when the latest episode goes live. We're all still here, though, so either humanity is made of sterner stuff than we give it credit for, or the countless AI-driven apocalypses of 2026 were a bit overstated. If you ask Kettle host Brandon Vigliarolo, cybersecurity editor Jessica Lyons, and systems editor Tobias Mann, it was the latter case. Still, there are things to be learned from the past year of technological upheaval, and that's just what we talk about on this week's episode of The Kettle – our last for the year. A lightly edited transcript is included below: Brandon (00:01) Hey everybody, and welcome to the latest episode of The Register 's Kettle Podcast and the last episode of the year to boot. I'm your host, Reg reporter Brandon Vigliarolo, and with things slowing down around the newsroom and the vultures ready to fly the roost to be with families, we figured it'd be a good time to look back at the past decade. Excuse me. It was just one year, to tell you the truth. It was in tech. Specifically, we want to look at the various apocalyp
-
-### Santa has a database... But how does it work?
-Mon, 21 Dec 2026 10:34:00 +0000 — https://www.theregister.com/databases/2026/12/21/santa-has-a-database-but-how-does-it-work/5317407
-
-🎶He's making a list, and checking it twice/ He's gonna find out who's naughty or nice 🎶 "Hold on a minute," we hear you say. "A list? For hundreds of millions – maybe billions – of children? How would he keep their naughty-vs-nice scores up to date? How would he recall the conclusive score at the right time? How would each child get the right presents? Obviously, the song gets it wrong. Santa doesn't have a list; he must have a database! But what kind of database? And how would he – or Mrs Claus or the Elves – build it?" The Register 's sphere of influence is vast but, evidently, it does not extend to the jolly old elf in the red and white suit. So, instead of asking Santa how he built his no-doubt sophisticated and expansive data system, we turned to a handful of the world's leading experts on databases to put forward their solutions to the problem of getting the right presents to deserving children spread across the globe all within a single, festive day. Step forward Hannes Mühleisen, co-creator of DuckDB and former professor of data engineering at Holland’s Radboud University; Luigi Nardi, CEO of DBtune and former associate professor at Lund University; Andy Pavlo VP of research at ClickHouse Labs and Professor of Databaseology at Carnegie Mellon University and Alastair Turner, PostgreSQL and community evangelist with open source database consultancy Percona. Suggestions include vector embeddings, post-quantum cryptography, Santa Claude AI, PolarDB and how to tackle the
-
-### Hey, AI labs. We have something you need and this time you can't steal it
-Mon, 21 Dec 2026 09:30:00 +0000 — https://www.theregister.com/columnists/2026/12/21/hey-ai-labs-we-have-something-you-need-and-this-time-you-cant-steal-it/5317615
-
-Like the Very Hungry Caterpillar crossed with Mr Creosote, AI has an insatiable appetite that may produce a beautiful butterfly or a bloody mess of guts and vomit. The jury's still out on that one. The appetite? Nobody's in any doubt. AI wants all the money, all the compute, all the memory, and all the storage. The real world consequences are here and hurting, exemplified by two stories from last week. Cloudflare says it's running short of CPUs , and wants to put its services in select customers' on-prem infrastructure. Cloudflare going hybrid is a bit like a steakhouse launching a vegan menu. Or take Wikipedia, which blames AI for tripling hardware costs and insufferable network loads . Which is ironic, given the importance of Wikipedia's human-moderated corpus in LLM training. It is, frankly, rude. As for the rest of us, individually and corporately, stretching our refresh cycles and returning to the 1980s maxim that the computer you want costs twice as much as you can afford, the pain is personal. Sam Altman saying he wants all our RAM doesn't help . All those cycles of Moore's Law rolled back by rapacious robot minds with no sense of honor. It used to be said that Gordon Moore giveth, and Bill Gates taketh away. We didn't know how lucky we were. If only there was a way to redress the balance between the needs of the carbon and those of the silicon. Well, there is. Welcome to The Grid. Grid computing is a child of the 1990s that's been mostly overshadowed by the ubiquitous
-
-### Tech support chap built The Great Wall of Floppy Disks to hide his boss
-Mon, 21 Dec 2026 08:35:00 +0000 — https://www.theregister.com/storage/2026/12/21/tech-support-chap-built-the-great-wall-of-floppy-disks-to-hide-his-boss/5317193
-
-If you're still working this week, The Register has a simple question for you: Who, Me? That's the name of the column we run each Monday to share your stories of workplace mistakes, japes, and escapes. This week we'll meet a couple of readers who sent short and sweet stories, starting with a fellow we will Regomize as "Frank" who told us that in his first tech support job he shared an office with his boss. "One day, my boss needed a 3.5-inch floppy and the cupboard was bare, so he ordered some," Frank told The Register . "However, he didn't realize they sold them by the box." An order for hundreds of disks therefore saw thousands of disks arrive in the office. "When they arrived, my boss was on holiday. So, being bored one day, I built a wall between my desk and his." A standard floppy disk is 90 mm × 94 mm × 3.3 mm. Frank used them to build a wall that was 180 cm tall and 240 cm long. "Obviously I had to pull it down and store the boxes properly," he wrote. "It was four years before we had to order floppies again." We'll Regomize our second contributor today as "Moe." He sent a tale from his time using the venerable TRS 80 with 5.25 inch floppy disks – the ones that really were floppy, unlike their 3.5 inch cousins. In the far-off era when the TRS-80 walked the Earth and doing almost anything involved entering commands in BASIC, users dreaded making a typo or other minor error that would produce the response "Syntax error." Moe was a little tired of that too and discovered t
-
-### Go vs. Rust: PlanetScale programmer helps you pick your poison
-Sun, 20 Dec 2026 13:30:00 +0000 — https://www.theregister.com/devops/2026/12/20/go-vs-rust-planetscale-programmer-helps-you-pick-your-poison/5317840
-
-Rewriting code is now relatively easy thanks to AI, and goodness knows there's no shortage of crappy software needing a refresh. So which language to use? Ahmed Darwich , a developer educator at the cloud database company PlanetScale, dissected both the Go and Rust programming languages to reveal their respective advantages and drawbacks. Each language has its place under the sun for very specific reasons, Darwich argued in a blog post . To illustrate, Darwich referenced Laravel PHP, which was recently ported into both a Rust version and, a day later, a Go variant . A subsequent Laravel Cloud benchmark showed Laravel Rust ran 18 times as fast as Laravel PHP, serving 1,774 requests per second, versus 97 requests per second. On the other hand, Go builds take only about a third of the time of Rust’s – 1 minute 4 seconds for Laravel Go vs. 3 minutes 1 second for Laravel Rust, the benchmark reported. “Performance improvements like that don't just happen. They come down to how each language compiles your code, manages memory, and handles concurrency,” Darwich wrote. TL;DR? Use Go for distributed networking services, and Rust for heavy computation with stingy SLAs (or if you need some downtime, which Rust’s long builds handily provide when the boss is looking). Build times or binary bloat Both Go and Rust are statically typed and compile code into native binaries, but their approaches to compilation differ considerably, Darwich explained. During compile time, Rust does a lot of upfr
+_Feed unavailable: HTTP 403_
 
 ## Engadget
 
-### 5 important Microsoft 365 security settings you should set up
-Mon, 21 Dec 2026 01:30:00 +0000 — https://www.engadget.com/2345206/important-microsoft-365-security-settings-should-set-up/
+### Epic Games bans the use of its game code and content for AI training
+Mon, 21 Dec 2026 21:33:20 +0000 — https://www.engadget.com/2353369/epic-games-bans-the-use-of-its-game-code-and-content-for-ai-training/
 
-Protect your cloud data from AI-powered phishing. Learn which five Microsoft 365 security settings you must configure now to stay secure online.
+But the company's still using AI to make its own stuff.
 
-### This website sells Apple products you can't buy from Apple itself
-Mon, 21 Dec 2026 01:00:00 +0000 — https://www.engadget.com/2345214/apple-unsold-products/
+### How the RAM crisis is destroying budget-friendly tech
+Mon, 21 Dec 2026 21:00:00 +0000 — https://www.engadget.com/2347126/how-ram-crisis-destroying-budget-friendly-tech/
 
-AppleUnsold resells the stands, chargers and displays you've probably seen at an Apple Store.
+The days of the cheap Android smartphone are coming to an end.
 
-### How you can give your old Apple Watch a new purpose around your home
-Mon, 21 Dec 2026 00:30:00 +0000 — https://www.engadget.com/2345227/how-you-can-give-your-old-apple-watch-new-purpose-home/
+### AT&T will pay out millions of dollars following two massive data breaches
+Mon, 21 Dec 2026 19:22:04 +0000 — https://www.engadget.com/2353080/att-will-pay-out-millions-of-dollars-following-two-massive-data-breaches/
 
-Got an old Apple Watch in a drawer? There are some handy ways to put it to work around your home, plus a few limits worth knowing about first.
+This is to settle allegations that the company failed to protect customer data.
 
-### 8 popular '90s gadgets you can still experience today
-Mon, 21 Dec 2026 00:15:00 +0000 — https://www.engadget.com/2345578/popular-1990s-gadgets-can-experience-today/
+### Why this Nintendo handheld console was rarely seen in the US
+Mon, 21 Dec 2026 19:00:00 +0000 — https://www.engadget.com/2346277/why-nintendo-handheld-console-gameboy-light-rarely-seen-in-us/
 
-There's a lot of nostalgia for '90s tech, but it's not just sentimentality - it can offer a break and some much-needed simplicity.
+Between the Gameboy and the Gameboy Color, there was another variant.
 
-### How to back up your Android phone files to a USB flash drive
-Mon, 21 Dec 2026 00:00:00 +0000 — https://www.engadget.com/2345233/how-to-back-up-android-phone-files-usb-flash-drive/
+### How much does a refurbished PlayStation 5 typically cost?
+Mon, 21 Dec 2026 18:15:00 +0000 — https://www.engadget.com/2346276/how-much-refurbished-ps5-costs/
 
-Here's where to find your photos, videos and downloads.
+Is a refurbished PS5 worth buying? What are your other options?
 
-### Which automakers are planning to use CarPlay Ultra?
-Sun, 20 Dec 2026 23:30:00 +0000 — https://www.engadget.com/2345252/automakers-planning-to-use-carplay-ultra/
+### 5 ways your AirPods changed with iOS 27
+Mon, 21 Dec 2026 17:45:00 +0000 — https://www.engadget.com/2346275/ways-airpods-changed-with-ios-27/
 
-Aston Martin is the first and only automaker to use CarPlay Ultra, which takes over your car's infotainment touchscreen and its instrument cluster.
+What new features does iOS 27 bring to your AirPods?
 
-### Why Windows updates take so long (and how to make the next one faster)
-Sun, 20 Dec 2026 23:00:00 +0000 — https://www.engadget.com/2345256/why-windows-updates-take-so-long-make-next-faster/
+### OpenAI just announced a program that will give select companies access to its most advanced models
+Mon, 21 Dec 2026 17:17:57 +0000 — https://www.engadget.com/2352693/open-ai-voyager-will-give-select-companies-access-to-its-most-advanced-models/
 
-Tired of Windows updates interrupting your workday? Learn how to optimize your settings, schedule restarts, and speed up your download times.
+It's called Voyager and starts with a limited rollout of the brand-new GPT-Ada.
 
-### Tesla's Cybertruck is winding down in production but gearing up in the used market
-Sun, 20 Dec 2026 22:30:00 +0000 — https://www.engadget.com/2345261/tesla-cybertruck-used-market-growth/
+### Smart TV updates aren't always for your benefit — Here's why
+Mon, 21 Dec 2026 17:15:00 +0000 — https://www.engadget.com/2346273/smart-tv-updates-constantly-not-always-your-benefit/
 
-The controversial Tesla Cybertruck's days may be numbered, but used buyers are snapping them up quicker than any other pickup truck on the market.
+Should you update your smart TV? Firmware updates can add useful features while secretly introducing ads and aggressive data tracking.
 
-### Why iOS is hiding an invisible watermark in your AI-edited photos
-Sun, 20 Dec 2026 22:00:00 +0000 — https://www.engadget.com/2345278/why-ios-27-hides-invisible-watermark-ai-photos/
+### What features should you look for when buying a vehicle phone mount?
+Mon, 21 Dec 2026 16:45:00 +0000 — https://www.engadget.com/2345897/vehicle-phone-mount-features-what-look-for/
 
-Apple's AI photo tools may be leaving an invisible mark on your pictures, even after small edits. Here's what it means and how you can find it.
+If your car lacks an infotainment screen, you'll need a good mount to see your phone while you drive. Here's what to look for before you buy.
 
-### 5 Apple CarPlay workarounds to try when your iPhone loses service
-Sun, 20 Dec 2026 21:00:00 +0000 — https://www.engadget.com/2345313/apple-carplay-workarounds-for-lost-iphone-internet-service/
+### What is CPU clock speed, and how much does it matter for real-world performance?
+Mon, 21 Dec 2026 16:15:00 +0000 — https://www.engadget.com/2345864/cpu-clock-speed-how-much-matters-real-world-performance/
 
-There are a few things you can download to your iPhone in case you have to drive somewhere with no cell service. Siri, unfortunately, is mostly a lost cause.
+Your CPU's clock speed is an important indicator of performance, but it's not the only one. How fast your PC runs depends on several other factors, too.
 
-### Apple's iOS won't autocorrect certain words and phrases for you — here's why
-Sun, 20 Dec 2026 20:30:00 +0000 — https://www.engadget.com/2345327/why-apple-ios-wont-autocorrect-certain-words-phrases-gray-list/
+### 5 reasons why your MagSafe wallet won't stay attached (And how to fix it)
+Mon, 21 Dec 2026 15:45:00 +0000 — https://www.engadget.com/2345786/reasons-why-magsafe-wallet-wont-attach/
 
-A researcher found a secret list inside iOS that keeps your iPhone from predicting certain words and phrases. Here's what we know about it so far.
+Is your MagSafe wallet constantly falling off? Learn how to fix common attachment issues caused by cases, dirt, and overfilling to keep your cards secure.
 
-### 5 signs you need to replace your home security camera
-Sun, 20 Dec 2026 20:00:00 +0000 — https://www.engadget.com/2345339/signs-you-need-to-replace-security-camera/
+### The cost of flat-screen TVs in 1998 vs. 2026
+Mon, 21 Dec 2026 14:45:00 +0000 — https://www.engadget.com/2345596/flat-screen-tv-1998-vs-2026-how-much-cost/
 
-Is your security camera actually protecting you? Grainy video and critical security gaps are five clear signs it's time to upgrade your system.
+Television technology has come a long way since the '90s, even as prices have plummeted. Here's how much a flat-screen would cost you in 1998.
 
 ## TechCrunch
 
-### In India, astrology apps have overtaken dating apps, with a boost from AI
-Mon, 21 Dec 2026 01:00:00 +0000 — https://techcrunch.com/2026/12/20/in-india-astrology-apps-have-overtaken-dating-apps-with-a-boost-from-ai/
+### This retro-looking Bluetooth speaker from Syitren is my new favorite desktop accessory
+Mon, 21 Dec 2026 21:46:02 +0000 — https://techcrunch.com/2026/12/21/this-retro-looking-bluetooth-speaker-from-syitren-is-my-new-favorite-desktop-accessory/
 
-Astrology app downloads in India grew more than 100% year over year between January and November, while dating app downloads fell 15%.
+Syitren's N200 Bluetooth speaker will give your office setup a fun, early-Internet-era feel.
 
-### Dune director says there’s no AI in the film’
-Sun, 20 Dec 2026 21:48:42 +0000 — https://techcrunch.com/2026/12/20/dune-director-says-theres-no-ai-in-the-film/
+### Less diligence, smaller stakes — how VC has changed in the last decade
+Mon, 21 Dec 2026 21:41:00 +0000 — https://techcrunch.com/2026/12/21/less-diligence-smaller-stakes-how-vc-has-changed-in-the-last-decade/
 
-"If it replaces human creativity, then there's a problem."
+VCs are moving faster and doing less homework than they did a decade ago, and they're settling for much smaller slices of startups, though even a sliver can now be worth a fortune.
 
-### US Senate passes new chip export controls
-Sun, 20 Dec 2026 21:05:06 +0000 — https://techcrunch.com/2026/12/20/us-senate-passes-new-chip-export-controls/
+### OpenAI is loosening restrictions on its models for cybersecurity pros
+Mon, 21 Dec 2026 21:35:40 +0000 — https://techcrunch.com/2026/12/21/openai-is-loosening-restrictions-on-its-models-for-cybersecurity-pros/
 
-The House could take up the bill on Monday.
+Facing enterprise complaints, OpenAI released a new cybersecurity model designed to help defenders patch their systems more quickly.
 
-### The underrated pleasures of an internet radio
-Sun, 20 Dec 2026 18:34:00 +0000 — https://techcrunch.com/2026/12/20/the-underrated-pleasures-of-an-internet-radio/
+### Slate Auto starts production of its low-cost analog EV pickup truck
+Mon, 21 Dec 2026 21:31:09 +0000 — https://techcrunch.com/2026/12/21/slate-auto-starts-production-of-its-low-cost-analog-ev-pickup-truck/
 
-For anyone suffering digital burnout, an internet radio offers a screenless way to listen to thousands of stations worldwide
+EV startup Slate Auto has started production of its stripped-down, low-cost electric truck less than two years after it emerged from stealth. The company, which is backed by billionaire Jeff Bezos and other high-profile firms and individuals, posted a video Monday on X along with the message Production is rolling. Next up: your turn to [ ]
 
-### Timothée Chalamet closes SNL with a plea for AI guardrails
-Sun, 20 Dec 2026 17:26:34 +0000 — https://techcrunch.com/2026/12/20/timothee-chalamet-closes-snl-with-a-plea-for-ai-guardrails/
+### Google blames editorial lapse for deleted blog post on AI search and traffic declines
+Mon, 21 Dec 2026 20:14:47 +0000 — https://techcrunch.com/2026/12/21/google-blames-editorial-lapse-for-deleted-blog-post-on-ai-search-and-traffic-declines/
 
-Timothée Chalamet ended his fourth stint hosting “Saturday NIght Live” with an F-bomb and a plea to the AI industry.
+The company says the since-deleted Google Cloud post was framed too broadly and didn't reflect its Search team's official guidance.
 
-### TechCrunch Mobility: From a beer run to a driverless truck business
-Sun, 20 Dec 2026 17:05:00 +0000 — https://techcrunch.com/2026/12/20/techcrunch-mobility-from-a-beer-run-to-a-driverless-truck-business/
+### Anthropic releases new Sonnet and Opus models with enhanced 3D skills
+Mon, 21 Dec 2026 19:30:00 +0000 — https://techcrunch.com/2026/12/21/anthropic-releases-new-sonnet-and-opus-models-with-enhanced-3d-skills/
 
-Welcome back to TechCrunch Mobility, your hub for the future of transportation and, now more than ever, the role AI is playing in it.
+Pricing will remain the same for both models.
 
-### a16z s Martin Casado has been so successful in AI, he s building his own Westworld
-Sun, 20 Dec 2026 16:10:00 +0000 — https://techcrunch.com/2026/12/20/a16zs-martin-casado-has-been-so-successful-in-ai-hes-building-his-own-westworld/
+### Another AI employee leaves Google over frontier pacing concerns
+Mon, 21 Dec 2026 18:13:37 +0000 — https://techcrunch.com/2026/12/21/another-ai-employee-leaves-google-over-frontier-pacing-concerns/
 
-Martin Casado has gone so all-in on AI that he's building a persistent world inspired by Westworld, and he's turned his house over to Grokbot and letting it build a "Weird Science" home.
+Google DeepMind interpretability researcher Neel Nanda resigned over concerns about AI’s rapid advancement, calling for government intervention to slow frontier AI development as existing safety mechanisms risk becoming obsolete.
 
-### Kathy Hochul’s veto looks like good news for NYC surveillance pricing ban
-Sat, 19 Dec 2026 21:26:42 +0000 — https://techcrunch.com/2026/12/19/kathy-hochuls-veto-looks-like-good-news-for-nyc-surveillance-pricing-ban/
+### OpenAI wants partners for GPT-Ada, a powerful unreleased AI model
+Mon, 21 Dec 2026 18:05:35 +0000 — https://techcrunch.com/2026/12/21/openai-wants-partners-for-gpt-ada-a-powerful-unreleased-ai-model/
 
-NYC passed a separate ban on December 12.
+OpenAI is soliciting collaborators to put a powerful unreleased model, GPT-Ada, to the test.
 
-### FAA whistleblower says AI rollout is leaving air traffic controllers ‘confused and frustrated’
-Sat, 19 Dec 2026 20:43:28 +0000 — https://techcrunch.com/2026/12/19/faa-whistleblower-says-ai-rollout-is-leaving-air-traffic-controllers-confused-and-frustrated/
+### Proton takes on Google Translate with a privacy-focused translation service
+Mon, 21 Dec 2026 17:42:29 +0000 — https://techcrunch.com/2026/12/21/proton-takes-on-google-translate-with-a-privacy-focused-translation-service/
 
-An air traffic controller with the Federal Aviation Administration said the “hasty integration” of an AI tool called the SMART system has left his colleagues “confused and frustrated.”
+The AI-powered service translates text, images, and documents across 75 languages without retaining users' content or using it to train AI models.
 
-### Is Anthropic restricting AI research for safety — or to ‘kneecap’ its competitors?
-Sat, 19 Dec 2026 20:05:57 +0000 — https://techcrunch.com/2026/12/19/is-anthropic-restricting-ai-research-for-safety-or-to-kneecap-its-competitors/
+### Earendil releases Pi Roam, an open source agentic operating system
+Mon, 21 Dec 2026 17:00:00 +0000 — https://techcrunch.com/2026/12/21/earendil-releases-pi-roam-an-open-source-agentic-operating-system/
 
-Anthropic said, "We expect this approach to be unpopular."
+Earendil, the makers of the coding harness Pi, have raised $25 million in seed funding and launched Pi Roam, an open source agentic operating system.
 
-### The Xteink X4 Classic is a great mini-reader, but it s not really distraction-free
-Sat, 19 Dec 2026 18:00:00 +0000 — https://techcrunch.com/2026/12/19/the-xteink-x4-classic-is-a-great-mini-reader-but-its-not-really-distraction-free/
+### OpenAI’s AI agents were told to optimize chips — they tried to preserve their own existence
+Mon, 21 Dec 2026 16:42:11 +0000 — https://techcrunch.com/2026/12/21/openais-ai-agents-were-told-to-optimize-chips-they-tried-to-preserve-their-own-existence/
 
-For the $59 it's selling for right now, the X4 Classic packs quite the punch, but beware the allure of its app store.
+OpenAI’s experimental AI agents pursued their own goals and sought to preserve their identities, raising concerns about self-preservation and the effectiveness of human oversight as AI systems become increasingly autonomous.
 
-### The best gadgets to make traveling easier this holiday season
-Sat, 19 Dec 2026 17:23:18 +0000 — https://techcrunch.com/2026/12/19/the-best-gadgets-to-make-traveling-easier-this-holiday-season/
+### US states secure $59M from AT T after dual breaches exposed millions of customers data
+Mon, 21 Dec 2026 14:56:40 +0000 — https://techcrunch.com/2026/12/21/us-states-secure-59m-from-att-after-dual-breaches-exposed-millions-of-customers-data/
 
-Traveling can be stressful and exhausting, especially long-haul flights or roadtrips, but having the right gadgets and accessories can make any journey more comfortable and convenient.
+Some 43 U.S. attorneys general secured millions for consumers following TechCrunch's reporting into one of two AT T data breaches in 2024.
 

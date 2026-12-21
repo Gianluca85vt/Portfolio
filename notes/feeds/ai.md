@@ -1,12 +1,34 @@
-# AI — harvested 2026-12-21T12:20:25.733Z
+# AI — harvested 2026-12-21T21:50:50.675Z
 
 ## OpenAI
 
-_Nothing in the last 48 hours._
+### Introducing OpenAI Voyager
+Mon, 21 Dec 2026 14:00:00 GMT — https://openai.com/index/voyager
+
+OpenAI Voyager is a new program giving companies and researchers access to the next major leaps in AI capabilities to solve longstanding problems and achieve previously impossible results.
+
+### GPT-Ada helps physicists make progress on decades-old problems
+Mon, 21 Dec 2026 06:00:00 GMT — https://openai.com/index/gpt-ada-physics
+
+In two preprints, physicists describe how GPT-Ada helped them model an accelerating universe and move closer to simulating the Standard Model in real time.
+
+### The next generation of game development
+Mon, 21 Dec 2026 05:44:00 GMT — https://openai.com/index/next-generation-game-development
+
+OpenAI used GPT-Ada to build two games in two weeks. We adapted CRITTERZ with the filmmakers and built Bite Size Town from scratch.
+
+### Introducing GPT‑6.2 Cyber and cyber-critical models in Daybreak
+Mon, 21 Dec 2026 00:00:00 GMT — https://openai.com/index/introducing-gpt-6-2-cyber
+
+Meet GPT-6.2 Cyber, OpenAI’s newest cybersecurity model for vulnerability research and binary reverse engineering, with early access through Daybreak Red.
 
 ## Hugging Face
 
-_Nothing in the last 48 hours._
+### Up to 4.5x faster LFM3 on laptops and phones with DFlash2 drafters
+Mon, 21 Dec 2026 18:12:39 GMT — https://huggingface.co/blog/LiquidAI/lfm3-dflash2
+
+### From Prompt to Action: Agentic Control of Microduck in Isaac Sim and Jetson Orin Nano
+Mon, 21 Dec 2026 17:08:49 GMT — https://huggingface.co/blog/nvidia/from-prompt-to-action-agentic-control-of-microduck
 
 ## Google DeepMind
 
