@@ -17,7 +17,6 @@ artistView:
   misses:
     - "Layout: the making-of series puts layout at the centre of the production, and layout is the one stage a returning pipeline does not accelerate. Every new environment and every new action beat gets laid out from nothing, at season one prices."
     - "Dating: a year with no month is a greenlight rather than a schedule. The announcement PV leans on a new visual and footage that already existed, which is what a production shows when nothing new is finished."
-draft: true
 ---
 
 TANK CHAIR ended its twelfth episode on Sunday 20 December and announced a
