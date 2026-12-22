@@ -1,0 +1,23 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1200 900" width="1200" height="900" role="img" aria-label="Rayman Legends Retold averages 8.5 across six verdicts, from 7 to 9">
+  <defs>
+    <linearGradient id="bg" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0%" stop-color="#18011F"/>
+      <stop offset="58%" stop-color="#55132C"/>
+      <stop offset="100%" stop-color="#D6294E"/>
+    </linearGradient>
+    <linearGradient id="accent" x1="0" y1="0" x2="1" y2="0">
+      <stop offset="0%" stop-color="#FFC9A8"/>
+      <stop offset="100%" stop-color="#FFF2E6"/>
+    </linearGradient>
+  </defs>
+
+  <rect width="1200" height="900" fill="url(#bg)"/>
+
+  <g font-family="Arial, Helvetica, sans-serif">
+    <text x="90" y="150" fill="#FFC9A8" font-size="34" letter-spacing="6">RAYMAN LEGENDS RETOLD</text>
+    <text x="90" y="330" fill="url(#accent)" font-size="210" font-weight="700">8.5</text>
+    <text x="90" y="410" fill="#FFFFFF" font-size="46" font-weight="700">six verdicts, 7 to 9</text>
+    <text x="90" y="478" fill="#FFFFFF" font-size="34" opacity="0.82">3D art over a 2D collision plane</text>
+    <rect x="90" y="520" width="340" height="5" fill="#FFC9A8"/>
+  </g>
+</svg>
