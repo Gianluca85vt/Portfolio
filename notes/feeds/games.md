@@ -1,6 +1,31 @@
-# Games — harvested 2026-12-21T21:50:50.675Z
+# Games — harvested 2026-12-22T12:05:49.319Z
 
 ## Eurogamer
+
+### World of Warcraft: Forever review
+Tue, 22 Dec 2026 12:00:20 +0000 — https://www.eurogamer.net/world-of-warcraft-forever-review
+
+Not even two weeks after the launch of World of Warcraft: Forever, I hit level 60, clocking in just over eight days of play time all in all. Standing near the peak of Mount Hyjal, a sunset peaking over the western mountain, you realise it's really only the best MMOs that keep you enraptured in their digital world with such fervor, and World of Warcraft: Forever is one such MMO, even with some flaws that keep it from being a masterclass among its peers. Read more
+
+### PlayStation dunked on after asking players which games they remember unwrapping at Christmas, apparently forgetting it's ending production of discs
+Tue, 22 Dec 2026 11:58:30 +0000 — https://www.eurogamer.net/playstation-germany-x-post-deleted-christmas-tree-disc-memories
+
+PlayStation Germany's X account has made a frustrating, but nonetheless amusing fumble. A seemingly harmless post asking players to share their Christmas memories with PlayStation has been deleted after people called it out for hypocrisy. Read more
+
+### "You're reading more into this than is there" - Epic prohibits gen-AI being trained on Fortnite, despite being all-in on the tech itself
+Tue, 22 Dec 2026 11:07:10 +0000 — https://www.eurogamer.net/epic-games-update-terms-of-service-no-ai-training
+
+Epic Games might be all-in on supporting generative AI tools and language models, but it doesn't want them trained on games it publishes. The company has released new terms of service agreements for games like Fortnite and Fall Guys , and others, prohibiting the training of LLMs on them. Read more
+
+### A stranger showing unexpected mercy in Marathon felt like a moment of brilliant rebellion in Bungie's otherwise brutal world
+Tue, 22 Dec 2026 10:00:00 +0000 — https://www.eurogamer.net/marathon-best-of-2026
+
+As 2026 draws to a close, Eurogamer is celebrating another stellar year of releases with a look at some of our favourite video game moments from the last 12 months. Today, an unexpected alliance of sorts makes Connor reconsider Marathon's brutal world. Read more
+
+### Where are you in GTA 6? Only a fraction of players have managed to finish the game, and most are apparently in Chapter 3
+Tue, 22 Dec 2026 09:55:40 +0000 — https://www.eurogamer.net/grand-theft-auto-6-gta-6-completion-rate-main-story-achievements-trophies
+
+Grand Theft Auto 6 has been out for a little over a month, and seeing as it dominated playtime across PlayStation and Xbox , not to mention its record-breaking sales , we wanted to look at how many of those millions of players actually finished the game. Read more
 
 ### Doom studio head shoots down talk of a Fallout FPS, but confirms id Software once toyed with ideas for a new Perfect Dark game
 Mon, 21 Dec 2026 20:04:30 +0000 — https://www.eurogamer.net/doom-studio-head-fallout-fps-perfect-dark
@@ -37,32 +62,22 @@ Mon, 21 Dec 2026 11:45:00 +0000 — https://www.eurogamer.net/playstation-ps5-20
 
 Xbox is bringing two of its biggest releases to PlayStation 5 in 2027, and many owners of Sony's console are clearly eager to buy them. Xbox's Fable, and Forza Horizon 6 , both ranked highly on a list of the most pre-ordered games for 2027 on PS5. Read more
 
-### "The Legend Will Never Die" - Soul Calibur 30th anniversary message sends fans in a spin as hopes erupt for a series revival
-Mon, 21 Dec 2026 10:18:30 +0000 — https://www.eurogamer.net/soul-calibur-30th-anniversary-fans-want-new-game
-
-A celebratory social media post from the official Soul Calibur has reignited the beloved fighting game series' fanbase, leading to renewed calls for a new entry in the series. Read more
-
-### Teamwork and joyful determination conquered a seemingly impossible challenge in Big Walk, and it's the most fun I've had all year
-Mon, 21 Dec 2026 10:00:00 +0000 — https://www.eurogamer.net/big-walk-best-of-2026
-
-As 2026 draws to a close, Eurogamer is celebrating another stellar year of releases with a look at some of our favourite video game moments from the last 12 months. Today, Bertie recollects the joys of a Big Walk and a tough climb shared with friends. Read more
-
-### Judge says consumers aren't owed US tariff refunds, dismissing lawsuit and ruling in Sony's favour
-Mon, 21 Dec 2026 09:29:10 +0000 — https://www.eurogamer.net/sony-playstation-us-tariff-refunds-case-judge-ruling
-
-Sony has won in the lawsuit brought against it by consumers requesting it pass on tariff refunds it received from the US government. Read more
-
-### Just 10 percent of Steam playtime in 2026 went to new releases, as players stick with older games
-Sun, 20 Dec 2026 17:18:10 +0000 — https://www.eurogamer.net/steam-replay-2026-new-releases-10-percent-playtime
-
-Just 10 percent of all playtime on Steam this year went to games released in 2026. Read more
-
-### Megabonk developer Vedinad was YouTuber Dani all along, and he made the viral hit to prove he could do it without his audience
-Sun, 20 Dec 2026 15:22:40 +0000 — https://www.eurogamer.net/megabonk-developer-vedinad-danidev-reveal
-
-Megabonk developer Vedinad is YouTuber and indie developer Dani, he has confirmed, after fans spent months speculating that the two were the same person. Read more
-
 ## GamesIndustry.biz
+
+### NetEase live-service title Destiny: Rising to "cease operations" in February 2027
+Tue, 22 Dec 2026 11:00:00 +0000 — https://www.gamesindustry.biz/netease-live-service-title-destiny-rising-to-cease-operations-in-february-2027
+
+NetEase's live-service mobile spin-off Destiny: Rising will "cease operations" on February 21, 2027. Read more
+
+### GamesIndustry.biz presents... the Year In Numbers 2026 | Year in Review
+Tue, 22 Dec 2026 09:00:00 +0000 — https://www.gamesindustry.biz/gamesindustrybiz-presents-the-year-in-numbers-2026-year-in-review
+
+The Winter Solstice is upon us, the autoreplies are going on, the laptops are being shut, and much of the industry is winding down for the holiday period. That means it's time for our annual tradition, the GamesIndustry.biz Year in Numbers . Read more
+
+### New satirical comedy based on Bungie's development of Halo in the works
+Tue, 22 Dec 2026 09:00:00 +0000 — https://www.gamesindustry.biz/new-satirical-comedy-based-on-bungies-development-of-halo-in-the-works
+
+A satirical comedy film about Bungie's development of Halo has been announced, titled Halo'd. Read more
 
 ### Gears of War creator Cliff Bleszinski says "vast majority" of devs are using AI, though "nobody's willing to admit they're doing it"
 Mon, 21 Dec 2026 13:47:10 +0000 — https://www.gamesindustry.biz/gears-of-war-creator-cliff-bleszinski-says-vast-majority-of-devs-are-using-ai-though-nobodys-willing-to-admit-theyre-doing-it
@@ -89,6 +104,26 @@ Void Interactive has formed a new publishing label, expanding beyond its self-pu
 _Nothing in the last 48 hours._
 
 ## Push Square
+
+### Game of the Year: Aaron s Top 5 PS5 Games of 2026
+Tue, 22 Dec 2026 11:00:00 GMT — https://www.pushsquare.com/features/game-of-the-year-aarons-top-5-ps5-games-of-2026
+
+Lovin' Leonida. Our individual Game of the Year articles allow our lovely team of writers and editors to share their own personal PS5 picks for 2026. Today, it's the turn of video producer Aaron Bayne . 5. Escape the Backrooms Read the full article on pushsquare.com
+
+### 3 New PS Plus Extra Games Available Now in Final Update of 2026
+Tue, 22 Dec 2026 10:30:00 GMT — https://www.pushsquare.com/news/2026/12/3-new-ps-plus-extra-games-available-now-in-final-update-of-2026
+
+Merry Christmas. The final three PS Plus Extra games of 2026 are available to download now – assuming you’re in the UK, USA, or Japan. Due to Sony’s experimental scheduling, subscribers elsewhere in the world will have already received your final update last week. Read the full article on pushsquare.com
+
+### Push Square s Annual Game of the Year Bonanza Begins Now
+Tue, 22 Dec 2026 10:00:00 GMT — https://www.pushsquare.com/news/2026/12/push-squares-annual-game-of-the-year-bonanza-begins-now
+
+The fun never stops. Exciting news, folks – our smorgasbord of annual Game of the Year content begins today! This year, we’re following our tried and trusted format, with a full top ten that will slowly unfold over the coming days, with our eventual winner announced on 1st January, 2027. (Bet you can’t guess it!) Read the full article on pushsquare.com
+
+### Review: Silver Palace (PS5) - Sherlock Holmes Goes Gacha in This Surprisingly Good RPG
+Tue, 22 Dec 2026 00:00:00 GMT — https://www.pushsquare.com/reviews/ps5/silver-palace
+
+Elementary. Anime-style gacha games have become dime-a-dozen on the PS5, but Silver Palace manages to set itself apart from the crowd with a Sherlock Holmes -inspired detective storyline and a Victorian aesthetic that gives it a ton more identity compared to its peers. In this free-to-play RPG, you’ll assume the role of a Detective – male or female – who returns to the steampunk city of Silvernia several years after a disaster. Read the full article on pushsquare.com
 
 ### Guide: All PS Plus Games Available Now
 Mon, 21 Dec 2026 19:00:00 GMT — https://www.pushsquare.com/guides/all-ps-plus-games-available-now
@@ -130,16 +165,21 @@ Sun, 20 Dec 2026 13:30:00 GMT — https://www.pushsquare.com/news/2026/12/free-p
 
 Cosmix invasion. There have been massive questions about how free-to-play open world Ananta will be monetised, and finally we have our first look. As part of its pre-release listing, the App Store has assigned several microtransactions to the NetEase published title, which give us a look at the type of currencies that will be available in the final game. Read the full article on pushsquare.com
 
-### Sony Preparing Enhanced Shopping Experience in 2027 as Many Pre-Orders Get Cancelled
-Sun, 20 Dec 2026 01:00:00 GMT — https://www.pushsquare.com/news/2026/12/sony-preparing-enhanced-shopping-experience-in-2027-as-many-pre-orders-get-cancelled
-
-Laufey's Collector's Box and FlexStrike among them. Sony says it will launch an “enhanced shopping experience” on PS Direct in 2027, but several pre-orders have seemingly been cancelled in the process. God of War Laufey’s Collector’s Box and the PS5’s perpetually delayed arcade stick FlexStrike are among the products caught in the crossfire. Read the full article on pushsquare.com
-
 ## Game Developer
 
 _Nothing in the last 48 hours._
 
 ## VGC
+
+### Arknights: Endfield devs on how they re expanding and rethinking gameplay with Version 2.0
+Tue, 22 Dec 2026 11:31:04 +0000 — https://www.videogameschronicle.com/features/arknights-endfield-devs-on-how-theyre-expanding-and-rethinking-gameplay-with-version-2-0/
+
+Arknights: Endfield's developers discuss what's next for the free-to-play RPG… Source
+
+### The GTA 6 Spoiler Interview Pt. 2: Rockstar explains GTA 6 s ending, GTA 4 influences, and more
+Tue, 22 Dec 2026 10:48:29 +0000 — https://www.videogameschronicle.com/features/rockstar-explains-gta-6-ending/
+
+Our hour-long chat with the Rockstar boss brings the curtain down on GTA 6… Source
 
 ### Fanatical s Winter Sale continues this week, with discounts of up to 63% off PlayStation games on PC
 Mon, 21 Dec 2026 13:31:48 +0000 — https://www.videogameschronicle.com/news/fanaticals-winter-sale-continues-this-week-with-discounts-of-up-to-63-off-playstation-games-on-pc/
@@ -163,57 +203,82 @@ A lawsuit argued that Sony should have to pay back the difference after Trump's 
 
 ## Polygon
 
-### All Lombank Ocean Beach safe code locations in GTA 6
-Mon, 21 Dec 2026 21:14:53 GMT — https://www.polygon.com/gta-6-lombank-ocean-beach-safe-code-location-all/
+### GTA 6 Redeems the PS5's Most Neglected Hardware Three Years Later
+Tue, 22 Dec 2026 12:00:18 GMT — https://www.polygon.com/gta-6-performance-playstation-portal-streaming-cloud/
 
-The Lombank Ocean Beach safe codes will grant you access to lots of money in Grand Theft Auto 6 . While you can always plant an explosive to open a safe, having the numerical combination to open it is the best option if you plan on remaining unnoticed. Luckily for all of us, the staff at these banks have never learned the best practices when it comes to information security. The codes are accessible to anyone curious enough to take a peek inside the security rooms.
+For a long while now, I've thought of the PlayStation Portal as little more than a paperweight. When I originally bought it, the portable could only access games that streamed directly from an existing PlayStation 5. If someone else was already using the console, then your Portal was practically useless.
 
-### 'Pokémon Legends Z-A' Just Hit Its Lowest Price Ever On Nintendo Switch
-Mon, 21 Dec 2026 19:48:47 GMT — https://www.polygon.com/pokemon-legends-za-target-price-sale-rpg-switch/
+### Amanda Seyfried on 'You Can See Everything' Reactions
+Tue, 22 Dec 2026 12:00:18 GMT — https://www.polygon.com/video/amanda-seyfried-on-you-can-see-everything-reactions/
 
-Nintendo games are notorious for almost never going on sale — and if they do, the savings tend to be modest. Pokémon games, even older ones, tend to retain their value pretty well over time. Well, this Monday, one Switch title bucks that trend. Better yet, the discount is for the physical version of the critically acclaimed title rather than a digital download code or key-card.
+Brian asked Amanda Seyfried what the weirdest/most surprising thing has been since You Can See Everything came out; she basically says the intensity of peoples' reactions surprise her.
 
-### Dungeon Crawler Carl Officially Gets a Movie From Director Taika Waititi
-Mon, 21 Dec 2026 19:40:09 GMT — https://www.polygon.com/dungeon-crawler-carl-movie-taika-waititi/
+### Marvel Officially Drops Avengers: Doomsday Post-Credits Scene Theater Restriction
+Tue, 22 Dec 2026 11:29:37 GMT — https://www.polygon.com/avengers-doomsday-post-credits-scene-no-longer-exclusive/
 
-Dungeon Crawler Carl is headed to the big screen — in addition to the small screen, as NBCUniversal is reportedly developing a live-action film adaptation of Matt Dinniman's smash-hit book series alongside a TV show based on the DCC universe. There's already a big name attached to the Dungeon Crawler Carl movie, with writer-director Taika Waititi ( Thor: Ragnarok , Klara and the Sun ) officially on board to direct the film.
+Dune: Part Three secured IMAX exclusivity for its shared opening weekend with Avengers: Doomsday . To counter this, Disney introduced a new certification for Premium Large Format theaters called Infinity Vision . Disney intended Avengers: Doomsday to be seen on Infinity Vision screens. However, this simply wasn't possible for thousands of moviegoers worldwide, as their local theaters were not Infinity Vision-certified.
 
-### Kevin Feige Officially Admits the MCU’s Biggest Curse After Avengers: Doomsday’s Rough Release
-Mon, 21 Dec 2026 19:34:01 GMT — https://www.polygon.com/avengers-doomsday-kevin-feige-mcu-homework-curse-reset/
+### James McAvoy’s 3-Episode Dune Sequel Is a Stealth Sci-Fi Masterpiece
+Tue, 22 Dec 2026 11:00:18 GMT — https://www.polygon.com/james-mcavoy-dune-sequel-sci-fi-masterpiece/
 
-Avengers: Doomsday was finally released in theaters over the weekend , immediately setting records and bringing in an absurd amount of money for Marvel. At the same time, it has been almost universally panned , with critics calling it one of the most pointless, bloated, and boring films in the MCU. The film even has a lower Metacritic score than Digger , Tom Cruise's box office bomb. In light of this divisive response, Marvel boss Kevin Feige has been surprisingly candid about how the MCU is seemingly buckling under its own weight and why it's time for a reset.
+Denis Villeneuve’s Dune trilogy has come to a close with Dune: Part Three , a sweeping, aptly eccentric, and emotionally devastating entry . The saga of Paul Atreides in Frank Herbert’s Dune novels was always meant to play out as a tragic cautionary tale.
 
-### Nintendo’s Holiday Sale Is Now Live and Full of Must-Play Hits
-Mon, 21 Dec 2026 18:49:14 GMT — https://www.polygon.com/nintendo-switch-eshop-holiday-sale-2026/
+### 'Avengers: Doomsday' Proves Marvel Still Can’t Move On From 'Endgame'
+Tue, 22 Dec 2026 11:00:18 GMT — https://www.polygon.com/avengers-doomsday-marvel-cant-move-on-from-endgame/
 
-It's the best time of the year: Seemingly every video game storefront is having a major sale, meaning now is the time to add new games and hits from yesteryear to your backlog. Oh, and I guess Christmas is this week too.
+Sam Wilson (Anthony Mackie) delivers arguably the biggest team-rallying speech in Avengers: Doomsday. “We’re more than brothers and sisters,” he tells the X-Men, the New Avengers, and the Fantastic Four. During Doomsday ’s opening act , these teams have clashed and fought, ultimately uniting against Doctor Doom (Robert Downey Jr.), an evil genius and dark sorcerer who is hellbent on wiping out their universes and forming a new world in his image.
 
-### Ahsoka Season 2 Officially Gets New Extended Clip With Uncut Saber Battle
-Mon, 21 Dec 2026 18:33:57 GMT — https://www.polygon.com/ahsoka-season-2-first-look-lightsaber-battle/
+### 8 Miniseries That Can Be Called Masterpieces, Ranked
+Tue, 22 Dec 2026 10:57:17 GMT — https://www.polygon.com/best-miniseries-masterpieces-ranked/
 
-Ahsoka season 2 is right around the corner, and Disney released a new featurette promoting the series’ long-awaited return. “ Ahsoka Season 2 | A Special Look ” is a four-and-a-half-minute video that just dropped on Disney Plus. The teaser for this latest Star Wars project begins with Hayden Christensen, who plays Anakin Skywalker, and Rosario Dawson, who plays Ahsoka Tano, briefly recapping the events of the show’s first season. Then we get an uncut three-minute sequence which ends in a lightsaber duel.
+A miniseries has a brutal job. In six or eight hours, it has to hook you within the first 10 minutes. It has to raise stakes that feel bigger than your Tuesday, plant clues you won't notice until episode five, and survive those middle episodes where it often feels like shows are simply biding their time. Then, without a second season to bail it out, a good miniseries has to pay off every promise it made in the pilot.
 
-### 'Avengers: Doomsday' Has a Surprising Link to One of the MCU’s Most Overlooked Series
-Mon, 21 Dec 2026 18:30:20 GMT — https://www.polygon.com/avengers-doomday-latverian-witches-hazaareth-ironheart-mephisto-connection/
+### Bioware’s Best Fantasy RPG Is Officially Under $10 on Steam
+Tue, 22 Dec 2026 09:00:17 GMT — https://www.polygon.com/dragon-age-origins-ultimate-edition-steam-sale/
 
-Marvel intrigued fans at San Diego Comic-Con in July when it revealed a series of Latverian Witch costumes that would appear in Avengers: Doomsday . The outfits’ distinct colors led to speculation that Doctor Victor von Doom (Robert Downey Jr.) had recruited some of the MCU’s most powerful magic users, like the Scarlet Witch (red) or the Loki variant Sylvie (green). Marvel added further fuel to the theory with a VisionQuest post-credits scene showing Doom rescuing Wanda Maximoff (Elizabeth Olsen) after the events of Doctor Strange in the Multiverse of Madness . But the film actually ties these witches and their power to a more surprising source.
+As someone who considers Dragon Age: Origins among finest RPGs ever made , I have a particular affinity for the role-playing games developed by BioWare during the first decade of the 21st century. From the far-flung galaxy of Star Wars: Knights of the Old Republic to the mythological setting of Jade Empire and the interstellar exploits of Commander Shepard in Mass Effect , the Canadian developer was firing on all cylinders throughout much of the 2000s.
 
-### Doom Developer Officially Reveals It Almost Took Over an Iconic Franchise
-Mon, 21 Dec 2026 18:25:16 GMT — https://www.polygon.com/doom-id-software-perfect-dark-reboot/
+### Arknights: Endfield’s major new update is the right amount of bonkers
+Tue, 22 Dec 2026 04:00:18 GMT — https://www.polygon.com/arknights-endfields-major-new-update-bonkers/
 
-It's a harsh but honest truth that being a Perfect Dark fan has sucked lately. Since 2020, fans of the classic spy shooter have been excited by the prospect of a reboot from Xbox and Crystal Dynamics . The reboot was canceled in 2025 . Now it has come to light that another developer almost revived the game, but, of course, it did not come to fruition. Maybe third time's the charm?
+The best thing about live-service games is also the worst thing about live-service games: all those updates! A steady cadence of new content is obviously excellent for regular players. But if you missed the boat at launch, you can quickly fall behind — on story, on characters, on new regions. Maybe that’s the case too with Arknights: Endfield . I wouldn’t know. I dove headfirst into the strategy-action game at the start of its 2.0 Chapter update, and still had a blast.
 
-### 'The Pitt' Season 3's Official Trailer Addresses The Show's Biggest Cliffhanger
-Mon, 21 Dec 2026 17:43:24 GMT — https://www.polygon.com/the-pitt-season-3-trailer-when-does-it-come-out-noah-wyle-cast-hbo/
+### 18 Years Later, One Sci-Fi Mystery Episode Is Still TV's Most Unexpected Christmas Masterpiece
+Tue, 22 Dec 2026 02:00:18 GMT — https://www.polygon.com/lost-the-constant-christmas-episode/
 
-Rise up, The Pitt hive: It's time for our regularly scheduled, tension-induced heart attack. HBO just shared a new trailer for the television medical drama's third season, and somehow, it looks like the continually urgent emergency room show will manage to up the ante once more.
+Every Christmas Day, after the kids are tucked into bed and my wife has drifted off to sleep on the couch, I turn off whatever holiday movie we’ve settled on and fire “The Constant.” The fifth episode of Lost season 4 is my time-honored holiday tradition. It’s not the most obvious Christmas rewatch, but it is one of my favorite TV episodes ever. There’s a freighter, a man who can’t stop jumping through time, and a phone call he’s waited eight years to make. But that call happens on Christmas Eve, and even after watching it for the umpteenth time, I still get a little choked up when Penny picks up.
 
-### Scarlett Johansson's Horror Revival Looks Like a Supernatural Spin on Hannibal
-Mon, 21 Dec 2026 17:33:30 GMT — https://www.polygon.com/the-exorcist-martyrs-2027-new-trailer-mike-flanagan-scarlett-johansson/
+### 'Avengers: Doomsday’s 5 Most Heartbreaking Deaths, Ranked
+Tue, 22 Dec 2026 01:00:18 GMT — https://www.polygon.com/avengers-doomsday-who-dies-most-heartbreaking-deaths/
 
-Writer-director Mike Flanagan has a strong track record of revisiting some of horror 's greatest, directing The Shining sequel Doctor Sleep and a modern-day reimagining of Stephen King’s 1974 novel Carrie . His next project will revive The Exorcist franchise, and a new trailer shows how he’s crafting a supernatural serial killer thriller with Scarlett Johansson, Chiwetel Ejiofor, and John Leguizamo.
+True to its name, Avengers: Doomsday spelled certain doom for a great many characters, and unlike in many past Marvel movies, a number of the deaths in this film feel as though they may be permanent. I’ll admit that a handful of characters felt shortchanged — like Nightcrawler , for example — but several others were deeply affecting and heroic. Although many heroes die in Avengers: Doomsday, these five deaths stand out as the most heroic and prove that Doomsday does at least some things right.
 
 ## PC Gamer
+
+### Steam fan turns actual valve into gift card for their brother's Christmas present: 'it quickly escalated'
+Tue, 22 Dec 2026 11:47:35 +0000 — https://www.pcgamer.com/hardware/steam-fan-turns-actual-valve-into-gift-card-for-their-brothers-christmas-present-it-quickly-escalated/
+
+Brother wanted a Steam gift card. I made it a little more special. from r/Steam Digital gifts are pretty great. You don't have to worry about shipping times, and with the likes of a Steam gift card, you know the lucky recipient will actually want it if they have a Steam account. But without a physical component, the gift receiver doesn't have anything to unwrap on big days like Christmas or birthdays. And that's what Redditor Azaramdv aimed to fix by gifting their brother a real valve that looks like a trophy, but also works as a gift card. They said, "I was initially just going to send the brass valve as a joke, with a gift code printed inside the box, but it quickly escalated and I ended up mounting it on this brass coaster that I had laying around which was conveniently tarnished to add to the industrial theme." The valve itself looked too good initially, so they took a Sharpie to the corners and smudged it to give that dark shade around it, before using sandpaper to wear the finish down. They then got rid of the gloss around the valve and exposed some of the metal underneath to make it look aged. A lot of effort even went into the gift card element, as many stores have started to phase out physical gift cards. Instead, they ordered the gift card through Steam via the email option, sent it to themselves, accepted the gift as a QR code, then put that QR code on the valve. Azaramdv still doesn't actually know if it will work as intended, but says they will redeem it for thei
+
+### World of Warcraft: Forever's rapid-fire balance changes 'will not be the norm' going forward, say devs
+Tue, 22 Dec 2026 11:43:27 +0000 — https://www.pcgamer.com/games/world-of-warcraft/world-of-warcraft-forevers-rapid-fire-balance-changes-will-not-be-the-norm-going-forward-say-devs/
+
+Best MMOs : Most massive Best strategy games : Number crunching Best open world games : Unlimited exploration Best survival games : Live craft love Best horror games : Fight or flight ]]>
+
+### Doom developer confirms that it looked into making a Perfect Dark reboot: 'There was some exploration happening'
+Tue, 22 Dec 2026 11:37:00 +0000 — https://www.pcgamer.com/games/fps/doom-developer-confirms-that-it-looked-into-making-a-perfect-dark-reboot-there-was-some-exploration-happening/
+
+Back in July, when things were looking a bit hairy for id Software after Xbox's massive layoffs resulted in over 100 roles being cut from the studio, it was reported that the Doom developer had considered pitching a Perfect Dark reboot to Xbox. This was supposedly one of numerous ideas id Software had experimented with, alongside an original game called Fury inspired by John Wick. Now, id Software has confirmed that it did explore a Perfect Dark project, albeit only briefly. Speaking to IGN , studio head Mary Stratton discussed the possibility of id Software exploring series outside of Doom and Quake , starting with the hypothetical concept of a Fallout FPS. "Could that happen?" Stratton pondered. "There were rumours out there that we were working on some Perfect Dark stuff. There was some exploration happening." Stratton explained that this experiment was spearheaded by Doom: The Dark Ages ' game director Hugo Martin. "Hugo's had an idea around that for a long time. We didn't do anything from a gameplay perspective. It was literally just some concept exploration that got out there as far as what we were doing." Stratton clarified that, while the idea of id Software making a Perfect Dark game might sound unusual, exploring such ideas is standard procedure for the studio. "We do that kind of stuff all the time. We test ideas and stuff like that. I think anybody in the [Xbox] organisation is open to any idea." That said, Stratton stressed that id Software isn't working on Perfe
+
+### The Half-Life 3 subreddit has gone feral
+Mon, 21 Dec 2026 23:55:03 +0000 — https://www.pcgamer.com/games/fps/the-half-life-3-subreddit-has-gone-feral/
+
+Every year we're told by someone whose brother's mother-in-law's cousin works at Valve that Gabe Newell is going to skydive into The Game Awards with a Half-Life 3 banner, and every year the prophecy fails to materialize. After this year's no-show, the official subreddit for HL3 pining has finally gone fully feral. The speculation, datamining, fake screenshots, and meticulously documented Valve employee tongue-slips we've grown used to from Half-Life fans over the past two decades has, on r/HalfLife3 , devolved into a garden of shitposting and deep-fried horror meme varietals. Well, not if you believe the recent posts complaining that the mods are ruining everything, but given that those posts haven't been deleted, I find it hard to believe that the moderation is as strict as claimed. Here's a sampling of recent popular posts: (Image credit: Reddit user ffedfhf) (Image credit: Reddit user ParkingSure514) (Image credit: Reddit user Kabafisch) (Image credit: Reddit user qixelo0) The "OMG ITS REAL OMG" post from last week—which is of course fake—is how I wound up browsing the subreddit. Reddit's new algorithmic feeds put it in front of me, and I was baited into checking Valve's X account just to be sure . (In my defense, it would be very Valve-like to casually announce Half-Life 3 with a tweet.) We've been doing this dance for so long, I've forgotten what the world was like without Half-Life 3 rumors , which we've been documenting for years. But things have changed since the mid
+
+### 'Next year begins the journey to bring Destiny's future into reality,' Bungie head of product says, and he's pretty upbeat about Marathon too
+Mon, 21 Dec 2026 22:16:23 +0000 — https://www.pcgamer.com/games/fps/next-year-begins-the-journey-to-bring-destinys-future-into-reality-bungie-head-of-product-says-and-hes-pretty-upbeat-about-marathon-too/
+
+Earlier this month, Bungie head of product Josh Deane said Destiny fans were " justified " in their frustration with the studio's management of Destiny 2 and Marathon —more specifically, the perception that Destiny 2 was being shunted aside so Bungie could focus its effort and resources on Marathon. In a post on X that went up today, though, he shared more upbeat thoughts on the future of both games, and the role fans play in helping guide both of them. "A thing can be beautiful and still need to evolve. I'm proud of what the team rallied to accomplish with Symbiosis. We broke some bones to reset them and know there is still a lot of work to do to accomplish our mission of making Marathon sustainable and balanced," Deane wrote of Marathon. "But underneath the hood, we saw what we needed to see to validate our compass is set on the right star, including our highest in-game satisfaction / fun scores / recommendation intent, that we’ve ever seen (including launch)." Deane said the "engagement spike" Marathon enjoyed following the Symbiosis release was even bigger than the studio expected, and developers are continuing to "relentlessly push forward" on the game, taking in and responding to both positive and negative feedback: "Our March update will hopefully complete our mission to empower more players with the agency to experience the dangerous, beautiful and alien world of Marathon." The Destiny 2 section of Deane's message is, as you might expect, a little more florid: "The ni
 
 ### Sony beats lawsuit seeking tariff refunds on PlayStation price increases
 Mon, 21 Dec 2026 20:37:14 +0000 — https://www.pcgamer.com/games/sony-beats-lawsuit-seeking-tariff-refunds-on-playstation-price-increases/
@@ -249,31 +314,6 @@ Akihiro Kondo, who made headlines in 2018 for his wedding to 16-year-old digital
 Mon, 21 Dec 2026 16:40:47 +0000 — https://www.pcgamer.com/games/mass-effect/mass-effect-universe-prototype-footage-shows-off-a-planned-biotic-ability-and-a-more-cinematic-camera/
 
 EA shut down BioWare in October , ending the studio's production of the next Mass Effect game . But bits and pieces of the RPG known as Mass Effect: Universe keep slipping onto the Internet. We already saw an internal cinematic trailer that featured the series' new protagonist and returning favourite Liara T'Soni. Now, one of Universe's former animators has provided a glimpse of how it might have played. Charles Icay, a senior animator who worked at EA between March 2024 and May 2025, shared two clips of a Mass Effect Universe prototype on X (via Kotaku ) showing a new Biotic power. Icay has since deleted these tweets , but they were saved on Tumblr alongside the footage. The first clip shows the player character leaving cover and stunning two enemies with the unnamed biotic power, before finishing them off with a gun. The second clip shows the character teleporting into a group of enemies and knocking them over with an AoE attack. "This prototype was designed as a versatile secondary ability that combines teleportation, (AoE) damage and stun mechanics," Icay explains in his now-deleted message. "Players could throw it like a grenade to stun or damage nearby enemies, use it as a traversal tool to teleport across the environment, or combine both functions during combat." With this prototype, Icay says he "also explored how we could start from a more cinematic camera into gameplay drawing on Mass Effect's emphasis on dramatic sci-fi action and squad-based combat." You can see t
-
-### Logitech G Pro X3 Superstrike review
-Mon, 21 Dec 2026 16:37:30 +0000 — https://www.pcgamer.com/hardware/gaming-mice/logitech-g-pro-x3-superstrike-review/
-
-Logitech launched the first version of its revolutionary haptic-inductive mouse in February 2026, and just a few months later it dropped its replacement: the G pro X3 Superstrike. The new version is fit, amongst other things, with a price hike to the tune of $200 total. The main draw is the same as with the original X2 Superstrike: inductive switches and haptic feedback in Logitech's proprietary 'haptic inductive trigger system' (HITS). This lets you set your left and right mouse button's actuation to whatever height you want, as well as enable rapid trigger, which lets you click again as soon as you start lifting up from the previous click. If you set the actuation high enough, in theory you should be able to have less of a barrier before deciding to click and seeing that gunshot fire in-game. The haptics replicate the feeling of a click, and they do this very well. You might even prefer the sound, as it's quiet compared to a normal mechanical click. Buy if… ✅ You're a high-level competitive FPS player: If you're at the tippity-top of your FPS game and have great reaction time, you might notice a benefit to these speedy clicks. Don't buy if… ❌ You want a mouse that feels like $200: It might cost $200, but the X3 Superstrike doesn't quite feel up to this astronomical price tag, setting aside the haptic-inductive tech. After extensive testing , I've found that my overall reaction time isn't measurably affected, probably because total reaction time is over 150 milliseconds, and
-
-### Lucky GameStop shopper gets 16 GB of PNY RAM for just 'five dollars and some change'
-Mon, 21 Dec 2026 15:51:38 +0000 — https://www.pcgamer.com/hardware/memory/lucky-gamestop-shopper-gets-16-gb-of-pny-ram-for-just-five-dollars-and-some-change/
-
-I just got ram for 6$ from r/pcmasterrace I don't know if you've looked around recently, but memory is in a really bad place. If you're looking to upgrade your PC, it now costs you an arm, a leg, and your other hand, where it used to cost just one leg. So it's hard not to feel just a little begrudging joy when shoppers get very lucky with their new RAM purchase. In this case, just days before Christmas, someone managed to pick up 16 GB of PNY DDR4 memory for just $6 (or $5.90, to be specific). That shopper is AdamSocal1, who took their find to the PCMR subreddit . Apparently, they walked into a GameStop looking for "PC stuff" only for a staff member to pull out the 16 GB dual memory set, already more than half off according to the memory's $130 Amazon listing . That was until the staff member scanned it and revealed the ultimate discount, dropping the price down to just under $6. That means AdamSocal1 managed to save themselves over $120 over retail. On the downside, it is only 16 GB of DDR4, but the 3200MHz CL16 set is still solid for gaming. As we noted in our testing earlier this year, 16 GB of memory does not lag substantially behind 32 GB in many modern games. Admittedly, our tests here were with speedier DDR5 memory, so your results won't be the same. But either way, 16 GB is fine for now. That's especially good when you consider it's $240 for 16 GB DDR5 on the low end at Newegg. Rather fittingly, the Reddit comment section is filled with begrudging congratulations and 
-
-### It's a Christmas miracle! The last AMD GPU price hike of the year has been cancelled... to save more misery until 2027
-Mon, 21 Dec 2026 15:35:22 +0000 — https://www.pcgamer.com/hardware/graphics-cards/its-a-christmas-miracle-the-last-amd-gpu-price-hike-of-the-year-has-been-cancelled-to-save-more-misery-until-2027/
-
-The proposed December Radeon graphics card price increase has reportedly been postponed, according to a translated post from ChannelGate (via harukaze5719 ). We'd been warned by a previous post from Sapphire about impending pricing pain for AMD GPUs, and that may be what is being referenced here. Interestingly, it seems this price increase was being led by the add-in board manufacturers (AIBs) themselves; at least that's how it reads in the couple of machine translations I've seen of the post. This suggests the strategy is designed to clear out their existing stock of graphics cards and to meet "current distributor and market demand". Sadly, that means it's only a temporary reprieve for PC gamers wanting to get some Radeon goodness in their machines, because there is still set to be a bump to the pricing of AMD GPUs in the new year. And it might well be even more significant than was being proposed in December. For its part, ChannelGate noted earlier last week that AMD itself was going to keep pushing those prices in 2027, which is likely why there's going to be a more substantial hike in the new year. This is, obviously, due to the continued rising cost of memory chips, because isn't it always? The post notes that AMD was expecting another rise in GDDR6 memory chips at the end of this year. Looking at DDRWatcher , you can see the spot price of GDDR6 has been rising steadily again, and is approaching its previous high from March this year. It comes as no surprise then that AM
-
-### IO Interactive confirms that its First Light sequel won't be related to Robert Pattinson's James Bond films: 'They're two completely different things'
-Mon, 21 Dec 2026 15:29:37 +0000 — https://www.pcgamer.com/games/action/io-interactive-confirms-that-its-first-light-sequel-wont-be-related-to-robert-pattinsons-james-bond-films-theyre-two-completely-different-things/
-
-IO Interactive recently announced that 007 First Light will be getting a sequel, confirming that Patrick Gibson would reprise his role as James Bond in the second adventure. This suggested that IO's Bond games would exist separately from the mainline film series, which recently cast Robert Pattinson as the new 007. But just in case it wasn't clear enough, IO CEO Hakan Abrak has stated explicitly that the adventures of Gibbers and Patters will run completely independent of one another. "I can make it very clear that they're two completely different things," Abrak said in a chat with Variety —referring to IO's Bond games and Amazon Bond films (via Eurogamer ). "For us, from the get-go, we really wanted to do a Bond for the gamers and there hasn't been a game on Bond for a long time. "When we took on this task, it was very important for us that we could put some part of ourselves into it and [get] the trust to create a new Bond from the ground up who isn't even a 00 yet," Abrak continued. "Exploring that side of the story where becoming a 00 was very exciting, and doing an original story was very, very exciting." I'm glad to hear this, considering there's been a general trend from media brands to try to tie all their cross-media adventures into one narrative Gordian knot—presumably inspired by the MCU (though ironically, Marvel itself generally keeps the MCU and its games separate, as demonstrated in the likes of Marvel's Guardians of the Galaxy ). If the Bond games were forced 
-
-### Indie dev 'will be thinking very hard about my future' after an AI slop clone of their racing game rattled them
-Mon, 21 Dec 2026 14:19:41 +0000 — https://www.pcgamer.com/gaming-industry/game-development/indie-dev-will-be-thinking-very-hard-about-my-future-after-an-ai-slop-clone-of-their-racing-game-rattled-them/
-
-Last week, the indie developer of a racing game by the name of SPGP Super Polygon Grand Prix took to X to, quite understandably, complain about their in-development game being copied by a generative AI dev on itch.io: "I apologise if I am 'slightly' annoyed and getting very anti this-technology. 5 years of work," Rozz Games wrote on X . Like a lot of these similar stories, the whole debacle has hit the mainstream, particularly because of Rozz floating the idea they'd be "exiting the industry" in February. It's not clear whether they actually intend to quit game development wholesale, explaining in a later comment : "The clone HAS been taken down. The spite from certain sections of the AI community has not stopped though. [I will] be thinking very hard about my future over the Xmas break." As Rozz mentions here, the clone itself has been taken down—as has the original tweet, though said generative AI peddler Dustin Hightower has taken to LinkedIn in defense of their position : "A developer published a game he spent 5 years creating. He stated he had not used AI during the process. He posted a video of a low-poly game reminiscent of a Playstation game from the late 90s." Hightower's chagrin seems to be with the fact that Rozz Games is generally anti-AI in sentiment, at the very least with his own personal work—with the AI-generated clone (which only had one track, as opposed to the game's full roster) being a complete throwaway to, apparently, prove a rhetorical point. "I never
 
 ## GameSpot
 
@@ -339,6 +379,21 @@ Actor Lance Henriksen, the face and voice behind several iconic pop culture char
 
 ## Rock Paper Shotgun
 
+### Resident Evil Requiem unleashes the spookiest stalker I faced this year, and she's proof Capcom's still got it
+Tue, 22 Dec 2026 12:00:20 +0000 — https://www.rockpapershotgun.com/resident-evil-requiem-unleashes-the-spookiest-stalker-i-faced-this-year-and-shes-proof-capcoms-still-got-it
+
+A door, huh? Time to shut you up. Calendars? Guess today ain&rsquo;t your day. Ranking PC games? Sorry, but playtime&rsquo;s over. That's right: it's the one-liner factory, slash terrified whimpering inducer, that is Resident Evil Requiem ! Read more
+
+### Organisers of Parallels indie game event apologise to Unpacking developer after investigation found Zionism allegations were "baseless"
+Tue, 22 Dec 2026 11:30:00 +0000 — https://www.rockpapershotgun.com/organisers-of-parallels-indie-game-event-apologise-to-unpacking-developer-after-investigation-found-zionism-allegations-were-baseless
+
+The Freeplay board, organisers of the Australian gaming conference Parallels 2026, have issued an unequivocal apology to Unpacking developer Wren Brier. In October it emerged the group had revoked Brier's sponsorship of the event following an accusation of "Zionism". After an investigation into the claim, the board acknowledges that they "unjustly removed Wren Brier from our list of donors" and that the allegations were "completely baseless". Read more
+
+### Alundra devs Matrix Corporation warn of "firm action" against the RPG's dodgy-looking Steam remaster, while confirming they weren't involved
+Tue, 22 Dec 2026 10:35:20 +0000 — https://www.rockpapershotgun.com/alundra-devs-matrix-corporation-warn-of-firm-action-against-the-rpgs-dodgy-looking-steam-remaster-while-confirming-they-werent-involved
+
+You know the saying: if it quacks like a duck, then it's probably a sloppily cobbled-together recompilation that's been poorly disguised as an authorised remaster. Matrix Corporation, the original developers of classic PS1 RPG Alundra, have confirmed that they had nothing to do with a supposedly updated version that recently appeared on Steam . According to a machine translation of this statement , the Japanese company are now investigating the now-confirmed unauthorised port, in tandem with OG publishers Sony. Read more
+
 ### Lo-fi train simulator Retro Rail: Japan! looks cosy, but really it's like playing curling with a 100-tonne rock
 Mon, 21 Dec 2026 17:20:50 +0000 — https://www.rockpapershotgun.com/lo-fi-train-simulator-retro-rail-japan-looks-cosy-but-really-its-like-playing-curling-with-100-tonne-rock
 
@@ -368,19 +423,4 @@ I once played a spy RPG. It was brilliant, erratic, cursed. An anti-personnel mi
 Mon, 21 Dec 2026 10:31:50 +0000 — https://www.rockpapershotgun.com/strategy-game-terror-endless-night-asks-the-age-old-maritime-question-when-is-it-okay-to-start-eating-your-crew
 
 Spare a thought for the first sailor to suggest cannibalism when aboard a ship lost at sea. Can you imagine how difficult it is to pick the right moment to say to your friends, 'Look lads, we're all hungry. Perhaps, for the benefit of everyone, we consider eating Gerry.' Pick the moment right and you'll be met with choruses of agreement. You might even have people come up to you later to privately commend you on being brave enough to say it. Not Gerry, of course. He'll be seething. Judge it wrong, though, and suddenly you're forever the guy who wanted to eat their mates because they got a little peckish. That's a reputation that will follow you around for your whole career. Well, in the maritime strategy game Terror: Endless Night, you're going to have to make that choice for yourself and live with the virtual consequences. Read more
-
-### The Hitman influences helped, but 007 First Light was a spy story all of Bond's own
-Sun, 20 Dec 2026 12:00:00 +0000 — https://www.rockpapershotgun.com/the-hitman-influences-helped-but-007-first-light-was-a-spy-story-all-of-bonds-own
-
-A mere five doors remain, which makes it all the more surprising when one of them is booted open by a rakish young man with the finest of custom-strapped Omega&trade; timepieces. He drizzles some honeyed words about being a plainclothes Advent Calendar surveyor and although he absolutely, definitely should not be back here, you believe him. An Advent Calendar surveyor, he said? Oh, okay. It's 007 First Light ! Read more
-
-### The Sunday Papers
-Sun, 20 Dec 2026 10:00:00 +0000 — https://www.rockpapershotgun.com/the-sunday-papers-841
-
-Freed from the shackles of the working year, I bounce with a fiddle-de-dee and a toodle-ooo to the top of the nearest Xmas tree, wrapping myself in green tinsel, that I may gaze merrily at all the other poor saps who have to carry on labouring for a few more days. What is this feeling I am feeling? This fizzing in my veins and reddening of my cheeks? Is it seasonal goodwill and love for all humankind? No! It is rage and envy. Bitterness and spite, endless and unreasonable. Other writers! How I hate them. How I despise their eloquence and insight. How I loathe their principle and rigour. Let&rsquo;s list a few, in the penultimate Sunday Papers of 2026. Read more
-
-### Vampire Party is the latest Vampire Survivors spin-off that is seemingly, of all things, an homage to a PS1 party game from Konami you probably haven't heard of
-Sat, 19 Dec 2026 22:55:00 +0000 — https://www.rockpapershotgun.com/vampire-party-is-the-latest-vampire-survivors-spin-off-that-is-seemingly-of-all-things-an-homage-to-a-ps1-party-game-from-konami-you-probably-havent-heard-of
-
-I have to wonder if the mission statement of Vampire Survivors developer poncle is just something along the lines of "wouldn't it be funny if we did [insert random thing here]?" You know, like cart racing , or pretending a piece of DLC is the final update to their very popular game , or, uh, making a "couch-like" party game that is, for some reason, an indie version of Konami's slightly niche PS1 game Poy Poy. This is, against all odds, what Vampire Party is, a game where "accidents happen while up to 4 players throw rocks at each other." Read more
 

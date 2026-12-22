@@ -1,6 +1,36 @@
-# Manga — harvested 2026-12-21T21:50:50.675Z
+# Manga — harvested 2026-12-22T12:05:49.319Z
 
 ## Anime News Network
+
+### Not Your Typical Reincarnation Story Webcomic Gets TV Anime
+Tue, 22 Dec 2026 04:54:18 -0500 — https://www.animenewsnetwork.com/news/2026-12-22/not-your-typical-reincarnation-story-webcomic-gets-tv-anime/.245125
+
+<cite>Angel Next Door Spoils Me Rotten</cite> season 2's Chihiro Kumano helms anime at 100studio × NAMU Animation
+
+### Hatsune Miku's 'Husband' Receives Medal of Honor from Emperor of Japan
+Mon, 21 Dec 2026 23:59:00 -0500 — https://www.animenewsnetwork.com/interest/2026-12-21/hatsune-miku-husband-receives-medal-of-honor-from-emperor-of-japan/.245092
+
+Akihiko Kondo donated 5,000,039 yen (about US$31,000) to Sapporo
+
+### Madoka Kashihara, Roku Tachibana's Monthly Trilemma Manga Ends
+Mon, 21 Dec 2026 20:00:00 -0500 — https://www.animenewsnetwork.com/news/2026-12-21/madoka-kashihara-roku-tachibana-monthly-trilemma-manga-ends/.245066
+
+Final volume ships on February 18
+
+### The Moon on a Rainy Night, A Mangaka's Weirdly Wonderful Workplace Manga Both Go on Hiatus Due to Author Kuzushiro's Health
+Mon, 21 Dec 2026 19:00:00 -0500 — https://www.animenewsnetwork.com/news/2026-12-21/the-moon-on-a-rainy-night-a-mangaka-weirdly-wonderful-workplace-manga-both-go-on-hiatus-due-to-/.245070
+
+Both manga planned to resume in February
+
+### Shima Shinya's Hai Kochira Kaiki-bu Desu Manga Ends in January
+Mon, 21 Dec 2026 18:00:00 -0500 — https://www.animenewsnetwork.com/news/2026-12-21/shima-shinya-hai-kochira-kaiki-bu-desu-manga-ends-in-january/.245065
+
+Horror manga debuted in November 2025
+
+### BookWalker Expands Catalog with HERO'S INC. Titles
+Mon, 21 Dec 2026 17:00:00 -0500 — https://www.animenewsnetwork.com/news/2026-12-21/bookwalker-expands-catalog-with-hero-inc-titles/.245103
+
+<cite>Idol Liberty</cite>, <cite>Bitter & Sweet</cite>, <cite>SWORDGAI</cite>, <cite>SOUL ReVIVER</cite> added
 
 ### Kadokawa Partners with Mantra for Manga AI Translation Tool
 Mon, 21 Dec 2026 16:30:00 -0500 — https://www.animenewsnetwork.com/news/2026-12-21/kadokawa-partners-with-mantra-for-manga-ai-translation-tool/.245101
@@ -32,41 +62,46 @@ Mon, 21 Dec 2026 13:30:00 -0500 — https://www.animenewsnetwork.com/review/a-ce
 
 Why does everyone seem to underestimate Mugino?
 
-### Ryōichi Ikegami Launches New Manga
-Mon, 21 Dec 2026 13:15:00 -0500 — https://www.animenewsnetwork.com/news/2026-12-21/ryoichi-ikegami-launches-new-manga/.244873
-
-<cite>Ryo!</cite> debuts in summer 2027
-
-### Ranma ½ Season 3 ‒ Episode 12
-Mon, 21 Dec 2026 12:30:00 -0500 — https://www.animenewsnetwork.com/review/ranma-season-3/episode-12/.245074
-
-Bringing Shampoo back into the mix only multiplies the insanity tenfold.
-
-### Japan's Video Game Rankings, December 7-13
-Mon, 21 Dec 2026 12:15:00 -0500 — https://www.animenewsnetwork.com/news/2026-12-21/japan-video-game-rankings-december-7-13/.245046
-
-<cite>Professor Layton and The New World of Steam</cite> for Switch 2, Switch, debuts at #1, #2; <cite>Attack on Titan 3</cite> for Switch 2 debuts at #8
-
-### Mushoku Tensei: Jobless Reincarnation Volumes 7-9 Light Novel Review
-Mon, 21 Dec 2026 12:00:00 -0500 — https://www.animenewsnetwork.com/review/mushoku-tensei/jobless-reincarnation/volumes-7-9/.243824
-
-I can’t think of any other isekai fantasy series that spends three entire novel volumes exploring the consequences of non-functional genitalia.
-
-### Devils' Crest ‒ Episode 8
-Mon, 21 Dec 2026 11:30:00 -0500 — https://www.animenewsnetwork.com/review/devils-crest/episode-8/.245071
-
-From the moment our heroes were unable to log out, what was going on was pretty obvious.
-
-### Voice Actor Keiichi Noda Dies at 83
-Mon, 21 Dec 2026 11:26:26 -0500 — https://www.animenewsnetwork.com/news/2026-12-21/voice-actor-keiichi-noda-dies-at-83/.245086
-
-Noda died on December 4 due to aortic dissection
-
 ## Crunchyroll News
 
 _Nothing in the last 48 hours._
 
 ## Anime Corner
+
+### Roundtable: Haoling Li on How Chinese Animation is Going International
+Tue, 22 Dec 2026 12:01:27 GMT — https://animecorner.me/roundtable-haoling-li-on-how-chinese-animation-is-going-international/
+
+The sixtieth edition of the most famous pop culture event in Italy, Lucca Comics&hellip;
+
+### The Crow Donghua Reveals Spring 2027 Global Premiere, New Trailer and Japanese Voice Cast
+Tue, 22 Dec 2026 10:45:13 GMT — https://animecorner.me/the-crow-donghua-reveals-spring-2027-global-premiere-new-trailer-and-japanese-voice-cast/
+
+The upcoming Chinese animated series THE CROW (Chu Wu) has revealed a new teaser&hellip;
+
+### Black Clover Season 2 Reveals New Battle Trailer and Yami & Nacht Visual Ahead of Finale
+Tue, 22 Dec 2026 09:45:48 GMT — https://animecorner.me/black-clover-season-2-reveals-new-battle-trailer-and-yami-nacht-visual-ahead-of-finale/
+
+Black Clover Season 2 revealed a new battle visual for Yami and Nacht, along with a special trailer highlighting the season's fights.
+
+### Not Your Typical Reincarnation Story Webtoon Gets TV Anime, Reveals First Visual and Staff
+Tue, 22 Dec 2026 09:12:50 GMT — https://animecorner.me/not-your-typical-reincarnation-story-webtoon-gets-tv-anime-reveals-first-visual-and-staff/
+
+The popular Korean webtoon Not Your Typical Reincarnation Story has officially announced a TV anime adaptation, revealing its first visual and main staff.
+
+### Nippon Sangoku Manga Gets Official English Release From Seven Seas in October 2027
+Tue, 22 Dec 2026 07:37:12 GMT — https://animecorner.me/nippon-sangoku-manga-gets-official-english-release-from-seven-seas-in-october-2027/
+
+Seven Seas Entertainment announced the English licensing of Ikka Matsuki's NIPPON SANGOKU manga, scheduled to launch in October 2027.
+
+### Aoashi Season 2 Part 2 Reveals Trailer Ahead of April 2027 Release
+Tue, 22 Dec 2026 06:28:33 GMT — https://animecorner.me/aoashi-season-2-part-2-reveals-trailer-ahead-of-april-2027-release/
+
+AOASHI Season 2 anime revealed a new trailer for Part 2, which is scheduled to premiere in April 2027. Crunchyroll will continue to stream the show.
+
+### Smoking Behind the Supermarket, Firefly Wedding Creators and More Draw Special Illustrations for The Apothecary Diaries Movie
+Tue, 22 Dec 2026 05:34:48 GMT — https://animecorner.me/smoking-behind-the-supermarket-firefly-wedding-creators-and-more-draw-special-illustrations-for-the-apothecary-diaries-movie/
+
+The Apothecary Diaries: The Late Lady’s Treasure anime movie got new illustrations from manga artists, including creators of Smoking Behind the Supermarket with You, Firefly Wedding, My Happy Marriage and more.
 
 ### Magic Knight Rayearth 2026 Cour 2 Unveils New Visual, Trailer, Additional Cast
 Mon, 21 Dec 2026 14:00:19 GMT — https://animecorner.me/magic-knight-rayearth-2026-cour-2-unveils-new-visual-trailer-additional-cast/
@@ -93,42 +128,12 @@ Mon, 21 Dec 2026 08:15:47 GMT — https://animecorner.me/tank-chair-season-2-ani
 
 TANK CHAIR anime has officially announced Season 2, which is scheduled to premiere in 2027. The news arrived immediately after Season 1 finished.
 
-### Hunter x Hunter Chimera Ant Arc Stage Play Reveals 8 New Visuals Ahead of January 2027 Premiere
-Mon, 21 Dec 2026 04:42:45 GMT — https://animecorner.me/hunter-x-hunter-chimera-ant-arc-stage-play-reveals-8-new-visuals-ahead-of-january-2027-premiere/
-
-HUNTER x HUNTER THE STAGE 4 has revealed a collection of eight new visuals featuring characters from the Chimera Ant Arc.
-
-### One Piece Reveals Official Birthdays for Xebec and 7 Other Rocks Pirates Members Ahead of God Valley Movie
-Mon, 21 Dec 2026 04:20:22 GMT — https://animecorner.me/one-piece-reveals-official-birthdays-for-xebec-and-7-other-rocks-pirates-members-ahead-of-god-valley-movie/
-
-ONE PIECE has officially revealed the birthdays of eight members of the Rocks Pirates, including their captain, Rocks D. Xebec.
-
-### Black Clover Season 2 Reveals Episode 13 (Finale) Preview, Confirms December 26 Broadcast Time Change
-Mon, 21 Dec 2026 03:43:17 GMT — https://animecorner.me/black-clover-season-2-reveals-episode-13-finale-preview-confirms-december-26-broadcast-time-change/
-
-Black Clover Season 2 released the Episode 13 preview images, synopsis (Episode 183 overall & season finale) ahead of its December 26 premiere.
-
-### Though I Am an Inept Villainess Cour 2 Reveals Main Trailer Featuring Ending Song
-Sun, 20 Dec 2026 12:09:42 GMT — https://animecorner.me/though-i-am-an-inept-villainess-cour-2-reveals-main-trailer-featuring-ending-song/
-
-Though I Am an Inept Villainess Cour 2 revealed a pre-broadcast trailer that features&hellip;
-
-### Dark Gathering Season 2 Kyoto Operation Bellflower Regicide Arc Teaser Trailer Released
-Sun, 20 Dec 2026 09:48:40 GMT — https://animecorner.me/dark-gathering-season-2-kyoto-operation-bellflower-regicide-arc-teaser-trailer-released/
-
-The previously announced Dark Gathering Season 2 Kyoto Operation Bellflower Regicide Arc revealed a&hellip;
-
-### Akane-banashi Season 2 Reveals Main Trailer Featuring Theme Songs
-Sun, 20 Dec 2026 09:45:33 GMT — https://animecorner.me/akane-banashi-season-2-reveals-main-trailer-featuring-theme-songs/
-
-Akane-banashi Season 2 revealed a main trailer that features the opening and ending theme&hellip;
-
-### One Piece Film God Valley Reveals Teaser Trailer, August 6, 2027 Premiere
-Sun, 20 Dec 2026 08:54:17 GMT — https://animecorner.me/one-piece-film-god-valley-reveals-teaser-trailer-august-6-2027-premiere/
-
-The upcoming ONE PIECE FILM GOD VALLEY anime movie revealed the first teaser trailer and an August 6, 2027 premiere date for Japan.
-
 ## MyAnimeList News
+
+### Webtoon Not Your Typical Reincarnation Story Gets TV Anime
+Tue, 22 Dec 2026 02:29:20 -0800 — https://myanimelist.net/news/75080522?_location=rss
+
+Entertainment company Hike announced a television anime adaptation of Lemon Gaeguri and Ajin s Not Your Typical Reincarnation Story webtoon on Tuesday, revealing the main staff and a teaser visual (pictured). The anime will premiere under the Japanese title Yoku Aru Reijou Tensei dato Omotta noni on TV Asahi and BS Asahi. Staff Director: Chihiro Kumano (Otonari no Tenshi-sama ni Itsunomanika Dame Ningen ni Sareteita Ken 2) Series Composition: Ayumi Sekine (IDOLiSH7) Character Design: Eriko...
 
 ### New Magic Knight Rayearth TV Anime Unveils Supporting Cast, Main Promo, Theme Songs for Second Cour
 Mon, 21 Dec 2026 04:47:58 -0800 — https://myanimelist.net/news/75076797?_location=rss
@@ -155,46 +160,16 @@ Sun, 20 Dec 2026 06:51:46 -0800 — https://myanimelist.net/news/75073450?_locat
 
 The 12th and final episode of Tank Chair ended with an announcement on Sunday that a second season is in production. The official site also revealed an announcement visual (pictured) and promo. The second season will premiere in 2027. Produced by Polygon Pictures, the television anime adapting Manabu Yashiro s action super power manga, premiered on October 4. Amazon Prime Video simulcast the series with multiple subtitles and dubs. Yashiro originally began drawing the manga on the Magazine...
 
-### Manga Egao no Taenai Shokuba desu. , Amayo no Tsuki Enter Hiatus
-Sun, 20 Dec 2026 01:49:57 -0800 — https://myanimelist.net/news/75072839?_location=rss
-
-The official X (formerly Twitter) account for Kuzushiro&rsquo;s Egao no Taenai Shokuba desu. (A Mangaka s Weirdly Wonderful Workplace) and Amayo no Tsuki (The Moon on a Rainy Night) announced that both manga will be going on hiatus due to the author s poor health. The statement confirmed that serialization of both titles will be suspended for the time being, with plans to resume around February 2027. The details regarding its return schedule will be announced through the official X ac...
-
-### Dark Gathering: Kyoto - Shiigyaku Kikyou-hen Reveals Additional Cast, Staff, Teaser Promo for Summer 2027
-Sun, 20 Dec 2026 00:18:19 -0800 — https://myanimelist.net/news/75072631?_location=rss
-
-The Dark Gathering Jump Studio stage revealed additional cast, staff, and a teaser promo for the second season on Sunday. The new season, subtitled Kyoto - Shiigyaku Kikyou-hen (Kyoto Operation Bellflower Regicide Arc), will premiere in Summer 2027. Voice actor Akira Ishida (Yomi no Tsugai) is joining the cast as Jinja no Ojisan (Man at the Shrine). Staff Director: Hiroshi Ikehata (Kaya-chan wa Kowakunai) Series Composition: Shigeru Murakoshi (Apocalypse Hotel) NEW Character Design: Yuuri Ichino...
-
-### Haikyuu!! Movie: vs. Chiisana Kyojin Announces Additional Cast
-Sat, 19 Dec 2026 22:51:10 -0800 — https://myanimelist.net/news/75072432?_location=rss
-
-The Haikyuu!! Jump Super Stage at Jump Festa 2027 revealed additional cast and a third teaser promotional video for the second part of the two-part movie, Haikyuu!! Movie: vs. Chiisana Kyojin, on Sunday. The movie will open in theatres in Japan on June 4, 2027. Cast Gao Hakuba: Takanori Miyazaku Aikichi Suwa: Ryunosuke Watanuki (Blue Lock) Izuru Nozawa: Tatsumaru Tachibana (Ao Ashi) Keiichirou Kambayashi: Chiharu Sawashiro (Wind Breaker) Kazuyoshi Bessho: Genta Nakamura (Seihantai na Kimi to Bok...
-
-### Dandadan Gets Movie in 2028, 3rd Season Airs in Summer 2027
-Sat, 19 Dec 2026 21:06:24 -0800 — https://myanimelist.net/news/75072236?_location=rss
-
-The Dandadan Jump Super Stage at Jump Festa 2027 unveiled an anime movie, its main staff, visual (pictured below right) two additional cast, staff, and a key visual (pictured top right) for the third anime season on Sunday. The anime series adapting Yukinobu Tatsu s supernatural comedy manga will air in July 2027, with the sequel movie slated for a 2028 premiere. Staff Director: Tetsuya Wakano (Donten ni Warau Gaiden) NEW Series Composition, Script: Hiroshi Seko (Dorohedoro) Music: Kensuke...
-
-### Chainsaw Man: Shikaku-hen Unveils Supporting Cast, Third Teaser Promo for Summer 2027
-Sat, 19 Dec 2026 19:50:25 -0800 — https://myanimelist.net/news/75072092?_location=rss
-
-The Jump Super Stage for Chainsaw Man: Shikaku-hen (Chainsaw Man: Assassins Arc) at Jump Festa 2027 revealed five supporting cast and a third teaser promotional video on Sunday. The anime series adapting Tatsuki Fujimoto s action fantasy manga will air in Summer 2027. Cast Hirofumi Yoshida: Yuuma Uchida (Jujutsu Kaisen) Elder Brother: Ryoutarou Okiayu (Bleach) Master: Mamiko Noto (Re:Zero kara Hajimeru Isekai Seikatsu) Quanxi: Yuu Kobayashi (Dorohedoro) Santa Claus: Jin Urayama (Summertime...
-
-### Haikyuu!! Bakemono-tachi no Iku Tokoro Reveals Cast Pair, Teaser Promo
-Sat, 19 Dec 2026 19:25:59 -0800 — https://myanimelist.net/news/75072040?_location=rss
-
-The Haikyuu!! Jump Super Stage at Jump Festa 2027 revealed an additional cast pair and a teaser promotional video for the special short anime, Haikyuu!! Bakemono-tachi no Iku Tokoro on Sunday. The special will premiere in 2027. Voice Actors Fukushi Ochiai (One Piece) and Yuuma Uchida (Medalist) are joining the cast as Wakatsu Kiryuu and Michiru Usuri, respectively. Susumu Mitsunaka (Haikyuu!! Karasuno Koukou vs. Shiratorizawa Gakuen Koukou) is directing the special and writing the script at Pro...
-
-### Manga Katekyou Hitman Reborn! Gets New Anime Project
-Sat, 19 Dec 2026 19:16:43 -0800 — https://myanimelist.net/news/75072027?_location=rss
-
-The Jump Studio special stage commemorating the 20th anniversary of the Katekyou Hitman Reborn! (Reborn!) anime series announced a new anime project for Akira Amano s action comedy manga on Sunday. Amano originally published Reborn! as a one shot, later retitled Katekyo Hitman Reborn!, in Weekly Shounen Jump in November 2003. The manga began regular serialization in May 2004, concluding in November 2012. Shueisha published the 42nd and final volume in March 2013. As of July 2016, the manga...
-
 ## Otaku USA
 
 _Nothing in the last 48 hours._
 
 ## Anime UK News
+
+### Anime UK News Review of 2026 Anime UK News Review of 2026 Part 2: Manga, Manhwa and Light Novels
+Tue, 22 Dec 2026 10:00:41 +0000 — https://animeuknews.net/2026/12/anime-uk-news-review-of-2026-anime-uk-news-review-of-2026-part-2-manga-manhwa-and-light-novels/
+
+The writers at Anime UK News have been looking back over their favourite reads of 2026 and are here to recommend the titles that stood out – as well as recommending new titles to look out for in 2027!
 
 ### Anime UK News Review of 2026 Part 1: Anime
 Mon, 21 Dec 2026 10:00:21 +0000 — https://animeuknews.net/2026/12/anime-uk-news-review-of-2026-part-1-anime/

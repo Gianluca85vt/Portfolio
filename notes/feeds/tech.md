@@ -1,6 +1,16 @@
-# Tech — harvested 2026-12-21T21:50:50.675Z
+# Tech — harvested 2026-12-22T12:05:49.319Z
 
 ## Ars Technica
+
+### Is SpaceX s Starship finally "operational"? Yes, with a few caveats.
+Tue, 22 Dec 2026 03:49:39 +0000 — https://arstechnica.com/space/2026/12/is-spacexs-starship-finally-operational-yes-with-a-few-caveats/
+
+The engineer in charge of SpaceX's launch operations said something interesting during the company's live broadcast of the latest flight of the Starship mega-rocket Monday. Kiko Dontchev, SpaceX's vice president of launch, participated in a prerecorded interview at Launch Complex 39A, the seaside facility SpaceX leases from NASA at Kennedy Space Center, Florida. Behind him, a stainless steel Super Heavy booster stood in the starting blocks undergoing tests ahead of the Starship program's first flight from Florida's Space Coast early next year. The rocket's Starship upper stage will arrive in Florida from its Texas factory in the coming weeks. A thousand miles to the west, SpaceX counted down to launch of Starship's last flight of 2026 from Starbase, Texas, the company's privately-owned spaceport just north of the US-Mexico border. All 16 Starship flights to date have departed from Starbase. SpaceX's Starship launch campaign in 2027 will begin in Florida. Read full article Comments ]]>
+
+### EFF s new browser extension strips Google and Bing down to Just the Links
+Mon, 21 Dec 2026 22:11:56 +0000 — https://arstechnica.com/gadgets/2026/12/effs-new-browser-extension-strips-google-and-bing-down-to-just-the-links/
+
+The Electronic Frontier Foundation (EFF) released a browser extension on December 14 for anyone who wants search results to list actual webpage links rather than an AI summary at the top. The extension is appropriately named Just the Links, and it adds a bit of whimsy with its winking lynx logo. The extension is free and open source, and it's available now from EFF's GitHub . With the extension activated, AI search summaries and answers are automatically filtered out of your search results. The extension can't filter out AI-created web results, but it does provide direct links to other websites rather than just feeding you what the machine decides. In a December 17 open letter to Google , EFF weighed in on the recent lawsuit that resulted in a $1 billion settlement over FTC claims that Google deceptively rolled out Gemini to children under 13 and collected their data. The organization also offered suggestions for further changes to better protect user choice. As part of the settlement, Google has committed to providing opt-out controls for students and schools. Read full article Comments ]]>
 
 ### Vibe coders take on Strava s $80 "Year in Sport" paywall
 Mon, 21 Dec 2026 21:44:38 +0000 — https://arstechnica.com/ai/2026/12/vibe-coders-take-on-stravas-80-year-in-sport-paywall/
@@ -52,17 +62,27 @@ Mon, 21 Dec 2026 14:41:07 +0000 — https://arstechnica.com/health/2026/12/new-h
 
 Although 80 percent of cardiovascular disease is preventable , heart disease remains the leading cause of death in the United States. On December 10, 2026, the American Heart Association and American College of Cardiology released new guidelines for preventing cardiovascular disease , updating their recommendations for the first time since 2019. The guidelines focus on preventing atherosclerosis , a process in which cholesterol-containing deposits called plaque build up in the walls of arteries. Atherosclerosis is the underlying cause of most heart attacks and many strokes. While many familiar recommendations remain, the new guidelines place greater emphasis on preventing cardiovascular disease throughout life, beginning in childhood, primarily through heart-healthy lifestyle strategies. They also introduce new approaches to estimating a person’s risk of developing cardiovascular disease and expand recommendations concerning diet, exercise, sleep and recreational substances. Read full article Comments ]]>
 
-### “The answer is no”: What comes next after Americans voted against data centers?
-Mon, 21 Dec 2026 12:00:51 +0000 — https://arstechnica.com/tech-policy/2026/12/the-answer-is-no-what-comes-next-after-americans-voted-against-data-centers/
-
-2026 ended with Big Tech in denial that communities across the US had overwhelmingly voted to restrict AI data centers. After the midterm elections, Adam Kovacevich, CEO of a tech industry trade group and policy coalition called Chamber of Progress, suggested that opposing data centers ranked comparatively low among voters’ top priorities. “The results offer little evidence of a voter mandate to crack down on AI or data centers,” the group said. Rather, it claimed, polls showed that many voters were feeling pinched by the cost of living and sick of divisive Trump policies on immigration and tariffs. “Let’s not confuse an anti-Trump wave with an anti-tech mandate,” Kovacevich said. Read full article Comments ]]>
-
-### What drove 2026’s extraordinary heat and storms? El Niño is only part of the answer.
-Sun, 20 Dec 2026 12:05:36 +0000 — https://arstechnica.com/science/2026/12/what-drove-2026s-extraordinary-heat-and-storms-el-nino-is-only-part-of-the-answer/
-
-In November 2026, Earth crossed a temperature threshold that sounded alarm bells around the world. For the first time in modern recordkeeping, the average global surface air temperature for an entire month was more than 2° Celsius (3.6° Fahrenheit) warmer than in the preindustrial era. Two degrees might seem small, but rising temperatures have consequences that are becoming increasingly evident in everyday life. Read full article Comments ]]>
-
 ## The Verge
+
+### The smart home in 2026 was all talk
+2026-12-22T07:00:00-05:00 — https://www.theverge.com/tech/1059427/the-smart-home-in-2026-was-all-talk
+
+Most mornings, when I say "Alexa, make me a coffee grande," my smart Bosch espresso machine brews the Americano-style beverage without a problem. But once in a while, Alexa responds, "I'd love to, but I'm fresh out of arms and a coffee maker," or shows me an AI-generated image of a coffee grinder . That's the state of smart home voice assistants in a nutshell: They've gotten chattier and better at understanding what we say, but they still don't really understand our homes. I spent 2026 testing Alexa Plus, Gemini for Home, and Siri AI in my smart home. This new breed of generative AI-powered assistants , which arrived in millions of homes this … Read the full story at The Verge. ]]>
+
+### Meta Muses can now talk to each other
+2026-12-22T05:41:22-05:00 — https://www.theverge.com/tech/1060822/meta-muse-agent-network-shared-spaces
+
+Meta has given its Muse agents the ability to communicate and collaborate with each other on shared goals. The newly announced Muse Network lets your personal Muse connect with Muses owned by family, friends, and colleagues, allowing the agents to coordinate in the background and exchange information so both parties are on the same page when planning activities or day-to-day tasks. Some of the use case examples Meta provided for Muse Network include partners and parents coordinating school pickups and adjusting travel plans around flight schedules, or planning birthday parties and vacations between close friends that take all the participan … Read the full story at The Verge. ]]>
+
+### Nvidia scandal propels Congress to crack down on chip exports
+2026-12-21T18:05:26-05:00 — https://www.theverge.com/policy/1060680/congress-chip-export-controls-nvidia
+
+Congress has sent three chip export control bills to President Donald Trump's desk in the wake of a massive security scandal at Nvidia that united lawmakers in the final weeks of the year. The House voted 331-0 on Monday to send a package that includes the AI OVERWATCH Act, the MATCH Act, and the Chip Security Act to the president. It followed the Senate's passage of the legislation by unanimous consent, despite failing to pass a broader annual defense spending package the bills were initially attached to. Collectively, the bills would give Congress stronger oversight of chip exports, increase restrictions on manufacturing equipment to mak … Read the full story at The Verge. ]]>
+
+### Congress approves warrantless surveillance — but swears change is coming
+2026-12-21T17:37:01-05:00 — https://www.theverge.com/tech/1060653/fisa-section-702-extension-passed
+
+After a long, drawn-out battle and a late-night vote, Congress finally succeeded in reauthorizing Section 702 of the Foreign Intelligence Surveillance Act, a controversial spying authority that lets the federal government intercept foreigners' communications without a warrant. The Senate's 73-25 vote came early Sunday morning, not long after midnight. President Donald Trump is expected to sign the extension into law. But, as is often the case with FISA, there's a catch: Section 702 is extended only until mid-June, at which point it will lapse unless Congress reauthorizes it again. This isn't the first time Congress has kicked the FISA can d … Read the full story at The Verge. ]]>
 
 ### Linux 7.4 launches with HDMI 2.1 support for AMD graphics cards
 2026-12-21T16:42:20-05:00 — https://www.theverge.com/tech/1060564/linux-7-4-amd-hdmi-2-1
@@ -94,27 +114,27 @@ Hackers accessed Coinbase customers' personal data stored by a third-party ident
 
 New leaks of Microsoft's upcoming Xbox Elite 3 controller reveal an easy way to customize the gamepad. Three renders of the Elite 3 shared to Windows Central by "verified sources unauthorized to share Microsoft's plans" show the controller with multiple faceplate styles. The images appear to confirm earlier leaks shared to Reddit about swappable faceplates discovered in the source code of the Xbox Design Lab website . The renders show the Elite 3 with a translucent green Xbox 25th anniversary design, plus designs inspired by Fable and Halo games. Other customization options will include green, orange, blue, pink, purple, and over a dozen oth … Read the full story at The Verge. ]]>
 
-### The AirPods Max 2 are still down to their lowest price
-2026-12-21T10:42:24-05:00 — https://www.theverge.com/gadgets/1060151/airpods-max-2-apple-pixel-watch-pc-amd-cpu-ram-deal-sale
-
-It’s time to finish up your holiday shopping, whether you’re pulling together some loose ends to buy for others, or you’re looking to get in on deals for yourself before they expire. For those who are deep in Apple’s ecosystem, the AirPods Max 2 are a great gift for music lovers, and they’re still selling at their best-ever price of $399 (originally $549) at Amazon in select colors and Best Buy in all color options. These aren’t the most affordable flagship over-ear noise-canceling headphones you can buy, but the Max 2 are some of the nicest. Bose and Sony’s competing headphones that are currently $100 and $52 cheaper, respectively, deliver sound quality and sound-dampening ANC that rivals the Max 2, but Apple has every other company beat with its premium build materials. It’s easier to see where your hard-earned money is going with headphones that look and feel this nice. Apple AirPods Max (second-gen) Where to Buy: $549 $399 at Amazon $549 $399 at Best Buy The AirPods Max 2 aren’t packed with the kinds of sweeping improvements and new features meant to tempt owners of the first-gen model, but first-time buyers are in for a treat. They’re comfortable (yet a little heavy due to the high-end build materials), with breathable ear cups and a mesh headband. The Max 2 boast incredible sound quality, and they’re easy to control thanks to the digital crown input borrowed from the Apple Watch lineup. Read our review of the AirPods Max 2 . A few other great, Verge-approved deals I hav
-
-### Nilay Patel answers your questions about Bill Gates, Elon Musk, and AI
-2026-12-21T10:00:00-05:00 — https://www.theverge.com/podcast/1059554/decoder-mailbag-ai-backlash-bill-gates-cloudflare-jensen-huang-openai-anthropic
-
-This interview has been lightly edited by length and clarity. Greg Ott: Hello, and welcome to Decoder , Nilay Patel s show about big ideas and other problems. I m Greg Ott, supervising producer of the program, joined of course by Nick Statt, our intrepid senior producer here on the show, and our guest today, Nilay Patel, the namesake of the Decoder program. Nilay, thank you for joining us right before the holidays to talk all things Decoder from our fun audience here. Nilay Patel: It took me like four years to figure out how to say “big ideas and other problems.” It looks great on paper. It s actually really hard to say. GO: Because there s a pause built into it. So you ve set up a performance. Nick and I have combed through the Decoder inbox from the past few months. This episode is a bunch of mailbag questions to give people a response to their thoughts and questions before the holiday season. Nilay, I thought we d have Nick set us up for one of the biggest interviews you did this year with Mr. Bill Gates , famously of the Microsoft Corporation and the Gates Foundation. That is one of the biggest videos we put out all year on Decoder , with over a million views on YouTube — and by the way, if you re not a YouTube subscriber, please subscribe. We are begging you, we would love to have you on the channel. We put out new stuff all the time there, Nilay s Yaps, things like that. We got an email here, Nick, if you want to read this, just about some of the pushback. There s a lot
-
-### Instinct is the first AI agent given access to Amazon listings
-2026-12-21T09:00:00-05:00 — https://www.theverge.com/tech/1060096/amazon-shopping-instinct-ai-agent-integration
-
-Instinct has forged a partnership with Amazon that allows its AI agent to include Amazon listings in product recommendations. That makes Instinct the first third-party personal AI assistant to offer an approved Amazon shopping integration, after Amazon blocked other agents from shopping on its platform, including Meta's Muse . It's a significant achievement for Instinct, which launched its own app earlier this month and is a relative underdog in the growing market for personalized AI agents. While Amazon has pushed back on other AI assistant integrations over privacy and security concerns , Instinct appears to have circumvented some of thos … Read the full story at The Verge. ]]>
-
-### When we look at AI all we see is ourselves
-2026-12-21T07:00:00-05:00 — https://www.theverge.com/ai-artificial-intelligence/1056947/narcissus-died-you-know
-
-Most of the time, when people talk about AI, the only thing they see is themselves. It is why Mark Zuckerberg imagines automating his personal and family life; why Dario Amodei and Sam Altman imagine a god-machine that, not coincidentally, makes them the most powerful men on Earth; why Jensen Huang insists selling Nvidia chips to China is good, actually; why Elon Musk thinks the solution to AI is data centers in space; why Alex Karp at various times represents his company as "anti-woke" and "progressive," depending on who happens to be occupying the halls of power. It's not just the rich and famous guys. A friend - a programmer - had used … Read the full story at The Verge. ]]>
-
 ## Tom's Hardware
+
+### 36-year-old Macintosh Classic survives two years on a Canadian roof through rain, snow, and 100°F+ summers — boots right where it sat via extension cord and passes full hardware diagnostics
+Tue, 22 Dec 2026 11:50:00 +0000 — https://www.tomshardware.com/desktops/36-year-old-macintosh-classic-survives-two-years-on-a-canadian-roof-through-rain-snow-and-100-f-summers-boots-right-where-it-sat-via-extension-cord-and-passes-full-hardware-diagnostics
+
+Retro tech YouTuber CelGenStudios left a Macintosh Classic on his roof in Canadian weather for two years. Subjected to extreme heat, cold, rain, and snow, the tortured Mac refused to die, powering up with a single flick of the switch while still on the roof, with an extension cord bringing the juice after two long, punishing years. CGS says he was inspired by Crusty, a Macintosh SE buried for six months, revived, left underwater in a creek for another eight months, and still managed to live. Sold from 1990 to 1992, the Classic was the first Mac that sold for under $1000, at only $999. Its incredibly low price made it sell like hotcakes, making the Classic a common find — CGS describes it as a cockroach, often found in the filthiest storage spaces and refusing to die. CGS found his Classic as he described it, deep in storage while helping someone move out of their house. Considering how common the Classic is, CGS says he doesn’t feel bad about what he did to the oblivious Mac. Before he put it on the roof, he first had to do a few things to give the Classic a fair shot. Firstly, he confirmed that it actually did work; then he cleaned and lubricated the floppy disk drive and replaced the electrolytic capacitors. The electrolytic capacitors in old tech are notorious for leaking, causing damage to nearby components and circuitry. After “recapping” the Classic and placing a piece of cardboard over the floppy disk drive slot, he put it up on his roof on November 1, 2024, not to be 
+
+### Score a $300 saving on this all-white RTX 5060 gaming PC with 32GB DDR5, now $1,699
+Tue, 22 Dec 2026 11:45:00 +0000 — https://www.tomshardware.com/desktops/gaming-pcs/score-a-usd300-saving-on-this-all-white-rtx-5060-gaming-pc-with-32gb-ddr5-now-usd1-699-liquid-cooled-abs-rig-ships-with-an-exclusive-20-core-intel-cpu-and-a-1tb-ssd
+
+Need to replace your gaming rig before the year is out? This ABS pre-built should be on your radar. You can pick up this all-white ABS Kaze II Aqua gaming PC with an Nvidia GeForce RTX 5060 for $1,699.99 right now. That's a $300 saving in your pocket for a machine that'll be ready for 1080p gameplay. ● Check out this deal at Newegg ABS is Newegg's own brand, and it's often among the cheapest on the market. You're getting a spec sheet with modern components and performance that'll be able to hit high frame rates at 1080p, with the potential for 1440p gameplay with DLSS at your disposal. First things first is an exclusive Intel CPU, the Intel Core Ultra 260K. This is only available in a couple of ABS machines like this, and ships with 20 cores and a max boost clock speed of 5.4 GHz. It's basically the same CPU as the 265K with just a slightly reduced clock speed. This ABS Kaze II Aqua gaming PC is a formidable option for 1080p gaming. It comes with an exclusive 20-core Intel CPU, an Nvidia GeForce GeForce RTX 5060 8GB graphics card, a 1TB NVMe SSD with Gen 4 speeds, and 32GB of DDR5-6000 RAM. View Deal The 260K will be matched well with the Nvidia GeForce RTX 5060 installed in this rig. It's an Nvidia Blackwell GPU with 3,840 CUDA cores and 8GB of GDDR7 VRAM, operating on a 128-bit memory bus. It's powered by a single eight-pin PCIe connector, so no need to worry about melting cables with this one. The RTX 5060 8GB is a budget-focused GPU that sits just above the very entry-lev
+
+### Congress unanimously passes three-bill China AI chip crackdown — package targets ASML chipmaking tools, adds smuggling safeguards, and curbs Trump's license power
+Tue, 22 Dec 2026 11:25:00 +0000 — https://www.tomshardware.com/tech-industry/artificial-intelligence/congress-unanimously-passes-three-bill-china-ai-chip-crackdown-package-targets-asml-chipmaking-tools-adds-smuggling-safeguards-and-curbs-trumps-license-power
+
+After the U.S. Senate passed the National Defense Authorization Act (NDAA) on Sunday, the U.S. House of Representatives on Monday unanimously approved the package of three bills that impose additional restrictions on China's access to advanced AI hardware and semiconductor production equipment. The legislation now heads to President Donald Trump, who faces a difficult choice as he does not support all three measures, yet Congress has enough votes to override a potential veto. The package incorporates the AI Overwatch Act, the Chip Security Act, and the MATCH Act. Essentially, the three measures restrict the ability of China to procure advanced AI processors, constrain its ability to produce such chips domestically using chipmaking tools made by ASML in Europe as well as Tokyo Electron in Japan, and introduce additional mechanisms to enforce American export controls. While Trump generally supports restrictions on exports of advanced AI hardware to China and other adversaries as well as the plan to force allies to adhere to U.S. export restrictions with their export rules for advanced chipmaking tools, there are certain things not exactly endorsed by the President amid the current trade dynamics with China. All three bills were originally incorporated into a version of the National Defense Authorization Act (NDAA). However, after lawmakers failed to reach an agreement over the annual defense legislation last week, the Senate consolidated the semiconductor-related provisions int
+
+### Solo dev's open-source GIF encoder shrinks files up to 32% — Supergif built from scratch in Rust, beats FFmpeg and gifski by using LZW to guide intentional color errors
+Tue, 22 Dec 2026 11:00:00 +0000 — https://www.tomshardware.com/software/programming/solo-devs-open-source-gif-encoder-shrinks-files-up-to-32-percent-supergif-built-from-scratch-in-rust-beats-ffmpeg-and-gifski-by-using-lzw-to-guide-intentional-color-errors
+
+A new open-source GIF encoder, called Supergif , successfully compresses files 26-32% smaller than those produced by FFmpeg, gifski, and gifsicle with only a minor loss in image quality. Built "from scratch" in Rust, Supergif conforms to the GIF89a format, meaning that anyone can view images encoded in Supergif without the need for additional software. But the most surprising thing about Supergif is that it's a solo endeavor developed by one person, Jordan Fulghum. Like other GIF encoders, Supergif employs a lot of simple tricks to reduce file size without losing too much quality. If two frames of a GIF are extremely similar, then the second frame will have most of its pixels replaced with transparent values. And if a frame contains a lot of extremely similar colors, like two imperceptibly different shades of red, for example, those separate colors will be converted into a single color value. These tricks feed into the GIF format's LZW algorithm, which compresses image data into a "dictionary" of reusable patterns, as opposed to a stream of individual pixels. Every repeated pattern within a GIF is an opportunity to reduce file size, hence the need for aggressive transparency and color homogenization between frames. You can view Supergif below, followed immediately by a GIF encoded in gifski. Supergif in action (Image credit: Supergif) gifski comparison. (Image credit: gifski) Classic GIF encoders pick a color palette before running LZW, meaning that unnecessary byte-wasting p
 
 ### OpenAI Voyager debuts for AI-assisted chip design and the 'next generation of game development'
 Mon, 21 Dec 2026 20:00:00 +0000 — https://www.tomshardware.com/tech-industry/artificial-intelligence/openai-voyager-debuts-for-ai-assisted-chip-design-and-the-next-generation-of-game-development-amd-and-epic-games-among-first-customers-using-new-gpt-ada-model
@@ -156,27 +176,47 @@ Mon, 21 Dec 2026 14:40:00 +0000 — https://www.tomshardware.com/pc-components/g
 
 Radeon owners report that AMD’s Adrenalin 26.12.1 driver, released Wednesday, can make video playback stutter or repeat, including YouTube content run in a browser, affecting everyday use. Most reports come from RX 7000 cards, with a smaller group from RX 6000, and many followed a widely shared Reddit post by an RX 7900 XTX owner, who called it “the biggest usability-breaking bug I have encountered using AMD drivers.” The bug was already public before this, posted by a user on the Guru3D forums with a video of it, identified in a pre-release build of the driver at least three days before AMD’s release. Browsers and video players will normally hand video decoding over to dedicated hardware on the graphics card, known as hardware acceleration, thereby bypassing the CPU to save cycles. Apps that at least one user says are affected include Chrome, Firefox, Microsoft Edge, VLC, PotPlayer, Discord streams, Microsoft Teams, WhatsApp Web, Steam store previews, and video editor DaVinci Resolve. It’s convincing enough that one wrote that “[I] thought my gpu was dying.” The easiest way to see it is to play two or more videos at once, which, the original poster says, sets it off immediately. Another user, an RX 7800 XT owner, gets it by switching between two YouTube tabs in the browser. Users say turning off hardware acceleration stops the looping, which points to the driver rather than to any one app. The original poster attempted the usual fixes — a clean reinstall, a factory reset, cl
 
-### Micron says it holds zero strategic agreements with Chinese firms
-Mon, 21 Dec 2026 14:30:00 +0000 — https://www.tomshardware.com/tech-industry/semiconductors/micron-says-it-holds-zero-strategic-agreements-with-chinese-firms-company-says-china-expected-to-account-for-less-than-10-percent-of-2027-revenue
-
-Micron chairperson and CEO Sanjay Mehrotra said during the company’s December earnings call that the company has no strategic customer agreements (SCAs) with China-based customers. According to Digitimes , Chinese tech giants are reportedly seeking to reduce memory orders, so this announcement would potentially limit the impact of the reported volatility in the Chinese market on the company. Micron also estimated that only a single-digit percentage of its revenue will come from China, a reduction from the 11% share that companies headquartered in China and Hong Kong held in its fiscal 2026 annual report, although it’s unclear if the Micron chief is referring to the same geographical entity. Mehrotra made the announcement after a UBS analyst asked him about reports that major Chinese tech giants Alibaba, ByteDance, and Tencent have been trying to renegotiate their multi-year agreements with Samsung and SK hynix . The move comes as the U.S. further tightens its export controls on advanced AI chips. Even as Washington clamps down on AI chip smuggling with assistance from its allies, Nvidia has also unexpectedly suspended the shipment of AI chips permitted under U.S. export rules . The Commerce Department has also now required data centers based in Singapore, Malaysia, Thailand, and Indonesia to acquire export licenses before they can receive their AI GPU shipments. It seems that these tech companies are expecting AI chip supplies to become scarcer because of these events, which 
-
-### Beyond GPUs in the Zettascale Era — AI-assisted software, CPUs, and specialized accelerators challenge Nvidia's dominance
-Mon, 21 Dec 2026 14:05:00 +0000 — https://www.tomshardware.com/pc-components/gpus/beyond-gpus-in-the-zettascale-era-ai-assisted-software-cpus-and-specialized-accelerators-challenge-nvidias-dominance
-
-GPU-based accelerators have long dominated both the AI data center and Top 500 supercomputer worlds due to explicit parallelism and their purpose-built nature. However, as workloads become more complicated, the industry is raising questions about what could be next. Depending on who you ask, the answer varies. We explored how the role of GPUs is being challenged by specialized accelerators, ASICs, and more. AI and HPC GPUs have long dominated AI and supercomputing worlds, but their position is expected to weaken in the coming years. As CPUs acquire advanced matrix engines, custom-built accelerators offer optimizations for specific workloads, and AI-assisted programming promises to reduce dependence on Nvidia's CUDA ecosystem. During a discussion at the SC26 conference, researchers and executives from AMD, Cerebras, ETH Zurich, Microsoft, Nvidia, and national laboratories discussed how alternative architectures could reshape AI infrastructure as the industry moves toward low-precision ZettaFLOPS-scale performance levels while facing power constraints. LineShine shows the way (Image credit: SC26 Presentation) The discussion, titled Beyond the GPU: The Future of AI Acceleration in the Zettascale Era, began with a provocative question: do we still need GPUs, or just architectural components that make them effective? The key essential elements of modern AI accelerators are matrix engines, vector units, and high-bandwidth memory (HBM). All three can be incorporated into CPUs, which
-
-### Kioxia to buy Toshiba's Philippine enterprise SSD assembly business for an estimated $186 million+
-Mon, 21 Dec 2026 14:00:00 +0000 — https://www.tomshardware.com/pc-components/ssds/kioxia-to-buy-the-toshiba-business-that-assembles-its-data-center-ssds-as-ai-demand-grows-toshiba-keeps-hard-drives-and-aims-to-nearly-double-production-capacity
-
-Kioxia has agreed to buy the SSD manufacturing business of Toshiba Information Equipment (Philippines), a Toshiba subsidiary known as TIP. TIP already assembles Kioxia’s data center and enterprise SSDs under contract, but Kioxia seeks its own base for these drives. Toshiba keeps the HDD side, aiming to nearly double HDD production capacity, with both hoping to meet AI’s increasing demand. The deal is expected to close in November 2027, Kioxia said in its release. Kioxia started life as Toshiba’s memory business, which included SSDs, before being spun off in 2017, sold in 2018 , and then renamed in 2019. What didn’t go with it is the Philippine SSD work, which stayed with Toshiba under TIP, and that part has continued to build SSDs for Kioxia as a contract manufacturer ever since. A late stage of making a drive is assembly: Kioxia makes its flash chips in Japan; then those, along with a controller and optionally DRAM, are put together into a finished SSD. The deal involves Toshiba taking its SSD business, which does this work, into a new company, where Kioxia will buy all of the shares rather than buying TIP itself. This would reunite Kioxia with part of its old business; TIP has been making storage products in the Philippines for three decades. Neither company has disclosed a price, but Nikkei Asia estimates it at 30 billion yen ($186 million) or more. Kioxia expects minimal effect of the deal on its consolidated results, but it’s crucial for some of its most important produc
-
-### PlayStation deletes nostalgic Christmas post about games under the tree after massive backlash over 2028 disc-free plans
-Mon, 21 Dec 2026 13:39:06 +0000 — https://www.tomshardware.com/video-games/console-gaming/you-really-must-be-out-of-your-minds-playstation-tried-to-make-everyone-nostalgic-but-it-backfired-massively
-
-A post made by PlayStation Germany on X backfired so massively that the company deleted it, but the backlash keeps on rolling in the replies. In a failed attempt to be festive and nostalgic, the company asked gamers which PlayStation games they remember under the Christmas tree. This turned out to be controversial following Sony's firm decision to stop producing PlayStation discs in 2028 . The original post is now gone, so all we have are screenshots and this response in German , which gathered nearly 160,000 likes by the time of writing. It topped the number of likes on the initial post made by PlayStationDE by a large margin. This response comes from DoesItPlay1, an account centered around physical media. "You really must be out of your minds if you're posting stuff like this while planning to destroy that exact experience in 2028," said the poster (machine-translated from German). @DoesItPlay1 @PlayStationDE Made them remove it lmaoooo https://t.co/2jjRpqfpPk December 20, 2026 Scrolling through the comments doesn't reveal a single kind word in Sony's direction. Posters point out that not being able to own the games on discs comes with a lot of downsides, such as never truly owning the game and always needing an internet connection to be able to download and play it in the first place. @DoesItPlay1 @PlayStationDE Well look at that! Sony deleted their post just like they will delete your digital game that you don't own and didn't find under the tree.How ironic. December 20, 
-
 ## Phoronix
+
+### Mesa 26.3.3 Released As One Of Their Largest Point Releases Ever
+Tue, 22 Dec 2026 06:17:28 -0500 — https://www.phoronix.com/news/Mesa-26.3.3-Released
+
+As a Christmas gift to open-source Linux GPU driver users, Mesa 26.3.3 just released today for what is described as possibly the largest Mesa stable release ever...
+
+### Linux 7.5 Kernel Will Be Compiling Faster With Latest Kbuild Optimizations
+Tue, 22 Dec 2026 06:09:00 -0500 — https://www.phoronix.com/news/Linux-7.5-Kbuild-Perf
+
+The Kbuild/Kconfig updates were merged yesterday for the holiday Linux 7.5 merge window. Notable this cycle is continuing to land more of the Kbuild optimization patches for further speeding up kernel build times on modern systems...
+
+### CachyOS Squeezing More Performance Out Of Its Linux 7.4 Kernel
+Tue, 22 Dec 2026 05:54:06 -0500 — https://www.phoronix.com/news/CachyOS-More-LInux-7.4-Perf
+
+CachyOS is now shipping its newest distribution kernel built atop this weekend's stable release of Linux 7.4...
+
+### Linux 7.5 Ready For New AMD CPUs With More EILVT Registers
+Tue, 22 Dec 2026 05:38:19 -0500 — https://www.phoronix.com/news/Linux-7.5-More-AMD-EILVT
+
+The x86 APIC changes were merged on Monday for the Linux 7.5 merge window. With that merge the kernel is now ready for "future AMD CPUs" with a larger number of EILVT registers...
+
+### Linux 7.5 Prepares Attestation Subsystem
+Mon, 21 Dec 2026 21:00:44 -0500 — https://www.phoronix.com/news/Linux-7.5-Attestation-Subsystem
+
+The Linux Trusted Security Module (TSM) changes merged today for the Linux 7.5 kernel have laid out the initial Attestation Subsystem...
+
+### Linux 7.5 KCSAN To Help Detect Data Races In The Rust Kernel Code
+Mon, 21 Dec 2026 20:35:15 -0500 — https://www.phoronix.com/news/Linux-7.5-KCSAN-Rust
+
+While safe Rust code is designed to completely prevent the possibility of data races at compile-time thanks to its design with borrowing rules, traits, and enforced sync primitives, in practice for Rust code within the Linux kernel it's not completely protected. But with Linux 7.5 it will be more safe than the status quo thanks to Kernel Concurrency Sanitizer "KCSAN" support for Rust...
+
+### Intel s Open-Source Mesa Graphics Driver Code Enables FP8 For Nova Lake P / Xe35
+Mon, 21 Dec 2026 20:20:02 -0500 — https://www.phoronix.com/news/Intel-Mesa-Xe35-FP8
+
+The latest open-source Intel Mesa graphics driver improvements to land in the mainline codebase prior to closing out 2026 is getting ready the FP8 support debuting with the Intel Xe35 graphics IP version, which is found initially for Nova Lake P and Crescent Island (Intel GPU D Series) hardware...
+
+### Linux 7.5 Merges Change To Confirm AMD Zen 6 CPUs Not Affected By VMScape
+Mon, 21 Dec 2026 17:42:29 -0500 — https://www.phoronix.com/news/Linux-7.5-No-Zen-6-VMScape
+
+Linux 7.5 landed a patch today so VMScape security mitigations are no longer unnecessarily applied to new AMD Zen 6 Ryzen and EPYC processors...
 
 ### Linux Now 2~3x Faster For Writing To Cheap USB Flash Drives With FAT32
 Mon, 21 Dec 2026 15:06:31 -0500 — https://www.phoronix.com/news/Linux-Faster-Writes-Cheap-Flash
@@ -198,51 +238,114 @@ Mon, 21 Dec 2026 12:39:53 -0500 — https://www.phoronix.com/news/Linux-7.5-Fast
 
 In addition to the 8~21% faster listing of big directories under Linux 7.5, another VFS change merged for this new kernel is providing faster 4K reads when using direct I/O...
 
-### UK IPO Opinions Sought In DisplayLink Patent Dispute With Open-Source Vino Driver
-Mon, 21 Dec 2026 12:17:51 -0500 — https://www.phoronix.com/news/DisplayLink-Vino-UK-IPO-Opinion
-
-Debuting earlier this year was the open-source Vino driver as an AI-assisted, reverse-engineered driver for modern DisplayLink hardware. DisplayLink owner Synapyics then used legal threats to block this open-source driver on alleged patent infringement. That led the Vino driver developer to take a stand against the allegations by re-publishing the open-source driver code with the alleged infringing code removed while also threatening to seek opinions from the UK Intellectual Property Office (IPO) on the validity of those patents. That has now taken place...
-
-### Benchmarking The AI+Rust Created NVDRIVER Against Nouveau vs. NVIDIA R620 Linux GPU Drivers
-Mon, 21 Dec 2026 09:40:00 -0500 — https://www.phoronix.com/review/nvdriver-benchmarks
-
-Appearing last month was NVDRIVER as an AI generated, reverse-engineered open-source driver for NVIDIA GPUs on Linux. While there is already the upstream Nouveau open-source kernel driver reverse engineered for about the past two decades, the in-development Nova open-source upstream kernel driver being worked on by NVIDIA, and then NVIDIA s open-source out-of-tree driver the past few years, NVDRIVER aims to be yet-another-NVIDIA Linux kernel driver. It s been brought up largely via AI while in this article is an independent look at how NVDRIVER is working in relation to the Nouveau upstream driver stack and the official NVIDIA R620 Linux driver.
-
-### Linux 7.5 Introducing The Ability To Create + Open Directory In One Go
-Mon, 21 Dec 2026 08:27:57 -0500 — https://www.phoronix.com/news/Linux-7.5-Create-Open-Directory
-
-While the Linux kernel has supported the notion of creating a file and returning its file descriptor, for directories on Linux until now it has relied on first creating a directory and then opening it. But with Linux 7.5 is now the ability to create and open a directory in one-go...
-
-### AMD s Open-Source FastFlowLM 1.0.17 Now Fully MIT Licensed Throughout
-Mon, 21 Dec 2026 07:37:32 -0500 — https://www.phoronix.com/news/AMD-FastFlowLM-1.0.17
-
-AMD's FastFlowLM software that is part of ROCm since earlier this year for running LLMs on Ryzen AI NPUs is now fully MIT-licensed throughout the entire codebase...
-
-### Linux 7.5 Makes It 8~21% Faster Listing Big Directories
-Mon, 21 Dec 2026 06:22:00 -0500 — https://www.phoronix.com/news/Linux-7.5-Listing-Big-Directory
-
-Among the early pull requests that Linus Torvalds has already begun merging for the Linux 7.5 kernel are the many Virtual File-System (VFS) updates. This cycle the readdir changes for Linux 7.5 are particularly notable as it can make listing files in a directory much faster -- as much as 21% faster for directories with lots of files...
-
-### Darktable 5.8 Released With Wayland Wide Gamut & HDR Support, MCP Server
-Mon, 21 Dec 2026 06:18:51 -0500 — https://www.phoronix.com/news/Darktable-5.8-Released
-
-Darktable 5.8 is out today as the newest feature update for this RAW photo app and photography workflow application. Very exciting for this leading open-source RAW photo app is having wide gamut and HDR color support on Wayland...
-
-### Linux 7.5 Merges Optimization Yielding 18x Time Reduction For Landlock Operation
-Mon, 21 Dec 2026 06:07:20 -0500 — https://www.phoronix.com/news/Linux-7.5-Landlock-18x
-
-In addition to directory listings being 8~21% faster with already-merged VFS code for Linux 7.5, another one of the Virtual File-System pulls brought another heavy hitting optimization for those making use of the Landlock Linux Security Module (LSM)...
-
-### Intel oneDNN 3.15 Promotes RISC-V From Experimental To Production
-Mon, 21 Dec 2026 05:50:41 -0500 — https://www.phoronix.com/news/Intel-oneDNN-3.15
-
-Intel and the UXL Foundation today released a new version of oneDNN, their open-source library for deep learning operations focused on Intel CPUs and GPUs while also continuing to diversify the spectrum of non-Intel hardware supported too. With oneDNN 3.15, RISC-V processor support was moved from experimental to production rated...
-
 ## The Register
 
-_Feed unavailable: HTTP 403_
+### Ivanti down and out: Pulls IT service management cloud offline after AI-powered attack
+Tue, 22 Dec 2026 11:26:00 +0000 — https://www.theregister.com/security/2026/12/22/ivanti-down-and-out-pulls-it-service-management-cloud-offline-after-ai-powered-attack/5318108
+
+Corporate IT helpdesks and hubs are feeling the pain after Ivanti pulled its entire cloud-hosted IT Service Management (ITSM) platform offline in the wake of an AI-powered attack that handed hackers the credentials to customers' IT environments. The enterprise software slinger said in a security advisory that it first spotted suspicious activity in one of its cloud environments on December 17. By December 20, it was observing suspicious logins across additional environments, initially originating from Hong Kong, mainland China, and Singapore, prompting it to suspend all ITSM cloud services. "This has been an automated attack originating from AI tooling, including at least ARTEX, that has abused legitimate functionality," Ivanti said. "At this time, we do not believe that there is a Zero-day vulnerability being used in these attacks." Ivanti said the attackers accessed a database containing credentials customers had entrusted to its ITSM platform and that it has since received reports that those credentials were used for nefarious purposes in a limited number of customers' environments. The vendor said it is aware of a "handful" of customers whose data may have been compromised and had contacted those affected, though it stopped short of providing a precise figure. Microsoft said it has been tracking a campaign targeting Ivanti-related service principals and application integrations in customers' Entra ID tenants since December 19. The Windows maker has assigned the attackers 
+
+### Open source is a big advantage for vuln detection, PostgreSQL core team member says
+Tue, 22 Dec 2026 10:34:00 +0000 — https://www.theregister.com/ai-and-ml/2026/12/22/open-source-is-a-big-advantage-for-vuln-detection-postgresql-core-team-member-says/5317930
+
+Open source software will have a long-term advantage over its proprietary equivalent in finding and responding to security vulnerabilities with AI, according to a core contributor to PostgreSQL, the open source database system. Recent months have seen waves of vulnerability disclosures, with one IBM estimate suggesting they are up 578 percent in 2026 across major software vendors. However, Dave Page, CTO at open source vendor pgEdge and PostgreSQL Core Team member told The Register that open source projects like PostgreSQL have an inherent advantage over proprietary systems when it comes to finding and acting on security vulnerabilities ahead of nefarious actors. "Oracle database, Microsoft SQL Server, or IBM — and whatever they are investing in Db2 — [are] likely still doing the same thing and they will benefit from AI technologies. PostgreSQL is really going to benefit from the fact it is open source, because it comes back to that 20-something-year-old argument of 'more eyes on the code'." Page argues that the advent of AI bug and vulnerability hunting amplifies this advantage open source software has over its closed-source equivalent, because a more or less limitless number of developers have access to open source code. "That really does matter now because all these security reports and web reports that people are making on open source projects, they're probably not reporting on closed-source software like Oracle because they don't have the source code to point their LLMs 
+
+### Zero coal in prod: Nine nines SLA uptime for Santa
+Tue, 22 Dec 2026 09:30:00 +0000 — https://www.theregister.com/databases/2026/12/22/zero-coal-in-prod-nine-nines-sla-uptime-for-santa/5317636
+
+Strip away the festive magic, and Christmas is really just a massive data problem. Someone has to control the ingestion of billions of messy wish lists, keep the naughty-or-nice ledger consistent, and run split-second predictions from a super-fast sleigh. The Register asked a few top database experts how they would build the North Pole's system. Yesterday we heard from Hannes Mühleisen, co-creator of DuckDB, Co-Founder and CEO at DuckLabs, and former professor of data engineering at Holland’s Radboud University. Today we have the spirited calculations of Luigi Nardi, associate professor at Lund University and founder and CEO of DBtune, a leading company driving advancements in AI. ________________________________________________________________________ Santa has a big job. This is the ultimate SLA: one night, every child, no second chances. You want to try to make it as smooth as possible. You might have around 2 billion children, but that is not really the scary part. It is the seasonality. All year, Santa receives signals saying whether children are behaving well or not, and the workshop builds toys to a forecast, because it can't wait for the final list. Then in December the analytics peak: scores are settled, the list is checked twice, and every present is assigned. The final bit is Christmas Eve, when Santa jumps on the sleigh, flies south from the North Pole to the date line, then chases midnight west across 30-plus time zones. The database settings that are perfect in 
+
+### The missing middle of AI infrastructure
+Tue, 22 Dec 2026 09:00:00 +0000 — https://www.theregister.com/ai-and-ml/2026/12/22/partner-content-the-missing-middle-of-ai-infrastructure/5317749
+
+The AI pilot worked. Now the business wants it available to everyone, connected to internal systems and running throughout the working day. Somewhere in IT, somebody has inherited a production service. That is where the infrastructure questions become harder to defer. How much will usage cost? Which data can leave the organization? What happens when several departments need capacity at once? Cloud APIs are often the quickest route into production, and for many workloads they will remain a sensible choice. But sustained demand, data-handling requirements and the need for greater control can make local inference worth considering. The obstacle is not always the price of the compute. A business may be willing to buy hardware without being willing - or able -to build a suitable facility around it. This is the missing middle xFusion addressed at GITEX Global 2026 with its Token Factory architecture and TokenBox™ inference appliance. Local AI systems already exist. The opportunity is to make them practical for organizations whose premises and IT teams were not built around running AI infrastructure. Owning the capacity means owning the job Cloud inference turns consumption into a bill. Local infrastructure turns it into a capacity-planning exercise, with maintenance attached. Neither arrangement is inherently cheaper. An enterprise with steady, predictable demand may find a good use for dedicated hardware. One with occasional bursts of activity could spend much of its time powering
+
+### Two more alleged ShinyHunters named while accusations fly of murder-for-hire plot against ex-Google threat hunter
+Tue, 22 Dec 2026 00:02:45 +0000 — https://www.theregister.com/security/2026/12/22/two-more-alleged-shinyhunters-named-while-accusations-fly-of-murder-for-hire-plot-against-ex-google-threat-hunter/5318089
+
+A US grand jury indictment unsealed on Monday names two alleged ShinyHunters members, 23-year-old Adel Zohair El Mainy and 27-year-old Rafael Lenoir. The two men, both French nationals, were arrested in France in 2025 and face prosecution. Also on Monday, another suspected ShinyHunter – one of the cybercrime gang’s alleged leaders, Pepijn van der Stap – appeared in a Dutch court where prosecutors reportedly named two intended victims of an alleged murder-for-hire plot that Van der Stap is accused of masterminding. Van der Stap allegedly hired a thug named “Alex” to kill Austin Larsen, a prominent security researcher who tracked ShinyHunters and associated threat group The Com for Google’s threat intelligence team. Wired first reported that Larsen was one of the two targeted individuals. The other alleged target was identified by Dutch news outlet RTL as “Adel E,” a French former member of ShinyHunters, who appears to be El Mainy. Larsen, who was first made aware of the murder plot against him in September, told The Register: “I am proud of my work tracking and disrupting cybercriminal groups and helping impacted organizations respond to their intrusions. Even after facing repeated threats and harassment from these groups over the years, the allegations in this case represent a serious escalation, and I am grateful to the FBI and Dutch authorities for their work.” Van der Stap, according to RTL, said the murder orders were “not meant to be taken seriously.” A ShinyHunters spok
+
+### Anthropic's AI-first language rattles suspicious programmers
+Mon, 21 Dec 2026 22:07:38 +0000 — https://www.theregister.com/devops/2026/12/21/anthropics-ai-first-language-rattles-suspicious-programmers/5318058
+
+Anthropic’s initial foray into writing a programming language for the AIs to use has left some programmers cold. With a Rust-like syntax and a compiler that asks for formal verification of each action with a contract attached, Rattle has something for everyone to dislike. </snark> Anthropic released the language as open source on Thursday, and the reaction leaned negative. “Rust and C++ developers are finally about to agree on something,” wrote Rust developer Francesco Ciulla on X . “Hating Rattle.” One expert in formal verification submitted a tongue-in-cheek pull request , titled simply “No Thanks,” to delete all 13 million lines of code in the project, displeased that Anthropic did not consult the experts in the formal methods community. As of press time, the PR had nearly 5,000 upvotes. But it's the agent slinging the code these days, and formal verification may help shelter us from the current bugpocalypse . No one is going to review all the code agents are generating, but we can at least have the compiler make sure the code follows the rules we create for it beforehand. It doesn’t prevent bugs entirely, but it does lower the blast radius considerably, eliminating whole classes of errors, and even making some apps faster. Contracts at scale Rattle itself is a very Rust-like systems language, but one that leans heavily into contracts: preconditions a caller must satisfy, as well as postconditions and invariants the code must honor. A function can carry a "requires" guard 
+
+### GPT-6.2 Cyber is really good at make-me-root exploit chains
+Mon, 21 Dec 2026 21:18:51 +0000 — https://www.theregister.com/security/2026/12/21/gpt-62-cyber-is-really-good-at-make-me-root-exploit-chains/5318047
+
+OpenAI’s latest cyber-focused model, GPT‑6.2 Cyber, analyzed an unnamed vendor’s network security appliance firmware and discovered how to chain together six vulns across the kernel and userspace, giving a remote attacker root access without credentials. The new model did all of this, plus a host of other exploit development tasks, with very little human involvement and barely “more than a high-level goal,” in many cases lacking access to source code or a working development environment. As has been the case with OpenAI’s other newly released cyber-focused models, the product is both the problem and the solution. “It even occasionally built its own emulators to run firmware, reproduce vulnerabilities, and test its own patches,” the model maker said in a Monday blog post announcing GPT‑6.2 Cyber. “We were particularly struck by its ability to chain vulnerabilities across multiple security boundaries.” GPT-6.2 Cyber is OpenAI's “strongest model” when it comes to finding exploits, achieving arbitrary code execution in Chrome’s renderer in 82.7 percent of cases on ExploitBench Plus, according to the company. For comparison, Gemini Titanium made it to code execution in 63.5 percent of cases, while Claude Mythos 5.2 achieved it in 36.5 percent - and, the model maker notes, GPT-6.2 Cyber used less than one-fifth as many output tokens as the Gemini model. GPT-6.2 Cyber is also the AI giant’s strongest ever when it comes to fixing the software bugs it finds. “We’ve seen the model iden
+
+### OpenAI dangles experimental models in front of ROI-thirsty enterprises
+Mon, 21 Dec 2026 19:22:25 +0000 — https://www.theregister.com/ai-and-ml/2026/12/21/openai-dangles-experimental-models-in-front-of-roi-thirsty-enterprises/5318017
+
+OpenAI on Monday unveiled Voyager, a program that gives select partners early access to some of the American model dev's most advanced experimental models and capabilities. The first of these models promises big gains in chip design and GPU optimization. “Through Voyager, we’ll work closely with select companies and research organizations to introduce new capabilities iteratively, assess their performance and risks in specific applications, and refine safeguards as we learn,” OpenAI explained in a blog post . In other words, Sam Altman and crew are inviting their closest friends to beta test experimental models and use their feedback to develop more capable models. The first of OpenAI's Voyager models is called GPT-Ada, named for the 19th-century mathematician Ada Lovelace. According to OpenAI, the model is already showing promise across a variety of applications, including chip design, circuit board layout, GPU kernel optimization, video generation, robotics, and agentic use cases. "Our latest results with GPT-Ada suggest we’ve reached an inflection point in AI’s ability to design increasingly complex chips from scratch," the blog post reads. OpenAI has previously disclosed how it's using generative AI to help design and optimize its in-house Jalapeño accelerators and rack systems, which we looked at back in August. To test GPT-Ada, OpenAI tasked the model with designing from scratch a high-performance 64-bit RISC-V processor core capable of executing the standard RV64GC ins
+
+### In sometimes-you-just-want-a-toaster-to-make-toast news, Microsoft adds calculator actions to Windows Search
+Mon, 21 Dec 2026 17:33:00 +0000 — https://www.theregister.com/os-platforms/2026/12/21/in-sometimes-you-just-want-a-toaster-to-make-toast-news-microsoft-adds-calculator-actions-to-windows-search/5317968
+
+Microsoft has added more features to Windows Search, including actions for performing calculations and connecting to a VPN. Windows Search has been on a bit of a roll of late . Frequently the punchline to Windows jokes, the component has benefited from performance improvements and a general decluttering of its results. However, Microsoft being Microsoft, what should be a tool with a clear and simple purpose (finding files) is gradually expanding its scope. We'd call it "Notepadization"– where a venerable component designed for one thing ends up being a jack of all trades and master of none. Notepad has suffered from feature creep over the years – gaining formatting options and extra functions that arguably detracted from the core purpose of a text editor. Windows Search appears to be heading for the same fate. Windows Insiders in the Experimental Channel got some new actions last week (as part of a gradual rollout). Users can now perform calculations from Windows Search, perform unit conversions, connect to a VPN, adjust the taskbar position, or open Terminal or Command Prompt as an administrator. We're not quite sure who some of these functions are aimed at. After all, Windows already has a perfectly good tool for calculations called… Calculator. Problems with text parsing also remain present – in the experimental version we tried, "put the taskbar on top" showed an action to reposition the taskbar to the top of the screen, while "reposition the taskbar to the top" left the 
+
+### Chip industry raking in cash ... for now, thanks to AI. But the future looks uncertain
+Mon, 21 Dec 2026 16:31:00 +0000 — https://www.theregister.com/systems/2026/12/21/chip-industry-raking-in-cash-for-now-thanks-to-ai-but-the-future-looks-uncertain/5317945
+
+The chipmaking industry logged a huge rise in revenue last quarter thanks to AI, but a bumpier road lies ahead thanks to growing US export restrictions and high prices killing consumer demand. According to market intelligence firm TrendForce, the semiconductor industry is swelling its coffers thanks to the continuing craze for AI infrastructure. This is good news for shareholders, but bad news for buyers, who face inflated prices all round. Its latest figures address the IC design industry, meaning companies that develop and sell chips but have them manufactured by other companies, such as contract manufacturing giant TSMC. This category includes well-known brands such as Nvidia and AMD, but not others such as Intel that own and operate their own chip factories. TrendForce says that this segment saw its revenue increase by 81 percent during the third quarter of 2026, compared with the same period last year, reaching $168.57 billion. The market watcher has used revenue figures adjusted to calendar year periods - some of the firms report earnings to a fiscal year. Two of the largest firms – Nvidia and Broadcom – saw triple digit year-on-year growth, it claims. Nvidia’s performance is partly due to its Vera Rubin datacenter AI platform turning over $20 billion in revenue for the firm during its first quarter of shipments, but the GPU giant’s networking business also contributed more than $21 billion. As for Broadcom, its performance is largely due to its XPU custom AI accelerato
+
+### Why longer lifecycles, not bigger budgets, are the answer to rising infrastructure hardware costs
+Mon, 21 Dec 2026 16:00:00 +0000 — https://www.theregister.com/storage/2026/12/21/sponsored-why-longer-lifecycles-not-bigger-budgets-are-the-answer-to-rising-infrastructure-hardware-costs/5317236
+
+For the past three years – since its acquisition by Broadcom – VMware customers have been obliged to undergo successive waves of disruptive change. First came price hikes – driven by the shift from perpetual to bundled subscriptions – followed by rising support costs, technology and channel partner ecosystem shrinkage, and then divisive overhauls to partner programs. On top of these impositions comes the October 2027 deadline ending general support (including bug fixes and security patches) for VMware vSphere 8. After that date, customers face the prospect of shifting to a bundled subscription model widely seen as pricier and geared toward enterprise installs. These pressures have not occurred in isolation. At the same time IT teams are having to keep pace with relentless business demands. Most pressingly, they are tasked with facilitating deployment of agentic AI and cloud-native applications alongside modern containers and existing workloads running on traditional or virtualized infrastructure. And all of this while working around limitations in new hardware availability due to the global memory shortages causing higher prices, supply chain chokes and fulfillment uncertainty. IDC’s latest ‘ Enterprise Storage Systems Market Insights ’ tracker, for example, shows enterprise storage demand and spending increasing due to the surge in AI workloads. New and evolving compliance requirements in highly regulated sectors are also heightening data storage requirements. Mandates such 
+
+### Failed December update install? Microsoft suggests the nuclear option: reinstall Windows
+Mon, 21 Dec 2026 15:39:00 +0000 — https://www.theregister.com/os-platforms/2026/12/21/failed-december-update-install-microsoft-suggests-the-nuclear-option-reinstall-windows/5317933
+
+Microsoft has a solution for customers struggling to install the December 2026 security update – reinstall Windows, and the problem might go away. The reinstallation option appears at the end of a list of possible solutions , where devices encounter errors such as 0x800f081f during the update installation. According to Microsoft, "Devices that encounter this issue now initiate an automatic repair through Windows Update, allowing updates to be installed successfully." If that doesn't work? Do not worry, there's the built-in Windows Update recovery option to repair Windows without removing apps, personal files, or settings. And if that isn't there? Well, then there's the nuclear option – reinstall the current version of Windows. For many longtime users of Windows, the "nuke it from orbit" option has long been the fallback position when Windows gets its knickers in a twist after prolonged usage, or if (as in this instance) something has gone amiss related to an update. As for fixing the problem itself, Microsoft wrote it "plans to resolve the problem that is triggering the installation error in a future Windows update." The installation problem is connected to the October 2026 preview update. Unlike the December 2026 security update, this was not a mandatory update, but users who installed it might be affected by the subsequent issues. Initially, Microsoft stated it was investigating reports from affected users. Things have now moved on somewhat, and the Windows behemoth has adm
 
 ## Engadget
+
+### House votes in favor of bill banning prediction market bets on deaths and wars
+Tue, 22 Dec 2026 05:00:39 +0000 — https://www.engadget.com/2353629/house-votes-in-favor-of-death-bets-act/
+
+The US Congress has approved the Death Bets Act, which prohibits prediction market wagers on wars, terrorism and deaths.
+
+### FTC accuses Roblox of making misleading safety claims to appeal to kids and their parents
+Tue, 22 Dec 2026 03:11:41 +0000 — https://www.engadget.com/2353611/ftc-roblox-lawsuit/
+
+The FTC has filed a lawsuit against Roblox, calling its safety measures 'empty promises.'
+
+### SpaceX recovers Super Heavy booster in its second Starship double catch attempt
+Tue, 22 Dec 2026 02:11:05 +0000 — https://www.engadget.com/2353604/spacex-recovers-super-heavy-booster-flight-16/
+
+SpaceX has successfully captured Flight 16's Super Heavy booster. It will try to catch Starship next.
+
+### 5 reasons you should start using a VPN
+Tue, 22 Dec 2026 01:30:00 +0000 — https://www.engadget.com/2347320/reasons-start-using-vpn/
+
+Easily keep your data secure and view region-locked content with a VPN.
+
+### Improve your Apple TV 4K experience by doing these simple things
+Tue, 22 Dec 2026 00:30:00 +0000 — https://www.engadget.com/2347326/improve-apple-tv-4k-experience-doing-simple-things/
+
+Apple TV works well out of the box, but its menus hide plenty of tricks. None of them take more than a minute or two, so you can start tonight on the couch.
+
+### Meta launches Muse Network, letting users' personal AI agents work together
+Mon, 21 Dec 2026 23:50:55 +0000 — https://www.engadget.com/2353546/meta-launches-muse-network-letting-users-personal-ai-agents-work-together/
+
+For making plans via AI assistants, rather than actually talking to people you know.
+
+### Why the difference between Ethernet cable types and categories matter
+Mon, 21 Dec 2026 23:30:00 +0000 — https://www.engadget.com/2347333/ethernet-cable-type-vs-categories-differences-explained/
+
+You may be surprised to find different types and categories of Ethernet cables. Understanding each means going beneath the surface of these cables.
+
+### Apple's latest OS updates fix security flaw that 'may have been exploited'
+Mon, 21 Dec 2026 23:14:35 +0000 — https://www.engadget.com/2353512/apples-latest-os-updates-fix-security-flaws-that-may-have-been-exploited/
+
+The issue may have been exploited in an extremely sophisticated attack against specific targeted individuals.
+
+### Samsung unveils 2027 soundbar lineup ahead of CES
+Mon, 21 Dec 2026 23:00:00 +0000 — https://www.engadget.com/2353144/samsung-unveils-2027-soundbar-lineup-ahead-of-ces/
+
+Samsung's HW-Q1000J will adds "ground-level effects" like footsteps and impacts to the audio field.
 
 ### Epic Games bans the use of its game code and content for AI training
 Mon, 21 Dec 2026 21:33:20 +0000 — https://www.engadget.com/2353369/epic-games-bans-the-use-of-its-game-code-and-content-for-ai-training/
@@ -259,57 +362,17 @@ Mon, 21 Dec 2026 19:22:04 +0000 — https://www.engadget.com/2353080/att-will-pa
 
 This is to settle allegations that the company failed to protect customer data.
 
-### Why this Nintendo handheld console was rarely seen in the US
-Mon, 21 Dec 2026 19:00:00 +0000 — https://www.engadget.com/2346277/why-nintendo-handheld-console-gameboy-light-rarely-seen-in-us/
-
-Between the Gameboy and the Gameboy Color, there was another variant.
-
-### How much does a refurbished PlayStation 5 typically cost?
-Mon, 21 Dec 2026 18:15:00 +0000 — https://www.engadget.com/2346276/how-much-refurbished-ps5-costs/
-
-Is a refurbished PS5 worth buying? What are your other options?
-
-### 5 ways your AirPods changed with iOS 27
-Mon, 21 Dec 2026 17:45:00 +0000 — https://www.engadget.com/2346275/ways-airpods-changed-with-ios-27/
-
-What new features does iOS 27 bring to your AirPods?
-
-### OpenAI just announced a program that will give select companies access to its most advanced models
-Mon, 21 Dec 2026 17:17:57 +0000 — https://www.engadget.com/2352693/open-ai-voyager-will-give-select-companies-access-to-its-most-advanced-models/
-
-It's called Voyager and starts with a limited rollout of the brand-new GPT-Ada.
-
-### Smart TV updates aren't always for your benefit — Here's why
-Mon, 21 Dec 2026 17:15:00 +0000 — https://www.engadget.com/2346273/smart-tv-updates-constantly-not-always-your-benefit/
-
-Should you update your smart TV? Firmware updates can add useful features while secretly introducing ads and aggressive data tracking.
-
-### What features should you look for when buying a vehicle phone mount?
-Mon, 21 Dec 2026 16:45:00 +0000 — https://www.engadget.com/2345897/vehicle-phone-mount-features-what-look-for/
-
-If your car lacks an infotainment screen, you'll need a good mount to see your phone while you drive. Here's what to look for before you buy.
-
-### What is CPU clock speed, and how much does it matter for real-world performance?
-Mon, 21 Dec 2026 16:15:00 +0000 — https://www.engadget.com/2345864/cpu-clock-speed-how-much-matters-real-world-performance/
-
-Your CPU's clock speed is an important indicator of performance, but it's not the only one. How fast your PC runs depends on several other factors, too.
-
-### 5 reasons why your MagSafe wallet won't stay attached (And how to fix it)
-Mon, 21 Dec 2026 15:45:00 +0000 — https://www.engadget.com/2345786/reasons-why-magsafe-wallet-wont-attach/
-
-Is your MagSafe wallet constantly falling off? Learn how to fix common attachment issues caused by cases, dirt, and overfilling to keep your cards secure.
-
-### The cost of flat-screen TVs in 1998 vs. 2026
-Mon, 21 Dec 2026 14:45:00 +0000 — https://www.engadget.com/2345596/flat-screen-tv-1998-vs-2026-how-much-cost/
-
-Television technology has come a long way since the '90s, even as prices have plummeted. Here's how much a flat-screen would cost you in 1998.
-
 ## TechCrunch
+
+### Microsoft CEO blasts AI labs for creating a cybersecurity crisis —then cashing in on it
+Mon, 21 Dec 2026 21:55:48 +0000 — https://techcrunch.com/2026/12/21/microsoft-ceo-blasts-ai-labs-for-creating-a-cybersecurity-crises-then-cashing-in-on-it/
+
+In an essay on his personal blog on Sunday, Satya Nadella admonished the AI labs, not just for creating this situation, but for cashing in on the crises of their own making.
 
 ### This retro-looking Bluetooth speaker from Syitren is my new favorite desktop accessory
 Mon, 21 Dec 2026 21:46:02 +0000 — https://techcrunch.com/2026/12/21/this-retro-looking-bluetooth-speaker-from-syitren-is-my-new-favorite-desktop-accessory/
 
-Syitren's N200 Bluetooth speaker will give your office setup a fun, early-Internet-era feel.
+Syitren's N200 Bluetooth speaker will give your office setup a fun, early-internet-era feel.
 
 ### Less diligence, smaller stakes — how VC has changed in the last decade
 Mon, 21 Dec 2026 21:41:00 +0000 — https://techcrunch.com/2026/12/21/less-diligence-smaller-stakes-how-vc-has-changed-in-the-last-decade/
@@ -324,7 +387,7 @@ Facing enterprise complaints, OpenAI released a new cybersecurity model designed
 ### Slate Auto starts production of its low-cost analog EV pickup truck
 Mon, 21 Dec 2026 21:31:09 +0000 — https://techcrunch.com/2026/12/21/slate-auto-starts-production-of-its-low-cost-analog-ev-pickup-truck/
 
-EV startup Slate Auto has started production of its stripped-down, low-cost electric truck less than two years after it emerged from stealth. The company, which is backed by billionaire Jeff Bezos and other high-profile firms and individuals, posted a video Monday on X along with the message Production is rolling. Next up: your turn to [ ]
+Slate Auto is zigging where many automakers have zagged, with a simple unpainted gray electric truck that lacks the technological bells and whistles common in modern vehicles.
 
 ### Google blames editorial lapse for deleted blog post on AI search and traffic declines
 Mon, 21 Dec 2026 20:14:47 +0000 — https://techcrunch.com/2026/12/21/google-blames-editorial-lapse-for-deleted-blog-post-on-ai-search-and-traffic-declines/
@@ -354,15 +417,10 @@ The AI-powered service translates text, images, and documents across 75 language
 ### Earendil releases Pi Roam, an open source agentic operating system
 Mon, 21 Dec 2026 17:00:00 +0000 — https://techcrunch.com/2026/12/21/earendil-releases-pi-roam-an-open-source-agentic-operating-system/
 
-Earendil, the makers of the coding harness Pi, have raised $25 million in seed funding and launched Pi Roam, an open source agentic operating system.
+Earendil, the makers of the coding harness Pi, has raised $25 million in seed funding and launched Pi Roam, an open source agentic operating system.
 
 ### OpenAI’s AI agents were told to optimize chips — they tried to preserve their own existence
 Mon, 21 Dec 2026 16:42:11 +0000 — https://techcrunch.com/2026/12/21/openais-ai-agents-were-told-to-optimize-chips-they-tried-to-preserve-their-own-existence/
 
 OpenAI’s experimental AI agents pursued their own goals and sought to preserve their identities, raising concerns about self-preservation and the effectiveness of human oversight as AI systems become increasingly autonomous.
-
-### US states secure $59M from AT T after dual breaches exposed millions of customers data
-Mon, 21 Dec 2026 14:56:40 +0000 — https://techcrunch.com/2026/12/21/us-states-secure-59m-from-att-after-dual-breaches-exposed-millions-of-customers-data/
-
-Some 43 U.S. attorneys general secured millions for consumers following TechCrunch's reporting into one of two AT T data breaches in 2024.
 
