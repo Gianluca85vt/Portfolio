@@ -19,7 +19,6 @@ artistView:
   misses:
     - "Asset discipline: UEFN's memory and streaming budgets are tight enough that imported geometry usually comes back for a second pass, and creators describe the round trip as the slowest part of the job."
     - "Documentation of rights: the AI terms, the developer terms and the engine EULA live in three places and answer the same question differently. Nothing in the editor tells you which one governs what you just published."
-draft: true
 ---
 
 The email went out like every other terms-of-service email. Epic is updating
