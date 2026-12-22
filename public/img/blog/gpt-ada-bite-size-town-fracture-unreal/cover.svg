@@ -1,0 +1,13 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1200" height="900" viewBox="0 0 1200 900" role="img" aria-label="GPT-Ada fractured 600 objects for Bite Size Town">
+  <defs>
+    <linearGradient id="g" x1="0" y1="0" x2="0.6" y2="1">
+      <stop offset="0" stop-color="#18011F"/>
+      <stop offset="1" stop-color="#1F6F6B"/>
+    </linearGradient>
+  </defs>
+  <rect width="1200" height="900" fill="url(#g)"/>
+  <text x="90" y="190" font-family="Helvetica, Arial, sans-serif" font-size="40" fill="#8FE3DC" letter-spacing="6">OPENAI · GPT-ADA</text>
+  <text x="90" y="360" font-family="Helvetica, Arial, sans-serif" font-size="210" font-weight="700" fill="#FFFFFF">53 pieces</text>
+  <text x="90" y="450" font-family="Helvetica, Arial, sans-serif" font-size="58" fill="#CFF3EF">one wooden duck, four hours</text>
+  <text x="90" y="530" font-family="Helvetica, Arial, sans-serif" font-size="46" fill="#9FD8D2">600 fractured props · Unreal Engine 5.9 · Chaos</text>
+</svg>
