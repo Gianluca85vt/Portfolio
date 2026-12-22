@@ -2024,5 +2024,10 @@
     "at": "2026-12-22T07:43:36.936Z",
     "facebookError": "1098893486828059/feed -> HTTP 400 Error validating access token: The session has been invalidated because the user changed their password or Facebook has changed the session for security reasons.",
     "bluesky": "at://did:plc:jphedra6dqvi3ylpnenvbsch/app.bsky.feed.post/3n5akkz2p7x2w"
+  },
+  "epic-fortnite-ai-training-terms": {
+    "at": "2026-12-22T16:59:28.638Z",
+    "facebookError": "1098893486828059/feed -> HTTP 400 Error validating access token: The session has been invalidated because the user changed their password or Facebook has changed the session for security reasons.",
+    "bluesky": "at://did:plc:jphedra6dqvi3ylpnenvbsch/app.bsky.feed.post/3n5bjmx5mwo2y"
   }
 }
