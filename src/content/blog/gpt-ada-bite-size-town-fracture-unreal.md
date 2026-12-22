@@ -19,7 +19,6 @@ artistView:
   misses:
     - "Interior surfaces: breaking a painted wooden duck exposes faces that did not exist before the cut, and those faces have to read as raw wood. OpenAI says meshes and textures were generated for every piece; nothing published says what the inside of a chunk looks like, and that is the first place cheap destruction gives itself away."
     - "Runtime cost: six hundred Geometry Collections in one level is a budgeting problem rather than an authoring one, and two weeks of production is not long enough to have met it on a target machine."
-draft: true
 ---
 
 The duck came apart into fifty-three pieces.
