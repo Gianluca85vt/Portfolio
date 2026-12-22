@@ -38,6 +38,11 @@ The compressor's opinion arrives before the colour is fixed.
 
 ## What that actually buys
 
+<figure>
+  <img src="/img/blog/supergif-gif-encoder-palette-cost/shot-02.jpg" loading="lazy" width="1440" height="810" alt="" />
+  <figcaption>Supergif's own published benchmark encodes, from the project repository. Source footage: Clouds at sunset (time lapse) by Editor, CC BY 3.0 via Wikimedia Commons.</figcaption>
+</figure>
+
 LZW builds a dictionary of patterns it has already seen and stores a reference
 instead of the pixels. Every time a run of indices matches something in the
 dictionary, the file gets shorter. So two pixels that are *nearly* the same colour

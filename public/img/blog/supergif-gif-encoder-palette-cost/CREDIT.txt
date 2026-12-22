@@ -1,0 +1,4 @@
+Supergif's own published benchmark encodes, from the project repository. Source footage: Clouds at sunset (time lapse) by Editor, CC BY 3.0 via Wikimedia Commons.
+
+- /img/blog/supergif-gif-encoder-palette-cost/shot-01.jpg
+- /img/blog/supergif-gif-encoder-palette-cost/shot-02.jpg
