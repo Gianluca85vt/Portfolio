@@ -33,6 +33,11 @@ the two things are about different parts of the document.
 
 ## What the clause covers
 
+<figure>
+  <img src="/img/blog/epic-fortnite-ai-training-terms/shot-02.jpg" loading="lazy" width="1440" height="810" alt="" />
+  <figcaption>Psyonix / Epic Games, via the official Steam page</figcaption>
+</figure>
+
 Epic's terms bar training generative models on code or content extracted from
 its games — Fortnite, Rocket League and Fall Guys. The restriction reaches
 prompt-based input as well, where the tool you are feeding learns from what
