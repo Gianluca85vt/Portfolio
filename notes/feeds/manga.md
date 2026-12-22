@@ -1,72 +1,102 @@
-# Manga — harvested 2026-12-22T12:05:49.319Z
+# Manga — harvested 2026-12-22T20:01:01.296Z
 
 ## Anime News Network
 
-### Not Your Typical Reincarnation Story Webcomic Gets TV Anime
-Tue, 22 Dec 2026 04:54:18 -0500 — https://www.animenewsnetwork.com/news/2026-12-22/not-your-typical-reincarnation-story-webcomic-gets-tv-anime/.245125
+### Yaiba: Samurai Legend Season 2 Anime to Stream on Hulu on January 9, Netflix on May 15
+Tue, 22 Dec 2026 14:30:00 -0500 — https://www.animenewsnetwork.com/news/2026-12-22/yaiba-samurai-legend-season-2-anime-to-stream-on-hulu-on-january-9-netflix-on-may-15/.245106
 
-<cite>Angel Next Door Spoils Me Rotten</cite> season 2's Chihiro Kumano helms anime at 100studio × NAMU Animation
+Hulu to also release English dub on February 27
 
-### Hatsune Miku's 'Husband' Receives Medal of Honor from Emperor of Japan
-Mon, 21 Dec 2026 23:59:00 -0500 — https://www.animenewsnetwork.com/interest/2026-12-21/hatsune-miku-husband-receives-medal-of-honor-from-emperor-of-japan/.245092
+### Aikatsu Stars 10th Anniversary Film Casts Anna Nagase
+Tue, 22 Dec 2026 14:00:00 -0500 — https://www.animenewsnetwork.com/news/2026-12-22/aikatsu-stars-10th-anniversary-film-casts-anna-nagase/.245128
 
-Akihiko Kondo donated 5,000,039 yen (about US$31,000) to Sapporo
+Nagase voices new character Spica
 
-### Madoka Kashihara, Roku Tachibana's Monthly Trilemma Manga Ends
-Mon, 21 Dec 2026 20:00:00 -0500 — https://www.animenewsnetwork.com/news/2026-12-21/madoka-kashihara-roku-tachibana-monthly-trilemma-manga-ends/.245066
+### Aoharu Once More Light Anime's 2nd Teaser Promo Video Reveals Ending Theme Song
+Tue, 22 Dec 2026 13:00:05 -0500 — https://www.animenewsnetwork.com/news/2026-12-22/aoharu-once-more-light-anime-2nd-teaser-promo-video-reveals-ending-theme-song/.245132
 
-Final volume ships on February 18
+Main voice actors Tasuku Kaito, Kazuki Ura perform ending theme by music producer Tonbi
 
-### The Moon on a Rainy Night, A Mangaka's Weirdly Wonderful Workplace Manga Both Go on Hiatus Due to Author Kuzushiro's Health
-Mon, 21 Dec 2026 19:00:00 -0500 — https://www.animenewsnetwork.com/news/2026-12-21/the-moon-on-a-rainy-night-a-mangaka-weirdly-wonderful-workplace-manga-both-go-on-hiatus-due-to-/.245070
+### The Laid-Off Cheat-Granting Mage Enjoys a Second Lease on Life Anime Continues With 'THUG Arc'
+Tue, 22 Dec 2026 12:04:29 -0500 — https://www.animenewsnetwork.com/news/2026-12-22/the-laid-off-cheat-granting-mage-enjoys-a-second-lease-on-life-anime-continues-with-thug-arc/.245133
 
-Both manga planned to resume in February
+Visual unveiled for upcoming "Hangure Arc"
 
-### Shima Shinya's Hai Kochira Kaiki-bu Desu Manga Ends in January
-Mon, 21 Dec 2026 18:00:00 -0500 — https://www.animenewsnetwork.com/news/2026-12-21/shima-shinya-hai-kochira-kaiki-bu-desu-manga-ends-in-january/.245065
+### A Livid Lady's Guide to Getting Even Anime Series Review
+Tue, 22 Dec 2026 12:00:00 -0500 — https://www.animenewsnetwork.com/review/a-livid-lady-guide-to-getting-even/anime-series/.243962
 
-Horror manga debuted in November 2025
+Elizabeth's revenge goes far beyond what was done to her, and she doesn't seem to realize this.
 
-### BookWalker Expands Catalog with HERO'S INC. Titles
-Mon, 21 Dec 2026 17:00:00 -0500 — https://www.animenewsnetwork.com/news/2026-12-21/bookwalker-expands-catalog-with-hero-inc-titles/.245103
+### Psyren ‒ Episode 9
+Tue, 22 Dec 2026 10:30:00 -0500 — https://www.animenewsnetwork.com/review/psyren/episode-9/.245115
 
-<cite>Idol Liberty</cite>, <cite>Bitter & Sweet</cite>, <cite>SWORDGAI</cite>, <cite>SOUL ReVIVER</cite> added
+A scene that looks so awkward in motion that it feels more comical than tragic is a wild statement to make about one that involves a band of orphans getting brutalized.
 
-### Kadokawa Partners with Mantra for Manga AI Translation Tool
-Mon, 21 Dec 2026 16:30:00 -0500 — https://www.animenewsnetwork.com/news/2026-12-21/kadokawa-partners-with-mantra-for-manga-ai-translation-tool/.245101
+### Nano Machine Webtoon Wins Comics Category's President's Award at 2026 Korea Content Awards
+Tue, 22 Dec 2026 10:15:00 -0500 — https://www.animenewsnetwork.com/news/2026-12-22/nano-machine-webtoon-wins-comics-category-president-award-at-2026-korea-content-awards/.245076
 
-Beta version of service launched on December 9
+Studio Lico, Studio N's animated film <i>Your Letter</i> wins President's Award in animation category
 
-### RisingJoy, Sockets Partner to Create &lsquo;Micro-Anime&rsquo;
-Mon, 21 Dec 2026 16:00:00 -0500 — https://www.animenewsnetwork.com/news/2026-12-21/risingjoy-sockets-partner-to-create-lsquo-micro-anime-rsquo/.245058
+### This Week in Anime - Ghosts of TWIA Past Stave One
+Tue, 22 Dec 2026 10:00:00 -0500 — https://www.animenewsnetwork.com/this-week-in-anime/2026-12-22/.245088
 
-Companies aim to release 1st titles internationally in 2027
+Three spectres appear one ghastly night before the current columnists of This Week in Anime. (With apologies to Charles Dickens.)
 
-### Hello, I Am a Witch and My Crush Wants Me to Make a Love Potion! ‒ Episode 12
-Mon, 21 Dec 2026 15:30:00 -0500 — https://www.animenewsnetwork.com/review/hello-i-am-a-witch-and-my-crush-wants-me-to-make-a-love-potion/episode-12/.245097
+### Live-Action Zelda Film Reveals 1st Trailer, More Cast
+Tue, 22 Dec 2026 09:58:03 -0500 — https://www.animenewsnetwork.com/news/2026-12-22/live-action-zelda-film-reveals-1st-trailer-more-cast/.245130
 
-<i>Hello, I am a Witch</i> is in many ways a testament to making a twelve-episode anime series out of one novel.
+Simon Helberg as Beedle, Sam Neill as Beedle, Uli Latukefu as Ganondorf, Dichen Lachman as Impa
 
-### Parrot Analytics: Anime Contributed US$5.04 Billion in Global Streaming Revenue to Netflix in 2025
-Mon, 21 Dec 2026 15:00:00 -0500 — https://www.animenewsnetwork.com/news/2026-12-21/parrot-analytics-anime-contributed-usd5.04-billion-in-global-streaming-revenue-to-netflix-in-2025/.245096
+### #I'm Looking For a Zombie ‒ Episode 11
+Tue, 22 Dec 2026 09:30:00 -0500 — https://www.animenewsnetwork.com/review/im-looking-for-a-zombie/episode-11/.245111
 
-Netflix accounted for 62.1% of US$8.1 billion in anime streaming revenue across 10 services analyzed worldwide
+This episode has one of the most radical plot twists I've seen in quite some time.
 
-### From Far Away ‒ Episode 12
-Mon, 21 Dec 2026 14:30:00 -0500 — https://www.animenewsnetwork.com/review/from-far-away/episode-12/.245095
+### Sooseong Webtoons Sues Korea Exchange to Void Delisting
+Tue, 22 Dec 2026 09:15:00 -0500 — https://www.animenewsnetwork.com/news/2026-12-22/sooseong-webtoons-sues-korea-exchange-to-void-delisting/.245055
 
-Rather than freeing the demon, the Awakening frees the person.
+Company is largest shareholder of Korea-based webtoon platform Toomics, known for adult-oriented titles
 
-### A Certain Dark Item ‒ Episode 10
-Mon, 21 Dec 2026 13:30:00 -0500 — https://www.animenewsnetwork.com/review/a-certain-dark-item/episode-10/.245072
+### Diving Back into Made in Abyss with Director Masayuki Kojima, Composer Kevin Penkin
+Tue, 22 Dec 2026 09:00:00 -0500 — https://www.animenewsnetwork.com/interview/2026-12-22/diving-back-into-made-in-abyss-with-director-masayuki-kojima-composer-kevin-penkin/.244326
 
-Why does everyone seem to underestimate Mugino?
+New surprises awaiting Riko, Reg, Nanachi, Faputa and the rest of the cast in this latest adventure in <cite>Made in Abyss: Awakening Mystery</cite> film.
 
 ## Crunchyroll News
 
 _Nothing in the last 48 hours._
 
 ## Anime Corner
+
+### My Bias is Obsessed with Me Webtoon Gets TV Anime in April 2027, Reveals First Visual
+Tue, 22 Dec 2026 16:18:37 GMT — https://animecorner.me/my-bias-is-obsessed-with-me-webtoon-gets-tv-anime-in-april-2027-reveals-first-visual/
+
+My Bias is Obsessed with Me webtoon is officially getting a TV anime adaptation, set to premiere in April 2027.
+
+### The Exiled Heavy Knight Knows How to Game the System Episode 26 (Finale) Preview Revealed
+Tue, 22 Dec 2026 16:06:27 GMT — https://animecorner.me/the-exiled-heavy-knight-knows-how-to-game-the-system-episode-26-finale-preview-revealed/
+
+The Exiled Heavy Knight Knows How to Game the System revealed the preview images and synopsis for Episode 26, the final episode of the anime.
+
+### The Laid-Off Cheat-Granting Mage Enjoys a Second Lease on Life Announces Sequel Anime Adapting Hangure Arc
+Tue, 22 Dec 2026 15:53:55 GMT — https://animecorner.me/the-laid-off-cheat-granting-mage-enjoys-a-second-lease-on-life-announces-sequel-anime-adapting-hangure-arc/
+
+The Laid-Off Cheat-Granting Mage Enjoys a Second Lease on Life (Chi-Fuyo) has officially announced a sequel anime adapting the manga's Hangure Arc.
+
+### The Legend of Zelda Live-Action Movie Reveals First Trailer, Four New Cast Members Including Ganondorf
+Tue, 22 Dec 2026 14:12:36 GMT — https://animecorner.me/the-legend-of-zelda-live-action-movie-reveals-first-trailer/
+
+Nintendo revealed the first trailer and more cast members for its upcoming The Legend of Zelda live-action movie. Releases worldwide on April 30, 2027.
+
+### Nia Liston: The Merciless Maiden Cour 2 Reveals Key Visual, January 5 Premiere
+Tue, 22 Dec 2026 13:19:12 GMT — https://animecorner.me/nia-liston-the-merciless-maiden-cour-2-reveals-key-visual-january-5-premiere/
+
+Nia Liston: The Merciless Maiden Cour 2 revealed a new key visual and a&hellip;
+
+### SEKIRO: NO DEFEAT Production Committee and FromSoftware Apologize Over Anime Movie and TV Series Announcement
+Tue, 22 Dec 2026 12:44:01 GMT — https://animecorner.me/sekiro-no-defeat-production-committee-and-fromsoftware-apologize-over-anime-movie-and-tv-series-announcement/
+
+SEKIRO: NO DEFEAT production committee and original game developer FromSoftware issued separate apologies on December 22 regarding the anime's theatrical release and the announcement of its TV series.
 
 ### Roundtable: Haoling Li on How Chinese Animation is Going International
 Tue, 22 Dec 2026 12:01:27 GMT — https://animecorner.me/roundtable-haoling-li-on-how-chinese-animation-is-going-international/
@@ -98,37 +128,22 @@ Tue, 22 Dec 2026 06:28:33 GMT — https://animecorner.me/aoashi-season-2-part-2-
 
 AOASHI Season 2 anime revealed a new trailer for Part 2, which is scheduled to premiere in April 2027. Crunchyroll will continue to stream the show.
 
-### Smoking Behind the Supermarket, Firefly Wedding Creators and More Draw Special Illustrations for The Apothecary Diaries Movie
-Tue, 22 Dec 2026 05:34:48 GMT — https://animecorner.me/smoking-behind-the-supermarket-firefly-wedding-creators-and-more-draw-special-illustrations-for-the-apothecary-diaries-movie/
-
-The Apothecary Diaries: The Late Lady’s Treasure anime movie got new illustrations from manga artists, including creators of Smoking Behind the Supermarket with You, Firefly Wedding, My Happy Marriage and more.
-
-### Magic Knight Rayearth 2026 Cour 2 Unveils New Visual, Trailer, Additional Cast
-Mon, 21 Dec 2026 14:00:19 GMT — https://animecorner.me/magic-knight-rayearth-2026-cour-2-unveils-new-visual-trailer-additional-cast/
-
-Magic Knight Rayearth 2026 Cour 2 unveiled a new visual and trailer along with&hellip;
-
-### Chainsaw Man, Dandadan and Spy x Family Editor Shihei Lin Launches New Manga Platform 6B With 11 Original Titles
-Mon, 21 Dec 2026 13:33:20 GMT — https://animecorner.me/chainsaw-man-dandadan-and-spy-x-family-editor-shihei-lin-launches-new-manga-platform-6b-with-11-original-titles/
-
-Manga editor Shihei Lin, known for his work on Chainsaw Man, DAN DA DAN and SPY x FAMILY, has officially launched his new manga platform, 6B.
-
-### The Apothecary Diaries Movie Surpasses 2.14 Billion Yen in 10 Days, Reveals Guide Video and New Theater Bonuses
-Mon, 21 Dec 2026 12:52:02 GMT — https://animecorner.me/the-apothecary-diaries-movie-surpasses-2-14-billion-yen-in-10-days-reveals-guide-video-and-new-theater-bonuses/
-
-The Apothecary Diaries: The Late Lady’s Treasure anime movie surpassed ¥2.14 billion yen at the Japanese box office in its first 10 days.
-
-### MyGO and Ave Mujica Anime Sequel Releases Two Commercials
-Mon, 21 Dec 2026 10:41:17 GMT — https://animecorner.me/mygo-and-ave-mujica-anime-sequel-releases-two-commercials/
-
-BanG Dream! released two commercials for the upcoming MyGO and Ave Mujica anime sequel&hellip;
-
-### Tank Chair Season 2 Anime Announced for 2027, Reveals Trailer and Visual by Manga Creator
-Mon, 21 Dec 2026 08:15:47 GMT — https://animecorner.me/tank-chair-season-2-anime-announced-for-2027-reveals-trailer-and-visual-by-manga-creator/
-
-TANK CHAIR anime has officially announced Season 2, which is scheduled to premiere in 2027. The news arrived immediately after Season 1 finished.
-
 ## MyAnimeList News
+
+### Webtoon My Bias is Obsessed with Me Gets TV Anime in Spring 2027
+Tue, 22 Dec 2026 08:46:33 -0800 — https://myanimelist.net/news/75081559?_location=rss
+
+The official X account for Azusa Izumi, Rin Natsukawa, and Aile s My Bias is Obsessed with Me (Oshi no Ichizu Sugiru Shuuchaku wo, Watashi wa Mada Shiranai) webtoon announced a television anime adaptation on Wednesday, revealing a key visual (pictured). The anime series will premiere on MBS and Tokyo MX in April 2027. Izumi originally wrote the fantasy romance story, which was adapted into a webtoon by Natsukawa, with character designs by Aile and artwork by Creative House Pocket. The serie...
+
+### Gensou Suikoden Reveals Additional Cast Pair
+Tue, 22 Dec 2026 08:38:06 -0800 — https://myanimelist.net/news/75081533?_location=rss
+
+The official website of Gensou Suikoden (Suikoden: The Anime) revealed an additional cast pair on Tuesday. The anime series adapting Konami s fantasy role-playing game premiered on October 3 and is currently airing on Tokyo MX, Kansai TV, BS Asahi, and 32 other stations. Voice actors Yuuki Kaji (Boku no Hero Academia) and Yui Ogura (Black Clover) are joining the casts as Young Master and Viki, respectively. Yuuzou Satou (Exception) is helming the anime at Konami animation. Michihiro Tsuchiy...
+
+### Cheat Fuyo Sequel Anime in Production
+Tue, 22 Dec 2026 07:56:48 -0800 — https://myanimelist.net/news/75081350?_location=rss
+
+The 12th and final episode of Tsuihou sareta Cheat Fuyo Majutsushi wa Kimama na Second Life wo Ouka suru. Ore wa Buki dake ja Naku, Arayuru Mono ni "Kyouka Point" wo Fuyo Dekiru shi, Ore no Ishi de Itsudemo Kouka wo Kaijo Dekiru kedo, Nokotta Hitotachi Daijoubu? (The Laid-Off Cheat-Granting Mage Enjoys a Second Lease on Life) ended with an announcement on Wednesday that a sequel anime adapting the Hangure Arc is in production. The official website also revealed a commemorative visual (...
 
 ### Webtoon Not Your Typical Reincarnation Story Gets TV Anime
 Tue, 22 Dec 2026 02:29:20 -0800 — https://myanimelist.net/news/75080522?_location=rss
@@ -144,21 +159,6 @@ The official website for the new Magic Knight Rayearth (Mahou Kishi Rayearth) te
 Mon, 21 Dec 2026 01:30:50 -0800 — https://myanimelist.net/news/75076478?_location=rss
 
 The official website for the television anime adaptation of Makoto Morishita s Sudachi no Maoujou (The Fledgling Demon Lord s Starter Shop) manga revealed additional cast members on Monday. The anime is scheduled to premiere on January 4 at 11.30 p.m. on TOKYO MX and BS11, followed by MBS. Cast Mole: Taiten Kusunoki (Mushoku Tensei II: Isekai Ittara Honki Dasu) Village Chief: Nobuyuki Hiyama (Gachiakuta) Lira: Mariya Ise (Marriagetoxin) Charite: Minori Fujidera (Akane-banashi) Jun Tai...
-
-### One Piece Film: God Valley Reveals Main Staff, Teaser Trailer for August 6 Opening
-Sun, 20 Dec 2026 09:06:00 -0800 — https://myanimelist.net/news/75073792?_location=rss
-
-The One Piece Jump Super Stage at Jump Festa 2027 revealed the main staff, a teaser visual (pictured), and a teaser trailer for the upcoming movie One Piece Film: God Valley on Sunday. The new anime movie is scheduled to open in theaters on August 6, 2027. Yasunori Koyama (One Piece) is directing the movie, while Tomohiro Nakayama (Tousouchuu: Great Mission) is handling the screenplay. Eiichiro Oda is credited as the executive producer. The first movie of the One Piece franchise premiered in Mar...
-
-### Black Torch Creator Launches New Manga VATZ
-Sun, 20 Dec 2026 07:28:13 -0800 — https://myanimelist.net/news/75073547?_location=rss
-
-Tsuyoshi Takaki, the creator of Black Torch, began serializing a new manga, titled VATZ, on a new platform, 6B, on Monday. Takaki serialized the action supernatural manga in Jump SQ. from December 2016 to March 2018 before switching to Shounen Jump+ the following month and ending it in July 2018. Shueisha published the fifth and final volume in August 2018. Produced by 100studio, the 12-episode anime series aired in Summer 2026. Crunchyroll simulcast the series with multiple subtitles and dubs....
-
-### Tank Chair Gets Second Season in 2027
-Sun, 20 Dec 2026 06:51:46 -0800 — https://myanimelist.net/news/75073450?_location=rss
-
-The 12th and final episode of Tank Chair ended with an announcement on Sunday that a second season is in production. The official site also revealed an announcement visual (pictured) and promo. The second season will premiere in 2027. Produced by Polygon Pictures, the television anime adapting Manabu Yashiro s action super power manga, premiered on October 4. Amazon Prime Video simulcast the series with multiple subtitles and dubs. Yashiro originally began drawing the manga on the Magazine...
 
 ## Otaku USA
 

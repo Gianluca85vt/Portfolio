@@ -1,6 +1,21 @@
-# Games — harvested 2026-12-22T12:05:49.319Z
+# Games — harvested 2026-12-22T20:01:01.296Z
 
 ## Eurogamer
+
+### Legend of Zelda movie gets a proper trailer, cast reveals, and Nintendo's Miyamoto pays tribute to actor Sam Neill
+Tue, 22 Dec 2026 14:37:40 +0000 — https://www.eurogamer.net/legend-of-zelda-movie-trailer-nintendo-direct-sam-neill
+
+Good news Zelda fans! A proper trailer for The Legend of Zelda film has been shown during today's Nintendo Direct, alongside more cast reveals and a touching tribute for late actor Sam Neill, who stars in the film, by Nintendo legend Shigeru Miyamoto . Read more
+
+### "We broke some bones to reset them" - Marathon's Symbiosis update and move towards PvE resulted in "highest in-game satisfaction ever", Bungie says
+Tue, 22 Dec 2026 14:26:50 +0000 — https://www.eurogamer.net/marathon-pve-bungie-data-player-sentiment-symbiosis-update
+
+Marathon recently entered into a new era, and Bungie appears to have made the right call. The release of the game's massive Symbiosis update marked a new beginning for the struggling extraction shooter, turning it from an exclusively PvPvE experience into one that caters to Bungie's longtime PvE fans, and even purely-PvP players. Read more
+
+### BioShock creator Ken Levine briefly consulted on the new remake, but says, "There's always the risk of 'is it going to work?'"
+Tue, 22 Dec 2026 12:25:40 +0000 — https://www.eurogamer.net/ken-levine-bioshock-remake-consulted-2k
+
+BioShock lead creator Ken Levine was apparently very briefly consulted about the BioShock Remake, he's revealed, despite no longer working on the franchise and making a spiritual successor to it, called Judas. Read more
 
 ### World of Warcraft: Forever review
 Tue, 22 Dec 2026 12:00:20 +0000 — https://www.eurogamer.net/world-of-warcraft-forever-review
@@ -47,21 +62,6 @@ Mon, 21 Dec 2026 13:59:10 +0000 — https://www.eurogamer.net/capcom-onimusha-wa
 
 There were 20 years between the release of Onimusha: Way of the Sword and its most recent mainline predecessor, Onimusha: Dawn of Dreams. It's a gap so large the series was considered dormant, until Capcom surprised everyone with Way of the Sword's reveal in 2024 . Read more
 
-### Lance Henriksen, the actor famed for Bishop in Aliens, and who starred in Mass Effect, has died
-Mon, 21 Dec 2026 13:04:00 +0000 — https://www.eurogamer.net/lance-henriksen-actor-dies-mass-effect-bishop-alien
-
-Lance Henriksen, the actor famed for playing Bishop in the Aliens film and Frank Black in Millennium, and who appeared in numerous video games, has died. He was 86 years old. Read more
-
-### New 007 First Light game won't be linked to the new Robert Pattinson Bond films, IOI says
-Mon, 21 Dec 2026 12:01:50 +0000 — https://www.eurogamer.net/007-first-light-sequel-not-related-to-robert-pattinson-movies
-
-IO Interactive boss Hakan Abrak has emphasised that the James Bond films and games remain "completely different things", as Hollywood actor Robert Pattinson becomes the next cinematic Bond and slides the famous vodka Martini-drenched tuxedo on. Read more
-
-### Two of PlayStation's most pre-ordered 2027 games come from Xbox
-Mon, 21 Dec 2026 11:45:00 +0000 — https://www.eurogamer.net/playstation-ps5-2027-most-pre-ordered-games-xbox
-
-Xbox is bringing two of its biggest releases to PlayStation 5 in 2027, and many owners of Sony's console are clearly eager to buy them. Xbox's Fable, and Forza Horizon 6 , both ranked highly on a list of the most pre-ordered games for 2027 on PS5. Read more
-
 ## GamesIndustry.biz
 
 ### NetEase live-service title Destiny: Rising to "cease operations" in February 2027
@@ -69,15 +69,15 @@ Tue, 22 Dec 2026 11:00:00 +0000 — https://www.gamesindustry.biz/netease-live-s
 
 NetEase's live-service mobile spin-off Destiny: Rising will "cease operations" on February 21, 2027. Read more
 
-### GamesIndustry.biz presents... the Year In Numbers 2026 | Year in Review
-Tue, 22 Dec 2026 09:00:00 +0000 — https://www.gamesindustry.biz/gamesindustrybiz-presents-the-year-in-numbers-2026-year-in-review
-
-The Winter Solstice is upon us, the autoreplies are going on, the laptops are being shut, and much of the industry is winding down for the holiday period. That means it's time for our annual tradition, the GamesIndustry.biz Year in Numbers . Read more
-
 ### New satirical comedy based on Bungie's development of Halo in the works
 Tue, 22 Dec 2026 09:00:00 +0000 — https://www.gamesindustry.biz/new-satirical-comedy-based-on-bungies-development-of-halo-in-the-works
 
 A satirical comedy film about Bungie's development of Halo has been announced, titled Halo'd. Read more
+
+### GamesIndustry.biz presents... the Year In Numbers 2026 | Year in Review
+Tue, 22 Dec 2026 09:00:00 +0000 — https://www.gamesindustry.biz/gamesindustrybiz-presents-the-year-in-numbers-2026-year-in-review
+
+The Winter Solstice is upon us, the autoreplies are going on, the laptops are being shut, and much of the industry is winding down for the holiday period. That means it's time for our annual tradition, the GamesIndustry.biz Year in Numbers . Read more
 
 ### Gears of War creator Cliff Bleszinski says "vast majority" of devs are using AI, though "nobody's willing to admit they're doing it"
 Mon, 21 Dec 2026 13:47:10 +0000 — https://www.gamesindustry.biz/gears-of-war-creator-cliff-bleszinski-says-vast-majority-of-devs-are-using-ai-though-nobodys-willing-to-admit-theyre-doing-it
@@ -105,8 +105,43 @@ _Nothing in the last 48 hours._
 
 ## Push Square
 
+### Finally, an Update on Kairosoft s KochiKame Game for PS5
+Tue, 22 Dec 2026 18:45:00 GMT — https://www.pushsquare.com/news/2026/12/finally-an-update-on-kairosofts-kochikame-game-for-ps5
+
+Ryo-san's billion-yen beat. Kairosoft has been one of the most prolific pixel art devs in modern times, and it’s gradually been expanding its output to licensed properties, like Doraemon Dorayaki Shop Story and One Piece: Grand Gourmet . But I’ve been particularly looking forward to its adaptation of the long-running comedy manga KochiKame , which is being billed as a tycoon title where protagonist Kankichi Ryotsu must save a shopping district and make one billion yen. Read the full article on pushsquare.com
+
+### Wuthering Waves Biggest Ever Update, with Iron Man Gameplay, Is Out on PS5 Now
+Tue, 22 Dec 2026 18:30:00 GMT — https://www.pushsquare.com/news/2026/12/wuthering-waves-biggest-ever-update-with-iron-man-gameplay-is-out-on-ps5-now
+
+Chapter of the Year is underway. Wuthering Waves’ biggest ever update, the sequel-sized ‘Embers of the Everbright’, is available to download and play on the PS5 right now. It’s the first of a series of major updates to PlayStation’s biggest free-to-play games, with Honkai: Star Rail , NTE , and Where Winds Meet all getting major expansions this week. Read the full article on pushsquare.com
+
+### Game of the Year: #10 - Onimusha: Way of the Sword Revives a Classic Series in Utterly Sublime Style
+Tue, 22 Dec 2026 16:00:00 GMT — https://www.pushsquare.com/features/game-of-the-year-10-onimusha-way-of-the-sword-revives-a-classic-series-in-utterly-sublime-style
+
+Next-Genma. Many had thought Capcom's once beloved series had been completely abandoned, but Onimusha: Way of the Sword brought it back with one hell of a bang. There's no question that this is a different kind of Onimusha — a much more modern interpretation of the property. But if there's one thing Capcom knows, it's action — and the action in Way of the Sword is absolutely peak. Read the full article on pushsquare.com
+
+### Guide: New PS5 Games Release Dates in 2027
+Tue, 22 Dec 2026 15:00:00 GMT — https://www.pushsquare.com/guides/ps5-release-dates
+
+The biggest upcoming games. What new PS5 games are coming out in 2027? There are never a shortage of titles to play, but if you’re looking for something new, our regularly updated guide to 2027’s PS5 release dates can help you out. This page includes all of the major and most important upcoming PS5 launches. Read the full article on pushsquare.com
+
+### Sony s Zelda Movie Revealed in First Full Trailer, Cast Photos Released
+Tue, 22 Dec 2026 14:15:00 GMT — https://www.pushsquare.com/news/2026/12/sonys-zelda-movie-revealed-in-first-full-trailer-cast-photos-released
+
+Oh, Goron then. Sony has revealed the first trailer for its live action The Legend of Zelda movie, and it might actually be good. The first footage shows a slew of iconic scenes and characters from the games, including the Great Deku Tree, Hyrule Castle, the Gorons, and much, much more. Read the full article on pushsquare.com
+
+### Sony to Sell Iconic Sony City Building in Tokyo
+Tue, 22 Dec 2026 13:30:00 GMT — https://www.pushsquare.com/news/2026/12/sony-to-sell-iconic-sony-city-building-in-tokyo
+
+We built this city. Sony will sell its iconic Sony City building in Tokyo’s Minato City to an undisclosed bidder for ¥270 billion (~$1.7 billion). The company’s global headquarters – owned and operated by Sony Life Insurance – provides a home to various subsidiaries, including PlayStation. Read the full article on pushsquare.com
+
+### Pragmata s Diana Becomes a Cup Noodle in PS5 s Best Free DLC of 2026
+Tue, 22 Dec 2026 12:30:00 GMT — https://www.pushsquare.com/news/2026/12/pragmatas-diana-becomes-a-cup-noodle-in-ps5s-best-free-dlc-of-2026
+
+Something to noodle around with. Stop the count, 2026’s best free DLC has arrived before Christmas! Available in Capcom’s innovative third-person shooter now, Pragmata’s Diana can be dressed as a Nissin Cup Noodle. Read the full article on pushsquare.com
+
 ### Game of the Year: Aaron s Top 5 PS5 Games of 2026
-Tue, 22 Dec 2026 11:00:00 GMT — https://www.pushsquare.com/features/game-of-the-year-aarons-top-5-ps5-games-of-2026
+Tue, 22 Dec 2026 11:15:00 GMT — https://www.pushsquare.com/features/game-of-the-year-aarons-top-5-ps5-games-of-2026
 
 Lovin' Leonida. Our individual Game of the Year articles allow our lovely team of writers and editors to share their own personal PS5 picks for 2026. Today, it's the turn of video producer Aaron Bayne . 5. Escape the Backrooms Read the full article on pushsquare.com
 
@@ -130,46 +165,29 @@ Mon, 21 Dec 2026 19:00:00 GMT — https://www.pushsquare.com/guides/all-ps-plus-
 
 Every PS Plus game, updated in one place. We’re tracking every PS Plus game available now, so you always know exactly what’s included in your tier of Sony’s subscription service. This page lists all current PS Plus Essential , PS Plus Extra , and PS Plus Premium games across PS5 and PS4 , alongside upcoming additions and confirmed expiry dates – so you never miss out. Read the full article on pushsquare.com
 
-### Wolverine PS5 Adds a Shirtless Logan for Thirsty Players
-Mon, 21 Dec 2026 17:30:00 GMT — https://www.pushsquare.com/news/2026/12/wolverine-ps5-adds-a-shirtless-logan-for-thirsty-players
-
-Lo-goon. If you prefer your short kings topless, then Marvel’s Wolverine has the perfect PS5 update for you. Following on from this month’s major update – which added a series of new combat trials, gauntlets, and balance improvements – dev Insomniac Games has unlocked two new variants of his iconic Yellow Suit. Read the full article on pushsquare.com
-
-### Judge Sides with Sony on PS5 Tariff Refunds, Tosses Case in the Trash
-Mon, 21 Dec 2026 14:00:00 GMT — https://www.pushsquare.com/news/2026/12/judge-sides-with-sony-on-ps5-tariff-refunds-tosses-case-in-the-trash
-
-And that's the end of that. A judge has thrown out a consumer lawsuit that requested Sony pass on refunds from the US government due to President Donald Trump’s tariffs. The Japanese giant raised the price of the PS5 in order to offset import costs enforced by America. These tariffs were then ruled illegal by the US Supreme Court , allowing impacted organisations like Sony to claim refunds from the government. Read the full article on pushsquare.com
-
-### We ll Continue to Make Games That Resonate with Grown Men : Yakuza Boss Apologises for Controversial Comments
-Mon, 21 Dec 2026 13:30:00 GMT — https://www.pushsquare.com/news/2026/12/well-continue-to-make-games-that-resonate-with-grown-men-yakuza-boss-apologises-for-controversial-comments
-
-"I consider all of you fans". Masayoshi Yokoyama, the boss of Yakuza dev RGG Studio, has apologised for his controversial comments about female fans but said his team will continue making games that “resonate with grown men”. Writing on X (or Twitter ) in Japanese, he said his comments were “taken out of context” but that he’s “truly sorry” for what he said. Read the full article on pushsquare.com
-
-### Feature: 50+ PS5 Games to Buy in PS Store s Massive January Sale
-Mon, 21 Dec 2026 13:00:00 GMT — https://www.pushsquare.com/features/50plus-ps5-games-to-buy-in-ps-stores-massive-january-sale
-
-Prepare those wallets. The January sale on PS Store is now live, and as you'd expect, it's a big one. Running now through to 9th January 2027, thousands of PS5 and PS4 games are going cheap over the holiday period, and it's a lot to look through. Read the full article on pushsquare.com
-
-### Guide: These 9+ PS5 & PS Plus Games Are Coming Out This Week (21st-27th December)
-Mon, 21 Dec 2026 12:00:00 GMT — https://www.pushsquare.com/guides/these-9plus-ps5-and-ps-plus-games-are-coming-out-this-week-21st-27th-december
-
-DungeonBox! Merge Match March! Creature Kitchen! This week is the final week before Xmas, so you’d expect the PS Store to take a break. And it is – kinda. There are a few new titles making their way out, but the highlight is probably the remaining PS Plus Extra additions for subscribers in the UK, USA, and Japan. Read the full article on pushsquare.com
-
-### PS5 Gets Cosy with New Animated Wallpaper, Complete with ASMR Sounds
-Sun, 20 Dec 2026 15:15:00 GMT — https://www.pushsquare.com/news/2026/12/ps5-gets-cosy-with-new-animated-wallpaper-complete-with-asmr-sounds
-
-This is fire. If you’re planning to have your PS5 running a lot of the holidays, why not deck it out with a festive hearth? Sony’s added a new animated Welcome Hub wallpaper featuring a roaring fireplace and crackling ASMR sound effects. Read the full article on pushsquare.com
-
-### Free PS5 Open World Ananta s Microtransactions Revealed
-Sun, 20 Dec 2026 13:30:00 GMT — https://www.pushsquare.com/news/2026/12/free-ps5-open-world-anantas-microtransactions-revealed
-
-Cosmix invasion. There have been massive questions about how free-to-play open world Ananta will be monetised, and finally we have our first look. As part of its pre-release listing, the App Store has assigned several microtransactions to the NetEase published title, which give us a look at the type of currencies that will be available in the final game. Read the full article on pushsquare.com
-
 ## Game Developer
 
-_Nothing in the last 48 hours._
+### Judge rules Sony has no obligation to pay tariff refunds back to customers
+Tue, 22 Dec 2026 17:35:50 GMT — https://www.gamedeveloper.com/business/a-judge-rules-sony-has-no-obligation-to-pay-tariff-refunds-back-to-customers
+
+A lawsuit that sought to force Sony to refund customers who paid tariff prices for PlayStation 5 consoles has been dismissed by a US judge.
 
 ## VGC
+
+### Nintendo reveals the first trailer from The Legend of Zelda movie
+Tue, 22 Dec 2026 14:11:45 +0000 — https://www.videogameschronicle.com/news/nintendo-reveals-the-first-trailer-from-the-legend-of-zelda-movie/
+
+The film is set to release in April… Source
+
+### Way of the Sword devs want more regular Onimusha releases
+Tue, 22 Dec 2026 12:44:52 +0000 — https://www.videogameschronicle.com/news/way-of-the-sword-devs-want-more-regular-onimusha-releases/
+
+Capcom leads share vague ideas for what the next Onimusha game could look like… Source
+
+### Mass Effect 5 footage appears online, showing planned features
+Tue, 22 Dec 2026 12:07:26 +0000 — https://www.videogameschronicle.com/news/mass-effect-5-footage-appears-online-showing-planned-features/
+
+Former BioWare animator showcases new combat features planned for cancelled Mass Effect Universe… Source
 
 ### Arknights: Endfield devs on how they re expanding and rethinking gameplay with Version 2.0
 Tue, 22 Dec 2026 11:31:04 +0000 — https://www.videogameschronicle.com/features/arknights-endfield-devs-on-how-theyre-expanding-and-rethinking-gameplay-with-version-2-0/
@@ -203,57 +221,107 @@ A lawsuit argued that Sony should have to pay back the difference after Trump's 
 
 ## Polygon
 
-### GTA 6 Redeems the PS5's Most Neglected Hardware Three Years Later
-Tue, 22 Dec 2026 12:00:18 GMT — https://www.polygon.com/gta-6-performance-playstation-portal-streaming-cloud/
+### Zelda's Movie Trailer Teases Something 'Breath of the Wild' Players Dread
+Tue, 22 Dec 2026 19:16:46 GMT — https://www.polygon.com/legend-of-zelda-trailer-blood-moon-ganondorf-malice-revive/
 
-For a long while now, I've thought of the PlayStation Portal as little more than a paperweight. When I originally bought it, the portable could only access games that streamed directly from an existing PlayStation 5. If someone else was already using the console, then your Portal was practically useless.
+Blood moons are a real-world phenomenon in which a total lunar eclipse almost seems to bleed a coppery color onto the night sky. It's also a core mechanic in The Legend of Zelda: Breath of the Wild that helps keep the world feeling dangerous even as Link gains hearts and upgrades. And yes, the dreaded mechanic is making a return in the Zelda movie .
 
-### Amanda Seyfried on 'You Can See Everything' Reactions
-Tue, 22 Dec 2026 12:00:18 GMT — https://www.polygon.com/video/amanda-seyfried-on-you-can-see-everything-reactions/
+### Grand Theft Auto 6 Officially Expands With a Surprise New Release
+Tue, 22 Dec 2026 19:04:33 GMT — https://www.polygon.com/gta-6-rockstar-action-figures-announced-sideshow-collectibles/
 
-Brian asked Amanda Seyfried what the weirdest/most surprising thing has been since You Can See Everything came out; she basically says the intensity of peoples' reactions surprise her.
+It's been about one month since Rockstar ended 13 years of waiting by finally releasing Grand Theft Auto 6 to the world . Turns out, it was worth the wait . Rockstar's latest is a stunning accomplishment, achieving record-breaking sales and earning plenty of critical acclaim. It even topped Polygon's list of the best games of 2026 .
 
-### Marvel Officially Drops Avengers: Doomsday Post-Credits Scene Theater Restriction
-Tue, 22 Dec 2026 11:29:37 GMT — https://www.polygon.com/avengers-doomsday-post-credits-scene-no-longer-exclusive/
+### Tom Cruise’s 2026 Box Office Bomb Officially Comes to Streaming This Week
+Tue, 22 Dec 2026 18:18:20 GMT — https://www.polygon.com/digger-tom-cruise-streaming-release-date-home-video/
 
-Dune: Part Three secured IMAX exclusivity for its shared opening weekend with Avengers: Doomsday . To counter this, Disney introduced a new certification for Premium Large Format theaters called Infinity Vision . Disney intended Avengers: Doomsday to be seen on Infinity Vision screens. However, this simply wasn't possible for thousands of moviegoers worldwide, as their local theaters were not Infinity Vision-certified.
+If you missed the latest film from Oscar-winning director Alejandro G. Iñárritu when it flopped at the box office, you’ll soon be able to see it for yourself. Digger will be available to rent or purchase digitally before the end of 2026.
 
-### James McAvoy’s 3-Episode Dune Sequel Is a Stealth Sci-Fi Masterpiece
-Tue, 22 Dec 2026 11:00:18 GMT — https://www.polygon.com/james-mcavoy-dune-sequel-sci-fi-masterpiece/
+### Avengers: Doomsday Officially Hits $1B at Box Office, Trailing Behind Another Avengers Movie
+Tue, 22 Dec 2026 18:02:52 GMT — https://www.polygon.com/avengers-doosmday-1-billion-box-office/
 
-Denis Villeneuve’s Dune trilogy has come to a close with Dune: Part Three , a sweeping, aptly eccentric, and emotionally devastating entry . The saga of Paul Atreides in Frank Herbert’s Dune novels was always meant to play out as a tragic cautionary tale.
+Avengers: Doomsday has officially hit a major milestone: In just six days, it has crossed $1 billion at the global box office. That ties it with 2026’s other huge Marvel release, Spider-Man: Brand New Day , as the second-fastest movie to do so. Both films are behind Avengers: Endgame , which hit $1.22 billion in five days, a feat that Marvel likely won’t repeat any time soon.
 
-### 'Avengers: Doomsday' Proves Marvel Still Can’t Move On From 'Endgame'
-Tue, 22 Dec 2026 11:00:18 GMT — https://www.polygon.com/avengers-doomsday-marvel-cant-move-on-from-endgame/
+### Jason Statham's The Beekeeper 2 Is Officially Expanding Its Universe Before Release
+Tue, 22 Dec 2026 17:01:19 GMT — https://www.polygon.com/beekeeper-2-arg-cipher-1/
 
-Sam Wilson (Anthony Mackie) delivers arguably the biggest team-rallying speech in Avengers: Doomsday. “We’re more than brothers and sisters,” he tells the X-Men, the New Avengers, and the Fantastic Four. During Doomsday ’s opening act , these teams have clashed and fought, ultimately uniting against Doctor Doom (Robert Downey Jr.), an evil genius and dark sorcerer who is hellbent on wiping out their universes and forming a new world in his image.
+The Hive has gone rogue, people. And Polygon has intercepted a message meant only for Beekeepers.
 
-### 8 Miniseries That Can Be Called Masterpieces, Ranked
-Tue, 22 Dec 2026 10:57:17 GMT — https://www.polygon.com/best-miniseries-masterpieces-ranked/
+### Is There an ‘Avengers: Doomsday’ Extended Cut? Here’s What We Actually Know
+Tue, 22 Dec 2026 17:01:19 GMT — https://www.polygon.com/avengers-doomsday-extended-cut-deleted-scenes/
 
-A miniseries has a brutal job. In six or eight hours, it has to hook you within the first 10 minutes. It has to raise stakes that feel bigger than your Tuesday, plant clues you won't notice until episode five, and survive those middle episodes where it often feels like shows are simply biding their time. Then, without a second season to bail it out, a good miniseries has to pay off every promise it made in the pilot.
+Every superhero tentpole eventually hits the same post-release parlor game, and Avengers: Doomsday has turned it into a full-blown contact sport. Even as the film keeps posting massive box-office numbers, including the highest-grossing domestic opening weekend of all time, the discourse around what ended up on the cutting-room floor has already proven louder than the film's own third act.
 
-### Bioware’s Best Fantasy RPG Is Officially Under $10 on Steam
-Tue, 22 Dec 2026 09:00:17 GMT — https://www.polygon.com/dragon-age-origins-ultimate-edition-steam-sale/
+### The 'Zelda' Movie Officially Makes A Major Change To The Series' Villain
+Tue, 22 Dec 2026 16:36:38 GMT — https://www.polygon.com/the-legend-of-zelda-movie-ganondorf-origin-uli-lakutefu/
 
-As someone who considers Dragon Age: Origins among finest RPGs ever made , I have a particular affinity for the role-playing games developed by BioWare during the first decade of the 21st century. From the far-flung galaxy of Star Wars: Knights of the Old Republic to the mythological setting of Jade Empire and the interstellar exploits of Commander Shepard in Mass Effect , the Canadian developer was firing on all cylinders throughout much of the 2000s.
+Fans finally got to see Uli Latukefu's version of Ganondorf in the first official trailer for The Legend of Zelda movie , and from the looks of it, Nintendo is taking the series villain in a new and unexpected direction. Ganondorf is still connected to the Gerudo in this retelling of the story, and he's definitely framed as the central baddie of the movie. The twist, however, seems to be how Ganondorf turns into the infamous demon king.
 
-### Arknights: Endfield’s major new update is the right amount of bonkers
-Tue, 22 Dec 2026 04:00:18 GMT — https://www.polygon.com/arknights-endfields-major-new-update-bonkers/
+### Zelda Movie Trailer Breakdown Reveals It Really Is Just Breath of the Wild
+Tue, 22 Dec 2026 16:30:53 GMT — https://www.polygon.com/the-legend-of-zelda-movie-trailer-breakdown/
 
-The best thing about live-service games is also the worst thing about live-service games: all those updates! A steady cadence of new content is obviously excellent for regular players. But if you missed the boat at launch, you can quickly fall behind — on story, on characters, on new regions. Maybe that’s the case too with Arknights: Endfield . I wouldn’t know. I dove headfirst into the strategy-action game at the start of its 2.0 Chapter update, and still had a blast.
+After a lot of anxious anticipation, we finally know what The Legend of Zelda's first movie adaptation looks like. The Wes Ball-directed film's first trailer was released this morning, and it's full of references and Easter eggs aimed at eagle-eyed fans. It's not so different from what we've seen in Nintendo's recent Mario movies, but in the context of a live-action movie that is very clearly coming from the director of The Maze Runner .
 
-### 18 Years Later, One Sci-Fi Mystery Episode Is Still TV's Most Unexpected Christmas Masterpiece
-Tue, 22 Dec 2026 02:00:18 GMT — https://www.polygon.com/lost-the-constant-christmas-episode/
+### 10 Hilarious 'Peanuts' Comics About Snowball Fights
+Tue, 22 Dec 2026 16:30:21 GMT — https://www.polygon.com/10-funniest-peanuts-snowball-fights/
 
-Every Christmas Day, after the kids are tucked into bed and my wife has drifted off to sleep on the couch, I turn off whatever holiday movie we’ve settled on and fire “The Constant.” The fifth episode of Lost season 4 is my time-honored holiday tradition. It’s not the most obvious Christmas rewatch, but it is one of my favorite TV episodes ever. There’s a freighter, a man who can’t stop jumping through time, and a phone call he’s waited eight years to make. But that call happens on Christmas Eve, and even after watching it for the umpteenth time, I still get a little choked up when Penny picks up.
+One of the things people love most about Charles Schulz’s Peanuts comics is their gentle sense of humor . While the comic strip was rarely laugh-out-loud funny, that was okay because it was meant to be more “amusing” than “hilarious,” and something about that pleasant, quiet, slice-of-life humor makes them endlessly comforting.
 
-### 'Avengers: Doomsday’s 5 Most Heartbreaking Deaths, Ranked
-Tue, 22 Dec 2026 01:00:18 GMT — https://www.polygon.com/avengers-doomsday-who-dies-most-heartbreaking-deaths/
+### Pokémon Go 'Winter Holiday' 2026 event guide
+Tue, 22 Dec 2026 16:17:54 GMT — https://www.polygon.com/pokemon-go-winter-holiday-2026-festive-costume-rolycoly-shiny/
 
-True to its name, Avengers: Doomsday spelled certain doom for a great many characters, and unlike in many past Marvel movies, a number of the deaths in this film feel as though they may be permanent. I’ll admit that a handful of characters felt shortchanged — like Nightcrawler , for example — but several others were deeply affecting and heroic. Although many heroes die in Avengers: Doomsday, these five deaths stand out as the most heroic and prove that Doomsday does at least some things right.
+Pokémon Go 's yearly "Winter Holiday" event has kicked off for 2026, running from Dec. 22-28 . Unlike previous years, this event isn't broken up into two parts, so you don't have to worry about it being staggered out.
 
 ## PC Gamer
+
+### FTC sues Roblox over 'empty promises' about child safety
+Tue, 22 Dec 2026 19:57:44 +0000 — https://www.pcgamer.com/software/platforms/ftc-sues-roblox-over-empty-promises-about-child-safety/
+
+The US Federal Trade Commission, along with the states of Pennsylvania and Utah, have sued Roblox over allegations that it fails to protect children on the platform from predators, that it deceives parents and users about its safety protections, and has violated the Children's Online Privacy Protection Rule (COPPA) and various state laws. The partially redacted complaint says Roblox Corporation and CEO David Baszucki "invited millions of children and teens to design and play games on Roblox and advertised layer upon layer of protection: safe default settings, chat filters to prevent sharing personal information, parental controls, and compliance with COPPA, a federal children’s privacy law." The complaint claims those were "empty promises," however, and alleges that Roblox in fact "made deliberate design choices that prioritized user interaction and revenue over child safety." The consequences of those choices "have been devastating for children," the suit states, leaving them exposed to "appalling harms—including sexual propositions, sexual exploitation and extortion, grooming, kidnapping, and rape." The complaint cites two examples of children being targeted by abusers on the platform, adding that "these are not isolated events," although the remainder of the paragraph is redacted. "Roblox has known for years that its failure to provide a meaningful opportunity for parental oversight exposed children to sexual predators, yet it consistently failed to take basic steps to add
+
+### xQc streams himself cloning someone else's game with AI, demonstrating why some indies no longer release demos
+Tue, 22 Dec 2026 18:40:04 +0000 — https://www.pcgamer.com/software/ai/xqc-streams-himself-cloning-someone-elses-game-with-ai-demonstrating-why-some-indies-no-longer-release-demos/
+
+This is the reality for solo indie devs right now: a huge streamer played my unreleased demo, then immediately made an AI copy of it on stream. from r/IndieGaming "OK, but what if I stole this guy's game, I'd feel terrible about it," streamer xQc said while browsing the Steam page for rocket engineering game Basement to the Sky on a recent stream . "I really enjoyed the game whenever I played the demo." Responding to someone in chat, the streamer then decided it would be alright to copy the game with AI if he doesn't release it, and later attempted to prompt out a hobby rocket engineering game of his own. "I'm well aware that game ideas can't be copyrighted, and legally there's nothing I can do," Basement to the Sky's developer said of the clip on Reddit . "It's just discouraging knowing that putting out a public demo to build an audience now means risking someone with millions of viewers instantly cloning your concept with AI before you even get to launch." xQc has not actually released a game based on Basement to the Sky, which is due out next year and is itself labeled "AI-assisted" on itch.io , but the problem of AI cloning is real. Over 35,000 games have been released on Steam in 2026, according to SteamDB , compared to 21,000 last year. The creator of one viral game, Needle in a Haystack Simulator , has put an "original" badge on their Steam thumbnail to distinguish it from the flood of needle-finding games inspired by it. Its originality is disputed by the developer of
+
+### You're all being too nice in Exodus' demo
+Tue, 22 Dec 2026 18:15:51 +0000 — https://www.pcgamer.com/games/rpg/youre-all-being-too-nice-in-exodus-demo/
+
+Exodus is an upcoming RPG made by former BioWare devs and openly inspired by Mass Effect . Like BioWare's sci-fi adventure, Exodus has its own morality system where making choices will define protagonist Jun's alignment as either a goody two-shoes Paladin or a cool, sexy horrid, evil Immortal. Developer Archetype Entertainment recently shared some player stats from the demo it released earlier this month, charting the various decisions players made (via IGN ). And look, I know it's the festive season and glad tidings and all that, but to channel my inner Scrooge for a moment, you're all being way too nice. According to Archetype, a whopping 86.3% of players took the noble Paladin route, while just 12.8% got down and dirty in the moral chasm of the Immortals. Only 0.9% of players succeeded in sitting on the galactic fence, striking a perfect balance between Paladin and Immortal. Weirdly, this tracks very closely to how people generally played the Mass Effect trilogy. Back in 2020, former Mass Effect cinematic designer John Ebenger noted that 92% of players picked the Paragon path and resisted the route of the Renegade. Players just don't like being a bastard, it seems. I should probably take this as a positive sign for humanity, but Ebenger pointed out at the time that they had "put a lot of work into the Renegade content". Indeed, some of the Renegade interruptions in Mass Effect 2 were awesome , but a lot of players never experienced them. So, in my humble opinion, players s
+
+### After cancelling its planned demo over AI cloning fears, Drunken Goddess Reflux sells more than 3 million copies in just 2 weeks
+Tue, 22 Dec 2026 17:32:35 +0000 — https://www.pcgamer.com/games/strategy/after-cancelling-its-planned-demo-over-ai-cloning-fears-drunken-goddess-reflux-sells-more-than-3-million-copies-in-just-2-weeks/
+
+It's been quite a journey for Drunken Goddess Reflux , the demonic Russian roulette drinking game that launched on Steam earlier this month, but the ending seems to be happy. Developer Fuyuki Hayashi announced on Steam today that just two weeks after launch, the game has sold more than three million copies. This is especially notable because of that "journey" I mentioned. Alliance Arts had planned to release a demo for Drunken Goddess Reflux on October 19, but cancelled it at the last minute over worries that unethical slop merchants would use AI to clone the game and release it ahead of the real thing. The team instead opted for closed playtests, with various "participation requirements" in place to (hopefully) ensure that not too much of Drunken Goddess Reflux was revealed to the public ahead of release. It must have worked, because Drunken Goddess Reflux made a big splash at launch, quickly landing on Steam's most-played list with more than 128,000 concurrent players . No real shocker, then, that it sold pretty well too. "Thank you so much for playing Drunken Goddess Reflux," Hayashi wrote in a Steam update . "Today, our cumulative sales passed three million copies! "We on the dev team are truly happy to see so many of you around the world enjoying a night with Femme Soule, sharing your own stories about it, and finding new charms in her through streams and fan creations." I gave Drunken Goddess Reflex a shot, and its appeal became evident very quickly. Superficially, it's
+
+### Nonlinearity is a big priority for the The Witcher 4's Kovir and Cintra arcs: 'Most of the things you won't have to do in [a] super special order'
+Tue, 22 Dec 2026 17:24:08 +0000 — https://www.pcgamer.com/games/the-witcher/nonlinearity-is-a-big-priority-for-the-the-witcher-4s-kovir-and-cintra-arcs-most-of-the-things-you-wont-have-to-do-in-a-super-special-order/
+
+We learned a whole heap of details about The Witcher 4 's story at The Game Awards this month, from the new characters it will introduce (and old ones it will reintroduce ) to what roles things like the witcher schools and the conjunction of the spheres will play in the sequel's tale. But we also learned a little about how The Witcher 4 plans to tell its story. During the show, CD Projekt unveiled a second region of the game, with Ciri returning to her home of Cintra as well as exploring the frosty wilderness of Kovir. In a chat with PC Gamer's Joshua Wolens, game director Sebastian Kalemba explained how these two regions will interrelate, starting with the differences between Cintra and Kovir. "Cintra is going to be completely different compar[ed] to Kovir, which is super hostile, hazardous and frosty," Kalemba said. "Cintra is, let's call it more like Brittany. It's way more green, but there are also some grounded and crazy monsters there." In these regions, Ciri will follow different narrative threads. Kalemba noted that returning to Cintra will be "extremely meaningful for Ciri", and that going back will also have "a cost behind it". Kovir, meanwhile, will see Ciri reunite with her former betrothed, King Tankred. "Tankred, who is actually played by Matthew Lewis, is going to be also an extremely important character in the entire Koviri arc," Kalemba said. "And there's going to be super cool moments between Ciri and Tankred also." In addition, Kalemba clarified that the wa
+
+### Microsoft has dropped two new Bliss-inspired wallpapers to thank Windows 11 Insiders, but you can download them as themes, too
+Tue, 22 Dec 2026 16:07:00 +0000 — https://www.pcgamer.com/software/windows/microsoft-has-dropped-two-new-bliss-inspired-wallpapers-to-thank-windows-11-insiders-but-you-can-download-them-as-themes-too/
+
+There are few more iconic images in tech than the "Bliss" wallpaper , which served as the default desktop background for Windows XP. I'd recognise it anywhere—which means it's not too difficult to spot as a direct reference within Microsoft's new Horizon themes for Windows Insiders. MS executive vice president of Windows + devices Paul Davuluri highlighted the two themes in a recent X post , thanking Windows Insiders for their contributions over 2026 (via Windows Latest ). "You were candid, you were generous with your ideas, and you kept that up all year," says Davuluri. "So, before anything else: thank you. For every preview build you installed, every piece of feedback you filed, and every time you told us something still wasn't right. You held us to a high standard, and our team is better for it." "As a thank you, the team created a wallpaper just for Windows Insiders," says Davuluri. "Download the light version and dark version from the Microsoft Store and look for a special achievement badge in Feedback Hub, rolling out now." Well, the machine I'm currently writing on isn't part of the Windows Insider programme, but I've download the themes from the Microsoft Store anyway, and they're lovely. And yes, the big green abstract swoosh under a wispy-clouded sky is more than a little reminiscent of Bliss, just elevated to Windows 11-style design language. (Image credit: Microsoft) Plus, a dark mode version? Luxury. And hey, all of us running Windows 11 as an OS are bug testing 
+
+### Long-running MMORPG Aion is shutting down in North America next year
+Tue, 22 Dec 2026 16:04:34 +0000 — https://www.pcgamer.com/games/mmo/long-running-mmorpg-aion-is-shutting-down-in-north-america-next-year/
+
+Publisher NC has announced that it will shut down the North American servers for its MMORPG Aion in January. "After much careful consideration, we have made the difficult decision to end service for all Aion servers in the NA region," the Aion Team announced on the game's website . "On behalf of everyone who has worked on the game over the years, thank you. It has been an honor to share this world with you." An MMO built in the CryEngine, Aion originally launched in Korea in November 2008. A simultaneous release in North America and Europe followed in September 2009, and the game was added to Steam in February 2012. No reason was given for the shutdown, but it seems that the old MMO is simply not popular enough to sustain. At the time of writing, the free-to-play Aion had just 24 concurrent players according to SteamDB . It isn't hugely surprising for a 17-year-old MMO to have lost most of its player base (though there are, of course, exceptions ). But the recent release of a sequel probably hasn't helped matters. Aion 2 launched in Korea in November last year, arriving on Steam this October. By comparison, Aion 2 had over 78,000 concurrent players at the time of writing. NC says it wants the last few weeks of Aion's life to be "a celebration" of the MMO's lifespan and the community players have built. It's also offering an array of both one-off and daily rewards for remaining players across all three server types as a thank you to "everyone who stays with us until the very e
+
+### PlayStation socials delete nostalgic Christmas post after it's pointed out the incoming no-disk mandate has killed that experience for good
+Tue, 22 Dec 2026 14:29:12 +0000 — https://www.pcgamer.com/gaming-industry/playstation-socials-delete-nostalgic-christmas-post-after-its-pointed-out-the-incoming-no-disk-mandate-has-killed-that-experience-for-good/
+
+Companies are big, complicated things—so it shouldn't be any surprise that, on occasion, a company like PlayStation might stub its own toe on itself. A recent, since-deleted post (thanks, Tom's Hardware ) on the PlayStationDE X account has smacked a comically-placed rake right into Sony's face. The post in question was a simple, innocuous question: "Which PlayStation game did you find under the Christmas tree as a kid and never forget?" The issue being, well, PlayStation's phasing out its production of discs , planning to completely digital in 2028. A date after which it will be impossible to find a PlayStation game under the tree. Well, kinda—you'll still likely get boxes with codes in 'em or gift cards, but the point stands that the experience of popping open a fresh disk and being able to actually play the videogame on Christmas day (rather than having to wait a couple hours to download it) will be well and truly gone. This has led to a truly historic ratio by DoesItPlay1 , an account dedicated to spreading knowledge of whether disc-based videogames can be played offline or not: "You're all completely out of touch if you're posting stuff like this while you want to destroy exactly this experience starting in 2028," they write (machine-translated from German). At the time of writing, the post's sitting on 200,000 likes. Social media accounts for companies are typically run by individual employees or small internal teams, so it's not as if PlayStation's original tweet can be
+
+### Halo: Combat Evolved's development will be adapted into a satirical comedy movie about how Bungie 'got swallowed whole by Microsoft and very nearly destroyed themselves'
+Tue, 22 Dec 2026 14:27:19 +0000 — https://www.pcgamer.com/games/halo/halo-combat-evolveds-development-will-be-adapted-into-a-satirical-comedy-movie-about-how-bungie-got-swallowed-whole-by-microsoft-and-very-nearly-destroyed-themselves/
+
+The development of Halo: Combat Evolved , Bungie's landmark 2001 FPS, is being turned into a movie. Halo'd is a satirical comedy about how the then-Chicago based studio "accidentally made one of the biggest game franchises of all time, got swallowed whole by Microsoft and very nearly destroyed themselves in the process." As reported by Deadline (via Kotaku ), Halo'd will be based on an extensive oral history of the game's development, written by Steve Haske and published by Vice. The film is set to star Severance actor Ólafur Darri Ólafsson—who is also set to play Thor in Amazon's upcoming God of War series—while the script will be written by The Death of Stalin co-writer David Schneider, adapted from an original screenplay by Sam Mazany. The movie is expected to commence filming in 2027, though there's no mention of a director attached to the film yet. Nor is it specified who Ólafsson will play. But the film is being produced by Lee Murphy and Jörg Tittel, the latter of whom developed 2023's VR adventure The Last Worker, a satirical adventure about being the last human employee of a delivery warehouse otherwise run by robots. "Everyone knows Halo," said Murphy. "Hardly anyone knows it was made by a few friends in Chicago who had no idea what was coming. This is a film that celebrates the humans behind the games we love." Tittel, meanwhile, made jabs at generative AI and Jensen Huang before saying: "In this entirely human made movie, we'll show you how big tech and art first 
+
+### Redditor builds $5 board that wakes their PC and TV with just the Steam Controller, and you can build it too
+Tue, 22 Dec 2026 13:44:09 +0000 — https://www.pcgamer.com/hardware/controllers/redditor-builds-usd5-board-that-wakes-their-pc-and-tv-with-just-the-steam-controller-and-you-can-build-it-too/
+
+I made a $5 board that wakes my PC (and TV) when I turn on my Steam Controller, even from full shutdown from r/SteamController Convenience is the name of the game when it comes to the Steam Machine . It's about as plug-and-play as you can get for a gaming PC. And yet one redditor has emulated one of the machine's smartest little features, the wake-up function, for just $5. On the Steam Controller subreddit, user lxk98 shows the device in action: a simple board that communicates between the controller and the PC. In their accompanying video, they simply hit the Steam button on the Steam Controller , which wakes up their PC and TV. It's a sweet system that nabs arguably one of the best features of the Steam Machine. Effectively, to get this working, lxk98 is masquerading their device as a fake Steam Controller puck. Their device connects to the controller like the puck, which then allows the controller to send out a Bluetooth broadcast. A home assistant picks this up, then uses it to turn on both the PC and TV. Afterward, this fake puck stops sending signals to allow the real one to connect. You might think this adds interference or stops the controller from communicating with the PC as quickly, but by the time lxk98's PC is booted up, the Steam Controller is connected. If you want to do this yourself, you can buy a cheap nRF52840 board, flash it via lxk98's wake setup GitHub , and hook it up to a Home Assistant with Bluetooth. You can even use a proxy for this. One thing you w
 
 ### Steam fan turns actual valve into gift card for their brother's Christmas present: 'it quickly escalated'
 Tue, 22 Dec 2026 11:47:35 +0000 — https://www.pcgamer.com/hardware/steam-fan-turns-actual-valve-into-gift-card-for-their-brothers-christmas-present-it-quickly-escalated/
@@ -265,57 +333,12 @@ Tue, 22 Dec 2026 11:43:27 +0000 — https://www.pcgamer.com/games/world-of-warcr
 
 Best MMOs : Most massive Best strategy games : Number crunching Best open world games : Unlimited exploration Best survival games : Live craft love Best horror games : Fight or flight ]]>
 
-### Doom developer confirms that it looked into making a Perfect Dark reboot: 'There was some exploration happening'
-Tue, 22 Dec 2026 11:37:00 +0000 — https://www.pcgamer.com/games/fps/doom-developer-confirms-that-it-looked-into-making-a-perfect-dark-reboot-there-was-some-exploration-happening/
-
-Back in July, when things were looking a bit hairy for id Software after Xbox's massive layoffs resulted in over 100 roles being cut from the studio, it was reported that the Doom developer had considered pitching a Perfect Dark reboot to Xbox. This was supposedly one of numerous ideas id Software had experimented with, alongside an original game called Fury inspired by John Wick. Now, id Software has confirmed that it did explore a Perfect Dark project, albeit only briefly. Speaking to IGN , studio head Mary Stratton discussed the possibility of id Software exploring series outside of Doom and Quake , starting with the hypothetical concept of a Fallout FPS. "Could that happen?" Stratton pondered. "There were rumours out there that we were working on some Perfect Dark stuff. There was some exploration happening." Stratton explained that this experiment was spearheaded by Doom: The Dark Ages ' game director Hugo Martin. "Hugo's had an idea around that for a long time. We didn't do anything from a gameplay perspective. It was literally just some concept exploration that got out there as far as what we were doing." Stratton clarified that, while the idea of id Software making a Perfect Dark game might sound unusual, exploring such ideas is standard procedure for the studio. "We do that kind of stuff all the time. We test ideas and stuff like that. I think anybody in the [Xbox] organisation is open to any idea." That said, Stratton stressed that id Software isn't working on Perfe
-
-### The Half-Life 3 subreddit has gone feral
-Mon, 21 Dec 2026 23:55:03 +0000 — https://www.pcgamer.com/games/fps/the-half-life-3-subreddit-has-gone-feral/
-
-Every year we're told by someone whose brother's mother-in-law's cousin works at Valve that Gabe Newell is going to skydive into The Game Awards with a Half-Life 3 banner, and every year the prophecy fails to materialize. After this year's no-show, the official subreddit for HL3 pining has finally gone fully feral. The speculation, datamining, fake screenshots, and meticulously documented Valve employee tongue-slips we've grown used to from Half-Life fans over the past two decades has, on r/HalfLife3 , devolved into a garden of shitposting and deep-fried horror meme varietals. Well, not if you believe the recent posts complaining that the mods are ruining everything, but given that those posts haven't been deleted, I find it hard to believe that the moderation is as strict as claimed. Here's a sampling of recent popular posts: (Image credit: Reddit user ffedfhf) (Image credit: Reddit user ParkingSure514) (Image credit: Reddit user Kabafisch) (Image credit: Reddit user qixelo0) The "OMG ITS REAL OMG" post from last week—which is of course fake—is how I wound up browsing the subreddit. Reddit's new algorithmic feeds put it in front of me, and I was baited into checking Valve's X account just to be sure . (In my defense, it would be very Valve-like to casually announce Half-Life 3 with a tweet.) We've been doing this dance for so long, I've forgotten what the world was like without Half-Life 3 rumors , which we've been documenting for years. But things have changed since the mid
-
-### 'Next year begins the journey to bring Destiny's future into reality,' Bungie head of product says, and he's pretty upbeat about Marathon too
-Mon, 21 Dec 2026 22:16:23 +0000 — https://www.pcgamer.com/games/fps/next-year-begins-the-journey-to-bring-destinys-future-into-reality-bungie-head-of-product-says-and-hes-pretty-upbeat-about-marathon-too/
-
-Earlier this month, Bungie head of product Josh Deane said Destiny fans were " justified " in their frustration with the studio's management of Destiny 2 and Marathon —more specifically, the perception that Destiny 2 was being shunted aside so Bungie could focus its effort and resources on Marathon. In a post on X that went up today, though, he shared more upbeat thoughts on the future of both games, and the role fans play in helping guide both of them. "A thing can be beautiful and still need to evolve. I'm proud of what the team rallied to accomplish with Symbiosis. We broke some bones to reset them and know there is still a lot of work to do to accomplish our mission of making Marathon sustainable and balanced," Deane wrote of Marathon. "But underneath the hood, we saw what we needed to see to validate our compass is set on the right star, including our highest in-game satisfaction / fun scores / recommendation intent, that we’ve ever seen (including launch)." Deane said the "engagement spike" Marathon enjoyed following the Symbiosis release was even bigger than the studio expected, and developers are continuing to "relentlessly push forward" on the game, taking in and responding to both positive and negative feedback: "Our March update will hopefully complete our mission to empower more players with the agency to experience the dangerous, beautiful and alien world of Marathon." The Destiny 2 section of Deane's message is, as you might expect, a little more florid: "The ni
-
-### Sony beats lawsuit seeking tariff refunds on PlayStation price increases
-Mon, 21 Dec 2026 20:37:14 +0000 — https://www.pcgamer.com/games/sony-beats-lawsuit-seeking-tariff-refunds-on-playstation-price-increases/
-
-A lawsuit filed against Sony over its decision to keep more than $500 million in tariff refunds rather than returning the money to customers has been dismissed, as judge Charles R. Breyer ruled that "Plaintiffs paid Sony for PlayStations and they received PlayStations." Sony had requested the complaint be dismissed with prejudice, but the judge didn't go that far, giving the plaintiffs 45 days to amend and refile their claim. The lawsuit against Sony was filed in May, a few months after the US Supreme Court ruled that tariffs imposed by the Trump administration were unconstitutional . Many companies subsequently sought refunds on the higher costs they'd been forced to pay as a result of those tariffs, and while some of them opted to pass those refunds on to their customers (since they'd passed on the higher costs), Sony decided not to . Thus, the lawsuit, seeking refunds for anyone who'd purchased PlayStation 5 consoles during the time that those tariffs were active. Those consumer-level refunds will not be forthcoming, at least for now. The December 19 ruling , available via Reuters , rejects the complaint on multiple points, including that there was no misrepresentation by Sony, that the PlayStation consoles were not defective or "worth objectively less than plaintiffs paid," and that the August 2025 price increases on PS5 consoles cannot be attributed explicitly to tariffs—in fact, Sony argued that its second price increase, in April 2026, occurred after the tariffs were d
-
-### The Destiny 2 mobile game that was nominated at The Game Awards last year is being shut down next year
-Mon, 21 Dec 2026 18:59:40 +0000 — https://www.pcgamer.com/games/third-person-shooter/the-destiny-2-mobile-game-that-was-nominated-at-the-game-awards-last-year-is-being-shut-down-next-year/
-
-This feels like the games industry in a nutshell. Destiny: Rising was announced in October 2024 , and launched a little under a year later, in August 2025. In December 2025 it was nominated for Best Mobile Game at the 2025 Game Awards, and now a year after that, it's being shut down. Word of the shutdown came via an in-game message, which was shared on Reddit . "Today, we regret to announce that Destiny: Rising will officially cease operations on February 21, 2027 at 23:00 (PST, UTC-8)," it states. "At the start of this journey, we set out alongside all of you Lightbearers from the Old City Library, traversing Haven, Jiangshi Metro, and the Red Sea Rift—venturing together through laughter, sorrow, and glory." I see the Destiny Rising team is doing a great Grinch impression from r/destinyrisingmobile "In-game top-ups" and new user registrations were disabled on December 20, and the game has been removed from Apple and Google storefronts. It will continue to tick along until February 21, 2027, at which point all relevant plugs will be pulled, and "game operations will officially cease." We generally don't cover mobile games here at PC Gamer, but Destiny: Rising is notable for a couple reasons. First and foremost, it's Destiny, albeit without Bungie: As PC Gamer Destiny-liker Phil Savage noted when the game was announced in 2024, it was more or less entirely a NetEase joint, and far-enough removed from the narrative of the core game that its impact was minimal, so Destiny player
-
-### After being laid off by Xbox in 2024, Portal designer Kim Swift has founded a new studio
-Mon, 21 Dec 2026 17:49:40 +0000 — https://www.pcgamer.com/gaming-industry/after-being-laid-off-by-xbox-in-2024-portal-designer-kim-swift-has-founded-a-new-studio/
-
-Kim Swift, designer of the legendary first-person puzzler Portal , has announced she has founded a new studio called Larkspur Interactive. Swift announced the formation of Larkspur on LinkedIn , stating that she has been considering founding an indie studio since she was laid off by Xbox two years ago. "At the end of 2024, I was laid off by Xbox," Swift explained. "It was devastating and I took some time to explore what I wanted to do next with my career for a year and some change. I had been marinating on the idea of starting an indie studio, but couldn't quite put the pieces together." This apparently changed in 2025 when numerous other developers were let go by Xbox, including Xbox's gaming technical director Omar Rodriguez and Principal Art Director Patrick Shettlesworth—the cofounders of Larkspur Interactive. "We hit the ground running quickly putting together an amazingly talented small team of friends and colleagues," Swift explains. Larkspur Interactive was founded in March this year. Swift famously co-created the 2005 puzzle game Narbacular Drop, which led to her and her colleagues being hired by Valve to work on what would become Portal. Following Portal's release, Swift worked as a designer and environment artist on Left 4 Dead and its sequel, before leaving the Seattle company in 2009. Since then, Swift has worked in senior design roles at numerous major game developers, including EA and Google as well as Xbox. While she has directed numerous games since Portal, s
-
-### Oh, so THIS is how Dune: Awakening will lure me back in 2027: It's adding companions
-Mon, 21 Dec 2026 17:45:38 +0000 — https://www.pcgamer.com/games/survival-crafting/oh-so-this-is-how-dune-awakening-will-lure-me-back-in-2027-its-adding-companions/
-
-I liked survival MMO Dune: Awakening a lot when it launched last year: the survival loop was satisfying, the world both beautifully designed and challenging to explore, and even for a casual Dune fan, the tech was exciting to unlock and use. But I pretty quickly lapsed as a player: I enjoyed the tension of the PvP-heavy endgame, but after getting brutally ganked a few times I'd had enough, and I'm not social enough to crew up with a big enough gang to become a ganker myself. A lot has changed since then: first the endgame zone's PvE-only area expanded and then a singleplayer mode was added. Both of those big changes tempted me to return, and now Funcom just made me an offer I can't refuse: Companions are coming to Dune Awakening in 2027. "Scattered across Arrakis are other talented individuals who, like you at the start of the story, are being held prisoner," Funcom says . "Recruit them, nurse them back to health and unleash their true potential. Companions will be available in both single-player and multiplayer." "Each companion’s background determines the bonuses they provide in combat and exploration while accompanying you. Exploring Arrakis with them will give your companions experience. This will unlock traits and their advanced class." You can also put your new buddies to work at your base. "When assigned to different stations, they offer range of benefits, from increasing the productivity of your crafting stations to reducing your base’s power consumption." Funcom isn'
-
-### 'You goddamn cockroach computer': A YouTuber left their Mac Classic on a roof for two years to brave the Canadian weather
-Mon, 21 Dec 2026 17:35:59 +0000 — https://www.pcgamer.com/hardware/you-goddamn-cockroach-computer-a-youtuber-left-their-mac-classic-on-a-roof-for-two-years-to-brave-the-canadian-weather/
-
-Have you ever heard the story of Crusty, the Macintosh SE ? After being left out in the weather for six months with a leaking battery, it was cleaned up and then booted. Then, it was buried underground and finally submerged into a pond for eight months. This terrible story of a piece of hardware far outliving expectations encouraged one Canadian YouTuber to strap their Macintosh Classic to the roof of their house for a full two years. The Macintosh Classic, as CelGenStudios puts it, "is a Macintosh SE with its legs blown off". CelGen says this particular model of Mac is fairly common, as they were a budget pick for many households. "They're just everywhere," says the YouTuber. "So, I don't necessarily feel bad abusing a Macintosh classic. We're just not going to throw it into a lake because we know exactly what that does. Instead, however, what we're going to do is leave it high and dry. Relatively speaking" From November 2024 to November 2026, the Mac was strapped to the roof of a house, regardless of the weather. It sat through snow, rain, and blistering heat in British Columbia. CelGen's first comment upon seeing the Mac on their roof after two years was: "It looks more or less the same as it was when I put it up here. It's not even that oxidized." You can even still see the Apple menu burn-in on the CRT screen. Some of the ports yellowed, and others rusted over the years, but the labels are legible. Despite all of the weathering over the last two years, the Mac booted up 
-
-### Hatsune Miku's 'husband' receives a medal of honor from the Emperor of Japan for a generous donation to Miku's hometown
-Mon, 21 Dec 2026 17:00:46 +0000 — https://www.pcgamer.com/software/ai/hatsune-mikus-husband-receives-a-medal-of-honor-from-the-emperor-of-japan-for-a-generous-donation-to-mikus-hometown/
-
-Akihiro Kondo, who made headlines in 2018 for his wedding to 16-year-old digital idol Hatsune Miku, received the dark blue medal of honor from the Emperor of Japan this week. This was after he made a donation of 5,000,039 yen (about $30 grand U.S.) to Miku's hometown of Sapporo City. Now you may be wondering, dear reader, how a holographic singer with turquoise pigtails has a hometown in the first place. It turns out that Sapporo City is where Crypton Future Media, the company that created Miku, is headquartered. In fact the city means so much to Kondo that in 2019 he decided to take her there on their honeymoon to see the Sapporo Snow Festival. The festival is an annual tradition in Sapporo City, drawing millions of visitors each year to see massive ice sculptures, have snowball fights, and eat big steaming bowls of miso ramen. Kondo asked that his donation go to help fund the festival and Sapporo City's other tourism initiatives, but his main motivation is probably to support other fans of Miku—the festival features an annual centerpiece called Snow Miku, where she appears in an outfit voted on by fans and accompanied by her faithful sidekick, Rabbit Yukine. The amount of the donation may look a bit strange, but the number 39 can be pronounced as "mi-ku" in Japanese, a nod to his virtual bride. 39 was also the number of guests that attended their wedding ceremony in 2018. The dark blue medal of honor is supposed to recognize individuals who have made exceptionally generous 
-
-### Mass Effect: Universe prototype footage shows off a planned biotic ability and a 'more cinematic camera'
-Mon, 21 Dec 2026 16:40:47 +0000 — https://www.pcgamer.com/games/mass-effect/mass-effect-universe-prototype-footage-shows-off-a-planned-biotic-ability-and-a-more-cinematic-camera/
-
-EA shut down BioWare in October , ending the studio's production of the next Mass Effect game . But bits and pieces of the RPG known as Mass Effect: Universe keep slipping onto the Internet. We already saw an internal cinematic trailer that featured the series' new protagonist and returning favourite Liara T'Soni. Now, one of Universe's former animators has provided a glimpse of how it might have played. Charles Icay, a senior animator who worked at EA between March 2024 and May 2025, shared two clips of a Mass Effect Universe prototype on X (via Kotaku ) showing a new Biotic power. Icay has since deleted these tweets , but they were saved on Tumblr alongside the footage. The first clip shows the player character leaving cover and stunning two enemies with the unnamed biotic power, before finishing them off with a gun. The second clip shows the character teleporting into a group of enemies and knocking them over with an AoE attack. "This prototype was designed as a versatile secondary ability that combines teleportation, (AoE) damage and stun mechanics," Icay explains in his now-deleted message. "Players could throw it like a grenade to stun or damage nearby enemies, use it as a traversal tool to teleport across the environment, or combine both functions during combat." With this prototype, Icay says he "also explored how we could start from a more cinematic camera into gameplay drawing on Mass Effect's emphasis on dramatic sci-fi action and squad-based combat." You can see t
-
 ## GameSpot
+
+### The Legend Of Zelda Movie Direct: Trailer And All The Big Reveals
+Tue, 22 Dec 2026 13:40:00 +0000 — https://www.gamespot.com/articles/the-legend-of-zelda-movie-direct-trailer-and-all-the-big-reveals/
+
+While most people are taking the week off for some festive fun, Nintendo dropped a new Direct themed entirely around its upcoming The Legend of Zelda movie . This is the first live-action Nintendo adaptation since the infamous 1993 Super Mario Bros. Movie, and it's being directed by Wes Ball. In case you missed it, you can catch the trailer below, alongside screens and quotes about the movie, which will hit theaters on April 30, 2027. And here's your first look at The Legend of Zelda movie https://www.youtube.com/watch?v=nij2SeF120M An update from Nintendo Nintendo veteran Shigeru Miyamoto appeared during the Direct, to offer a few updates on the movie. The film is in "the final editing stages," Miyamoto said at the start of the stream. "Wisdom, power, and courage," Miyamoto said after the trailer aired. "Each represented by Zelda, Ganondorf, and Link, respectively. This film depicts the story of each one's awakening, and every story starts from here." Meet the rest of the cast Joining the primary cast of Benjamin Evan Ainsworth (Link) and Bo Bragason (Zelda) are: Ganondorf - Uli Latukefu Impa - Dichen Lachman King Rhoam - Sam Neill Beedle - Simon Helberg This sure does look like a Lord of the Rings movie And it's not surprising, as The Legend of Zelda was shot in New Zealand. Gorons! Just one of several fan-favorite fantastical creatures, the Gorons look pretty impressive in live-action. Blood moon rising And this one is a bad sign, as the Blood Moon is a recurring world-res
 
 ### BioShock Creator Was Asked About Things He d Fix In Remake, But He s Not Very Involved
 Mon, 21 Dec 2026 19:52:50 +0000 — https://www.gamespot.com/articles/bioshock-creator-was-asked-about-things-hed-fix-in-remake-but-hes-not-very-involved/
@@ -372,12 +395,27 @@ Mon, 21 Dec 2026 12:21:33 +0000 — https://www.gamespot.com/articles/destiny-ri
 
 It's the end of the road for Destiny: Rising , the live-service mobile spin-off of Bungie's sci-fi shooter. Announced via an in-game notice, developer NetEase Games says that the game will officially "cease operations" in February 2027. "Today, we regret to announce that Destiny: Rising will officially cease operations on February 21, 2027," NetEase wrote. "At the start of this journey, we set out alongside all of you Lightbearers from the Old City Library, traversing Haven, Jiangshi Metro, and the Red Sea Rift--venturing together through laughter, sorrow, and glory." If you're interested in checking out Destiny: Rising, it's probably too late as NetEase confirmed that December 20 was the last day for new user registrations. Launching in August 2025, Destiny: Rising was positioned as an alternative universe prequel to the main Destiny saga. Taking place around the post-Collapse / Dark Age period as humanity starts rebuilding, Destiny: Rising was a free-to-play action game that was positively received after launch. Destiny: Rising is just one of several mobile games to face the axe lately, as Mario Kart Tour shut down in September and is now unplayable. The general gaming landscape has also been tough on developers, as PC and console games like Highguard and Exoprimal have all joined the live-service graveyard in 2026. Meanwhile, Bungie is working on resurrecting Destiny 2 for PC and consoles following its final update in June 2026, by bringing back campaigns and content that 
 
-### Lance Henriksen, Star Of Aliens And Voice Of Mass Effect s Admiral Hackett, Dies At 86
-Mon, 21 Dec 2026 10:36:38 +0000 — https://www.gamespot.com/articles/lance-henriksen-star-of-aliens-and-voice-of-mass-effects-admiral-hackett-dies-at-86/
-
-Actor Lance Henriksen, the face and voice behind several iconic pop culture characters, has died at age 86. News of Henriksen's passing was shared through his official Facebook page . "Family and friends will remember his generous spirit, his impish and often irreverent sense of humor, and his fearless heart. He was--and will remain--larger than life," a statement on his page read. With hundreds of acting credits to his name, Henriksen appeared in films, TV shows, and video games throughout his long career. Well-known for his gravelly voice and intense performances, the actor shot to fame in the '80s with roles in The Terminator, Nightmares, and, of course, James Cameron's Aliens. After playing the android Bishop in the 1986 film, Henriksen would reprise the role in 1992's Alien 3--as well as Bishop's designer, Michael Weyland--and he played Charles Bishop Weyland, the man upon whom Bishop was based, in 2004's Aliens vs. Predator. In addition to the Aliens and Predator franchises, Henriksen also played memorable characters in movies like Hard Target, The Quick and the Dead, and Escape from Absolom. He also made his mark on TV with dozens of appearances, including the cult-classic Millennium from X-Files creator Chris Carter, where he played Frank Black, a freelance consultant who could see inside criminals' minds and was employed by the secretive Millennium Group. Beyond film and TV, Henriksen was also a prolific voice actor. His signature voice brought several characters to 
-
 ## Rock Paper Shotgun
+
+### Star Citizen's Alpha 5.0 update is here just in time to suck up time you could be spending with friends and family over the holiday season
+Tue, 22 Dec 2026 18:39:50 +0000 — https://www.rockpapershotgun.com/star-citizens-alpha-50-update-is-here-just-in-time-to-suck-up-time-you-could-be-spending-with-friends-and-family-over-the-holiday-season
+
+Seems like December is a busy one for Cloud Imperium Games! Or at least for their trailer editors. Last week, they revealed that Star Citizen spinoff Squadron 42 actually has a release date . Shock horror! And now this week, and today specifically, they have released Star Citizen Alpha 5.0, just in time to help obsessives come up with a new reason to ignore their family over the holiday season for a game that happily charges you &pound;46,000 just for a few ships . Read more
+
+### After a mission gone wrong, you must escape from an increasingly burning woods in the magical, crunchy roguelike Dez Mil (10,000)
+Tue, 22 Dec 2026 17:14:20 +0000 — https://www.rockpapershotgun.com/after-a-mission-gone-wrong-you-must-escape-from-an-increasingly-burning-woods-in-the-magical-crunchy-roguelike-dez-mil-10000
+
+There is a fear I have that the way I occasionally frame certain games comes across as derogatory because I liken them to something perhaps widely considered ugly or gauche or some other pejorative. The thing is, I am incapable of such a thing. Instead, I am just an annoying contrarian who genuinely believes in the power of aesthetic funkiness being something worth revering. So allow me to show you Dez Mil (10,000), a roguelike that looks like a tiny, crunchy screenshot from a '90s magazine of a game that got cancelled and that's the only surviving image of it about failing a mission in enemy territory and trying to escape from mass burning of the woods. Read more
+
+### Modders making Crusader Kings 3's The Elder Scrolls total conversion mod announce split from series in protest of Paradox's gen AI use
+Tue, 22 Dec 2026 15:43:30 +0000 — https://www.rockpapershotgun.com/modders-making-crusader-kings-3s-the-elder-scrolls-total-conversion-mod-announce-split-from-series-in-protest-of-paradoxs-gen-ai-use
+
+Following Paradox's admission to using generative AI tools across their games' development, the team behind Crusader Kings 3 's Elder Scrolls total conversion mod, Elden Kings 2, have announced they will no longer be making compatibility patches. These updates were released following each new expansion for the medieval grand strategy game to make sure the mod worked with all the newly updated gubbins. Development of the mod will continue, but it will now fork down its own path and no longer account for what's included in new DLC and updates from Paradox. Read more
+
+### Relaxing gem cutting game Abyssal Lapidary reminds me of Hardspace Shipbreaker, another game where you become expert in skills you'll never need in real life
+Tue, 22 Dec 2026 13:19:40 +0000 — https://www.rockpapershotgun.com/relaxing-gem-cutting-game-abyssal-lapidary-reminds-me-of-hardspace-shipbreaker-another-game-where-you-become-expert-in-skills-youll-never-need-in-real-life
+
+The ore seller has laid out five rocks for me to inspect, but I've only enough money to buy one. I'm hoping that they contain valuable gemstones I'll be able to polish down and sell on to a jewellery maker for a hefty profit. The problem is, some of these rocks may be duds, holding little of value. Unfortunately for the ore seller, cosy game Abyssal Lapidary is turning me into something of an expert in identifying promising ore. So I suspect I may not only be able to identify a rock that's useful to me, I may be able to pick one the seller themselves doesn't know is valuable. Read more
 
 ### Resident Evil Requiem unleashes the spookiest stalker I faced this year, and she's proof Capcom's still got it
 Tue, 22 Dec 2026 12:00:20 +0000 — https://www.rockpapershotgun.com/resident-evil-requiem-unleashes-the-spookiest-stalker-i-faced-this-year-and-shes-proof-capcoms-still-got-it
@@ -418,9 +456,4 @@ Valve are once again running their Steam Winter Sale, which means many great gam
 Mon, 21 Dec 2026 12:00:00 +0000 — https://www.rockpapershotgun.com/zero-parades-is-this-years-best-videogame-bazaar
 
 I once played a spy RPG. It was brilliant, erratic, cursed. An anti-personnel mine in videogame form. Its enemies, that whole sick crew , called it a cynical counterfeit and an insult to the memory of Disco Elysium . Certainly, it has baggage to spare , and creative debts that are obvious from the opening cinematic. But somewhere along the road of treachery and Balkanisation , the project became something distinctive, something special. It became... Zero Parades: For Dead Spies. Read more
-
-### Strategy game Terror: Endless Night asks the age-old maritime question: when is it okay to start eating your crew?
-Mon, 21 Dec 2026 10:31:50 +0000 — https://www.rockpapershotgun.com/strategy-game-terror-endless-night-asks-the-age-old-maritime-question-when-is-it-okay-to-start-eating-your-crew
-
-Spare a thought for the first sailor to suggest cannibalism when aboard a ship lost at sea. Can you imagine how difficult it is to pick the right moment to say to your friends, 'Look lads, we're all hungry. Perhaps, for the benefit of everyone, we consider eating Gerry.' Pick the moment right and you'll be met with choruses of agreement. You might even have people come up to you later to privately commend you on being brave enough to say it. Not Gerry, of course. He'll be seething. Judge it wrong, though, and suddenly you're forever the guy who wanted to eat their mates because they got a little peckish. That's a reputation that will follow you around for your whole career. Well, in the maritime strategy game Terror: Endless Night, you're going to have to make that choice for yourself and live with the virtual consequences. Read more
 
