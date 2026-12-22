@@ -36,6 +36,11 @@ prompts.
 
 ## What was announced
 
+<figure>
+  <img src="/img/blog/gpt-ada-bite-size-town-fracture-unreal/shot-02.jpg" loading="lazy" width="1440" height="810" alt="" />
+  <figcaption>OpenAI's San Francisco offices, via Wikimedia Commons (CC BY-SA)</figcaption>
+</figure>
+
 GPT-Ada is an experimental model, reachable only through OpenAI Voyager, an
 early-access programme the company opened the same day for selected companies and
 research institutions. OpenAI used it to build two games in about two weeks, both
