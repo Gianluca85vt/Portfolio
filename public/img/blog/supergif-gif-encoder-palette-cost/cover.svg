@@ -1,0 +1,15 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1200 900" width="1200" height="900" role="img" aria-label="Supergif: 26 per cent smaller GIFs, still GIF89a">
+  <defs>
+    <linearGradient id="bg" x1="0" y1="0" x2="0.55" y2="1">
+      <stop offset="0" stop-color="#18011F"/>
+      <stop offset="1" stop-color="#1B6E8C"/>
+    </linearGradient>
+  </defs>
+  <rect width="1200" height="900" fill="url(#bg)"/>
+  <text x="80" y="150" fill="#9FD8E8" font-family="Inter, Helvetica, Arial, sans-serif" font-size="34" letter-spacing="6">SUPERGIF</text>
+  <text x="80" y="340" fill="#FFFFFF" font-family="Inter, Helvetica, Arial, sans-serif" font-size="210" font-weight="700">26%</text>
+  <text x="80" y="420" fill="#FFFFFF" font-family="Inter, Helvetica, Arial, sans-serif" font-size="56" font-weight="600">smaller GIFs</text>
+  <text x="80" y="492" fill="#9FD8E8" font-family="Inter, Helvetica, Arial, sans-serif" font-size="40">still plain GIF89a</text>
+  <rect x="80" y="552" width="300" height="3" fill="#9FD8E8" opacity="0.6"/>
+  <text x="80" y="620" fill="#C9E6F0" font-family="Inter, Helvetica, Arial, sans-serif" font-size="30">The compressor picks the colour</text>
+</svg>

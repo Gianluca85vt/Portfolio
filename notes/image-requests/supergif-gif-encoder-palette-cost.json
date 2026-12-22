@@ -1,0 +1,9 @@
+{
+  "slug": "supergif-gif-encoder-palette-cost",
+  "urls": [
+    "https://raw.githubusercontent.com/jordanful/supergif/master/examples/sunset-8f4270b88bc6/review-r2.gif",
+    "https://raw.githubusercontent.com/jordanful/supergif/master/examples/sunset-8f4270b88bc6/gifski-100.gif"
+  ],
+  "credit": "Supergif's own published benchmark encodes, from the project repository. Source footage: Clouds at sunset (time lapse) by Editor, CC BY 3.0 via Wikimedia Commons.",
+  "comparison": false
+}
