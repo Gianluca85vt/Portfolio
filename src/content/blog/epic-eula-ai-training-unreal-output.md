@@ -21,6 +21,8 @@ artistView:
     - "Neck and shoulders: the faces have outrun the bodies under them, and in wide shots the join still reads as two separate pieces of work."
 ---
 
+*Update, 22 December 2026: Epic's terms for Fortnite, Rocket League and Fall Guys bar AI training on content extracted from those games, and that clause predates this piece — [why the engine EULA and the Fortnite terms answer the same question differently](/blog/epic-fortnite-ai-training-terms).*
+
 On 27 October, in a reply on X, Tim Sweeney set out Epic's position on AI
 training in about four lines. Does Epic restrict AI training on the outputs of
 Unreal Engine and MetaHuman? Yes, currently — and Epic is working to remove

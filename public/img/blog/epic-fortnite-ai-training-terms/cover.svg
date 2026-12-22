@@ -1,0 +1,14 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1200 900" width="1200" height="900">
+  <defs>
+    <linearGradient id="bg" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0" stop-color="#18011F"/>
+      <stop offset="1" stop-color="#1E6F5C"/>
+    </linearGradient>
+  </defs>
+  <rect width="1200" height="900" fill="url(#bg)"/>
+  <text x="90" y="140" font-family="Helvetica, Arial, sans-serif" font-size="34" fill="#9FE8D4" letter-spacing="3">FORTNITE DEVELOPER TERMS</text>
+  <text x="90" y="290" font-family="Helvetica, Arial, sans-serif" font-size="128" font-weight="700" fill="#FFFFFF">One editor,</text>
+  <text x="90" y="400" font-family="Helvetica, Arial, sans-serif" font-size="128" font-weight="700" fill="#9FE8D4">two contracts</text>
+  <text x="90" y="490" font-family="Helvetica, Arial, sans-serif" font-size="30" fill="#CFE9E0">Fortnite blocks AI training. Unreal moved the other way.</text>
+  <text x="90" y="545" font-family="Helvetica, Arial, sans-serif" font-size="30" fill="#CFE9E0">Terms effective 21 January 2027 — the AI clause is older.</text>
+</svg>
