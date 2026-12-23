@@ -2039,5 +2039,10 @@
     "at": "2026-12-23T11:47:16.731Z",
     "facebookError": "1098893486828059/feed -> HTTP 400 Error validating access token: The session has been invalidated because the user changed their password or Facebook has changed the session for security reasons.",
     "bluesky": "at://did:plc:jphedra6dqvi3ylpnenvbsch/app.bsky.feed.post/3n5dinmrv3u24"
+  },
+  "virgil-cheat-code-dante-inferno-minos": {
+    "at": "2026-12-23T16:47:32.487Z",
+    "facebookError": "1098893486828059/feed -> HTTP 400 Error validating access token: The session has been invalidated because the user changed their password or Facebook has changed the session for security reasons.",
+    "bluesky": "at://did:plc:jphedra6dqvi3ylpnenvbsch/app.bsky.feed.post/3n5dzgk37qf2m"
   }
 }
