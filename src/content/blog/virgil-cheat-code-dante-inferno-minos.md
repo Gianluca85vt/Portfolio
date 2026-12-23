@@ -4,7 +4,6 @@ date: 2026-12-23
 category: Games
 excerpt: "Virgil gets past Charon and Minos with the same sentence, word for word. In Oltremondo - Iter Animae, a boss fight had to fit inside it."
 cover: /img/blog/virgil-cheat-code-dante-inferno-minos/cover.jpg
-draft: true
 sources:
   - outlet: "Game Developer: The secret to Mario level design"
     url: https://www.gamedeveloper.com/design/the-secret-to-i-mario-i-level-design
