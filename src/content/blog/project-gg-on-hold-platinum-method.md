@@ -34,6 +34,11 @@ company's own website along with thirteen others.
 
 ## Six years is the number that matters
 
+<figure>
+  <img src="/img/blog/project-gg-on-hold-platinum-method/shot-02.jpg" loading="lazy" width="1440" height="810" alt="" />
+  <figcaption>PlatinumGames, via the official Steam page for The Wonderful 101: Remastered</figcaption>
+</figure>
+
 Project G.G. was announced in February 2020 as Hideki Kamiya's first
 fully-owned, self-published game and the third entry in an unofficial superhero
 trilogy that ran Viewtiful Joe, then The Wonderful 101. A giant hero. A giant
