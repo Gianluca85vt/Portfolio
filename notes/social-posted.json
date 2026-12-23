@@ -2034,5 +2034,10 @@
     "at": "2026-12-23T08:48:22.567Z",
     "facebookError": "1098893486828059/feed -> HTTP 400 Error validating access token: The session has been invalidated because the user changed their password or Facebook has changed the session for security reasons.",
     "bluesky": "at://did:plc:jphedra6dqvi3ylpnenvbsch/app.bsky.feed.post/3n5d6npkryc2o"
+  },
+  "zelda-movie-trailer-hyrule-middle-earth": {
+    "at": "2026-12-23T11:47:16.731Z",
+    "facebookError": "1098893486828059/feed -> HTTP 400 Error validating access token: The session has been invalidated because the user changed their password or Facebook has changed the session for security reasons.",
+    "bluesky": "at://did:plc:jphedra6dqvi3ylpnenvbsch/app.bsky.feed.post/3n5dinmrv3u24"
   }
 }
