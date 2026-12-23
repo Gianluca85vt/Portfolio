@@ -19,7 +19,6 @@ artistView:
   misses:
     - "Colour: Breath of the Wild's look is posterised, rim-lit and desaturated through the midtones. The trailer's grade is warm fantasy film, and that choice costs Hyrule its separation from every other green valley on screen."
     - "Lighting: a Blood Moon in the game is a full-screen red wash with particles, which is a shader. On a real sky it is a timing decision plus haze, and in the footage it reads closer to a filter than to a night that has gone wrong."
-draft: true
 ---
 
 The first full trailer for the live-action *Legend of Zelda* went out on 22
