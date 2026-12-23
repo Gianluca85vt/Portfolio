@@ -1,6 +1,56 @@
-# Manga — harvested 2026-12-23T11:49:43.780Z
+# Manga — harvested 2026-12-23T19:42:12.006Z
 
 ## Anime News Network
+
+### HIDIVE to Stream Historie Anime
+Wed, 23 Dec 2026 14:00:00 -0500 — https://www.animenewsnetwork.com/news/2026-12-23/hidive-to-stream-historie-anime/.245178
+
+Anime debuts on January 8
+
+### Isshiki-san Wants to Know About Love Anime's 2nd Promo Video Previews Ending Theme Song, New Cast Member
+Wed, 23 Dec 2026 13:29:51 -0500 — https://www.animenewsnetwork.com/news/2026-12-23/isshiki-san-wants-to-know-about-love-anime-2nd-promo-video-previews-ending-theme-song-new-cast-/.245170
+
+Series casts Makoto Yasumura for January 7 anime
+
+### Reincarnated as a Sword Anime Gets 3rd Season
+Wed, 23 Dec 2026 12:51:19 -0500 — https://www.animenewsnetwork.com/news/2026-12-23/reincarnated-as-a-sword-anime-gets-3rd-season/.245175
+
+Announcement commercial, visual unveiled
+
+### A Returner's Magic Should Be Special Anime Gets 3rd Season
+Wed, 23 Dec 2026 12:18:36 -0500 — https://www.animenewsnetwork.com/news/2026-12-23/a-returner-magic-should-be-special-anime-gets-3rd-season/.245174
+
+Announcement trailer streamed
+
+### Father, I Don't Want This Marriage Volumes 5-8 K-Comic Review
+Wed, 23 Dec 2026 11:59:25 -0500 — https://www.animenewsnetwork.com/review/father-i-dont-want-this-marriage/volumes-5-8/.244339
+
+While I hesitate to roll out the superlatives for <i>Father, I Don’t Want This Marriage</i>’s major twist, which arrives in these final volumes, I do think it’s a particularly good one.
+
+### ghost – end of night Anime Film's New Video Clip Highlights CG
+Wed, 23 Dec 2026 11:30:10 -0500 — https://www.animenewsnetwork.com/news/2026-12-23/ghost-end-of-night-anime-film-new-video-clip-highlights-cg/.245163
+
+Video highlights starry sky, flower elements created by CG visual programmer Kezzardrix
+
+### How NOT to Summon a Demon Lord ULT Anime Reveals Returning Cast, Staff, 2027 Debut
+Wed, 23 Dec 2026 11:04:59 -0500 — https://www.animenewsnetwork.com/news/2026-12-23/how-not-to-summon-a-demon-lord-ult-anime-reveals-returning-cast-staff-2027-debut/.245164
+
+Anime gets new browser game in 2027
+
+### Latair the Earth Anime Gets 2nd Season
+Wed, 23 Dec 2026 10:38:51 -0500 — https://www.animenewsnetwork.com/news/2026-12-23/latair-the-earth-anime-gets-2nd-season/.245165
+
+1st season cast members Yukari Tamura, Reo Tanie return as Latair, Kanade, respectively
+
+### The Worst Anime of Fall 2026
+Wed, 23 Dec 2026 09:00:00 -0500 — https://www.animenewsnetwork.com/seasonal/2026/fall/.244125
+
+Does director Yuki Inaba actually curse every production he touches?
+
+### Nia Liston: The Merciless Maiden ‒ Episode 12
+Wed, 23 Dec 2026 08:30:00 -0500 — https://www.animenewsnetwork.com/review/nia-liston-the-merciless-maiden/episode-12/.245146
+
+This anime is a slower experience, and it’s nice to feel like I’m living in this show every time I tune in to it.
 
 ### Sekiro: No Defeat TV Anime's New Video Reveals Opening Song, January 6 Debut
 Wed, 23 Dec 2026 05:05:17 -0500 — https://www.animenewsnetwork.com/news/2026-12-23/sekiro-no-defeat-tv-anime-new-video-reveals-opening-song-january-6-debut/.245139
@@ -12,61 +62,36 @@ Wed, 23 Dec 2026 04:36:41 -0500 — https://www.animenewsnetwork.com/news/2026-1
 
 ONE N' ONLY perform the new opening song "Light the Dark," CROWN HEAD perform new ending song "Hanarenaide"
 
-### Medalist Anime Film's Full Trailer Unveils Tatsuya Kitani's Theme Song
-Wed, 23 Dec 2026 04:23:23 -0500 — https://www.animenewsnetwork.com/news/2026-12-23/medalist-anime-film-full-trailer-unveils-tatsuya-kitani-theme-song/.245161
-
-Kitani performs "Yakan Hikō" for film opening on February 19
-
-### Dress Up Diana in Nissin Cup Noodles in New Pragmata Collaboration
-Tue, 22 Dec 2026 23:59:00 -0500 — https://www.animenewsnetwork.com/interest/2026-12-22/dress-up-diana-in-nissin-cup-noodles-in-new-pragmata-collaboration/.245126
-
-Relive your favorite moments wearing Cup Noodles outfits in Regular or Seafood
-
-### Norifusa Mita, Osamu Uoto's Makai no Gijō Manga Ends in Next Chapter
-Tue, 22 Dec 2026 23:00:00 -0500 — https://www.animenewsnetwork.com/news/2026-12-22/norifusa-mita-osamu-uoto-makai-no-gijo-manga-ends-in-next-chapter/.245121
-
-Manga about shut-in man who entered politics for revenge launched in 2025
-
-### Shin Ikki Tousen Manga Gets Ikki Tousen Archetype Advent Anime in 2027
-Tue, 22 Dec 2026 22:57:02 -0500 — https://www.animenewsnetwork.com/news/2026-12-22/shin-ikki-tousen-manga-gets-ikki-tousen-archetype-advent-anime-in-2027/.245149
-
-Anime reinterprets "Toutaku Arc," 1st arc of series covered by original <cite>Ikki Tousen</cite> anime
-
-### Suikoden Anime's New Video Reveals 2nd Part's January 5 Start, New Theme Songs
-Tue, 22 Dec 2026 22:00:00 -0500 — https://www.animenewsnetwork.com/news/2026-12-22/suikoden-anime-new-video-reveals-2nd-part-january-5-start-new-theme-songs/.245122
-
-FictionJunction performs new opening, Reini perform new ending by Kōji Nakamura
-
-### That Time I Got Reincarnated as a Slime Anime Season 4 Reveals Debuts for Parts 4-5; Clayman's Revenge Spinoff Anime Reveals 1st Video, More Cast
-Tue, 22 Dec 2026 22:00:00 -0500 — https://www.animenewsnetwork.com/news/2026-12-22/that-time-i-got-reincarnated-as-a-slime-anime-season-4-reveals-debuts-for-parts-4-5-clayman-revenge-/.245127
-
-Kazuya Nakai, Aki Toyosaki, Kaede Hondo return in <cite>Clayman's Revenge</cite>
-
-### Daruma Matsuura's Steel of the Celestial Shadows Manga Resumes After 8 Months
-Tue, 22 Dec 2026 21:00:00 -0500 — https://www.animenewsnetwork.com/news/2026-12-22/daruma-matsuura-steel-of-the-celestial-shadows-manga-resumes-after-8-months/.245112
-
-Manga went on hiatus after 87th chapter on April 24
-
-### Live-Action Midnight Diner Series Gets 7th Season in 2027
-Tue, 22 Dec 2026 20:22:02 -0500 — https://www.animenewsnetwork.com/news/2026-12-22/live-action-midnight-diner-series-gets-7th-season-in-2027/.245144
-
-Kaoru Kobayashi returns as Master after season 6 ended on Tuesday
-
-### Akira Tōsaka Launches A Devil in Love Tells Lies Manga
-Tue, 22 Dec 2026 20:00:00 -0500 — https://www.animenewsnetwork.com/news/2026-12-22/akira-tosaka-launches-a-devil-in-love-tells-lies-manga/.245107
-
-School rom-com manga debuts on December 29
-
-### 'My Bias Is Obsessed with Me' Webtoon Gets TV 'Light Anime' Next April
-Tue, 22 Dec 2026 19:46:39 -0500 — https://www.animenewsnetwork.com/news/2026-12-22/my-bias-is-obsessed-with-me-webtoon-gets-tv-light-anime-next-april/.245143
-
-Imagica Infos/Imageworks Studio animate story of fan who enters dating sim's world, tries to change favorite character's fate
-
 ## Crunchyroll News
 
 _Nothing in the last 48 hours._
 
 ## Anime Corner
+
+### HIDIVE to Stream Parasyte Creator's HISTORIĒ Anime Starting on January 8
+Wed, 23 Dec 2026 18:51:55 GMT — https://animecorner.me/hidive-to-stream-parasyte-creators-historie-anime-starting-on-january-8/
+
+HIDIVE announced that it will exclusively stream the upcoming HISTORIĒ anime as part of its Winter 2027 simulcast lineup, starting on January 8.
+
+### A Returner’s Magic Should Be Special Season 3 Announced With Trailer
+Wed, 23 Dec 2026 17:59:33 GMT — https://animecorner.me/a-returners-magic-should-be-special-season-3-announced-with-trailer/
+
+A Returner’s Magic Should Be Special has officially announced Season 3 of the anime&hellip;
+
+### Anime Accounted for $5.04 Billion of Netflix's 2025 Revenue, Parrot Analytics Estimates
+Wed, 23 Dec 2026 17:08:21 GMT — https://animecorner.me/netflix-anime-revenue-2025-parrot-analytics/
+
+Parrot Analytics estimates Netflix accounted for 62.1% of the revenue attributed to Japanese anime across 10 streaming services.
+
+### Reincarnated as a Sword Season 3 Announced After Season 2 Finale
+Wed, 23 Dec 2026 15:44:18 GMT — https://animecorner.me/reincarnated-as-a-sword-season-3-announced/
+
+Reincarnated as a Sword Season 3 is in production, and the announcement visual shows Fran and Teacher alongside a mysterious figure.
+
+### Orb Creator Uoto's New Manga Hallucination Meat Turns Imagination Into Food
+Wed, 23 Dec 2026 14:43:47 GMT — https://animecorner.me/uoto-hallucination-meat-manga/
+
+Orb creator Uoto returns to Weekly Big Comic Spirits with Hallucination Meat, a manga about a chef in a world where cattle are extinct.
 
 ### SEKIRO: NO DEFEAT TV Anime Reveals Main Trailer, Opening Song and January 6 Premiere
 Wed, 23 Dec 2026 10:22:23 GMT — https://animecorner.me/sekiro-no-defeat-tv-anime-reveals-main-trailer-opening-song-and-january-6-premiere/
@@ -103,32 +128,17 @@ Tue, 22 Dec 2026 16:18:37 GMT — https://animecorner.me/my-bias-is-obsessed-wit
 
 My Bias is Obsessed with Me webtoon is officially getting a TV anime adaptation, set to premiere in April 2027.
 
-### The Exiled Heavy Knight Knows How to Game the System Episode 26 (Finale) Preview Revealed
-Tue, 22 Dec 2026 16:06:27 GMT — https://animecorner.me/the-exiled-heavy-knight-knows-how-to-game-the-system-episode-26-finale-preview-revealed/
-
-The Exiled Heavy Knight Knows How to Game the System revealed the preview images and synopsis for Episode 26, the final episode of the anime.
-
-### The Laid-Off Cheat-Granting Mage Enjoys a Second Lease on Life Announces Sequel Anime Adapting Hangure Arc
-Tue, 22 Dec 2026 15:53:55 GMT — https://animecorner.me/the-laid-off-cheat-granting-mage-enjoys-a-second-lease-on-life-announces-sequel-anime-adapting-hangure-arc/
-
-The Laid-Off Cheat-Granting Mage Enjoys a Second Lease on Life (Chi-Fuyo) has officially announced a sequel anime adapting the manga's Hangure Arc.
-
-### The Legend of Zelda Live-Action Movie Reveals First Trailer, Four New Cast Members Including Ganondorf
-Tue, 22 Dec 2026 14:12:36 GMT — https://animecorner.me/the-legend-of-zelda-live-action-movie-reveals-first-trailer/
-
-Nintendo revealed the first trailer and more cast members for its upcoming The Legend of Zelda live-action movie. Releases worldwide on April 30, 2027.
-
-### Nia Liston: The Merciless Maiden Cour 2 Reveals Key Visual, January 5 Premiere
-Tue, 22 Dec 2026 13:19:12 GMT — https://animecorner.me/nia-liston-the-merciless-maiden-cour-2-reveals-key-visual-january-5-premiere/
-
-Nia Liston: The Merciless Maiden Cour 2 revealed a new key visual and a&hellip;
-
-### SEKIRO: NO DEFEAT Production Committee and FromSoftware Apologize Over Anime Movie and TV Series Announcement
-Tue, 22 Dec 2026 12:44:01 GMT — https://animecorner.me/sekiro-no-defeat-production-committee-and-fromsoftware-apologize-over-anime-movie-and-tv-series-announcement/
-
-SEKIRO: NO DEFEAT production committee and original game developer FromSoftware issued separate apologies on December 22 regarding the anime's theatrical release and the announcement of its TV series.
-
 ## MyAnimeList News
+
+### Kikansha no Mahou wa Tokubetsu desu Third Season in Production
+Wed, 23 Dec 2026 10:03:03 -0800 — https://myanimelist.net/news/75086311?_location=rss
+
+The 12th and final episode of Kikansha no Mahou wa Tokubetsu desu (A Returner s Magic Should Be Special) ended with an announcement on Thursday that the third season is in production. The website also revealed a commemorative illustration (pictured above) and an announcement video. Produced by Arvo Animation, the first season aired in 12 episodes in Fall 2023. The second season premiered on October 8. Crunchyroll simulcast the anime series with subtitles outside of Asia and subsequently be...
+
+### Tensei shitara Ken deshita Third Season in Production
+Wed, 23 Dec 2026 07:30:02 -0800 — https://myanimelist.net/news/75084686?_location=rss
+
+Production company Nikkatsu announced a third season for the Tensei shitara Ken deshita (Reincarnated as a Sword) anime series on Thursday, revealing an announcement commercial and a commemorative illustration (pictured above). Produced by animation studio C2C, the first season adapting Yuu Tanaka s action fantasy light novel aired in 12 episodes in Fall 2022. The second season premiered on October 8 and ended with 12 episodes on December 17. Sentai Filmworks licensed the anime in North Am...
 
 ### Manga Shikanoko Nokonoko Koshitantan Ends in Next Chapter
 Wed, 23 Dec 2026 01:54:52 -0800 — https://myanimelist.net/news/75084865?_location=rss
@@ -159,11 +169,6 @@ The 12th and final episode of Tsuihou sareta Cheat Fuyo Majutsushi wa Kimama na 
 Tue, 22 Dec 2026 02:29:20 -0800 — https://myanimelist.net/news/75080522?_location=rss
 
 Entertainment company Hike announced a television anime adaptation of Lemon Gaeguri and Ajin s Not Your Typical Reincarnation Story webtoon on Tuesday, revealing the main staff and a teaser visual (pictured). The anime will premiere under the Japanese title Yoku Aru Reijou Tensei dato Omotta noni on TV Asahi and BS Asahi. Staff Director: Chihiro Kumano (Otonari no Tenshi-sama ni Itsunomanika Dame Ningen ni Sareteita Ken 2) Series Composition: Ayumi Sekine (IDOLiSH7) Character Design: Eriko...
-
-### New Magic Knight Rayearth TV Anime Unveils Supporting Cast, Main Promo, Theme Songs for Second Cour
-Mon, 21 Dec 2026 04:47:58 -0800 — https://myanimelist.net/news/75076797?_location=rss
-
-The official website for the new Magic Knight Rayearth (Mahou Kishi Rayearth) television anime revealed the supporting cast, theme songs, a key visual (pictured right), and the main promotional video for its second cour on Monday. The second cour will begin on January 6, 2027 at 11.45 p.m. on TV Asahi s "IMAnimation W" programming block. Cast Eagle Vision: Simba Tsuchiya (Marriagetoxin) Asuka: Yuu Serizawa (Neko to Ryuu) Tarta, Tatra: Shizuka Itou (Ibitte Konai Gibo to Gishi) Pri...
 
 ## Otaku USA
 

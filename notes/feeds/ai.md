@@ -1,6 +1,11 @@
-# AI — harvested 2026-12-23T11:49:43.780Z
+# AI — harvested 2026-12-23T19:42:12.006Z
 
 ## OpenAI
+
+### Animating worlds
+Wed, 23 Dec 2026 00:00:00 GMT — https://openai.com/index/animating-worlds
+
+A deeper preview of how artists can use AI to create and refine fully editable animations.
 
 ### The new ChatGPT for Financial Services gets smarter with GPT-6.3 Astra
 Tue, 22 Dec 2026 19:00:00 GMT — https://openai.com/index/chatgpt-financial-services-updates
@@ -17,18 +22,9 @@ Tue, 22 Dec 2026 00:00:00 GMT — https://openai.com/index/opening-an-openai-off
 
 OpenAI is opening an office in Toronto and hiring locally. See how Canadian companies use AI to manage inventory and review financial documents.
 
-### Introducing OpenAI Voyager
-Mon, 21 Dec 2026 14:00:00 GMT — https://openai.com/index/voyager
-
-OpenAI Voyager is a new program giving companies and researchers access to the next major leaps in AI capabilities to solve longstanding problems and achieve previously impossible results.
-
 ## Hugging Face
 
-### Up to 4.5x faster LFM3 on laptops and phones with DFlash2 drafters
-Mon, 21 Dec 2026 18:12:39 GMT — https://huggingface.co/blog/LiquidAI/lfm3-dflash2
-
-### From Prompt to Action: Agentic Control of Microduck in Isaac Sim and Jetson Orin Nano
-Mon, 21 Dec 2026 17:08:49 GMT — https://huggingface.co/blog/nvidia/from-prompt-to-action-agentic-control-of-microduck
+_Nothing in the last 48 hours._
 
 ## Google DeepMind
 

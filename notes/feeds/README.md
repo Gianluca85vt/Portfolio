@@ -1,4 +1,4 @@
-# Source feeds — harvested 2026-12-23T11:49:43.780Z
+# Source feeds — harvested 2026-12-23T19:42:12.006Z
 
 Fetched by GitHub Actions, which is not behind the writer's egress proxy.
 One file per category. Each item is what the publisher syndicates in its
@@ -9,12 +9,6 @@ own feed: headline, link, date, and their summary.
 > one outlet has the story, write it, keep `draft: true`, and say so in
 > the first line of the body. See notes/article-voice.md.
 
-## Broadcasts in the feeds
-
-Already aired, so a round-up rather than a preview:
-
-- Polygon — 6 Game Awards Reveals We’re Still Obsessed With 2 Weeks Later
-
 > **A dated showcase gets two articles, not one.** A preview before it
 > airs, carrying the stream link and the start time in Italian time, and a
 > round-up an hour after it ends. Directs, State of Play, Xbox showcases,
@@ -23,10 +17,10 @@ Already aired, so a round-up rather than a preview:
 
 ## Editorial mix — what the archive owes
 
-Both quotas are being met. Write whatever the day deserves.
+**Write Manga and anime next.** 5 articles have gone out since the last one.
 
-- **Manga and anime** — on track. 4 articles since the last one; quota is one in 6. 32 in the archive of 363.
-- **Film & TV** — on track. 0 articles since the last one; quota is one in 8, never worse than one in 10. 40 in the archive of 363.
+- **Manga and anime** — BROKEN. 5 articles since the last one; quota is one in 6. 32 in the archive of 364.
+- **Film & TV** — on track. 0 articles since the last one; quota is one in 8, never worse than one in 10. 40 in the archive of 364.
 
 The run is what counts, not the percentage: a burst last month does not
 excuse thirty in a row without one. If a category is owed and the feeds
@@ -35,13 +29,13 @@ silently skipping it.
 
 ## Feeds
 
-- [Games](games.md) — 87 items
+- [Manga](manga.md) **owed** — 34 items
+- [Games](games.md) — 74 items
 - [Tech](tech.md) — 82 items
 - [3D](3d.md) — 16 items
-- [AI](ai.md) — 7 items
-- [Manga](manga.md) — 33 items
+- [AI](ai.md) — 5 items
 - [Film & TV](film-tv.md) — 67 items
 
-Total: 292 items.
+Total: 278 items.
 
 Feeds that did not answer: VentureBeat AI (HTTP 429).

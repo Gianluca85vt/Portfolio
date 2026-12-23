@@ -1,6 +1,26 @@
-# Games — harvested 2026-12-23T11:49:43.780Z
+# Games — harvested 2026-12-23T19:42:12.006Z
 
 ## Eurogamer
+
+### Hollow Knight: Silksong's second free expansion, Steelslayer, is coming next year with "new lethal boss fights, new tools," and much more
+Wed, 23 Dec 2026 18:53:00 +0000 — https://www.eurogamer.net/hollow-knight-silksong-second-expansion-steelslayer
+
+Team Cherry has announced a second expansion coming to Hollow Knight: Silksong next year, just weeks after dropping the awesome and unsurprisingly beefy Sea of Sorrow DLC. It's called Steelslayer, and it'll also be totally free for all players. Read more
+
+### After waiting years for one KOTOR remake, Saber CEO says a Star Wars: Knights of the Old Republic 2 revival is "much more likely than not"
+Wed, 23 Dec 2026 18:09:30 +0000 — https://www.eurogamer.net/saber-star-wars-kotor-2-remake-more-likely
+
+After waiting for what feels like a bajillion years for one KOTOR remake to release, developer Saber Interactive has said the chances of another KOTOR remake are high - talking, of course, about Obsidian's Star Wars: Knights of the Old Republic 2. Read more
+
+### Backlash erupts as popular streamer xQc AI-clones indie game live on camera
+Wed, 23 Dec 2026 14:10:20 +0000 — https://www.eurogamer.net/xqc-generative-ai-clone-basement-to-the-sky
+
+F&eacute;lix "xQc" Lengyel, the former Overwatch pro turned general streamer, is facing backlash after AI-cloning an indie game live on camera to his large audience. Read more
+
+### US Federal Trade Commission sues Roblox for putting children at risk of online sexual predation
+Wed, 23 Dec 2026 12:21:00 +0000 — https://www.eurogamer.net/ftc-sues-roblox-for-putting-children-at-risk-of-online-predators
+
+The US Federal Trade Commission (FTC), alongside the American states of Utah and Pennsylvania, are suing the Roblox Corporation for putting children at risk of online sexual predation, as well as deceiving users of safety and control features, and violating the privacy of children. Read more
 
 ### Mortal Shell 2, one of the most brutal Soulslikes, reaches an "incredibly rewarding" sales milestone
 Wed, 23 Dec 2026 11:36:40 +0000 — https://www.eurogamer.net/mortal-shell-2-one-million-sales-major-update-2027
@@ -42,27 +62,12 @@ Tue, 22 Dec 2026 12:00:20 +0000 — https://www.eurogamer.net/world-of-warcraft-
 
 Not even two weeks after the launch of World of Warcraft: Forever, I hit level 60, clocking in just over eight days of play time all in all. Standing near the peak of Mount Hyjal, a sunset peaking over the western mountain, you realise it's really only the best MMOs that keep you enraptured in their digital world with such fervor, and World of Warcraft: Forever is one such MMO, even with some flaws that keep it from being a masterclass among its peers. Read more
 
-### PlayStation dunked on after asking players which games they remember unwrapping at Christmas, apparently forgetting it's ending production of discs
-Tue, 22 Dec 2026 11:58:30 +0000 — https://www.eurogamer.net/playstation-germany-x-post-deleted-christmas-tree-disc-memories
-
-PlayStation Germany's X account has made a frustrating, but nonetheless amusing fumble. A seemingly harmless post asking players to share their Christmas memories with PlayStation has been deleted after people called it out for hypocrisy. Read more
-
-### "You're reading more into this than is there" - Epic prohibits gen-AI being trained on Fortnite, despite being all-in on the tech itself
-Tue, 22 Dec 2026 11:07:10 +0000 — https://www.eurogamer.net/epic-games-update-terms-of-service-no-ai-training
-
-Epic Games might be all-in on supporting generative AI tools and language models, but it doesn't want them trained on games it publishes. The company has released new terms of service agreements for games like Fortnite and Fall Guys , and others, prohibiting the training of LLMs on them. Read more
-
-### A stranger showing unexpected mercy in Marathon felt like a moment of brilliant rebellion in Bungie's otherwise brutal world
-Tue, 22 Dec 2026 10:00:00 +0000 — https://www.eurogamer.net/marathon-best-of-2026
-
-As 2026 draws to a close, Eurogamer is celebrating another stellar year of releases with a look at some of our favourite video game moments from the last 12 months. Today, an unexpected alliance of sorts makes Connor reconsider Marathon's brutal world. Read more
-
-### Where are you in GTA 6? Only a fraction of players have managed to finish the game, and most are apparently in Chapter 3
-Tue, 22 Dec 2026 09:55:40 +0000 — https://www.eurogamer.net/grand-theft-auto-6-gta-6-completion-rate-main-story-achievements-trophies
-
-Grand Theft Auto 6 has been out for a little over a month, and seeing as it dominated playtime across PlayStation and Xbox , not to mention its record-breaking sales , we wanted to look at how many of those millions of players actually finished the game. Read more
-
 ## GamesIndustry.biz
+
+### Happy holidays from GamesIndustry.biz
+Wed, 23 Dec 2026 13:06:30 +0000 — https://www.gamesindustry.biz/happy-holidays-from-gamesindustrybiz-1
+
+To follow on from our annual Year In Numbers , I wanted to share some more specific numbers from GamesIndustry.biz , as the team prepares to clock off for the rest of 2026. It's been a very busy year &ndash; my first full year in the role after joining in autumn last year &ndash; and one that myself and the team have spent striving to get closer to the industry and tell the most important stories within it. Read more
 
 ### Do game subscription platforms owe developers more? | Opinion
 Wed, 23 Dec 2026 09:00:00 +0000 — https://www.gamesindustry.biz/do-game-subscription-platforms-owe-developers-more-opinion
@@ -84,21 +89,46 @@ Tue, 22 Dec 2026 09:00:00 +0000 — https://www.gamesindustry.biz/gamesindustryb
 
 The Winter Solstice is upon us, the autoreplies are going on, the laptops are being shut, and much of the industry is winding down for the holiday period. That means it's time for our annual tradition, the GamesIndustry.biz Year in Numbers . Read more
 
-### Gears of War creator Cliff Bleszinski says "vast majority" of devs are using AI, though "nobody's willing to admit they're doing it"
-Mon, 21 Dec 2026 13:47:10 +0000 — https://www.gamesindustry.biz/gears-of-war-creator-cliff-bleszinski-says-vast-majority-of-devs-are-using-ai-though-nobodys-willing-to-admit-theyre-doing-it
-
-Gears of War creator Cliff Bleszinski has said that the "vast majority" of developers are using AI, though "nobody's willing to admit they're doing it". Read more
-
-### Games industry legal trends to watch in 2027: from unauthorised AI ports to pressure on virtual currencies | Year in Review
-Mon, 21 Dec 2026 12:27:50 +0000 — https://www.gamesindustry.biz/games-industry-legal-trends-to-watch-in-2027-from-unauthorised-ai-ports-to-pressure-on-virtual-currencies-year-in-review
-
-At the start of 2026, we made some predictions about the legal trends we would see in the games industry over the next year . Now, 12 months later, it's time to look back at the accuracy of those predictions to see where we were right (+) and where we were wrong (-). Read more
-
 ## VG247
 
 _Nothing in the last 48 hours._
 
 ## Push Square
+
+### Thank You for Your Admirable Patience : Truck Simulator Devs Give Update on PS5 Ports
+Wed, 23 Dec 2026 17:00:00 GMT — https://www.pushsquare.com/news/2026/12/thank-you-for-your-admirable-patience-truck-simulator-devs-give-update-on-ps5-ports
+
+Keep on truckin'. We're nearly a year and a half removed from the official announcement of PS5 ports for popular PC haulage sims, American Truck Simulator and Euro Truck Simulator 2 . Developer SCS Software has been somewhat quiet about these since then, although it has provided one or two updates on its progress. Well, today, the studio has opened up about these ports once more in an end-of-year message posted to social media: Read the full article on pushsquare.com
+
+### Game of the Year: #9 - Pragmata Proves Capcom s Winning Streak Doesn t Just Come from the Classics
+Wed, 23 Dec 2026 16:00:00 GMT — https://www.pushsquare.com/features/game-of-the-year-9-pragmata-proves-capcoms-winning-streak-doesnt-just-come-from-the-classics
+
+A Hugh-ge achievement. In what has been a barnstorming year for Capcom, Pragmata is, in some ways, its most impressive achievement of 2026. The vast majority of the games coming out of the Japanese publisher are all based within well-established series, like Resident Evil or Monster Hunter . However, with this sci-fi shooter, the company proved it doesn't have to lean on old favourites to keep its sterling track record going. Read the full article on pushsquare.com
+
+### Guide: All PS5, PS4 Games with Mouse & Keyboard Controls
+Wed, 23 Dec 2026 15:45:00 GMT — https://www.pushsquare.com/guides/ps5-games-with-mouse-and-keyboard-controls
+
+Point and click. If you’re playing on the PS5 and PS4, then you’ll already be familiar with the DualSense and DualShock 4 as your primary control options. But did you know Sony’s consoles also include mouse and keyboard support? While it’s down to individual developers to implement compatibility with the optional accessories, there are already hundreds of games which feature mouse and keyboard controls. Read the full article on pushsquare.com
+
+### Jury s Still Out in This New Tomb Raider PS5 Greece Gameplay
+Wed, 23 Dec 2026 15:30:00 GMT — https://www.pushsquare.com/news/2026/12/jurys-still-out-in-this-new-tomb-raider-ps5-greece-gameplay
+
+It looks fine. I’m still not sure about Tomb Raider: Legacy of Atlantis , the new PS5 remake of Core’s PS1 classic. This exclusive Game Informer footage shows off a short snippet from the original’s iconic Greece level. It basically amounts to a bunch of Uncharted -esque climbing and a shootout. Read the full article on pushsquare.com
+
+### Resident Evil Requiem s Grace Becomes the Fourth Member of Babymetal in PS5 DLC
+Wed, 23 Dec 2026 15:00:00 GMT — https://www.pushsquare.com/news/2026/12/resident-evil-requiems-grace-becomes-the-fourth-member-of-babymetal-in-ps5-dlc
+
+Ratatata. Capcom has opened pre-orders for Resident Evil Requiem’s expansion pack Echoes of Spencer , launching 19th March on PS5. And alongside the new story itself, it’s selling an Anniversary Kit for existing owners which includes a bunch of new content, including a Babymetal outfit for Grace. Read the full article on pushsquare.com
+
+### Sonic Racing: CrossWorlds Kicks Off 2027 with the Evangelion DLC Pack
+Wed, 23 Dec 2026 14:00:00 GMT — https://www.pushsquare.com/news/2026/12/sonic-racing-crossworlds-kicks-off-2027-with-the-evangelion-dlc-pack
+
+Mustn't run away. SEGA's mashup kart racer Sonic Racing: CrossWorlds is keeping the ball rolling as its second season continues. Following on from the Godzilla DLC pack, which launched back in November, Sonic and co. will be introduced to the world of Evangelion in just a few weeks: Read the full article on pushsquare.com
+
+### Hollow Knight: Silksong - Steelslayer Announced, New Free DLC Coming 2027
+Wed, 23 Dec 2026 13:00:00 GMT — https://www.pushsquare.com/news/2026/12/hollow-knight-silksong-steelslayer-announced-new-free-dlc-coming-2027
+
+Not so hollow. Developer Team Cherry has just announced a second DLC for its popular Metroidvania action game, Hollow Knight: Silksong . It's named Steelslayer, and all we have so far is the below teaser trailer: Read the full article on pushsquare.com
 
 ### Game of the Year: John s Top 5 PS5 Games of 2026
 Wed, 23 Dec 2026 11:00:00 GMT — https://www.pushsquare.com/features/game-of-the-year-johns-top-5-ps5-games-of-2026
@@ -124,41 +154,6 @@ Ryo-san's billion-yen beat. Kairosoft has been one of the most prolific pixel ar
 Tue, 22 Dec 2026 18:30:00 GMT — https://www.pushsquare.com/news/2026/12/wuthering-waves-biggest-ever-update-with-iron-man-gameplay-is-out-on-ps5-now
 
 Chapter of the Year is underway. Wuthering Waves’ biggest ever update, the sequel-sized ‘Embers of the Everbright’, is available to download and play on the PS5 right now. It’s the first of a series of major updates to PlayStation’s biggest free-to-play games, with Honkai: Star Rail , NTE , and Where Winds Meet all getting major expansions this week. Read the full article on pushsquare.com
-
-### Game of the Year: #10 - Onimusha: Way of the Sword Revives a Classic Series in Utterly Sublime Style
-Tue, 22 Dec 2026 16:00:00 GMT — https://www.pushsquare.com/features/game-of-the-year-10-onimusha-way-of-the-sword-revives-a-classic-series-in-utterly-sublime-style
-
-Next-Genma. Many had thought Capcom's once beloved series had been completely abandoned, but Onimusha: Way of the Sword brought it back with one hell of a bang. There's no question that this is a different kind of Onimusha — a much more modern interpretation of the property. But if there's one thing Capcom knows, it's action — and the action in Way of the Sword is absolutely peak. Read the full article on pushsquare.com
-
-### Guide: New PS5 Games Release Dates in 2027
-Tue, 22 Dec 2026 15:00:00 GMT — https://www.pushsquare.com/guides/ps5-release-dates
-
-The biggest upcoming games. What new PS5 games are coming out in 2027? There are never a shortage of titles to play, but if you’re looking for something new, our regularly updated guide to 2027’s PS5 release dates can help you out. This page includes all of the major and most important upcoming PS5 launches. Read the full article on pushsquare.com
-
-### Sony s Zelda Movie Revealed in First Full Trailer, Cast Photos Released
-Tue, 22 Dec 2026 14:15:00 GMT — https://www.pushsquare.com/news/2026/12/sonys-zelda-movie-revealed-in-first-full-trailer-cast-photos-released
-
-Oh, Goron then. Sony has revealed the first trailer for its live action The Legend of Zelda movie, and it might actually be good. The first footage shows a slew of iconic scenes and characters from the games, including the Great Deku Tree, Hyrule Castle, the Gorons, and much, much more. Read the full article on pushsquare.com
-
-### Sony to Sell Iconic Sony City Building in Tokyo
-Tue, 22 Dec 2026 13:30:00 GMT — https://www.pushsquare.com/news/2026/12/sony-to-sell-iconic-sony-city-building-in-tokyo
-
-We built this city. Sony will sell its iconic Sony City building in Tokyo’s Minato City to an undisclosed bidder for ¥270 billion (~$1.7 billion). The company’s global headquarters – owned and operated by Sony Life Insurance – provides a home to various subsidiaries, including PlayStation. Read the full article on pushsquare.com
-
-### Pragmata s Diana Becomes a Cup Noodle in PS5 s Best Free DLC of 2026
-Tue, 22 Dec 2026 12:30:00 GMT — https://www.pushsquare.com/news/2026/12/pragmatas-diana-becomes-a-cup-noodle-in-ps5s-best-free-dlc-of-2026
-
-Something to noodle around with. Stop the count, 2026’s best free DLC has arrived before Christmas! Available in Capcom’s innovative third-person shooter now, Pragmata’s Diana can be dressed as a Nissin Cup Noodle. Read the full article on pushsquare.com
-
-### Game of the Year: Aaron s Top 5 PS5 Games of 2026
-Tue, 22 Dec 2026 11:15:00 GMT — https://www.pushsquare.com/features/game-of-the-year-aarons-top-5-ps5-games-of-2026
-
-Lovin' Leonida. Our individual Game of the Year articles allow our lovely team of writers and editors to share their own personal PS5 picks for 2026. Today, it's the turn of video producer Aaron Bayne . 5. Escape the Backrooms Read the full article on pushsquare.com
-
-### 3 New PS Plus Extra Games Available Now in Final Update of 2026
-Tue, 22 Dec 2026 10:30:00 GMT — https://www.pushsquare.com/news/2026/12/3-new-ps-plus-extra-games-available-now-in-final-update-of-2026
-
-Merry Christmas. The final three PS Plus Extra games of 2026 are available to download now – assuming you’re in the UK, USA, or Japan. Due to Sony’s experimental scheduling, subscribers elsewhere in the world will have already received your final update last week. Read the full article on pushsquare.com
 
 ## Game Developer
 
@@ -209,69 +204,89 @@ Tue, 22 Dec 2026 10:48:29 +0000 — https://www.videogameschronicle.com/features
 
 Our hour-long chat with the Rockstar boss brings the curtain down on GTA 6… Source
 
-### Fanatical s Winter Sale continues this week, with discounts of up to 63% off PlayStation games on PC
-Mon, 21 Dec 2026 13:31:48 +0000 — https://www.videogameschronicle.com/news/fanaticals-winter-sale-continues-this-week-with-discounts-of-up-to-63-off-playstation-games-on-pc/
-
-Spider-Man, The Last of Us and God of War are among the thousands of games in the sale… Source
-
-### This is why Grand Theft Auto 6 is VGC s Game of the Year 2026
-Mon, 21 Dec 2026 13:15:23 +0000 — https://www.videogameschronicle.com/features/this-is-why-grand-theft-auto-6-is-vgcs-game-of-the-year-2026/
-
-Rockstar's modern masterpiece set the bar to unfathomable heights… Source
-
 ## Polygon
 
-### Forget ‘Avengers: Doomsday,’ These 4 Marvel Comics Get Doctor Doom Right
-Wed, 23 Dec 2026 11:00:18 GMT — https://www.polygon.com/best-doctor-doom-marvel-comics/
+### Four horses mystery walkthrough in GTA 6
+Wed, 23 Dec 2026 19:23:08 GMT — https://www.polygon.com/gta-6-four-horses-mystery-monument-leonidan-supremacy/
 
-Avengers: Doomsday is now in theaters, which serves as the long-awaited MCU debut of the greatest antagonist in Marvel Comics ' history. Victor von Doom is a sorcerer, a super-scientist , a frequent time traveler, and most importantly, a wild card. In his 64 years as a character , he's run the gamut from an untrustworthy ally to a cackling serial villain. It’s difficult to tell what you’ll get when Dr. Doom enters a story.
+The four horses mystery in Grand Theft Auto 6 is connected to the Monument of Leonidan Supremacy, a point of interest that you can visit north of Port Gellhorn. Although the statues might seem like a regular celebratory building, they hide a secret in plain sight that can lead you to the meeting spot of a secret cult and a special reward. However, be warned: by following the breadcrumb trail that leads to the conclusion of this mystery, you will end up with more questions than answers.
 
-### Hollywood Icon Clint Eastwood Dies at 96
-Wed, 23 Dec 2026 09:41:11 GMT — https://www.polygon.com/clint-eastwood-dies-at-96/
+### Avengers: Doomsday Directors Officially Address Worries Secret Wars Could Be Delayed
+Wed, 23 Dec 2026 19:12:55 GMT — https://www.polygon.com/avengers-secret-wars-2027-release-date-delay-russo-brothers/
 
-Award-winning actor and director Clint Eastwood died on Dec. 22 at the age of 96. After getting his first break in the popular Western TV series Rawhide , Eastwood became a Hollywood household name for his portrayal of tough-guy, lone-wolf characters in classics such as Where Eagles Dare and Escape from Alcatraz . Eastwood was instrumental in creating The Man with No Name, the antihero character he played in Sergio Leone's iconic Spaghetti Western trilogy: A Fistful of Dollars , For a Few Dollars More , and The Good, the Bad and the Ugly .
+Now that Avengers: Doomsday has arrived in movie theaters — and already earned more than $1 billion at the global box office — Marvel fans are turning their attention to what's next: 2027's Avengers: Secret Wars . One of the biggest questions about Secret Wars is whether Marvel Studios and directors Joe and Anthony Russo can actually deliver the follow-up to Doomsday in just one year. After all, the Russos say that Secret Wars hasn't actually started filming .
 
-### 26 Years Later, Nic Cage’s 125-Minute Alt-Reality Christmas Movie Still Hits Hard
-Wed, 23 Dec 2026 09:00:17 GMT — https://www.polygon.com/the-family-man-nicolas-cage-christmas-movie/
+### The 'Zelda' Movie Could Finally Settle a 20-Year-Old Debate About Twilight Princess
+Wed, 23 Dec 2026 18:38:43 GMT — https://www.polygon.com/zelda-movie-trailer-heros-shade-master-sword-fight-twilight-princess/
 
-Christmas movies have a habit of putting their protagonists through some fairly elaborate supernatural interventions. George Bailey gets a glimpse of a world in which he was never born, Ebenezer Scrooge gets a guided tour of his past, present, and future, and Nicolas Cage gets a minivan and a job selling tires in New Jersey.
+The first trailer for Nintendo 's Zelda movie makes it clear that the film will take heavy inspiration from The Legend of Zelda: Breath of the Wild , but there are some unexpected nods to other games in the franchise as well. One of these potential references happens near the end of the trailer, and its appearance is already causing some debate within the fandom.
 
-### 5 Most Pointless Marvel Character Deaths in ‘Avengers: Doomsday,’ Ranked From Bad to Worst
-Wed, 23 Dec 2026 01:00:18 GMT — https://www.polygon.com/avengers-doomsday-who-dies-most-pointless-marvel-deaths/
+### Cooking recipes list and ingredients in Petit Planet
+Wed, 23 Dec 2026 18:06:19 GMT — https://www.polygon.com/petit-planet-cooking-recipe-list-ingredients-unlock-how-to/
 
-Avengers: Doomsday features the deaths of several important Marvel characters , some of whom receive heroic sendoffs , with heart-wrenching scenes meant to tug at the heartstrings. Directors Joe and Anthony Russo worked hard to make you feel those deaths, which honor the characters’ legacies in the MCU ( even if some of those deaths may be undone in the very next Marvel movie ).
+In Petit Planet , you can cook by following recipes . Preparing a meal requires at least two ingredients, which you often have to discover by trial and error while following the not-so-precise description of each dish. However, the more you cook, the longer becomes the list of recipes you can prepare.
 
-### 6 Game Awards Reveals We’re Still Obsessed With 2 Weeks Later
-Tue, 22 Dec 2026 22:47:31 GMT — https://www.polygon.com/wishlister-dec-22/
+### Netflix’s Sci-Fi Blockbuster Officially Returns With Massive Time Skip in Season 2 Trailer
+Wed, 23 Dec 2026 17:41:03 GMT — https://www.polygon.com/3-body-problem-season-2-full-trailer/
 
-This month brought players an overwhelming number of upcoming games to keep track of. The Game Awards , and surrounding livestreams like Day of the Devs, positively spoiled us with promising games across multiple genres. Heavy hitters like The Witcher 4 and Star Wars: Knights of the Old Republic Remake were the biggest headlines, but some of the most exciting games came from the indie side.
+After what feels like a wait of several hundred years, the second season of 3 Body Problem is almost here. Netflix released the latest trailer for season 2 on Wednesday, teasing a time skip and large-scale conflict.
 
-### Where to find the ghost cats and pet cemetary in GTA 6
-Tue, 22 Dec 2026 22:30:28 GMT — https://www.polygon.com/gta-6-ghost-cat-pet-sematery-cemetary-easter-egg/
+### Which VIP guests should you pick during 'Headliners' in GTA 6?
+Wed, 23 Dec 2026 17:05:16 GMT — https://www.polygon.com/gta-6-headliners-vip-club-guests-who-to-pick/
 
-You might've encountered one of Grand Theft Auto 6 's ghost cats while out and about exploring Grayson and wondered what the heck it was you just witnessed. There's a lot of weird stuff happening in Grayson, but nothing that suggests a cat that vanishes in a puff of green smoke is tied to anything in particular. It is, though, as it's the start of one of GTA 6 's more well-hidden Easter eggs, a nod to Stephen King's novel Pet Sematary . Following the cats will lead you to, well, a pet cemetery .
+To pick the right VIP guests in Grand Theft Auto 6 , it's important to consider their wealth and social media following, though fortune and fame aren't everything. If you'd like to trigger a funny easter egg and avoid unruly guests, consider each potential VIP carefully before you let them watch the Real Dimez' performance.
 
-### Avengers: Doomsday Officially Spearheads the MCU’s Biggest Gaming Push Ever
-Tue, 22 Dec 2026 21:51:30 GMT — https://www.polygon.com/avengers-doomsday-mcu-gaming-collabs-fortnite-snap-rivals-monopoly-go/
+### 13 Biggest Canceled Live-Service Games in 2026
+Wed, 23 Dec 2026 17:00:19 GMT — https://www.polygon.com/live-service-games-canceled-in-2026/
 
-Avengers: Doomsday is the biggest movie in the world. Since its Dec. 18 release, Marvel's latest blockbuster has smashed box office records and taken the world by storm, though critics have almost universally panned it . But Marvel isn't content to limit this entry in the superhero franchise to the big screen. In a historic move, Marvel has brought Doomsday to a number of games, letting players extend the experience beyond the credits.
+The rise of live-service games in recent years has produced some true gems, like Marvel Rivals and Arc Raiders . However, for every success, it seems like a dozen live-service games have failed, either struggling to find an audience immediately after launch or losing their player bases slowly over time. (Forever games — turns out they're not so forever!)
 
-### The 11 Best Video Game Hidden Gems of 2026
-Tue, 22 Dec 2026 21:30:18 GMT — https://www.polygon.com/best-gaming-hidden-gems-2026/
+### Avengers: Doomsday Directors Officially Address Rumors of Director’s Cut
+Wed, 23 Dec 2026 16:52:39 GMT — https://www.polygon.com/avengers-doomdsay-directors-cut-russo-brothers-marvel/
 
-If you’ve read Polygon’s Best Games of 2026 list, you know that it’s been a stacked year for games. Trying to encapsulate a varied year in just 50 games turned out to be a challenge, as even some of the heaviest hitters didn’t make the cut. Part of the reason that it felt so competitive was thanks to a wave of smaller hidden gems that we loved. Any number of deep cuts could have snuck onto our list with just one more vote to shake the top 50 up.
+A time-honored tradition in the film industry is the director's cut, which gives audiences a chance to see additional footage from a beloved movie, bringing it closer to the director’s intended vision . Sometimes a director's cut becomes the definitive version, as with The Lord of the Rings ' extended versions or Blade Runner 's final cut.
 
-### Crusader Kings 3 Fans in Open Revolt as Studio Embraces AI
-Tue, 22 Dec 2026 21:24:01 GMT — https://www.polygon.com/crusader-kings-3-ai-use-dlc-fan-outcry/
+### How to breed flowers in Petit Planet
+Wed, 23 Dec 2026 16:29:32 GMT — https://www.polygon.com/petit-planet-flower-layout-crossbreeding-combinations/
 
-As more players push back against using generative AI in game development, one of the most celebrated strategy game developers has sparked a major outcry among fans. Shortly after Paradox released the latest DLC for Crusader Kings 3 , Silk and Silver , many players noticed that a significant amount of clunky AI-written text had made its way into the game . The studio eventually responded and admitted that AI was used to generate much of this event dialogue.
+In Petit Planet , you can breed flowers by planting flowers of the same type next to each other. It's not terribly complex, but if you're used to flower breeding in other games, you may be confused about how things work in Hoyoverse's cozy planet-building game.
 
-### The US Government Is Officially Suing Roblox
-Tue, 22 Dec 2026 21:20:51 GMT — https://www.polygon.com/roblox-lawsuit-ftc-child-safety-predators/
+### What free games are on Epic Games Store today (Dec. 23)?
+Wed, 23 Dec 2026 16:15:38 GMT — https://www.polygon.com/epic-games-store-free-games-december-2026-download/
 
-The United States government is taking Roblox to court. On Tuesday, the Federal Trade Commission announced , along with the states of Pennsylvania and Utah, announced a lawsuit against the company behind Roblox and its CEO for " failing to protect children and teens from predators on the service, deceiving parents and users about Roblox’s safety protections [...] and violating the Children’s Online Privacy Protection Rule and state laws."
+Epic gets generous this time of year, giving away a different great PC game each day for free until the end of the year. The games are always a mystery and are only available to claim for 24 hours. Today's game is a spooky roguelike.
 
 ## PC Gamer
+
+### Team Cherry delivers for the holidays: A new Silksong expansion is coming next year
+Wed, 23 Dec 2026 18:29:09 +0000 — https://www.pcgamer.com/games/action/team-cherry-delivers-for-the-holidays-a-new-silksong-expansion-is-coming-next-year/
+
+Less than two weeks after the release of the first Hollow Knight: Silksong expansion Sea of Sorrow , Team Cherry has announced that the second one is in the works and expected to be out in 2027, free for all players. "The sleeping blades have woken, and they’re bringing with them all the exciting stuff you’d expect—new lethal boss fights, new tools to expand your arsenal, awesome new music from Chris, and more!" Team Cherry revealed on its website . "Leading the deadly unit is a very important character in the Hollow Knight universe: Steel Assassin Sharpe—a Kickstarter backer character originally conceived by Jaspal Boodram. Sharpe’s squad, and the whole Steelslayer adventure, will be descending on Pharloom in 2027, free for all players!" A new Silksong expansion is going to have a lot of people here at PC Gamer very excited, and that's also very true of everyone else: Just 12 hours after the Steelslayer video was posted to YouTube, it attracted more than 3.1 million views and 248,000 likes. That's hype , baby. The new expansion is the big deal in this update, but the Sea of Sorrow expansion didn't go ignored. A small patch that went live on PC yesterday will "resolve a few niggling issues and should provide a more consistent experience for most players," Team Cherry said, adding that the update should arrive on consoles in early 2027. The studio also shared the full Sea of Sorrow soundtrack, composed by Christopher Larkin, which is now up on YouTube. It's pretty ace! The upd
+
+### Elon Musk said he'd produce a 'great AI-generated game' by the end of this year. Where's it at?
+Wed, 23 Dec 2026 17:42:30 +0000 — https://www.pcgamer.com/software/ai/elon-musk-said-hed-produce-a-great-ai-generated-game-by-the-end-of-this-year-wheres-it-at/
+
+Last year, Elon Musk said that his new XAI game development studio would release "a great AI-generated game" before the end of 2026. He's got about a week to make that happen. If no great AI game appears, it wouldn't be the first time the billionaire has failed to deliver. His promise to make a full-length "historically accurate" AI film adaptation of The Odyssey—don't try too hard to unpack what he meant by that—has so far resulted in one seven-minute episode whose artistic value I'd put 100,000 tiers below a Thomas Kinkade print. Meanwhile, Epic Games executives have been going hard in the paint for AI, claiming for instance that it will soon be relatively trivial to build the elements of a game like Grand Theft Auto 6, doing what was 10 years of work for Rockstar in months. What can I say, except: So do it then! I'm under no illusion that my experience with PC gaming has been Claude-free this year, or that a heavily AI-generated game can't find commercial success. Steam users do care about AI disclosures, according to a survey conducted this year by GameDiscoverCo , but the majority are willing to accept some AI use if a game looks cool. Had Rockstar started developing GTA 6 this year, would it have put AI agents to work on it? It's not hard to imagine that, either. I know from speaking to friends here in Silicon Valley that, whether they like it or not, LLMs have become standard among software development companies. That isn't to say that everyone uses them, but many do. 
+
+### PlatinumGames finally gives an official update on Hideki Kamiya's Project GG, and it's not good
+Wed, 23 Dec 2026 17:23:59 +0000 — https://www.pcgamer.com/games/action/platinumgames-finally-gives-an-official-update-on-hideki-kamiyas-project-gg-and-its-not-good/
+
+Project GG, about which we've heard literally nothing since PlatinumGames revealed it in February 2020 —that's right, nearly seven years ago—is officially "on hold." The kaiju-fighting action game's status emerged from a recent PlatinumGames roundtable (via GamesRadar ), during which president and CEO Atsushi Inaba said development fell victim to shifting priorities and changes in how the studio makes games. Inaba opened the roundtable by talking about how PlatinumGames has changed since he assumed the top role in 2022. One of his chief concerns was that the studio had "become a company that couldn’t carry games past a certain scale all the way to the finish line." "Back in the old days, PlatinumGames ran on an 'anything goes if it’s fun' mindset—build it, break it, build it again," Inaba said. "As development grew larger, that style stopped holding together. We’d stall out mid-development and start over again and again, and the toll on our people and the company grew dramatically. "Our old way of making games had hit a wall—and if we kept pushing it through, we’d become a studio that couldn’t properly finish and ship games." While PlatinumGames hadn't commented on Project GG since its announcement, subsequent events did not bode well. Director Hideki Kamiya left PlatinumGames in 2023 , and worse, all trace of Project GG was purged from the studio's website in 2025. Officially, though, its status remained unchanged until now. "We hadn’t announced it publicly, but development 
+
+### Now-deleted monster that became an accidental Final Fantasy 14 hero memorialized with new merch
+Wed, 23 Dec 2026 17:14:57 +0000 — https://www.pcgamer.com/games/final-fantasy/now-deleted-monster-that-became-an-accidental-final-fantasy-14-hero-memorialized-with-new-merch/
+
+Square Enix has announced some new merch featuring a fan favorite monster, a level 1 antelope with no name that was mistakenly introduced into a level 50 zone and then subsequently patched out. The antelope, whose nameplate in the game was blank, was accidentally introduced to the game with the 7.4 patch, which went live last December. It was almost immediately adopted by the community, which started calling it "." (ie, "Soandso gently pats the ."). In the Japanese community, it is referred to as the "nothing," or the "level 1 nothing." It started appearing in the Coerthas Western Highlands, a snowy level 50-55 zone which mostly features yaks, yetis, polar bears, and an imposing Kaiser Behemoth. It shared a model with the Steinbock, another antelope, which unlike our plucky hero ranges from levels 47-50. Despite the antelope's immediate and overwhelming popularity, the beast was doomed. It was announced that she would be removed in a hotfix, and in spite of players making pilgrimages to the snowy zone to pay their respects and see the endangered animal, that was exactly what happened. On the 24th of December 2025, cruelly just before Christmas I might add, . was culled from the zone, with no greater fanfare than the throwaway patch notes line "Certain monsters that should not normally spawn were appearing in Coerthas Western Highlands." The unnamed antelope has stayed on the minds of the Final Fantasy 14 community, and this week's merch announcement reveals that she's apparen
+
+### AI is to videogames what Ozempic is to Hollywood celebs, says Cliff Bleszinski: 'Everyone's doing it, no one is admitting it'
+Wed, 23 Dec 2026 15:57:53 +0000 — https://www.pcgamer.com/gaming-industry/ai-is-to-videogames-what-ozempic-is-to-hollywood-celebs-says-cliff-bleszinski-everyones-doing-it-no-one-is-admitting-it/
+
+I gotta hand it to Gears of War creator Cliff Bleszinski, he's managed to nail the games industry's ongoing descent into AI madness with one succinct tweet: "Think of it as Hollywood and Ozempic/plastic surgery—everyone's doing it, no one is admitting it. Worst kept secret." As noted by IGN, the tweet was in response to a GamesIndustry.biz article about comments he recently made on the Indie Game Joe Podcast. When asked if he would make use of AI in his own development, he said he would "see about using it as a tool," but "wouldn't touch it anytime soon." But, as he continues, that certainly isn't the case for the wider industry right now. "Almost every developer I know—and having been in the business for over 25 years, I might know a few of them—the vast majority of them are using it in some manner, and nobody's willing to admit that they're doing it." Bleszinski highlighted Clair Obscur: Expedition 33 as an example of why some developers might be more clandestine with their usage, calling the discourse around its use of generative AI for early placeholder art a "scarlet letter" on the game. " It was stripped of [IGA's Game of the Year award] … because it had dabbled even the tiniest bit in any generative AI," Bleszinski said. "And it's like, fuck off. The cat's out of the bag, the genie's out of the bottle. It's here. It's happening. There's gonna be a ton of shit. I saw all of the games coming on Steam, which is essentially turning Steam, to some extent, into the garbage t
+
+### Steam is a strip mall now
+Wed, 23 Dec 2026 15:00:00 +0000 — https://www.pcgamer.com/software/platforms/steam-is-a-strip-mall-now/
+
+I've viewed 30,222 games in my Steam discovery queue. For years, browsing Steam was a recreational activity for me: If a Discord call hit a lull, or I found myself wanting a last bit of stimulation when it was too late in the night to get invested in a game, I'd dip into the discovery pile or the upcoming release bucket and take the current temperature of the Steam catalog. A big release might have slipped under my radar. There could've been new DLC for an old favorite. An indie artisan's fixation might have, once again, produced something fascinating. Even if I didn't find a game for me on any given night, I'd see proof that there was an ecosystem of creators making games for someone . Now, what I see usually looks like this: (Image credit: Steam) At the risk of insulting the creative minds behind the latest iterations of Thing Doer, The [Number]th Object, and Noun & Word: Subtitle: This shit sucks, man. The platform's become steadily dominated by the sort of generic slurry that's heaped onto mobile app stores and Amazon's self-published book listings. While it always had its share of shovelware, Steam used to feel vibrant. Now, it feels like a strip mall. Steam as a platform has maintained a determined agnosticism about product quality. Its curation scheme will pool what its algorithm considers to be the most promising options on the front page—but beyond that, whether or not it feels like a dark journey of the soul as soon as you scroll deeper is a peripheral concern. If t
 
 ### Best cheap PC controller deals
 Wed, 23 Dec 2026 11:23:38 +0000 — https://www.pcgamer.com/hardware/controllers/best-cheap-pc-controller-deals/
@@ -303,36 +318,6 @@ Wed, 23 Dec 2026 03:49:40 +0000 — https://www.pcgamer.com/games/visual-novel/m
 
 Personal Pick (Image credit: Future) In addition to our main Game of the Year Awards 2026 , each member of the PC Gamer team is shining a spotlight on a game they loved this year. We'll post new personal picks each day throughout the rest of the month. You can find them all here . I am, in the most cliché of terms, a glass-half-full kind of gal. Even in the worst years, when that spark felt a little dim, I've always thought my brand of relentlessly irritating optimism was its own protest of sorts. It's my way of yelling, "Hey! You can't kick my ass—I am wildly delusional and banking on a better tomorrow." Even when I have to force it, I'm comfortable here. But I have to admit the gaming landscape in 2026 made that a little harder. It's tough to watch so many creatives lose their spark in the face of gen AI and big business, but it makes me hold on to my favorite gems a little tighter and grow that much louder about the humans still making their own art. That authentic connection in art matters most to me, which is why Schrödinger's Call , a human-made game about relationships and connection at its core, is my favorite game this year. (Image credit: Acrobatic Chirimenjako) It's around ten hours of fielding phone calls as Mary, the World's Last Confidant, from lost souls who can't let go without hearing a loved one's voice one last time. The title makes her sound more professional and prepared than she is, but don't let that fool you. Mary is a little girl, an overburdened chil
 
-### Steam mini-hit Standard Procedures is a hostage negotiation FPS with floppy ragdolls
-Wed, 23 Dec 2026 00:27:32 +0000 — https://www.pcgamer.com/games/fps/steam-mini-hit-standard-procedures-is-a-hostage-negotiation-fps-with-floppy-ragdolls/
-
-If only I'd noticed Standard Procedures came out a week ago, because then I'd have more time before the holiday break to tell you why it's really neat. The $10 team-based FPS is doing very well for itself on Steam with over 4,000 (Very Positive) reviews and thousands of daily players—not bad for a six-person team. I can see why: Standard Procedures is a bit like Trouble in Terrorist Town (the Garry's Mod classic) applied to a hostage scenario, except all parties involved are bumbling ragdoll men who can't remember how to load their guns. I played 45 minutes across a few random servers this afternoon and I can't wait to play more with friends. Standard Procedures supports multiple modes, but the main one seems to be Hostage. The basic rules are the same as Counter-Strike or Rainbow Six Siege—the cops want the hostage in one piece, the terrorists hunker down to defend against them—except there's also an economic incentive at play. Using radios, pagers, or proximity chat, cops can negotiate with terrorists to give up the hostage for cash. That cash can be used in later rounds to buy better guns, gear, and traps. The hostage's captors can also rummage through their wallet to deduce how "important" (valuable) they are to the cops, and set their sell price accordingly. Whatever fragile deal the teams form is at constant risk of going tits up, naturally: The goal is, ultimately, to make more cash and kill the other team. I might be missing some facets of the rules (the tutorial is s
-
-### The 6 things we want most from GTA 6 Online
-Wed, 23 Dec 2026 00:18:56 +0000 — https://www.pcgamer.com/games/grand-theft-auto/gta-6-online/
-
-We're not impatient or anything, but it would be nice after so many years of waiting for Rockstar to give us some idea about GTA 6 Online. Or GTA Online 2.0. Or whatever it's gonna be called. See, we don't even know what it's gonna be called! This is my point. And I lied, we are impatient after all. We still don't know when GTA 6 will come to PC, but we assume when it does the online component will come with it, or at least soon after. In the meantime, we've all enjoyed GTA 6 so much that we can't help but start imagining what the perfect version of its online mode will be like. While we're waiting, we put our heads together and came up with the six things we'd like to see most when GTA 6 Online (or whatever it's called) finally arrives. To hold hands with our criminal associates (even just metaphorically) (Image credit: Rockstar) Jason and Lucia can do a lot of activities together to increase their relationship, so it's only fair that GTA 6 Online let us do something similar with our fellow crooks. It doesn't necessarily need to be something like physically holding hands with members of our gang (though that would be pretty darn cute) but if there was a relationship buff gained by doing activities together, from robbing banks to going skydiving, that'd encourage players to team up, not just for heists but for all sorts of stuff. And if a couple of consenting gangsters want to enjoy some physical intimacy, why the hell not? Let us actually walk around holding hands. If both p
-
-### Lost Ark players, it's time to get ready for the big handover in January
-Tue, 22 Dec 2026 21:10:20 +0000 — https://www.pcgamer.com/games/mmo/lost-ark-players-its-time-to-get-ready-for-the-big-handover-in-january/
-
-It feels like years ago (to me, anyway) but it was actually just in August that Amazon dropped its Lost Ark and Throne and Liberty MMOs , marking the final end of its big MMO era. The one upside was that the games weren't being closed, but were instead being handed off to new publishers: Throne and Liberty went to NC, and Smilegate got Lost Ark. The NC era of Throne and Liberty kicked off in November, and Lost Ark will make the move to Smilegate on January 17, 2027. With the big day fast approaching, Amazon has posted a "what to expect" update on Steam to ensure that everyone is ready for the big change. There's really not too much to worry about: Characters, progression, inventory, game data and entitlements, and in-game currency and wallet balances will all be unchanged after Smilegate takes over. However, in-game mail will not be transferred, and that means any rewards waiting in your messages—compensation rewards, month update gifts, first-time login rewards—will also be lost if they're not claimed before the changeover process begins on January 17. All auction house listings will also be cancelled, and the items on the block returned to their owners. Other things that won't transfer between publishers: In-game mail (titles and body content) Friends list memos and group names Blacklist memos Guild member nicknames and memos Stronghold gift messages and quiz data Chat history If for some reason you opted out of transferring your Lost Ark account from Amazon to Smilegate, y
-
-### FTC sues Roblox over 'empty promises' about child safety
-Tue, 22 Dec 2026 19:57:44 +0000 — https://www.pcgamer.com/software/platforms/ftc-sues-roblox-over-empty-promises-about-child-safety/
-
-The US Federal Trade Commission, along with the states of Pennsylvania and Utah, have sued Roblox over allegations that it fails to protect children on the platform from predators, that it deceives parents and users about its safety protections, and has violated the Children's Online Privacy Protection Rule (COPPA) and various state laws. The partially redacted complaint says Roblox Corporation and CEO David Baszucki "invited millions of children and teens to design and play games on Roblox and advertised layer upon layer of protection: safe default settings, chat filters to prevent sharing personal information, parental controls, and compliance with COPPA, a federal children’s privacy law." The complaint claims those were "empty promises," however, and alleges that Roblox in fact "made deliberate design choices that prioritized user interaction and revenue over child safety." The consequences of those choices "have been devastating for children," the suit states, leaving them exposed to "appalling harms—including sexual propositions, sexual exploitation and extortion, grooming, kidnapping, and rape." The complaint cites two examples of children being targeted by abusers on the platform, adding that "these are not isolated events," although the remainder of the paragraph is redacted. "Roblox has known for years that its failure to provide a meaningful opportunity for parental oversight exposed children to sexual predators, yet it consistently failed to take basic steps to add
-
-### xQc streams himself cloning someone else's game with AI, demonstrating why some indies no longer release demos
-Tue, 22 Dec 2026 18:40:04 +0000 — https://www.pcgamer.com/software/ai/xqc-streams-himself-cloning-someone-elses-game-with-ai-demonstrating-why-some-indies-no-longer-release-demos/
-
-This is the reality for solo indie devs right now: a huge streamer played my unreleased demo, then immediately made an AI copy of it on stream. from r/IndieGaming "OK, but what if I stole this guy's game, I'd feel terrible about it," streamer xQc said while browsing the Steam page for rocket engineering game Basement to the Sky on a recent stream . "I really enjoyed the game whenever I played the demo." Responding to someone in chat, the streamer then decided it would be alright to copy the game with AI if he doesn't release it, and later attempted to prompt out a hobby rocket engineering game of his own. "I'm well aware that game ideas can't be copyrighted, and legally there's nothing I can do," Basement to the Sky's developer said of the clip on Reddit . "It's just discouraging knowing that putting out a public demo to build an audience now means risking someone with millions of viewers instantly cloning your concept with AI before you even get to launch." xQc has not actually released a game based on Basement to the Sky, which is due out next year and is itself labeled "AI-assisted" on itch.io , but the problem of AI cloning is real. Over 35,000 games have been released on Steam in 2026, according to SteamDB , compared to 21,000 last year. The creator of one viral game, Needle in a Haystack Simulator , has put an "original" badge on their Steam thumbnail to distinguish it from the flood of needle-finding games inspired by it. Its originality is disputed by the developer of
-
-### You're all being too nice in Exodus' demo
-Tue, 22 Dec 2026 18:15:51 +0000 — https://www.pcgamer.com/games/rpg/youre-all-being-too-nice-in-exodus-demo/
-
-Exodus is an upcoming RPG made by former BioWare devs and openly inspired by Mass Effect . Like BioWare's sci-fi adventure, Exodus has its own morality system where making choices will define protagonist Jun's alignment as either a goody two-shoes Paladin or a cool, sexy horrid, evil Immortal. Developer Archetype Entertainment recently shared some player stats from the demo it released earlier this month, charting the various decisions players made (via IGN ). And look, I know it's the festive season and glad tidings and all that, but to channel my inner Scrooge for a moment, you're all being way too nice. According to Archetype, a whopping 86.3% of players took the noble Paladin route, while just 12.8% got down and dirty in the moral chasm of the Immortals. Only 0.9% of players succeeded in sitting on the galactic fence, striking a perfect balance between Paladin and Immortal. Weirdly, this tracks very closely to how people generally played the Mass Effect trilogy. Back in 2020, former Mass Effect cinematic designer John Ebenger noted that 92% of players picked the Paragon path and resisted the route of the Renegade. Players just don't like being a bastard, it seems. I should probably take this as a positive sign for humanity, but Ebenger pointed out at the time that they had "put a lot of work into the Renegade content". Indeed, some of the Renegade interruptions in Mass Effect 2 were awesome , but a lot of players never experienced them. So, in my humble opinion, players s
-
 ## GameSpot
 
 ### The Legend Of Zelda Movie Direct: Trailer And All The Big Reveals
@@ -345,57 +330,17 @@ Mon, 21 Dec 2026 19:52:50 +0000 — https://www.gamespot.com/articles/bioshock-c
 
 A BioShock remake was announced at The Game Awards , and one of the questions people had was if the franchise's creator, Ken Levine, is involved. He told IGN that he's not, though he was asked for his input. Levine said he had a 30-minute discussion with people at BioShock publisher 2K, during which he was asked what things he would fix. That was the extent of his involvement so far, and he won't work on it going ahead, it seems. "You can't really be involved at [a] half-an-hour level. I appreciate that they asked me, but I'm not really involved with it," he said. "But those guys know what they're doing and it sort of looked pretty to me. I'm not meaningfully involved in it. But I'm psyched to check it out." https://www.youtube.com/watch?v=TEj4Hi1PXcg In addition to the remake, 2K is developing a brand-new BioShock game, Memento Mori . Rod Fergusson, who helped Levine get BioShock Infinite finished and is now the top boss on the BioShock overall, is leading that project. Levine told IGN that he hasn't spoken to Fergusson since he returned to 2K to work on the BioShock series in 2025 . Also in the interview, Levine was asked if BioShock even needs a remake, and he gave a diplomatic answer. He said he's not necessarily for or against remakes as a concept because, as a consumer, he can choose to buy it or not. He said not every remake may appeal to him or feel "necessary," but sometimes there are good reasons to update older games to take advantage of new technology and bring ga
 
-### A Lot Went Into Making Onimusha: Way Of The Sword Sound So Good
-Mon, 21 Dec 2026 19:18:01 +0000 — https://www.gamespot.com/articles/a-lot-went-into-making-onimusha-way-of-the-sword-sound-so-good/
-
-Onimusha: Way of the Sword is a fantastic game, capturing a spot on GameSpot's top 10 list for 2026 and garnering plenty of acclaim around the industry. Much of the praise has been directed at the game's sword-combat mechanics thus far, but the way Onimusha uses sound also plays a key role in bringing its vision to life. As detailed by Jean-Luc Seipke in a new GameSpot video, Capcom's push for authenticity in audio came from wanting to recreate historically significant Japanese temples as accurately as possible. This meant not just recreating the way they looked, but also accounting for how their architectural eccentricities can affect sound. One example shows protagonist Miyamoto Musashi swinging a sword while in a small building, then performing the same attack in Kyoto's Kenninji Temple. There's a noticeable difference, with the sword's slash reverberating in the temple, and it just makes the place feel bigger without even having to look at it. https://www.youtube.com/watch?v=ZS2akXXUIUM To make this happen, Capcom's team made use of impulse-response (IR) recording. The team played a "custom sweep signal" using speakers positioned in very specific places around the temple. This process was then repeated with different speaker placements to account for where you could be positioned in the temple, and the recordings are brought back to Capcom. From here, the team gathered the data it needs--the impulse response--and this can then be applied to specific sections of the game, 
-
-### Microsoft Getting Rid Of Dishonored Studio Didn t Surprise BioShock Creator
-Mon, 21 Dec 2026 18:57:56 +0000 — https://www.gamespot.com/articles/microsoft-getting-rid-of-dishonored-studio-didnt-surprise-bioshock-creator/
-
-One of the biggest stories in gaming this year was the Xbox "reset," which included mass layoffs, game cancellations, and studio divestitures. One studio that Microsoft is getting rid of is Arkane Lyon, the team best known for the Dishonored series. Microsoft dumping Arkane was no surprise to BioShock creator Ken Levine, who said in an interview that the types of games that Arkane Lyon makes--immersive sims--can be a tough sell to a wide audience. Levine told IGN that he knows this very well having worked on many immersive sim games over the years, including System Shock and BioShock. "I wasn't stunned because I know the challenges I've had, the experience of trying to make these types of games and make them land commercially," he said. "[They're] hard to develop. They've struggled quite often to find an audience." Levine said 2017's Prey--made by Arkane Austin--was an "amazing game," but it struggled to find an audience. He said Dishonored "did better." "I think part of it is, I always feel is that getting the art direction of these things right and getting the vibe of the world-building right is really important because that helps people stay in these experiences," he said. "And I think Dishonored did probably a better job of that than Prey. But yeah, it's hard to make these types of games and to make them land with an audience because they are kind of a certain taste." Levine said BioShock is an example that "it can be done in a way that's commercially successful, but also
-
-### Lady Gaga Won t Sing In The Witcher 4, But You ll Be Impressed By Her Presence, Director Says
-Mon, 21 Dec 2026 16:32:17 +0000 — https://www.gamespot.com/articles/lady-gaga-wont-sing-in-the-witcher-4-but-youll-be-impressed-by-her-presence-director-says/
-
-The Witcher 4 features acclaimed singer-songwriter Lady Gaga as Aurelia, but will she sing in the highly anticipated RPG? Game director Sebastian Kalemba told Bloomberg that no, she won't, though he didn't elaborate as to why. That being said, Kalemba teased that her talents will be on full display in The Witcher 4. "I cannot reveal much, but we’ll make sure people won’t be disappointed when it comes to her presence,” Kalemba said. https://www.youtube.com/watch?v=Dfq9fCx0HTY Lady Gaga is a Tony Award short of EGOT status, having previously won an Emmy, an Oscar, and numerous Grammy awards. She's one of the best-selling music artists ever , and has won a whopping 16 Grammy awards. She won an Oscar for co-writing the song "Shallow" from the movie A Star Is Born, in which she also starred. Lady Gaga's involvement in The Witcher 4 was confirmed at The Game Awards via a trailer showing her character, Aurelia, biting someone's head off. The Witcher 4 is Lady Gaga's first video game. She told GameSpot that she appreciates how The Witcher 4 has a “feminine edge” and that the development team was happy to incorporate her input in crafting Aurelia. “It was really meaningful to me how much they embraced the fact that I’m a woman and I have been a part of female character building my whole artistic career that was actually beautiful." The Witcher 4 is set for release in 2028, and it will be followed up by The Witcher 5 and The Witcher 6 as part of a new trilogy. Geralt will be in The Wit
-
-### GTA 6 Players Are In No Rush To Finish The Game, And The Numbers Prove It
-Mon, 21 Dec 2026 16:09:46 +0000 — https://www.gamespot.com/articles/gta-6-players-are-in-no-rush-to-finish-the-game-and-the-numbers-prove-it/
-
-A month is usually enough time to finish a single game, but for almost 90% of GTA 6 players, they still haven't rolled credits on the massive open-world experience. According to PSNProfiles (via Dexerto ), only 11% of PlayStation players have earned the trophy for completing GTA 5's campaign, which consists of dozens of missions across five chapters. On Xbox, it's the same number, as the tracking site TrueAchievements also indicates that only 11% of the playerbase have unlocked that achievement. So far, it looks like once players hit Chapter 3 of the campaign, that's when they get distracted by how much GTA 6 opens up. This is where GTA 6 expands with new opportunities and diversions, and while the previous two chapters weren't short on activities, Chapter 3 eclipses them as Jason and Lucia go all-in on a life of crime. While 65.7% of PlayStation players had left Chapter 1 behind and almost 60% had finished Chapter 2, only 28.2% of players had completed Chapter 3 at the time of writing, and that number drops to 13.2% for those who have completed Chapter 4 . https://www.youtube.com/watch?v=g2Ncvdtuqpg Of course, some people have done everything in GTA 6, but they're part of an elite 1% club that's earned the Platinum trophy: around 2,139 players, although that number might not be accurate when compared to GTA 6's record-breaking sales. Other rare trophies include completing a card collection, using a bowling ball for a melee attack, and somehow having enough patience to win 20
-
-### BioShock Creator Says AI Has No Idea What Fun Is But Is Useful For Some Elements Of Game Development
-Mon, 21 Dec 2026 15:41:19 +0000 — https://www.gamespot.com/articles/bioshock-creator-says-ai-has-no-idea-what-fun-is-but-is-useful-for-some-elements-of-game-development/
-
-Game developer Ken Levine has shared his thoughts on the hot-button issue of artificial intelligence in game development. In an interview, Levine said he is using AI for mundane, data-driven tasks like identifying and solving bugs or to analyze story scripts to help make games more efficiently. In the context of testing a game like Levine's upcoming Judas , which has "so many states" that players can reach through its "narrative Lego" structure, AI has been useful, he told IGN . "We've developed something that can play the game even in a headless mode. It doesn't even render the game when it's playing. So it can play a level 20 times an hour, 50 times an hour potentially, and find some types of bugs," he said. https://www.youtube.com/watch?v=V9khN5oR1Ew A human QA tester can play a game and identify, 'Is this fun,'" Levine said, but that's not a job for AI, as he sees it. "It has no f*cking idea what fun is. And how can it? It can't experience the game because we don't know what fun is," he said. What AI can do, however, is find an "objective bug," write a report, use its algorithms to find the root cause, and then attempt to fix it, Levine said. Having an AI tool do this removes "incredibly tedious steps" from development, he added. In another example of AI use for Judas, Levine said the studio has a tool that can "read the entire story," and if Levine forgot a part of the narrative, he can prompt the AI instead of having to re-read. "I can just say, 'Hey, summarize the prev
-
-### SoulCalibur Turns 30, And All Fans Got Was A Reminder That The Legend Will Never Die
-Mon, 21 Dec 2026 15:21:29 +0000 — https://www.gamespot.com/articles/soulcalibur-turns-30-and-all-fans-got-was-a-reminder-that-the-legend-will-never-die/
-
-December 21 marks the 30th anniversary of SoulCalibur--first released in Japan as Soul Edge--Bandai Namco's beloved fighting game franchise, which has been missing in action for almost a decade. In an anniversary post , the message was simple: "The Legend Will Never Die. 30 years ago today, the console version of Soul Edge, known overseas as Soul Blade, was released on PlayStation in Japan," it reads. "Thank you to everyone around the world who has journeyed with us through this tale of swords and souls." The attached video featured text, an animation of fan-favorite character Mitsurugi showing off his katana skills, and a SoulCalibur 30th anniversary logo, with replies in the comments expressing hope that this post might suggest SoulCalibur will eventually return. The last entry in the series was 2018's SoulCalibur 6, and while it wasn't a complete sales disappointment-- reaching 2 million units sold as of July 2021--they weren't strong enough to justify development on a sequel. https://www.youtube.com/watch?v=vnXew4Pskx0&pp=0gcJCfQIAYcqIYzv Former Tekken chief Katsuhiro Harada confirmed this in 2024, saying that "organizational changes and decision makers" at Bandai Namco contributed to SoulCalibur's decline over time. Because video game developers were eventually placed in management and oversight roles on multiple games, Harada believed, the franchise lacked a strong leader at the helm and an elite group of developers to back them up. "In fact, at the time, the only way t
-
-### GTA 6 Has Given A Spark To The Whole Industry Of What s Possible, BioShock Creator Says
-Mon, 21 Dec 2026 14:37:13 +0000 — https://www.gamespot.com/articles/gta-6-has-given-a-spark-to-the-whole-industry-of-whats-possible-bioshock-creator-says/
-
-One of the most veteran and esteemed game developers working today, BioShock creator Ken Levine, has reacted to the immense critical and commercial success of Rockstar's GTA 6 . He said in an interview that the games released during this console generation have "struggled to feel next-gen," but not GTA 6. "I love that they're pushing on the immersion," he told IGN . "This is the game that really to me landed as something truly next-gen. And I think it's given a spark to the whole industry of what's possible because I think that, look, it's very tricky when you're in AAA to be innovative because the cost structure is so high." Also in the interview, Levine acknowledged that, "There is everybody else and there is Rockstar," and the studio benefits from time and money--luxuries that many other studios may not have. https://www.youtube.com/watch?v=hAX4azj4sP8 Levine is currently working on a new game, Judas , which is set to be published under Take-Two, the same company that owns Rockstar and GTA 6. Levine also worked on the original BioShock games for Take-Two (via 2K). Levine said he feels lucky to work for Take-Two, and he singled out CEO Strauss Zelnick and president Karl Slatoff for giving his studio, Ghost Story Games, the time it needs to release a game up to the studio's quality standards. "And you may not always knock it out of the park, right? I mean, GTA clearly knocked it out of the park, but it's a huge swing and it's risk-taking and it's hard when there's this much 
-
-### PlayStation Deletes Tweet About Physical Games After Getting Mega-Ratioed
-Mon, 21 Dec 2026 14:03:22 +0000 — https://www.gamespot.com/articles/playstation-deletes-tweet-about-physical-games-after-getting-mega-ratioed/
-
-One of PlayStation's social media channels deleted a post about physical games recently after getting heavily ratioed due to the very real reality that Sony is set to kill off physical games. The PlayStation Germany Twitter/X account posted, "Which PlayStation game did you find under the Christmas tree as a kid and never forget?" That would otherwise be a pretty innocuous post around the holidays, but the elephant in the room is that Sony is ending support for physical game discs on PS5 in 2028. With this context, the post came off to many as tone deaf and just ... bad. The response to the post came quick, with people--no doubt humans and bots alike--piling on to roast Sony. The post was later deleted, but of course, the internet never forgets. The Does It Play account, which is dedicated to preserving physical games, responded, "You really must be out of your minds if you're posting stuff like this while planning to destroy that very experience starting in 2028." That post has been viewed close to 5 million times . https://twitter.com/Dominos_UK/status/2134979046916214957 Even Sony deleting this post prompted more jokes at the company's expense. One person said , "Sony deleted their post just like they will delete your digital game that you don't own and didn't find under the tree. How ironic." https://www.youtube.com/watch?v=4FatSqS3VYY Some people have held out hope that Sony might reverse its decision about physical discs, but that doesn't appear to be realistic. Just rec
-
-### Fortnite Characters Are Dominating The Box Office Thanks To Avengers: Doomsday And Dune
-Mon, 21 Dec 2026 13:33:04 +0000 — https://www.gamespot.com/articles/fortnite-characters-are-dominating-the-box-office-thanks-to-avengers-doomsday-and-dune/
-
-Dunesday hit the box office this weekend, as the combined pull of Avengers: Doomsday and Dune: Part Three broke new records. In the US, Doomsday opened to an eye-watering $365 million, and when combined with its worldwide take, that figure rose to $975 million. Meanwhile, Dune: Part 3 got off to a $78 million start at the US box office. Overall, it has been a very good weekend for the entertainment industry. But first, Avengers: Doomsday. The first proper Avengers movie in eight years (sorry, Thunderbolts* I'm not counting you), beat the domestic gross of Spider-Man: Brand New Day by $5 million, which launched earlier this year. While reviews for Doomsday weren't glowing-- it has a metascore of 38 on our sister site Metacritic--that didn't stop people from turning out in droves to see the return of fan-favorite characters from the Avengers, Fantastic Four, and the X-Men. Overall, Avengers: Doomsday has surpassed Spider-Man: Brand New Day's record for the biggest domestic opening day of all time. The real test will be the second weekend for Doomsday, to see if there'll be a steep drop in audience numbers or if it has legs to keep its momentum going throughout the festive season. It's currently the 18th-highest-grossing Marvel movie of all time, and it still has a long way to go before it can enter the top 10: Highest-grossing Marvel movies of all time (Worldwide box office) Avengers: Doomsday Avengers: Endgame -- $2.9 billion Spider-Man: Brand New Day -- $2.5 billion Avengers:
-
-### Destiny: Rising Is Shutting Down Less Than Two Years After Launch
-Mon, 21 Dec 2026 12:21:33 +0000 — https://www.gamespot.com/articles/destiny-rising-is-shutting-down-less-than-two-years-after-launch/
-
-It's the end of the road for Destiny: Rising , the live-service mobile spin-off of Bungie's sci-fi shooter. Announced via an in-game notice, developer NetEase Games says that the game will officially "cease operations" in February 2027. "Today, we regret to announce that Destiny: Rising will officially cease operations on February 21, 2027," NetEase wrote. "At the start of this journey, we set out alongside all of you Lightbearers from the Old City Library, traversing Haven, Jiangshi Metro, and the Red Sea Rift--venturing together through laughter, sorrow, and glory." If you're interested in checking out Destiny: Rising, it's probably too late as NetEase confirmed that December 20 was the last day for new user registrations. Launching in August 2025, Destiny: Rising was positioned as an alternative universe prequel to the main Destiny saga. Taking place around the post-Collapse / Dark Age period as humanity starts rebuilding, Destiny: Rising was a free-to-play action game that was positively received after launch. Destiny: Rising is just one of several mobile games to face the axe lately, as Mario Kart Tour shut down in September and is now unplayable. The general gaming landscape has also been tough on developers, as PC and console games like Highguard and Exoprimal have all joined the live-service graveyard in 2026. Meanwhile, Bungie is working on resurrecting Destiny 2 for PC and consoles following its final update in June 2026, by bringing back campaigns and content that 
-
 ## Rock Paper Shotgun
+
+### Nvidia's political melodrama makes more sense when you look at how it's sold graphics cards for the past 20 years
+Wed, 23 Dec 2026 16:58:10 +0000 — https://www.rockpapershotgun.com/nvidias-political-melodrama-makes-more-sense-when-you-look-at-how-its-sold-graphics-cards-for-the-past-20-years
+
+Way back around 2010, I was at a roundtable discussion with another six or seven lowly tech hacks and a certain Jensen Huang. Location? A glassy conference centre meeting room in San Francisco. Other details? Pretty hazy, I shall not claim otherwise. Was Huang clad in his now signature leathers? I don't think so. What did he say? I roughly recall the vibe, but certainly not the specifics. I'm not even absolutely sure it was 2010. It may have been a year or three earlier. Frankly, other tech leaders I met around the same time, for instance Intel's now ex-CEO Pat Gelsinger, made more of an impact. But I can tell you one thing for absolutely sure. Neither I nor any of the other journalists around that table imagined Nvidia would grow to become arguably the most important and, on occasion, certainly the most valuable company in the world. Read more
+
+### The Blood of Dawnwalker's volatile, intricate vampire realm helped make it one of 2026's most malleable RPGs
+Wed, 23 Dec 2026 12:00:30 +0000 — https://www.rockpapershotgun.com/the-blood-of-dawnwalkers-volatile-intricate-vampire-realm-helped-make-it-one-of-2026s-most-malleable-rpgs
+
+Egads. More vampires ? And this time you're feeling the thirst yourself: a craving for hot, sweet vein juice, with a strength matched only by your desire to go pick up mum and dad from their unplanned dungeon holiday. Best be quick about it, though. You've only got 30 days. It's The Blood of Dawnwalker ! Read more
 
 ### Hollow Knight: Silksong's next expansion Steelslayer sees Hornet hunted by mysterious assassins
 Wed, 23 Dec 2026 11:17:20 +0000 — https://www.rockpapershotgun.com/hollow-knight-silksongs-next-expansion-steelslayer-sees-hornet-hunted-by-mysterious-assassins
@@ -446,14 +391,4 @@ The Freeplay board, organisers of the Australian gaming conference Parallels 202
 Tue, 22 Dec 2026 10:35:20 +0000 — https://www.rockpapershotgun.com/alundra-devs-matrix-corporation-warn-of-firm-action-against-the-rpgs-dodgy-looking-steam-remaster-while-confirming-they-werent-involved
 
 You know the saying: if it quacks like a duck, then it's probably a sloppily cobbled-together recompilation that's been poorly disguised as an authorised remaster. Matrix Corporation, the original developers of classic PS1 RPG Alundra, have confirmed that they had nothing to do with a supposedly updated version that recently appeared on Steam . According to a machine translation of this statement , the Japanese company are now investigating the now-confirmed unauthorised port, in tandem with OG publishers Sony. Read more
-
-### Lo-fi train simulator Retro Rail: Japan! looks cosy, but really it's like playing curling with a 100-tonne rock
-Mon, 21 Dec 2026 17:20:50 +0000 — https://www.rockpapershotgun.com/lo-fi-train-simulator-retro-rail-japan-looks-cosy-but-really-its-like-playing-curling-with-100-tonne-rock
-
-To look at Retro Rail: Japan!, you might think this lo-fi train simulator would be a charming, cosy way of exploring the Japanese countryside. After all, with only four buttons &ndash; speed up, slow down, emergency brake, and honk the horn &ndash; driving a train down a straight track between the stations of a local service must be simple, right? Well, my friend, if you have designs on S-ranking the Okitama line: very hard. Read more
-
-### Just try to resist pressing the button in seaside physics simulation Sandcastle that summons up a tidal wave to wipe out all your carefully built fortresses
-Mon, 21 Dec 2026 15:00:00 +0000 — https://www.rockpapershotgun.com/just-try-to-resist-pressing-the-button-in-seaside-physics-simulation-sandcastle-that-summons-up-a-tidal-wave-to-wipe-out-all-your-carefully-built-fortresses
-
-According to Greek Historian Herodotus, after a storm destroyed the pontoon bridges his army was using to invade Greece, Xerxes I ordered his men to whip the ocean 300 times. As I watch a wave roll over the top of my fortress in sandbox physics game Sandcastle, smoothing down the crisp edges of its crenellations, I can't help but sympathise with the Persian king. The sea, after all, is a big blue spoilsport. Read more
 
