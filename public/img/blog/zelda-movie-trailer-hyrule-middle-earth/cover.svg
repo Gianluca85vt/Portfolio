@@ -1,0 +1,15 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1200 900" width="1200" height="900" role="img" aria-label="Zelda movie trailer: why Hyrule looks like Middle-earth">
+  <defs>
+    <linearGradient id="g" x1="0" y1="0" x2="0.65" y2="1">
+      <stop offset="0" stop-color="#18011F"/>
+      <stop offset="1" stop-color="#5B3FBF"/>
+    </linearGradient>
+  </defs>
+  <rect width="1200" height="900" fill="url(#g)"/>
+  <text x="80" y="140" font-family="Helvetica, Arial, sans-serif" font-size="30" letter-spacing="6" fill="#C9B8F5">FILM &amp; TV — 23 DECEMBER 2026</text>
+  <text x="80" y="300" font-family="Helvetica, Arial, sans-serif" font-size="150" font-weight="700" fill="#FFFFFF">Paradise,</text>
+  <text x="80" y="430" font-family="Helvetica, Arial, sans-serif" font-size="150" font-weight="700" fill="#FFFFFF">Glenorchy,</text>
+  <text x="80" y="560" font-family="Helvetica, Arial, sans-serif" font-size="150" font-weight="700" fill="#FFFFFF">Queenstown</text>
+  <text x="80" y="650" font-family="Helvetica, Arial, sans-serif" font-size="40" fill="#E2D8FA">Zelda shot where Jackson shot Lothlórien.</text>
+  <text x="80" y="706" font-family="Helvetica, Arial, sans-serif" font-size="40" fill="#E2D8FA">Wētā FX renders. Wētā Workshop builds.</text>
+</svg>
