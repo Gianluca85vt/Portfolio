@@ -1,4 +1,4 @@
-# Source feeds — harvested 2026-12-22T20:01:01.296Z
+# Source feeds — harvested 2026-12-23T11:49:43.780Z
 
 Fetched by GitHub Actions, which is not behind the writer's egress proxy.
 One file per category. Each item is what the publisher syndicates in its
@@ -8,6 +8,12 @@ own feed: headline, link, date, and their summary.
 > links to the same publication, which is one source read twice. If only
 > one outlet has the story, write it, keep `draft: true`, and say so in
 > the first line of the body. See notes/article-voice.md.
+
+## Broadcasts in the feeds
+
+Already aired, so a round-up rather than a preview:
+
+- Polygon — 6 Game Awards Reveals We’re Still Obsessed With 2 Weeks Later
 
 > **A dated showcase gets two articles, not one.** A preview before it
 > airs, carrying the stream link and the start time in Italian time, and a
@@ -19,8 +25,8 @@ own feed: headline, link, date, and their summary.
 
 Both quotas are being met. Write whatever the day deserves.
 
-- **Manga and anime** — on track. 2 articles since the last one; quota is one in 6. 32 in the archive of 361.
-- **Film & TV** — on track. 3 articles since the last one; quota is one in 8, never worse than one in 10. 39 in the archive of 361.
+- **Manga and anime** — on track. 4 articles since the last one; quota is one in 6. 32 in the archive of 363.
+- **Film & TV** — on track. 0 articles since the last one; quota is one in 8, never worse than one in 10. 40 in the archive of 363.
 
 The run is what counts, not the percentage: a burst last month does not
 excuse thirty in a row without one. If a category is owed and the feeds
@@ -32,10 +38,10 @@ silently skipping it.
 - [Games](games.md) — 87 items
 - [Tech](tech.md) — 82 items
 - [3D](3d.md) — 16 items
-- [AI](ai.md) — 11 items
-- [Manga](manga.md) — 32 items
-- [Film & TV](film-tv.md) — 66 items
+- [AI](ai.md) — 7 items
+- [Manga](manga.md) — 33 items
+- [Film & TV](film-tv.md) — 67 items
 
-Total: 294 items.
+Total: 292 items.
 
 Feeds that did not answer: VentureBeat AI (HTTP 429).

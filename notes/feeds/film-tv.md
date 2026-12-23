@@ -1,184 +1,214 @@
-# Film & TV — harvested 2026-12-22T20:01:01.296Z
+# Film & TV — harvested 2026-12-23T11:49:43.780Z
 
 ## Variety
 
-### I’d Never Seen an ‘Avengers’ Movie. So I Started With ‘Doomsday’
-Tue, 22 Dec 2026 20:00:00 +0000 — https://variety.com/2026/film/news/avengers-doomsday-review-marvel-newcomer-1236983054/
+### Indian Gogglebox in the Works as Banijay Asia s Deepak Dhar Plots New Bigg Boss Languages and Season 2 of Monk Adaptation Mistry (EXCLUSIVE)
+Wed, 23 Dec 2026 11:31:14 +0000 — https://variety.com/2026/tv/news/indian-gogglebox-bigg-boss-monk-banijay-asia-1236983582/
 
-SPOILER ALERT: This story contains spoilers for “Avengers: Doomsday,” now playing in theaters. There are 38 movies, plus a dozen or so TV shows, that lead up to “Avengers: Doomsday.” But what if you ignored all that and went in (relatively) blind? Could you still enjoy it? The Russo brothers promised this summer that “Doomsday” [ ]
+Gogglebox, the hit British Channel 4 show that films households as they watch television, is getting an Indian version, with production due to begin soon, Deepak Dhar, founder and group CEO of Banijay Asia and Endemol Shine India, tells Variety. The format joined the group s catalog through Banijay Entertainment s merger with All3Media, completed in July, [ ]
 
-### The Best Concerts of 2026
-Tue, 22 Dec 2026 19:50:49 +0000 — https://variety.com/lists/best-concerts-of-2026/
+### ‘Gondhal’ Review: India’s Beguiling Oscar Submission Follows an Overnight Ritual
+Wed, 23 Dec 2026 10:08:42 +0000 — https://variety.com/2026/film/news/gondhal-review-1236976010/
 
-The only thing soaring higher than ticket prices this year: everyone s hearts, once they got inside the building. The joy of seeing a favorite brilliant performer in the flesh is still arguably your best entertainment value, at (almost) any cost not to mention, obviously, the ultimate AI antidote and corrective, Going out to see a [ ]
+With the winding 24-minute opening shot of Gondhal, director Santosh Davakhar displays remarkable aesthetic fortitude, through which the tonal inelegance of his debut feature begins to cohere in surprising ways. The filmmaker wields movement like a ritual, as political and spiritual dimensions emerge from beneath unsuspecting surfaces, turning this year s Indian submission for the Best [ ]
 
-### CNN Renews Have I Got News For You With Expanded Sixth Season
-Tue, 22 Dec 2026 19:00:00 +0000 — https://variety.com/2026/tv/news/cnn-have-i-got-news-for-you-renews-expanded-sixth-season-1236982432/
+### Bollywood Star Govinda Confirmed for Alliance Season 2 as Prime Video Unveils First Look (EXCLUSIVE)
+Wed, 23 Dec 2026 08:16:59 +0000 — https://variety.com/2026/tv/news/govinda-alliance-season-2-first-look-1236983512/
 
-Have I got news for you about Have I Got News For You. CNN has renewed the comedy-news program one of the most-watched and most-streamed series on its schedule for a sixth cycle. The series will return on Saturday, January 30, with 20 new episodes. combining what have been typically been two separate [ ]
+Prime Video has confirmed Bollywood star Govinda for the second season of its daily Indian reality series Alliance and unveiled a first look at the actor in the show ahead of its Jan. 14 premiere. Govinda is the first contestant the streamer has officially named for the new season. Contestants on the show are known [ ]
 
-### Sundance-Bound ‘Memorial,’ Starring ‘Sirat’s’ Sergi López, Picked Up by Films Boutique (EXCLUSIVE)
-Tue, 22 Dec 2026 18:17:47 +0000 — https://variety.com/2026/film/global/sergi-perez-memorial-sergi-lopez-films-boutique-sundance-1236982914/
+### Donald Trump Pays Tribute to Clint Eastwood By Resharing His Infamous Empty Chair Speech
+Wed, 23 Dec 2026 06:34:32 +0000 — https://variety.com/2026/film/news/donald-trump-clint-eastwood-death-1236983393/
 
-Berlin-based sales company Films Boutique has picked up Sergi Pérez’s “Memorial,” a “deeply emotional story about identity, memory and romantic love evolving around an art heist.” It has its world premiere at the Sundance Film Festival in the World Cinema Dramatic Competition. The intimate drama, which was written by Pérez and Anna Cammany, explores the [ ]
+Donald Trump is remembering Clint Eastwood, the Hollywood icon who died Dec. 22 at 96 years old, albeit not in the traditional way. The U.S. president took to his Truth Social page Tuesday night to share a clip of Eastwood’s infamous speech at the 2012 Republican convention, where he spoke to an empty chair representing [ ]
 
-### Box Office: Jumanji: Open World to Battle Avengers: Doomsday and Dune 3, Aims for $50 Million Christmas Debut
-Tue, 22 Dec 2026 18:06:34 +0000 — https://variety.com/2026/film/box-office/jumanji-open-world-box-office-avengers-doomsday-dune-3-1236981714/
+### Clint Eastwood Was the Last of the Hollywood Demigods
+Wed, 23 Dec 2026 05:53:27 +0000 — https://variety.com/2026/film/columns/clint-eastwood-dead-tribute-director-hollywood-demigods-1236983446/
 
-It s about to be a very merry Christmas at the box office. After the one-two punch of Avengers: Doomsday and Dune: Part Three, a smattering of holiday releases including Sony s action-comedy Jumanji: Open World look to keep multiplexes busy and cap off the best post-pandemic year for moviegoing. Jumanji: Open World is aiming [ ]
+He was a movie star and an icon, a hero and an antihero. He was a director, a mythmaker, a Hollywood player and a ruthlessly independent outsider. He arrived just as the studio system was fading, yet he probably did more than anyone else to sustain the Old Hollywood dream. What was that dream? It [ ]
 
-### Skydance Sent a Handful of Employees Who Took Buyout Offers Too Much Money — and Asked Them to Send It Back
-Tue, 22 Dec 2026 18:00:39 +0000 — https://variety.com/2026/tv/news/skydance-employees-asked-to-return-money-buyout-offers-1236982831/
+### Charli xcx Denies Sky Ferreira s Claims Over Chains of Love Song Origins: It s Hurtful and Destructive
+Wed, 23 Dec 2026 03:57:59 +0000 — https://variety.com/2026/music/news/charli-xcx-denies-sky-ferreira-claims-chains-of-love-origin-1236983367/
 
-Skydance mistakenly overpaid a few employees who took voluntary buyout packages following the completion of David Ellison s megamerger of Paramount and Warner Bros. Discovery. And subsequently, the media giant has asked those staffers to send the money back. Earlier in December, Skydance s human-resources department emailed a group of former employees who took buyout offers to [ ]
+Charli xcx and Sky Ferreira engaged in a back-and-forth on Tuesday over original credits for the former s Wuthering Heights soundtrack, with each party laying claim to the song Chains of Love. The dispute originated in April 2026 when Ferreira commented on an X post that included a screenshot of a text conversation with an industry [ ]
 
-### 12 Performances That Deserve Oscar Consideration, From Zendaya to Steve Buscemi
-Tue, 22 Dec 2026 18:00:00 +0000 — https://variety.com/lists/12-performances-that-deserve-oscar-buzz/
+### Inside Timberlake : How Fisher Stevens Convinced Justin Timberlake to Open Up About Britney Spears, Janet Jackson and His Most Private Experiences
+Wed, 23 Dec 2026 03:45:00 +0000 — https://variety.com/2026/music/news/timberlake-director-justin-trust-sexual-abuse-dui-1236983147/
 
-As we look ahead to awards season, we can already name several front-runners. But elsewhere across the spectrum — from mainstream blockbusters to international films that stateside audiences are only just discovering — there are deserving actors whose names haven’t quite broken into the heart of the race (even if, in some cases, those names [ ]
+Before he first worked with him, Fisher Stevens admittedly didn t care for Justin Timberlake. He had seen him in The Social Network and Inside Llewyn Davis and was impressed by his acting skills, but that s about as far as it went. I was not a fan of his music, not a fan of *NSYNC, never [ ]
 
-### The Price Is Right Live, I Love Lucy: 75 Years Specials Score Big Ratings for CBS (EXCLUSIVE)
-Tue, 22 Dec 2026 17:47:41 +0000 — https://variety.com/2026/tv/news/the-price-is-right-live-i-love-lucy-75-years-ratings-cbs-1236982918/
+### Clint Eastwood Dies: Tributes From Spielberg, Schwarzenegger, Hilary Swank and More Praise ‘One of the Greatest Stars of All Time’
+Wed, 23 Dec 2026 02:56:45 +0000 — https://variety.com/2026/film/news/clint-eastwood-dies-tributes-spielberg-schwarzenegger-1236983371/
 
-Nostalgia continues to be big, including on TV: CBS’ recent specials celebrating two of the biggest shows in its history, “The Price Is Right” and “I Love Lucy,” performed well for the Eye. As a matter of fact, both of them are now among CBS’ top primetime specials of fall, along with the MTV Video [ ]
+Hollywood is paying tribute to legendary director and actor Clint Eastwood, who died Tuesday at the age of 96. Arnold Schwarzenegger, a longtime friend of Eastwood, shared that before he ever set foot in America, I knew Clint Eastwood. I was a teenager in Austria, lifting weights and dreaming, and there he was on the [ ]
 
-### Chris Hemsworth Speaks Out After Thor’s [SPOILER] in ‘Avengers Doomsday’: ‘So Full of Gratitude and Love for All of You’
-Tue, 22 Dec 2026 17:12:26 +0000 — https://variety.com/2026/film/news/thor-death-chris-hemsworth-avengers-doomsday-1236982834/
+### Clint Eastwood s Career in Photos: From ‘Fistful of Dollars,‘ ’Dirty Harry and More
+Wed, 23 Dec 2026 02:16:42 +0000 — https://variety.com/lists/clint-eastwood-career-photos-fistful-of-dollars-dirty-harry/
 
-SPOILER ALERT: This article contains major spoilers for Avengers: Doomsday, now playing in theaters. Chris Hemsworth has spoken out after the record-breaking opening weekend of Avengers: Doomsday, which included the shocking death of his Norse hero Thor. He first debuted as the Marvel god in 2011 s Thor and reappeared in every Avengers movie and three [ ]
+Across eight decades, from the 1950s to the 2020s, Clint Eastwood who died Tuesday at the age of 96 played some of the most macho and memorable characters on screen. From The Man With No Name to Dirty Henry Callahan, Eastwood was one of the most enduring titans of cinema, having revolutionized the [ ]
 
-### ‘Godfather of AI’ Geoffrey Hinton on ‘Artificial,’ Sam Altman, Elon Musk and Why AI Must Stop Being a ‘Competition Between Sociopaths’
-Tue, 22 Dec 2026 17:00:00 +0000 — https://variety.com/2026/film/features/geoffrey-hinton-godfather-of-ai-artificial-sam-altman-elon-musk-1236982315/
+### Starz, MGM+, AMC+ and More Streamers Down to $1.99/Month With This Prime Video Deal
+Wed, 23 Dec 2026 02:01:09 +0000 — https://variety.com/2026/shopping/news/prime-video-digital-deals-week-starz-mgm-amc-deals-1236983356/
 
-This past weekend, Timothée Chalamet capped off his fourth “Saturday Night Live” hosting stint by delivering an impassioned plea. Flanked by his “Dune: Part Three” co-stars Jason Momoa and Anya-Taylor Joy, musical guest Charli XCX and the show’s cast, the 30-year-old said that while he’s “no expert” on AI, steps should be taken to prevent [ ]
+Just in time for the holiday break, Amazon is slashing prices on dozens of streaming services as part of Prime Video s annual Digital Deals Week, which runs from Dec. 22 through Jan. 2. The limited-time promotion offers savings of up to 82% on some of the platform s most popular add-on subscriptions, including AMC+, MGM+, Starz, [ ]
 
 ## The Hollywood Reporter
 
-### Taylor Sheridan Refuses to Attend His Own L.A. Premieres Over City s Corrupting Nature
-Tue, 22 Dec 2026 19:17:23 +0000 — https://www.hollywoodreporter.com/tv/tv-news/taylor-sheridan-interview-premieres-scripts-1236782419/
+### 12 International Series to Binge-Watch Over the Holidays
+Wed, 23 Dec 2026 09:00:00 +0000 — https://www.hollywoodreporter.com/lists/international-series-binge-watch-holidays-2026-2027/
 
-The 'Landman' and 'Tulsa King' creator says he avoids the "stupid red carpet thing" and explains how he can write a TV episode in just 12 hours.
+Enjoy some holiday downtime with this sampling of the best international series on streaming, including an ice-cold Nordic Noir, an anime epic, and an unclassifiable Spanish series from the 'La Bola Negra' duo.
 
-### Hoon Lee Didn t Have an Agent or Manager. Then He Got an Audition for East of Eden
-Tue, 22 Dec 2026 17:57:01 +0000 — https://www.hollywoodreporter.com/tv/tv-features/hoon-lee-east-of-eden-golden-globes-interview-1236782243/
+### Clint Eastwood Was the Rare Hollywood Bipartisan — Until He Wasn’t
+Wed, 23 Dec 2026 08:00:21 +0000 — https://www.hollywoodreporter.com/news/general-news/clint-eastwood-political-views-movies-democrat-republican-1236782999/
 
-The Golden Globe nominee was "in the woods alone" and trying to take charge of his career. He reflects on that period leading to the accolades coming his way for Netflix's acclaimed limited series.
+It can be easy to forget, but Eastwood managed to win the favor of Republicans and Democrats for decades. Then something changed.
 
-### Nobody Wants This Star Tovah Feldshuh Says Hollywood Pro-Israel Supporters Are on Right Side of History”
-Tue, 22 Dec 2026 17:52:36 +0000 — https://www.hollywoodreporter.com/news/general-news/nobody-wants-this-tovah-feldshuh-pro-israel-hollywood-1236782267/
+### Clint Eastwood Remembered by Hollywood Following His Death at 96: One of the Greatest Filmmakers and Stars of All Time
+Wed, 23 Dec 2026 05:09:00 +0000 — https://www.hollywoodreporter.com/movies/movie-news/clint-eastwood-dead-tributes-hollywood-reactions-1236782675/
 
-The stage and screen actor criticizes social media coverage of the ongoing Israeli-Palestinian conflict: “There are no limits on the stories one can weave.”
+The prolific actor and four-time Oscar-winning director died Tuesday.
 
-### The Year in Sports, Chapter and Verse
-Tue, 22 Dec 2026 17:30:00 +0000 — https://www.hollywoodreporter.com/news/general-news/the-year-in-sports-in-verse-1236778061/
+### Charli XCX on Sky Ferreira Songwriting Claims: Hurtful and Destructive
+Wed, 23 Dec 2026 04:38:09 +0000 — https://www.hollywoodreporter.com/music/music-industry-news/charli-xcx-sky-fereirra-claims-wuthering-heights-1236782803/
 
-In a tumultuous 2026, a select few got to touch all the bases, find the net, win the gold and cross the goal line. Lots happened without rhyme or reason
+"I take songwriting credits seriously and have always tried to be fair and thorough in these conversations," Charli wrote on Tuesday.
 
-### The Best Red Carpet Looks of 2026
-Tue, 22 Dec 2026 17:30:00 +0000 — https://www.hollywoodreporter.com/lifestyle/style/hollywood-best-red-carpet-looks-2026-1236777421/
+### Steven Spielberg Pays Tribute to My Pal Clint Eastwood: He Made Some of the Best Movies of the Past 55 Years
+Wed, 23 Dec 2026 03:37:13 +0000 — https://www.hollywoodreporter.com/movies/movie-news/steven-spielberg-remembers-clint-eastwood-tribute-1236782792/
 
-From Zendaya’s method dressing to Robert Pattinson’s Bond-worthy duds, THR’s fashion czar picks the sartorial standouts of the year.
+The pair produced the Oscar-nominated World War II dramas ‘Flags of Our Fathers’ and ‘Letters From Iwo Jima.’
 
-### Jay-Z s Daughter Rumi Carter Narrates Super Bowl Halftime Show Trailer
-Tue, 22 Dec 2026 17:29:22 +0000 — https://www.hollywoodreporter.com/music/music-news/jay-z-super-bowl-show-trailer-daughter-rumi-carter-1236782263/
+### Clint Eastwood s 15 Most Memorable Films
+Wed, 23 Dec 2026 03:06:46 +0000 — https://www.hollywoodreporter.com/lists/clint-eastwood-most-memorable-films/
 
-"How far is it from Marcy Projects to the world's biggest stage? Depends on who you ask," Rumi says in the trailer that dropped Monday night.
+'The Good, the Bad and the Ugly,' 'Unforgiven' and 'Million Dollar Baby' are among the best films of the actor-director-producer's career.
 
-### The Black Film Critics Circle Names The Odyssey Best Film of 2026
-Tue, 22 Dec 2026 17:00:00 +0000 — https://www.hollywoodreporter.com/movies/movie-news/2026-black-film-critics-circle-awards-winners-1236781766/
+### Justin Timberlake Says He Felt Like a Piece of S*** After DWI Arrest: I Need Help
+Wed, 23 Dec 2026 02:00:00 +0000 — https://www.hollywoodreporter.com/music/film-tv-music-news/justin-timberlake-palmer-bar-photos-dwi-arrest-docuseries-1236777945/
 
-The Christopher Nolan epic leads with five awards, including best ensemble performance.
+In the fourth and final episode of his Apple TV docuseries, the singer traces how unresolved childhood trauma led to alcohol abuse and taking a step back to focus on healing and his family.
 
-### ‘I Play Rocky’ Star Anthony Ippolito to Receive Breakthrough Performance Award at Palm Springs Film Fest
-Tue, 22 Dec 2026 17:00:00 +0000 — https://www.hollywoodreporter.com/movies/movie-news/i-play-rocky-anthony-ippolito-palm-springs-award-1236781706/
+### Clint Eastwood, Rugged and Revered Hero of Hollywood, Dies at 96
+Wed, 23 Dec 2026 01:43:56 +0000 — https://www.hollywoodreporter.com/movies/movie-news/clint-eastwood-dead-unforgiven-dirty-harry-1236782665/
 
-The actor stars as Sylvester Stallone in the film that tells the true story of how 'Rocky' became the ultimate underdog movie at the Oscars 50 years ago.
+The four-time Oscar winner played Harry Callahan, the Man With No Name and Josey Wales and directed ‘Play Misty for Me,’ ‘Mystic River,’ ‘Unforgiven’ and ‘Million Dollar Baby.’
 
-### The 42 Most Powerful People in Podcasting
-Tue, 22 Dec 2026 16:30:00 +0000 — https://www.hollywoodreporter.com/lists/most-powerful-people-podcasting-2026/
+### Domestic Box Office Crosses $10B in First Since 2019
+Wed, 23 Dec 2026 00:16:57 +0000 — https://www.hollywoodreporter.com/movies/movie-news/domestic-2026-box-office-10-billion-spider-man-doomsday-1236782584/
 
-Meet the creators, execs and agents transforming the podcasting landscape and ushering in the next phase of audio (namely: video).
+'Spider-Man: Brand New Day,' 'The Odyssey' and 'Avengers: Doomsday' were among the year's top performers.
 
-### How Soccer Legend Gary Lineker Scored a Podcasting Empire
-Tue, 22 Dec 2026 16:30:00 +0000 — https://www.hollywoodreporter.com/business/digital/the-rest-is-history-goalhanger-podcast-gary-lineker-uk-show-1236757075/
+### Prime Video s Digital Deals Week Drops Prices on Dozens of Streaming Subscriptions
+Tue, 22 Dec 2026 23:25:28 +0000 — https://www.hollywoodreporter.com/lifestyle/shopping/prime-video-digital-deals-week-2026-27-streaming-discounts-1236782596/
 
-Anchored by “The Rest Is History” and “The Rest is Politics,” the canny footballer behind one of Britain’s fastest growing companies takes aim at U.S. listeners.
+Save big on monthly and yearly subscriptions to Starz, CNN All Access, Fox Nation, MGM+, AMC+ and more.
 
 ## Deadline
 
-### Baywatch Gets Early Premiere Following Fox NFL Doubleheader
-Tue, 22 Dec 2026 20:00:00 +0000 — https://deadline.com/2026/12/baywatch-early-premiere-fox-nfl-doubleheader-1237256752/
+### Netflix Greenlights German Version Of Got Talent Recruits Former America s Got Talent Judge Heidi Klum
+Wed, 23 Dec 2026 11:45:00 +0000 — https://deadline.com/2026/12/netflix-germanys-got-talent-heidi-klum-agt-fremantle-1237257208/
 
-Baywatch, Fox s anticipated upcoming reboot, is getting a special preview on Sunday, Jan. 3 immediately following the Fox NFL doubleheader. It will air at 8 p.m. ET/live to all time zones following the game and The OT on Fox and Fox One, next day on Hulu. Check out a new promo below. Baywatch will have [ ]
+EXCLUSIVE: Netflix has confirmed that Heidi Klum will be a judge on the German version of Got Talent, which it has picked up from local network RTL after almost 20 years. The streamer is now openly recruiting contestants for the next series, which will be shown across Germany, Austria and Switzerland next year. More judges [ ]
 
-### CNN Renews Have I Got News For You For Sixth Season
-Tue, 22 Dec 2026 19:50:20 +0000 — https://deadline.com/2026/12/cnn-renews-have-i-got-news-for-you-1237256776/
+### The Owl Screenwriting Workshop Sets 2027 Participants Mentors
+Wed, 23 Dec 2026 11:14:15 +0000 — https://deadline.com/2026/12/the-owl-screenwriting-workshop-2027-participants-1237257222/
 
-CNN has renewed Have I Got News For You for a sixth season, with the series returning on Jan. 30 for an expanded run of 20 new episodes. The network is bringing its traditional spring and fall seasons together for the single extended run this year. The 9 p.m. ET Saturday night show, hosted by [ ]
+EXCLUSIVE: The Athens Film Office and The Black List have named the ten writers and projects selected for the 2027 edition of The Owl Screenwriting Workshop. Scroll down to see the projects. The 2027 workshop will run from January 12 to 15 in Athens, Greece. The workshop is now in its fifth year. The partnership [ ]
 
-### ‘Ink’: Read The Screenplay For Danny Boyle’s Film About Rupert Murdoch And The Rise Of The British Tabloid Empire
-Tue, 22 Dec 2026 18:45:00 +0000 — https://deadline.com/2026/12/ink-script-read-the-screenplay-james-graham-1237255920/
+### Clint Eastwood Appreciation: Why His Final Film Was One Of His Best
+Wed, 23 Dec 2026 05:19:43 +0000 — https://deadline.com/2026/12/clint-eastwood-appreciation-his-final-film-one-of-his-best-1237257133/
 
-Deadline’s Read the Screenplay series spotlighting the year’s most talked-about scripts continues with Netflix’s Ink, directed by Oscar winner Danny Boyle and written by James Graham, who adapted the screenplay from his Olivier- and Tony Award-winning play. Set in November 1969, the film follows the unlikely partnership between a young Rupert Murdoch (Guy Pearce) and [ ]
+It was just a little over two years ago, on October 28, 2024, when I wrote the following headline for my Deadline review of Clint Eastwood s latest directorial achievement, Juror #2: If This Riveting Courtroom Drama Becomes Clint Eastwood’s Final Film Then He Is Finishing On Top . Sadly I was prophetic. Juror #2 did turn [ ]
 
-### In Oscar-Shortlisted ‘Listen,’ A Sound Recordist Captures The Astonishing Beauty Of Nature
-Tue, 22 Dec 2026 18:17:53 +0000 — https://deadline.com/2026/12/listen-documentary-interview-taliesin-black-brown-hank-lentfer-1237256214/
+### Avengers: Doomsday $355M+ Promo Campaign Sets Record, Surpassing Spider-Man: Brand New Day
+Wed, 23 Dec 2026 05:02:17 +0000 — https://deadline.com/2026/12/avengers-doomsday-marketing-campaign-record-1237255848/
 
-Hank Lentfer’s backyard thrums with a wild chorus. The author and sound recordist shares a cabin with his wife alongside a stream in Gustavus, Alaska, where untamed country extends as far as the eye can see, and the ear can hear. Most spring mornings, he writes, “I m up before dawn, parabolic dish in hand, recording [ ]
+Cut back to late July 2024 in Hall H at San Diego Comic-Con. As Disney executives watched the mic drop unveiling of Iron Man thespian Robert Downey, Jr. as Avengers: Doomsday main baddie, Victor Von Doom, it became immediately apparent that the stakes for this Marvel Cinematic Universe tentpole would be more epic than any [ ]
 
-### Netflix s World Cup Deal Gets A Bipartisan Congressional Red Card: A Streaming Paywall Would Hit American Soccer Fans In The Pocket
-Tue, 22 Dec 2026 17:58:27 +0000 — https://deadline.com/2026/12/netflix-world-cup-deal-streaming-paywall-congress-1237255343/
+### Chris Hemsworth Reflects On Playing Thor Amid Avengers: Doomsday s Box Office Success: It Has Been An Absolute Honor And A Privilege
+Wed, 23 Dec 2026 03:21:27 +0000 — https://deadline.com/2026/12/chris-hemsworth-thor-avengers-doomsdays-box-office-success-1237257060/
 
-EXCLUSIVE: A posse of Democrats and Republicans have banded together to call offside on Netflix s $3.5 billion deal with FIFA for the U.S. rights to the next two World Cups. With language that is similar to comments by the Lachlan Murdoch-captained Fox after the 2026 tournament broadcaster came up short last week in its bid [ ]
+Chris Hemsworth is expressing his gratitude after Avengers: Doomsday s box-office success. The actor reprised his role of Thor and reflected on playing the superhero across the Marvel Cinematic Universe over the years. Just wanted to say a massive thank you from the bottom of my heart, with my entire soul and being, Hemsworth said. Thank you for [ ]
 
-### ‘Jumanji: Open World’ Review: This Dull Fantasy Franchise Reboot Threequel Must Have Seemed Like A Good Idea At The Time…
-Tue, 22 Dec 2026 17:30:00 +0000 — https://deadline.com/2026/12/jumanji-open-world-review-franchise-reboot-threequel-1237256603/
+### Hollywood Mourns Clint Eastwood: Tributes From Steven Spielberg, Hilary Swank, Morgan Freeman, Arnold Schwarzenegger More
+Wed, 23 Dec 2026 02:50:33 +0000 — https://deadline.com/2026/12/hollywood-reactions-clint-eastwood-dead-tributes-1237257090/
 
-The original Jumanji arrived in 1995, at the peak of Hollywood’s imperial Robin Williams phase. His manic man-boy energy was, for once, a good fit with the material, playing Alan Parrish, a kid who gets spirited away into a spooky board game for 26 years. When he is finally released, the jungle-themed contents of the [ ]
+Hollywood has lost one of its shining stars with the news of Clint Eastwood s death at 96. It is with deepest sorrow that today we announce the death of Clint Eastwood of natural causes at age 96, a rep for Eastwood said in a statement. He passed away peacefully at his ranch in Carmel, California, [ ]
 
-### AMC s Leawood Lionsgate Win Rights To Gerard Butler Action Pic Empire City Marking Leawood s First Acquisition An Intriguing Model
-Tue, 22 Dec 2026 17:15:00 +0000 — https://deadline.com/2026/12/gerard-butler-movie-empire-city-sells-amc-leawood-lionsgate-1237256472/
+### Daniel Radcliffe Shuts Down Harry Potter Return In Cursed Child : I Just Don t Have The Desire
+Wed, 23 Dec 2026 02:18:47 +0000 — https://deadline.com/2026/12/daniel-radcliffe-harry-potter-return-cursed-child-1237257044/
 
-EXCLUSIVE: A big indie film deal is almost done just before the holiday as we can reveal that AMC s new distribution label Leawood Films and Lionsgate have come out victorious in the multi-buyer battle for U.S. rights to the Gerard Butler and Hayley Atwell action movie Empire City. The groundbreaking deal, which is in its [ ]
+Daniel Radcliffe doesn t have the desire to reprise his role as Harry Potter in Harry Potter and the Cursed Child, unlike some of his co-stars. The question came up as his former co-stars, Rupert Grint and Tom Felton, reprise their roles in the Broadway production. No, I’m good, Radcliffe said on Sam Roberts Show. Very, very happy [ ]
 
-### Tom Cruise s Digger Finally Arriving In Homes Before End Of 2026
-Tue, 22 Dec 2026 16:53:55 +0000 — https://deadline.com/2026/12/digger-home-releae-date-1237256592/
+### Clint Eastwood Dies: Oscar-Winning Hollywood Icon Behind Dirty Harry, Spaghetti Westerns The Directorial Masterpiece Unforgiven Was 96
+Wed, 23 Dec 2026 01:49:00 +0000 — https://deadline.com/2026/12/clint-eastwood-dead-age-96-1237257065/
 
-Warner Bros/Legendary s misfire, Digger, will finally be available to rent or purchase in homes digitally on Dec. 29, 88 days after the Tom Cruise-starring environmental political satire played in theaters. The pic directed by Oscar winner Alejandro G. Iñárritu will be available to purchase on 4K, UHD, Blu-ray and DVD on April 13. Digger will [ ]
+Clint Eastwood, who rose from uncredited acting roles in schlocky 1950s sci-fi drive-in fare like Revenge of the Creature and Tarantula to Spaghetti Westerns and Dirty Harry films to become one of the rare Hollywood actor-directors worthy of the word iconic, died today. He was 96-years-old. The acclaimed Unforgiven director and star passed away peacefully [ ]
 
-### Revealed: Lionsgate Used AI Dubbing To Retune Michael After Third Act Was Junked
-Tue, 22 Dec 2026 16:20:00 +0000 — https://deadline.com/2026/12/lionsgate-ai-dubbing-michael-third-act-junked-1237255585/
+### Taylor Sheridan Says Hollywood Has A Corrupting, Superficial Nature The Reason He Won t Attend Premieres In Los Angeles
+Wed, 23 Dec 2026 01:00:13 +0000 — https://deadline.com/2026/12/taylor-sheridan-hollywood-corrupting-superficial-premieres-los-angeles-1237257028/
 
-EXCLUSIVE: Michael Jackson’s voice defied modern auto-tuning techniques, but the biopic about the King of Pop relied on a tech tweak that has gone unnoticed — until now. Deadline can reveal that Lionsgate used AI dubbing on Michael after the third act of the $1 billion hit had to be junked because it referenced child [ ]
+Taylor Sheridan is a Hollywood staple, creating some of Paramount s most popular shows, but you won t catch him at a premiere in that town. The creator, writer, producer, and director of shows like Yellowstone, Mayor of Kingstown, Lioness, Landman, and The Madison recently explained why he refuses to attend premieres. I won’t do premieres in that [ ]
 
-### Ted Parenthood Star Max Burkholder Leads Pilot Dramedy Before The Drugs Kick In
-Tue, 22 Dec 2026 16:12:00 +0000 — https://deadline.com/2026/12/ted-parenthood-max-burkholder-pilot-before-drugs-kick-in-1237256071/
+### U.S. Box Office Crosses $10B For The First Time Since 2019
+Wed, 23 Dec 2026 00:20:00 +0000 — https://deadline.com/2026/12/box-office-2026-10-billion-doomsday-dune-3-1237255321/
 
-EXCLUSIVE: Max Burkholder (Ted series) is set to star in Before The Drugs Kick In, a half-hour comedy-drama pilot written and executive-produced by Mike Lemme, based on his one-woman show that premiered at the 2023 Edinburgh Fringe Festival. Directed and executive-produced by Jen Stafford, the independent pilot, produced by Next Door Pictures, has completed post-production [ ]
+UPDATE: The U.S. and Canada box office officially reached $10 billion on Tuesday, December 22, a feat not seen since 2019. According to Rentrak, Monday s box office stood at $9,993,647,215, just $6,352,785 shy of the milestone. A day later, propelled by the highly anticipated releases of Avengers: Doomsday and Dune: Part Three, the $10B mark [ ]
 
-### Doomsday Ties With Brand New Day As 2nd Fastest To Cross $1B WW; Posts Record U.S. $47M+ Monday Box Office
-Tue, 22 Dec 2026 16:03:10 +0000 — https://deadline.com/2026/12/box-office-avengers-doomsday-billion-monday-record-1237256529/
+### Doc Talk Podcast At IDFA: Encounters With ‘A Fox Under A Pink Moon’ Artistic Director Isabel Arrate Fernandez
+Wed, 23 Dec 2026 00:14:27 +0000 — https://deadline.com/2026/12/doc-talk-podcast-idfa-fox-under-a-pink-moon-1237256955/
 
-EXCLUSIVE, updated: In a contest of Marvel tying with Marvel, Avengers: Doomsday crossed $1 billion worldwide on Monday, making it the second-fastest movie to pull that off alongside Sony/Marvel s Spider-Man: Brand New Day. Both movies crossed the $1B mark in six days (versus 2019 s Avengers: Endgame which opened to $1.22B in five days; essentially its [ ]
+For young artist Soraya Akhlaghi, drawing and sculpting became a way to process extremely painful experiences. Married at 14 and beaten by her husband, she could escape into an inner world populated by creatures of her own imagination and design. Foxes, clowns, bird-like figures, expressive masks – her works of art alternately convey despair and [ ]
 
-### OWN To Premiere ‘The Lorraine’ On MLK Jr. Day Weekend, Documentary About Historic Motel Where Civil Rights Leader Was Slain
-Tue, 22 Dec 2026 16:00:00 +0000 — https://deadline.com/2026/12/the-lorraine-own-premiere-1237254102/
+### Everything We Know About ‘The Pitt’ Season 3 So Far
+Tue, 22 Dec 2026 22:55:37 +0000 — https://deadline.com/feature/the-pitt-season-3-news-updates-everything-we-know-1236928731/
 
-EXCLUSIVE: OWN has announced a Martin Luther King Jr. Day weekend premiere for The Lorraine, a documentary about the motel in Memphis, TN where MLK Jr. spent his final days. Oscar nominee Sam Pollard directed the film, which explores not just the devastating assassination of Dr. King at the Lorraine on April 4, 1968, but [ ]
+The Pitt will be back for more medical mysteries and emergencies to solve. HBO renewed the drama series for a third season ahead of the premiere of season 2, which ran from January to April over 15 episodes. Season 3 has a rough production timeline in place as well as the setting for the eight-plus [ ]
 
 ## befores & afters
+
+### Making that crazy Evely oner in Supergirl
+Wed, 23 Dec 2026 10:26:05 +0000 — https://beforesandafters.com/2026/12/23/making-that-crazy-evely-oner-in-supergirl/
+
+A new podcast with Digital Domain. Today on the befores afters podcast, we’re chatting about Supergirl with Digital Domain visual effects supervisor Michael Melchiorre. We discuss DD s work on sequences in Evely. This includes that crazy oner involving Kara and Lobo Michael mentions a 70-plus page Google doc that helped the team work through the plates, re-times and VFX work in the oner. We also talk about environment builds, wire work, flying and CG hair sims. One quick note, Michael discusses some CG tanks in the scene these were ILM assets that DD took and built upon. Listen in, above. The post Making that crazy Evely oner in Supergirl appeared first on befores & afters .
+
+### Watch this VFX reel for Project Hail Mary
+Tue, 22 Dec 2026 22:58:45 +0000 — https://beforesandafters.com/2026/12/23/watch-this-vfx-reel-for-project-hail-mary/
+
+The post Watch this VFX reel for Project Hail Mary appeared first on befores & afters .
 
 ### Looking back at the art and tech of The Lord of the Rings
 Tue, 22 Dec 2026 04:13:06 +0000 — https://beforesandafters.com/2026/12/22/looking-back-at-the-art-and-tech-of-the-lord-of-the-rings/
 
 A roundtable video chat with key Wētā FX crew members recorded at Wētā FX to mark the 25th anniversary of The Lord of the Rings trilogy. A few weeks ago I visited Wētā FX to record a huge number of interviews for a behind the scenes look at The Lord of the Rings trilogy, on its 25th anniversary. This roundtable with several members of the team goes back in time on the technology, artistry and aura of that era at the studio. Here s who is featured in the video: Christian Rivers (lead storyboard artist/previsualization supervisor) Matt Aitken (then digital models supervisor, now head of VFX) Guy Williams (then pre-pro shading supervisor/3D visual effects sequence supervisor, now senior VFX supervisor) Wayne Stables (then 3D supervisor, now VFX supervisor) Keep an eye out for the special in-depth befores afters magazine in print and digital celebrating 25 years of The Lord of the Rings. Subscribe to digital here. The post Looking back at the art and tech of The Lord of the Rings appeared first on befores & afters .
 
-### Here s how actual footage from ‘Rocky’ was used in ‘I Play Rocky’
-Mon, 21 Dec 2026 11:28:21 +0000 — https://beforesandafters.com/2026/12/21/heres-how-actual-footage-from-rocky-was-used-in-i-play-rocky/
-
-Behind Phosphene’s seamless work in incorporating original footage from the 1976 movie into this new making of film (including the orange thrown at Rocky). Directed by Peter Farrelly, I Play Rocky tells the true story behind the making of the 1976 film Rocky , following a young Sylvester Stallone (Anthony Ippolito) as he struggles to establish himself as an actor and screenwriter in Hollywood. After writing a screenplay about an underdog boxer given an unlikely shot at the heavyweight championship, Stallone becomes determined not only to sell the story but to play its central character himself. Despite mounting financial pressures and studio resistance, he refuses to relinquish the role, betting everything on his belief that he can bring Rocky Balboa to life. Bringing the story to life also meant revisiting some of the most recognizable moments from the original Rocky . Farrelly and his filmmaking team painstakingly recreated key sequences, from the boxing match with Apollo Creed to Rocky s encounters around Philadelphia, using a combination of carefully staged live-action photography and visual effects. In some particularly ambitious sequences, actors were composited into scenes taken directly from the original Rocky negative, with New York-based visual effects studio Phosphene seamlessly integrating the new performances into the existing footage. Here at befores & afters , we take an exclusive look at how Phosphene achieved that work, alongside special clips from the film. 
-
 ## IndieWire
+
+### Nocturne Bosses and Stephen Graham Break Down the Season 1 Finale: From Jurek s Ultimate Fate to Jonah s Touching Reunion
+Wed, 23 Dec 2026 08:00:00 +0000 — https://www.indiewire.com/news/general-news/nocturne-finale-stephen-graham-ending-did-jurek-die-1235238577/
+
+The Apple TV series wraps things up in a hail of bullets, but how confident are we that Fairhaven's favorite serial killer won't return?
+
+### Clint Eastwood Dies: Steven Spielberg, Arnold Schwarzenegger, James Gunn, and Viola Davis Honor Screen Legend
+Wed, 23 Dec 2026 03:19:42 +0000 — https://www.indiewire.com/news/breaking-news/clint-eastwood-dies-steven-spielberg-arnold-schwarzenegger-viola-davis-reactions-1235238790/
+
+Mario Lopez, Gary Sinise, and others reflect on the legacy of the "Unforgiven" and "Dirty Harry" star.
+
+### Clint Eastwood, Acting Icon and Oscar-Winning Director, Dead at 96
+Wed, 23 Dec 2026 01:46:45 +0000 — https://www.indiewire.com/features/general/clint-eastwood-dead-1202230895/
+
+From acting in "A Fistful of Dollars" to directing "Million Dollar Baby," Clint Eastwood had an unparalleled career that lasted nearly seven decades.
+
+### Movies Are Back: Domestic Box Office Tops $10 Billion for First Time Since COVID
+Wed, 23 Dec 2026 00:10:23 +0000 — https://www.indiewire.com/news/box-office/domestic-box-office-surpasses-10-billion-since-2019-1235236396/
+
+This time a year ago, many doubted the theatrical business would ever get back to these levels.
+
+### Artificial Screenwriter Simon Rich on AI: We Can t Stop the Storm. The Storm s Already Here
+Tue, 22 Dec 2026 22:53:54 +0000 — https://www.indiewire.com/awards/consider-this/artificial-screenwriter-simon-rich-compares-oppenheimer-1235238745/
+
+“I really view the film as a period piece like ‘Oppenheimer,’" the Best Original Screenplay contender told IndieWire. "[It's] about the origin story of a powerful technology and our path to losing control over it."
 
 ### Is Harry Potter Arriving Just as TV Is Getting Over Its Big-Screen Identity Crisis?
 Tue, 22 Dec 2026 19:30:00 +0000 — https://www.indiewire.com/features/commentary/harry-potter-premiere-tv-movie-crisis-mcu-rings-of-power-1235238063/
@@ -215,132 +245,107 @@ Tue, 22 Dec 2026 15:30:00 +0000 — https://www.indiewire.com/news/box-office/ci
 
 The Strength of Theatrical Exhibition report for 2026 found Gen Z, loyalty programs, and depth among movies outside the Top 20 all helped drive box office success.
 
-### Forget the Full Orchestra: How the Wicker Score Found Magic in Recorders
-Tue, 22 Dec 2026 15:00:00 +0000 — https://www.indiewire.com/features/craft/wicker-score-recorders-otherworldly-effect-1235237844/
-
-Composer Anna Meredith tells IndieWire about pushing an experimentally simple score to sound like the strangely magical world of "Wicker."
-
-### Jumanji: Open World Review: It s Game Over for This Creatively Uninspired Action-Comedy Series
-Tue, 22 Dec 2026 14:00:00 +0000 — https://www.indiewire.com/criticism/movies/jumanji-open-world-movie-review-1235238570/
-
-Seven years after its last installment, the "Jumanji" franchise returns for a lighthearted but limp final adventure.
-
-### The Dune: Part Three Opening Battle Required the Largest LED Wall Ever Built to Bring Icelandic Beaches to a Budapest Backlot
-Mon, 21 Dec 2026 23:02:28 +0000 — https://www.indiewire.com/features/podcast/dune-3-inside-opening-battle-1235237924/
-
-Inside the largest and most technically complicated action sequence in Denis Villeneuve’s “Dune” trilogy.
-
-### Sophie Okonedo on Her Banner Year with Mouse and Clarissa, and Why She s More Discerning Than Ever
-Mon, 21 Dec 2026 20:30:00 +0000 — https://www.indiewire.com/awards/consider-this/sophie-okonedo-mouse-clarissa-interview-1235238377/
-
-The veteran British theater actress launched Neon's "Clarissa" at Cannes, then saw IFC's "Mouse" win Best Supporting Actress from the New York Film Critics Circle. An Oscar nomination could follow.
-
-### No, Frank Ocean Is Not Releasing an A24 Movie to Theaters on Christmas
-Mon, 21 Dec 2026 20:11:06 +0000 — https://www.indiewire.com/news/general-news/frank-ocean-movie-not-surprise-dropping-a24-rumors-1235238475/
-
-Fans went wild with speculation after AMC Theatres posted a listing for "Untitled A24 (12/25/26)," but the real movie being screened is no mystery at all.
-
 ## The Wrap
 
-### Fox Bets on Baywatch With Early Series Premiere After NFL Doubleheader
-Tue, 22 Dec 2026 20:00:00 +0000 — https://www.thewrap.com/creative-content/tv-shows/fox-baywatch-series-premiere-early-after-nfl-doubleheader/
+### Clint Eastwood Deconstructed Heroic Male Archetypes Appreciation
+Wed, 23 Dec 2026 04:40:11 +0000 — https://www.thewrap.com/creative-content/movies/clint-eastwood-hollywood-legacy-unpacked-appreciation/
 
-You ll be able to watch Baywatch even sooner than you thought, as Fox is betting on the reboot with a special advanced premiere three days ahead of schedule. The series will now debut on Sunday, Jan. 3, following the NFL doubleheader and The OT on Fox and Fox One. This first episode will even air twice that night with an encore, before hitting Hulu the next day. The Baywatch premiere will then re-air in its regularly scheduled timeslot on Wednesday, Jan. 6, after The Masked Singer Season 15 premiere. The network celebrated the news on Tuesday with a new teaser. Fox s all-new Baywatch finds wild-child legacy character Hobie Buchannon (Stephen Amell) serving as a Baywatch Captain, following in the footsteps of his legendary father, Mitch, leading a new generation of lifeguards to the Southern California coast, where high-stakes rescues collide with attraction, friendship, family and responsibility, per the logline. Hobie’s world is turned upside down when his daughter Charlie Vale (Jessica Belkin) shows up on his doorstep eager to carry on the Buchannon family legacy. Amell and Belkin will be joined by castmates Hassie Harrison, Shay Mitchell, Thaddeus LaGrone, Noah Beck and Brooks Nader, along with Livvy Dunne and David Chokachi. Co-produced by Fox Entertainment and Fremantle, Matt Nix serves as showrunner and executive producer, with fellow EPs Michael Berk, Greg Bonann, Doug Schwartz, Dante Di Loreto, Mike Horowitz and McG, who also directed the series premiere. One of the m
+Clint Eastwood’s death felt both inevitable and like an impossibility. Yes, he was 96 and had finally slowed down (his last film, as a director, was in 2024 and his family had said that he had finally retired). But Eastwood had worked for so long and so steadily that it felt like he would be doing it forever. Until there weren’t movies anymore, maybe. And he has left behind a staggering body of work, both as a performer and filmmaker, that will be remembered. Maybe until there aren’t movies anymore. In fact, he was such a part of popular culture – endlessly imitated, parodied and paid homage – and his skills as both an actor and filmmaker so pronounced, that it was easy to overlook some of the more troubling aspects of his personal life, including his messy relationship with Sondra Locke, which led to a widely read tell-all book, or his bizarre 2012 appearance at the Republican National Convention. This is a man whose visage once graced a hotel at Disneyland Paris . Talk about iconic. Eastwood, before he became a legend, was born on May 31, 1930, in San Francisco, Calif. (Years later, he would portray a hardened San Francisco detective on the hunt for a Zodiac killer-like madman in “Dirty Harry.”) He was descended from William Bradford , a Mayflower passenger , which made him the 12th generation of his family born in North America. In the early 1950s, he was drafted into the Korean War. According to a 2002 biography, he was aboard a bomber that ran out of fuel and crashed not
 
-### Harry Potter Star Paapa Essiedu Believes Alan Rickman s Snape and His Can Exist Alongside One Another
-Tue, 22 Dec 2026 19:56:30 +0000 — https://www.thewrap.com/creative-content/tv-shows/harry-potter-paapa-essiedu-alan-rickman-snape-performances/
+### The Best Blu-Rays of 2026
+Wed, 23 Dec 2026 03:15:00 +0000 — https://www.thewrap.com/creative-content/movies/best-new-blurays-dvds-2026/
 
-Harry Potter star Paapa Essiedu isn t trying to replicate Alan Rickman with his Professor Snape performance in HBO s new series adaptation. While talking to Entertainment Tonight, Essiedu was asked about Rickman s iconic performance as the Hogwarts potions master and how he was going into the role. He explained that he was doing his own thing, but assured fans that both takes on Snape could exist alongside one another. It s not really about trying to emulate or take away from what they ve done because what they ve done speaks for itself and it will exist alongside whatever we create, Essiedu said. It s not going to be deleted. It s like Wow, there s just more?' Paapa Essiedu is bringing his own magic to Severus Snape, following in the footsteps of the late Alan Rickman, who made the iconic role his own. 'Harry Potter and the Philosopher’s Stone' premieres Dec. 25 on HBO. pic.twitter.com/43LpAJxQgA &mdash; Entertainment Tonight (@etnow) December 22, 2026 He added: So for me it s just about, okay I don t have to really focus too much about being different because I am different. There s no way I could be Alan, and there s no way I would want to, or anyone else would want me to, do you know what I mean? But no one else can do what I want to do either. Essiedu was cast in the HBO series back in 2024. And, in an interview with the Times of London back in May, the actor revealed that he received racist death threats online after word of his casting broke in the press. “It really ma
+We’re not prone to hyperbole, especially about a format that still feels incredibly niche. But 2026 really did feel like the best year for physical media, potentially ever. There were so many smaller, boutique labels dedicated to bringing the greatest unsung gems to the forefront of the conversation, while major studios like Disney, Sony, Paramount and Universal released a fair number of catalog titles alongside the glittery editions of new releases. It was extremely hard to whittle down our list to 10-ish releases to highlight. There are so many other great releases from this year that we encourage you to shop around and look for sales (there’s always a good Kino Lorber or Arrow half-off sale going on somewhere ). These boutique labels have great taste. Even if you’ve never heard of some of these movies, they’re still worth a blind buy. And if it takes you six months to watch one, don’t worry. Some streaming service won’t remove it without telling you. It’s in your library. Forever. Warner Bros. 10 Toy Robot Video Releases (Various) Seemingly out of nowhere, one of the best home video labels sprang up and quickly became a favorite. Toy Robot Video, a subsidiary of Arrow (and part of the larger MVD constellation of imprints that also includes 88 Films and MVD Rewind), released a handful of must-have titles in its first year on the scene. Among them were a 4K version of Masters of the Universe (seemingly timed to Amazon’s big theatrical movie), the superior sequel Guyver: Dark
 
-### Trump Accuses New York Times of Publishing ‘Exact Opposite of the TRUTH’ in New Social Media Rant
-Tue, 22 Dec 2026 19:31:12 +0000 — https://www.thewrap.com/media-platforms/journalism/trump-attacks-new-york-times-truth-social-iran-war/
+### Clint Eastwood’s Life in Photos: From Western Star to Oscar-Winning Director Gallery
+Wed, 23 Dec 2026 03:12:03 +0000 — https://www.thewrap.com/culture-lifestyle/culture/clint-eastwood-dead-life-in-photos-actor-director/
 
-President Donald Trump unleashed another Truth Social rant targeting The New York Times on Tuesday, this time claiming the media outlet publishes the exact opposite of the TRUTH. Earlier Tuesday, The New York Times released a year-end analysis of the Trump administration s foreign policy, titled Trump Bet on Quick Victories Abroad. Instead, He Was Repeatedly Surprised . The article said that the president ends the year stuck in hot and cold conflicts around the globe, his expectations of quick wins shattered. It also said that he underestimated Iran, adding that his demonstrations of overwhelming American force backfired. Safe to say, Trump saw the article and was not pleased. The president took to Truth Social to unleash a rant of more than 500 words against the news outlet. The New York Times wrote another article trying to disparage my many Victories like Greenland, which is effectively a purchase for ZERO Dollars instead of the 10 Trillion Dollars which some say it’s worth or, Venezuela, which was a Complete and Total Victory, and which War has been paid for itself twenty times over, but they disparage in the sense that I say Iran would be as easy as Venezuela, which is not true, he wrote. The New York Times wrote another article trying to disparage my many Victories like Greenland, which is effectively a purchase for ZERO Dollars instead of the 10 Trillion Dollars which some say it’s worth or, Venezuela, which was a Complete and Total Victory, and which War has… pic.twit
+Clint Eastwood, the Hollywood legend whose career spanned seven decades as both an actor and acclaimed director, died Tuesday at the age of 96. The steely-eyed actor leaves behind a prolific legacy, filled with immense success across film and TV. He died at his home in Carmel, California, due to natural causes, per a family spokesperson. Eastwood found early fame on the small screen in the western “Rawhide” before carving out his taciturn big-screen identity as the Man With No Name, a gunslinger in director Sergio Leone’s spaghetti western trilogy that began with “A Fistful of Dollars” in 1964 and concluded with 1966 s “The Good, The Bad and the Ugly.” From there, he turned that box office success into a number of memorable roles, including 1968’s “Hang ‘Em Hight.” Eastwood’s impressive run continued with hits like “Dirty Harry,” “The Beguiled,” “High Plains Drifter” and “The Outlaw Josey Wales.” The industry legend was a constant figure throughout his seven decades in the business, moving behind the camera in 1971, directing the psychological thriller “Play Misty for Me.” He would go on to direct 40 theatrical feature films over five decades, winning the Best Director Oscar twice for 1992 s Unforgiven and 2004 s Million Dollar Baby. Take a journey through just some of Clint Eastwood s many milestones and achievements in the photo gallery, below: (Photo by Silver Screen Collection/Getty Images) American actor Clint Eastwood, circa 1955. (Photo by Silver Screen Collection/Gett
 
-### Soccer Star Diego Maradona’s Medical Team Found Criminally Responsible for His 2020 Death
-Tue, 22 Dec 2026 19:16:37 +0000 — https://www.thewrap.com/culture-lifestyle/sports/soccer-star-diego-maradona-medical-team-found-criminally-responsible-death/
+### Clint Eastwood Remembered by Hollywood as a ‘Maverick’ and an ‘American Icon’
+Wed, 23 Dec 2026 02:34:02 +0000 — https://www.thewrap.com/creative-content/movies/clint-eastwood-dead-hollywood-tributes/
 
-Six members of soccer star Diego Maradona’s medical team have been found criminally responsible for his 2020 death by an Argentine court. The medical professionals had been accused of failing to administer proper medical care for the legendary player and manager after he recovered from a minor brain surgery. He died Nov. 25, 2020 at the age of 60 from heart failure and acute pulmonary edema. Per The Athletic , neurosurgeon Leopoldo Luque, psychiatrist Agustina Cosachov and Nancy Forlini, a home-care coordinator, were each found guilty of “homicidio con dolo eventual,” which means “homicide with indirect intent.” They were sentenced to between eight and 10 years in prison and banned from working in the medical field during this period of time. Luque, who served as Maradona’s personal doctor, was specifically hit with a 10-year prison sentence and 10-year disqualification from practicing medicine. Per the outlet, the doctor was found criminally responsible for the death with “willful recklessness.” Limited time &ndash; 75% off Cyber Sale Get unlimited access to TheWrap. $ 1 /week $52 billed annually &middot; Ends Dec. 31 Subscribe now Already a subscriber? Sign in Cosachov, who had treated the late professional athlete for five years, was sentenced to nine years in prison along with a correlating medical ban, while Forlini received an eight-year prison sentence and medical ban. Additionally, Maradona’s psychologist Carlos Diaz, and his nurses, named Ricardo Almiron and Mariano 
+Hollywood legend Clint Eastwood died of natural causes at 96 on Tuesday , leaving his peers and friends in the industry to pay tribute in his honor. Amongst the praise, the prolific director and actor was regarded as a genius, a maverick and an American icon. “Clint has been my pal since we met in 1971. As a director, his choices seemed effortless because he trusted his gut. After a take most directors call, cut. Clint would say, That’s enough of that,' Steven Spielberg shared in a statement with TheWrap. He rode alone but had a shorthand with his actors and crew and made some of the best movies of the past 55 years. I just loved hanging around with him talking shop. As time goes by I will miss him more and more.” News of the Oscar winner s death was confirmed by a family spokeswoman, who shared that Eastwood died at his home in Carmel, California, at age 96 due to natural causes. Arnold Schwarzenegger, Viola Davis, James Gunn, Michael Chiklis, Emmy Rossum, Barbara Eden, Boy George and Gary Sinise were some of the first celebrities to pay their respects on social media following his passing. See how Clint Eastwood is being remembered, below: Before I ever set foot in America, I knew Clint Eastwood. I was a teenager in Austria, lifting weights and dreaming, and there he was on the screen in those westerns. The poncho. The cigar. The squint. He barely said a word, and you couldn t look at anybody else, Schwarzenegger wrote on X . They say you should never meet your heroes. They
 
-### Trump Names Jarrod Agen White House Communications Director
-Tue, 22 Dec 2026 18:53:00 +0000 — https://www.thewrap.com/media-platforms/politics/trump-jarrod-agen-white-house-communications-director/
+### Clint Eastwood, Hollywood Legend and Oscar-Winning Director, Dies at 96
+Wed, 23 Dec 2026 01:47:44 +0000 — https://www.thewrap.com/creative-content/movies/clint-eastwood-hollywood-legend-and-oscar-winning-director-dies-at-96/
 
-President Donald Trump has tapped Jarrod Agen to replace Steven Cheung as White House communications director, a White House official confirmed to TheWrap on Tuesday. Agen, who serves as executive director of the National Energy Dominance Council, joins incoming White House press secretary Mike Waltz in a broader overhaul of Trump’s communications team. The appointments put two new faces in charge of shaping and delivering the president’s message as Democrats prepare to take control of both chambers of Congress in January. “Jarrod is a high-powered communications professional I have known for close to 20 years,” Cheung told Axios , which first reported the appointment. “He has served the President with distinction during the first and second terms, and he will do a phenomenal job as communications director during this pivotal time.” Agen, 49, got his start in cable news, working at MSNBC during the 2000 presidential election and the aftermath of the Sept. 11 terrorist attacks, according to his White House biography . He went on to hold communications roles across several federal agencies before serving as communications director and later chief of staff to Michigan Gov. Rick Snyder, helping manage the state’s response to the Flint water crisis. During Trump’s first term, Agen served as deputy chief of staff and communications director to Vice President Mike Pence. He left the White House in 2019 for a senior communications role at defense contractor Lockheed Martin before ret
+Clint Eastwood, one of Hollywood s greatest leading men and the director of Oscar-winning classic dramas like Unforgiven and Million Dollar Baby, has died at the age of 96 of natural causes at his home in Carmel, California, the New York Times first reported . The legendary filmmaker leaves behind a legacy that spans seven decades dating back to his debut in a minor role in the Creature From the Black Lagoon sequel Revenge of the Creature in 1955, four years before his breakout role on the CBS western Rawhide. He continued to direct to the age of 94 with his final film Juror #2, coming out in 2024. While working on Rawhide from 1959 to 1965, Eastwood got word that his co-star Eric Fleming, had turned down an offer from an unknown Italian filmmaker named Sergio Leone to star in a western called A Fistful of Dollars and had been referred for the part. Eastwood, having played a straight-laced character in Rawhide, was interested in the chance to play an antihero. That antihero, who would come to be known as The Man With No Name, would become Eastwood s greatest claim to fame and one of the most famous figures in cinema history as Eastwood reprised the role in two more classic films: For a Few Dollars More and The Good, The Bad and The Ugly, the latter of which became arguably the most famous Western of all time thanks both to Eastwood s performance and Ennio Morricone s iconic score. While the Dollars trilogy was rejected by critics at the time, it catapulted Eastwood to stardom
 
-### ‘Avengers: Doomsday’ Ties ‘Spider-Man: Brand New Day’ as 2nd-Fastest Film to Hit $1 Billion
-Tue, 22 Dec 2026 18:20:24 +0000 — https://www.thewrap.com/creative-content/movies/avengers-doomsday-box-office-second-fastest-1-billion/
+### As Box Office Crosses $10 Billion, Cinema United Touts Strength of Theater Industry in Annual Report
+Wed, 23 Dec 2026 01:14:09 +0000 — https://www.thewrap.com/industry-news/box-office/box-office-crosses-10-billion-since-covid-pandemic-cinema-united-theater-industry-report/
 
-The online discussion around Marvel Studios’ “Avengers: Doomsday” certainly hasn’t slowed down its momentum, as the superhero team-up movie has surpassed $1 billion globally in just six days. It’s the second-fastest movie to reach that distinction, tying another Marvel Studios blockbuster, “Spider-Man: Brand New Day,” for the honor. (That film was also released earlier this year, no less.) The fastest movie to hit the $1 billion mark globally remains “Avengers: Endgame,” which did so over its opening weekend in 2019. Adding to its list of accomplishments is the fact that “Avengers: Doomsday” brought in $47.2 million in North America on Monday, besting “Spider-Man: Brand New Day’s” $37 million to make it the highest-grossing Monday of all time. “Avengers: Doomsday” has, thus far, brought in $412 million in North America and another $667 million overseas – and all of this ahead of a busy Christmas weekend, with the only challengers being Sony’s “Jumanji: Open World” and Focus Features’ “Werwulf.” Even with these staggering numbers, it’s unclear when or if the movie will even turn a profit. As TheWrap reported Monday , Disney is obscuring how much the movie cost, using a loophole related to film productions in the United Kingdom. (Disney will have to report it next year.) And that’s not taking into considering the studio’s lavish marketing spend, which saw activations worldwide, multiple press junkets and things like Doctor Doom making appearances at Disney California Adventure,
+As the domestic box office reached $10 billion in annual grosses on Tuesday for the first time since the COVID-19 pandemic, Cinema United released its annual Strength of Theatrical Exhibition report, showing how that boost in revenue equates to increased interest in moviegoing, particularly among Gen Z and Gen Alpha audiences. “2026 has been an enormously impactful year for our industry, reinforcing how movie theatres are the premier entertainment destination for audiences around the world,” said Michael O’Leary, President and CEO of Cinema United. “Over the last twelve months we saw what happens when innovation on the part of exhibitors of all sizes is combined with a release schedule that boasts something for everyone on the big screen.” The domestic box office crossed the $10 billion mark after the historic opening of Avengers: Doomsday and Dune: Part Three, which pushed this past weekend s box office to an all-time record $465 million. This came in a year when films like Spider-Man: Brand New Day, The Odyssey, Toy Story 5 and The Super Mario Galaxy Movie all exceeded $400 million domestic, with Brand New Day reaching $968 million. Meanwhile, movies like Backrooms and Obsession, while not reaching such huge heights, became hugely profitable indie hits driven by younger audiences. Cinema United found that Gen Z averaged 6.2 visits to the theatre in the past year. This compares to 4.6 in 2022 for a 35% increase, listing “a new movie in theatres” as the No. 1 topic for drivin
 
-### TikTok Awards Nominees Explain Why Sports and Social Media Make a Perfect Team
-Tue, 22 Dec 2026 18:00:00 +0000 — https://www.thewrap.com/culture-lifestyle/sports/tiktok-awards-nominees-mvp-sports-social-media-interviews/
+### Luca Guadagnino Won’t Fault Amazon MGM Film Chief After Studio Dropped Artificial : A Corporate Decision
+Wed, 23 Dec 2026 00:02:13 +0000 — https://www.thewrap.com/creative-content/movies/luca-guadagnino-defends-amazon-mgm-film-chief-after-artificial-drama/
 
-If you consider yourself a sports fan, then chances are you re probably getting your daily scores and updates from multiple sources. Long gone are the days of television offering the only chance to catch a play, as TikTok and its top creators have changed the game. Rachel DeMita , Frank Michael Smith , Bryson DeChambeau , Isaac Rochell and Hunter & Tara Woodhall are competing for MVP of the Year next month at the TikTok Awards US with some of the nominees opening up to TheWrap about what makes sports and social media a perfect team. Very rarely does a sports fan watch with just one screen. You re almost always watching with your phone in your hand, whether you re scrolling sports TikTok or any other social app, that seems to be what fans want, Smith explained. They want real-time engagement, and you can t get that unless you re on the Internet. It s almost like a forced crossover, and it s become such a norm of the culture to watch sports that way even though it s difficult and expensive to watch full games, you can get highlights anywhere now and it wasn t like that when I was a kid. I think that s really helped generate exposure. I have been in the sports media space for 15 years now, so I ve seen it evolve so much. Even when I was in college, really the only path to working in sports media was to go the traditional route: television production, all of that, DeMita echoed. With the culture of highlights in sports, so many people are watching a game, but at the same time the
+There was a point where it seemed like Luca Guadagnino s acclaimed, harrowing drama Artificial wouldn t see the light of day after Amazon MGM abruptly dropped its distribution deal. But as Neon prepares to release the movie on Christmas Day, the filmmaker has no hard feelings towards the studio s film chief, Courtenay Valenti, whom he called a great protector of filmmakers in an interview with GQ. This movie, if it’s any good, it’s because the amazing way she really helped me and our filmmakers to make the best movie we could, Guadagnino said. The greater company made this choice. They decided to do that. What can I say? Other than that’s a corporate decision that there is nothing we can do against other than feeling grateful that their corporation, who could have put this movie on a shelf and stored it forever, decided to allow us to find another home for it. Artificial has earned critical acclaim for its retelling of the origins of OpenAI and ChatGPT through the perspective of one of the computer scientists behind the world-changing AI, Ilya Sutskever, played by Anora Oscar nominee Yura Borisov. Praise has been particularly heaped upon Andrew Garfield for his chilling performance as OpenAI CEO Sam Altman. But this past June, as Artificial neared completion, Guadagnino got the news that Amazon MGM, whose parent company has invested more than $50 billion in OpenAI, would not release the film. “We have the utmost respect and admiration for Luca Guadagnino as an award-winning f
 
-### Jensen Huang Says He s Humbled and Ashamed, but Is 100% Back as Nvidia CEO
-Tue, 22 Dec 2026 17:14:25 +0000 — https://www.thewrap.com/industry-news/tech/jensen-huang-back-as-nvidia-ceo-humbled-ashamed-scandal/
+### William Kennedy, Pulitzer Prize-Winning Novelist, Dies at 98
+Tue, 22 Dec 2026 23:48:49 +0000 — https://www.thewrap.com/culture-lifestyle/culture/william-kennedy-dead-pulitzer-prize-winning-ironweed-novelist/
 
-Jensen Huang has assured everyone following his story that he is 100% back as the Nvidia CEO amid his tabloid-like cheating scandal. While talking on the No Priors podcast on Tuesday, Huang spoke candidly about his very public affair, his questioning in front of the Senate Banking Committee and more. The hosts asked plainly how Huang was doing after months of personal and professional turmoil. Humbled, the embattled tech exec said. I’ve made deep personal mistakes. I was unfaithful to my wife. I’m ashamed to have affairs. And I hurt my wife. I hurt my family. I hurt the people I love the most in the world. And because of who Nvidia is, my personal mistakes didn’t stay personal and, as a result, it hurt our company, it hurt our employees; so many people that worked so hard to build this company with me. He added: The American public — you know people who have come to count on me and count on our company and depend on us, the pain and suffering that I caused. I’ve learned an extraordinary lesson and at this point I need to channel all of that all of everything that I’ve learned into become the best father I can be, the best leader I can be. And I’m determined to do it. And the big question got asked, as well: Is Huang truly back as CEO. I’m 100% back, he responded. Back in November, the Nvidia CEO was ousted for having an affair with a woman who was then suspected as being a spy for the Chinese government. After his additional extramarital affairs were eventually brought to lig
+William Kennedy, a Pulitzer Prize-winning novelist best known for penning “Ironweed, has died. He was 98. The novelist died Tuesday at his home in Averill Park, New York, with his longtime friend Casey Seiler confirming the news to the New York Times . Kennedy will be remembered for putting his hometown of Albany, New York, on the map in literary circles, with his Albany novel collection gaining notoriety with the 1983 release of “Ironweed.” Standing as the third book in the series, “Ironweed” earned Kennedy a Pulitzer for fiction as well as the National Book Critics Circle fiction award and a MacArthur Foundation grant for $264,000 spread across five years. Set during the Great Depression, “Ironweed” centered on Francis Franny Phelan, a former baseball player turner alcoholic tortured by the death of loved ones, though he opened the cycle with “Legs, published in 1975, centered on fictional mobster Jack Diamond. Following the novel’s success, Kennedy also penned the script for the “Ironweed” film adaptation, which launched in 1987 with Jack Nicholson and Meryl Streep in starring roles. He also co-wrote the script for “The Cotton Club” with Francis Ford Coppola in 1984. Prior to his time as a novelist, Kennedy embraced a career in journalism, even during his two-year stint in the Army upon his 1950 draft. After getting out of the Army, he worked journalism jobs in Albany, Puerto Rico and Miami. It was during his time as the managing editor of the San Juan Star that he attende
 
-### Emma Stone Needs More Time to Get in and Out of Character as She Gets Older: ‘I’m Not Like Method or Anything’
-Tue, 22 Dec 2026 16:49:33 +0000 — https://www.thewrap.com/culture-lifestyle/culture/emma-stone-method-acting-age-good-hang-amy-poehler/
+### Kevin Feige Promises MCU Will ‘Simplify Down to a Singular Universe’ Following Release of ‘Avengers: Secret Wars’
+Tue, 22 Dec 2026 23:31:32 +0000 — https://www.thewrap.com/creative-content/movies/kevin-feige-says-mcu-simplify-down-avengers-secret-wars/
 
-Emma Stone may have two Academy Awards under her belt, but she s still figuring out how to manage the demands of being an actor. The Poor Things star opened up about needing a little more time to get into character and decompress after a scene, joking that she s not quite a method actor even if she has become more protective of her time on set. During an appearance on Amy Poehler s Good Hang podcast Tuesday, Stone was asked whether she was someone who could easily slip in and out of a performance, like her The Favourite co-star Olivia Colman. Stone praised Colman s ability to fully inhabit a scene before immediately returning to her normal, hilarious self between takes. Stone, however, admitted that she has become a little less capable of that as she s gotten older. Limited time &ndash; 75% off Cyber Sale Get unlimited access to TheWrap. $ 1 /week $52 billed annually &middot; Ends Dec. 31 Subscribe now Already a subscriber? Sign in I think I have a little bit more. I have more of that now. I start to get a little bit more, not like method or anything, she said. Poehler jokingly suggested that Stone s two Oscars had earned her some extra time in her trailer, prompting the actress to concede that she does need a little time to herself. I honestly, sadly, do need a little trailer time, she said. The Bugonia actress went on to explain that she now needs a little more time to get into the right mindset for a scene, and that the process can sometimes follow her throughout a product
+Marvel fans who find the MCU’s ongoing multiverse saga, which continues in Avengers: Doomsday, overwhelming may be relieved to know that future projects will simplify down to a singular universe. Marvel Studios boss Kevin Feige shed light on what s to come for the MCU in a new interview with Cleo Abram, confirming a franchise-wide reset was coming following the release of 2027 s Avengers: Secret Wars. “The only movie we have next year is ‘Secret Wars,’” he said. “And then we’ve announced our three movies for ’28 in our post-‘Secret Wars’ universe, in which things will again simplify down to a singular universe where all choices have consequences.” Elsewhere in the interview, Feige noted that Secret Wars will be the culmination and the end of our multiverse saga, adding, It’s one last chance to play with these copies, as Victor [Von Doom] calls them, one last time.” Limited time &ndash; 75% off Cyber Sale Get unlimited access to TheWrap. $ 1 /week $52 billed annually &middot; Ends Dec. 31 Subscribe now Already a subscriber? Sign in Despite debuting to mostly negative reviews from critics , Avengers: Doomsday has received a mixed-to-positive response from audiences, bringing in $1.08 billion at the worldwide box office . So, what exactly is in store for the brand in 2028? Well, there s the reboot of the X-Men franchise, which announced its cast at D23 in August . At the time, it was revealed that the principal cast would include Sadie Sink as Jean Grey (reprising her role from 
 
-### Chris Hemsworth Thanks Fans for Showing Up for Avengers: Doomsday : Highlight of My Career
-Tue, 22 Dec 2026 16:13:17 +0000 — https://www.thewrap.com/creative-content/movies/chris-hemsworth-avengers-doomsday-thor-fan-thank-you/
+### The 10 Best Sci-Fi Movies of 2026
+Tue, 22 Dec 2026 23:00:00 +0000 — https://www.thewrap.com/creative-content/movies/the-10-best-sci-fi-movies-of-2026/
 
-Note: This story contains spoilers from “Avengers: Doomsday. Chris Hemsworth thanked all the Marvel fans for showing up to make Avengers: Doomsday the biggest opening of all time and supporting his continued performance as Thor. On Tuesday, Hemsworth took to social media to record a video of him showing his gratitude for all the MCU fans who went out to see Avengers: Doomsday in its opening weekend. He also took the time to look back on his Marvel journey as the God of Thunder that started way back in 2011. Just wanted to say a massive thank you from the bottom of my heart, with my entire soul and being, Hemsworth said. Thank you for checking out Avengers: Doomsday. Biggest opening of all time. Absolutely mind-blowing. I ve got to say, I ve been playing this character for almost two decades now, and I remember the first time I was doing it, thinking I might be able to get away with this once or twice before someone realizes I ve got no idea what I m doing, but here I am. Ten times I ve played the character, and it has been an absolute honor and a privilege, the highlight of my career. Thank you pic.twitter.com/YIPUODlH8D &mdash; Chris Hemsworth (@chrishemsworth) December 22, 2026 He continued: None of this is possible without all the support and love from the fans for these characters. I ve grown up alongside this character. You ve grown up alongside me in the character. It does really feel like this incredible once-in-a-lifetime opportunity, and this communal journey that we
+There is a widely held misconception that science fiction is about the future. But that future is envisioned by the artists of today, working out today’s problems and imagining fantastical solutions. Or, at least, producing fun allegories about those problems, complete with laser guns and really, really, really big worms. The best sci-fi movies of 2026 were entertaining, thrilling, and smart, even when they were silly as hell. Decades down the road we may find that these films were on the right wavelength, or that they are instead archaic old texts that represented the limits of our imagination, and our unique frustrations with the problems of the here and now. Either way, they represent some of the most creative and satisfying filmmaking in a year chockablock with great movies. These are the very best. Sam Rockwell in Ray Gunn (Netflix) 1o. Ray Gunn Brad Bird’s long-gestating “Ray Gunn” is a retro sci-fi/noir mash-up that puts “Metropolis,” “Blade Runner” and “Alien Nation” in a blender, and the results are smooth as hell. Sam Rockwell stars as the title gumshoe, hired to investigate and protect a Taylor Swiftian superstar, voiced by Scarlett Johansson. The plot has whiskers on it, and falls into disappointingly outmoded tropes that use extraterrestrials as an allegory for real-life minority groups — which, traditionally, is a great way for Hollywood to make movies about minorities while still casting white actors — but what do you expect from a film Bird tried to make in th
 
 ## Collider
 
-### Scarlett Johansson’s Sci-Fi Blockbuster Is Officially Leaving Netflix This Weekend
-Tue, 22 Dec 2026 20:00:13 GMT — https://collider.com/scarlett-johansson-jurassic-world-rebirth-leaving-netflix-december-2026/
+### Disney+ Officially Launches Must-Watch Marvel Miniseries Following ‘Avengers: Doomsday’
+Wed, 23 Dec 2026 11:30:12 GMT — https://collider.com/avengers-doomsday-marvel-recap-series-disney-plus/
 
-Last summer, the Jurassic Park franchise stomped back into theaters, proving there was still life in its old bones yet. It's proven to be a streaming hit, as well. If you're planning to watch it at its current streaming home, however, you'd better hurry, because there's a meteor speeding towards that particular Yucatán peninsula.
+Heading into a new Marvel movie can be a lot. With dozens of movies in the Marvel Cinematic Universe and 18 television shows, it can feel impossible to be prepared. Add in the larger X-Men and previous Fantastic Four films, and the world is even larger. That's without the comics! Basically, there's a lot to understand about Marvel Comics to really know everything you can about the MCU's characters. To help fans get ready for Avengers: Doomsday , Marvel has released a special docuseries called Marvel Recap that breaks down the comic origins of some of the most important players in Doomsday . Researched by the Official Handbook of the Marvel Universe research team, each episode is a beautiful look at our favorite characters and their comic origins.
 
-### Michael Connelly Officially Moves on From Bosch With New 2027 Novel
-Tue, 22 Dec 2026 20:00:13 GMT — https://collider.com/michael-connelly-next-book-daybreak-release-date-2027/
+### The 10 Most Hopeful Movies of All Time, Ranked
+Wed, 23 Dec 2026 11:05:12 GMT — https://collider.com/most-hopeful-movies-all-time-ranked/
 
-For somebody who spent the better part of three decades telling us how much work there was for a homicide detective to do in Los Angeles, Michael Connelly is doing a particularly good job of convincing us that we'd be considerably safer living there than we would be on Catalina Island. Last year, Connelly introduced us to Detective Stilwell, a member of the Los Angeles County Sheriff's Department who, having upset the wrong people on the mainland, found himself shipped off to the island to deal with the likes of petty theft and the occasional drunk tourist. Naturally, somebody had gone to the trouble of wrapping a body in plastic and dumping it at the bottom of the harbor. We can't imagine what Harry Bosch would make of the place.
+Talking about hopeless movies is good and all, and honestly not that hard to do. It’s easier to be pessimistic a good deal of the time than optimistic, but realistically, life generally has both anxiety-inducing and exciting things in it. It’s important to have an emotionally-balanced movie-watching diet, so to speak, in that regard, because too much hopelessness is going to be exhausting, and then an overabundance of sunshine and rainbows could well also be a bit much.
 
-### ‘Friday the 13th’ Finds Perfect Jason Replacement Thanks to ‘Avengers: Doomsday’
-Tue, 22 Dec 2026 19:43:12 GMT — https://collider.com/friday-the-13th-reboot-jason-casting-avengers-doomsday/
+### NBC Officially Sets One Chicago Return Ahead of 2027 Crossover
+Wed, 23 Dec 2026 11:00:12 GMT — https://collider.com/one-chicago-2027-winter-return-date-crossover-nbc/
 
-Schuyler White had a list of people he thought could play Jason Voorhees. As the stunt coordinator on Sweet Revenge , a 2025 short that brought Jason back to live action, he recommended other stunt performers for the part. It was the first time anyone would play the character in live action since Derek Mears wore the hockey mask in 2009. White wound up taking the job himself , and that 15-minute short turned out to be his first crack at a role he’d eventually get to play on the big screen .
+After removing scripted shows from the schedule ahead of the holidays, NBC will hit the ground running when the season resumes next year. The network is bringing back several fan-favorite shows while debuting new ones , including the David Boreanaz -led reboot of The Rockford Files . The new series follows Jim Rockford after he leaves prison and attempts to rebuild his life. Viewers can also expect new episodes of NBC's new hit series Line of Fire . The hit series starring Peter Krause and Hope Davis will return with even more drama after NBC expanded the first season.
 
-### HBO Max Is Losing 4 Iconic Slasher Movies Just Weeks After Their Streaming Reunion
-Tue, 22 Dec 2026 19:20:12 GMT — https://collider.com/scream-movies-leaving-hbo-max-december-2026/
+### At 81, John Lithgow Reveals Why HBO’s ‘Harry Potter’ Was Worth the Risk
+Wed, 23 Dec 2026 11:00:12 GMT — https://collider.com/hbo-harry-potter-john-lithgow-dumbledore-outsider/
 
-Ghostface has been calling people for 30 years, and Wes Craven found a different reason to pick up the phone in each of his four Scream movies. The first turned a question about scary movies into a threat. The second put the survivors in a theater where their own story had become a movie. By the fourth, the killer was dealing with a generation that had grown up watching horror remakes. Thirty years after the original opened, there’s a deadline for watching Craven’s run in one place .
+Taking on Albus Dumbledore is a significant responsibility for any actor, particularly when following in the footsteps of Richard Harris and Michael Gambon . For John Lithgow , however, playing the Hogwarts headmaster in HBO's Harry Potter and the Philosopher's Stone required more than stepping into one of the franchise's most recognizable roles. At 81, the American actor uprooted his life and moved to England for a production that will likely occupy the next decade of his career.
 
-### David Boreanaz’s NBC Reboot of a Legendary Crime Series Officially Arrives in Less Than 2 Weeks
-Tue, 22 Dec 2026 19:18:21 GMT — https://collider.com/david-boreanaz-the-rockford-files-reboot-release-date-nbc-january-2027/
+### 6 Shows Like ‘Reacher,’ but Better
+Wed, 23 Dec 2026 10:35:12 GMT — https://collider.com/shows-like-reacher-but-better/
 
-50 years ago, James Garner 's Jim Rockford redefined the TV detective on The Rockford Files . Now, David Boreanaz is donning Rockford's sports jacket for a new vision of the cult classic series. NBC's long-awaited reboot of The Rockford Files is set to premiere next month on the network.
+Reacher has one of the simplest formulas on TV, but that is exactly why it works. The series essentially follows a giant drifter who walks into town and finds the people in charge doing something rotten. Then he fixes it the only way he knows how, usually with his fists. It's satisfying in the same way a good action movie is, and Alan Ritchson makes the titular central character so likeable that it's hard not to cheer every time someone underestimates him.
 
-### Reggie Dinkins S2: Daniel Radcliffe Had to Look Wrong on Purpose | Collider BTS
-Tue, 22 Dec 2026 19:15:12 GMT — https://collider.com/video/reggie-dinkins-s2-daniel-radcliffe-had-to-look-wrong-on-purpose-collider-bts/
+### Sam Raimi’s New Netflix WWII Thriller Debuts First Look and 2027 Release Date
+Wed, 23 Dec 2026 10:31:12 GMT — https://collider.com/sam-raimi-ww2-thriller-play-dead-release-date-february-2027/
 
-From authentic vintage NFL jerseys to outrageous cowboy-inspired outfits, The Fall and Rise of Reggie Dinkins costume designer Dyshaun Burton takes Collider behind the scenes of the football comedy's wardrobe.
+More than eight decades after one of the most devastating conflicts in world history ended, filmmakers and creatives continue to revisit WWII, finding new perspectives through which to tell the stories of those who fought and suffered through it. 2026 brought us a few interesting WWII movies, including Brendan Fraser 's Pressure and, more recently, Netflix's The Mosquito Bowl . Now, as we look ahead into the New Year, the streamer has another WWII project lined up, and it promises to explore the horrors of war through the eyes of a lone survivor stuck behind enemy lines.
 
-### 6 Elite Thriller Books That Defined the 1980s
-Tue, 22 Dec 2026 18:52:12 GMT — https://collider.com/thriller-books-defined-the-1980s/
+### 7 'The Far Side' Comics That Feel Like Deleted Scenes From Classic Movies
+Wed, 23 Dec 2026 10:24:12 GMT — https://collider.com/best-far-side-comics-like-deleted-scenes-classic-movies/
 
-Thriller writing changed a lot in the 1980s. During this period, authors mostly traded cozy mysteries and glamorous spycraft for forensic grit and high-tech realism. The result was a collection of blockbuster novels that pushed the genre's boundaries, from the claustrophobic submarine warfare of The Hunt for Red October to the amnesiac espionage of The Bourne Identity .
+In the era of newspaper comic strips, which were at their peak in the 1980s and 1990s, none was more unique than Gary Larson 's The Far Side . While many focused on the light conflict of a family, or had Garfield obsessed with lasagna, a few others, such as Charles M. Schulz 's Peanuts and Bill Watterson 's Calvin and Hobbes , aimed to be something smarter which burst through the restraints of their panels.
 
-### Win Tickets to Our Screening of Netflix’s ‘Ray Gunn’ With Brad Bird Q&A and Poster Signing
-Tue, 22 Dec 2026 18:30:40 GMT — https://collider.com/ray-gunn-netflix-screening-brad-bird-q-and-a/
+### The 35 Best Clint Eastwood Movies of All Time, Ranked
+Wed, 23 Dec 2026 10:11:12 GMT — https://collider.com/best-clint-eastwood-movies-ranked/
 
-What better way to ring in the New Year than to take a step into the future with Netflix’s new Golden Globe and Critics Choice Award nominated certified fresh animated feature , Ray Gunn , from two-time Oscar-winning filmmaker Brad Bird ? Collider is thrilled to announce that we’re teaming up with the streamer to offer our readers a rare chance to see this stunning, star-packed noir on a big screen again, followed by an exclusive Q&A conversation with Bird.
+As a legendary figure in the American film industry, it's safe to say that Clint Eastwood did just about everything when it comes to movies. He first rose to prominence by starring in a Western TV series in the late 1950s ( Rawhide ) and then playing The Man With No Name in The Dollars Trilogy in the mid-1960s. From the 1970s onwards, he also became well-known for directing and producing movies, and he's occasionally composed music for his own work, too. Having a career that spans more than six decades makes it difficult to rank Eastwood's films, given the quantity and relative quality of them all. He last acted in his early 90s, and directed his final film in his mid-90s, before passing away at the age of 96 in late 2026.
 
-### ‘Will Trent’ Is Officially Getting a New Boss
-Tue, 22 Dec 2026 18:30:12 GMT — https://collider.com/will-trent-season-5-new-boss-alexandra-metz-character/
+### Billy Bob Thornton Officially Reunites With Ali Larter in New Look at Taylor Sheridan’s ‘Landman’ Season 3
+Wed, 23 Dec 2026 10:00:12 GMT — https://collider.com/taylor-sheridan-landman-season-3-new-look-release-date-early-2027/
 
-We'd be fairly confident in suggesting that there aren't an awful lot of people reading this who can say that their boss was responsible for giving them their name when they were born. It's been almost four years since we discovered at the end of the first season of Will Trent that Amanda Wagner ( Sonja Sohn ) was the woman who'd found Will ( Ramón Rodríguez ) abandoned in a trash can as a newborn baby, and that Trent was actually her mother's maiden name. With that in mind, we were always going to struggle to find somebody Will would be happy to see sitting behind Amanda's desk following her death last season. Apparently, the Georgia Bureau of Investigation has managed to find just about the last person on Earth he'd have picked for the job.
+As Taylor Sheridan prepares for his return to the big screen in 2027 with the release of his new action movie, F.A.S.T ., he still has several shows to debut on Paramount+ ahead of his next film. Plot specifics about F.A.S.T. are still being kept under wraps for now, but it’s confirmed to be a new drug crime thriller similar to Sicario , his 2015 Neo-Western hit starring Josh Brolin and Emily Blunt . News broke earlier this year that Brolin and Blunt are reuniting on a third Sicario film with Benicio del Toro , but Sheridan is reportedly not involved with the project at all. Steven Knight , who also wrote the next James Bond movie, is penning the script for the film with Padraic McKinley ( The Weight ) directing.
 
-### The 7 Best War Action Movies of All Time, Ranked
-Tue, 22 Dec 2026 17:45:12 GMT — https://collider.com/best-war-action-movies-all-time-ranked/
+### 'The Gilded Age' Just Dropped a Major Twist for Agnes in Season 5
+Wed, 23 Dec 2026 05:45:12 GMT — https://collider.com/the-gilded-age-season-5-agnes-love-interest-twist-peter-gallagher/
 
-A war movie can technically have action-ish scenes without being an action movie, and that’s often the best approach to take if you're dealing with something as serious as war. Like, combat can be shown without necessarily being exciting or entertaining to see. If that stuff does become exciting and entertaining, but then the rest of the movie wants to be more downbeat and serious, things might end up clashing and feeling messy.
+Editor's note: The below contains spoilers for The Gilded Age Season 4 finale.
 

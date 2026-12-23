@@ -1,6 +1,26 @@
-# Games — harvested 2026-12-22T20:01:01.296Z
+# Games — harvested 2026-12-23T11:49:43.780Z
 
 ## Eurogamer
+
+### Mortal Shell 2, one of the most brutal Soulslikes, reaches an "incredibly rewarding" sales milestone
+Wed, 23 Dec 2026 11:36:40 +0000 — https://www.eurogamer.net/mortal-shell-2-one-million-sales-major-update-2027
+
+Brutal action RPG Mortal Shell 2 has surpassed 1 million copies sold, publisher Playstack has announced. The game, released in August on PC, PS5 and Xbox Series X/S, achieved the sales milestone in four months. Read more
+
+### A midnight knock at the door turned Village in the Shade's idyllic farming into an unexpectedly thrilling nighttime horror adventure
+Wed, 23 Dec 2026 10:00:00 +0000 — https://www.eurogamer.net/village-in-the-shade-best-of-2026
+
+As 2026 draws to a close, Eurogamer is celebrating another stellar year of releases with a look at some of our favourite video game moments from the last 12 months. Today, Lottie is rudely awakened in the dead of night but delighted by where it all leads. Read more
+
+### PlatinumGames suspends MIA superhero game Project G.G, after a "fundamental rethink" about how the studio makes games
+Wed, 23 Dec 2026 09:57:10 +0000 — https://www.eurogamer.net/platinum-games-project-gg-suspended-development
+
+Project G.G, the superhero game being developed by PlatinumGames, which was originally announced back in 2020 but has been missing in action ever since , has been placed into suspended development. While not cancelled outright, PlatinumGames has moved onto making other projects. Read more
+
+### Star Wars KOTOR Remake won't be a day one Game Pass game - Saber has "no idea" why the logo appeared on a leaked Xbox trailer
+Wed, 23 Dec 2026 09:37:00 +0000 — https://www.eurogamer.net/star-wars-knights-of-the-old-republic-remake-no-xbox-game-pass-day-one
+
+Prior to its official reveal at The Game Awards 2026 , the Star Wars: Knights of the Old Republic Remake suffered a pretty major leak . The game's Microsoft Store page went up early, revealing the story details, the new real-time combat system, the first screenshots and - the big one - the full reveal trailer. Read more
 
 ### Legend of Zelda movie gets a proper trailer, cast reveals, and Nintendo's Miyamoto pays tribute to actor Sam Neill
 Tue, 22 Dec 2026 14:37:40 +0000 — https://www.eurogamer.net/legend-of-zelda-movie-trailer-nintendo-direct-sam-neill
@@ -42,27 +62,12 @@ Tue, 22 Dec 2026 09:55:40 +0000 — https://www.eurogamer.net/grand-theft-auto-6
 
 Grand Theft Auto 6 has been out for a little over a month, and seeing as it dominated playtime across PlayStation and Xbox , not to mention its record-breaking sales , we wanted to look at how many of those millions of players actually finished the game. Read more
 
-### Doom studio head shoots down talk of a Fallout FPS, but confirms id Software once toyed with ideas for a new Perfect Dark game
-Mon, 21 Dec 2026 20:04:30 +0000 — https://www.eurogamer.net/doom-studio-head-fallout-fps-perfect-dark
-
-Beloved Doom and Quake developer id Software was heavily impacted by recent mass layoffs aimed at several Xbox-owned studios . There's been a lot of speculation about where the Doomslayer's makers go from here, but studio head Marty Stratton has now offered a little bit of insight. A Fallout FPS isn't happening, at least not at id Software, though the team did tinker with a concept for Perfect Dark once upon a time. Read more
-
-### Following Destiny 2's final update, the MMO FPS' mobile spin-off is shutting down next year
-Mon, 21 Dec 2026 19:00:20 +0000 — https://www.eurogamer.net/destiny-mobile-spin-off-shutting-down
-
-Destiny: Rising is shutting down in the new year, publisher NetEase has announced. Together with Destiny 2's final update , the mobile game's closure probably marks the end of any brand new Destiny content for the foreseeable future. Read more
-
-### Mass Effect Universe gameplay continues to trickle out, two months after developer BioWare's demise
-Mon, 21 Dec 2026 18:10:20 +0000 — https://www.eurogamer.net/mass-effect-universe-gameplay-leak
-
-Mass Effect Universe may have been cancelled alongside the sudden shutdown of developer BioWare, but we're still being treated to brief, unfinished looks at what could've been. Read more
-
-### Capcom wants more Onimusha, and if it does do a sequel to Way of the Sword, hopes it won't take another six years to make
-Mon, 21 Dec 2026 13:59:10 +0000 — https://www.eurogamer.net/capcom-onimusha-way-of-the-sword-sequel-releases-talk
-
-There were 20 years between the release of Onimusha: Way of the Sword and its most recent mainline predecessor, Onimusha: Dawn of Dreams. It's a gap so large the series was considered dormant, until Capcom surprised everyone with Way of the Sword's reveal in 2024 . Read more
-
 ## GamesIndustry.biz
+
+### Do game subscription platforms owe developers more? | Opinion
+Wed, 23 Dec 2026 09:00:00 +0000 — https://www.gamesindustry.biz/do-game-subscription-platforms-owe-developers-more-opinion
+
+The role and influence of video game subscription services has become quite the industry talking point. Are services like PC Game Pass, PlayStation Network, and Apple Arcade and publisher portals like EA Play a win-win for studios, players, and platform holders alike? Or is their model now holding back wider industry success? And are they even sustainable? Last year saw Xbox significantly raise the price of all its Game Pass tiers ; a confident move at the time that has since been reversed , potentially following the backlash from subscribers. Read more
 
 ### NetEase live-service title Destiny: Rising to "cease operations" in February 2027
 Tue, 22 Dec 2026 11:00:00 +0000 — https://www.gamesindustry.biz/netease-live-service-title-destiny-rising-to-cease-operations-in-february-2027
@@ -89,21 +94,26 @@ Mon, 21 Dec 2026 12:27:50 +0000 — https://www.gamesindustry.biz/games-industry
 
 At the start of 2026, we made some predictions about the legal trends we would see in the games industry over the next year . Now, 12 months later, it's time to look back at the accuracy of those predictions to see where we were right (+) and where we were wrong (-). Read more
 
-### "We're a small team with no server costs, we don't need to sell millions" – Splitgate dev 1047 Games abandons live-service titles to focus on budget-priced indies
-Mon, 21 Dec 2026 11:19:20 +0000 — https://www.gamesindustry.biz/were-a-small-team-with-no-server-costs-we-dont-need-to-sell-millions-splitgate-dev-1047-games-abandons-live-service-titles-to-focus-on-budget-priced-indies
-
-Splitgate developer 1047 Games is abandoning live-service multiplayer titles to focus on budget-priced indie games. Read more
-
-### Ready or Not dev Void Interactive is the latest indie to launch a publishing label, starting with spinoff Warrants: A Ready or Not Story
-Mon, 21 Dec 2026 10:10:40 +0000 — https://www.gamesindustry.biz/ready-or-not-dev-void-interactive-is-the-latest-indie-to-launch-a-publishing-label-starting-with-spinoff-warrants-a-ready-or-not-story
-
-Void Interactive has formed a new publishing label, expanding beyond its self-published tactical FPS Ready or Not to publish games developed by external studios, including original IP. Read more
-
 ## VG247
 
 _Nothing in the last 48 hours._
 
 ## Push Square
+
+### Game of the Year: John s Top 5 PS5 Games of 2026
+Wed, 23 Dec 2026 11:00:00 GMT — https://www.pushsquare.com/features/game-of-the-year-johns-top-5-ps5-games-of-2026
+
+Big guns. Our individual Game of the Year articles allow our lovely team of writers and editors to share their own personal PS5 picks for 2026. Today, it's the turn of reviewer John Cal McCormick . 5. Saros Read the full article on pushsquare.com
+
+### Sony Sends Security Tips to All PS5 Players Amid Ongoing Social Engineering Scandal
+Wed, 23 Dec 2026 01:30:00 GMT — https://www.pushsquare.com/news/2026/12/sony-sends-security-tips-to-all-ps5-players-amid-ongoing-social-engineering-scandal
+
+Review your PlayStation account security settings. There’s a good chance you got a notification from Sony about your PS5 account’s security today, and if, like me, you’re aware of the console’s ongoing social engineering scandal , your heart rate likely increased tenfold upon receiving it. The email itself – also available as a notification within the PS App – primarily encourages you to enable a passkey, even if you’re already using one. Read the full article on pushsquare.com
+
+### Game of the Year: Best PS5 Remake or Remaster of 2026
+Tue, 22 Dec 2026 20:00:00 GMT — https://www.pushsquare.com/features/game-of-the-year-best-ps5-remake-or-remaster-of-2026
+
+Not another one. Alongside our Game of the Year top 10 list and personal picks from the Push Square editorial team, we are recognising the best PS5 games of 2026 in select categories. Today is the turn of the best PS5 remake or remaster of 2026 . Bronze Trophy: Dragon Quest 7 Reimagined Read the full article on pushsquare.com
 
 ### Finally, an Update on Kairosoft s KochiKame Game for PS5
 Tue, 22 Dec 2026 18:45:00 GMT — https://www.pushsquare.com/news/2026/12/finally-an-update-on-kairosofts-kochikame-game-for-ps5
@@ -150,22 +160,12 @@ Tue, 22 Dec 2026 10:30:00 GMT — https://www.pushsquare.com/news/2026/12/3-new-
 
 Merry Christmas. The final three PS Plus Extra games of 2026 are available to download now – assuming you’re in the UK, USA, or Japan. Due to Sony’s experimental scheduling, subscribers elsewhere in the world will have already received your final update last week. Read the full article on pushsquare.com
 
-### Push Square s Annual Game of the Year Bonanza Begins Now
-Tue, 22 Dec 2026 10:00:00 GMT — https://www.pushsquare.com/news/2026/12/push-squares-annual-game-of-the-year-bonanza-begins-now
-
-The fun never stops. Exciting news, folks – our smorgasbord of annual Game of the Year content begins today! This year, we’re following our tried and trusted format, with a full top ten that will slowly unfold over the coming days, with our eventual winner announced on 1st January, 2027. (Bet you can’t guess it!) Read the full article on pushsquare.com
-
-### Review: Silver Palace (PS5) - Sherlock Holmes Goes Gacha in This Surprisingly Good RPG
-Tue, 22 Dec 2026 00:00:00 GMT — https://www.pushsquare.com/reviews/ps5/silver-palace
-
-Elementary. Anime-style gacha games have become dime-a-dozen on the PS5, but Silver Palace manages to set itself apart from the crowd with a Sherlock Holmes -inspired detective storyline and a Victorian aesthetic that gives it a ton more identity compared to its peers. In this free-to-play RPG, you’ll assume the role of a Detective – male or female – who returns to the steampunk city of Silvernia several years after a disaster. Read the full article on pushsquare.com
-
-### Guide: All PS Plus Games Available Now
-Mon, 21 Dec 2026 19:00:00 GMT — https://www.pushsquare.com/guides/all-ps-plus-games-available-now
-
-Every PS Plus game, updated in one place. We’re tracking every PS Plus game available now, so you always know exactly what’s included in your tier of Sony’s subscription service. This page lists all current PS Plus Essential , PS Plus Extra , and PS Plus Premium games across PS5 and PS4 , alongside upcoming additions and confirmed expiry dates – so you never miss out. Read the full article on pushsquare.com
-
 ## Game Developer
+
+### Steam tightens rules around third-party events, eliminates Next Fest replacements
+Tue, 22 Dec 2026 23:45:57 GMT — https://www.gamedeveloper.com/business/steam-tightens-rules-around-third-party-events-and-eliminates-next-fest-replacements
+
+Valve's cancellation of the next Steam Next Fest does not mean they are opening the door for third-parties to simply run their own, the store owner says.
 
 ### Judge rules Sony has no obligation to pay tariff refunds back to customers
 Tue, 22 Dec 2026 17:35:50 GMT — https://www.gamedeveloper.com/business/a-judge-rules-sony-has-no-obligation-to-pay-tariff-refunds-back-to-customers
@@ -173,6 +173,16 @@ Tue, 22 Dec 2026 17:35:50 GMT — https://www.gamedeveloper.com/business/a-judge
 A lawsuit that sought to force Sony to refund customers who paid tariff prices for PlayStation 5 consoles has been dismissed by a US judge.
 
 ## VGC
+
+### Star Wars: KoTOR remake publisher Saber open to Mass Effect revival
+Wed, 23 Dec 2026 11:05:24 +0000 — https://www.videogameschronicle.com/news/star-wars-kotor-remake-publisher-saber-open-to-mass-effect-revival/
+
+Saber says it has internally discussed the possibility of working on Mass Effect… Source
+
+### Platinum boss has ‘no regrets’ over major departures, confirms Project GG ‘on hold’
+Wed, 23 Dec 2026 10:16:00 +0000 — https://www.videogameschronicle.com/news/platinum-boss-has-no-regrets-over-major-departures-confirms-project-gg-on-hold/
+
+Platinum's CEO says the company has shifted gears from ‘making games we wanted to make’… Source
 
 ### Nintendo reveals the first trailer from The Legend of Zelda movie
 Tue, 22 Dec 2026 14:11:45 +0000 — https://www.videogameschronicle.com/news/nintendo-reveals-the-first-trailer-from-the-legend-of-zelda-movie/
@@ -209,69 +219,104 @@ Mon, 21 Dec 2026 13:15:23 +0000 — https://www.videogameschronicle.com/features
 
 Rockstar's modern masterpiece set the bar to unfathomable heights… Source
 
-### Cliff Bleszinski says the vast majority of devs he knows use AI but it’s a scarlet letter so nobody admits it
-Mon, 21 Dec 2026 11:26:23 +0000 — https://www.videogameschronicle.com/news/cliff-bleszinski-says-the-vast-majority-of-devs-he-knows-use-ai-but-its-a-scarlet-letter-so-nobody-admits-it/
-
-The Gears of War designer says "the genie's out of the bottle" Source
-
-### Sony doesn t have to pay back PlayStation customers for tariff refunds from the US government, judge rules
-Mon, 21 Dec 2026 10:34:52 +0000 — https://www.videogameschronicle.com/news/sony-doesnt-have-to-pay-back-playstation-customers-for-tariff-refunds-from-the-us-government-judge-rules/
-
-A lawsuit argued that Sony should have to pay back the difference after Trump's tariffs were struck down… Source
-
 ## Polygon
 
-### Zelda's Movie Trailer Teases Something 'Breath of the Wild' Players Dread
-Tue, 22 Dec 2026 19:16:46 GMT — https://www.polygon.com/legend-of-zelda-trailer-blood-moon-ganondorf-malice-revive/
+### Forget ‘Avengers: Doomsday,’ These 4 Marvel Comics Get Doctor Doom Right
+Wed, 23 Dec 2026 11:00:18 GMT — https://www.polygon.com/best-doctor-doom-marvel-comics/
 
-Blood moons are a real-world phenomenon in which a total lunar eclipse almost seems to bleed a coppery color onto the night sky. It's also a core mechanic in The Legend of Zelda: Breath of the Wild that helps keep the world feeling dangerous even as Link gains hearts and upgrades. And yes, the dreaded mechanic is making a return in the Zelda movie .
+Avengers: Doomsday is now in theaters, which serves as the long-awaited MCU debut of the greatest antagonist in Marvel Comics ' history. Victor von Doom is a sorcerer, a super-scientist , a frequent time traveler, and most importantly, a wild card. In his 64 years as a character , he's run the gamut from an untrustworthy ally to a cackling serial villain. It’s difficult to tell what you’ll get when Dr. Doom enters a story.
 
-### Grand Theft Auto 6 Officially Expands With a Surprise New Release
-Tue, 22 Dec 2026 19:04:33 GMT — https://www.polygon.com/gta-6-rockstar-action-figures-announced-sideshow-collectibles/
+### Hollywood Icon Clint Eastwood Dies at 96
+Wed, 23 Dec 2026 09:41:11 GMT — https://www.polygon.com/clint-eastwood-dies-at-96/
 
-It's been about one month since Rockstar ended 13 years of waiting by finally releasing Grand Theft Auto 6 to the world . Turns out, it was worth the wait . Rockstar's latest is a stunning accomplishment, achieving record-breaking sales and earning plenty of critical acclaim. It even topped Polygon's list of the best games of 2026 .
+Award-winning actor and director Clint Eastwood died on Dec. 22 at the age of 96. After getting his first break in the popular Western TV series Rawhide , Eastwood became a Hollywood household name for his portrayal of tough-guy, lone-wolf characters in classics such as Where Eagles Dare and Escape from Alcatraz . Eastwood was instrumental in creating The Man with No Name, the antihero character he played in Sergio Leone's iconic Spaghetti Western trilogy: A Fistful of Dollars , For a Few Dollars More , and The Good, the Bad and the Ugly .
 
-### Tom Cruise’s 2026 Box Office Bomb Officially Comes to Streaming This Week
-Tue, 22 Dec 2026 18:18:20 GMT — https://www.polygon.com/digger-tom-cruise-streaming-release-date-home-video/
+### 26 Years Later, Nic Cage’s 125-Minute Alt-Reality Christmas Movie Still Hits Hard
+Wed, 23 Dec 2026 09:00:17 GMT — https://www.polygon.com/the-family-man-nicolas-cage-christmas-movie/
 
-If you missed the latest film from Oscar-winning director Alejandro G. Iñárritu when it flopped at the box office, you’ll soon be able to see it for yourself. Digger will be available to rent or purchase digitally before the end of 2026.
+Christmas movies have a habit of putting their protagonists through some fairly elaborate supernatural interventions. George Bailey gets a glimpse of a world in which he was never born, Ebenezer Scrooge gets a guided tour of his past, present, and future, and Nicolas Cage gets a minivan and a job selling tires in New Jersey.
 
-### Avengers: Doomsday Officially Hits $1B at Box Office, Trailing Behind Another Avengers Movie
-Tue, 22 Dec 2026 18:02:52 GMT — https://www.polygon.com/avengers-doosmday-1-billion-box-office/
+### 5 Most Pointless Marvel Character Deaths in ‘Avengers: Doomsday,’ Ranked From Bad to Worst
+Wed, 23 Dec 2026 01:00:18 GMT — https://www.polygon.com/avengers-doomsday-who-dies-most-pointless-marvel-deaths/
 
-Avengers: Doomsday has officially hit a major milestone: In just six days, it has crossed $1 billion at the global box office. That ties it with 2026’s other huge Marvel release, Spider-Man: Brand New Day , as the second-fastest movie to do so. Both films are behind Avengers: Endgame , which hit $1.22 billion in five days, a feat that Marvel likely won’t repeat any time soon.
+Avengers: Doomsday features the deaths of several important Marvel characters , some of whom receive heroic sendoffs , with heart-wrenching scenes meant to tug at the heartstrings. Directors Joe and Anthony Russo worked hard to make you feel those deaths, which honor the characters’ legacies in the MCU ( even if some of those deaths may be undone in the very next Marvel movie ).
 
-### Jason Statham's The Beekeeper 2 Is Officially Expanding Its Universe Before Release
-Tue, 22 Dec 2026 17:01:19 GMT — https://www.polygon.com/beekeeper-2-arg-cipher-1/
+### 6 Game Awards Reveals We’re Still Obsessed With 2 Weeks Later
+Tue, 22 Dec 2026 22:47:31 GMT — https://www.polygon.com/wishlister-dec-22/
 
-The Hive has gone rogue, people. And Polygon has intercepted a message meant only for Beekeepers.
+This month brought players an overwhelming number of upcoming games to keep track of. The Game Awards , and surrounding livestreams like Day of the Devs, positively spoiled us with promising games across multiple genres. Heavy hitters like The Witcher 4 and Star Wars: Knights of the Old Republic Remake were the biggest headlines, but some of the most exciting games came from the indie side.
 
-### Is There an ‘Avengers: Doomsday’ Extended Cut? Here’s What We Actually Know
-Tue, 22 Dec 2026 17:01:19 GMT — https://www.polygon.com/avengers-doomsday-extended-cut-deleted-scenes/
+### Where to find the ghost cats and pet cemetary in GTA 6
+Tue, 22 Dec 2026 22:30:28 GMT — https://www.polygon.com/gta-6-ghost-cat-pet-sematery-cemetary-easter-egg/
 
-Every superhero tentpole eventually hits the same post-release parlor game, and Avengers: Doomsday has turned it into a full-blown contact sport. Even as the film keeps posting massive box-office numbers, including the highest-grossing domestic opening weekend of all time, the discourse around what ended up on the cutting-room floor has already proven louder than the film's own third act.
+You might've encountered one of Grand Theft Auto 6 's ghost cats while out and about exploring Grayson and wondered what the heck it was you just witnessed. There's a lot of weird stuff happening in Grayson, but nothing that suggests a cat that vanishes in a puff of green smoke is tied to anything in particular. It is, though, as it's the start of one of GTA 6 's more well-hidden Easter eggs, a nod to Stephen King's novel Pet Sematary . Following the cats will lead you to, well, a pet cemetery .
 
-### The 'Zelda' Movie Officially Makes A Major Change To The Series' Villain
-Tue, 22 Dec 2026 16:36:38 GMT — https://www.polygon.com/the-legend-of-zelda-movie-ganondorf-origin-uli-lakutefu/
+### Avengers: Doomsday Officially Spearheads the MCU’s Biggest Gaming Push Ever
+Tue, 22 Dec 2026 21:51:30 GMT — https://www.polygon.com/avengers-doomsday-mcu-gaming-collabs-fortnite-snap-rivals-monopoly-go/
 
-Fans finally got to see Uli Latukefu's version of Ganondorf in the first official trailer for The Legend of Zelda movie , and from the looks of it, Nintendo is taking the series villain in a new and unexpected direction. Ganondorf is still connected to the Gerudo in this retelling of the story, and he's definitely framed as the central baddie of the movie. The twist, however, seems to be how Ganondorf turns into the infamous demon king.
+Avengers: Doomsday is the biggest movie in the world. Since its Dec. 18 release, Marvel's latest blockbuster has smashed box office records and taken the world by storm, though critics have almost universally panned it . But Marvel isn't content to limit this entry in the superhero franchise to the big screen. In a historic move, Marvel has brought Doomsday to a number of games, letting players extend the experience beyond the credits.
 
-### Zelda Movie Trailer Breakdown Reveals It Really Is Just Breath of the Wild
-Tue, 22 Dec 2026 16:30:53 GMT — https://www.polygon.com/the-legend-of-zelda-movie-trailer-breakdown/
+### The 11 Best Video Game Hidden Gems of 2026
+Tue, 22 Dec 2026 21:30:18 GMT — https://www.polygon.com/best-gaming-hidden-gems-2026/
 
-After a lot of anxious anticipation, we finally know what The Legend of Zelda's first movie adaptation looks like. The Wes Ball-directed film's first trailer was released this morning, and it's full of references and Easter eggs aimed at eagle-eyed fans. It's not so different from what we've seen in Nintendo's recent Mario movies, but in the context of a live-action movie that is very clearly coming from the director of The Maze Runner .
+If you’ve read Polygon’s Best Games of 2026 list, you know that it’s been a stacked year for games. Trying to encapsulate a varied year in just 50 games turned out to be a challenge, as even some of the heaviest hitters didn’t make the cut. Part of the reason that it felt so competitive was thanks to a wave of smaller hidden gems that we loved. Any number of deep cuts could have snuck onto our list with just one more vote to shake the top 50 up.
 
-### 10 Hilarious 'Peanuts' Comics About Snowball Fights
-Tue, 22 Dec 2026 16:30:21 GMT — https://www.polygon.com/10-funniest-peanuts-snowball-fights/
+### Crusader Kings 3 Fans in Open Revolt as Studio Embraces AI
+Tue, 22 Dec 2026 21:24:01 GMT — https://www.polygon.com/crusader-kings-3-ai-use-dlc-fan-outcry/
 
-One of the things people love most about Charles Schulz’s Peanuts comics is their gentle sense of humor . While the comic strip was rarely laugh-out-loud funny, that was okay because it was meant to be more “amusing” than “hilarious,” and something about that pleasant, quiet, slice-of-life humor makes them endlessly comforting.
+As more players push back against using generative AI in game development, one of the most celebrated strategy game developers has sparked a major outcry among fans. Shortly after Paradox released the latest DLC for Crusader Kings 3 , Silk and Silver , many players noticed that a significant amount of clunky AI-written text had made its way into the game . The studio eventually responded and admitted that AI was used to generate much of this event dialogue.
 
-### Pokémon Go 'Winter Holiday' 2026 event guide
-Tue, 22 Dec 2026 16:17:54 GMT — https://www.polygon.com/pokemon-go-winter-holiday-2026-festive-costume-rolycoly-shiny/
+### The US Government Is Officially Suing Roblox
+Tue, 22 Dec 2026 21:20:51 GMT — https://www.polygon.com/roblox-lawsuit-ftc-child-safety-predators/
 
-Pokémon Go 's yearly "Winter Holiday" event has kicked off for 2026, running from Dec. 22-28 . Unlike previous years, this event isn't broken up into two parts, so you don't have to worry about it being staggered out.
+The United States government is taking Roblox to court. On Tuesday, the Federal Trade Commission announced , along with the states of Pennsylvania and Utah, announced a lawsuit against the company behind Roblox and its CEO for " failing to protect children and teens from predators on the service, deceiving parents and users about Roblox’s safety protections [...] and violating the Children’s Online Privacy Protection Rule and state laws."
 
 ## PC Gamer
+
+### Best cheap PC controller deals
+Wed, 23 Dec 2026 11:23:38 +0000 — https://www.pcgamer.com/hardware/controllers/best-cheap-pc-controller-deals/
+
+If you're looking to kick back rather than hunch over your desk while PC gaming, these PC controller deals are your best bet at being able to do just that. And the good news is, gamepads haven't felt the brunt of the global memory shortage. Prices are still very reasonable for controllers. We've been keeping an eye on some of the best PC controller deals for years now, and have tested a whole heap of the latest controllers personally. In other words, we know our stuff when it comes to what makes a controller worth its price tag. We'll only show you controllers that are genuinely worth considering for the current price. Join us on WhatsApp for daily deals , direct to your phone. There a few things to watch for with controllers. Probably most important is whether it's wired or wireless, with the difference being mostly cost and comfort. It's also worth looking at whether the sticks and triggers are Hall effect (or TMR) rather than potentiometer. Hall effect and TMR sticks, in particular, are nice because they prevent stick drift. Controller deals — quick links Where to find the best PC controller deals Amazon: All the pads you could ever want Walmart: Solid controllers, series savings Best Buy: Big name pads with big value discounts Newegg: Big savings on big brand controllers PC controller deals in the US Nova Lite | Wireless: was $24.99 now $19.99 It's incredible to think you can spend so little and get a stick drift-resistant wireless controller that doesn't completely suck.
+
+### Gaming keyboard deals
+Wed, 23 Dec 2026 11:22:47 +0000 — https://www.pcgamer.com/hardware/gaming-keyboards/best-gaming-keyboard-deals-your-choice-of-thocky-chocky-or-clicky/
+
+The gaming keyboard deals never fully go away, but neither do we. We're always watching closely across the web for the very best gaming keyboard deals on the stuff we actually rate. Join us on WhatsApp for daily deals , direct to your phone. There are a few things to consider when purchasing a new gaming keyboard. Firstly, do you want magnetic switches with lots of customization options or the simplicity and reliability of mechanical? Both are great, but magnetic (Hall effect, TMR) are usually a little more competitive at the expense of typing feel. Then there's size. You can go full-size if you have the room and you love a numpad, like me, or you can shave it down to a TKL, 75%, 65%, or even 60% size. Those smaller sizes really lose a lot of switches, so you have to be okay with shortcuts and macros. Where to find the best gaming keyboard deals Amazon: All the gaming keyboards you could ever want Walmart: Quality gaming keyboards, superb savings Best Buy: Big name keyboards with big value discounts Newegg: Big savings on big brand gaming keyboards Close Gaming keyboard deals Forge GK600 TKL Wireless: was $99.99 now $64.99 As we noted in our review , there's nothing particularly spectacular about this MSI keeb, apart from the price. At its full cost there are plenty of better alternatives, but for $50 this is a really solid, hotswappable mechanical keyboard with excellent sound dampening. Key specs: Linear switch | PBT keycaps | Wireless | Hot-swappable Price check: Walmart $
+
+### The best gaming headset deals today - the biggest discounts at Amazon, Newegg, Best Buy and beyond
+Wed, 23 Dec 2026 11:00:59 +0000 — https://www.pcgamer.com/hardware/gaming-headsets/the-best-gaming-headset-deals-today-the-biggest-discounts-at-amazon-newegg-best-buy-and-beyond/
+
+Gaming headsets are an important bit of kit. Not only are they how those without mics communicate with friends on calls and enemies in games, but they provide a level of immersion you just can't get without them. And luckily, at any one time, there are decent headset deals to pick from. Whether they're wired or wireless, budget or bougie, there's a good choice out there for everyone. Join us on WhatsApp for daily deals , direct to your phone. The big difference between wireless and wired headsets is, well, the wire. Wireless headsets have more or less removed any latency issues, and though wired headphones tend to have better built-in microphones, even that gap has significantly closed over time. So, shop based on your budget and based on how annoyed you might be if you were tethered to your rig. Where are the best gaming headset deals in the US? Wired headsets: Razer BlackShark V2 X - $29 @ Amazon HyperX Cloud Alpha - $66 @ Amazon Wireless headsets: Asus ROG Pelta - $65 @ Amazon HyperX Cloud Alpha Wireless - $109 @ Amazon Razer BlackShark V3 - $130 @ Amazon Earbuds: EarFun Air Pro 4+ - $80 @ Amazon Close Wired gaming headset deals BlackShark V2 X | Wired: was $49.99 now $28.99 A stone-cold classic at this point, the Razer BlackShark V2 X delivers a huge whack of everything you might want in a wired gaming headset for a very reasonable price. For $23, you're getting 50 mm titanium drivers, a good microphone, comfy memory foam earpads, and a green cable. Yes, a green cable. Wo
+
+### After Ace Combat 8, all I want is more time in the cockpit
+Wed, 23 Dec 2026 11:00:00 +0000 — https://www.pcgamer.com/games/action/after-ace-combat-8-all-i-want-is-more-time-in-the-cockpit/
+
+At the end of the day, I just like playing airplanes. Personal Pick (Image credit: Future) In addition to our main Game of the Year Awards 2026 , each member of the PC Gamer team is shining a spotlight on a game they loved this year. We'll post new personal picks each day throughout the rest of the month. You can find them all here . In videogames, we're constantly negotiating matters of movement: sprint here, climb that, jump there. But what turned me into an Ace Combat convert—a relatively recent one, as I started with AC7—was how it asked me to learn a new grammar for the familiar vocabulary of movement. It's a test of fluency in the dialect of the Fulcrum multirole fighter. And this year, Ace Combat 8: Wings of Theve let me revel in speaking it. It's one thing to make an arcade fighter jet fly; it's another to get it to dance. When you're battling in three dimensions, basic notions of movement take on new connotations. To stay airborne, speed is a necessity; fly in a straight line and you're an easy missile lock. Your targets could be approaching at any angle, and turning to face them requires tackling supersonic momentum. Every time you touch the jet's controls, you're making an assertion about how to thread a dozen needles at once—and the ground is eager to offer a counterargument. As much as I love Ace Combat's shamelessly cornball voice direction, I don't need to hear my fellow pilots' breathless reverence for the freedom of flight to understand AC8's bone-deep affect
+
+### Gaming mouse deals 2026
+Wed, 23 Dec 2026 10:56:07 +0000 — https://www.pcgamer.com/hardware/gaming-mice/gaming-mouse-deals-the-biggest-discounts-on-logitech-razer-and-corsair-gaming-mice/
+
+If you're looking for the best deal on your next gaming mouse, you've come to the right place. Whether it's a light-as-you-like, super-snappy gaming rodent you're after, or something larger and more comfortable for chilled out sessions, we've got your back. Join us on WhatsApp for daily deals , direct to your phone. We're PC gamers, so the best gaming mice are our bread and butter. We spend a lot of time through the year testing the latest mice and the latest tech, so check out our guide to get an idea of what might be the right one for you. In the meantime, though, there are lots of tempting options below. Where to find the best gaming mice deals Amazon: All the gaming mice you could ever want Walmart: Speedy gaming mice, superb savings Best Buy: Big name meeces with big value discounts Newegg: Big savings on big brand gaming mice Close Gaming mouse deals G203 | Wired: was $34.99 now $17.49 This rodent is perfect as a starter or low-budget option, with a list of useful features like 6 programmable buttons, Lightsync RGB effects and a ton of customisation via Logitech's G Hub software. This mouse proves that you don't need to go fancy to get a great gaming peripheral. Key specs: Wired | 8,000 DPI | Right-handed Price check: Best Buy $17.49 (Black) | B&H Photo $17.50 (Black) | Walmart $24.98 (Black) View Deal DeathAdder Essential | Wired: was $29.99 now $18.99 Yes, it's only rated to 6,400 DPI, and yes, it's a little light on features. But the fact you can get one of Razer's m
+
+### My favorite game this year is a timely reminder about the importance of human connection
+Wed, 23 Dec 2026 03:49:40 +0000 — https://www.pcgamer.com/games/visual-novel/my-favorite-game-this-year-is-a-timely-reminder-about-the-importance-of-human-connection/
+
+Personal Pick (Image credit: Future) In addition to our main Game of the Year Awards 2026 , each member of the PC Gamer team is shining a spotlight on a game they loved this year. We'll post new personal picks each day throughout the rest of the month. You can find them all here . I am, in the most cliché of terms, a glass-half-full kind of gal. Even in the worst years, when that spark felt a little dim, I've always thought my brand of relentlessly irritating optimism was its own protest of sorts. It's my way of yelling, "Hey! You can't kick my ass—I am wildly delusional and banking on a better tomorrow." Even when I have to force it, I'm comfortable here. But I have to admit the gaming landscape in 2026 made that a little harder. It's tough to watch so many creatives lose their spark in the face of gen AI and big business, but it makes me hold on to my favorite gems a little tighter and grow that much louder about the humans still making their own art. That authentic connection in art matters most to me, which is why Schrödinger's Call , a human-made game about relationships and connection at its core, is my favorite game this year. (Image credit: Acrobatic Chirimenjako) It's around ten hours of fielding phone calls as Mary, the World's Last Confidant, from lost souls who can't let go without hearing a loved one's voice one last time. The title makes her sound more professional and prepared than she is, but don't let that fool you. Mary is a little girl, an overburdened chil
+
+### Steam mini-hit Standard Procedures is a hostage negotiation FPS with floppy ragdolls
+Wed, 23 Dec 2026 00:27:32 +0000 — https://www.pcgamer.com/games/fps/steam-mini-hit-standard-procedures-is-a-hostage-negotiation-fps-with-floppy-ragdolls/
+
+If only I'd noticed Standard Procedures came out a week ago, because then I'd have more time before the holiday break to tell you why it's really neat. The $10 team-based FPS is doing very well for itself on Steam with over 4,000 (Very Positive) reviews and thousands of daily players—not bad for a six-person team. I can see why: Standard Procedures is a bit like Trouble in Terrorist Town (the Garry's Mod classic) applied to a hostage scenario, except all parties involved are bumbling ragdoll men who can't remember how to load their guns. I played 45 minutes across a few random servers this afternoon and I can't wait to play more with friends. Standard Procedures supports multiple modes, but the main one seems to be Hostage. The basic rules are the same as Counter-Strike or Rainbow Six Siege—the cops want the hostage in one piece, the terrorists hunker down to defend against them—except there's also an economic incentive at play. Using radios, pagers, or proximity chat, cops can negotiate with terrorists to give up the hostage for cash. That cash can be used in later rounds to buy better guns, gear, and traps. The hostage's captors can also rummage through their wallet to deduce how "important" (valuable) they are to the cops, and set their sell price accordingly. Whatever fragile deal the teams form is at constant risk of going tits up, naturally: The goal is, ultimately, to make more cash and kill the other team. I might be missing some facets of the rules (the tutorial is s
+
+### The 6 things we want most from GTA 6 Online
+Wed, 23 Dec 2026 00:18:56 +0000 — https://www.pcgamer.com/games/grand-theft-auto/gta-6-online/
+
+We're not impatient or anything, but it would be nice after so many years of waiting for Rockstar to give us some idea about GTA 6 Online. Or GTA Online 2.0. Or whatever it's gonna be called. See, we don't even know what it's gonna be called! This is my point. And I lied, we are impatient after all. We still don't know when GTA 6 will come to PC, but we assume when it does the online component will come with it, or at least soon after. In the meantime, we've all enjoyed GTA 6 so much that we can't help but start imagining what the perfect version of its online mode will be like. While we're waiting, we put our heads together and came up with the six things we'd like to see most when GTA 6 Online (or whatever it's called) finally arrives. To hold hands with our criminal associates (even just metaphorically) (Image credit: Rockstar) Jason and Lucia can do a lot of activities together to increase their relationship, so it's only fair that GTA 6 Online let us do something similar with our fellow crooks. It doesn't necessarily need to be something like physically holding hands with members of our gang (though that would be pretty darn cute) but if there was a relationship buff gained by doing activities together, from robbing banks to going skydiving, that'd encourage players to team up, not just for heists but for all sorts of stuff. And if a couple of consenting gangsters want to enjoy some physical intimacy, why the hell not? Let us actually walk around holding hands. If both p
+
+### Lost Ark players, it's time to get ready for the big handover in January
+Tue, 22 Dec 2026 21:10:20 +0000 — https://www.pcgamer.com/games/mmo/lost-ark-players-its-time-to-get-ready-for-the-big-handover-in-january/
+
+It feels like years ago (to me, anyway) but it was actually just in August that Amazon dropped its Lost Ark and Throne and Liberty MMOs , marking the final end of its big MMO era. The one upside was that the games weren't being closed, but were instead being handed off to new publishers: Throne and Liberty went to NC, and Smilegate got Lost Ark. The NC era of Throne and Liberty kicked off in November, and Lost Ark will make the move to Smilegate on January 17, 2027. With the big day fast approaching, Amazon has posted a "what to expect" update on Steam to ensure that everyone is ready for the big change. There's really not too much to worry about: Characters, progression, inventory, game data and entitlements, and in-game currency and wallet balances will all be unchanged after Smilegate takes over. However, in-game mail will not be transferred, and that means any rewards waiting in your messages—compensation rewards, month update gifts, first-time login rewards—will also be lost if they're not claimed before the changeover process begins on January 17. All auction house listings will also be cancelled, and the items on the block returned to their owners. Other things that won't transfer between publishers: In-game mail (titles and body content) Friends list memos and group names Blacklist memos Guild member nicknames and memos Stronghold gift messages and quiz data Chat history If for some reason you opted out of transferring your Lost Ark account from Amazon to Smilegate, y
 
 ### FTC sues Roblox over 'empty promises' about child safety
 Tue, 22 Dec 2026 19:57:44 +0000 — https://www.pcgamer.com/software/platforms/ftc-sues-roblox-over-empty-promises-about-child-safety/
@@ -287,51 +332,6 @@ This is the reality for solo indie devs right now: a huge streamer played my unr
 Tue, 22 Dec 2026 18:15:51 +0000 — https://www.pcgamer.com/games/rpg/youre-all-being-too-nice-in-exodus-demo/
 
 Exodus is an upcoming RPG made by former BioWare devs and openly inspired by Mass Effect . Like BioWare's sci-fi adventure, Exodus has its own morality system where making choices will define protagonist Jun's alignment as either a goody two-shoes Paladin or a cool, sexy horrid, evil Immortal. Developer Archetype Entertainment recently shared some player stats from the demo it released earlier this month, charting the various decisions players made (via IGN ). And look, I know it's the festive season and glad tidings and all that, but to channel my inner Scrooge for a moment, you're all being way too nice. According to Archetype, a whopping 86.3% of players took the noble Paladin route, while just 12.8% got down and dirty in the moral chasm of the Immortals. Only 0.9% of players succeeded in sitting on the galactic fence, striking a perfect balance between Paladin and Immortal. Weirdly, this tracks very closely to how people generally played the Mass Effect trilogy. Back in 2020, former Mass Effect cinematic designer John Ebenger noted that 92% of players picked the Paragon path and resisted the route of the Renegade. Players just don't like being a bastard, it seems. I should probably take this as a positive sign for humanity, but Ebenger pointed out at the time that they had "put a lot of work into the Renegade content". Indeed, some of the Renegade interruptions in Mass Effect 2 were awesome , but a lot of players never experienced them. So, in my humble opinion, players s
-
-### After cancelling its planned demo over AI cloning fears, Drunken Goddess Reflux sells more than 3 million copies in just 2 weeks
-Tue, 22 Dec 2026 17:32:35 +0000 — https://www.pcgamer.com/games/strategy/after-cancelling-its-planned-demo-over-ai-cloning-fears-drunken-goddess-reflux-sells-more-than-3-million-copies-in-just-2-weeks/
-
-It's been quite a journey for Drunken Goddess Reflux , the demonic Russian roulette drinking game that launched on Steam earlier this month, but the ending seems to be happy. Developer Fuyuki Hayashi announced on Steam today that just two weeks after launch, the game has sold more than three million copies. This is especially notable because of that "journey" I mentioned. Alliance Arts had planned to release a demo for Drunken Goddess Reflux on October 19, but cancelled it at the last minute over worries that unethical slop merchants would use AI to clone the game and release it ahead of the real thing. The team instead opted for closed playtests, with various "participation requirements" in place to (hopefully) ensure that not too much of Drunken Goddess Reflux was revealed to the public ahead of release. It must have worked, because Drunken Goddess Reflux made a big splash at launch, quickly landing on Steam's most-played list with more than 128,000 concurrent players . No real shocker, then, that it sold pretty well too. "Thank you so much for playing Drunken Goddess Reflux," Hayashi wrote in a Steam update . "Today, our cumulative sales passed three million copies! "We on the dev team are truly happy to see so many of you around the world enjoying a night with Femme Soule, sharing your own stories about it, and finding new charms in her through streams and fan creations." I gave Drunken Goddess Reflex a shot, and its appeal became evident very quickly. Superficially, it's
-
-### Nonlinearity is a big priority for the The Witcher 4's Kovir and Cintra arcs: 'Most of the things you won't have to do in [a] super special order'
-Tue, 22 Dec 2026 17:24:08 +0000 — https://www.pcgamer.com/games/the-witcher/nonlinearity-is-a-big-priority-for-the-the-witcher-4s-kovir-and-cintra-arcs-most-of-the-things-you-wont-have-to-do-in-a-super-special-order/
-
-We learned a whole heap of details about The Witcher 4 's story at The Game Awards this month, from the new characters it will introduce (and old ones it will reintroduce ) to what roles things like the witcher schools and the conjunction of the spheres will play in the sequel's tale. But we also learned a little about how The Witcher 4 plans to tell its story. During the show, CD Projekt unveiled a second region of the game, with Ciri returning to her home of Cintra as well as exploring the frosty wilderness of Kovir. In a chat with PC Gamer's Joshua Wolens, game director Sebastian Kalemba explained how these two regions will interrelate, starting with the differences between Cintra and Kovir. "Cintra is going to be completely different compar[ed] to Kovir, which is super hostile, hazardous and frosty," Kalemba said. "Cintra is, let's call it more like Brittany. It's way more green, but there are also some grounded and crazy monsters there." In these regions, Ciri will follow different narrative threads. Kalemba noted that returning to Cintra will be "extremely meaningful for Ciri", and that going back will also have "a cost behind it". Kovir, meanwhile, will see Ciri reunite with her former betrothed, King Tankred. "Tankred, who is actually played by Matthew Lewis, is going to be also an extremely important character in the entire Koviri arc," Kalemba said. "And there's going to be super cool moments between Ciri and Tankred also." In addition, Kalemba clarified that the wa
-
-### Microsoft has dropped two new Bliss-inspired wallpapers to thank Windows 11 Insiders, but you can download them as themes, too
-Tue, 22 Dec 2026 16:07:00 +0000 — https://www.pcgamer.com/software/windows/microsoft-has-dropped-two-new-bliss-inspired-wallpapers-to-thank-windows-11-insiders-but-you-can-download-them-as-themes-too/
-
-There are few more iconic images in tech than the "Bliss" wallpaper , which served as the default desktop background for Windows XP. I'd recognise it anywhere—which means it's not too difficult to spot as a direct reference within Microsoft's new Horizon themes for Windows Insiders. MS executive vice president of Windows + devices Paul Davuluri highlighted the two themes in a recent X post , thanking Windows Insiders for their contributions over 2026 (via Windows Latest ). "You were candid, you were generous with your ideas, and you kept that up all year," says Davuluri. "So, before anything else: thank you. For every preview build you installed, every piece of feedback you filed, and every time you told us something still wasn't right. You held us to a high standard, and our team is better for it." "As a thank you, the team created a wallpaper just for Windows Insiders," says Davuluri. "Download the light version and dark version from the Microsoft Store and look for a special achievement badge in Feedback Hub, rolling out now." Well, the machine I'm currently writing on isn't part of the Windows Insider programme, but I've download the themes from the Microsoft Store anyway, and they're lovely. And yes, the big green abstract swoosh under a wispy-clouded sky is more than a little reminiscent of Bliss, just elevated to Windows 11-style design language. (Image credit: Microsoft) Plus, a dark mode version? Luxury. And hey, all of us running Windows 11 as an OS are bug testing 
-
-### Long-running MMORPG Aion is shutting down in North America next year
-Tue, 22 Dec 2026 16:04:34 +0000 — https://www.pcgamer.com/games/mmo/long-running-mmorpg-aion-is-shutting-down-in-north-america-next-year/
-
-Publisher NC has announced that it will shut down the North American servers for its MMORPG Aion in January. "After much careful consideration, we have made the difficult decision to end service for all Aion servers in the NA region," the Aion Team announced on the game's website . "On behalf of everyone who has worked on the game over the years, thank you. It has been an honor to share this world with you." An MMO built in the CryEngine, Aion originally launched in Korea in November 2008. A simultaneous release in North America and Europe followed in September 2009, and the game was added to Steam in February 2012. No reason was given for the shutdown, but it seems that the old MMO is simply not popular enough to sustain. At the time of writing, the free-to-play Aion had just 24 concurrent players according to SteamDB . It isn't hugely surprising for a 17-year-old MMO to have lost most of its player base (though there are, of course, exceptions ). But the recent release of a sequel probably hasn't helped matters. Aion 2 launched in Korea in November last year, arriving on Steam this October. By comparison, Aion 2 had over 78,000 concurrent players at the time of writing. NC says it wants the last few weeks of Aion's life to be "a celebration" of the MMO's lifespan and the community players have built. It's also offering an array of both one-off and daily rewards for remaining players across all three server types as a thank you to "everyone who stays with us until the very e
-
-### PlayStation socials delete nostalgic Christmas post after it's pointed out the incoming no-disk mandate has killed that experience for good
-Tue, 22 Dec 2026 14:29:12 +0000 — https://www.pcgamer.com/gaming-industry/playstation-socials-delete-nostalgic-christmas-post-after-its-pointed-out-the-incoming-no-disk-mandate-has-killed-that-experience-for-good/
-
-Companies are big, complicated things—so it shouldn't be any surprise that, on occasion, a company like PlayStation might stub its own toe on itself. A recent, since-deleted post (thanks, Tom's Hardware ) on the PlayStationDE X account has smacked a comically-placed rake right into Sony's face. The post in question was a simple, innocuous question: "Which PlayStation game did you find under the Christmas tree as a kid and never forget?" The issue being, well, PlayStation's phasing out its production of discs , planning to completely digital in 2028. A date after which it will be impossible to find a PlayStation game under the tree. Well, kinda—you'll still likely get boxes with codes in 'em or gift cards, but the point stands that the experience of popping open a fresh disk and being able to actually play the videogame on Christmas day (rather than having to wait a couple hours to download it) will be well and truly gone. This has led to a truly historic ratio by DoesItPlay1 , an account dedicated to spreading knowledge of whether disc-based videogames can be played offline or not: "You're all completely out of touch if you're posting stuff like this while you want to destroy exactly this experience starting in 2028," they write (machine-translated from German). At the time of writing, the post's sitting on 200,000 likes. Social media accounts for companies are typically run by individual employees or small internal teams, so it's not as if PlayStation's original tweet can be
-
-### Halo: Combat Evolved's development will be adapted into a satirical comedy movie about how Bungie 'got swallowed whole by Microsoft and very nearly destroyed themselves'
-Tue, 22 Dec 2026 14:27:19 +0000 — https://www.pcgamer.com/games/halo/halo-combat-evolveds-development-will-be-adapted-into-a-satirical-comedy-movie-about-how-bungie-got-swallowed-whole-by-microsoft-and-very-nearly-destroyed-themselves/
-
-The development of Halo: Combat Evolved , Bungie's landmark 2001 FPS, is being turned into a movie. Halo'd is a satirical comedy about how the then-Chicago based studio "accidentally made one of the biggest game franchises of all time, got swallowed whole by Microsoft and very nearly destroyed themselves in the process." As reported by Deadline (via Kotaku ), Halo'd will be based on an extensive oral history of the game's development, written by Steve Haske and published by Vice. The film is set to star Severance actor Ólafur Darri Ólafsson—who is also set to play Thor in Amazon's upcoming God of War series—while the script will be written by The Death of Stalin co-writer David Schneider, adapted from an original screenplay by Sam Mazany. The movie is expected to commence filming in 2027, though there's no mention of a director attached to the film yet. Nor is it specified who Ólafsson will play. But the film is being produced by Lee Murphy and Jörg Tittel, the latter of whom developed 2023's VR adventure The Last Worker, a satirical adventure about being the last human employee of a delivery warehouse otherwise run by robots. "Everyone knows Halo," said Murphy. "Hardly anyone knows it was made by a few friends in Chicago who had no idea what was coming. This is a film that celebrates the humans behind the games we love." Tittel, meanwhile, made jabs at generative AI and Jensen Huang before saying: "In this entirely human made movie, we'll show you how big tech and art first 
-
-### Redditor builds $5 board that wakes their PC and TV with just the Steam Controller, and you can build it too
-Tue, 22 Dec 2026 13:44:09 +0000 — https://www.pcgamer.com/hardware/controllers/redditor-builds-usd5-board-that-wakes-their-pc-and-tv-with-just-the-steam-controller-and-you-can-build-it-too/
-
-I made a $5 board that wakes my PC (and TV) when I turn on my Steam Controller, even from full shutdown from r/SteamController Convenience is the name of the game when it comes to the Steam Machine . It's about as plug-and-play as you can get for a gaming PC. And yet one redditor has emulated one of the machine's smartest little features, the wake-up function, for just $5. On the Steam Controller subreddit, user lxk98 shows the device in action: a simple board that communicates between the controller and the PC. In their accompanying video, they simply hit the Steam button on the Steam Controller , which wakes up their PC and TV. It's a sweet system that nabs arguably one of the best features of the Steam Machine. Effectively, to get this working, lxk98 is masquerading their device as a fake Steam Controller puck. Their device connects to the controller like the puck, which then allows the controller to send out a Bluetooth broadcast. A home assistant picks this up, then uses it to turn on both the PC and TV. Afterward, this fake puck stops sending signals to allow the real one to connect. You might think this adds interference or stops the controller from communicating with the PC as quickly, but by the time lxk98's PC is booted up, the Steam Controller is connected. If you want to do this yourself, you can buy a cheap nRF52840 board, flash it via lxk98's wake setup GitHub , and hook it up to a Home Assistant with Bluetooth. You can even use a proxy for this. One thing you w
-
-### Steam fan turns actual valve into gift card for their brother's Christmas present: 'it quickly escalated'
-Tue, 22 Dec 2026 11:47:35 +0000 — https://www.pcgamer.com/hardware/steam-fan-turns-actual-valve-into-gift-card-for-their-brothers-christmas-present-it-quickly-escalated/
-
-Brother wanted a Steam gift card. I made it a little more special. from r/Steam Digital gifts are pretty great. You don't have to worry about shipping times, and with the likes of a Steam gift card, you know the lucky recipient will actually want it if they have a Steam account. But without a physical component, the gift receiver doesn't have anything to unwrap on big days like Christmas or birthdays. And that's what Redditor Azaramdv aimed to fix by gifting their brother a real valve that looks like a trophy, but also works as a gift card. They said, "I was initially just going to send the brass valve as a joke, with a gift code printed inside the box, but it quickly escalated and I ended up mounting it on this brass coaster that I had laying around which was conveniently tarnished to add to the industrial theme." The valve itself looked too good initially, so they took a Sharpie to the corners and smudged it to give that dark shade around it, before using sandpaper to wear the finish down. They then got rid of the gloss around the valve and exposed some of the metal underneath to make it look aged. A lot of effort even went into the gift card element, as many stores have started to phase out physical gift cards. Instead, they ordered the gift card through Steam via the email option, sent it to themselves, accepted the gift as a QR code, then put that QR code on the valve. Azaramdv still doesn't actually know if it will work as intended, but says they will redeem it for thei
-
-### World of Warcraft: Forever's rapid-fire balance changes 'will not be the norm' going forward, say devs
-Tue, 22 Dec 2026 11:43:27 +0000 — https://www.pcgamer.com/games/world-of-warcraft/world-of-warcraft-forevers-rapid-fire-balance-changes-will-not-be-the-norm-going-forward-say-devs/
-
-Best MMOs : Most massive Best strategy games : Number crunching Best open world games : Unlimited exploration Best survival games : Live craft love Best horror games : Fight or flight ]]>
 
 ## GameSpot
 
@@ -397,6 +397,21 @@ It's the end of the road for Destiny: Rising , the live-service mobile spin-off 
 
 ## Rock Paper Shotgun
 
+### Hollow Knight: Silksong's next expansion Steelslayer sees Hornet hunted by mysterious assassins
+Wed, 23 Dec 2026 11:17:20 +0000 — https://www.rockpapershotgun.com/hollow-knight-silksongs-next-expansion-steelslayer-sees-hornet-hunted-by-mysterious-assassins
+
+Hollow Knight: Silksong is still damp from its recent, rather enjoyable paddle in the Sea of Sorrow expansion , but devs Team Cherry have just revealed the next one: Steelslayer . Promising "lethal boss fights, new tools to expand your arsenal, awesome new music from Chris [Larkin]," and more besides, it's releasing next year and will - like Sea of Sorrow - cost nada. Read more
+
+### Ryn: And the Thread of Life is a metroidvania wearing the skin of a PS2 platformer, and once some loose ends are tied up, it might be a good combo of the two
+Tue, 22 Dec 2026 22:51:00 +0000 — https://www.rockpapershotgun.com/ryn-and-the-thread-of-life-is-a-metroidvania-wearing-the-skin-of-a-ps2-platformer-and-once-some-loose-ends-are-tied-up-it-might-be-a-good-combo-of-the-two
+
+There are few things I'm a mark for, but one of them is most definitely when a game reminds of my childhood PS2 games of yore that's Chappie style. Today's edition of that belongs to Ryn: And the Thread of Life, which on its surface looks like a blend between the likes of Kingdom Hearts , Jak and Daxter and Sly Cooper, but underneath is actually a metroidvania . Read more
+
+### Schnudergoof is a beautifully incomprehensible collage of Y2K notebook drawings and the early internet viewed through the lens of a phone with demonic secrets
+Tue, 22 Dec 2026 21:29:00 +0000 — https://www.rockpapershotgun.com/schnudergoof-is-a-beautifully-incomprehensible-collage-of-y2k-notebook-drawings-and-the-early-internet-viewed-through-the-lens-of-a-phone-with-demonic-secrets
+
+There's a particular flavour of the internet that some of the oldheads reading this might be familiar with, but one that will be utterly mysterious to younger readers. It was that 2000s era of the internet, where it was becoming a lot more ubiquitous in the home, and teenagers would be warned by their parents not to talk to strangers and login to their favourite Sonic the Hedgehog forum and do it anyway. That's sort of what Schnudergoof is about, if it were also about finding a phone full of demonic secrets and being tasked with eating god. Read more
+
 ### Star Citizen's Alpha 5.0 update is here just in time to suck up time you could be spending with friends and family over the holiday season
 Tue, 22 Dec 2026 18:39:50 +0000 — https://www.rockpapershotgun.com/star-citizens-alpha-50-update-is-here-just-in-time-to-suck-up-time-you-could-be-spending-with-friends-and-family-over-the-holiday-season
 
@@ -410,7 +425,7 @@ There is a fear I have that the way I occasionally frame certain games comes acr
 ### Modders making Crusader Kings 3's The Elder Scrolls total conversion mod announce split from series in protest of Paradox's gen AI use
 Tue, 22 Dec 2026 15:43:30 +0000 — https://www.rockpapershotgun.com/modders-making-crusader-kings-3s-the-elder-scrolls-total-conversion-mod-announce-split-from-series-in-protest-of-paradoxs-gen-ai-use
 
-Following Paradox's admission to using generative AI tools across their games' development, the team behind Crusader Kings 3 's Elder Scrolls total conversion mod, Elden Kings 2, have announced they will no longer be making compatibility patches. These updates were released following each new expansion for the medieval grand strategy game to make sure the mod worked with all the newly updated gubbins. Development of the mod will continue, but it will now fork down its own path and no longer account for what's included in new DLC and updates from Paradox. Read more
+Following Paradox's admission to using generative AI tools across their games' development, the team behind Crusader Kings 3 's Elder Scrolls total conversion mod, Elder Kings 2, have announced they will no longer be making compatibility patches. These updates were released following each new expansion for the medieval grand strategy game to make sure the mod worked with all the newly updated gubbins. Development of the mod will continue, but it will now fork down its own path and no longer account for what's included in new DLC and updates from Paradox. Read more
 
 ### Relaxing gem cutting game Abyssal Lapidary reminds me of Hardspace Shipbreaker, another game where you become expert in skills you'll never need in real life
 Tue, 22 Dec 2026 13:19:40 +0000 — https://www.rockpapershotgun.com/relaxing-gem-cutting-game-abyssal-lapidary-reminds-me-of-hardspace-shipbreaker-another-game-where-you-become-expert-in-skills-youll-never-need-in-real-life
@@ -441,19 +456,4 @@ To look at Retro Rail: Japan!, you might think this lo-fi train simulator would 
 Mon, 21 Dec 2026 15:00:00 +0000 — https://www.rockpapershotgun.com/just-try-to-resist-pressing-the-button-in-seaside-physics-simulation-sandcastle-that-summons-up-a-tidal-wave-to-wipe-out-all-your-carefully-built-fortresses
 
 According to Greek Historian Herodotus, after a storm destroyed the pontoon bridges his army was using to invade Greece, Xerxes I ordered his men to whip the ocean 300 times. As I watch a wave roll over the top of my fortress in sandbox physics game Sandcastle, smoothing down the crisp edges of its crenellations, I can't help but sympathise with the Persian king. The sea, after all, is a big blue spoilsport. Read more
-
-### Christmas is days away, but it's time to play Skeal right now
-Mon, 21 Dec 2026 14:12:50 +0000 — https://www.rockpapershotgun.com/christmas-is-days-away-but-its-time-to-play-skeal-right-now
-
-We like to say, round these parts, that playing Skeal is an RPS tradition. And indeed it is: every year, around Christmas time, one of us shakes off the end-of-year exhaustion just long enough to drop the free browser version into your lap, with the assurances that it&rsquo;s funny and only four minutes long and clever in a silly way (or, silly in a clever way). It&rsquo;s usually agreed that further description would only cheapen the Skeal experience, and that&rsquo;s another tradition I&rsquo;m respecting here. Read more
-
-### What have you bought in the Steam Winter Sale? (And why?)
-Mon, 21 Dec 2026 13:00:00 +0000 — https://www.rockpapershotgun.com/what-have-you-bought-in-the-steam-winter-sale-and-why
-
-Valve are once again running their Steam Winter Sale, which means many great games across the store have received chunky discounts. While I normally try to resist a big sale because I can end up buying quite a few games I don't actually want, I've bought several this year and I don't feel bad about it. I think it's because I'm trying to have a clear reason for buying a game beyond vague interest coupled with a deep discount. And I wanted to hear if you've been doing the same. Admittedly, I've been less caught by Steam sales since their heyday about ten years ago. The sales seem like less of an event these days, in part because there always seem to be a large number of games discounted at any given time, and also because Valve stopped running Flash deals. Those limited time discounts, which would only go up for a few hours, created the sense you need to be checking into a sale multiple times a day, just to make sure you didn't miss a great deal. (I think it's a good thing they're gone, by the way. They prey on the part of me that's susceptible to an impulse purchase.) Read more
-
-### Zero Parades is this year's best videogame bazaar
-Mon, 21 Dec 2026 12:00:00 +0000 — https://www.rockpapershotgun.com/zero-parades-is-this-years-best-videogame-bazaar
-
-I once played a spy RPG. It was brilliant, erratic, cursed. An anti-personnel mine in videogame form. Its enemies, that whole sick crew , called it a cynical counterfeit and an insult to the memory of Disco Elysium . Certainly, it has baggage to spare , and creative debts that are obvious from the opening cinematic. But somewhere along the road of treachery and Balkanisation , the project became something distinctive, something special. It became... Zero Parades: For Dead Spies. Read more
 

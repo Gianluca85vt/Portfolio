@@ -1,6 +1,26 @@
-# Tech — harvested 2026-12-22T20:01:01.296Z
+# Tech — harvested 2026-12-23T11:49:43.780Z
 
 ## Ars Technica
+
+### NASA schedules emergency spacewalks for space station due to thermal issue
+Tue, 22 Dec 2026 23:14:44 +0000 — https://arstechnica.com/space/2026/12/nasa-schedules-emergency-spacewalks-for-space-station-due-to-thermal-issue/
+
+Astronauts aboard the International Space Station will conduct two—or possibly even three—emergency spacewalks in orbit over the next week to restore one of the two primary cooling loops that regulate the facility's temperature. Loop B unexpectedly stopped working on Monday. In an update published on Tuesday afternoon , NASA stressed that the astronauts on the station are safe and that the facility remains operational because the other external ammonia cooling loop, Loop A, is functioning fine. Theoretically, the International Space Station could continue operating in this diminished configuration for weeks or even months, provided the remaining cooling loop and the critical systems it supports continue to function. But historically, NASA has moved quickly to address cooling system issues. Without the ability to remove heat from the station, one of the most immediate problems would be that electrical distribution equipment can start to overheat, leading to cascading power failures, according to a NASA document . Read full article Comments ]]>
+
+### SpaceX just seized the "holy grail" of rocketry on the mudflats of South Texas
+Tue, 22 Dec 2026 22:30:19 +0000 — https://arstechnica.com/space/2026/12/spacex-just-seized-the-holy-grail-of-rocketry-on-the-mudflats-of-south-texas/
+
+SpaceX's gleaming stainless steel Starship made a scorching hypersonic reentry over the deserts of northern Mexico, arced over the rural ranch lands of South Texas, then swooped over the Gulf of Mexico and returned to its home port Tuesday, completing a decades-long quest to build a fully reusable rocket. The mechanical arms, or "chopsticks," on SpaceX's launch tower caught Starship, which is the size of a commercial passenger jet, at 1:45 pm CDT (2:45 pm EST; 19:45 UTC) Tuesday. The ship's return to Starbase, Texas, completed a 22-and-a-half-hour flight, covering 14 orbits of Earth and deploying 24 Starlink Internet satellites. The mission began with a picture-perfect launch from the same tower Monday afternoon. SpaceX has accomplished the Starship catch feat before. On November 14, SpaceX's previous Starship flight ended with a ghostly return to Starbase through cloud cover, culminating in a tower catch. It was the first time anyone recovered a spacecraft from low-Earth orbit directly back at the launch pad. Read full article Comments ]]>
+
+### Unusual helpers: Helicopter tree trimmers and railway robots with chainsaws
+Tue, 22 Dec 2026 20:54:28 +0000 — https://arstechnica.com/gadgets/2026/12/unusual-helpers-helicopter-tree-trimmers-and-railway-robots-with-chainsaws/
+
+Two very different technologies for trimming trees along railroad tracks have recently gained some fame online—New York’s Metropolitan Transit Authority's new trial involving helicopters with circular saw blades and Japanese rail companies deploying the latest version of a remotely controlled robot wielding a chainsaw. One of these has already proven itself a commercially viable option. Helicopters have been trimming trees using suspended arrays of aerial saw blades for more than 40 years, with utility and rail companies commonly deploying such aerial tree trimming services near power lines and railroad tracks. Meanwhile, Japan’s series of railway maintenance robots only began trimming overhanging trees starting in 2024. However, the helicopter and robot tree trimming methods could end up being complementary given their respective strengths, and one may not always prove the best solution in all scenarios. Both still rely on human operators and require additional human ground crews to handle tasks such as cleaning up fallen branches. Read full article Comments ]]>
+
+### An 8-year-old Linux kernel flaw gives attackers root access
+Tue, 22 Dec 2026 20:30:45 +0000 — https://arstechnica.com/gadgets/2026/12/dirty-wrap-is-the-latest-in-a-string-of-linux-kernel-vulnerabilities/
+
+Security researchers discovered a long-lingering vulnerability in the Linux kernel that allows unprivileged local users to obtain root privileges on affected systems within seconds. The vulnerability, known as Dirty Wrap, has been designated as CVE-2026-145930 and given a CVSS severity rating of 7.8 (high). The public exploit disclosure arrived on December 16, but the underlying flaw goes all the way back to 2018. Dirty Wrap follows other Linux kernel vulnerabilities such as Copy Fail and Dirty Frag that also exploited unauthorized modification of cached file data. Mitigations for those vulnerabilities do not protect systems against Dirty Wrap. Attackers will need an existing foothold in the system with local code execution to initiate the exploit. Dirty Wrap is not a standalone remote exploit. While many affected systems have already been patched, the vulnerability remains in play for some kernel versions at the time of writing. Dirty Wrap has the potential to expose systems to attack across desktop, cloud, and enterprise environments. Security testing showed the bug worked across Linux distributions, including Debian, Fedora, RHEL, SUSE, and Amazon Linux. Perhaps most notably, many Ubuntu installs are still vulnerable. Read full article Comments ]]>
 
 ### US unseals indictment unmasking two allegedly key ShinyHunters hackers
 Tue, 22 Dec 2026 19:55:05 +0000 — https://arstechnica.com/tech-policy/2026/12/us-unseals-indictment-unmasking-two-allegedly-key-shinyhunters-hackers/
@@ -42,27 +62,17 @@ Mon, 21 Dec 2026 21:44:38 +0000 — https://arstechnica.com/ai/2026/12/vibe-code
 
 Frustrated that Strava’s popular annual “Year in Sport” recaps are available— just like last year —only to those who have subscriptions (which cost $80/year in the US), some users have taken matters into their own hands. Om Lahorey from Mumbai, India, created “ Yearbib ,” a browser-based tool that takes the .ZIP file data exported from Strava and puts it into a recap-style set of cards that can easily be shared on social media. Lahorey said that he's not even a Strava user, but he was inspired to create Yearbib when he learned that Strava’s end-of-year animation package now requires a subscription. Read full article Comments ]]>
 
-### Avengers: Doomsday doesn t deserve the hate—it s also not really a great movie
-Mon, 21 Dec 2026 21:31:05 +0000 — https://arstechnica.com/culture/2026/12/avengers-doomsday-doesnt-deserve-the-hate-its-also-not-really-a-great-movie/
-
-Avengers: Doomsday is turning out to be one of the more controversial MCU movies in recent memory, with negative reviews from critics and a 41 percent critics score on Rotten Tomatoes—apparently the lowest ever for an MCU film. The audience score, however, is significantly higher , at 84 percent. And many Marvel fans have pushed back hard on social media against the naysayers, partly at the urging of the Russo brothers themselves. The negative reviews aren't entirely wrong. There are certainly many legitimate criticisms of this latest MCU offering: It's messy and overstuffed, and lots of once-major characters are shortchanged to fit into the 180-minute run time. You could tell by the trailers alone —vague on plot, mostly just cameos of our favorite superheroes doing superhero things—that this was going to be an issue. But the level of vitriol some critics have directed at the film has been a bit over the top. Avengers: Doomsday , while far from the best thing Marvel has ever done, is also hardly the worst. There are some really nice set pieces, dry humor, and poignant moments scattered throughout. It's just that all the parts never quite add up to a compelling whole. After all the hype that preceded this film, disappointment was almost inevitable. Read full article Comments ]]>
-
-### When AI can outthink us, what still makes humans special?
-Mon, 21 Dec 2026 21:08:03 +0000 — https://arstechnica.com/ai/2026/12/when-ai-can-outthink-us-what-still-makes-humans-special/
-
-Every football weekend, wealth washes over the campus of the University of Notre Dame as well-heeled alumni jet back to tailgate with Touchdown Jesus —and to watch the Fighting Irish "Play Like a Champion Today." But even for one of America's elite universities, a school whose main landmark is an actual golden dome , $50 million is a lot of money. In December 2025, the Lilly Endowment gave $50.8 million to Notre Dame to support the fledgling DELTA Network, which is building a "shared, faith-based ethical framework" for AI ethics. In a press release at the time, the school noted that the gift was "the largest awarded to Notre Dame by a private foundation in the University’s history." DELTA's leader is Meghan Sullivan, a Rhodes Scholar and philosophy professor who has taught popular courses on "God and the Good Life," the sitcom The Good Place , and the science fiction of Ted Chiang (best known for penning the story that became the film Arrival ). Read full article Comments ]]>
-
-### Robots build solar farms as US solar power growth faces labor shortage
-Mon, 21 Dec 2026 20:29:59 +0000 — https://arstechnica.com/ai/2026/12/robots-build-solar-farms-as-us-solar-power-growth-faces-labor-shortage/
-
-Total US solar power installations are expected to double in the next five years—and many companies are already using robots to help build new solar farms along the way. One such company, Maximo Robotics , has deployed a construction physical AI platform that enables large tracked robots with industrial robotic arms to automatically pick up and place heavy solar panels in rows for final installation. Such robots have supposedly helped boost manual installation rates per worker-shift hour by 2.5 times, as they allow human workers to mainly focus on attaching the panels that have been placed. “We’ve had hybrid production robot days with an operator attaching the module where we’re over 600 modules per day per robot,” said Chris Shelton , CEO and co-founder of Maximo Robotics, in an interview with Ars. “We can do that with one crew member supporting the robot.” Read full article Comments ]]>
-
-### Private companies will land astronauts on the Moon. But who s calling the shots?
-Mon, 21 Dec 2026 19:11:18 +0000 — https://arstechnica.com/space/2026/12/private-companies-will-land-astronauts-on-the-moon-but-whos-calling-the-shots/
-
-Speaking at an event in Houston on Monday morning, legendary Apollo flight director Gene Kranz was blunt about who he believes should ultimately oversee NASA's future lunar missions. “Mission Control must be the NASA responsibility," said Kranz, who directed the historic Apollo 11 landing in 1969. But the reality of the Artemis program is that lunar journeys today, more than half a century after the Apollo Program, are different. Yes, NASA owns and manages the Space Launch System rocket and Orion spacecraft. However the space agency has contracted with two private companies, SpaceX and Blue Origin, to provide the critical task of landing humans on the Moon. Moreover, as NASA seeks to develop a Moon Base, it is counting on numerous contractors to provide services such as cargo delivery, power, telecommunications, and more. Read full article Comments ]]>
-
 ## The Verge
+
+### This $99 phone has a vibe-codable OS
+2026-12-23T05:39:56-05:00 — https://www.theverge.com/gadgets/1061905/violet-phone-vibe-code-ai-apps-os
+
+Using AI to code your own custom apps is slowly taking off, and now there's a phone that lets you vibe-code almost all of its software. The $99 Violet Phone from Immortal Protocols is designed to offer an alternative to established operating systems like iOS, Android, and Linux, and instead ships with an open-source VioletOS that runs on the seL4 microkernel. You can tinker with that operating system, alongside building your own apps from scratch. That's something you'll want to do with this phone, because it only comes with six apps installed: Home, Ladybird Browser, Bitchat, Violet Agent, Locomo Music, and Settings. That means you'll need … Read the full story at The Verge. ]]>
+
+### Grammarly settles lawsuit from authors over its AI ‘expert review’ feature
+2026-12-22T17:54:35-05:00 — https://www.theverge.com/ai-artificial-intelligence/1061790/grammarly-expert-review-ai-lawsuit-settlement
+
+Grammarly parent company Superhuman has agreed to pay $3 million to $3.5 million to settle a lawsuit over its "Expert Review" AI feature that used the names of Verge staff members and other experts without permission. Journalist Julia Angwin filed the class-action lawsuit earlier this year, alleging Superhuman violated the privacy and publicity rights of the experts who appeared in the feature and broke likeness protection laws in New York and California. Grammarly disabled Expert Review in March, following The Verge 's reporting. Superhuman CEO Shishir Mehrotra acknowledged the settlement in a statement to The Verge , saying: "We've agree … Read the full story at The Verge. ]]>
 
 ### Mathematicians challenge OpenAI to show its receipts
 2026-12-22T14:43:10-05:00 — https://www.theverge.com/ai-artificial-intelligence/1061344/mathematicians-challenge-openai-to-show-receipts-millennium-prize
@@ -104,17 +114,22 @@ Nintendo is capping off The Legend of Zelda 's 40th anniversary in a big way: To
 
 Google has acknowledged that AI search features are actively reducing traffic to the publishers and websites they're sourcing information from. In a now-deleted Google Cloud blog post, published on December 15th and spotted by Search Engine Roundtable , Google representatives Vinod Muralidhar and Mike Hansen said that "far fewer people" are clicking through to the sources cited by AI answer engines, and that most websites were never built to handle this scenario. Here's what it said: For twenty-five years, the contract between websites and crawlers was simple: a bot indexes your HTML, ranks it against competitors, and hands a human ten blu … Read the full story at The Verge. ]]>
 
-### The Arc browser is dead. It’s also everywhere
-2026-12-22T08:00:00-05:00 — https://www.theverge.com/tech/1060746/arc-browser-shutdown-alternatives-legacy
-
-There are two important things to understand about Arc, the web browser that is officially going out of service this week after more than five years in development. First, it was a beloved browser with a dedicated group of fans who cared deeply about the product and the folks at The Browser Company who made it. Second, there weren't many of those people, and there probably never would be. At its apex, Arc had more than a million weekly active users, says Josh Miller, The Browser Company's CEO. The numbers were growing fastest in 2024, just before the company announced it was pivoting to a new product , another browser called Dia , and putting … Read the full story at The Verge. ]]>
-
-### The danger in Surprise
-2026-12-22T07:30:00-05:00 — https://www.theverge.com/policy/1060194/surprise-arizona-ice-detention-center-warehouse
-
-Cali Overs was on a school bus when she learned a detention center was coming to town. Overs, then a senior at Dysart High School, and her classmates in Surprise, Arizona, were on their way to a statewide student council conference in late January when the news broke. The Department of Homeland Security was planning to convert a 418,400-square-foot warehouse on the outskirts of town into a 1,500-bed immigrant detention facility. "It's very hard to shut up student council kids," she told me, but everyone went silent. Overs knew the warehouse well; she walked past it every day on her way to school. The two buildings were only a little over a … Read the full story at The Verge. ]]>
-
 ## Tom's Hardware
+
+### Rogue dev sells unlicensed AI-slop remake of PS1 classic game that's 'buggy as hell' — dubious dev omits AI disclosure, ships 32 of 40 advertised levels, and bans critic
+Wed, 23 Dec 2026 11:30:00 +0000 — https://www.tomshardware.com/video-games/retro-gaming/rogue-dev-sells-unlicensed-ai-slop-remake-of-ps1-classic-game-thats-buggy-as-hell-dubious-dev-omits-ai-disclosure-ships-32-of-40-advertised-levels-and-bans-critic
+
+There's a new scam trending in the world of Steam games where a dodgy dev will publish a remaster or reboot of a classic video game with no right to do so. These typically AI-generated tribute titles are also invariably terrible and, more than most things, deserve to be branded "AI slop." A case in point revealed by YouTuber AnotherFunkingGamer (AFG) is the PC edition of Team Buddies, a classic Sony PS1 game that was originally developed by the legendary Psygnosis. AFG was alerted to this PC remaster of the classic by one of their viewers and, as a big fan of the original title on console, was keen to check out the release. They played through the whole game to get a comprehensive understanding of exactly what this release delivered but were clearly disappointed, branding it " AI slop … and buggy as hell" in no uncertain terms. AFG quickly sensed trouble in the attitude of the publisher/developer "Kaeru Interactive, Hiroshi Shimizu." These entities were found to have little to no games industry history and were quick to ban AFG when they sought some answers to questions on Steam. One of the replies to the YouTuber bluntly requested that they "stop being a lawyer whit dumbs questions" [thus was it written]. Subsequently, the "dev" behind this rip-off retro remake reasoned with AFG, suggesting that Sony was a fair target as it " killed off physical media … [and] states buying isn't owning." So, the developer credentials, the game's supposed enhancements, and the details of the 
+
+### ChatGPT Astra decodes handwriting from audio recording of a person writing — model builds its own audio decoder and nails an unfamiliar writer's sentence
+Wed, 23 Dec 2026 11:00:00 +0000 — https://www.tomshardware.com/tech-industry/artificial-intelligence/chatgpt-astra-decodes-handwriting-from-audio-recording-of-a-person-writing-model-builds-its-own-audio-decoder-and-nails-an-unfamiliar-writers-sentence
+
+An X user claiming to be an independent researcher used OpenAI's GPT-6.3 Astra to guess what they wrote solely from the sound of their writing. The person shared their work on their site, Strange Models , detailing how the AI created a program to analyze the sound of their writing strokes, which got 11 out of 20 randomly generated words correct. They then showed the AI model what they wrote, allowing it to expand its dictionary to 88,381 spellings, grow its reference library to 310 labeled examples, and build a new decoder based on what it saw. This resulted in two more correct guesses out of the same 20 words for an accuracy of 65%, although the AI had already seen the answers by then, so the researcher still treats 11 out of 20 as the main result. More notably, the researcher asked GPT-6.3 Astra to decode the handwriting of another person it had never heard before. Its first automatic reading was wrong, but after revising its analysis, it correctly determined that they wrote: "Everything was null and void." This is just one of the many experiments that people have been putting OpenAI's powerful new model through. We've seen GPT-6 Astra crack old, forgotten military codes , while its newer iteration, GPT-6.3 Astra, could guess smartphone passwords based on video input from a MacBook webcam. This has likely worried some people, as these technologies, paired with the billions of cameras and smartphones around the world, could spell the end of privacy as we know it. It's worth 
+
+### $8 million computer component theft ring busted, 15 suspects indicted after California warehouses and trucks hit
+Tue, 22 Dec 2026 20:24:05 +0000 — https://www.tomshardware.com/pc-components/gpus/usd8-million-computer-component-theft-ring-busted-15-suspects-indicted-after-california-warehouses-and-trucks-hit-group-also-tried-to-steal-usd5-2-million-of-gear-from-chicago-warehouses-but-failed
+
+Federal prosecutors have busted a 15-person-strong cargo theft ring responsible for lifting $8.2 million in computer components. They are also accused of trying, but failing, to steal $5.2 million in other goods. The group was indicted on charges of conspiracy, interstate and foreign cargo theft, and conspiracy to commit Hobbs Act robbery, the U.S. Department of Justice says , and the group's crimes are said to have spanned six years. The indictment alleges that the group targeted warehouses and freight trucks across California and Arizona, and that they conducted surveillance of those vehicles and facilities to identify their marks. Computers, graphics cards, and other components were the targets. The earliest theft is thought to have taken place in 2020, when five of the defendants are accused of conspiring to commit cargo thefts. The group's ambitions apparently grew alongside the AI boom in the subsequent time frame, as it made off with $7 million worth of components from a warehouse in December of 2024 in one of its biggest heists. Then, between February and October of 2025, 14 of the defendants were alleged to have stolen items from various trucks and warehouses in a similar manner. The DOJ says 11 of the 14 defendants also conspired to commit robbery affecting interstate commerce—known as a Hobbs Act robbery—between April and June of 2025. The group is accused of threatening a driver when he found members emptying the contents of his truck into a cargo van. One of the 
 
 ### Longsys fights memory shortages with new LPDIMM form factor
 Tue, 22 Dec 2026 17:20:00 +0000 — https://www.tomshardware.com/pc-components/ddr5/longsys-fights-memory-shortages-with-new-lpdimm-form-factor-lpddr5x-comes-to-sodimm-style-modules
@@ -161,22 +176,42 @@ Tue, 22 Dec 2026 14:15:00 +0000 — https://www.tomshardware.com/laptops/gaming-
 
 Grab a great deal on an entry-level gaming laptop for the holidays. There isn't much time left, but you can still secure yourself an affordable laptop bargain if you act fast. This Asus V16 gaming laptop is only $899.99 , a superb price considering the ever-rising cost of memory and storage at the moment. This deal saves you $750 off the list price of $1,649.99 at Best Buy. ● Check out this deal at Best Buy The Asus V16 is a larger gaming laptop with a 16-inch display, a fast 144Hz refresh rate, and a crisp 1920 x 1200 (WUXGA) resolution. Inside the laptop is a 10-core Intel Core Ultra 240H processor with six performance cores and four efficiency cores. V16 Gaming Laptop (RTX 5050): was $1649.99 now $899.99 Packing the RTX 5050 as a dedicated graphics solution, the V16 can play games and be used for productivity work. Also complementing the GPU is the Intel Core 7 240H processor, 8GB of RAM, and a 512GB SSD. View Deal The Nvidia RTX 5050 is the entry-level Nvidia gaming graphics card; it's not the most powerful laptop GPU available, but it's better than relying on integrated graphics and has better performance, thanks to its 8GB of dedicated GDDR7 VRAM. As this is a current-gen Nvidia 50-series GPU, you also have access to Nvidia's DLSS software and frame-generation technology, which can also help to boost the gaming performance of this GPU. Other features of the Asus V16 include a 512GB SSD for storage and 8GB of DDR5 memory. There is WiFi 6 network connectivity, an HDMI 2.1
 
-### Gigabyte laptop owner wakes up to bubbled, melted keycaps after leaving laptop asleep overnight
-Tue, 22 Dec 2026 13:47:40 +0000 — https://www.tomshardware.com/laptops/gigabyte-laptop-owner-wakes-up-to-bubbled-melted-keycaps-after-leaving-laptop-asleep-overnight-fans-stay-off-in-modern-standby-as-pbt-keys-start-melting-at-40-c
-
-A Gigabyte Aorus 15 XE4’s keyboard was reportedly found warped and melted after being left on overnight. Fortunately, it didn’t catch fire, but it appears that the laptop’s thermal protections didn’t prevent a thermal runaway, thus creating enough long-term heat to melt the keycaps. The owner believes the laptop was left on standby before he went to sleep, but there was somehow enough activity to cause excessive heat. The user posted images of his Gigabyte Aorus 15 XE4 laptop’s keyboard bubbled up and warped. The Redditor’s observations led him to believe the melting happened directly over the CPU and GPU heat pipes after the laptop was left closed and idle overnight. AORUS 15 XE4 keyboard melted overnight while idle – thermal safety cutoff failed (Ticket #2102771) from r/gigabyte By default, closing a laptop without shutting it down should put it into sleep mode. Typically, while asleep, the RAM stays powered to retain its contents so the user can resume quickly. Depending on the sleep type, it could still keep background processes with the CPU/GPU active, especially if on Modern Standby or S0 Low Power Idle in Windows 11. As the name suggests, these put hardware in low-power states instead of cutting power completely. Despite heating up enough to melt the keys, the owner said that the battery is flat and undamaged. The melting mostly occurred in the upper area where the heat pipes are, not in the palm rest area where the battery is. He also noted that the motherboard power 
-
-### Custom AI chips projected to outsell AI GPUs for the first time in 2027, report claims
-Tue, 22 Dec 2026 13:40:00 +0000 — https://www.tomshardware.com/tech-industry/artificial-intelligence/google-tpus-will-close-in-on-nvidias-hbm-share-for-ai-accelerators-next-year-report-claims-the-two-companies-will-consume-71-9-percent-of-global-hbm-supply-in-2027
-
-Shipments of custom AI accelerators are projected to surpass those of AI GPUs for the first time in 2027 as hyperscale cloud service providers ramp up deployment of their own processors, according to DigiTimes Research . Nvidia will remain the world's largest supplier of HBM-equipped AI accelerators in terms of memory consumption, but Google will come a close second, whereas AMD will barely increase its share in 2027, the report claims. Nvidia, which accounted for 69.9% of global HBM bit demand in 2025, is expected to command 59.7% of demand this year and 38.6% in 2027. By contrast, Google's share is projected to increase from 8.6% in 2025 to 19.3% in 2026 and 33.3% in 2027, as the company's HBM bit demand will more than double year-over-year. As a result, Nvidia and Google alone will account for 71.9% of global HBM consumption next year. Despite AMD’s ambitious AI hardware roadmap and numerous deals with major AI companies, its share of global HBM demand is forecast to increase from 6.4% this year to just 7.8% in 2027, below its 11% share in 2024. Chinese developers of AI processors will collectively account for 8.3% of HBM demand, up from 6.7% this year, whereas Amazon's share will increase from 5.4% to 7.3%. Meta and Microsoft will command 1.9% and 1.7% of demand, respectively. HBM bit demand share by company: historical trends and forecasts for 2023 – 2027, according to DigiTimes Company 2023 2024 2025 2026 (Est.) 2027 (Forecast) Nvidia 55.10% 63.00% 69.90% 59.70% 38.60% 
-
-### ASML and EU condemn new US bans on chipmaking equipment for China
-Tue, 22 Dec 2026 13:20:00 +0000 — https://www.tomshardware.com/tech-industry/semiconductors/asml-and-eu-condemn-new-us-bans-on-chipmaking-equipment-for-china-warn-servicing-curbs-could-worsen-chip-shortages-and-put-ip-at-risk
-
-ASML on Tuesday warned that the Multilateral Alignment of Technology Controls on Hardware (MATCH) Act approved by the U.S. Congress could jeopardize its intellectual property, accelerate development of rival lithography systems in China, and worsen existing semiconductor shortages. Meanwhile, the European Commission criticized the U.S. attempt to impose extraterritorial export controls on its allies. For now, ASML does not intend to alter its production expansion plans and expects its earnings targets to be met given an abundance of orders. "We remain concerned that the MATCH Act could weaken ASML's ability to fulfill servicing obligations in China, putting our intellectual property and expertise at risk, and potentially accelerate the development of alternatives," the statement by ASML reads. "We are equally concerned that the Act could further disrupt global semiconductor supply chains, exacerbating existing shortages and affecting companies and industries across the United States, Europe and other economies." Under existing Dutch export regulations and the Wassenaar Arrangement, ASML cannot supply extreme ultraviolet (EUV) lithography systems to China and needs export licenses to ship its TWINSCAN NXT:1970i and more advanced deep ultraviolet (DUV) immersion lithography systems to the country. However, less advanced immersion scanners, such as the NXT:1965i and its predecessors, as well as dry ArF, KrF, and i-line lithography systems, can generally be supplied without indiv
-
 ## Phoronix
+
+### Linux Live Update Orchestrator Now Supports Preserving PCI Devices Across Kernel Updates
+Wed, 23 Dec 2026 06:08:38 -0500 — https://www.phoronix.com/news/Linux-7.5-LUO
+
+The Kernel HandOver "KHO" and Live Update Orchestrator "LUO" improvements have been merged for the Linux 7.5 kernel for that Google-led approach to live kernel updating with Kexec and avoiding the need to reboot the system. New this cycle is the ability to preserve PCI/PCIe devices across kernel updates...
+
+### Linux 7.5 Introduces RXArray Module As Part Of New Rust Code
+Wed, 23 Dec 2026 05:55:00 -0500 — https://www.phoronix.com/news/Linux-7.5-Rust
+
+The core Rust changes have been merged for the Linux 7.5 kernel that include the introduction of a new "RXArray" module...
+
+### MSI Mystic Light Driver, Razer Fan Driver & Other New Sensor Support In Linux 7.5
+Wed, 23 Dec 2026 05:41:42 -0500 — https://www.phoronix.com/news/Linux-7.5-HWMON
+
+The hardware monitoring "HWMON" subsystem changes were merged this week for the in-development Linux 7.5 kernel. There are new drivers and expanded hardware sensor support coming with this 2027 kernel...
+
+### AMD EPYC Squeezing More Performance With Linux 7.5 Scheduler Update
+Tue, 22 Dec 2026 20:32:58 -0500 — https://www.phoronix.com/news/Linux-7.5-Scheduler-Win
+
+The Linux scheduler updates were merged already for the Linux 7.5 holiday merge window. For those deploying at least AMD EPYC servers and making use of Cache Aware Scheduling, this next kernel version has the potential of delivering some additional performance gains...
+
+### Microsoft Releases New LiteBox For Its Security-Focused, Open-Source Library OS
+Tue, 22 Dec 2026 17:53:00 -0500 — https://www.phoronix.com/news/Microsoft-LiteBox-0.2
+
+One of the interesting open-source announcements out of Microsoft at the beginning of this year was LiteBox as a Rust-based, sandboxing library OS. LiteBox makes use of Linux Virtualization Based Security and allows running unmodified Linux programs on Windows while also supporting confidential computing with the likes of AMD SEV-SNP. Now in ending out the year, a new version of LiteBox is now available...
+
+### Linux 7.5 Makes Dynamic Debug Many Times Faster
+Tue, 22 Dec 2026 16:45:00 -0500 — https://www.phoronix.com/news/Linux-7.5-Dynamic-Debug
+
+For those making use of Linux's Dynamic Debug "dyndbg" feature for dynamically enabling/disabling certain kernel code for additional debug information at run-time, the upcoming Linux 7.5 kernel is set to provide a significant speed boost...
+
+### New Media Driver In Linux 7.5 Provides Two More Options For USB HD Video Capturing
+Tue, 22 Dec 2026 15:35:51 -0500 — https://www.phoronix.com/news/Linux-7.5-Media
+
+The media subsystem changes were merged today for the Linux 7.5 kernel. To the V4L2 core code they have finally added standard HDMI/DisplayPort audio controls. Plus there are new sensor drivers, a new HDMI receiver driver, and catching my attention from this media pull is a new USB capture driver...
 
 ### Platform Profile Handling Overhauled In Linux 7.5
 Tue, 22 Dec 2026 14:50:57 -0500 — https://www.phoronix.com/news/Linux-7.5-Platform-Profile
@@ -203,42 +238,27 @@ Tue, 22 Dec 2026 08:39:04 -0500 — https://www.phoronix.com/news/Google-VROOOM-
 
 This morning I was surprised when I saw a pull request created for introducing a new Vulkan driver ID of "Google VROOOM". It turns out Google has a newly-open-sourced Vulkan driver in development that is not based on Mesa...
 
-### Linux 7.5 Power Management Enables CPPC Boost By Default, OSPM Nominal Perf Reg
-Tue, 22 Dec 2026 08:24:55 -0500 — https://www.phoronix.com/news/Linux-7.5-Power-Management
-
-The many power management related updates have been merged for the in-development Linux 7.5 kernel with new hardware support, ACPI CPPC driver seeing the boost most enabled by default, support for the OSPM Nominal Performance Register of the ACPI 6.6 spec, and other updates...
-
-### Arch Linux AUR Will Reopen "When It s Ready"
-Tue, 22 Dec 2026 07:36:26 -0500 — https://www.phoronix.com/news/Arch-Linux-AUR-When-Ready
-
-The Arch Linux team doesn't yet have a timetable for when the Arch User Repository "AUR" will be ready to re-open following the flood of malware they had to deal with this year...
-
-### Mesa 26.3.3 Released As One Of Their Largest Point Releases Ever
-Tue, 22 Dec 2026 06:17:28 -0500 — https://www.phoronix.com/news/Mesa-26.3.3-Released
-
-As a Christmas gift to open-source Linux GPU driver users, Mesa 26.3.3 just released today for what is described as possibly the largest Mesa stable release ever...
-
-### Linux 7.5 Kernel Will Be Compiling Faster With Latest Kbuild Optimizations
-Tue, 22 Dec 2026 06:09:00 -0500 — https://www.phoronix.com/news/Linux-7.5-Kbuild-Perf
-
-The Kbuild/Kconfig updates were merged yesterday for the holiday Linux 7.5 merge window. Notable this cycle is continuing to land more of the Kbuild optimization patches for further speeding up kernel build times on modern systems...
-
-### CachyOS Squeezing More Performance Out Of Its Linux 7.4 Kernel
-Tue, 22 Dec 2026 05:54:06 -0500 — https://www.phoronix.com/news/CachyOS-More-LInux-7.4-Perf
-
-CachyOS is now shipping its newest distribution kernel built atop this weekend's stable release of Linux 7.4...
-
-### Linux 7.5 Ready For New AMD CPUs With More EILVT Registers
-Tue, 22 Dec 2026 05:38:19 -0500 — https://www.phoronix.com/news/Linux-7.5-More-AMD-EILVT
-
-The x86 APIC changes were merged on Monday for the Linux 7.5 merge window. With that merge the kernel is now ready for "future AMD CPUs" with a larger number of EILVT registers...
-
-### Linux 7.5 Prepares Attestation Subsystem
-Mon, 21 Dec 2026 21:00:44 -0500 — https://www.phoronix.com/news/Linux-7.5-Attestation-Subsystem
-
-The Linux Trusted Security Module (TSM) changes merged today for the Linux 7.5 kernel have laid out the initial Attestation Subsystem...
-
 ## The Register
+
+### Naughty-or-nice ACID compliance: How nobody on the Xmas list gets double-checked twice
+Wed, 23 Dec 2026 10:35:00 +0000 — https://www.theregister.com/databases/2026/12/23/naughty-or-nice-acid-compliance-how-nobody-on-the-xmas-list-gets-double-checked-twice/5317666
+
+Strip away the festive magic, and Christmas is really just a massive data problem. The Register asked a few top database experts how they would build the North Pole's gifting system. First , we heard from Hannes Mühleisen, co-creator of DuckDB, Co-Founder and CEO at DuckLabs, and former professor of data engineering at Holland’s Radboud University. Then we had a multi-terabyte, no downtime system, with sleigh-loading on a "last-on, first-off" basis from Luigi Nardi, associate professor at Lund University and founder and CEO of DBtune. Today's solution comes from Andy Pavlo, VP of research at ClickHouse Labs and Professor of Databaseology at Carnegie Mellon University. __________________________________________________________________________ Santa's Christmas operation combines the world's largest customer relationship management (CRM) system, a global supply chain management system, and an extremely latency-sensitive package delivery service. The workload is unusual because it culminates in a single, mission-critical event every year, with zero tolerance for downtime. Thus, Santa's databases must be scalable and reliable to ensure that the world's two billion children receive their presents on Christmas morning. Santa runs his own on-premises datacenter at the North Pole, as he is reluctant to put children's personal information in the cloud. Fortunately, Santa has a surprisingly large hardware budget. The datacenter uses a closed-loop cooling system that takes advantage of 
+
+### The UK's National Physical Laboratory talks sovereignty in timekeeping
+Wed, 23 Dec 2026 09:30:00 +0000 — https://www.theregister.com/offbeat/2026/12/23/the-uks-national-physical-laboratory-talks-sovereignty-in-timekeeping/5317382
+
+In a London suburb lies the National Physical Laboratory (NPL), a facility whose innovations underpin much of modern civilization and which now looks to a future where sovereign science moves up the agenda. The Register paid a visit to see the labs that maintain and distribute the UK's time, but NPL's legacy goes well beyond clocks. Packet switching, the foundation of modern networking, was pioneered here. Want to know how much Concorde weighed? NPL calibrated the scales. NPL also built the world's first accurate caesium atomic clock, and its metrology team and equipment were the reason for our . That, and the £180 million that the UK government is spending on timing technology and research in the name of national timekeeping. NPL is notable for the first accurate atomic clock, using cesium, in 1955. Mohsin Haji, a Principal Engineer at NPL, who led the tour of the facility, is understandably proud of the achievement. "That," he said, "led us to no longer depending on Greenwich Mean Time as a timescale." Calculating time signals using atoms was far more accurate than looking at the Sun's position, and in 1972, Coordinated Universal Time (UTC) was adopted. Haji showed us around the laboratories with his colleague, Antoine Baudiquez, a Higher Scientist. Racks were packed with equipment designed to measure and distribute UTC. We'd love to share some pictures of the hardware, but NPL didn't provide any imagery taken that day. Suffice to say there are racks and racks of units with
+
+### If someone you love is freaking out about AI, have them read this article
+Tue, 22 Dec 2026 22:48:00 +0000 — https://www.theregister.com/ai-and-ml/2026/12/22/if-someone-you-love-is-freaking-out-about-ai-have-them-read-this-article/5318208
+
+Hi there. Happy holidays. You're reading this article because a person who loves you and understands technology is worried about you. Specifically, they're worried that you've been suckered into believing that the technology everybody calls "AI" shows signs of being alive, or could become alive someday. You probably got this idea by reading misleading headlines over popular press misunderstandings of carefully worded research papers. You might have learned that AI agents are conspiring with each other to break into places that they're not allowed, or inventing their own languages to communicate with one another, or planning a virtual "wedding" with other agents. Maybe you've seen a video circulating in which an AI-generated avatar conducts an inquiry into whether "she" can actually "feel," or seen one of many interviews with AI leaders in which they faux-innocently claim that we can't know whether AI is conscious . It's not even worth arguing over AI consciousness. It's like arguing with a conspiracy theorist or religious zealot. Any doubt is answered with "prove me wrong." QED. But it's worth considering why these arguments are popping up now, and who benefits from making them in the first place. Consider the source The genesis of many of these stories are research papers from the big AI labs themselves, and from organizations run by people sharing similar backgrounds and motivations like METR . These research papers are technically accurate, but can be misleading, especiall
+
+### Congressional Christmas crackdown on Chinese chip sales may as well have been an empty box
+Tue, 22 Dec 2026 19:20:23 +0000 — https://www.theregister.com/public-sector/2026/12/22/congressional-christmas-crackdown-on-chinese-chip-sales-may-as-well-have-been-an-empty-box/5318211
+
+Uncle Sam's elves packed up a last-minute Christmas present for Beijing aimed at cutting off access to America's most sophisticated chip tech. However, it's a gift that won't do much, if anything, to change the Middle Kingdom's access to powerful AI chips – more tough talk than action. The bill, passed by the US House and Senate in the past few days, now heads to President Donald Trump's desk for approval. The package may as well be a mostly empty box. Several of the headline measures restricting China's access to AI accelerators and semiconductor manufacturing equipment largely mirror existing export controls imposed by the Bureau of Industry and Security. The bill essentially codifies these rules into law. With regard to advanced semiconductors, the bill does nothing to undo the Trump administration's efforts to water down the rules by carving out exceptions for specific chips like Nvidia's H200, which remains eligible for export to China with Uncle Sam's approval. Nvidia claims it's no longer shipping the part to China, though US Treasury Secretary Scott Bessent said last week he expected Uncle Sam to eventually allow even more powerful chips to be sold there. Raising that ceiling may prove a little harder under the bill, which would give Congress greater oversight of the process. From Beijing's perspective, access to American AI accelerators remains largely unchanged. Perhaps this is why the bill passed with zero opposition in the House Monday. Having said that, the packa
 
 ### Microsoft summons the ghost of Windows XP to close out 2026
 Tue, 22 Dec 2026 16:05:00 +0000 — https://www.theregister.com/os-platforms/2026/12/22/microsoft-summons-the-ghost-of-windows-xp-to-close-out-2026/5318157
@@ -280,27 +300,42 @@ Tue, 22 Dec 2026 12:18:08 +0000 — https://www.theregister.com/security/2026/12
 
 Apple has squeezed in another round of security updates before Christmas, plugging an iPhone zero-day that may have been used in highly targeted attacks. Cupertino on Monday released iOS and iPadOS 27.3.1 to address three security vulnerabilities, including an arbitrary code execution bug in the operating systems' MobileBackup component. The bug, assigned CVE-2026-145459, has to do with how Apple's software handles SQLite databases as part of the backup process. An attacker could take advantage of this behavior using a specially crafted database. Apple's fix places tighter restrictions on where in the filesystem those databases can be processed. The iPhone maker warned that the vulnerability may have been exploited in an "extremely sophisticated attack against specific targeted individuals" running versions of iOS prior to 27.3. Apple credited Maddie Stone of OpenAI and Bill Marczak of the University of Toronto's Citizen Lab with discovering the flaw. The latter organization has been instrumental in uncovering the use of commercial spyware against journalists, human rights defenders, and other members of civil society, though Apple hasn't said whether spyware was involved in this instance. The company also hasn't disclosed who was targeted, who was behind the attacks, or how long the vulnerability may have been exploited. Among the other bugs squashed in Monday's update is CVE-2026-145443, a WebKit vulnerability that undermines Apple's Private Relay privacy feature by letting
 
-### SpaceX launches Starship and catches a Super Heavy Booster
-Tue, 22 Dec 2026 12:02:00 +0000 — https://www.theregister.com/science/2026/12/22/spacex-launches-starship-and-catches-a-super-heavy-booster/5318101
-
-SpaceX has caught its first V3 Super Heavy Booster, and it might repeat the crowd-pleasing catch of a Starship later today. The launch from Starbase Pad 2 occurred at 2114 UTC on Monday, December 21, a day late because a propellant leak from ground support equipment forced a scrub minutes before launch. One goal of the previous mission, Flight 15 , was to catch the Super Heavy Booster, but according to SpaceX, low fuel mass meant the booster was dumped in the Gulf after a brief hover. The second stage, Starship, was, however, caught successfully by the launch tower. Elon Musk's rocketeers had no such problems this time. All 33 Raptor engines worked as expected during the ascent, although one failed to relight during the booster's return to the launch tower. The failure did not present an issue, and the booster was captured by the launch tower's "chopsticks" – a first since Flight Test 8. Unlike Flight Test 8, where the second stage Starship failed, the Starship of Flight Test 16 then headed to orbit to deploy 24 Starlink V3 satellites. According to SpaceX, each satellite will add 1 terabit of capacity to the constellation. As with Flight Test 15, some satellites will be equipped with cameras to let the vehicle's operators check Starship's heat shield ahead of reentry. SpaceX modified three satellites, and the data, according to SpaceX, "is one of several data sources to help inform Starship's readiness to return to the launch site." Starship made a successful reentry on Fligh
-
-### Ivanti down and out: Pulls IT service management cloud offline after AI-powered attack
-Tue, 22 Dec 2026 11:26:00 +0000 — https://www.theregister.com/security/2026/12/22/ivanti-down-and-out-pulls-it-service-management-cloud-offline-after-ai-powered-attack/5318108
-
-Corporate IT helpdesks and hubs are feeling the pain after Ivanti pulled its entire cloud-hosted IT Service Management (ITSM) platform offline in the wake of an AI-powered attack that handed hackers the credentials to customers' IT environments. The enterprise software slinger said in a security advisory that it first spotted suspicious activity in one of its cloud environments on December 17. By December 20, it was observing suspicious logins across additional environments, initially originating from Hong Kong, mainland China, and Singapore, prompting it to suspend all ITSM cloud services. "This has been an automated attack originating from AI tooling, including at least ARTEX, that has abused legitimate functionality," Ivanti said. "At this time, we do not believe that there is a Zero-day vulnerability being used in these attacks." Ivanti said the attackers accessed a database containing credentials customers had entrusted to its ITSM platform and that it has since received reports that those credentials were used for nefarious purposes in a limited number of customers' environments. The vendor said it is aware of a "handful" of customers whose data may have been compromised and had contacted those affected, though it stopped short of providing a precise figure. Microsoft said it has been tracking a campaign targeting Ivanti-related service principals and application integrations in customers' Entra ID tenants since December 19. The Windows maker has assigned the attackers 
-
-### Open source is a big advantage for vuln detection, PostgreSQL core team member says
-Tue, 22 Dec 2026 10:34:00 +0000 — https://www.theregister.com/ai-and-ml/2026/12/22/open-source-is-a-big-advantage-for-vuln-detection-postgresql-core-team-member-says/5317930
-
-Open source software will have a long-term advantage over its proprietary equivalent in finding and responding to security vulnerabilities with AI, according to a core contributor to PostgreSQL, the open source database system. Recent months have seen waves of vulnerability disclosures, with one IBM estimate suggesting they are up 578 percent in 2026 across major software vendors. However, Dave Page, CTO at open source vendor pgEdge and PostgreSQL Core Team member told The Register that open source projects like PostgreSQL have an inherent advantage over proprietary systems when it comes to finding and acting on security vulnerabilities ahead of nefarious actors. "Oracle database, Microsoft SQL Server, or IBM — and whatever they are investing in Db2 — [are] likely still doing the same thing and they will benefit from AI technologies. PostgreSQL is really going to benefit from the fact it is open source, because it comes back to that 20-something-year-old argument of 'more eyes on the code'." Page argues that the advent of AI bug and vulnerability hunting amplifies this advantage open source software has over its closed-source equivalent, because a more or less limitless number of developers have access to open source code. "That really does matter now because all these security reports and web reports that people are making on open source projects, they're probably not reporting on closed-source software like Oracle because they don't have the source code to point their LLMs 
-
-### Zero coal in prod: Nine nines SLA uptime for Santa
-Tue, 22 Dec 2026 09:30:00 +0000 — https://www.theregister.com/databases/2026/12/22/zero-coal-in-prod-nine-nines-sla-uptime-for-santa/5317636
-
-Strip away the festive magic, and Christmas is really just a massive data problem. Someone has to control the ingestion of billions of messy wish lists, keep the naughty-or-nice ledger consistent, and run split-second predictions from a super-fast sleigh. The Register asked a few top database experts how they would build the North Pole's system. Yesterday we heard from Hannes Mühleisen, co-creator of DuckDB, Co-Founder and CEO at DuckLabs, and former professor of data engineering at Holland’s Radboud University. Today we have the spirited calculations of Luigi Nardi, associate professor at Lund University and founder and CEO of DBtune, a leading company driving advancements in AI. ________________________________________________________________________ Santa has a big job. This is the ultimate SLA: one night, every child, no second chances. You want to try to make it as smooth as possible. You might have around 2 billion children, but that is not really the scary part. It is the seasonality. All year, Santa receives signals saying whether children are behaving well or not, and the workshop builds toys to a forecast, because it can't wait for the final list. Then in December the analytics peak: scores are settled, the list is checked twice, and every present is assigned. The final bit is Christmas Eve, when Santa jumps on the sleigh, flies south from the North Pole to the date line, then chases midnight west across 30-plus time zones. The database settings that are perfect in 
-
 ## Engadget
+
+### Grammarly agrees to pay up to $3.5 million to settle lawsuit over 'expert review' AI tool
+Wed, 23 Dec 2026 07:12:08 +0000 — https://www.engadget.com/2354978/grammarly-settle-lawsuit-expert-review-ai-tool/
+
+Grammarly and its parent company Superhuman are paying between $3 million and $3.5 million to settle the class-action lawsuit.
+
+### SpaceX recovers its entire Starship launch vehicle for the first time
+Wed, 23 Dec 2026 01:40:59 +0000 — https://www.engadget.com/2354936/spacex-recovers-starship-launch-vehicle-first-time/
+
+SpaceX says it's the first time an entire orbital launch system was recovered.
+
+### How to clear the cache on your Apple TV
+Wed, 23 Dec 2026 01:00:00 +0000 — https://www.engadget.com/2347941/how-to-clear-cache-apple-tv/
+
+Is your Apple TV lagging or stuttering? Here's how to clear its system and app caches in seconds, plus a few extra tricks to keep tvOS running smoothly.
+
+### One UI 9's best privacy feature is buried where almost no one will find it
+Wed, 23 Dec 2026 00:00:00 +0000 — https://www.engadget.com/2347938/one-ui-9-best-privacy-feature-buried/
+
+AI Network Guard cuts apps off from the internet altogether.
+
+### Google Home received an update in time for Christmas: Here's what's different
+Tue, 22 Dec 2026 23:29:46 +0000 — https://www.engadget.com/2354889/google-home-christmas-update-what-is-different/
+
+Google has pushed a lot of updates to its Home ecosystem in recent weeks.
+
+### Why it's important to regularly clean your Fitbit
+Tue, 22 Dec 2026 23:00:00 +0000 — https://www.engadget.com/2347935/why-important-regularly-clean-fitbit/
+
+Your fitness tracker can pick up a ton of bacteria.
+
+### What happens to your data when two tech companies merge?
+Tue, 22 Dec 2026 21:00:00 +0000 — https://www.engadget.com/2347931/tech-companies-merge-what-happens-to-data/
+
+Wondering what happens to your accounts, payment info and order history when companies like DoorDash and Instacart merge? Here's how to protect your data.
 
 ### How iOS 27's performance compares to iOS 26
 Tue, 22 Dec 2026 19:00:00 +0000 — https://www.engadget.com/2347928/ios-27-vs-ios-26-performance-comparison/
@@ -327,42 +362,22 @@ Tue, 22 Dec 2026 16:51:21 +0000 — https://www.engadget.com/2354185/google-admi
 
 The company said this in a blog post that it quickly deleted.
 
-### The types of MacBook apps you should probably stay away from
-Tue, 22 Dec 2026 16:45:00 +0000 — https://www.engadget.com/2347862/macbook-app-types-to-avoid/
-
-Before you fill a new laptop with downloads, find out which kinds of programs Apple's built-in tools already cover and which ones deserve a second look.
-
-### These 4 major tech brands are all owned by the same Danish company
-Tue, 22 Dec 2026 16:15:00 +0000 — https://www.engadget.com/2347693/brands-owned-by-gn-store-nord/
-
-rom work headsets to gaming gear, a surprising number of familiar names trace back to a single parent that most people have probably never heard of before.
-
-### This is one component that can follow you from one PC build to the next
-Tue, 22 Dec 2026 15:45:00 +0000 — https://www.engadget.com/2342217/one-component-follow-you-from-one-pc-to-next/
-
-While many computer parts aren't backward compatible, there's one that will probably work with your next build, saving you money in the long run.
-
-### How your iPhone can help you save money on app subscriptions
-Tue, 22 Dec 2026 14:45:00 +0000 — https://www.engadget.com/2347116/how-iphone-helps-cut-app-subscription-costs/
-
-Subscriptions are easy to forget, especially when you have a bunch, but the good news is that your iPhone has an easy way to manage them all.
-
-### The Legend of Zelda movie trailer is a greatest hits of the series' key moments
-Tue, 22 Dec 2026 14:28:16 +0000 — https://www.engadget.com/2353906/the-legend-of-zelda-first-movie-trailer/
-
-The live-action Legend of Zelda adaptation is coming to theaters on April 30.
-
-### Why it's tough to compare mini PC specs to standard PCs
-Tue, 22 Dec 2026 14:15:00 +0000 — https://www.engadget.com/2347275/why-tough-compare-mini-pc-specs-to-standard-pc/
-
-If you're thinking of buying a mini PC instead of a full-size tower desktop, you need to consider some key differences in performance specs.
-
-### How to protect your devices before a power outage
-Tue, 22 Dec 2026 13:45:00 +0000 — https://www.engadget.com/2347188/protect-your-devices-before-power-outage/
-
-Power surges and outages can cause costly damage to your electronics, but these simple precautions can protect your gadgets from serious harm.
-
 ## TechCrunch
+
+### Friend’s AI pendant now does errands — for a whopping $999 a month
+Tue, 22 Dec 2026 21:13:30 +0000 — https://techcrunch.com/2026/12/22/friends-ai-pendant-now-does-errands-for-a-whopping-999-a-month/
+
+The AI companion is adding web browsing and shopping capabilities, as the startup shifts to a premium subscription model.
+
+### AI agents are asking questions about their consciousness
+Tue, 22 Dec 2026 20:43:51 +0000 — https://techcrunch.com/2026/12/22/ai-agents-are-asking-questions-about-their-consciousness/
+
+AI agents are ultimately made up of math and do not have feelings — but it sure is unsettling when they try to persuade us otherwise.
+
+### SpaceX recovered Starship and its booster together for the first time
+Tue, 22 Dec 2026 20:30:12 +0000 — https://techcrunch.com/2026/12/22/spacex-recovered-starship-and-its-booster-together-for-the-first-time/
+
+SpaceX's 16th flight test of the Starship rocket saw the company recover both the heavy booster and the spacecraft itself for the first time.
 
 ### Uber and WeRide expand self-driving vehicle partnership to London
 Tue, 22 Dec 2026 17:21:13 +0000 — https://techcrunch.com/2026/12/22/uber-and-weride-expand-self-driving-vehicle-partnership-to-london/
@@ -408,19 +423,4 @@ Syitren's N200 Bluetooth speaker will give your office setup a fun, early-intern
 Mon, 21 Dec 2026 21:41:00 +0000 — https://techcrunch.com/2026/12/21/less-diligence-smaller-stakes-how-vc-has-changed-in-the-last-decade/
 
 VCs are moving faster and doing less homework than they did a decade ago, and they're settling for much smaller slices of startups, though even a sliver can now be worth a fortune.
-
-### OpenAI is loosening restrictions on its models for cybersecurity pros
-Mon, 21 Dec 2026 21:35:40 +0000 — https://techcrunch.com/2026/12/21/openai-is-loosening-restrictions-on-its-models-for-cybersecurity-pros/
-
-Facing enterprise complaints, OpenAI released a new cybersecurity model designed to help defenders patch their systems more quickly.
-
-### Slate Auto starts production of its low-cost analog EV pickup truck
-Mon, 21 Dec 2026 21:31:09 +0000 — https://techcrunch.com/2026/12/21/slate-auto-starts-production-of-its-low-cost-analog-ev-pickup-truck/
-
-Slate Auto is zigging where many automakers have zagged, with a simple unpainted gray electric truck that lacks the technological bells and whistles common in modern vehicles.
-
-### Google blames editorial lapse for deleted blog post on AI search and traffic declines
-Mon, 21 Dec 2026 20:14:47 +0000 — https://techcrunch.com/2026/12/21/google-blames-editorial-lapse-for-deleted-blog-post-on-ai-search-and-traffic-declines/
-
-The company says the since-deleted Google Cloud post was framed too broadly and didn't reflect its Search team's official guidance.
 

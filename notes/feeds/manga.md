@@ -1,72 +1,102 @@
-# Manga — harvested 2026-12-22T20:01:01.296Z
+# Manga — harvested 2026-12-23T11:49:43.780Z
 
 ## Anime News Network
 
-### Yaiba: Samurai Legend Season 2 Anime to Stream on Hulu on January 9, Netflix on May 15
-Tue, 22 Dec 2026 14:30:00 -0500 — https://www.animenewsnetwork.com/news/2026-12-22/yaiba-samurai-legend-season-2-anime-to-stream-on-hulu-on-january-9-netflix-on-may-15/.245106
+### Sekiro: No Defeat TV Anime's New Video Reveals Opening Song, January 6 Debut
+Wed, 23 Dec 2026 05:05:17 -0500 — https://www.animenewsnetwork.com/news/2026-12-23/sekiro-no-defeat-tv-anime-new-video-reveals-opening-song-january-6-debut/.245139
 
-Hulu to also release English dub on February 27
+Staff also apologizes for being unclear on how earlier film is compilation of TV version
 
-### Aikatsu Stars 10th Anniversary Film Casts Anna Nagase
-Tue, 22 Dec 2026 14:00:00 -0500 — https://www.animenewsnetwork.com/news/2026-12-22/aikatsu-stars-10th-anniversary-film-casts-anna-nagase/.245128
+### From Far Away Anime's New Video Reveals 2nd Part's Theme Songs
+Wed, 23 Dec 2026 04:36:41 -0500 — https://www.animenewsnetwork.com/news/2026-12-23/from-far-away-anime-new-video-reveals-2nd-part-theme-songs/.245162
 
-Nagase voices new character Spica
+ONE N' ONLY perform the new opening song "Light the Dark," CROWN HEAD perform new ending song "Hanarenaide"
 
-### Aoharu Once More Light Anime's 2nd Teaser Promo Video Reveals Ending Theme Song
-Tue, 22 Dec 2026 13:00:05 -0500 — https://www.animenewsnetwork.com/news/2026-12-22/aoharu-once-more-light-anime-2nd-teaser-promo-video-reveals-ending-theme-song/.245132
+### Medalist Anime Film's Full Trailer Unveils Tatsuya Kitani's Theme Song
+Wed, 23 Dec 2026 04:23:23 -0500 — https://www.animenewsnetwork.com/news/2026-12-23/medalist-anime-film-full-trailer-unveils-tatsuya-kitani-theme-song/.245161
 
-Main voice actors Tasuku Kaito, Kazuki Ura perform ending theme by music producer Tonbi
+Kitani performs "Yakan Hikō" for film opening on February 19
 
-### The Laid-Off Cheat-Granting Mage Enjoys a Second Lease on Life Anime Continues With 'THUG Arc'
-Tue, 22 Dec 2026 12:04:29 -0500 — https://www.animenewsnetwork.com/news/2026-12-22/the-laid-off-cheat-granting-mage-enjoys-a-second-lease-on-life-anime-continues-with-thug-arc/.245133
+### Dress Up Diana in Nissin Cup Noodles in New Pragmata Collaboration
+Tue, 22 Dec 2026 23:59:00 -0500 — https://www.animenewsnetwork.com/interest/2026-12-22/dress-up-diana-in-nissin-cup-noodles-in-new-pragmata-collaboration/.245126
 
-Visual unveiled for upcoming "Hangure Arc"
+Relive your favorite moments wearing Cup Noodles outfits in Regular or Seafood
 
-### A Livid Lady's Guide to Getting Even Anime Series Review
-Tue, 22 Dec 2026 12:00:00 -0500 — https://www.animenewsnetwork.com/review/a-livid-lady-guide-to-getting-even/anime-series/.243962
+### Norifusa Mita, Osamu Uoto's Makai no Gijō Manga Ends in Next Chapter
+Tue, 22 Dec 2026 23:00:00 -0500 — https://www.animenewsnetwork.com/news/2026-12-22/norifusa-mita-osamu-uoto-makai-no-gijo-manga-ends-in-next-chapter/.245121
 
-Elizabeth's revenge goes far beyond what was done to her, and she doesn't seem to realize this.
+Manga about shut-in man who entered politics for revenge launched in 2025
 
-### Psyren ‒ Episode 9
-Tue, 22 Dec 2026 10:30:00 -0500 — https://www.animenewsnetwork.com/review/psyren/episode-9/.245115
+### Shin Ikki Tousen Manga Gets Ikki Tousen Archetype Advent Anime in 2027
+Tue, 22 Dec 2026 22:57:02 -0500 — https://www.animenewsnetwork.com/news/2026-12-22/shin-ikki-tousen-manga-gets-ikki-tousen-archetype-advent-anime-in-2027/.245149
 
-A scene that looks so awkward in motion that it feels more comical than tragic is a wild statement to make about one that involves a band of orphans getting brutalized.
+Anime reinterprets "Toutaku Arc," 1st arc of series covered by original <cite>Ikki Tousen</cite> anime
 
-### Nano Machine Webtoon Wins Comics Category's President's Award at 2026 Korea Content Awards
-Tue, 22 Dec 2026 10:15:00 -0500 — https://www.animenewsnetwork.com/news/2026-12-22/nano-machine-webtoon-wins-comics-category-president-award-at-2026-korea-content-awards/.245076
+### Suikoden Anime's New Video Reveals 2nd Part's January 5 Start, New Theme Songs
+Tue, 22 Dec 2026 22:00:00 -0500 — https://www.animenewsnetwork.com/news/2026-12-22/suikoden-anime-new-video-reveals-2nd-part-january-5-start-new-theme-songs/.245122
 
-Studio Lico, Studio N's animated film <i>Your Letter</i> wins President's Award in animation category
+FictionJunction performs new opening, Reini perform new ending by Kōji Nakamura
 
-### This Week in Anime - Ghosts of TWIA Past Stave One
-Tue, 22 Dec 2026 10:00:00 -0500 — https://www.animenewsnetwork.com/this-week-in-anime/2026-12-22/.245088
+### That Time I Got Reincarnated as a Slime Anime Season 4 Reveals Debuts for Parts 4-5; Clayman's Revenge Spinoff Anime Reveals 1st Video, More Cast
+Tue, 22 Dec 2026 22:00:00 -0500 — https://www.animenewsnetwork.com/news/2026-12-22/that-time-i-got-reincarnated-as-a-slime-anime-season-4-reveals-debuts-for-parts-4-5-clayman-revenge-/.245127
 
-Three spectres appear one ghastly night before the current columnists of This Week in Anime. (With apologies to Charles Dickens.)
+Kazuya Nakai, Aki Toyosaki, Kaede Hondo return in <cite>Clayman's Revenge</cite>
 
-### Live-Action Zelda Film Reveals 1st Trailer, More Cast
-Tue, 22 Dec 2026 09:58:03 -0500 — https://www.animenewsnetwork.com/news/2026-12-22/live-action-zelda-film-reveals-1st-trailer-more-cast/.245130
+### Daruma Matsuura's Steel of the Celestial Shadows Manga Resumes After 8 Months
+Tue, 22 Dec 2026 21:00:00 -0500 — https://www.animenewsnetwork.com/news/2026-12-22/daruma-matsuura-steel-of-the-celestial-shadows-manga-resumes-after-8-months/.245112
 
-Simon Helberg as Beedle, Sam Neill as Beedle, Uli Latukefu as Ganondorf, Dichen Lachman as Impa
+Manga went on hiatus after 87th chapter on April 24
 
-### #I'm Looking For a Zombie ‒ Episode 11
-Tue, 22 Dec 2026 09:30:00 -0500 — https://www.animenewsnetwork.com/review/im-looking-for-a-zombie/episode-11/.245111
+### Live-Action Midnight Diner Series Gets 7th Season in 2027
+Tue, 22 Dec 2026 20:22:02 -0500 — https://www.animenewsnetwork.com/news/2026-12-22/live-action-midnight-diner-series-gets-7th-season-in-2027/.245144
 
-This episode has one of the most radical plot twists I've seen in quite some time.
+Kaoru Kobayashi returns as Master after season 6 ended on Tuesday
 
-### Sooseong Webtoons Sues Korea Exchange to Void Delisting
-Tue, 22 Dec 2026 09:15:00 -0500 — https://www.animenewsnetwork.com/news/2026-12-22/sooseong-webtoons-sues-korea-exchange-to-void-delisting/.245055
+### Akira Tōsaka Launches A Devil in Love Tells Lies Manga
+Tue, 22 Dec 2026 20:00:00 -0500 — https://www.animenewsnetwork.com/news/2026-12-22/akira-tosaka-launches-a-devil-in-love-tells-lies-manga/.245107
 
-Company is largest shareholder of Korea-based webtoon platform Toomics, known for adult-oriented titles
+School rom-com manga debuts on December 29
 
-### Diving Back into Made in Abyss with Director Masayuki Kojima, Composer Kevin Penkin
-Tue, 22 Dec 2026 09:00:00 -0500 — https://www.animenewsnetwork.com/interview/2026-12-22/diving-back-into-made-in-abyss-with-director-masayuki-kojima-composer-kevin-penkin/.244326
+### 'My Bias Is Obsessed with Me' Webtoon Gets TV 'Light Anime' Next April
+Tue, 22 Dec 2026 19:46:39 -0500 — https://www.animenewsnetwork.com/news/2026-12-22/my-bias-is-obsessed-with-me-webtoon-gets-tv-light-anime-next-april/.245143
 
-New surprises awaiting Riko, Reg, Nanachi, Faputa and the rest of the cast in this latest adventure in <cite>Made in Abyss: Awakening Mystery</cite> film.
+Imagica Infos/Imageworks Studio animate story of fan who enters dating sim's world, tries to change favorite character's fate
 
 ## Crunchyroll News
 
 _Nothing in the last 48 hours._
 
 ## Anime Corner
+
+### SEKIRO: NO DEFEAT TV Anime Reveals Main Trailer, Opening Song and January 6 Premiere
+Wed, 23 Dec 2026 10:22:23 GMT — https://animecorner.me/sekiro-no-defeat-tv-anime-reveals-main-trailer-opening-song-and-january-6-premiere/
+
+SEKIRO: NO DEFEAT TV anime has revealed its main trailer, confirming a January 6, 2027 premiere date and the opening theme song “KIN-GYO” by KITAMI.
+
+### Medalist Movie Reveals Main Trailer, Visual and Theme Song by Tatsuya Kitani
+Wed, 23 Dec 2026 10:06:07 GMT — https://animecorner.me/medalist-movie-reveals-main-trailer-visual-and-theme-song-by-tatsuya-kitani/
+
+The Medalist anime movie has revealed its main trailer and key visual, along with the announcement of its theme song by Tatsuya Kitani.
+
+### Bocchi the Rock Reveals New Hitori Gotoh Illustration for Final Limited-Edition Yamaha Guitar Sales Lottery
+Wed, 23 Dec 2026 07:51:47 GMT — https://animecorner.me/bocchi-the-rock-reveals-new-hitori-gotoh-illustration-for-final-limited-edition-yamaha-guitar-sales-lottery/
+
+Yamaha has announced another round of sales for its Bocchi the Rock! limited-edition electric&hellip;
+
+### Ikki Tousen: Archetype Advent Anime Announced for 2027 With 4 Episodes for Toutaku Arc
+Wed, 23 Dec 2026 07:06:32 GMT — https://animecorner.me/ikki-tousen-archetype-advent-anime-announced-for-2027-with-4-episodes-for-toutaku-arc/
+
+Ikki Tousen: Archetype Advent has been announced as a new TV anime set to premiere in 2027. A teaser visual and trailer were revealed.
+
+### TenSura Spin-Off Anime Clayman’s Revenge Reveals First Trailer, Key Visual and Voice Cast
+Wed, 23 Dec 2026 06:13:08 GMT — https://animecorner.me/tensura-spin-off-anime-claymans-revenge-reveals-first-trailer-key-visual-and-voice-cast/
+
+That Time I Got Reincarnated as a Slime: Clayman’s Revenge anime revealed its first full trailer and key visual, along with the main voice cast and release date.
+
+### TenSura Season 4 Reveals Full Release Schedule Until 2028, New Visual
+Wed, 23 Dec 2026 06:00:52 GMT — https://animecorner.me/tensura-season-4-reveals-full-release-schedule-until-2028-new-visual/
+
+That Time I Got Reincarnated as a Slime (TenSura) Season 4 revealed its full release schedule, with the third and fourth cours to consecutively from July 2027.
 
 ### My Bias is Obsessed with Me Webtoon Gets TV Anime in April 2027, Reveals First Visual
 Tue, 22 Dec 2026 16:18:37 GMT — https://animecorner.me/my-bias-is-obsessed-with-me-webtoon-gets-tv-anime-in-april-2027-reveals-first-visual/
@@ -98,44 +128,24 @@ Tue, 22 Dec 2026 12:44:01 GMT — https://animecorner.me/sekiro-no-defeat-produc
 
 SEKIRO: NO DEFEAT production committee and original game developer FromSoftware issued separate apologies on December 22 regarding the anime's theatrical release and the announcement of its TV series.
 
-### Roundtable: Haoling Li on How Chinese Animation is Going International
-Tue, 22 Dec 2026 12:01:27 GMT — https://animecorner.me/roundtable-haoling-li-on-how-chinese-animation-is-going-international/
-
-The sixtieth edition of the most famous pop culture event in Italy, Lucca Comics&hellip;
-
-### The Crow Donghua Reveals Spring 2027 Global Premiere, New Trailer and Japanese Voice Cast
-Tue, 22 Dec 2026 10:45:13 GMT — https://animecorner.me/the-crow-donghua-reveals-spring-2027-global-premiere-new-trailer-and-japanese-voice-cast/
-
-The upcoming Chinese animated series THE CROW (Chu Wu) has revealed a new teaser&hellip;
-
-### Black Clover Season 2 Reveals New Battle Trailer and Yami & Nacht Visual Ahead of Finale
-Tue, 22 Dec 2026 09:45:48 GMT — https://animecorner.me/black-clover-season-2-reveals-new-battle-trailer-and-yami-nacht-visual-ahead-of-finale/
-
-Black Clover Season 2 revealed a new battle visual for Yami and Nacht, along with a special trailer highlighting the season's fights.
-
-### Not Your Typical Reincarnation Story Webtoon Gets TV Anime, Reveals First Visual and Staff
-Tue, 22 Dec 2026 09:12:50 GMT — https://animecorner.me/not-your-typical-reincarnation-story-webtoon-gets-tv-anime-reveals-first-visual-and-staff/
-
-The popular Korean webtoon Not Your Typical Reincarnation Story has officially announced a TV anime adaptation, revealing its first visual and main staff.
-
-### Nippon Sangoku Manga Gets Official English Release From Seven Seas in October 2027
-Tue, 22 Dec 2026 07:37:12 GMT — https://animecorner.me/nippon-sangoku-manga-gets-official-english-release-from-seven-seas-in-october-2027/
-
-Seven Seas Entertainment announced the English licensing of Ikka Matsuki's NIPPON SANGOKU manga, scheduled to launch in October 2027.
-
-### Aoashi Season 2 Part 2 Reveals Trailer Ahead of April 2027 Release
-Tue, 22 Dec 2026 06:28:33 GMT — https://animecorner.me/aoashi-season-2-part-2-reveals-trailer-ahead-of-april-2027-release/
-
-AOASHI Season 2 anime revealed a new trailer for Part 2, which is scheduled to premiere in April 2027. Crunchyroll will continue to stream the show.
-
 ## MyAnimeList News
+
+### Manga Shikanoko Nokonoko Koshitantan Ends in Next Chapter
+Wed, 23 Dec 2026 01:54:52 -0800 — https://myanimelist.net/news/75084865?_location=rss
+
+The official X account for the manga author Oshioshio announced on Wednesday that the Shikanoko Nokonoko Koshitantan (My Deer Friend Nokotan) manga will end with its next chapter. The 64th and final chapter is scheduled to be released on Magazine Pocket app and web service on January 20, 2027. In their statement, Oshioshio planned to end the manga with its 10th volume, with memories and thanks to readers to follow after the final chapter. Oshioshio began serializing the school comedy manga in Sh...
+
+### New Ikkitousen Anime Archetype Advent Announced for 2027
+Tue, 22 Dec 2026 19:01:32 -0800 — https://myanimelist.net/news/75083946?_location=rss
+
+The official website of the Ikkitousen (Ikki Tousen: Battle Vixens) franchise announced a new anime titled Ikkitousen: Archetype Advent on Wednesday, revealing the main cast, staff, a teaser visual (pictured), and teaser promotional video. The new anime will premiere in 2027. The four-episode anime will adapt the original manga s Dong Zhuo (Chuuei Toutaku) arc, reimagined with a new interpretation by the original creator Yuji Shiozaki. The new anime is commemorating the 20th anniversary of...
 
 ### Webtoon My Bias is Obsessed with Me Gets TV Anime in Spring 2027
 Tue, 22 Dec 2026 08:46:33 -0800 — https://myanimelist.net/news/75081559?_location=rss
 
-The official X account for Azusa Izumi, Rin Natsukawa, and Aile s My Bias is Obsessed with Me (Oshi no Ichizu Sugiru Shuuchaku wo, Watashi wa Mada Shiranai) webtoon announced a television anime adaptation on Wednesday, revealing a key visual (pictured). The anime series will premiere on MBS and Tokyo MX in April 2027. Izumi originally wrote the fantasy romance story, which was adapted into a webtoon by Natsukawa, with character designs by Aile and artwork by Creative House Pocket. The serie...
+The official X account for Azusa Izumi, Rin Natsukawa, and Aile s My Bias is Obsessed with Me (Oshi no Ichizu Sugiru Shuuchaku wo, Watashi wa Mada Shiranai) webtoon announced a television anime adaptation on Wednesday, revealing the main staff and a key visual (pictured). The anime series will premiere on MBS and Tokyo MX in April 2027. Staff Director: Yuuji_Umoto (Maarui Kanojo to Zannen na Kareshi) Music: Shin Kawamoto (#Kanagawa ni Sunderu Elf) Sound Director: Daiki Yamaki (Otome Kaijuu...
 
-### Gensou Suikoden Reveals Additional Cast Pair
+### Gensou Suikoden Reveals Additional Cast Pair [Update 12/23]
 Tue, 22 Dec 2026 08:38:06 -0800 — https://myanimelist.net/news/75081533?_location=rss
 
 The official website of Gensou Suikoden (Suikoden: The Anime) revealed an additional cast pair on Tuesday. The anime series adapting Konami s fantasy role-playing game premiered on October 3 and is currently airing on Tokyo MX, Kansai TV, BS Asahi, and 32 other stations. Voice actors Yuuki Kaji (Boku no Hero Academia) and Yui Ogura (Black Clover) are joining the casts as Young Master and Viki, respectively. Yuuzou Satou (Exception) is helming the anime at Konami animation. Michihiro Tsuchiy...
@@ -155,24 +165,19 @@ Mon, 21 Dec 2026 04:47:58 -0800 — https://myanimelist.net/news/75076797?_locat
 
 The official website for the new Magic Knight Rayearth (Mahou Kishi Rayearth) television anime revealed the supporting cast, theme songs, a key visual (pictured right), and the main promotional video for its second cour on Monday. The second cour will begin on January 6, 2027 at 11.45 p.m. on TV Asahi s "IMAnimation W" programming block. Cast Eagle Vision: Simba Tsuchiya (Marriagetoxin) Asuka: Yuu Serizawa (Neko to Ryuu) Tarta, Tatra: Shizuka Itou (Ibitte Konai Gibo to Gishi) Pri...
 
-### Sudachi no Maoujou Reveals Additional Cast
-Mon, 21 Dec 2026 01:30:50 -0800 — https://myanimelist.net/news/75076478?_location=rss
-
-The official website for the television anime adaptation of Makoto Morishita s Sudachi no Maoujou (The Fledgling Demon Lord s Starter Shop) manga revealed additional cast members on Monday. The anime is scheduled to premiere on January 4 at 11.30 p.m. on TOKYO MX and BS11, followed by MBS. Cast Mole: Taiten Kusunoki (Mushoku Tensei II: Isekai Ittara Honki Dasu) Village Chief: Nobuyuki Hiyama (Gachiakuta) Lira: Mariya Ise (Marriagetoxin) Charite: Minori Fujidera (Akane-banashi) Jun Tai...
-
 ## Otaku USA
 
 _Nothing in the last 48 hours._
 
 ## Anime UK News
 
+### The Relative Worlds Review
+Wed, 23 Dec 2026 10:00:54 +0000 — https://animeuknews.net/2026/12/the-relative-worlds-review/
+
+In one world he's a teenager with a crush on his childhood friend. In the other world he's a freedom fighter, and she's the evil queen he fights against. And these two worlds are going to collide.
+
 ### Anime UK News Review of 2026 Anime UK News Review of 2026 Part 2: Manga, Manhwa and Light Novels
 Tue, 22 Dec 2026 10:00:41 +0000 — https://animeuknews.net/2026/12/anime-uk-news-review-of-2026-anime-uk-news-review-of-2026-part-2-manga-manhwa-and-light-novels/
 
 The writers at Anime UK News have been looking back over their favourite reads of 2026 and are here to recommend the titles that stood out – as well as recommending new titles to look out for in 2027!
-
-### Anime UK News Review of 2026 Part 1: Anime
-Mon, 21 Dec 2026 10:00:21 +0000 — https://animeuknews.net/2026/12/anime-uk-news-review-of-2026-part-1-anime/
-
-So many new anime series have streamed in 2026 – but has the standard begun to slip? And good to see more anime in cinemas across the UK. The Anime UK News writers look back over the year’s offerings and look forward to 2027…
 
