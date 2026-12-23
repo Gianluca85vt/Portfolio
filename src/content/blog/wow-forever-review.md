@@ -37,7 +37,6 @@ artistView:
     - "Character modelling: the Night Elf silhouette drift from the beta did not go away, it stopped being reported. An older mesh re-weighted onto a newer skeleton inherits the newer bone lengths, and that is still visible in the launch footage around chest and shoulder."
     - "Asset reuse: at least one critical video review argues the Hyjal zone leans heavily on Burning Crusade geometry. From footage alone that is hard to settle, and Blizzard has not addressed it."
     - "QA: quest bugs, spawn timers and loot-table misses turn up across multiple written reviews. Those are the costs of hand-authoring a continent on a shipping schedule, and they are what the 6.3 user score is mostly about."
-draft: true
 ---
 
 Blizzard launched World of Warcraft: Forever on 4 November, and Eurogamer's
