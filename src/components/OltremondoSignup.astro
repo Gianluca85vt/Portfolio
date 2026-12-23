@@ -1,0 +1,85 @@
+---
+/**
+ * The sign-up for the game's own list, on the articles about Oltremondo.
+ *
+ * A reader of these pieces wants the demo, and an address left in the Backdrop
+ * box never reaches the Kickstarter list: two lists, two services. So here the
+ * two placements of NewsletterSignup post to the game's Kit form instead, with
+ * the same fields as /oltremondo/kickstarter/ (its number is KIT_MODULI in the
+ * game's Marketing/sito/sito.py: change it in both). `source` becomes the
+ * "fonte" field, so the list says which box brought each reader.
+ *
+ * A plain form post, with or without JavaScript: Kit takes the address and
+ * sends the browser back to the game's page.
+ */
+export interface Props {
+  source: string;
+  /** inline: moved in after the second paragraph; box: end of article */
+  variant?: 'inline' | 'box';
+  heading?: string;
+  pitch?: string;
+}
+
+const {
+  source,
+  variant = 'box',
+  heading = 'Get the free demo',
+  pitch = 'Leave your email: I’ll send you the free PC demo, with Minos to beat, and the alert when the Kickstarter opens.',
+} = Astro.props;
+
+const inline = variant === 'inline';
+const id = `ol-${source}`;
+---
+
+<aside
+  class:list={['rounded-[18px] border', inline ? 'my-10 p-5 sm:p-6' : 'mt-14 sm:mt-16 p-6 sm:p-8']}
+  style="border-color:rgba(230,201,138,0.45);background:linear-gradient(155deg,rgba(40,28,12,0.55),rgba(90,20,14,0.16))"
+  data-game-signup={variant}
+  aria-label="Oltremondo - Iter Animae sign-up"
+>
+  <p class="font-medium uppercase tracking-[0.16em] text-[0.62rem]" style="color:#e6c98a">Oltremondo - Iter Animae</p>
+  <p
+    class:list={[
+      'hero-heading font-black uppercase tracking-tight leading-tight mt-2',
+      inline ? 'text-[1.05rem]' : 'text-[1.35rem] sm:text-[1.6rem]',
+    ]}
+  >
+    {heading}
+  </p>
+  <p class="text-[#D7E2EA]/70 font-light leading-relaxed mt-2.5 text-[0.9rem] max-w-[56ch]">{pitch}</p>
+
+  <form class="flex flex-col sm:flex-row gap-2.5 mt-5" method="post" action="https://app.kit.com/forms/10352929/subscriptions">
+    <input type="hidden" name="fields[lingua]" value="en" />
+    <input type="hidden" name="fields[fonte]" value={source} />
+    <label class="sr-only" for={id}>Email address</label>
+    <input
+      id={id}
+      type="email"
+      name="email_address"
+      required
+      autocomplete="email"
+      inputmode="email"
+      placeholder="name@example.com"
+      class="flex-1 min-w-0 rounded-full bg-black/40 border border-[#D7E2EA]/25 px-5 py-3 text-[0.92rem] text-[#D7E2EA] placeholder:text-[#D7E2EA]/30 focus:outline-none focus:border-[#e6c98a]"
+    />
+    <button
+      type="submit"
+      class="shrink-0 rounded-full px-7 py-3 font-medium uppercase tracking-widest text-[0.7rem] text-[#140d05] transition-opacity hover:opacity-90"
+      style="background:#e6c98a"
+    >
+      Send me the demo
+    </button>
+  </form>
+  <p class="text-[#D7E2EA]/50 font-light text-[0.74rem] mt-4">
+    You’ll get an email to confirm, and every email has a link to leave. <a href="/oltremondo/privacy/" class="underline underline-offset-2 hover:text-[#D7E2EA]/80">How your email is used</a>.
+  </p>
+</aside>
+
+<script>
+  // Same move as NewsletterSignup's slim box: in after the second paragraph,
+  // and gone from the pieces too short to carry two.
+  const inline = document.querySelector<HTMLElement>('[data-game-signup="inline"]');
+  const paragraphs = document.querySelectorAll('.post-body > p');
+  if (inline && paragraphs.length >= 5) paragraphs[1]?.after(inline);
+  else inline?.remove();
+</script>

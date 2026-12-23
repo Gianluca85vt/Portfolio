@@ -7,6 +7,7 @@ import ShareBar from '../../components/ui/ShareBar';
 import ScoreBox from '../../components/ScoreBox.astro';
 import ArtistView from '../../components/ArtistView.astro';
 import NewsletterSignup from '../../components/NewsletterSignup.astro';
+import OltremondoSignup from '../../components/OltremondoSignup.astro';
 import { tracker } from '../../data/tracker';
 import ArticleByline from '../../components/ArticleByline.astro';
 import RelatedPosts from '../../components/RelatedPosts.astro';
@@ -121,6 +122,9 @@ const NEWSLETTER_HEADING: Record<string, string> = {
   Editorial: 'The Monday argument, and the week behind it',
 };
 
+
+// Pieces about my own game offer the game's list, not the Backdrop one.
+const aboutTheGame = /oltremondo/i.test(`${entry.id} ${entry.data.title} ${entry.data.excerpt ?? ''}`);
 ---
 
 <!-- The title carries no masthead suffix. Google shows the site name beside
@@ -209,7 +213,13 @@ const NEWSLETTER_HEADING: Record<string, string> = {
         </div>
 
         {/* Moved in after the second paragraph by its own script. */}
-        <NewsletterSignup source="article-inline" variant="inline" />
+        {
+          aboutTheGame ? (
+            <OltremondoSignup source="blog-inline" variant="inline" />
+          ) : (
+            <NewsletterSignup source="article-inline" variant="inline" />
+          )
+        }
 
         {
           /* After the story and before the number: the story says what
@@ -249,11 +259,21 @@ const NEWSLETTER_HEADING: Record<string, string> = {
           )
         }
 
-        <NewsletterSignup
-          source="article-end"
-          heading={NEWSLETTER_HEADING[entry.data.category] ?? 'If you read this far, the Thursday email is for you'}
-          pitch="The five pieces of the week worth your time, and why they matter, plus one longer piece from the job that is not on the blog. One email, every Thursday."
-        />
+        {
+          aboutTheGame ? (
+            <OltremondoSignup
+              source="blog-end"
+              heading="Play it yourself"
+              pitch="The demo is free and runs on a Windows PC, with Minos waiting at the end. Leave your email and I’ll send it to you, then the alert when the Kickstarter opens."
+            />
+          ) : (
+            <NewsletterSignup
+              source="article-end"
+              heading={NEWSLETTER_HEADING[entry.data.category] ?? 'If you read this far, the Thursday email is for you'}
+              pitch="The five pieces of the week worth your time, and why they matter, plus one longer piece from the job that is not on the blog. One email, every Thursday."
+            />
+          )
+        }
 
         <RelatedPosts slug={entry.id} category={entry.data.category} />
 
