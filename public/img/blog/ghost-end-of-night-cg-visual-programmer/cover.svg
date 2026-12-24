@@ -1,0 +1,19 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1200 900" width="1200" height="900" role="img" aria-label="ghost - end of night credits a CG visual programmer">
+  <defs>
+    <linearGradient id="bg" x1="0" y1="0" x2="0.65" y2="1">
+      <stop offset="0" stop-color="#18011F"/>
+      <stop offset="0.58" stop-color="#3A1E1C"/>
+      <stop offset="1" stop-color="#C8891B"/>
+    </linearGradient>
+  </defs>
+  <rect width="1200" height="900" fill="url(#bg)"/>
+  <g font-family="Helvetica Neue, Helvetica, Arial, sans-serif">
+    <text x="80" y="124" fill="#C8891B" font-size="30" font-weight="700" letter-spacing="7">MANGA / ANIME</text>
+    <text x="80" y="206" fill="#FFFFFF" font-size="44" font-weight="300" opacity="0.72">ghost – end of night</text>
+    <text x="80" y="330" fill="#FFFFFF" font-size="104" font-weight="700">CG VISUAL</text>
+    <text x="80" y="438" fill="#FFFFFF" font-size="104" font-weight="700">PROGRAMMER</text>
+    <text x="80" y="520" fill="#C8891B" font-size="38" font-weight="400">a credit anime has no box for</text>
+    <line x1="80" y1="586" x2="560" y2="586" stroke="#C8891B" stroke-width="3" opacity="0.65"/>
+    <text x="80" y="648" fill="#FFFFFF" font-size="30" font-weight="400" opacity="0.8">Madhouse · Shingo Natsume · 11 Feb 2027</text>
+  </g>
+</svg>
