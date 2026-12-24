@@ -1,4 +1,4 @@
-# Source feeds — harvested 2026-12-24T11:56:46.102Z
+# Source feeds — harvested 2026-12-24T19:40:13.945Z
 
 Fetched by GitHub Actions, which is not behind the writer's egress proxy.
 One file per category. Each item is what the publisher syndicates in its
@@ -29,13 +29,13 @@ silently skipping it.
 
 ## Feeds
 
-- [Games](games.md) — 66 items
-- [Tech](tech.md) — 82 items
-- [3D](3d.md) — 20 items
-- [AI](ai.md) — 5 items
-- [Manga](manga.md) — 36 items
+- [Games](games.md) — 61 items
+- [Tech](tech.md) — 70 items
+- [3D](3d.md) — 18 items
+- [AI](ai.md) — 2 items
+- [Manga](manga.md) — 33 items
 - [Film & TV](film-tv.md) — 67 items
 
-Total: 276 items.
+Total: 251 items.
 
-Feeds that did not answer: VentureBeat AI (HTTP 429).
+Feeds that did not answer: The Register (HTTP 403), VentureBeat AI (HTTP 429).

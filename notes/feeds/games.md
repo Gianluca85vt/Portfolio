@@ -1,6 +1,16 @@
-# Games — harvested 2026-12-24T11:56:46.102Z
+# Games — harvested 2026-12-24T19:40:13.945Z
 
 ## Eurogamer
+
+### What's the secret of Capcom's recent success? Good QA, company says - it's "a huge factor enabling Capcom to do what it's been able to do"
+Thu, 24 Dec 2026 12:41:10 +0000 — https://www.eurogamer.net/capcom-producer-praises-qa-team-secret-to-success
+
+Quality Assurance workers are often the unsung heroes of game development, but Capcom depends on them - and praises them - for helping release so many polished and well-received games. Read more
+
+### Gen-AI malware attacks claim two more victims as 2026 draws to a close, including popular ROM website and indie game's Steam Workshop page
+Thu, 24 Dec 2026 12:40:10 +0000 — https://www.eurogamer.net/ai-malware-attacks-vimms-lair-brotato-steam-workshop-mods
+
+As 2026 comes to a close, AI-powered malware attacks have taken two more victims: the Steam Workshop page for indie top-down shooter Brotato, and beloved ROM website Vimm's Lair. Read more
 
 ### Crimson Desert is coming to Switch 2, and studio Pearl Abyss is making a brand new "Desert MMO"
 Thu, 24 Dec 2026 10:00:50 +0000 — https://www.eurogamer.net/crimson-desert-switch-2-pearl-abyss-new-mmo
@@ -52,17 +62,12 @@ Wed, 23 Dec 2026 10:00:00 +0000 — https://www.eurogamer.net/village-in-the-sha
 
 As 2026 draws to a close, Eurogamer is celebrating another stellar year of releases with a look at some of our favourite video game moments from the last 12 months. Today, Lottie is rudely awakened in the dead of night but delighted by where it all leads. Read more
 
-### PlatinumGames suspends MIA superhero game Project G.G, after a "fundamental rethink" about how the studio makes games
-Wed, 23 Dec 2026 09:57:10 +0000 — https://www.eurogamer.net/platinum-games-project-gg-suspended-development
-
-Project G.G, the superhero game being developed by PlatinumGames, which was originally announced back in 2020 but has been missing in action ever since , has been placed into suspended development. While not cancelled outright, PlatinumGames has moved onto making other projects. Read more
-
-### Star Wars KOTOR Remake won't be a day one Game Pass game - Saber has "no idea" why the logo appeared on a leaked Xbox trailer
-Wed, 23 Dec 2026 09:37:00 +0000 — https://www.eurogamer.net/star-wars-knights-of-the-old-republic-remake-no-xbox-game-pass-day-one
-
-Prior to its official reveal at The Game Awards 2026 , the Star Wars: Knights of the Old Republic Remake suffered a pretty major leak . The game's Microsoft Store page went up early, revealing the story details, the new real-time combat system, the first screenshots and - the big one - the full reveal trailer. Read more
-
 ## GamesIndustry.biz
+
+### John and Brenda Romero on the games industry crisis | Best of 2026
+Thu, 24 Dec 2026 13:17:00 +0000 — https://www.gamesindustry.biz/john-and-brenda-romero-on-the-games-industry-crisis-best-of-2026
+
+GamesIndustry.biz spoke to some of the industry's most high profile figures in 2026, so to end the year, we're spotlighting some of the best features published on the site. Read more
 
 ### Happy holidays from GamesIndustry.biz
 Wed, 23 Dec 2026 13:06:30 +0000 — https://www.gamesindustry.biz/happy-holidays-from-gamesindustrybiz-1
@@ -79,6 +84,36 @@ The role and influence of video game subscription services has become quite the 
 _Nothing in the last 48 hours._
 
 ## Push Square
+
+### Game of the Year: #8 - Marathon Shows Bungie Still Has the Sauce
+Thu, 24 Dec 2026 16:00:00 GMT — https://www.pushsquare.com/features/game-of-the-year-8-marathon-shows-bungie-still-has-the-sauce
+
+Escape will make me God. Bungie has a way of subverting expectations. Nobody could have guessed that the iconic Halo series would be followed by Destiny , and as a massive Destiny fan, Marathon certainly wasn’t what I expected either. However, we’re lucky to have a developer that is always pushing the boundaries of its development team and the respective genres that it tackles. Taking inspiration from Escape from Tarkov, Marathon is a dense, dark, and deeply difficult take on the extraction shooter, and the most exciting multiplayer release of 2026. Read the full article on pushsquare.com
+
+### Ace Combat s Excellent Soundtracks Celebrated in Special Live Music Fest Video
+Thu, 24 Dec 2026 15:00:00 GMT — https://www.pushsquare.com/news/2026/12/ace-combats-excellent-soundtracks-celebrated-in-special-live-music-fest-video
+
+Song of wings. Die-hard fans of Ace Combat will tell you the series has some of the best original soundtracks in video games, and speaking as a die-hard fan, it's hard to argue. The games have many great qualities, but a consistent high point across the fighter jet action series is the surprisingly diverse scores of each game. Read the full article on pushsquare.com
+
+### Guide: All PS Plus Games Available Now
+Thu, 24 Dec 2026 14:15:00 GMT — https://www.pushsquare.com/guides/ps-plus-games
+
+Every PS Plus game, updated in one place. On this page, we're tracking every PS Plus game available now, including the Monthly Games in PS Plus Essential , Game Catalog games in PS Plus Extra , and Classic Games in PS Plus Premium . Below you'll find all included PS5 and PS4 games, alongside upcoming additions and games leaving soon . Read the full article on pushsquare.com
+
+### Is Call of Duty Declining? Activision Coy on Modern Warfare 4 s Sales
+Thu, 24 Dec 2026 13:30:00 GMT — https://www.pushsquare.com/news/2026/12/is-call-of-duty-declining-activision-coy-on-modern-warfare-4s-sales
+
+Modern Bore-fare? Last year’s Call of Duty: Black Ops 7 was a bit of a disaster for Activision, but the franchise remains eternally popular, so plenty of hopes were pinned on this year’s Modern Warfare 4 . But despite positive reviews , the publisher has yet to comment about the latest game’s performance. That’s despite it being pulled from Xbox Game Pass after a disastrous experiment from Microsoft leadership, and bullish comments from executive Tyler Bahl. Read the full article on pushsquare.com
+
+### I Recreated It : Gran Turismo Creator Under Fire for AI Slop Anniversary Post
+Thu, 24 Dec 2026 13:00:00 GMT — https://www.pushsquare.com/news/2026/12/i-recreated-it-gran-turismo-creator-under-fire-for-ai-slop-anniversary-post
+
+Whoops. ’Tis the season of goodwill, but Gran Turismo creator Kaz Yamauchi is getting nothing but bah humbugs after posting an AI generated anniversary image. To be fair to the veteran, he replaced the picture promptly , explaining he “couldn’t find the illustrator’s original file, but I found it, so I recreated it and reposted it”. Read the full article on pushsquare.com
+
+### We re Not Five Years Off Anymore : Saber CEO Shares Update on Jurassic Park: Survival
+Thu, 24 Dec 2026 12:00:00 GMT — https://www.pushsquare.com/news/2026/12/were-not-five-years-off-anymore-saber-ceo-shares-update-on-jurassic-park-survival
+
+"I feel really really good about it". It's now been over three years since the initial announcement of Jurassic Park: Survival , and in all that time, we've not seen hide nor hair of the game. Details remain scarce; all we know is it's a first-person adventure in development at Saber Interactive, in collaboration with Amblin Entertainment, and that you play a scientist who's left behind on Isla Nublar in the aftermath of the first film. Read the full article on pushsquare.com
 
 ### Game of the Year: Liam s Top 5 PS5 Games of 2026
 Thu, 24 Dec 2026 11:00:00 GMT — https://www.pushsquare.com/features/game-of-the-year-liams-top-5-ps5-games-of-2026
@@ -110,49 +145,29 @@ Wed, 23 Dec 2026 16:00:00 GMT — https://www.pushsquare.com/features/game-of-th
 
 A Hugh-ge achievement. In what has been a barnstorming year for Capcom, Pragmata is, in some ways, its most impressive achievement of 2026. The vast majority of the games coming out of the Japanese publisher are all based within well-established series, like Resident Evil or Monster Hunter . However, with this sci-fi shooter, the company proved it doesn't have to lean on old favourites to keep its sterling track record going. Read the full article on pushsquare.com
 
-### Guide: All PS5, PS4 Games with Mouse & Keyboard Controls
-Wed, 23 Dec 2026 15:45:00 GMT — https://www.pushsquare.com/guides/ps5-games-with-mouse-and-keyboard-controls
-
-Point and click. If you’re playing on the PS5 and PS4, then you’ll already be familiar with the DualSense and DualShock 4 as your primary control options. But did you know Sony’s consoles also include mouse and keyboard support? While it’s down to individual developers to implement compatibility with the optional accessories, there are already hundreds of games which feature mouse and keyboard controls. Read the full article on pushsquare.com
-
-### Jury s Still Out in This New Tomb Raider PS5 Greece Gameplay
-Wed, 23 Dec 2026 15:30:00 GMT — https://www.pushsquare.com/news/2026/12/jurys-still-out-in-this-new-tomb-raider-ps5-greece-gameplay
-
-It looks fine. I’m still not sure about Tomb Raider: Legacy of Atlantis , the new PS5 remake of Core’s PS1 classic. This exclusive Game Informer footage shows off a short snippet from the original’s iconic Greece level. It basically amounts to a bunch of Uncharted -esque climbing and a shootout. Read the full article on pushsquare.com
-
-### Resident Evil Requiem s Grace Becomes the Fourth Member of Babymetal in PS5 DLC
-Wed, 23 Dec 2026 15:00:00 GMT — https://www.pushsquare.com/news/2026/12/resident-evil-requiems-grace-becomes-the-fourth-member-of-babymetal-in-ps5-dlc
-
-Ratatata. Capcom has opened pre-orders for Resident Evil Requiem’s expansion pack Echoes of Spencer , launching 19th March on PS5. And alongside the new story itself, it’s selling an Anniversary Kit for existing owners which includes a bunch of new content, including a Babymetal outfit for Grace. Read the full article on pushsquare.com
-
-### Sonic Racing: CrossWorlds Kicks Off 2027 with the Evangelion DLC Pack
-Wed, 23 Dec 2026 14:00:00 GMT — https://www.pushsquare.com/news/2026/12/sonic-racing-crossworlds-kicks-off-2027-with-the-evangelion-dlc-pack
-
-Mustn't run away. SEGA's mashup kart racer Sonic Racing: CrossWorlds is keeping the ball rolling as its second season continues. Following on from the Godzilla DLC pack, which launched back in November, Sonic and co. will be introduced to the world of Evangelion in just a few weeks: Read the full article on pushsquare.com
-
-### Hollow Knight: Silksong - Steelslayer Announced, New Free DLC Coming 2027
-Wed, 23 Dec 2026 13:00:00 GMT — https://www.pushsquare.com/news/2026/12/hollow-knight-silksong-steelslayer-announced-new-free-dlc-coming-2027
-
-Not so hollow. Developer Team Cherry has just announced a second DLC for its popular Metroidvania action game, Hollow Knight: Silksong . It's named Steelslayer, and all we have so far is the below teaser trailer: Read the full article on pushsquare.com
-
-### Game of the Year: John s Top 5 PS5 Games of 2026
-Wed, 23 Dec 2026 11:00:00 GMT — https://www.pushsquare.com/features/game-of-the-year-johns-top-5-ps5-games-of-2026
-
-Big guns. Our individual Game of the Year articles allow our lovely team of writers and editors to share their own personal PS5 picks for 2026. Today, it's the turn of reviewer John Cal McCormick . 5. Saros Read the full article on pushsquare.com
-
 ## Game Developer
+
+### GDC Side Quest - What Wordle and Connections Taught the New York Times about making Crossplay
+Thu, 24 Dec 2026 15:34:00 GMT — https://www.gamedeveloper.com/mobile/gdc-side-quest-what-wordle-and-connections-taught-the-new-york-times-about-making-crossplay
+
+From Wordle to Connections to Crossplay, the New York Times has made brain games a part of their media business.
 
 ### Steam tightens rules around third-party events, eliminates Next Fest replacements
 Tue, 22 Dec 2026 23:45:57 GMT — https://www.gamedeveloper.com/business/steam-tightens-rules-around-third-party-events-and-eliminates-next-fest-replacements
 
 Valve's cancellation of the next Steam Next Fest does not mean they are opening the door for third-parties to simply run their own, the store owner says.
 
-### Judge rules Sony has no obligation to pay tariff refunds back to customers
-Tue, 22 Dec 2026 17:35:50 GMT — https://www.gamedeveloper.com/business/a-judge-rules-sony-has-no-obligation-to-pay-tariff-refunds-back-to-customers
-
-A lawsuit that sought to force Sony to refund customers who paid tariff prices for PlayStation 5 consoles has been dismissed by a US judge.
-
 ## VGC
+
+### The Simpsons Hit Run is finally coming back, but what kind of remake are we getting?
+Thu, 24 Dec 2026 14:00:44 +0000 — https://www.videogameschronicle.com/features/the-simpsons-hit-run-remake/
+
+2027 Preview: A lot has changed in 20+ years, but will Activision and Beenox bear this in mind? Source
+
+### Merry Christmas from VGC!
+Thu, 24 Dec 2026 12:24:52 +0000 — https://www.videogameschronicle.com/news/merry-christmas-from-vgc-4/
+
+Look out for our 2027 features and regular Patreon videos… Source
 
 ### Star Wars: KoTOR remake publisher Saber open to Mass Effect revival
 Wed, 23 Dec 2026 11:05:24 +0000 — https://www.videogameschronicle.com/news/star-wars-kotor-remake-publisher-saber-open-to-mass-effect-revival/
@@ -164,74 +179,94 @@ Wed, 23 Dec 2026 10:16:00 +0000 — https://www.videogameschronicle.com/news/pla
 
 Platinum's CEO says the company has shifted gears from ‘making games we wanted to make’… Source
 
-### Nintendo reveals the first trailer from The Legend of Zelda movie
-Tue, 22 Dec 2026 14:11:45 +0000 — https://www.videogameschronicle.com/news/nintendo-reveals-the-first-trailer-from-the-legend-of-zelda-movie/
-
-The film is set to release in April… Source
-
-### Way of the Sword devs want more regular Onimusha releases
-Tue, 22 Dec 2026 12:44:52 +0000 — https://www.videogameschronicle.com/news/way-of-the-sword-devs-want-more-regular-onimusha-releases/
-
-Capcom leads share vague ideas for what the next Onimusha game could look like… Source
-
-### Mass Effect 5 footage appears online, showing planned features
-Tue, 22 Dec 2026 12:07:26 +0000 — https://www.videogameschronicle.com/news/mass-effect-5-footage-appears-online-showing-planned-features/
-
-Former BioWare animator showcases new combat features planned for cancelled Mass Effect Universe… Source
-
 ## Polygon
 
-### 5 Perfect ‘Peanuts’ Comics That Capture the Excitement of Christmas Eve
-Thu, 24 Dec 2026 11:01:19 GMT — https://www.polygon.com/best-peanuts-christmas-eve-comics/
+### What time are the Infinite Hours in Fortnite Infinite Season 1?
+Thu, 24 Dec 2026 19:25:13 GMT — https://www.polygon.com/fortnite-infinite-season-1-hours-start-time/
 
-There’s no feeling quite like being a kid on Christmas Eve . The excitement is nearly impossible to control and so intense that it’s hard to sleep, even though everybody knows you have to get some shut-eye in time for Santa Claus’ big arrival. It’s an important night for a kid, and that’s also true for the kids in Charles Schulz’s Peanuts gang.
+Fortnite Infinite Season 1 sees the return of sprites and its weekly hourly events that boost the odds of sprite variants . For this season, they're called Infinite Hours . This week, on Saturday, Dec. 26 , Infinite variant sprites will appear more often in chests. Infinite variant sprites allow you to passively gain sprite dust while you're at a POI. Players will also start each game with three shockwaves.
 
-### Every Harry Potter Movie, Ranked
-Thu, 24 Dec 2026 10:57:18 GMT — https://www.polygon.com/harry-potter-movies-ranked/
+### Is Die Hard a Christmas Movie? Streaming News
+Thu, 24 Dec 2026 19:19:18 GMT — https://www.polygon.com/bruce-willis-action-film-die-hard-leaving-hulu/
 
-On Christmas Day, HBO starts the story over. Harry Potter and the Philosopher's Stone kicks off a new, book-by-book TV series with a fresh cast, which means a whole new generation is about to experience these adventures with a brand-new Harry, Ron, and Hermione. Before they do, however, we have an older debate to settle.
+The holidays have long been a time for traditions, whether shared with friends or family. While some traditions are commonplace, others can spark debate. One such debate centers on what movies should be watched around the holidays — and what qualify as a Christmas film. There is none quite so controversial as a 1988 action film starring Bruce Willis, in what has become one of his most iconic roles.
 
-### Keanu Reeves’ Action Masterpiece Is About to Disappear From Free Streaming
-Thu, 24 Dec 2026 09:50:33 GMT — https://www.polygon.com/john-wick-leaving-tubi-december-2026/
+### Overwatch Had Its Boldest Year in 2026 — Its Creators Explain How
+Thu, 24 Dec 2026 18:31:19 GMT — https://www.polygon.com/overwatch-2026-blizzard-interview-aaron-keller-alec-dawson/
 
-Action heroes usually need a world-ending threat to get moving: a bomb, a kidnapped president, maybe a villain with his finger over a very large button. But in 2014, one of the decade’s most exciting action movies started with something much smaller and far more personal. What followed was a lean, stylish revenge story that reintroduced Keanu Reeves as a force to be reckoned with, and your chance to watch it for free is running out.
+Ten years into the life of Overwatch , Blizzard Entertainment managed to revitalize the hero shooter in new and unexpected ways. That included the surprising choice to release 10 new heroes in a single year — five of them all at once — and undo the notion that Overwatch 2 was a sequel to Overwatch . Blizzard removed the "2" from Overwatch 2 in February, a decision that somehow managed to feel like a step forward, not backward.
 
-### The Legend of Vox Machina Sets Official Release Date for Fifth and Final Season
-Thu, 24 Dec 2026 09:47:28 GMT — https://www.polygon.com/the-legend-of-vox-machina-final-season-5-release-date/
+### When HBO's New Harry Potter Series Officially Arrives on Christmas Day
+Thu, 24 Dec 2026 17:30:18 GMT — https://www.polygon.com/harry-potter-tv-series-hbo-release-date-time/
 
-Prime Video's The Legend of Vox Machina is often described as the best Dungeons & Dragons screen adaptation ever, and with good reason. Based on Critical Role 's hit actual-play D&D show and animated by Titmouse, The Legend of Vox Machina takes all the elements that make the fantasy tabletop role-playing game so popular and brings them to life with colorful, fast-paced animation and great voice acting.
+HBO's new Harry Potter TV series is finally here. Harry Potter and the Philosopher's Stone , a new live-action version of the seven-book fantasy series, arrives this week on HBO and HBO Max, giving Potterheads something new to enjoy on Christmas Day and through early 2027. The new Harry Potter series won't bring back many of the familiar faces from the Warner Bros. film series . It will instead feature an all-new cast of wizards, witches, and sorcerers, led by fresh faces Dominic McLaughlin as Harry Potter, Arabella Stanton as Hermione Granger, and Alastair Stout as Ron Weasley.
 
-### The Da Vinci Code was ahead of its time in one brilliant way
-Thu, 24 Dec 2026 09:07:17 GMT — https://www.polygon.com/da-vinci-code-tom-hanks-leaving-netflix/
+### The Best Video Game Vampires of 2026, Ranked
+Thu, 24 Dec 2026 17:01:19 GMT — https://www.polygon.com/best-video-game-vampires-2026/
 
-In 2003, author Dan Brown published The Da Vinci Code , the second entry in his Robert Langdon trilogy, following 2000’s Angels and Demons . The novel bolsters its murder-mystery framework with speculative retellings of religious myth, such as the legend of the Holy Grail and the historical role of secret societies. This proved to be immensely controversial, boosting book sales to the point that The Da Vinci Code became a word-of-mouth bestseller.
+By that metric, 2026 has been bloody amazing (pun intended). Some of the biggest games of the year, like Fire Emblem: Fortune's Weave , include an interpretation of the iconic gothic monster, as do some of the most interesting indie titles you may have missed. Vampires themselves are as varied as this year's video game offerings, from hot to horrifying and everything in between. Here's our ranking of the best video game vampires of 2026.
 
-### Steam Officially Makes 10/10 RPG 90% Off For A Limited Time
-Thu, 24 Dec 2026 09:00:17 GMT — https://www.polygon.com/disco-elysium-final-cut-steam-winter-sale/
+### The 25 Best PS5 Games in 2026
+Thu, 24 Dec 2026 16:28:09 GMT — https://www.polygon.com/best-ps5-playstation-5-games-dec-2026/
 
-Video game sales are always an exciting part of the community for fans, especially during the holidays . Whether a player buys it physically or digitally, the holidays are some of the best times to stock up on new games that might have been hard to get on normal days of the year. Among the many digital storefronts, Steam reigns supreme for having some of the most exciting deals the industry has to offer. From AAA titles to underrated indie hits, there are enough deals on even the most popular titles that will have gamers reconsidering. It just so happens that a title from the developers of one of our best games of 2026 is back at its all-time low on Steam.
+That aside, the PS5's library has grown to the extent that there's a lot to sort through, and new and old PS5 owners will be wondering what to play. So here’s our living list of the best video games we’ve played on the platform — influenced by the personal tastes of the Polygon team — to be updated as more games come out.
 
-### HBO's Harry Potter Series Quietly Faces a New Kind of Pushback
-Thu, 24 Dec 2026 09:00:17 GMT — https://www.polygon.com/harry-potter-tv-show-boycotts/
+### 26 Years Later, ‘Avengers: Doomsday’ Finally Does James Marsden’s Cyclops Justice
+Thu, 24 Dec 2026 15:00:17 GMT — https://www.polygon.com/avengers-doomsday-james-marsden-cyclops/
 
-The furious response to the 2023 video game Hogwarts Legacy was swift, organized, and almost impossible to ignore. When plans for a blockbuster game set in the "Wizarding World" were revealed in 2020, the trans community and its allies quickly called out what they saw as franchise creator J.K. Rowling's anti-trans rhetoric and demanded a boycott.
+Cyclops has never been the coolest X-Man . He tends to be eclipsed by characters like Gambit, with his accent and purple clothes, and Wolverine, with his claws and rebelliousness. While powerful, Scott Summers has always been a bit of a stick in the mud, patiently waiting for Professor Xavier’s instructions or for Jean to stop flirting with someone else. He’s also my favorite X-Man.
 
-### Dwayne Johnson’s Jumanji Movies Are Better Than Robin Williams’ — and It’s Not Even Close
-Thu, 24 Dec 2026 03:30:17 GMT — https://www.polygon.com/best-jumanji-movies-dwayne-johnson-the-rock-vs-robin-williams/
+### Where to find the Sotoyama Ski Resort in Forza Horizon 6
+Thu, 24 Dec 2026 14:48:59 GMT — https://www.polygon.com/forza-horizon-6-fh6-sotoyama-ski-resort-location-where-to-find/
 
-Back in 2017, when Jumanji: Welcome to the Jungle came out, I assumed it would be yet another pale imitation of a movie I loved from my youth. The idea of Jumanji being a video game instead of a board game just seemed wrong. How could a video game ever give off the ancient, haunted vibes the original board game had? Plus, I’m not really a huge fan of either Dwayne Johnson or Kevin Hart . They’re fine, but they’ve got nothing on Robin Williams , the biggest comedic voice of my childhood and someone whose movies still make me laugh today.
+The Sotoyama Ski Resort is one of the many landmarks in Forza Horizon 6 , as well as one of the Discovery locations in the Collection Journal.
 
-### Sonic the Hedgehog Is Officially Being Cut from Streaming in December
-Thu, 24 Dec 2026 03:10:17 GMT — https://www.polygon.com/sonic-the-hedgehog-streaming-paramount-plus-december-2026/
+### This is why Saros matters
+Thu, 24 Dec 2026 14:25:18 GMT — https://www.polygon.com/video/this-is-why-saros-matters/
 
-Sonic the Hedgehog has been a video game staple for 35 years, but his road hasn't always been smooth. Sonic creative officer Takashi Iizuka recently revealed that Sega higher-ups once suggested canceling the entire franchise . The 2020 live-action movie helped turn things around, and Iizuka says it "changed the course of this franchise." Now the hedgehog is nearly four movies deep. Sonic the Hedgehog 4 hits theaters on March 19, 2027, with a time-travel twist and Metal Sonic in the mix.
+Rahul Kohli talks about the complexity of POC antiheroes in games like Saros.
 
-### GTA 6’s most unlikely rival didn’t even exist when it challenged Rockstar
-Thu, 24 Dec 2026 01:00:17 GMT — https://www.polygon.com/volvys-adventure-reslimed-gta-6-gag-devolver-digital/
+### Jumanji 3 star Alex Wolff is taking one of the oldest games of all time very seriously
+Thu, 24 Dec 2026 14:00:17 GMT — https://www.polygon.com/i-challenged-jumanjis-alex-wolff-to-chess/
 
-Let’s say, instead of being the “remaster of the original remake of the unreleased action-platformer starring the most famous video game mascot of all time,” that Volvy’s Adventure: Reslimed was a tremendous gag that also happened to be one of the year’s slickest retro platformers. Let’s just say that was the case.
+Alex Wolff is best known for Hereditary , Oppenheimer , and The Naked Brothers Band . He is not, to my knowledge, particularly well known for playing chess. But when Polygon asked the star if we could talk about a video game he loves and plays for the video-game-themed Jumanji: Open World , he said: we gotta talk about chess. As a bad chess player, I was all in.
 
 ## PC Gamer
+
+### Fortnite players get another $48 million in refunds from the US government
+Thu, 24 Dec 2026 19:33:04 +0000 — https://www.pcgamer.com/games/battle-royale/fortnite-players-get-another-usd48-million-in-refunds-from-the-us-government/
+
+The US Federal Trade Commission has sent out more than $48 million to Fortnite players in the US, the latest round of refunds in a settlement with Epic Games that goes all the way back to 2022. Fortnite players began sharing their surprise windfalls earlier this week on Reddit (via Eurogamer ), posting images of refunds ranging from around $10 to more than $200. The refunds were accompanied by a message stating that the payment arises from a settlement between the FTC and Epic Games, which "tricked players into making unwanted in-game purchases, allowed children to make credit card purchases without their parents' knowledge, and locked the accounts of customers who disputed wrongful charges with their credit card companies." FTC V Epic Games settlement out! (Fortnite refund) from r/FortniteBR That might sound a bit scammy, especially in this day and age, but it's legit. In December 2022, Epic agreed to pay a total of $520 million to settle claims that it had violated the Children’s Online Privacy Protection Act (COPPA) and used "dark patterns" to trick players into buying stuff they didn't actually want. The COPPA violation earned the company a $275 million penalty, while the balance—$245 million—was to be paid out as compensation to players. The FTC said a total of 669,977 payments totalling more than $48 million went out in this round of refunds, which comes on top of previous refund rounds in December 2024 and June 2025 that added up to more than $183 million. That's a tot
+
+### Path of Exile 2 review: The pinnacle of modern action RPGs has arrived
+Thu, 24 Dec 2026 18:03:33 +0000 — https://www.pcgamer.com/games/rpg/path-of-exile-2-review/
+
+Need to Know What is it? An action RPG with weighty, soulslike combat, buckets of loot, and expansive character build customization Release date December 11, 2026 Expect to pay Free-to-play Developer Grinding Gear Games Publisher Grinding Gear Games Reviewed on RTX 5090, Intel Core i9 12900K, 32GB RAM Steam Deck Verified Link Official site One might ask if having over 900 hours in an action RPG before it's even left early access is a testament to its quality or an indicator that I might have a problem. The answer, as I've learned over the last two years playing Path of Exile 2, is both. I can't help that I've found an action RPG that demands a lifetime commitment. I thought Diablo 4 was that game, but then I played PoE 2… and kept playing PoE 2. Grinding Gear Games created a game laser-targeted at me: a gorgeous, loot-filled fantasy action RPG with weighty combat and a staggering amount of customization. It's also free-to-play. Now that PoE 2's full release is here I can definitively say it's the greatest action RPG ever made. Sorry, Diablo 2. Look no further than the campaign and you'll see what I mean. Unlike most other seasonal action RPGs, PoE 2's opening 30+ hours—which must be replayed every reset—are where the 'real' game begins. The endless grind in the endgame has its own strengths, but the immaculate quality of PoE 2's six-act campaign is what sets it apart from its contemporaries. (Image credit: Tyler C. / Grinding Gear Games) Nowhere else am I trapped like prey an
+
+### Star Wars: Galactic Racer was such a good time it gave me a blister on my thumb
+Thu, 24 Dec 2026 18:00:00 +0000 — https://www.pcgamer.com/games/racing/star-wars-galactic-racer-was-such-a-good-time-it-gave-me-a-blister-on-my-thumb/
+
+Personal Pick (Image credit: Future) In addition to our main Game of the Year Awards 2026 , each member of the PC Gamer team is shining a spotlight on a game they loved this year. We'll post new personal picks each day throughout the rest of the month. You can find them all here . While Star Wars: Galactic Racer wasn't my favourite game of 2026, all of my other choices made it into our full game of the year list because I have immaculate taste and everyone agrees my brain is massive. And yet, while it is my personal pick this year by process of elimination, it's by no means second-rate in my heart. Galactic Racer is just such an uncomplicatedly good time. Built by Fuse Games, a studio founded by Burnout devs, the central campaign is a roguelike romp through three acts—if you fail a race or challenge too many times on an act, you get punted back to the start with some currency to spend on permanent upgrades, for your trouble. The actual vibes here are spot-on Star Wars. The good bits with all of the side characters, I mean—Galactic Racer has a couple of returning faces, but it's primarily filled with a cast of such colourful weirdos that its rather bland protagonist suffers tremendously by way of comparison. Biddy Blas has no equal. The real first-place winner here, however, lie in its mechanics. Over the course of an act, you get upgrades. Either flat stat boosts or parts, which interact with various mechanics. For instance, one of my favorite combos involved Surging Alarm, w
+
+### Court bans sale of Meta smart glasses in the Netherlands over 'large-scale and structural' privacy concerns
+Thu, 24 Dec 2026 17:36:37 +0000 — https://www.pcgamer.com/hardware/court-bans-sale-of-meta-smart-glasses-in-the-netherlands-over-large-scale-and-structural-privacy-concerns/
+
+An Associated Press report says a court in the Netherlands has banned the sale of Meta's smart glasses in the country over their potential to cause "large-scale and structural" breaches of privacy. Meta says it will appeal the ruling. Apart from the various features touted by Meta's marketing materials , it is "sufficiently plausible that the glasses are also used to record others unnoticed and that the glasses can thereby lead to large-scale and structural unlawful infringement of personal privacy," a summary of the ruling states. It's also becoming increasingly difficult to tell smart glasses from a conventional set: That leaves people forced to consider that "any normal-looking pair of glasses might be Meta glasses," the court stated, which means they "can no longer be themselves without inhibition. The spontaneity that is central to protecting personal privacy is thereby struck at its core." Along with prohibiting the sale of its smart glasses in the Netherlands, Meta was also ordered not to "process or use recordings of individuals residing in the Netherlands for the purpose of training AI models." Failure to comply will incur fines of €100,000 ($107,000) per day, to a maximum of €10 million ($10.7 million). That represents, very roughly, a little more than 0.1% of the $9.86 billion in net income Meta reported in its Q3 2026 financials . That may not be much of a financial deterrent, but the ruling itself represents the rising pushback against smart glasses: In March, fo
+
+### 2026 was the year I got into MOBAs, but only one managed to stick
+Thu, 24 Dec 2026 17:00:00 +0000 — https://www.pcgamer.com/games/moba/2026-was-the-year-i-got-into-mobas-but-only-one-managed-to-stick/
+
+For someone who has dabbled in just about every type of game there is, MOBAs were the one that always managed to slip by me. I've largely put that down to the fact that I spent my entire teenagehood on consoles where the genre is rather lacking, but also? It's just a bit of a scary genre to get into, innit. I remember first going to university in 2017, where all of my housemates were big League of Legends players. Apart from getting roped into attending a Worlds quarter-final game two years prior, I'd had no prior experience with it. Watching pals play felt like peering into some strange club. One which, if you didn't already have your foot in the door, was impossible to enter. (Image credit: Tyler C. / Valve) That forebodingly steep learning curve has been a pretty major roadblock that has continued into years of being asked if I play League/DOTA/insert MOBA here, why I don't play them, and when will I ever play them? Until this year, the answer was no/because they seem insanely difficult/never. And then, well, one friend managed to wear me down just enough that I relented and installed League of Legends. It was… well. It was an absolute shitshow. It's all well and good being gently dipped in the MOBA pool by a stack full of your friends who'll forgive you for being naff, but this dipping was more like being chucked into the deep end. MOBAs are so unlike other games I've played that I felt totally out of my depth, clawing for transferable skills that simply weren't there. Be
+
+### Our GOTY 2026 list is the best one because we included 3 whole strategy games
+Thu, 24 Dec 2026 16:00:00 +0000 — https://www.pcgamer.com/games/strategy/our-goty-2026-list-is-the-best-one-because-we-included-3-whole-strategy-games/
+
+Now that our GOTY 2026 list is out, I'm going to peel back the curtain on our process a wee bit. Exciting! Compared to our very complex Top 100 process, picking our GOTYs is incredibly chill. We each nominate a bunch of games, and then we have a big ol' chat about them. Pretty much every nomination has a shot at making it on the list, and a game only needs a couple of noms to guarantee it gets discussed. Unlike most outlets, we don't have a locked in set of awards. We start with the games themselves, picking the most deserving ones that our writers and editors adore, and then we figure out what award we can give them. If it's been a particularly bad year for a specific genre, for instance, we're not going to force ourselves to pick a mid game just to fill a slot. And if there have been a bunch of exceptional games in that genre, we can give multiple games their flowers. And this is how we ended up putting a trio of strategy games on the list in 2026. (Image credit: Bit Reactor) I tend to be the one most likely to advocate for strategy games when it comes to GOTY nominations, but sometimes we have a bad year. In 2025, for instance, the most notable release was probably Europa Universalis 5, which I didn't feel was a GOTY candidate. Thus, no strategy games made it onto the list last year. As "the global authority on PC games", according to our site tagline, I always feel like we should be going to bat for strategy games. It's the most PC genre, after all, and the most likely to
+
+### I foolishly thought Valve's full ecosystem might just complete PC gaming this year
+Thu, 24 Dec 2026 14:00:00 +0000 — https://www.pcgamer.com/hardware/i-foolishly-thought-valves-full-ecosystem-might-just-complete-pc-gaming-this-year/
+
+What dewy-eyed, naive folk we were back in November 2025. Valve had just announced its triumvirate of new hardware—the Steam Controller, Steam Machine, and Steam Frame—Jacob had just returned from its office in Bellevue, Washington full of tales of bespoke PC hardware and a new approach to what PCs could be , and all seemed right in this PC world. There was a whole new Valve ecosystem on the way, consisting of its dominant store, an already great budget handheld, and soon a console-like, affordable living room PC combined with a very PC controller, and a quality VR headset. And all of this wrapped in a rich software ecosystem designed so that it didn't matter whether you were gaming on a standard x86 Windows PC or a Linux-based Arm device, you could still play all your Steam games without fuss. It felt like Valve was effectively completing PC gaming. Sure, I'd been there when the original Steam Machine had faltered and I struggled not to hate the first Steam Controller, but after the Valve Index and then the excellent Steam Deck, Valve looked like it was hitting its combined software and hardware stride. But it was doing so at precisely the wrong time. There could not have been a worse moment to release a brand new, relatively small batch piece of PC hardware, let alone three of them. It all started to unravel at the end of 2025 when we collectively started to realise what was happening to the memory market as AI datacentres and their associated build-out started greedily cla
 
 ### Valve is terrorising its own MOBA with game-breaking items
 Thu, 24 Dec 2026 10:39:11 +0000 — https://www.pcgamer.com/games/moba/valve-is-terrorising-its-own-moba-with-game-breaking-items/
@@ -258,49 +293,16 @@ Wed, 23 Dec 2026 18:29:09 +0000 — https://www.pcgamer.com/games/action/team-ch
 
 Less than two weeks after the release of the first Hollow Knight: Silksong expansion Sea of Sorrow , Team Cherry has announced that the second one is in the works and expected to be out in 2027, free for all players. "The sleeping blades have woken, and they’re bringing with them all the exciting stuff you’d expect—new lethal boss fights, new tools to expand your arsenal, awesome new music from Chris, and more!" Team Cherry revealed on its website . "Leading the deadly unit is a very important character in the Hollow Knight universe: Steel Assassin Sharpe—a Kickstarter backer character originally conceived by Jaspal Boodram. Sharpe’s squad, and the whole Steelslayer adventure, will be descending on Pharloom in 2027, free for all players!" A new Silksong expansion is going to have a lot of people here at PC Gamer very excited, and that's also very true of everyone else: Just 12 hours after the Steelslayer video was posted to YouTube, it attracted more than 3.1 million views and 248,000 likes. That's hype , baby. The new expansion is the big deal in this update, but the Sea of Sorrow expansion didn't go ignored. A small patch that went live on PC yesterday will "resolve a few niggling issues and should provide a more consistent experience for most players," Team Cherry said, adding that the update should arrive on consoles in early 2027. The studio also shared the full Sea of Sorrow soundtrack, composed by Christopher Larkin, which is now up on YouTube. It's pretty ace! The upd
 
-### Elon Musk said he'd produce a 'great AI-generated game' by the end of this year. Where's it at?
-Wed, 23 Dec 2026 17:42:30 +0000 — https://www.pcgamer.com/software/ai/elon-musk-said-hed-produce-a-great-ai-generated-game-by-the-end-of-this-year-wheres-it-at/
-
-Last year, Elon Musk said that his new XAI game development studio would release "a great AI-generated game" before the end of 2026. He's got about a week to make that happen. If no great AI game appears, it wouldn't be the first time the billionaire has failed to deliver. His promise to make a full-length "historically accurate" AI film adaptation of The Odyssey—don't try too hard to unpack what he meant by that—has so far resulted in one seven-minute episode whose artistic value I'd put 100,000 tiers below a Thomas Kinkade print. Meanwhile, Epic Games executives have been going hard in the paint for AI, claiming for instance that it will soon be relatively trivial to build the elements of a game like Grand Theft Auto 6, doing what was 10 years of work for Rockstar in months. What can I say, except: So do it then! I'm under no illusion that my experience with PC gaming has been Claude-free this year, or that a heavily AI-generated game can't find commercial success. Steam users do care about AI disclosures, according to a survey conducted this year by GameDiscoverCo , but the majority are willing to accept some AI use if a game looks cool. Had Rockstar started developing GTA 6 this year, would it have put AI agents to work on it? It's not hard to imagine that, either. I know from speaking to friends here in Silicon Valley that, whether they like it or not, LLMs have become standard among software development companies. That isn't to say that everyone uses them, but many do. 
-
-### PlatinumGames finally gives an official update on Hideki Kamiya's Project GG, and it's not good
-Wed, 23 Dec 2026 17:23:59 +0000 — https://www.pcgamer.com/games/action/platinumgames-finally-gives-an-official-update-on-hideki-kamiyas-project-gg-and-its-not-good/
-
-Project GG, about which we've heard literally nothing since PlatinumGames revealed it in February 2020 —that's right, nearly seven years ago—is officially "on hold." The kaiju-fighting action game's status emerged from a recent PlatinumGames roundtable (via GamesRadar ), during which president and CEO Atsushi Inaba said development fell victim to shifting priorities and changes in how the studio makes games. Inaba opened the roundtable by talking about how PlatinumGames has changed since he assumed the top role in 2022. One of his chief concerns was that the studio had "become a company that couldn’t carry games past a certain scale all the way to the finish line." "Back in the old days, PlatinumGames ran on an 'anything goes if it’s fun' mindset—build it, break it, build it again," Inaba said. "As development grew larger, that style stopped holding together. We’d stall out mid-development and start over again and again, and the toll on our people and the company grew dramatically. "Our old way of making games had hit a wall—and if we kept pushing it through, we’d become a studio that couldn’t properly finish and ship games." While PlatinumGames hadn't commented on Project GG since its announcement, subsequent events did not bode well. Director Hideki Kamiya left PlatinumGames in 2023 , and worse, all trace of Project GG was purged from the studio's website in 2025. Officially, though, its status remained unchanged until now. "We hadn’t announced it publicly, but development 
-
-### Now-deleted monster that became an accidental Final Fantasy 14 hero memorialized with new merch
-Wed, 23 Dec 2026 17:14:57 +0000 — https://www.pcgamer.com/games/final-fantasy/now-deleted-monster-that-became-an-accidental-final-fantasy-14-hero-memorialized-with-new-merch/
-
-Square Enix has announced some new merch featuring a fan favorite monster, a level 1 antelope with no name that was mistakenly introduced into a level 50 zone and then subsequently patched out. The antelope, whose nameplate in the game was blank, was accidentally introduced to the game with the 7.4 patch, which went live last December. It was almost immediately adopted by the community, which started calling it "." (ie, "Soandso gently pats the ."). In the Japanese community, it is referred to as the "nothing," or the "level 1 nothing." It started appearing in the Coerthas Western Highlands, a snowy level 50-55 zone which mostly features yaks, yetis, polar bears, and an imposing Kaiser Behemoth. It shared a model with the Steinbock, another antelope, which unlike our plucky hero ranges from levels 47-50. Despite the antelope's immediate and overwhelming popularity, the beast was doomed. It was announced that she would be removed in a hotfix, and in spite of players making pilgrimages to the snowy zone to pay their respects and see the endangered animal, that was exactly what happened. On the 24th of December 2025, cruelly just before Christmas I might add, . was culled from the zone, with no greater fanfare than the throwaway patch notes line "Certain monsters that should not normally spawn were appearing in Coerthas Western Highlands." The unnamed antelope has stayed on the minds of the Final Fantasy 14 community, and this week's merch announcement reveals that she's apparen
-
-### AI is to videogames what Ozempic is to Hollywood celebs, says Cliff Bleszinski: 'Everyone's doing it, no one is admitting it'
-Wed, 23 Dec 2026 15:57:53 +0000 — https://www.pcgamer.com/gaming-industry/ai-is-to-videogames-what-ozempic-is-to-hollywood-celebs-says-cliff-bleszinski-everyones-doing-it-no-one-is-admitting-it/
-
-I gotta hand it to Gears of War creator Cliff Bleszinski, he's managed to nail the games industry's ongoing descent into AI madness with one succinct tweet: "Think of it as Hollywood and Ozempic/plastic surgery—everyone's doing it, no one is admitting it. Worst kept secret." As noted by IGN, the tweet was in response to a GamesIndustry.biz article about comments he recently made on the Indie Game Joe Podcast. When asked if he would make use of AI in his own development, he said he would "see about using it as a tool," but "wouldn't touch it anytime soon." But, as he continues, that certainly isn't the case for the wider industry right now. "Almost every developer I know—and having been in the business for over 25 years, I might know a few of them—the vast majority of them are using it in some manner, and nobody's willing to admit that they're doing it." Bleszinski highlighted Clair Obscur: Expedition 33 as an example of why some developers might be more clandestine with their usage, calling the discourse around its use of generative AI for early placeholder art a "scarlet letter" on the game. " It was stripped of [IGA's Game of the Year award] … because it had dabbled even the tiniest bit in any generative AI," Bleszinski said. "And it's like, fuck off. The cat's out of the bag, the genie's out of the bottle. It's here. It's happening. There's gonna be a ton of shit. I saw all of the games coming on Steam, which is essentially turning Steam, to some extent, into the garbage t
-
-### Steam is a strip mall now
-Wed, 23 Dec 2026 15:00:00 +0000 — https://www.pcgamer.com/software/platforms/steam-is-a-strip-mall-now/
-
-I've viewed 30,222 games in my Steam discovery queue. For years, browsing Steam was a recreational activity for me: If a Discord call hit a lull, or I found myself wanting a last bit of stimulation when it was too late in the night to get invested in a game, I'd dip into the discovery pile or the upcoming release bucket and take the current temperature of the Steam catalog. A big release might have slipped under my radar. There could've been new DLC for an old favorite. An indie artisan's fixation might have, once again, produced something fascinating. Even if I didn't find a game for me on any given night, I'd see proof that there was an ecosystem of creators making games for someone . Now, what I see usually looks like this: (Image credit: Steam) At the risk of insulting the creative minds behind the latest iterations of Thing Doer, The [Number]th Object, and Noun & Word: Subtitle: This shit sucks, man. The platform's become steadily dominated by the sort of generic slurry that's heaped onto mobile app stores and Amazon's self-published book listings. While it always had its share of shovelware, Steam used to feel vibrant. Now, it feels like a strip mall. Steam as a platform has maintained a determined agnosticism about product quality. Its curation scheme will pool what its algorithm considers to be the most promising options on the front page—but beyond that, whether or not it feels like a dark journey of the soul as soon as you scroll deeper is a peripheral concern. If t
-
-### Best cheap PC controller deals
-Wed, 23 Dec 2026 11:23:38 +0000 — https://www.pcgamer.com/hardware/controllers/best-cheap-pc-controller-deals/
-
-If you're looking to kick back rather than hunch over your desk while PC gaming, these PC controller deals are your best bet at being able to do just that. And the good news is, gamepads haven't felt the brunt of the global memory shortage. Prices are still very reasonable for controllers. We've been keeping an eye on some of the best PC controller deals for years now, and have tested a whole heap of the latest controllers personally. In other words, we know our stuff when it comes to what makes a controller worth its price tag. We'll only show you controllers that are genuinely worth considering for the current price. Join us on WhatsApp for daily deals , direct to your phone. There a few things to watch for with controllers. Probably most important is whether it's wired or wireless, with the difference being mostly cost and comfort. It's also worth looking at whether the sticks and triggers are Hall effect (or TMR) rather than potentiometer. Hall effect and TMR sticks, in particular, are nice because they prevent stick drift. Controller deals — quick links Where to find the best PC controller deals Amazon: All the pads you could ever want Walmart: Solid controllers, series savings Best Buy: Big name pads with big value discounts Newegg: Big savings on big brand controllers PC controller deals in the US Nova Lite | Wireless: was $24.99 now $19.99 It's incredible to think you can spend so little and get a stick drift-resistant wireless controller that doesn't completely suck.
-
-### Gaming keyboard deals
-Wed, 23 Dec 2026 11:22:47 +0000 — https://www.pcgamer.com/hardware/gaming-keyboards/best-gaming-keyboard-deals-your-choice-of-thocky-chocky-or-clicky/
-
-The gaming keyboard deals never fully go away, but neither do we. We're always watching closely across the web for the very best gaming keyboard deals on the stuff we actually rate. Join us on WhatsApp for daily deals , direct to your phone. There are a few things to consider when purchasing a new gaming keyboard. Firstly, do you want magnetic switches with lots of customization options or the simplicity and reliability of mechanical? Both are great, but magnetic (Hall effect, TMR) are usually a little more competitive at the expense of typing feel. Then there's size. You can go full-size if you have the room and you love a numpad, like me, or you can shave it down to a TKL, 75%, 65%, or even 60% size. Those smaller sizes really lose a lot of switches, so you have to be okay with shortcuts and macros. Where to find the best gaming keyboard deals Amazon: All the gaming keyboards you could ever want Walmart: Quality gaming keyboards, superb savings Best Buy: Big name keyboards with big value discounts Newegg: Big savings on big brand gaming keyboards Close Gaming keyboard deals Forge GK600 TKL Wireless: was $99.99 now $64.99 As we noted in our review , there's nothing particularly spectacular about this MSI keeb, apart from the price. At its full cost there are plenty of better alternatives, but for $50 this is a really solid, hotswappable mechanical keyboard with excellent sound dampening. Key specs: Linear switch | PBT keycaps | Wireless | Hot-swappable Price check: Walmart $
-
 ## GameSpot
 
-### The Legend Of Zelda Movie Direct: Trailer And All The Big Reveals
-Tue, 22 Dec 2026 13:40:00 +0000 — https://www.gamespot.com/articles/the-legend-of-zelda-movie-direct-trailer-and-all-the-big-reveals/
-
-While most people are taking the week off for some festive fun, Nintendo dropped a new Direct themed entirely around its upcoming The Legend of Zelda movie . This is the first live-action Nintendo adaptation since the infamous 1993 Super Mario Bros. Movie, and it's being directed by Wes Ball. In case you missed it, you can catch the trailer below, alongside screens and quotes about the movie, which will hit theaters on April 30, 2027. And here's your first look at The Legend of Zelda movie https://www.youtube.com/watch?v=nij2SeF120M An update from Nintendo Nintendo veteran Shigeru Miyamoto appeared during the Direct, to offer a few updates on the movie. The film is in "the final editing stages," Miyamoto said at the start of the stream. "Wisdom, power, and courage," Miyamoto said after the trailer aired. "Each represented by Zelda, Ganondorf, and Link, respectively. This film depicts the story of each one's awakening, and every story starts from here." Meet the rest of the cast Joining the primary cast of Benjamin Evan Ainsworth (Link) and Bo Bragason (Zelda) are: Ganondorf - Uli Latukefu Impa - Dichen Lachman King Rhoam - Sam Neill Beedle - Simon Helberg This sure does look like a Lord of the Rings movie And it's not surprising, as The Legend of Zelda was shot in New Zealand. Gorons! Just one of several fan-favorite fantastical creatures, the Gorons look pretty impressive in live-action. Blood moon rising And this one is a bad sign, as the Blood Moon is a recurring world-res
+_Nothing in the last 48 hours._
 
 ## Rock Paper Shotgun
+
+### Mortal Shell 2 is a crushing action-RPG triumph, and our favourite game of 2026
+Thu, 24 Dec 2026 12:00:00 +0000 — https://www.rockpapershotgun.com/mortal-shell-2-is-a-crushing-action-rpg-triumph-and-our-favourite-game-of-2026
+
+It all comes down to this. Picking our top PC game of the year has taken 70 votes, dozens of contenders, and about two months of treehouse arguments, but the time has come to see what emerges from the blinding white light of this final Advent Calendar door. Join us, then, as we rest a crown of flowers upon the magnificent head of... Mortal Shell 2 ! Read more
 
 ### Nvidia's political melodrama makes more sense when you look at how it's sold graphics cards for the past 20 years
 Wed, 23 Dec 2026 16:58:10 +0000 — https://www.rockpapershotgun.com/nvidias-political-melodrama-makes-more-sense-when-you-look-at-how-its-sold-graphics-cards-for-the-past-20-years
@@ -326,29 +328,4 @@ There are few things I'm a mark for, but one of them is most definitely when a g
 Tue, 22 Dec 2026 21:29:00 +0000 — https://www.rockpapershotgun.com/schnudergoof-is-a-beautifully-incomprehensible-collage-of-y2k-notebook-drawings-and-the-early-internet-viewed-through-the-lens-of-a-phone-with-demonic-secrets
 
 There's a particular flavour of the internet that some of the oldheads reading this might be familiar with, but one that will be utterly mysterious to younger readers. It was that 2000s era of the internet, where it was becoming a lot more ubiquitous in the home, and teenagers would be warned by their parents not to talk to strangers and login to their favourite Sonic the Hedgehog forum and do it anyway. That's sort of what Schnudergoof is about, if it were also about finding a phone full of demonic secrets and being tasked with eating god. Read more
-
-### Star Citizen's Alpha 5.0 update is here just in time to suck up time you could be spending with friends and family over the holiday season
-Tue, 22 Dec 2026 18:39:50 +0000 — https://www.rockpapershotgun.com/star-citizens-alpha-50-update-is-here-just-in-time-to-suck-up-time-you-could-be-spending-with-friends-and-family-over-the-holiday-season
-
-Seems like December is a busy one for Cloud Imperium Games! Or at least for their trailer editors. Last week, they revealed that Star Citizen spinoff Squadron 42 actually has a release date . Shock horror! And now this week, and today specifically, they have released Star Citizen Alpha 5.0, just in time to help obsessives come up with a new reason to ignore their family over the holiday season for a game that happily charges you &pound;46,000 just for a few ships . Read more
-
-### After a mission gone wrong, you must escape from an increasingly burning woods in the magical, crunchy roguelike Dez Mil (10,000)
-Tue, 22 Dec 2026 17:14:20 +0000 — https://www.rockpapershotgun.com/after-a-mission-gone-wrong-you-must-escape-from-an-increasingly-burning-woods-in-the-magical-crunchy-roguelike-dez-mil-10000
-
-There is a fear I have that the way I occasionally frame certain games comes across as derogatory because I liken them to something perhaps widely considered ugly or gauche or some other pejorative. The thing is, I am incapable of such a thing. Instead, I am just an annoying contrarian who genuinely believes in the power of aesthetic funkiness being something worth revering. So allow me to show you Dez Mil (10,000), a roguelike that looks like a tiny, crunchy screenshot from a '90s magazine of a game that got cancelled and that's the only surviving image of it about failing a mission in enemy territory and trying to escape from mass burning of the woods. Read more
-
-### Modders making Crusader Kings 3's The Elder Scrolls total conversion mod announce split from series in protest of Paradox's gen AI use
-Tue, 22 Dec 2026 15:43:30 +0000 — https://www.rockpapershotgun.com/modders-making-crusader-kings-3s-the-elder-scrolls-total-conversion-mod-announce-split-from-series-in-protest-of-paradoxs-gen-ai-use
-
-Following Paradox's admission to using generative AI tools across their games' development, the team behind Crusader Kings 3 's Elder Scrolls total conversion mod, Elder Kings 2, have announced they will no longer be making compatibility patches. These updates were released following each new expansion for the medieval grand strategy game to make sure the mod worked with all the newly updated gubbins. Development of the mod will continue, but it will now fork down its own path and no longer account for what's included in new DLC and updates from Paradox. Read more
-
-### Relaxing gem cutting game Abyssal Lapidary reminds me of Hardspace Shipbreaker, another game where you become expert in skills you'll never need in real life
-Tue, 22 Dec 2026 13:19:40 +0000 — https://www.rockpapershotgun.com/relaxing-gem-cutting-game-abyssal-lapidary-reminds-me-of-hardspace-shipbreaker-another-game-where-you-become-expert-in-skills-youll-never-need-in-real-life
-
-The ore seller has laid out five rocks for me to inspect, but I've only enough money to buy one. I'm hoping that they contain valuable gemstones I'll be able to polish down and sell on to a jewellery maker for a hefty profit. The problem is, some of these rocks may be duds, holding little of value. Unfortunately for the ore seller, cosy game Abyssal Lapidary is turning me into something of an expert in identifying promising ore. So I suspect I may not only be able to identify a rock that's useful to me, I may be able to pick one the seller themselves doesn't know is valuable. Read more
-
-### Resident Evil Requiem unleashes the spookiest stalker I faced this year, and she's proof Capcom's still got it
-Tue, 22 Dec 2026 12:00:20 +0000 — https://www.rockpapershotgun.com/resident-evil-requiem-unleashes-the-spookiest-stalker-i-faced-this-year-and-shes-proof-capcoms-still-got-it
-
-A door, huh? Time to shut you up. Calendars? Guess today ain&rsquo;t your day. Ranking PC games? Sorry, but playtime&rsquo;s over. That's right: it's the one-liner factory, slash terrified whimpering inducer, that is Resident Evil Requiem ! Read more
 

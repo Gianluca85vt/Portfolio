@@ -1,6 +1,26 @@
-# Manga — harvested 2026-12-24T11:56:46.102Z
+# Manga — harvested 2026-12-24T19:40:13.945Z
 
 ## Anime News Network
+
+### A Lullaby from Hell Manga Review
+Thu, 24 Dec 2026 12:00:00 -0500 — https://www.animenewsnetwork.com/review/lullabies-from-hell/manga/.243926
+
+When people warn you that this book is gory and gross, they aren’t kidding.
+
+### This Week in Anime - Ghosts of TWIA Past Stave Two
+Thu, 24 Dec 2026 10:00:00 -0500 — https://www.animenewsnetwork.com/this-week-in-anime/2026-12-24/.245160
+
+The Grim Spectres now visit Jairus and Sylvia to dispense more anime. Charles Dickens, I am so sorry.
+
+### The Gyaru has Yet to Discover The Guy She Was Interested in Wasn't a Guy at All
+Thu, 24 Dec 2026 09:00:00 -0500 — https://www.animenewsnetwork.com/feature/2026-12-24/the-gyaru-has-yet-to-discover-the-guy-she-was-interested-in-wasnt-a-guy-at-all/.245197
+
+Is it possible to animate a title strongly associated with one color and voice an authentic romantic conversation among music nerds without getting sued?
+
+### The World's Strongest Witch ‒ Episode 12
+Thu, 24 Dec 2026 08:30:00 -0500 — https://www.animenewsnetwork.com/review/the-world-strongest-witch/episode-12/.245188
+
+Aside from the lack of narrative resolution this season, <i>The World's Strongest Witch</i>'s finale is cute, fun, and just a little bit more of all the reasons why I kept tuning into this show.
 
 ### Arcanadea TV Anime's Main Promotional Video Previews Theme Songs
 Thu, 24 Dec 2026 05:40:14 -0500 — https://www.animenewsnetwork.com/news/2026-12-24/arcanadea-tv-anime-main-promotional-video-previews-theme-songs/.245202
@@ -42,31 +62,26 @@ Thu, 24 Dec 2026 00:00:00 -0500 — https://www.animenewsnetwork.com/news/2026-1
 
 Manga about 2 girls finding shared love of cute things launched in June 2025
 
-### 'Fall in Love, You False Angels' Anime Reveals April 2027 TV Debut
-Wed, 23 Dec 2026 23:26:25 -0500 — https://www.animenewsnetwork.com/news/2026-12-23/fall-in-love-you-false-angels-anime-reveals-april-2027-tv-debut/.245192
-
-New Christmas visual for anime also unveiled
-
-### Shinigami-san wa Yomei Hantoshi Manga Gets TV Anime Next April
-Wed, 23 Dec 2026 23:21:48 -0500 — https://www.animenewsnetwork.com/news/2026-12-23/shinigami-san-wa-yomei-hantoshi-manga-gets-tv-anime-next-april/.245193
-
-Kurumiya's manga about god of death confronting her own impending end
-
-### I Was Sacrificed to a Vampire, But He Spoils Me Instead! Manga to End
-Wed, 23 Dec 2026 23:00:00 -0500 — https://www.animenewsnetwork.com/news/2026-12-23/i-was-sacrificed-to-a-vampire-but-he-spoils-me-instead-manga-to-end/.245141
-
-First part of final chapter posted on Monday
-
-### Hana Hasumi Launches Manga Adaptation of Takako Midori's Roze to Uso Novel
-Wed, 23 Dec 2026 22:00:00 -0500 — https://www.animenewsnetwork.com/news/2026-12-23/hana-hasumi-launches-manga-adaptation-of-takako-midori-roze-to-uso-novel/.245142
-
-<cite>Roze to Uso ~Daikirai na Kishi-sama wo Techigai de Otoshiteshimaimashita~</cite> manga launched on Monday
-
 ## Crunchyroll News
 
 _Nothing in the last 48 hours._
 
 ## Anime Corner
+
+### You and I Are Polar Opposites and The Ramparts of Ice Reveal Joint Finale Illustration
+Thu, 24 Dec 2026 16:48:41 GMT — https://animecorner.me/you-and-i-are-polar-opposites-and-the-ramparts-of-ice-reveal-joint-finale-illustration/
+
+Miyu Suzuki and Koyuki Hikawa thank fans in a new illustration marking the end of the 2026 “Kocha Agasawa Anime Year.”
+
+### Jujutsu Kaisen Gets New JUMP MV Featuring jo0ji's "Yoake no Uta"
+Thu, 24 Dec 2026 14:13:19 GMT — https://animecorner.me/jujutsu-kaisen-jump-mv-jo0ji-yoake-no-uta/
+
+The 63rd JUMP MV features panels from Gege Akutami’s Jujutsu Kaisen manga with jo0ji’s “Yoake no Uta,” the ending theme for The Culling Game Part 1.
+
+### Frieren, Re:ZERO, Oshi no Ko and More Celebrate Christmas 2026 With New Anime and Manga Illustrations
+Thu, 24 Dec 2026 13:41:46 GMT — https://animecorner.me/anime-christmas-2026-illustrations/
+
+Frieren, Re:ZERO, Oshi no Ko, and Roshidere are among the series celebrating Christmas 2026 with new visuals and illustrations.
 
 ### Kadokawa Tests AI English Translations on Over 60,000 Manga Pages
 Thu, 24 Dec 2026 09:48:25 GMT — https://animecorner.me/kadokawa-mantra-english-manga-translations-kadocomi/
@@ -113,21 +128,6 @@ Wed, 23 Dec 2026 17:59:33 GMT — https://animecorner.me/a-returners-magic-shoul
 
 A Returner’s Magic Should Be Special has officially announced Season 3 of the anime&hellip;
 
-### Anime Accounted for $5.04 Billion of Netflix's 2025 Revenue, Parrot Analytics Estimates
-Wed, 23 Dec 2026 17:08:21 GMT — https://animecorner.me/netflix-anime-revenue-2025-parrot-analytics/
-
-Parrot Analytics estimates Netflix accounted for 62.1% of the revenue attributed to Japanese anime across 10 streaming services.
-
-### Reincarnated as a Sword Season 3 Announced After Season 2 Finale
-Wed, 23 Dec 2026 15:44:18 GMT — https://animecorner.me/reincarnated-as-a-sword-season-3-announced/
-
-Reincarnated as a Sword Season 3 is in production, and the announcement visual shows Fran and Teacher alongside a mysterious figure.
-
-### Orb Creator Uoto's New Manga Hallucination Meat Turns Imagination Into Food
-Wed, 23 Dec 2026 14:43:47 GMT — https://animecorner.me/uoto-hallucination-meat-manga/
-
-Orb creator Uoto returns to Weekly Big Comic Spirits with Hallucination Meat, a manga about a chef in a world where cattle are extinct.
-
 ## MyAnimeList News
 
 ### Additional Cast Pair for Isekai Munchkin Announced
@@ -164,21 +164,6 @@ The official X account for the manga author Oshioshio announced on Wednesday tha
 Tue, 22 Dec 2026 19:01:32 -0800 — https://myanimelist.net/news/75083946?_location=rss
 
 The official website of the Ikkitousen (Ikki Tousen: Battle Vixens) franchise announced a new anime titled Ikkitousen: Archetype Advent on Wednesday, revealing the main cast, staff, a teaser visual (pictured), and teaser promotional video. The new anime will premiere in 2027. The four-episode anime will adapt the original manga s Dong Zhuo (Chuuei Toutaku) arc, reimagined with a new interpretation by the original creator Yuji Shiozaki. The new anime is commemorating the 20th anniversary of...
-
-### Webtoon My Bias is Obsessed with Me Gets TV Anime in Spring 2027
-Tue, 22 Dec 2026 08:46:33 -0800 — https://myanimelist.net/news/75081559?_location=rss
-
-The official X account for Azusa Izumi, Rin Natsukawa, and Aile s My Bias is Obsessed with Me (Oshi no Ichizu Sugiru Shuuchaku wo, Watashi wa Mada Shiranai) webtoon announced a television anime adaptation on Wednesday, revealing the main staff and a key visual (pictured). The anime series will premiere on MBS and Tokyo MX in April 2027. Staff Director: Yuuji_Umoto (Maarui Kanojo to Zannen na Kareshi) Music: Shin Kawamoto (#Kanagawa ni Sunderu Elf) Sound Director: Daiki Yamaki (Otome Kaijuu...
-
-### Gensou Suikoden Reveals Additional Cast Pair [Update 12/23]
-Tue, 22 Dec 2026 08:38:06 -0800 — https://myanimelist.net/news/75081533?_location=rss
-
-The official website of Gensou Suikoden (Suikoden: The Anime) revealed an additional cast pair on Tuesday. The anime series adapting Konami s fantasy role-playing game premiered on October 3 and is currently airing on Tokyo MX, Kansai TV, BS Asahi, and 32 other stations. Voice actors Yuuki Kaji (Boku no Hero Academia) and Yui Ogura (Black Clover) are joining the casts as Young Master and Viki, respectively. Yuuzou Satou (Exception) is helming the anime at Konami animation. Michihiro Tsuchiy...
-
-### Cheat Fuyo Sequel Anime in Production
-Tue, 22 Dec 2026 07:56:48 -0800 — https://myanimelist.net/news/75081350?_location=rss
-
-The 12th and final episode of Tsuihou sareta Cheat Fuyo Majutsushi wa Kimama na Second Life wo Ouka suru. Ore wa Buki dake ja Naku, Arayuru Mono ni "Kyouka Point" wo Fuyo Dekiru shi, Ore no Ishi de Itsudemo Kouka wo Kaijo Dekiru kedo, Nokotta Hitotachi Daijoubu? (The Laid-Off Cheat-Granting Mage Enjoys a Second Lease on Life) ended with an announcement on Wednesday that a sequel anime adapting the Hangure Arc is in production. The official website also revealed a commemorative visual (...
 
 ## Otaku USA
 
