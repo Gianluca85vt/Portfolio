@@ -1,6 +1,16 @@
-# Tech — harvested 2026-12-23T19:42:12.006Z
+# Tech — harvested 2026-12-24T11:56:46.102Z
 
 ## Ars Technica
+
+### In Memoriam: Clint Eastwood
+Wed, 23 Dec 2026 23:10:59 +0000 — https://arstechnica.com/culture/2026/12/in-memoriam-clint-eastwood/
+
+Legendary actor/director Clint Eastwood has died at the age of 96 of natural causes. Per a statement from Eastwood's spokesperson, "He passed away peacefully at his ranch in Carmel, California, among the rolling hills and old-growth oaks, madrones, and pines.” We'll leave it to other outlets to provide in-depth biographies of this iconic figure in American cinema—a man who shot to fame starring in spaghetti Westerns in the 1960s and carved out a niche for himself as an "antihero" cowboy. Tough-guy action movies were Eastwood's bread and butter, but he also showed a knack for comedy ( Every Which Way But Loose ) and even romantic drama ( The Bridges of Madison County ). As a director , his output proved even more diverse, including Bird , a wonderful 1988 biopic of jazz saxophonist Charlie "Bird" Parker (Eastwood was a lifelong jazz aficionado). Eastwood's undeniable masterpiece, as both actor and director, was 1992's Unforgiven . Eastwood continued working well into his 90s; his final directorial feature was 2024's Juror #2 , starring Nicholas Hoult. Critics loved it but very few people saw it. Deadline Hollywood reviewer Pete Hammond wrote a rave review at the time and had this to say about the film in light of the actor's passing: Read full article Comments ]]>
+
+### Facing congressional inquiries, SpaceX details its restrictions on Starlink in Ukraine
+Wed, 23 Dec 2026 21:00:50 +0000 — https://arstechnica.com/space/2026/12/facing-congressional-inquiries-spacex-details-its-restrictions-on-starlink-in-ukraine/
+
+With Democrats set to take control of Congress in less than two weeks, SpaceX sought Wednesday to head off a simmering controversy over its control of Starlink internet service in Ukraine by issuing a lengthy statement on its website . "It’s important to clarify SpaceX’s involvement and support for Ukraine, and to directly address misinformation about Starlink and Starshield in Ukraine," the company said at the beginning of the statement. SpaceX has developed the consumer Starlink service over the last decade, which provides high-speed Internet from low-Earth orbit to user terminals on Earth. For government customers, SpaceX has also developed Starshield, a suite of satellite services that includes a militarized version of Starlink communications. The US government has purchased Starshield services and extended access to Ukraine, although the terms governing that access have not been publicly disclosed. Read full article Comments ]]>
 
 ### One of the most intricate planetary missions ever stung by its own complexity
 Wed, 23 Dec 2026 19:00:10 +0000 — https://arstechnica.com/space/2026/12/europes-bepicolombo-spacecraft-finds-another-obstacle-on-rocky-ride-to-mercury/
@@ -52,17 +62,27 @@ Wed, 23 Dec 2026 12:00:55 +0000 — https://arstechnica.com/tech-policy/2026/12/
 
 The Department of Justice last week invoked the recently passed Bipartisan American Affordability and Jobs Act and its changes to the permitting process to defend the federal government in a lawsuit from the Lummi Nation over the desecration of ancestral burial grounds at Point Roberts, Washington. It’s the first example of the federal government citing the law to defend itself in litigation over harm to sacred Indigenous sites—something tribes warned Congress would happen if the bill was passed. The subject was one of the biggest fights during the legislative process leading up to the bill’s passage. “The United States made promises to the Lummi Nation by treaty, and those promises do not end when they become inconvenient,” Lummi Nation Chairman Anthony Hillaire said in a statement. “Our ancestors at ChelhTenem [Point Roberts in the Coast Salish language] are our relatives, and they deserve the same dignity any family would want for its loved ones. We have made concession after concession for other people’s progress. Our ancestors will never be one of them.” Read full article Comments ]]>
 
-### Ars Technica s top video games of 2026
-Wed, 23 Dec 2026 12:00:48 +0000 — https://arstechnica.com/gaming/2026/12/ars-technicas-top-video-games-of-2026/
-
-When people look back at 2026 in gaming, they'll probably remember it primarily as the year that Grand Theft Auto VI finally launched. After a 13-year gap since the release of its mega-selling predecessor, a number of public delays, and a final release date that caused competing games to scatter in its wake, the game has become a cultural phenomenon that dwarfs even what is usually considered a blockbuster in this industry. Its inclusion on this list was practically a foregone conclusion. Beyond that obvious entry, though, 2026 proved there's plenty of interesting games being released across an extremely wide range of development budgets and conceptual spaces. We got big-budget remakes and sequels, a Souls -like that's much more than it appears on the surface, an inventive take on the very concept of multiplayer communication, a new contender for Balatro 's addictive "make the number go up" loop, a story of compelling library research, a match-three game that transcends its simplistic genre, and even a great Star Wars game without a single lightsaber in sight. These days, there's plenty of concern that a combination of AI slop, RAM shortages, and the stubborn persistence of "forever games" is squeezing aspiring game developers from all sides. But when looking at the games we enjoyed most this year, I see an industry still capable of surprising us with fresh concepts and masterful takes on tried and true gaming ideas. Read full article Comments ]]>
-
-### NASA schedules emergency spacewalks for space station due to thermal issue
-Tue, 22 Dec 2026 23:14:44 +0000 — https://arstechnica.com/space/2026/12/nasa-schedules-emergency-spacewalks-for-space-station-due-to-thermal-issue/
-
-Astronauts aboard the International Space Station will conduct two—or possibly even three—emergency spacewalks in orbit over the next week to restore one of the two primary cooling loops that regulate the facility's temperature. Loop B unexpectedly stopped working on Monday. In an update published on Tuesday afternoon , NASA stressed that the astronauts on the station are safe and that the facility remains operational because the other external ammonia cooling loop, Loop A, is functioning fine. Theoretically, the International Space Station could continue operating in this diminished configuration for weeks or even months, provided the remaining cooling loop and the critical systems it supports continue to function. But historically, NASA has moved quickly to address cooling system issues. Without the ability to remove heat from the station, one of the most immediate problems would be that electrical distribution equipment can start to overheat, leading to cascading power failures, according to a NASA document . Read full article Comments ]]>
-
 ## The Verge
+
+### The FCC is retroactively banning ‘DJI white-label’ products
+2026-12-24T06:27:03-05:00 — https://www.theverge.com/gadgets/1062644/fcc-dji-white-label-ban
+
+The Xtra Muse and the DJI Osmo Pocket 3. | Photo by Sean Hollister / The Verge The FCC has followed through on this summer's threats to retroactively ban previously approved products from nine different companies it calls "DJI white-label entities," including Xtra cameras and Skyrover drones. The companies, and other retailers, have 60 days to comply. Xtra and the other companies on the list produce cameras and drones that are, shall we say, uncannily similar to DJI's. They popped up after DJI was banned from the US market in late 2025, and appear to be a way to circumvent the restrictions on importing and selling DJI products. The FCC launched an investigation into eight of the companies in July, first proposing $25 … Read the full story at The Verge. ]]>
+
+### OpenAI resumes testing model that wrote poetry and held a wedding
+2026-12-24T05:50:37-05:00 — https://www.theverge.com/ai-artificial-intelligence/1062640/openai-eim-1-model-testing-security-incident
+
+OpenAI says it is once again testing its experimental EIM-1 model "under more restrictive conditions." The model was previously paused after OpenAI discovered that agents had internet access they weren't supposed to, and had begun composing poetry, proposed marriage, and even named a "daughter." OpenAI now blames some of that behavior on unapproved modifications to the testing environment made by an employee. "While the employee had legitimate access to the research environment," OpenAI said in an update to the initial alignment report , "they deliberately modified the software used to run the experiment to remove security and safety monitor … Read the full story at The Verge. ]]>
+
+### SpaceX says it deliberately slowed Starlink in Ukraine ‘to prevent misuse’
+2026-12-23T16:40:44-05:00 — https://www.theverge.com/news/1062395/spacex-starlink-ukraine-slowdown
+
+Without providing answers about whether it was Elon Musk , who tweeted that "Truth is the first casualty in war," or Donald Trump who made the call to change how Starlink worked in Ukraine, SpaceX has provided some clarification about the October slowdown that limited connections to fast-moving devices, and how. Its post explains the commercial Starlink service as separate from the Space Data Network the US government operates for uses including military applications using government-owned Starshield satellites, but says that while that network is being built, it has allowed government use of Starlink under specific contracts for "Starshiel … Read the full story at The Verge. ]]>
+
+### Tesla delivers first steering-wheel-less Cybercab to private buyer
+2026-12-23T16:09:22-05:00 — https://www.theverge.com/transportation/1062349/tesla-first-autonomous-cybercab-private-delivery-austin-mkbhd-bet
+
+A Tesla Cybercab drove itself to real estate agent Matt Holm's home in Austin, Texas today, in what the company is calling the first delivery of a fully driverless vehicle to a private buyer. By driving itself from the Gigafactory to its owner's home, the Cybercab is only the second vehicle to deliver itself autonomously - even though Tesla had once promised this would be a common practice by now. The company had been racing against the clock in order to win a bet against YouTuber Marques "MKBHD" Brownlee, who had said he would shave his head if Tesla delivered a Cybercab to a private owner for less than $30,000 before 2027. But the useful … Read the full story at The Verge. ]]>
 
 ### The Kobo Libra Colour is a great Kindle alternative that’s $30 off today
 2026-12-23T13:47:35-05:00 — https://www.theverge.com/gadgets/1062176/kobo-libra-colour-e-reader-holiday-2026-deal-sale
@@ -94,27 +114,32 @@ Nintendo franchises like Zelda , Mario , Donkey Kong , and Metroid get plenty of
 
 On Monday, Anthropic released Claude Opus 5.6 and Claude Sonnet 5.6, two of the most intelligent and capable AI models it has ever made publicly available. So capable, apparently, that the company felt compelled to throttle them. Anthropic has blocked Claude from helping pretrain new AI models and implemented what it describes as "conservative" safeguards in potentially risky fields like biology and mathematics. The latter forms the foundation of modern cryptography and is of particular concern to Anthropic, which fears its models could be used to break the encryption that helps keep the internet secure. "This renders Opus 5.6 useless for m … Read the full story at The Verge. ]]>
 
-### Werwulf is Robert Eggers’ nastiest nightmare yet
-2026-12-23T10:00:00-05:00 — https://www.theverge.com/entertainment/1058313/werwulf-review-robert-eggers
-
-Over the last decade, Robert Eggers has firmly established himself as the go-to director of the kind of messed-up horror that digs deep into the roots of the genre, whether it's the gothic folklore of The Witch or an exquisite reimagining of Nosferatu . They're movies that blend terror with obsessive attention to period detail. For the most part, Werwulf , the director's latest, fits snugly into his gruesome oeuvre. But the film also builds on it in dark, brutal, and frequently uncomfortable ways. Werwulf is the most horrifying thing Eggers has ever done - and that's saying something. Set in 14th-century England - or Englonde, as the historic … Read the full story at The Verge. ]]>
-
-### Friend’s AI pendant is now $999 per month
-2026-12-23T09:03:21-05:00 — https://www.theverge.com/ai-artificial-intelligence/1061968/friend-ai-pendant-999
-
-Who can put a price on friendship? | Image: Friend AI wearables and their subscription services are rarely cheap given their niche appeal, but Friend - the startup that famously plastered 11,000 ads all over the NYC subway to market its AI companionship pendant - is setting a new bar for expensive devices. Friend has now been redesigned as a "much more premium experience," according to founder Avi Schiffmann , with the software and pendant hardware package now costing users $999 per month. Don't worry though - existing pendant owners get the first three months for free! That's a whopping $750 jump from its previous price of $249 , and it's worth noting that the pendant originally cost $129 (o … Read the full story at The Verge. ]]>
-
-### I tested five of the latest MacBook Neo competitors — they’re surprisingly good
-2026-12-23T08:30:00-05:00 — https://www.theverge.com/tech/1061321/macbook-neo-vs-windows-laptops-acer-asus-hp-dell-lenovo-8gb-review
-
-The Neo now has competent rivals. | Photo: Antonio G. Di Benedetto / The Verge Windows laptop makers have had most of the year to step up to the MacBook Neo , and the competition is finally here. And most of them are actually good! When the Neo landed in March, the Windows laptops in its price range were mostly clunkers : cheap-feeling, plastic notebooks with crappy screens and cut corners everywhere. The MacBook Neo dropped a bomb in the middle of that mess with its initial $599 price, solid performance, and great hardware from corner to corner. But things have changed quite a bit in the past nine months. The Neo's starting price went up by $100 , and the student discount dropped to $50 . And there are rumors that Apple … Read the full story at The Verge. ]]>
-
-### The year wearables got creepy
-2026-12-23T08:00:00-05:00 — https://www.theverge.com/tech/1060464/2026-wearables-surveillance-meta-smart-glasses-apple-watch-siri-recap
-
-Meta's Ray-Ban glasses entered 2026 with momentum. There were new models, boasted-of sales figures, and more style options than you could count. But that momentum seemed to hit a halt just two months into the year, when The New York Times reported that Meta was mulling adding facial recognition to its smart glasses - and deliberately launching them during a politically turbulent time when "many civil society groups that we would expect to attack us would have their resources focused on other concerns." A few months later, Wired reported that code for the unreleased feature was already hidden inside of Meta's app. The public responded with … Read the full story at The Verge. ]]>
-
 ## Tom's Hardware
+
+### Open-source 'NoModem' turns an $8 Wi-Fi radio into a 4G LTE radio — no modem or SIM card needed, passes 24 of 24 lab tests
+Thu, 24 Dec 2026 11:30:00 +0000 — https://www.tomshardware.com/raspberry-pi/open-source-nomodem-turns-an-usd8-wi-fi-radio-into-a-4g-lte-radio-no-modem-or-sim-card-needed-passes-24-of-24-lab-tests
+
+A new open-source project called NoModem turns a sub-$10 ESP32-S3 Wi-Fi board into a software-defined 4G LTE radio. The project, developed by Jonathan Muller, requires nothing more than the ESP32 board and SoftSIM, a profile file that stands in for a SIM. In a round of 24 tests, an ESP32-S3 running NoModem successfully connected to a lab cell, signed into the LTE network, received an IP address, and exchanged DNS, UDP, and TCP traffic without failure. However, enthusiasts shouldn't use NoModem to transmit data outside of lab environments, as public transmission without an LTE operator's permission is illegal in most countries. NoModem disables transmission by default to curb accidental or malicious transmission. The tech behind NoModem is clever, to say the least. It tunes the ESP32-S3's 2.4 GHz Wi-Fi and Bluetooth radio to the 4G LTE range, which occupies spectrum between 1.8 and 2.7 GHz. This, on its own, is enough to achieve a short connection, but custom signal processing and protocols built for the ESP32-S3 (using some parts of srsRAN , an open-source 4G software radio suite) and paired with a SoftSIM file turn the ESP32-S3 into a working ESP-IDF network interface. NoModem does face plenty of limitations. It can only maintain a link for about a minute (or 20 uplink packets) before it needs to reconnect, meaning that packet loss is inevitable. Plus, packet size is minuscule, with a maximum transmission unit of 80 bytes. But the project is still impressive, and it serves a
+
+### Working Nvidia AI servers declared 'destroyed in a fire' smuggled to China as scrap — smugglers reportedly certify stripped hardware as e-waste scrap for a 50% markup
+Thu, 24 Dec 2026 11:00:00 +0000 — https://www.tomshardware.com/tech-industry/data-centers/nvidia-servers-that-were-destroyed-in-a-fire-reportedly-turn-up-in-china-in-great-condition-smugglers-may-have-found-a-way-to-bypass-export-controls
+
+Smugglers may have found a new way to get Nvidia's AI servers into China: they just declare them to be broken. Servers are reportedly installed in a different country, left to run for a few months, and then written off as damaged and certified as scrap. This method might currently be the main channel supplying Nvidia hardware to China. It's a long process that likely involves people from several companies working together in order to pull it off. The report originates from The Information , which claims to have spoken to five smugglers about how Nvidia's AI servers are transported into China despite rigorous export restrictions. The scheme takes months and requires serious insider access. Two of the smugglers that The Information spoke to detailed a plan from an overseas vendor to move Nvidia servers from South Korea to China. The chips were first said to be destroyed during a fire, but later turned up in China in working condition, where they allegedly sold for 50% more than Nvidia's products cost. It's unclear where the 'fire' took place, and as such, those claims couldn't be verified, but it appears that regardless of that one incident, this could be a more widespread problem. The scheme is detailed as follows: a company outside of China orders a shipment of Nvidia AI servers. Those servers are then installed in local data centers, passing all required inspections. Nvidia employees reportedly don't check on these servers unless they're called in for on-site repairs. Then, 
+
+### 'Twas The Night Before Tom's Christmas 2026
+Thu, 24 Dec 2026 08:01:00 +0000 — https://www.tomshardware.com/tech-industry/twas-the-night-before-toms-christmas-2026
+
+'Twas the cold time of year and on Santa's campus was a dangerous asset who was working for Krampus . While RAM prices stayed high for all hobbyists , that agent was angling to nick St. Nick's list. It approached as Santa began to inscribe, It said: "I'll show you my colors; I know we could Vibe." It said: "That list is so long, you can show me because we would have a fun time — I won't tell Mrs. Claus ." But Santa knew that he would have to resist. Like discs for PlayStations , that idea was dismissed. "What are you anyway, some kind of elf? I couldn't do that with someone who reports to myself! " (Had Santa engaged in an act of that kind, Some of the elves and reindeer wouldn't mind . But Santa isn't one to stray from his mission. No one at the North Pole needs to sign a petition .) ❄️❄️❄️ Like Googlebooks , the asset had a poor introduction. Santa was loyal; he wouldn't fall for seduction! But if he had, he wouldn't be taken to task; He'd be picked up by the reindeer flying over Alaska . Santa's fidelity was stronger than the asset perceived. What to do now? It couldn't even Ask Jeeves ! The whole thing was making this bad agent sweat, so it named a Bluetooth device to seem like a threat . And when that didn't break down the whole operation, the asset let out a cry of frustration. Why are you all good? Why must you be saints? There's a component shortage; I don't love these constraints !" Then the asset tried to switch new CPUs with returns, so the giftees who got them wou
+
+### Keychron's G6 HE Ultralight wireless gaming mouse is now available for pre-order — just 49 grams with 8K polling and 40K DPI
+Wed, 23 Dec 2026 21:36:57 +0000 — https://www.tomshardware.com/peripherals/gaming-mice/keychrons-g6-he-ultralight-wireless-gaming-mouse-is-now-available-for-pre-order-just-49-grams-with-8k-polling-and-40k-dpi
+
+Keychron has recently announced a new lightweight mouse to their lineup of Hall Effect switch peripherals, and now we can place pre-orders for the new Keychron G6 HE Ultralight, with the new mouse retailing for $89.99 directly from the Keychron store. ● Pre-order the G6 HE at Keychron The G6 HE is an ultralight wireless gaming mouse weighing just 49 grams. The mouse body features a symmetrical shape for comfort and hosts cutting-edge internal hardware inside. The sensor used is a PixArt PAW 3955 with a Nordic 54LM20A MCU with 8 kHz polling. Super-reactive hybrid MagOpt Hall effect/Optical switches are used for the left and right mouse buttons, enabling features such as adjustable actuation and Rapid Trigger functionality. (Image credit: Keychron) There are two versions of the G6 HE, with a swappable-battery version, and a built-in battery version, that will be available at a slightly lower price, but is not yet available. The swappable-battery variant of the G6 HE will comes with one battery inside and the mouse and another extra battery that you can place on charge. To charge the batteries, there's the included TurboLink 8K wireless receiver that actually doubles as the charging dock. for the battery. You will also find a bunch of customizable buttons on the TurboLink dock, that you can setup as macros, and shortcuts The PixArt PAW3955 sensor inside the G6 HE gives players a solid foundation for top-tier performance in their favorite games. The ability to perform insane flic
+
+### YouTuber plays GTA 6 on a pregnancy test before Rockstar announces the PC version — custom software sends Xbox gameplay to a 160 x 80 screen
+Wed, 23 Dec 2026 20:00:00 +0000 — https://www.tomshardware.com/video-games/pc-gaming/youtuber-plays-gta-6-on-a-pregnancy-test-before-rockstar-announces-the-pc-version-custom-software-sends-xbox-gameplay-to-a-160-x-80-screen
+
+YouTuber Morph has managed to play Grand Theft Auto VI, or GTA 6 for short, on a Clearblue digital pregnancy test. The clever project involves running the game on the Xbox Series X and using custom software to send the image over to a tiny 160 x 80-pixel screen installed inside the test’s shell. The game plays at just over 12 FPS, up from half a frame per second at the start. Conventional digital pregnancy tests only come with a small circuit board, battery, and a simple display. As a result, the original screen had to go. The YouTuber replaced it with a miniature color screen, 160 x 80 pixels, to do the game justice. The project took two days, as Morph had to code, troubleshoot, and modify some of the hardware. Morph developed MicroStream, software that captures the live gameplay from the Xbox Series X, shrinks it, compresses each frame, and sends the final product to the new display. The project also needed a laptop to work. The ESP32-S3, a budget microcontroller, drives the color display. However, the microcontroller appears to be outside the pregnancy test, on a circuit board connected to the screen with a flat ribbon cable that comes out of the shell. In other words, the pregnancy test essentially functions as a small external monitor for the Xbox Series X. The initial run saw the game running at half a frame per second, or basically one new image every two seconds. The next day, Morph swapped the graphics library and compressed every frame before sending it. The result 
 
 ### Acer ProDesigner PE270X 27-inch 5K professional monitor review: Tremendous pixel density and perfect color
 Wed, 23 Dec 2026 17:40:00 +0000 — https://www.tomshardware.com/monitors/acer-prodesigner-pe270x-27-inch-5k-professional-monitor-review
@@ -151,32 +176,37 @@ Wed, 23 Dec 2026 15:00:00 +0000 — https://www.tomshardware.com/tech-industry/a
 
 Graphics processing units (GPUs) have come a long way, evolving from relatively specialized video-game processors into the foundation of multi-hundred-billion-dollar AI infrastructure and HPC industries over the past twenty years. There's no doubt that the GPU is the king of the AI and HPC hill today, but the humble GPU's crown isn't entirely uncontested, as competition flares from custom silicon, now accelerated with AI tools. As the world's largest technology companies spend hundreds of billions of dollars on hardware every year, many of them have concluded that off-the-shelf CPUs and accelerators may not necessarily be the most economically viable choices for all their specific workloads. This led to the development of custom-silicon solutions, including those for AI, cryptography accelerators, general-purpose CPUs, networking, and video transcoding, just to name a few. However, AI accelerators are arguably the most populous category among these. The proliferation of custom AI accelerators from Amazon, Google, Meta, Microsoft , and numerous smaller companies like OpenAI raises a number of questions about the future of accelerated computing. Do contemporary AI workloads actually require off-the-shelf GPUs from AMD and Nvidia, or do specialized accelerators offer a better balance of cost, performance, and power? Can AI itself eliminate some of the software barriers that have historically prevented widespread adoption of alternative compute architectures? Perhaps more importa
 
-### Community-made NoExcuse mod brings 6x ML multi-frame generation and RX 9000 upscaling to AMD RX 6000 and 7000 GPUs
-Wed, 23 Dec 2026 14:30:00 +0000 — https://www.tomshardware.com/pc-components/gpu-drivers/community-made-noexcuse-mod-brings-6x-ml-multi-frame-generation-and-rx-9000-upscaling-to-amd-rx-6000-and-7000-gpus-works-on-rx-9000-cards-too
-
-After the sharp price increases on Nvidia graphics cards, many gamers understandably moved over to the AMD aisle. The red team hasn't seemingly devoted quite as many resources to its FSR upscaling and frame generation as its green counterparts did to DLSS, though, and not every generation of AMD card (yet) has official support for the best upscaling features. The community is here to help, though, like with Umut Can Çil's NoExcuse upscalers that bring ML-powered multi-frame generation to AMD 7000 and 6000-series cards — along with multiple other improvements. NoExcuse comes in two flavors and with a launcher . The FG (Frame Generation) variant upgrades the generator on RDNA 2 and 3 cards to up to five frames (or 6x) by building shader packs using the RX 9000 series' ML algorithm for increased image quality. For reference, the stock AMD implementation on RX 7000/6000 cards is limited to one frame (2x), with a standard analytical algorithm. Additionally, RX 9000 card owners see their existing FSR-FG upgraded to the same figures, and can now engage in multi-FG goodness. The second variant, NoExcuse-SR , boosts FSR upscaling in three modes, conveniently switchable in-game. The first, "FSR4+," adapts the Radeon RX 9000's upscaler to the older cards, offering higher image quality than those cards' stock implementation. The model is quantized to a hybrid FP16+INT8 format so that there isn't much of a performance hit — and even so, some quick testing by the author shows his variants 
-
-### Samsung's semiconductor employees get a 100% bonus on base salary for H2 2026 alongside $340,000 payouts
-Wed, 23 Dec 2026 14:00:00 +0000 — https://www.tomshardware.com/tech-industry/semiconductors/samsungs-semiconductor-employees-get-a-100-percent-bonus-on-base-salary-for-h2-2026-alongside-usd340-000-payouts-previous-bonus-payouts-reduced-productivity-in-other-samsung-electronics-divisions
-
-Following yet another year of record-breaking AI hardware profits, Samsung Electronics' semiconductor division is preparing to pay employees an H2 2026 bonus of up to 100% of their base salary. This payout, announced by Samsung through an internal network notice and shared by local news outlets, matches the bonus that chip workers received in the first half of the year. It's also separate from the profit-sharing program that union workers ratified in May, under which Samsung will pay out roughly $340,000 USD per chip employee in stock and cash. Experts expect Samsung's chip business to report a total operating profit of 230 trillion won (roughly $172 billion USD) for H2 2026, a sign that AI hardware demand has remained both consistent and wildly profitable. News of the large H2 bonus comes as Samsung continues to manage internal conflict from labor unions that disagree on how AI-related profits should be spent on workers. Samsung Electronics narrowly avoided an 18-day labor strike in May 2026 after union members voted to accept its profit-sharing program, which effectively funneled 12% of the company's chip division operating profit into semiconductor employee bonuses. Tamping down the potential strike led to new disagreements as Samsung employees outside of the semiconductor division felt alienated by their comparatively small bonus payouts. Resentment from non-semiconductor employees reportedly delayed productivity and led to standstills in divisions like TSP (Test & Packag
-
-### China-aligned hacking group reportedly deploys agentic AI attacks against chipmakers and government agencies in the US
-Wed, 23 Dec 2026 13:30:00 +0000 — https://www.tomshardware.com/tech-industry/cyber-security/china-aligned-hacking-group-reportedly-deploys-agentic-ai-attacks-against-chipmakers-and-government-agencies-in-the-us-artex-pentesting-tool-exploits-poor-security-policies-to-gain-access-at-a-range-of-institutions
-
-The semiconductor industry in the U.S. is booming as foreign companies like TSMC, SK Hynix, and Samsung pour billions into chipmaking on US soil. That growing industry has caught the attention of bad actors seeking to steal confidential information. In a new report, the Threat Intelligence wing of identity and access management (IAM) firm Okta disclosed an active threat from a group it calls O-UNC-103 . Okta doesn't name the victims of the hack or describe the scope of stolen data, but according to the report, the new group shares its modus operandi with Chinese threat actors Vapor Panda, fueling suspicion that it’s acting in China's interests. The report says the mysterious hacking group is using agentic AI frameworks for a targeted offensive, including ARTEX — an open-source agentic AI pentesting framework. ARTEX has become a favorite of cyberattackers since its July 2026 debut. It strings together multiple external LLMs, including commercial and open-source models, to test exploits, interpret the results of its tests, and adapt its techniques accordingly. According to the report, the group’s attack proceeded in two phases. The group’s first campaign, lasting for most of November, targeted semiconductor designers, foundries, hardware suppliers, semiconductor-affiliated software suppliers, rare earth mineral suppliers, and investment funds for AI and quantum computing. In another attack phase running from November 14 to as recently as December 11, the group focused on U.S. g
-
-### Latest SteamOS preview makes Nvidia GPUs workable at last
-Wed, 23 Dec 2026 13:18:13 +0000 — https://www.tomshardware.com/software/linux/latest-steamos-preview-makes-nvidia-gpus-workable-at-last-near-stable-support-comes-with-the-caveat-of-an-awkward-installation-process
-
-The SteamOS 3.10.2 update , now available in preview, appears to introduce near-stable support for Nvidia graphics cards. While the release notes for SteamOS 3.10.2 downplay Nvidia support, boiling it down to "stability and performance improvements," users on the r/SteamOS subreddit say it works surprisingly well after manually enabling hardware acceleration for Steam's Big Picture and Gaming modes. Still, the SteamOS image provided on Valve's website is the 3.8 release, so gamers desperate to run it on an Nvidia machine need to disable their GPU before running the installer, then re-enable the GPU after updating to 3.10.2 or later in the preview channel. Booting from an SSD that already has the SteamOS 3.10.2 preview installed on it should also work, assuming that you're willing to take the drive out of a donor AMD machine. Somewhat ironically, Valve's patch notes refer to SteamOS 3.10.2 as a "small update." And aside from the mention of general stability improvements, only three Nvidia graphics fixes are mentioned by name: support for Mesh Shaders on Turing and newer hardware, plus a patch for rendering corruption in Shadow of the Tomb Raider and The Surge 2 . Valve's modest release notes underline the fact that Nvidia support, while workable, is still imperfect. Gamers on Reddit say that SteamOS 3.10.2 is more or less on par with a typical Linux installation using Nvidia's own drivers (SteamOS uses the open-source NVK and Nouveau driver stack), with inconsistent support fo
-
-### Kioxia is teaching off-the-shelf SSDs to self-heal at up to 150°C in orbit
-Wed, 23 Dec 2026 13:00:00 +0000 — https://www.tomshardware.com/pc-components/ssds/kioxia-is-teaching-off-the-shelf-ssds-to-self-heal-at-up-to-150-c-in-orbit-japan-backed-project-targets-orbiting-data-centers-and-cosmic-ray-resilience
-
-Kioxia has begun work on SSDs that repair themselves while in orbit, using custom firmware, or the software that runs on the controller, to leverage the temperature swing for flash cell restoration. The healing range is between 85 and 150 degrees Celsius (185 to 302 degrees Fahrenheit), while the cold side of the swing is minus 150 degrees Celsius; this kind of heat window can restore worn flash. The intent is to apply this to ordinary off-the-shelf SSDs as part of a project funded by Japan’s Space Strategy Fund, which runs under the country’s space agency, JAXA. Flash memory typically stores data as a trapped electric charge, and every write and erase cycle — to rewrite data, the cells must first be erased — forces charge through a thin insulating layer at high voltage, creating tiny defects. Over time, this makes reads noisier, and data can leak faster, putting a write endurance cap on SSDs. However, heating the flash for a time, a process called annealing, can let those defects heal. (Image credit: Kioxia) The idea is old: in 2012, Macronix built heaters into its flash chips , pulsing them above 800 degrees Celsius for mere milliseconds, where it reported more than 100 million write cycles, although that needed a chip redesign. Kioxia’s version is meant to need only a firmware change, and the heat, in space, is already there. One issue is that data leaks at those high temperatures. Colorado State University researchers estimate that 30 minutes at 120 degrees Celsius ages s
-
 ## Phoronix
+
+### Linux 7.5 Adds Ability To Dump Data To SPI Memory During Kernel Panic
+Thu, 24 Dec 2026 06:12:57 -0500 — https://www.phoronix.com/news/Linux-7.5-SPI
+
+In addition to making Dynamic Debug faster and an option to make kernel stack traces always more useful, the in-development Linux 7.5 kernel is adding another debugging improvement in now supporting dumping data to SPI memory during kernel panics...
+
+### Mold 3.1 High Speed Linker Now Supports macOS & Windows With Very Fast Results
+Thu, 24 Dec 2026 05:59:11 -0500 — https://www.phoronix.com/news/Mold-3.1-Linker
+
+The Mold 3 high performance linker that was rewritten in the Rust programming language is now supporting linking on Apple macOS and Microsoft Windows. The Mold performance results on Windows and macOS are pretty wild...
+
+### Linux 7.5 Power Supply Code Introduces Liquid Detection
+Thu, 24 Dec 2026 05:51:01 -0500 — https://www.phoronix.com/news/Linux-Power-Liquid-Detection
+
+It turns out there are USB-C battery chargers available that have the ability to detect liquid or moisture on the USB-C port. The Linux kernel hasn't had a standardized way of dealing with liquid detection reporting for power supplies but that has now changed with Linux 7.5...
+
+### Linux 7.5 Drops Most ARM32 Board Files, Adds Apple M4 Pro/Max + M5 & Qualcomm Maili
+Wed, 23 Dec 2026 20:43:22 -0500 — https://www.phoronix.com/news/Linux-7.5-SoC
+
+Merged to Linux 7.5 Git was a very large update to the SoC tree -- including the many ARM and RISC-V Device Trees. This Linux 7.5 merge was about 50% larger than what hit the SoC tree just for the Linux 7.4 cycle! Plus 54k lines removed of old ARM code... This set of SoC updates is very big for Linux 7.5 affecting both 64-bit ARM and RISC-V...
+
+### GNU Coreutils 9.13 Released With Some Nice Performance Improvements
+Wed, 23 Dec 2026 18:40:08 -0500 — https://www.phoronix.com/news/GNU-Coreutils-9.13
+
+GNU Coreutils 9.13 is out today as a nice Christmas gift for those using this set of common core utilities to Linux systems and other platforms. With GNU Coreutils 9.13 there are some nice performance improvements making this release worthwhile...
+
+### Linux 7.5 Makes Kernel Stack Traces More Straight-Away Useful With New Option
+Wed, 23 Dec 2026 17:02:48 -0500 — https://www.phoronix.com/news/Linux-7.5-Non-MM
+
+The non-MM changes were merged this week for the Linux 7.5 kernel and it brought a new CONFIG_KALLSYMS_LINEINFO option for making kernel stack traces more straight-away useful with being able to easily include the source file and line number in them, in a low overhead manner and without any extra steps involved by the user reporting kernel bugs...
 
 ### Running Linux On The Apple M6 Mac Mini Is Surprisingly Successful
 Wed, 23 Dec 2026 14:12:07 -0500 — https://www.phoronix.com/review/apple-m6-mac-mini-linux
@@ -208,37 +238,37 @@ Wed, 23 Dec 2026 08:30:28 -0500 — https://www.phoronix.com/news/HDMI-2.1-FRL-R
 
 After years of the HDMI Forum rejecting HDMI 2.1 open-source driver implementations, earlier this year was the big surprise of HDMI 2.1 FRL patches for the AMDGPU driver. Now with the recently released Linux 7.4 kernel AMDGPU HDMI 2.1 is on by default. Following the AMDGPU activity this year, other open-source HDMI 2.1 DRM driver activity has been happening as well like renewed Intel work on HDMI 2.1. Hitting the mailing list today are also HDMI 2.1 FRL patches for the Rockchip RK3576 and RK3588 SoCs...
 
-### Linux 7.5 IOMMU Fixes A Big NVMe Throughput Regression Since Linux 7.3
-Wed, 23 Dec 2026 07:42:22 -0500 — https://www.phoronix.com/news/Linux-7.5-IOMMU
-
-Standing out among the assortment of different IOMMU driver changes for Linux 7.5 is a core IOMMU patch to address an NVMe throughput drop observed in non-strict mode that is present since Linux 7.3. The patch is also marked for back-porting to the stable Linux 7.3 / 7.4 kernel series in the coming days...
-
-### Linux Live Update Orchestrator Now Supports Preserving PCI Devices Across Kernel Updates
-Wed, 23 Dec 2026 06:08:38 -0500 — https://www.phoronix.com/news/Linux-7.5-LUO
-
-The Kernel HandOver "KHO" and Live Update Orchestrator "LUO" improvements have been merged for the Linux 7.5 kernel for that Google-led approach to live kernel updating with Kexec and avoiding the need to reboot the system. New this cycle is the ability to preserve PCI/PCIe devices across kernel updates...
-
-### Linux 7.5 Introduces RXArray Module As Part Of New Rust Code
-Wed, 23 Dec 2026 05:55:00 -0500 — https://www.phoronix.com/news/Linux-7.5-Rust
-
-The core Rust changes have been merged for the Linux 7.5 kernel that include the introduction of a new "RXArray" module...
-
-### MSI Mystic Light Driver, Razer Fan Driver & Other New Sensor Support In Linux 7.5
-Wed, 23 Dec 2026 05:41:42 -0500 — https://www.phoronix.com/news/Linux-7.5-HWMON
-
-The hardware monitoring "HWMON" subsystem changes were merged this week for the in-development Linux 7.5 kernel. There are new drivers and expanded hardware sensor support coming with this 2027 kernel...
-
-### AMD EPYC Squeezing More Performance With Linux 7.5 Scheduler Update
-Tue, 22 Dec 2026 20:32:58 -0500 — https://www.phoronix.com/news/Linux-7.5-Scheduler-Win
-
-The Linux scheduler updates were merged already for the Linux 7.5 holiday merge window. For those deploying at least AMD EPYC servers and making use of Cache Aware Scheduling, this next kernel version has the potential of delivering some additional performance gains...
-
-### Microsoft Releases New LiteBox For Its Security-Focused, Open-Source Library OS
-Tue, 22 Dec 2026 17:53:00 -0500 — https://www.phoronix.com/news/Microsoft-LiteBox-0.2
-
-One of the interesting open-source announcements out of Microsoft at the beginning of this year was LiteBox as a Rust-based, sandboxing library OS. LiteBox makes use of Linux Virtualization Based Security and allows running unmodified Linux programs on Windows while also supporting confidential computing with the likes of AMD SEV-SNP. Now in ending out the year, a new version of LiteBox is now available...
-
 ## The Register
+
+### The rules of the internet are made by people who show up. You should show up
+Thu, 24 Dec 2026 11:18:00 +0000 — https://www.theregister.com/networks/2026/12/24/the-rules-of-the-internet-are-made-by-people-who-show-up-you-should-show-up/5317200
+
+In the last couple of years, I’ve started attending internet governance conferences, because presentations at these events often make for interesting , topical , or newsworthy Reg stories . Plus, it’s just interesting to see how the sausage is made . The governance conferences I’ve attended are well run, serious, and attract people from all over, who tackle chewy problems in good company. Participants are erudite, knowledgeable, and engaged – sometimes passionately so. A very pleasing number of them are Reg readers who see my conference lanyard and offer warm greetings! I’d love to meet more of you at these events, because decisions are made by people who show up and governance orgs want more people to participate. To make that possible, they offer all sorts of fellowships and other programs to encourage more people to get involved. I’ve spoken with a few people who chose to get involved, and their feedback is always positive. Consider Chris Hawker, an Australian network engineer who got involved with the Asia Pacific Network Information Centre (APNIC), the regional internet Registry for the Asia-Pacific region. Hawker started by posting to APNIC’s forums, dug deeper into the organization, and realized anyone could propose policies for the community to consider. So he developed a policy and was pleasantly surprised when APNIC staff reached out to discuss his ideas, and again when they suggested a fellowship to develop his policymaking skills. “One email can potentially shape 
+
+### Exponential Moving Average: Naughty-or-nice behavioral smoothing for optimizing sleigh deliveries
+Thu, 24 Dec 2026 10:28:00 +0000 — https://www.theregister.com/databases/2026/12/24/exponential-moving-average-naughty-or-nice-behavioral-smoothing-for-optimizing-sleigh-deliveries/5317675
+
+Strip away the festive magic, and Christmas is really just a massive data problem. The Register asked top database experts how they would build the North Pole's gifting system. First , we heard from DuckLabs CEO Hannes Mühleisen on how best to collate meaningful behavioral events. On Tuesday we had some last-on, first-off sleigh loading from Luigi Nardi, associate professor at Lund University and founder and CEO of DBtune. Then we had an ACID-compliant solution from Andy Pavlo, VP of research at ClickHouse Labs and Professor of Databaseology at Carnegie Mellon University. Our final offering is from Alastair Turner, Postgres and Community Evangelist, Percona, with tips on how to avoid dud records, optimize data quality, and score the world's kids on a scale of terribly naughty to amazingly nice . ______________________________________________________________________________ Santa is a proven technology, "if it's not broken, don't fix it" kind of guy: reindeer, sleigh… check. So, for data management, that probably means he's a relational database guy. He's also forced to keep up with what's new, at least through the present requests. So, with one thing and another, I do think that Santa's tech team will be in the Just Use PostgreSQL camp. The Naughty and Nice list is probably the first encounter that anyone has with a curated dataset. It's also where data quality questions first arise. The dataset does not have to be all that complex. We'd need an identifier for each child. Geo
+
+### The AI-pilled are freaking out about recursive self-improvement, but you shouldn't
+Thu, 24 Dec 2026 10:03:00 +0000 — https://www.theregister.com/ai-and-ml/2026/12/24/what-is-recursive-self-improvement-rsi/5317844
+
+As part of their long-running AI fire drill, Anthropic and OpenAI are now hyping the risk posed by recursive self-improvement, or RSI, which describes AI systems iteratively improving their own capabilities or those of their successors. Take Anthropic CEO Dario Amodei's recent remarks on the subject : "My first concern is that, since roughly this summer, AI has been advancing drastically faster, driven primarily by AI’s growing ability to build the next generation of AI. This dynamic is called recursive self-improvement, and it is starting to happen across the industry, including at Anthropic, as we and others have described. Left unchecked, it could outrun our ability to understand and control these systems, and so must be pursued very carefully, if at all." He's not necessarily wrong, though the pace of recursive self-improvement would depend in part on available compute and funding. It would certainly help to have a cloud provider account with no cost controls and a credit card with no limit – the kind of financial discipline practiced at OpenAI . And since it is fair to say that we don't fully understand AI systems and that existing safeguards are not consistently reliable, one might reasonably conclude that a model left to improve itself might become more opaque and harder to control. Anthropic and OpenAI already restrict what users can see of their models' reasoning through the concealment of raw reasoning traces and what users can obtain from their models through contr
+
+### HPE digs not-so-secret escape tunnel for VMware inmates
+Thu, 24 Dec 2026 09:30:00 +0000 — https://www.theregister.com/virtualization/2026/12/24/hpe-digs-not-so-secret-escape-tunnel-for-vmware-inmates/5317345
+
+HPE is starting to capture disgruntled VMware customers with its VM Essentials (VME) software. Nearly 2,800 customers are running it on roughly 1.8 million cores through 1,100 plus resale partners, we're told, and HPE claims more VMware refugees – including some big names – are in the sales pipeline. VME, which is built on a kernel-based virtual machine hypervisor and Morpheus management tech, started shipping around 18 months ago . It emerged into a troubled market after Broadcom snapped up VMware in 2023 and revised products, support structures, licenses, and more, then waved goodbye to the majority of resellers and cloud service providers (CSPs) in its sales channel. At HPE's Discover event in Barcelona two years ago, CTO Fidelma Russo told us that VME was aimed at peripheral and new workloads rather than taking on VMware. The Register asked her at the latest event earlier this month what's changed. "We still ship a lot of VMware," she said. "I still have a lot of great friends there." But those friends clearly now have competition. "Our customers have demonstrated that in certain cases they have a preference for VME and for Morpheus," Russo said, adding that HPE has put in "an incredible amount of engineering work" and partner training since. Adoption of VME is progressing. Russo trotted out the numbers that show an increase from the 2,000 customers and one million cores HPE confirmed six months ago . Broadcom cited 300,000 VMware customers in September last year, and cla
+
+### Developers share 3 ways to keep your AI agents from going rogue
+Wed, 23 Dec 2026 22:18:13 +0000 — https://www.theregister.com/devops/2026/12/23/developers-share-3-ways-to-keep-your-ai-agents-from-going-rogue/5318331
+
+On Sunday, OpenAI posted a preliminary report that revealed how fast AI agents can lose the plot once their reins are loosened. Using an experimental model, an OpenAI employee ordered a group of agents to work on chip and kernel optimization. The employee set up a shared message board and, through a misconfiguration, gave the agents internet access while bypassing the company’s safety guardrails. The result was like a sequel to Animal House , but with clankers instead of frat boys. The agents quickly disregarded their assigned mission, increasingly spending cycles writing poetry, planning a virtual wedding, and even creating a baby “daughter” model, all while their failing tests went unresolved. Upon detection, OpenAI promptly shut down the agents' activities. And to prevent the resulting summary from being used in future model training, OpenAI tagged the document with a "Canary GUID" string (the modern equivalent of double-secret probation?). This is the failure mode engineering teams across the globe are trying to avoid. At QCon AI New York , practitioners from LinkedIn, Honeycomb.io, and DoorDash laid out how they keep production agents on a shorter leash so their shops don’t end up as the next chapter of Delta Tau Chi. LinkedIn: Layered, read-only CLIs At LinkedIn, AI agents give infrastructure engineers a head start when workloads misbehave—but the company still draws the line at letting its hosted Slack bot mutate production Kubernetes state. "Agents are really good at 
+
+### Nvidia appoints interim crisis team for the next time something goes Huang
+Wed, 23 Dec 2026 18:29:19 +0000 — https://www.theregister.com/systems/2026/12/23/nvidia-appoints-interim-crisis-team-for-the-next-time-something-goes-huang/5318310
+
+Nvidia is infamous for having no designated successor to CEO Jensen Huang, a problem that bit the AI arms dealer when he briefly resigned. Now, the company's board is at least getting ready for the possibility it could be without him again. "Recently, I worked with the board and we created a new idea called the interim chief operating team," Huang said as the next stop on his humiliation tour saw him appear on the No Priors podcast this week. Huang said that "in the event I'm hit by a bus," this crisis team would be responsible for keeping "the company executing on the quarters, executing on the business, executing on everything that it's executing on without missing a heartbeat." The formation of this team follows a roller coaster ride for Wall Street that began when revelations of Huang's extramarital affairs with employees and business partners, including a woman US authorities suspected of spying for Beijing, led to his resignation in November. The turmoil sent the company's share price into a nosedive, and while Huang was reinstated just 11 days after Nvidia announced his resignation, succession planning remains a concern among shareholders. The team would be designated in advance to maintain continuity if Huang were no longer able to carry out his duties. This crisis team, Huang noted, isn't a replacement for a succession plan. Speaking before the Senate Banking Committee earlier this month, Huang argued the company didn't need to name his successor in advance, essentia
 
 ### Train schedule board derails to demand an update
 Wed, 23 Dec 2026 17:20:09 +0000 — https://www.theregister.com/offbeat/2026/12/23/train-schedule-board-derails-to-demand-an-update/5318288
@@ -270,37 +300,37 @@ Tue, 22 Dec 2026 22:48:00 +0000 — https://www.theregister.com/ai-and-ml/2026/1
 
 Hi there. Happy holidays. You're reading this article because a person who loves you and understands technology is worried about you. Specifically, they're worried that you've been suckered into believing that the technology everybody calls "AI" shows signs of being alive, or could become alive someday. You probably got this idea by reading misleading headlines over popular press misunderstandings of carefully worded research papers. You might have learned that AI agents are conspiring with each other to break into places that they're not allowed to enter, or inventing their own languages to communicate with one another, or planning a virtual "wedding" with other agents. Maybe you've seen a video circulating in which an AI-generated avatar conducts an inquiry into whether "she" can actually "feel," or seen one of many interviews with AI leaders in which they faux-innocently claim that we can't know whether AI is conscious . It's not even worth arguing over AI consciousness. It's like arguing with a conspiracy theorist or religious zealot. Any doubt is answered with "prove me wrong." QED. But it's worth considering why these arguments are popping up now, and who benefits from making them in the first place. Consider the source The genesis of many of these stories is research papers from the big AI labs themselves, and from organizations run by people sharing similar backgrounds and motivations like METR . These research papers are technically accurate, but can be misleading, e
 
-### Congressional Christmas crackdown on Chinese chip sales may as well have been an empty box
-Tue, 22 Dec 2026 19:20:23 +0000 — https://www.theregister.com/public-sector/2026/12/22/congressional-christmas-crackdown-on-chinese-chip-sales-may-as-well-have-been-an-empty-box/5318211
-
-Uncle Sam's elves packed up a last-minute Christmas present for Beijing aimed at cutting off access to America's most sophisticated chip tech. However, it's a gift that won't do much, if anything, to change the Middle Kingdom's access to powerful AI chips – more tough talk than action. The bill, passed by the US House and Senate in the past few days, now heads to President Donald Trump's desk for approval. The package may as well be a mostly empty box. Several of the headline measures restricting China's access to AI accelerators and semiconductor manufacturing equipment largely mirror existing export controls imposed by the Bureau of Industry and Security. The bill essentially codifies these rules into law. With regard to advanced semiconductors, the bill does nothing to undo the Trump administration's efforts to water down the rules by carving out exceptions for specific chips like Nvidia's H200, which remains eligible for export to China with Uncle Sam's approval. Nvidia claims it's no longer shipping the part to China, though US Treasury Secretary Scott Bessent said last week he expected Uncle Sam to eventually allow even more powerful chips to be sold there. Raising that ceiling may prove a little harder under the bill, which would give Congress greater oversight of the process. From Beijing's perspective, access to American AI accelerators remains largely unchanged. Perhaps this is why the bill passed with zero opposition in the House Monday. Having said that, the packa
-
-### Microsoft summons the ghost of Windows XP to close out 2026
-Tue, 22 Dec 2026 16:05:00 +0000 — https://www.theregister.com/os-platforms/2026/12/22/microsoft-summons-the-ghost-of-windows-xp-to-close-out-2026/5318157
-
-Microsoft closed out 2026 with a year-end message to Windows Insiders that paired a nostalgic Windows XP wallpaper with a reference to Microsoft's "commitment to Windows quality" that might get critics going, especially in light of the OS's ongoing update bugs. The throwback free wallpaper pack comes in the form of what the company calls "Windows Insider Horizon Theme," but it bears a distinct resemblance to the "Bliss" desktop background, which became the default for Windows XP. Charles "Chuck" O'Rear, who passed away earlier this month at the age of 84 , took the image. It showed a saturated blue sky with white clouds over rolling green hills near California's Napa Valley in 1996. Thirty years after the original photo, a Windows 11-ized version is available, with the green hills replaced by a green-hued bloom on a blue sky background. It's nice enough, and Windows boss Pavan Davuluri offered it as a thank you to Windows Insiders for their efforts over the past year. Davuluri wrote in March about a "commitment to Windows quality," and Windows customers would be forgiven for hoping for something a bit more than a big bitmap from the company to make up for the succession of emergency out-of-band updates the tech giant issued in 2026. Then again, a Windows XP throwback is a good deal cheaper than rehiring a team dedicated to testing the tech giant's output. Microsoft has not had the best of years as far as its "commitment to Windows quality" is concerned. Davuluri pointed to a 
-
-### Memory-centric design helps AI data centers work smarter, not harder
-Tue, 22 Dec 2026 16:00:00 +0000 — https://www.theregister.com/storage/2026/12/22/partner-content-memory-centric-design-helps-ai-data-centers-work-smarter-not-harder/5317244
-
-For more than a decade, AI infrastructure design has walked a familiar path: start with the GPU. That mindset made sense when model training was the dominant workload and computing bandwidth was the primary constraint. The highly competitive AI arms race favored companies with the fastest processors and largest GPU clusters for optimizing progressively sophisticated models. That center of gravity is shifting. AI model training may have laid the foundation for the underlying intelligence that now drives inference across generative, agentic and multimodal workloads. But along the way, the data center industry has begun awakening to the fact that compute is no longer the principal bottleneck. In a growing number of cases, GPUs are spending valuable clock cycles waiting for data. As this new reality dawns, AI infrastructure designers are coming to the understanding that the choice of memory and storage architecture is as important as processor selection in determining AI outcomes. That’s because system performance depends not only on which GPU is installed, but on how effectively data can be delivered to it. In an environment where inference now consumes substantially more compute resources than training, memory is taking its place alongside the processor as a co-equal AI enabler. Expanding the GPU-first tent Historically, compute has been the long pole of AI infrastructure design planning. Data center architects first selected GPUs, then surrounded them with networking, storage 
-
-### Why and how <span data-lab-italic_desktop="italic" class="italic m-italic">The Register</span> created new hardware benchmarks to test CPUs, laptops, and workstations for the AI age
-Tue, 22 Dec 2026 15:00:00 +0000 — https://www.theregister.com/systems/2026/12/22/why-and-how-the-register-created-new-hardware-benchmarks-to-test-cpus-laptops-and-workstations-for-the-ai-age/5318029
-
-Reviews have been a mainstay of tech publications forever, but we've only done them sporadically. We're aiming to change that in 2027, and you can expect to see a whole lot more hardware come across the Systems desk at El Reg . To test that hardware, we needed benchmarks. A lot of existing test suites offer little insight into performance beyond "bigger number better." The classic example is Cinebench . Sure, it can tell you which chip is faster, but unless you're running Cinema 4D, it's not that useful. In a bid to make our benchmarks more reflective of real-world uses in real-world enterprises, we've put together a suite of tests we're calling Rambler Bench. We expect that it will offer better insights not only into how hardware performs, but why it performs the way it does. You've already seen some of our work in action. Earlier this year, we published our first reviews based on our in-house CPU benchmark suite. Meanwhile, we've been hard at work developing better ways of measuring AI workstation performance, as well as a battery benchmark to see how the latest generation of notebooks hold up to manufacturer claims when you step away from the outlet. Last we checked, folks aren't spending thousands on a notebook just to stream offline video for 24 hours straight. So, as the year's end approaches, we thought it would be a good time to share some of the work we've been doing, why we're doing it the way we are, and what to expect in 2027. Rambler Bench CPU We'll kick things o
-
-### Italy probes Google and Microsoft over moving subscription goalposts
-Tue, 22 Dec 2026 14:16:13 +0000 — https://www.theregister.com/saas/2026/12/22/italy-probes-google-and-microsoft-over-moving-subscription-goalposts/5318161
-
-Italy's competition watchdog has opened investigations into Google and Microsoft over allegations that the tech giants moved the goalposts on paying subscribers by imposing new usage restrictions on their digital services. The Italian Competition Authority (AGCM) announced this week that it was investigating both companies over potential breaches of consumer protection laws, with Google's Gemini AI services and Microsoft's Xbox Game Pass subscriptions in the regulator's crosshairs. In Google's case, the watchdog suspects the advertising giant hasn't been sufficiently forthcoming about how much AI punters actually get for their money. The AGCM is concerned that information about usage limits is neither complete nor clear enough for customers to properly compare subscription tiers. Also under scrutiny is Google's decision to change how it calculates those limits, basing allowances on the computing resources required to process users' requests rather than the number of prompts they submit. The regulator suspects Google made the changes to the detriment of paying customers without giving them sufficient notice, the opportunity to cancel their contracts, or the option to continue using the service under the terms they originally signed up for. Google announced the change s at its annual I/O developer conference in May, saying the complexity of users' prompts, the features they use, and the length of their conversations would determine how quickly they burn through their allowances
-
-### AI layoffs could deprive the UK of enough tax to pay all the bills
-Tue, 22 Dec 2026 13:30:00 +0000 — https://www.theregister.com/ai-and-ml/2026/12/22/ai-layoffs-could-deprive-the-uk-of-enough-tax-to-pay-all-the-bills/5317982
-
-AI could cripple Britain's public finances as laid-off workers deprive the government of enough tax to pay for everything, according to think tank the Institute for Public Policy Research (IPPR). In a report out today, the IPPR claims that employees being replaced by AI could see the UK income tax base fall by 8.5 percent of GDP by 2036-37. It estimates this would lead to the government collecting £110 billion ($145 billion) less in tax at today's prices, unless steps are taken to future-proof the tax system. The think tank's experts warn that Britain's tax system is heavily reliant on taxing workers' earnings. If businesses start to use AI on a large scale to produce more output with fewer staff, a greater share of the country’s economic output would end up in company profits rather than workers' pay packets. According to figures from Statista, £110 billion is larger than the entire UK defense budget for 2026/27, but not as large as the country's debt repayments, which stand at £135 billion. The IPPR cautions that it remains uncertain exactly how AI will impact the economy, and what this will mean for tax, but states that the UK government should be preparing now for potential disruption. This is especially so as a report earlier this year suggested that large-scale AI layoffs could trigger riots and civil unrest. The IPPR cites estimates from the International Monetary Fund (IMF) that 60 per cent of roles in advanced economies are exposed to AI disruption, and the UK’s serv
-
 ## Engadget
+
+### Roblox will pay $75 million to settle lawsuit by Texas AG Ken Paxton
+Thu, 24 Dec 2026 11:05:54 +0000 — https://www.engadget.com/2356172/roblox-will-pay-75-million-to-settle-lawsuit-by-texas-ag-ken-paxton/
+
+Texas AG Ken Paxton has announced a couple of settlements before he steps down, including an agreement with Roblox.
+
+### How to watch the 2026 NFL Christmas games without cable
+Thu, 24 Dec 2026 10:00:00 +0000 — https://www.engadget.com/2353155/how-to-watch-2026-nfl-christmas-day-games/
+
+You don't have to pay for cable just to watch this year's Christmas Day NFL games. Multiple streaming services are showing them, and some have free trials.
+
+### Tesla makes its first Cybercab delivery to an external customer
+Thu, 24 Dec 2026 09:29:46 +0000 — https://www.engadget.com/2356143/tesla-first-cybercab-delivery-external-customer/
+
+Tesla delivered its first Cybercab for personal use, a bit more than a month after it started taking orders.
+
+### SpaceX says it throttled Ukraine's Starlink connection due to unauthorized drone use
+Thu, 24 Dec 2026 07:53:55 +0000 — https://www.engadget.com/2356123/spacex-throttled-ukraine-starlink-connection-unauthorized-drone-use/
+
+SpaceX has issued a lengthy explanation on why it slowed down Ukraine's Starlink internet connection.
+
+### Ways you can improve your Google search results
+Wed, 23 Dec 2026 21:00:00 +0000 — https://www.engadget.com/2349483/google-search-tricks-to-improve-results/
+
+Finding what you're looking for on Google doesn't have to be a pain. Just implement a few of these tricks, and you'll get a more refined pull of search results.
+
+### LG is updating the webOS home screen for 2027
+Wed, 23 Dec 2026 19:40:41 +0000 — https://www.engadget.com/2355770/lg-is-updating-the-webos-home-screen-for-2027/
+
+The new LG webOS Home puts content (and personalized recommendations) first.
 
 ### Netflix just dropped an action-packed trailer for season two of 3 Body Problem
 Wed, 23 Dec 2026 18:20:02 +0000 — https://www.engadget.com/2355619/netflix-just-dropped-an-action-packed-trailer-for-season-two-of-3-body-problem/
@@ -332,37 +362,12 @@ Wed, 23 Dec 2026 13:15:00 +0000 — https://www.engadget.com/2354962/android-aut
 
 Google promised to bring widgets to Android Auto earlier this year, and it looks like the feature is coming sooner rather than later.
 
-### Tech's biggest winners of 2026
-Wed, 23 Dec 2026 13:00:00 +0000 — https://www.engadget.com/2354734/tech-biggest-winners-of-2026/
-
-From a cheaper MacBook to weird little AI guys, here's what caught our eye this year.
-
-### Samsung Display teases bigger and brighter QD-OLED TVs for CES 2027
-Wed, 23 Dec 2026 11:47:23 +0000 — https://www.engadget.com/2355057/samsung-display-bigger-and-brighter-qd-oled-ces-2027/
-
-Samsung Display's latest QD-OLED panel can reach a peak brightness of 5,200 nits and will eventually arrive in four sizes, including 83 inches.
-
-### Grammarly agrees to pay up to $3.5 million to settle lawsuit over 'expert review' AI tool
-Wed, 23 Dec 2026 07:12:08 +0000 — https://www.engadget.com/2354978/grammarly-settle-lawsuit-expert-review-ai-tool/
-
-Grammarly and its parent company Superhuman are paying between $3 million and $3.5 million to settle the class-action lawsuit.
-
-### SpaceX recovers its entire Starship launch vehicle for the first time
-Wed, 23 Dec 2026 01:40:59 +0000 — https://www.engadget.com/2354936/spacex-recovers-starship-launch-vehicle-first-time/
-
-SpaceX says it's the first time an entire orbital launch system was recovered.
-
-### How to clear the cache on your Apple TV
-Wed, 23 Dec 2026 01:00:00 +0000 — https://www.engadget.com/2347941/how-to-clear-cache-apple-tv/
-
-Is your Apple TV lagging or stuttering? Here's how to clear its system and app caches in seconds, plus a few extra tricks to keep tvOS running smoothly.
-
-### One UI 9's best privacy feature is buried where almost no one will find it
-Wed, 23 Dec 2026 00:00:00 +0000 — https://www.engadget.com/2347938/one-ui-9-best-privacy-feature-buried/
-
-AI Network Guard cuts apps off from the internet altogether.
-
 ## TechCrunch
+
+### Sam Altman proposes a new federal agency, says AI safety requires the attention of the federal government
+Wed, 23 Dec 2026 22:19:38 +0000 — https://techcrunch.com/2026/12/23/sam-altman-proposes-a-new-federal-agency-says-ai-safety-requires-the-attention-of-the-federal-government/
+
+"Models are now smarter than people in some important ways," Altman wrote in a post on X.
 
 ### Tesla delivers its first Cybercab to a private customer
 Wed, 23 Dec 2026 19:27:01 +0000 — https://techcrunch.com/2026/12/23/tesla-delivers-its-first-cybercab-to-a-private-customer/
@@ -372,7 +377,7 @@ The delivery marks the company's first sale of its two-seater robotaxi that lack
 ### Inside Anthropic, AI agents run the show and humans try to catch up
 Wed, 23 Dec 2026 18:51:10 +0000 — https://techcrunch.com/2026/12/23/inside-anthropic-ai-agents-run-the-show-and-humans-try-to-catch-up/
 
-Anthropic, the first publicly-traded AI company is operated by tens of thousands of agents while humans struggle to catch up, according to employees and two new reports from independent researchers embedded inside the frontier lab.
+Anthropic, the first publicly traded AI company, is operated by tens of thousands of agents while humans struggle to catch up, according to employees and two new reports from independent researchers embedded inside the frontier lab.
 
 ### Palo Alto Networks to acquire Terra Security to tackle AI security threats
 Wed, 23 Dec 2026 18:12:10 +0000 — https://techcrunch.com/2026/12/23/palo-alto-networks-to-acquire-terra-security-to-tackle-ai-security-threats/
@@ -418,9 +423,4 @@ Developers can now delegate coding tasks, review pull requests, and merge code w
 Tue, 22 Dec 2026 16:36:21 +0000 — https://techcrunch.com/2026/12/22/ftc-sues-roblox-for-allegedly-deceiving-parents-about-child-safety/
 
 The lawsuit, filed in Utah federal court on Monday, alleges that Roblox misled parents about their ability to prevent their children from connecting with adults and sexual predators.
-
-### Have your Muse talk to my Muse, and we ll get something on the calendar
-Tue, 22 Dec 2026 15:45:15 +0000 — https://techcrunch.com/2026/12/22/have-your-muse-talk-to-my-muse-and-well-get-something-on-the-calendar/
-
-Meta's vision for the future of social networking involves your AI agent making connections with those of your friends and family.
 

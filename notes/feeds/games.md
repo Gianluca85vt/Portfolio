@@ -1,6 +1,26 @@
-# Games — harvested 2026-12-23T19:42:12.006Z
+# Games — harvested 2026-12-24T11:56:46.102Z
 
 ## Eurogamer
+
+### Crimson Desert is coming to Switch 2, and studio Pearl Abyss is making a brand new "Desert MMO"
+Thu, 24 Dec 2026 10:00:50 +0000 — https://www.eurogamer.net/crimson-desert-switch-2-pearl-abyss-new-mmo
+
+Pearl Abyss's CEO Heo Jin-young has announced its next project will be another MMO set in the Desert franchise. This comes after the smash success of single-player open-world RPG Crimson Desert, and after the long-running success of Black Desert Online. Read more
+
+### With a single line of dialogue, Fire Emblem Fortune's Weave has changed the way I play games for good
+Thu, 24 Dec 2026 10:00:00 +0000 — https://www.eurogamer.net/fire-emblem-fortunes-weave-best-of-2026
+
+As 2026 draws to a close, Eurogamer is celebrating another stellar year of releases with a look at some of our favourite video game moments from the last 12 months. Today, Fire Emblem: Fortune's Weave gets emotional, catching Dom by surprise. Read more
+
+### Some Fortnite players are waking up to V-Buck refunds as Epic faces consequences of old FTC legal battle
+Thu, 24 Dec 2026 09:55:40 +0000 — https://www.eurogamer.net/fortnite-ftc-settlement-refunds-v-bucks-dark-patterns
+
+Some Fortnite players have started receiving refunds as a result of a legal settlement between Epic Games and the US Federal Trade Commission (FTC) over a dispute about Fortnite's "dark patterns". Read more
+
+### After suffering through two RPGs worth of Chadley, Final Fantasy 7 Revelation is finally letting players choose "how frequently they receive guidance"
+Wed, 23 Dec 2026 20:58:00 +0000 — https://www.eurogamer.net/final-fantasy-7-revelation-chadley-how-frequently-they-receive-guidance
+
+To make amends for anyone who had to suffer through two long games worth of Chadley - the Final Fantasy 7 Remake trilogy's android intern, who absolutely sucks - Final Fantasy 7 Revelation is finally letting folks choose how often they're interrupted by its AI NPCs. Read more
 
 ### Hollow Knight: Silksong's second free expansion, Steelslayer, is coming next year with "new lethal boss fights, new tools," and much more
 Wed, 23 Dec 2026 18:53:00 +0000 — https://www.eurogamer.net/hollow-knight-silksong-second-expansion-steelslayer
@@ -42,26 +62,6 @@ Wed, 23 Dec 2026 09:37:00 +0000 — https://www.eurogamer.net/star-wars-knights-
 
 Prior to its official reveal at The Game Awards 2026 , the Star Wars: Knights of the Old Republic Remake suffered a pretty major leak . The game's Microsoft Store page went up early, revealing the story details, the new real-time combat system, the first screenshots and - the big one - the full reveal trailer. Read more
 
-### Legend of Zelda movie gets a proper trailer, cast reveals, and Nintendo's Miyamoto pays tribute to actor Sam Neill
-Tue, 22 Dec 2026 14:37:40 +0000 — https://www.eurogamer.net/legend-of-zelda-movie-trailer-nintendo-direct-sam-neill
-
-Good news Zelda fans! A proper trailer for The Legend of Zelda film has been shown during today's Nintendo Direct, alongside more cast reveals and a touching tribute for late actor Sam Neill, who stars in the film, by Nintendo legend Shigeru Miyamoto . Read more
-
-### "We broke some bones to reset them" - Marathon's Symbiosis update and move towards PvE resulted in "highest in-game satisfaction ever", Bungie says
-Tue, 22 Dec 2026 14:26:50 +0000 — https://www.eurogamer.net/marathon-pve-bungie-data-player-sentiment-symbiosis-update
-
-Marathon recently entered into a new era, and Bungie appears to have made the right call. The release of the game's massive Symbiosis update marked a new beginning for the struggling extraction shooter, turning it from an exclusively PvPvE experience into one that caters to Bungie's longtime PvE fans, and even purely-PvP players. Read more
-
-### BioShock creator Ken Levine briefly consulted on the new remake, but says, "There's always the risk of 'is it going to work?'"
-Tue, 22 Dec 2026 12:25:40 +0000 — https://www.eurogamer.net/ken-levine-bioshock-remake-consulted-2k
-
-BioShock lead creator Ken Levine was apparently very briefly consulted about the BioShock Remake, he's revealed, despite no longer working on the franchise and making a spiritual successor to it, called Judas. Read more
-
-### World of Warcraft: Forever review
-Tue, 22 Dec 2026 12:00:20 +0000 — https://www.eurogamer.net/world-of-warcraft-forever-review
-
-Not even two weeks after the launch of World of Warcraft: Forever, I hit level 60, clocking in just over eight days of play time all in all. Standing near the peak of Mount Hyjal, a sunset peaking over the western mountain, you realise it's really only the best MMOs that keep you enraptured in their digital world with such fervor, and World of Warcraft: Forever is one such MMO, even with some flaws that keep it from being a masterclass among its peers. Read more
-
 ## GamesIndustry.biz
 
 ### Happy holidays from GamesIndustry.biz
@@ -74,26 +74,31 @@ Wed, 23 Dec 2026 09:00:00 +0000 — https://www.gamesindustry.biz/do-game-subscr
 
 The role and influence of video game subscription services has become quite the industry talking point. Are services like PC Game Pass, PlayStation Network, and Apple Arcade and publisher portals like EA Play a win-win for studios, players, and platform holders alike? Or is their model now holding back wider industry success? And are they even sustainable? Last year saw Xbox significantly raise the price of all its Game Pass tiers ; a confident move at the time that has since been reversed , potentially following the backlash from subscribers. Read more
 
-### NetEase live-service title Destiny: Rising to "cease operations" in February 2027
-Tue, 22 Dec 2026 11:00:00 +0000 — https://www.gamesindustry.biz/netease-live-service-title-destiny-rising-to-cease-operations-in-february-2027
-
-NetEase's live-service mobile spin-off Destiny: Rising will "cease operations" on February 21, 2027. Read more
-
-### New satirical comedy based on Bungie's development of Halo in the works
-Tue, 22 Dec 2026 09:00:00 +0000 — https://www.gamesindustry.biz/new-satirical-comedy-based-on-bungies-development-of-halo-in-the-works
-
-A satirical comedy film about Bungie's development of Halo has been announced, titled Halo'd. Read more
-
-### GamesIndustry.biz presents... the Year In Numbers 2026 | Year in Review
-Tue, 22 Dec 2026 09:00:00 +0000 — https://www.gamesindustry.biz/gamesindustrybiz-presents-the-year-in-numbers-2026-year-in-review
-
-The Winter Solstice is upon us, the autoreplies are going on, the laptops are being shut, and much of the industry is winding down for the holiday period. That means it's time for our annual tradition, the GamesIndustry.biz Year in Numbers . Read more
-
 ## VG247
 
 _Nothing in the last 48 hours._
 
 ## Push Square
+
+### Game of the Year: Liam s Top 5 PS5 Games of 2026
+Thu, 24 Dec 2026 11:00:00 GMT — https://www.pushsquare.com/features/game-of-the-year-liams-top-5-ps5-games-of-2026
+
+Rockstar energy. Our individual Game of the Year articles allow our lovely team of writers and editors to share their own personal PS5 picks for 2026. Today, it's the turn of deputy editor Liam Croft . 5. Resident Evil Requiem Read the full article on pushsquare.com
+
+### GTA 6 s Lucia Actress Stars in New Travis Scott Music Video
+Thu, 24 Dec 2026 00:30:00 GMT — https://www.pushsquare.com/news/2026/12/gta-6s-lucia-actress-stars-in-new-travis-scott-music-video
+
+Burn this shhh down. It was pretty much expected after photos of Manni L. Perez on set with Travis Scott leaked earlier in the year, but here’s the Lucia actress starring alongside the American rapper in his new music video for ‘ Burn This Shit Down ’: The video features numerous references to GTA 6 , as Scott refers to Perez as ‘Lu’ throughout, and a lot of the scenery resembles Leonida. The actress also wears a familiar gold-sparkled dress at the end of the video. Read the full article on pushsquare.com
+
+### LEGO The Incredibles Suddenly Delisted on PS4 without Warning
+Thu, 24 Dec 2026 00:00:00 GMT — https://www.pushsquare.com/news/2026/12/lego-the-incredibles-suddenly-delisted-on-ps4-without-warning
+
+Not-so incredible. There’s much to criticise about our impending digital future , but one thing that really grinds my gears is sudden delistings. Some publishers will give a heads-up that their games are about to be removed, giving you time to snap up said titles before they’re gone forever. The smart companies will even put their titles on sale, eking out some last-minute profits before their releases are removed. Read the full article on pushsquare.com
+
+### Game of the Year: Best PS5 Indie Game of 2026
+Wed, 23 Dec 2026 20:00:00 GMT — https://www.pushsquare.com/features/game-of-the-year-best-ps5-indie-game-of-2026
+
+Give it up for the little guys. Alongside our Game of the Year top 10 list and personal picks from the Push Square editorial team, we are recognising the best PS5 games of 2026 in select categories. Today is the turn of the best PS5 indie game of 2026 . Bronze Trophy: Silver Pines Read the full article on pushsquare.com
 
 ### Thank You for Your Admirable Patience : Truck Simulator Devs Give Update on PS5 Ports
 Wed, 23 Dec 2026 17:00:00 GMT — https://www.pushsquare.com/news/2026/12/thank-you-for-your-admirable-patience-truck-simulator-devs-give-update-on-ps5-ports
@@ -135,26 +140,6 @@ Wed, 23 Dec 2026 11:00:00 GMT — https://www.pushsquare.com/features/game-of-th
 
 Big guns. Our individual Game of the Year articles allow our lovely team of writers and editors to share their own personal PS5 picks for 2026. Today, it's the turn of reviewer John Cal McCormick . 5. Saros Read the full article on pushsquare.com
 
-### Sony Sends Security Tips to All PS5 Players Amid Ongoing Social Engineering Scandal
-Wed, 23 Dec 2026 01:30:00 GMT — https://www.pushsquare.com/news/2026/12/sony-sends-security-tips-to-all-ps5-players-amid-ongoing-social-engineering-scandal
-
-Review your PlayStation account security settings. There’s a good chance you got a notification from Sony about your PS5 account’s security today, and if, like me, you’re aware of the console’s ongoing social engineering scandal , your heart rate likely increased tenfold upon receiving it. The email itself – also available as a notification within the PS App – primarily encourages you to enable a passkey, even if you’re already using one. Read the full article on pushsquare.com
-
-### Game of the Year: Best PS5 Remake or Remaster of 2026
-Tue, 22 Dec 2026 20:00:00 GMT — https://www.pushsquare.com/features/game-of-the-year-best-ps5-remake-or-remaster-of-2026
-
-Not another one. Alongside our Game of the Year top 10 list and personal picks from the Push Square editorial team, we are recognising the best PS5 games of 2026 in select categories. Today is the turn of the best PS5 remake or remaster of 2026 . Bronze Trophy: Dragon Quest 7 Reimagined Read the full article on pushsquare.com
-
-### Finally, an Update on Kairosoft s KochiKame Game for PS5
-Tue, 22 Dec 2026 18:45:00 GMT — https://www.pushsquare.com/news/2026/12/finally-an-update-on-kairosofts-kochikame-game-for-ps5
-
-Ryo-san's billion-yen beat. Kairosoft has been one of the most prolific pixel art devs in modern times, and it’s gradually been expanding its output to licensed properties, like Doraemon Dorayaki Shop Story and One Piece: Grand Gourmet . But I’ve been particularly looking forward to its adaptation of the long-running comedy manga KochiKame , which is being billed as a tycoon title where protagonist Kankichi Ryotsu must save a shopping district and make one billion yen. Read the full article on pushsquare.com
-
-### Wuthering Waves Biggest Ever Update, with Iron Man Gameplay, Is Out on PS5 Now
-Tue, 22 Dec 2026 18:30:00 GMT — https://www.pushsquare.com/news/2026/12/wuthering-waves-biggest-ever-update-with-iron-man-gameplay-is-out-on-ps5-now
-
-Chapter of the Year is underway. Wuthering Waves’ biggest ever update, the sequel-sized ‘Embers of the Everbright’, is available to download and play on the PS5 right now. It’s the first of a series of major updates to PlayStation’s biggest free-to-play games, with Honkai: Star Rail , NTE , and Where Winds Meet all getting major expansions this week. Read the full article on pushsquare.com
-
 ## Game Developer
 
 ### Steam tightens rules around third-party events, eliminates Next Fest replacements
@@ -194,69 +179,79 @@ Tue, 22 Dec 2026 12:07:26 +0000 — https://www.videogameschronicle.com/news/mas
 
 Former BioWare animator showcases new combat features planned for cancelled Mass Effect Universe… Source
 
-### Arknights: Endfield devs on how they re expanding and rethinking gameplay with Version 2.0
-Tue, 22 Dec 2026 11:31:04 +0000 — https://www.videogameschronicle.com/features/arknights-endfield-devs-on-how-theyre-expanding-and-rethinking-gameplay-with-version-2-0/
-
-Arknights: Endfield's developers discuss what's next for the free-to-play RPG… Source
-
-### The GTA 6 Spoiler Interview Pt. 2: Rockstar explains GTA 6 s ending, GTA 4 influences, and more
-Tue, 22 Dec 2026 10:48:29 +0000 — https://www.videogameschronicle.com/features/rockstar-explains-gta-6-ending/
-
-Our hour-long chat with the Rockstar boss brings the curtain down on GTA 6… Source
-
 ## Polygon
 
-### Four horses mystery walkthrough in GTA 6
-Wed, 23 Dec 2026 19:23:08 GMT — https://www.polygon.com/gta-6-four-horses-mystery-monument-leonidan-supremacy/
+### 5 Perfect ‘Peanuts’ Comics That Capture the Excitement of Christmas Eve
+Thu, 24 Dec 2026 11:01:19 GMT — https://www.polygon.com/best-peanuts-christmas-eve-comics/
 
-The four horses mystery in Grand Theft Auto 6 is connected to the Monument of Leonidan Supremacy, a point of interest that you can visit north of Port Gellhorn. Although the statues might seem like a regular celebratory building, they hide a secret in plain sight that can lead you to the meeting spot of a secret cult and a special reward. However, be warned: by following the breadcrumb trail that leads to the conclusion of this mystery, you will end up with more questions than answers.
+There’s no feeling quite like being a kid on Christmas Eve . The excitement is nearly impossible to control and so intense that it’s hard to sleep, even though everybody knows you have to get some shut-eye in time for Santa Claus’ big arrival. It’s an important night for a kid, and that’s also true for the kids in Charles Schulz’s Peanuts gang.
 
-### Avengers: Doomsday Directors Officially Address Worries Secret Wars Could Be Delayed
-Wed, 23 Dec 2026 19:12:55 GMT — https://www.polygon.com/avengers-secret-wars-2027-release-date-delay-russo-brothers/
+### Every Harry Potter Movie, Ranked
+Thu, 24 Dec 2026 10:57:18 GMT — https://www.polygon.com/harry-potter-movies-ranked/
 
-Now that Avengers: Doomsday has arrived in movie theaters — and already earned more than $1 billion at the global box office — Marvel fans are turning their attention to what's next: 2027's Avengers: Secret Wars . One of the biggest questions about Secret Wars is whether Marvel Studios and directors Joe and Anthony Russo can actually deliver the follow-up to Doomsday in just one year. After all, the Russos say that Secret Wars hasn't actually started filming .
+On Christmas Day, HBO starts the story over. Harry Potter and the Philosopher's Stone kicks off a new, book-by-book TV series with a fresh cast, which means a whole new generation is about to experience these adventures with a brand-new Harry, Ron, and Hermione. Before they do, however, we have an older debate to settle.
 
-### The 'Zelda' Movie Could Finally Settle a 20-Year-Old Debate About Twilight Princess
-Wed, 23 Dec 2026 18:38:43 GMT — https://www.polygon.com/zelda-movie-trailer-heros-shade-master-sword-fight-twilight-princess/
+### Keanu Reeves’ Action Masterpiece Is About to Disappear From Free Streaming
+Thu, 24 Dec 2026 09:50:33 GMT — https://www.polygon.com/john-wick-leaving-tubi-december-2026/
 
-The first trailer for Nintendo 's Zelda movie makes it clear that the film will take heavy inspiration from The Legend of Zelda: Breath of the Wild , but there are some unexpected nods to other games in the franchise as well. One of these potential references happens near the end of the trailer, and its appearance is already causing some debate within the fandom.
+Action heroes usually need a world-ending threat to get moving: a bomb, a kidnapped president, maybe a villain with his finger over a very large button. But in 2014, one of the decade’s most exciting action movies started with something much smaller and far more personal. What followed was a lean, stylish revenge story that reintroduced Keanu Reeves as a force to be reckoned with, and your chance to watch it for free is running out.
 
-### Cooking recipes list and ingredients in Petit Planet
-Wed, 23 Dec 2026 18:06:19 GMT — https://www.polygon.com/petit-planet-cooking-recipe-list-ingredients-unlock-how-to/
+### The Legend of Vox Machina Sets Official Release Date for Fifth and Final Season
+Thu, 24 Dec 2026 09:47:28 GMT — https://www.polygon.com/the-legend-of-vox-machina-final-season-5-release-date/
 
-In Petit Planet , you can cook by following recipes . Preparing a meal requires at least two ingredients, which you often have to discover by trial and error while following the not-so-precise description of each dish. However, the more you cook, the longer becomes the list of recipes you can prepare.
+Prime Video's The Legend of Vox Machina is often described as the best Dungeons & Dragons screen adaptation ever, and with good reason. Based on Critical Role 's hit actual-play D&D show and animated by Titmouse, The Legend of Vox Machina takes all the elements that make the fantasy tabletop role-playing game so popular and brings them to life with colorful, fast-paced animation and great voice acting.
 
-### Netflix’s Sci-Fi Blockbuster Officially Returns With Massive Time Skip in Season 2 Trailer
-Wed, 23 Dec 2026 17:41:03 GMT — https://www.polygon.com/3-body-problem-season-2-full-trailer/
+### The Da Vinci Code was ahead of its time in one brilliant way
+Thu, 24 Dec 2026 09:07:17 GMT — https://www.polygon.com/da-vinci-code-tom-hanks-leaving-netflix/
 
-After what feels like a wait of several hundred years, the second season of 3 Body Problem is almost here. Netflix released the latest trailer for season 2 on Wednesday, teasing a time skip and large-scale conflict.
+In 2003, author Dan Brown published The Da Vinci Code , the second entry in his Robert Langdon trilogy, following 2000’s Angels and Demons . The novel bolsters its murder-mystery framework with speculative retellings of religious myth, such as the legend of the Holy Grail and the historical role of secret societies. This proved to be immensely controversial, boosting book sales to the point that The Da Vinci Code became a word-of-mouth bestseller.
 
-### Which VIP guests should you pick during 'Headliners' in GTA 6?
-Wed, 23 Dec 2026 17:05:16 GMT — https://www.polygon.com/gta-6-headliners-vip-club-guests-who-to-pick/
+### Steam Officially Makes 10/10 RPG 90% Off For A Limited Time
+Thu, 24 Dec 2026 09:00:17 GMT — https://www.polygon.com/disco-elysium-final-cut-steam-winter-sale/
 
-To pick the right VIP guests in Grand Theft Auto 6 , it's important to consider their wealth and social media following, though fortune and fame aren't everything. If you'd like to trigger a funny easter egg and avoid unruly guests, consider each potential VIP carefully before you let them watch the Real Dimez' performance.
+Video game sales are always an exciting part of the community for fans, especially during the holidays . Whether a player buys it physically or digitally, the holidays are some of the best times to stock up on new games that might have been hard to get on normal days of the year. Among the many digital storefronts, Steam reigns supreme for having some of the most exciting deals the industry has to offer. From AAA titles to underrated indie hits, there are enough deals on even the most popular titles that will have gamers reconsidering. It just so happens that a title from the developers of one of our best games of 2026 is back at its all-time low on Steam.
 
-### 13 Biggest Canceled Live-Service Games in 2026
-Wed, 23 Dec 2026 17:00:19 GMT — https://www.polygon.com/live-service-games-canceled-in-2026/
+### HBO's Harry Potter Series Quietly Faces a New Kind of Pushback
+Thu, 24 Dec 2026 09:00:17 GMT — https://www.polygon.com/harry-potter-tv-show-boycotts/
 
-The rise of live-service games in recent years has produced some true gems, like Marvel Rivals and Arc Raiders . However, for every success, it seems like a dozen live-service games have failed, either struggling to find an audience immediately after launch or losing their player bases slowly over time. (Forever games — turns out they're not so forever!)
+The furious response to the 2023 video game Hogwarts Legacy was swift, organized, and almost impossible to ignore. When plans for a blockbuster game set in the "Wizarding World" were revealed in 2020, the trans community and its allies quickly called out what they saw as franchise creator J.K. Rowling's anti-trans rhetoric and demanded a boycott.
 
-### Avengers: Doomsday Directors Officially Address Rumors of Director’s Cut
-Wed, 23 Dec 2026 16:52:39 GMT — https://www.polygon.com/avengers-doomdsay-directors-cut-russo-brothers-marvel/
+### Dwayne Johnson’s Jumanji Movies Are Better Than Robin Williams’ — and It’s Not Even Close
+Thu, 24 Dec 2026 03:30:17 GMT — https://www.polygon.com/best-jumanji-movies-dwayne-johnson-the-rock-vs-robin-williams/
 
-A time-honored tradition in the film industry is the director's cut, which gives audiences a chance to see additional footage from a beloved movie, bringing it closer to the director’s intended vision . Sometimes a director's cut becomes the definitive version, as with The Lord of the Rings ' extended versions or Blade Runner 's final cut.
+Back in 2017, when Jumanji: Welcome to the Jungle came out, I assumed it would be yet another pale imitation of a movie I loved from my youth. The idea of Jumanji being a video game instead of a board game just seemed wrong. How could a video game ever give off the ancient, haunted vibes the original board game had? Plus, I’m not really a huge fan of either Dwayne Johnson or Kevin Hart . They’re fine, but they’ve got nothing on Robin Williams , the biggest comedic voice of my childhood and someone whose movies still make me laugh today.
 
-### How to breed flowers in Petit Planet
-Wed, 23 Dec 2026 16:29:32 GMT — https://www.polygon.com/petit-planet-flower-layout-crossbreeding-combinations/
+### Sonic the Hedgehog Is Officially Being Cut from Streaming in December
+Thu, 24 Dec 2026 03:10:17 GMT — https://www.polygon.com/sonic-the-hedgehog-streaming-paramount-plus-december-2026/
 
-In Petit Planet , you can breed flowers by planting flowers of the same type next to each other. It's not terribly complex, but if you're used to flower breeding in other games, you may be confused about how things work in Hoyoverse's cozy planet-building game.
+Sonic the Hedgehog has been a video game staple for 35 years, but his road hasn't always been smooth. Sonic creative officer Takashi Iizuka recently revealed that Sega higher-ups once suggested canceling the entire franchise . The 2020 live-action movie helped turn things around, and Iizuka says it "changed the course of this franchise." Now the hedgehog is nearly four movies deep. Sonic the Hedgehog 4 hits theaters on March 19, 2027, with a time-travel twist and Metal Sonic in the mix.
 
-### What free games are on Epic Games Store today (Dec. 23)?
-Wed, 23 Dec 2026 16:15:38 GMT — https://www.polygon.com/epic-games-store-free-games-december-2026-download/
+### GTA 6’s most unlikely rival didn’t even exist when it challenged Rockstar
+Thu, 24 Dec 2026 01:00:17 GMT — https://www.polygon.com/volvys-adventure-reslimed-gta-6-gag-devolver-digital/
 
-Epic gets generous this time of year, giving away a different great PC game each day for free until the end of the year. The games are always a mystery and are only available to claim for 24 hours. Today's game is a spooky roguelike.
+Let’s say, instead of being the “remaster of the original remake of the unreleased action-platformer starring the most famous video game mascot of all time,” that Volvy’s Adventure: Reslimed was a tremendous gag that also happened to be one of the year’s slickest retro platformers. Let’s just say that was the case.
 
 ## PC Gamer
+
+### Valve is terrorising its own MOBA with game-breaking items
+Thu, 24 Dec 2026 10:39:11 +0000 — https://www.pcgamer.com/games/moba/valve-is-terrorising-its-own-moba-with-game-breaking-items/
+
+Deadlock is a game that, despite pulling in anywhere from 100,000 to 200,000 concurrent players each day, is a videogame that is not technically out yet. I can only assume that technicality is the reason Valve is more than happy to go all-in on shenanigans, like its brief Christmas update which has introduced all manner of utterly game-breaking items. But what kind of items could possibly break a game that badly, I might hear you asking. Well, how about one that renders 75% of the map unplayable for the enemy team? Or one which disallows an enemy from buying items until they've spent their hard-earned souls purchasing one for their Secret Santa? Or one which lets you scoop up a legendary item—game-changing buffs that are traditionally relegated to its chaotic, quickfire Street Brawl Mode—that can grant you things like permanent stat increases or infinite ammo. I think my favourite one by far, though, has to be Christmas Truce. This one completely nixes the ability for anyone to do… well, anything. All incoming and outgoing damage is disabled and everyone is rendered immune to any sort of crowd control. But hey, you can fling snowballs at each other for a little bit, which is pretty neat. There are 67 holiday-themed items in total, and you can snag them in every game mode . Yes, that means these bonkers, overpowered items are also in Deadlock's ranked mode. Which, y'know, has certainly stirred up some thoughts from the people who are suffering at the hands of these items in a 
+
+### System Shock 2's NPCs had such unusual shooting animations because the developers forgot to record mocap for enemies with guns
+Thu, 24 Dec 2026 01:58:48 +0000 — https://www.pcgamer.com/games/fps/system-shock-2s-npcs-had-such-unusual-shooting-animations-because-the-developers-forgot-to-record-mocap-for-enemies-with-guns/
+
+It's never struck me before how odd the hybrids in System Shock 2 look when they fire their shotguns. They hold them one-handed at shoulder height like they're weightless. Maybe because the guns are modeled as part of their arms, or the way they step back with the recoil, or the fact they're hosts for alien parasites meant I just didn't notice. But now, thanks to Josh Randall, I do notice. In a recent interview with Nightdive to discuss another Looking Glass classic, Thief: The Dark Project, on which Randall was producer, the topic came up. I hadn't even realized games from 1998 were using motion-capture for 3D characters, but as Randall explains, they had a single session with a single actor to record mocap for both Thief and System Shock 2. No wonder it was a struggle. "We either forgot to record shooting animations or we didn't shoot enough shooting animations," Randall explains. "So that's why you see in System Shock 2 the guys shoot like this, they're holding their gun [mimes holding a gun up high], which was really the mocap for a sword—a Thief guard walking around like, 'Who goes there?' But then they're like, 'What if we just change his hand, and put it kind of like that?' And that's how we made games back then." It was only through luck that Looking Glass even had access to mocap. "Somehow we actually found a motion-capture studio that was in Cambridge, within walking distance of Looking Glass's offices," Randall says. "We walked down the train tracks to go there. Th
+
+### Lego Incredibles game delisted from Steam in the middle of a 95% off sale
+Wed, 23 Dec 2026 23:59:30 +0000 — https://www.pcgamer.com/software/platforms/lego-incredibles-game-delisted-from-steam-in-the-middle-of-a-95-percent-off-sale/
+
+It's annoying enough that licensed games get delisted when the licence runs out, but even more so when it happens without warning. Lego: The Incredibles, a 2018 adaptation of both Incredibles movies, is no longer available on Steam or other storefronts. (Though existing owners can of course still download and play it.) Before its delisting, Lego: The Incredibles was on sale for 95% off as part of the Steam Winter Sale, which ends on January 4. If you were waiting to pull the trigger on completing your collection of Lego games until then, well, good luck finding keys from a third-party reseller, I guess. If this is sounding familiar to you, that's because Lego's Lord of the Rings and Hobbit games were both previously delisted without warning, though they returned to Steam in 2020. So maybe Lego: The Incredibles will be back on sale in time for Incredibles 3 to come out in 2028. Other Lego games have been delisted in the past, though typically it's been those with online multiplayer like Lego Universe, Lego Minifigures Online, and kart racer Lego 2K Drive, which went offline just this year . At least that time they gave everyone a heads-up in advance. Best laptop games : Low-spec life Best Steam Deck games : Handheld must-haves Best browser games : No install needed Best indie games : Independent excellence Best co-op games : Better together ]]>
+
+### Brotato suspends Steam Workshop support because of malicious mods being made with AI: 'We feared for the safety of Brotato modded players'
+Wed, 23 Dec 2026 19:48:39 +0000 — https://www.pcgamer.com/software/ai/brotato-suspends-steam-workshop-support-because-of-malicious-mods-being-made-with-ai-we-feared-for-the-safety-of-brotato-modded-players/
+
+Released in 2023, Brotato is a hit top-down arena shooter in which you play a bipedal spud packing serious heat. It holds an "overwhelmingly positive" rating on Steam across more than 117,000 user reviews, and despite being more than three years old it consistently puts up five-figure concurrent player counts on the platform. It also has what appears to be a pretty active Steam Workshop —but that's now been "temporarily suspended" because of what developer Evil Empire called "the rise of malicious mods posted by ill-intent users." "In our day and age, with the rise of AI facilitating the creation of such mods, the amount of malicious mods posted each day reached a critical point where we feared for the safety of Brotato modded players," the studio wrote . "That is why Valve, being aware of our multiple reports on virus mods, took the decision to temporarily suspend new additions to the workshop." That suggests it was actually Valve's call to suspend the Brotato workshop, but it will be up to Evil Empire to clean up the mess and bring it back. The studio said that going forward, mods will require approval from developers to ensure they're safe before they can be downloaded—but with the holidays upon us, Evil Empire is taking a break, and so there will be no new mods or updates (aside from basic stuff like names, descriptions, and images) until they're back. "We are truly sorry for the modding community who has to suffer because of the actions of a few people. But as we exchang
 
 ### Team Cherry delivers for the holidays: A new Silksong expansion is coming next year
 Wed, 23 Dec 2026 18:29:09 +0000 — https://www.pcgamer.com/games/action/team-cherry-delivers-for-the-holidays-a-new-silksong-expansion-is-coming-next-year/
@@ -298,37 +293,12 @@ Wed, 23 Dec 2026 11:22:47 +0000 — https://www.pcgamer.com/hardware/gaming-keyb
 
 The gaming keyboard deals never fully go away, but neither do we. We're always watching closely across the web for the very best gaming keyboard deals on the stuff we actually rate. Join us on WhatsApp for daily deals , direct to your phone. There are a few things to consider when purchasing a new gaming keyboard. Firstly, do you want magnetic switches with lots of customization options or the simplicity and reliability of mechanical? Both are great, but magnetic (Hall effect, TMR) are usually a little more competitive at the expense of typing feel. Then there's size. You can go full-size if you have the room and you love a numpad, like me, or you can shave it down to a TKL, 75%, 65%, or even 60% size. Those smaller sizes really lose a lot of switches, so you have to be okay with shortcuts and macros. Where to find the best gaming keyboard deals Amazon: All the gaming keyboards you could ever want Walmart: Quality gaming keyboards, superb savings Best Buy: Big name keyboards with big value discounts Newegg: Big savings on big brand gaming keyboards Close Gaming keyboard deals Forge GK600 TKL Wireless: was $99.99 now $64.99 As we noted in our review , there's nothing particularly spectacular about this MSI keeb, apart from the price. At its full cost there are plenty of better alternatives, but for $50 this is a really solid, hotswappable mechanical keyboard with excellent sound dampening. Key specs: Linear switch | PBT keycaps | Wireless | Hot-swappable Price check: Walmart $
 
-### The best gaming headset deals today - the biggest discounts at Amazon, Newegg, Best Buy and beyond
-Wed, 23 Dec 2026 11:00:59 +0000 — https://www.pcgamer.com/hardware/gaming-headsets/the-best-gaming-headset-deals-today-the-biggest-discounts-at-amazon-newegg-best-buy-and-beyond/
-
-Gaming headsets are an important bit of kit. Not only are they how those without mics communicate with friends on calls and enemies in games, but they provide a level of immersion you just can't get without them. And luckily, at any one time, there are decent headset deals to pick from. Whether they're wired or wireless, budget or bougie, there's a good choice out there for everyone. Join us on WhatsApp for daily deals , direct to your phone. The big difference between wireless and wired headsets is, well, the wire. Wireless headsets have more or less removed any latency issues, and though wired headphones tend to have better built-in microphones, even that gap has significantly closed over time. So, shop based on your budget and based on how annoyed you might be if you were tethered to your rig. Where are the best gaming headset deals in the US? Wired headsets: Razer BlackShark V2 X - $29 @ Amazon HyperX Cloud Alpha - $66 @ Amazon Wireless headsets: Asus ROG Pelta - $65 @ Amazon HyperX Cloud Alpha Wireless - $109 @ Amazon Razer BlackShark V3 - $130 @ Amazon Earbuds: EarFun Air Pro 4+ - $80 @ Amazon Close Wired gaming headset deals BlackShark V2 X | Wired: was $49.99 now $28.99 A stone-cold classic at this point, the Razer BlackShark V2 X delivers a huge whack of everything you might want in a wired gaming headset for a very reasonable price. For $23, you're getting 50 mm titanium drivers, a good microphone, comfy memory foam earpads, and a green cable. Yes, a green cable. Wo
-
-### After Ace Combat 8, all I want is more time in the cockpit
-Wed, 23 Dec 2026 11:00:00 +0000 — https://www.pcgamer.com/games/action/after-ace-combat-8-all-i-want-is-more-time-in-the-cockpit/
-
-At the end of the day, I just like playing airplanes. Personal Pick (Image credit: Future) In addition to our main Game of the Year Awards 2026 , each member of the PC Gamer team is shining a spotlight on a game they loved this year. We'll post new personal picks each day throughout the rest of the month. You can find them all here . In videogames, we're constantly negotiating matters of movement: sprint here, climb that, jump there. But what turned me into an Ace Combat convert—a relatively recent one, as I started with AC7—was how it asked me to learn a new grammar for the familiar vocabulary of movement. It's a test of fluency in the dialect of the Fulcrum multirole fighter. And this year, Ace Combat 8: Wings of Theve let me revel in speaking it. It's one thing to make an arcade fighter jet fly; it's another to get it to dance. When you're battling in three dimensions, basic notions of movement take on new connotations. To stay airborne, speed is a necessity; fly in a straight line and you're an easy missile lock. Your targets could be approaching at any angle, and turning to face them requires tackling supersonic momentum. Every time you touch the jet's controls, you're making an assertion about how to thread a dozen needles at once—and the ground is eager to offer a counterargument. As much as I love Ace Combat's shamelessly cornball voice direction, I don't need to hear my fellow pilots' breathless reverence for the freedom of flight to understand AC8's bone-deep affect
-
-### Gaming mouse deals 2026
-Wed, 23 Dec 2026 10:56:07 +0000 — https://www.pcgamer.com/hardware/gaming-mice/gaming-mouse-deals-the-biggest-discounts-on-logitech-razer-and-corsair-gaming-mice/
-
-If you're looking for the best deal on your next gaming mouse, you've come to the right place. Whether it's a light-as-you-like, super-snappy gaming rodent you're after, or something larger and more comfortable for chilled out sessions, we've got your back. Join us on WhatsApp for daily deals , direct to your phone. We're PC gamers, so the best gaming mice are our bread and butter. We spend a lot of time through the year testing the latest mice and the latest tech, so check out our guide to get an idea of what might be the right one for you. In the meantime, though, there are lots of tempting options below. Where to find the best gaming mice deals Amazon: All the gaming mice you could ever want Walmart: Speedy gaming mice, superb savings Best Buy: Big name meeces with big value discounts Newegg: Big savings on big brand gaming mice Close Gaming mouse deals G203 | Wired: was $34.99 now $17.49 This rodent is perfect as a starter or low-budget option, with a list of useful features like 6 programmable buttons, Lightsync RGB effects and a ton of customisation via Logitech's G Hub software. This mouse proves that you don't need to go fancy to get a great gaming peripheral. Key specs: Wired | 8,000 DPI | Right-handed Price check: Best Buy $17.49 (Black) | B&H Photo $17.50 (Black) | Walmart $24.98 (Black) View Deal DeathAdder Essential | Wired: was $29.99 now $18.99 Yes, it's only rated to 6,400 DPI, and yes, it's a little light on features. But the fact you can get one of Razer's m
-
-### My favorite game this year is a timely reminder about the importance of human connection
-Wed, 23 Dec 2026 03:49:40 +0000 — https://www.pcgamer.com/games/visual-novel/my-favorite-game-this-year-is-a-timely-reminder-about-the-importance-of-human-connection/
-
-Personal Pick (Image credit: Future) In addition to our main Game of the Year Awards 2026 , each member of the PC Gamer team is shining a spotlight on a game they loved this year. We'll post new personal picks each day throughout the rest of the month. You can find them all here . I am, in the most cliché of terms, a glass-half-full kind of gal. Even in the worst years, when that spark felt a little dim, I've always thought my brand of relentlessly irritating optimism was its own protest of sorts. It's my way of yelling, "Hey! You can't kick my ass—I am wildly delusional and banking on a better tomorrow." Even when I have to force it, I'm comfortable here. But I have to admit the gaming landscape in 2026 made that a little harder. It's tough to watch so many creatives lose their spark in the face of gen AI and big business, but it makes me hold on to my favorite gems a little tighter and grow that much louder about the humans still making their own art. That authentic connection in art matters most to me, which is why Schrödinger's Call , a human-made game about relationships and connection at its core, is my favorite game this year. (Image credit: Acrobatic Chirimenjako) It's around ten hours of fielding phone calls as Mary, the World's Last Confidant, from lost souls who can't let go without hearing a loved one's voice one last time. The title makes her sound more professional and prepared than she is, but don't let that fool you. Mary is a little girl, an overburdened chil
-
 ## GameSpot
 
 ### The Legend Of Zelda Movie Direct: Trailer And All The Big Reveals
 Tue, 22 Dec 2026 13:40:00 +0000 — https://www.gamespot.com/articles/the-legend-of-zelda-movie-direct-trailer-and-all-the-big-reveals/
 
 While most people are taking the week off for some festive fun, Nintendo dropped a new Direct themed entirely around its upcoming The Legend of Zelda movie . This is the first live-action Nintendo adaptation since the infamous 1993 Super Mario Bros. Movie, and it's being directed by Wes Ball. In case you missed it, you can catch the trailer below, alongside screens and quotes about the movie, which will hit theaters on April 30, 2027. And here's your first look at The Legend of Zelda movie https://www.youtube.com/watch?v=nij2SeF120M An update from Nintendo Nintendo veteran Shigeru Miyamoto appeared during the Direct, to offer a few updates on the movie. The film is in "the final editing stages," Miyamoto said at the start of the stream. "Wisdom, power, and courage," Miyamoto said after the trailer aired. "Each represented by Zelda, Ganondorf, and Link, respectively. This film depicts the story of each one's awakening, and every story starts from here." Meet the rest of the cast Joining the primary cast of Benjamin Evan Ainsworth (Link) and Bo Bragason (Zelda) are: Ganondorf - Uli Latukefu Impa - Dichen Lachman King Rhoam - Sam Neill Beedle - Simon Helberg This sure does look like a Lord of the Rings movie And it's not surprising, as The Legend of Zelda was shot in New Zealand. Gorons! Just one of several fan-favorite fantastical creatures, the Gorons look pretty impressive in live-action. Blood moon rising And this one is a bad sign, as the Blood Moon is a recurring world-res
-
-### BioShock Creator Was Asked About Things He d Fix In Remake, But He s Not Very Involved
-Mon, 21 Dec 2026 19:52:50 +0000 — https://www.gamespot.com/articles/bioshock-creator-was-asked-about-things-hed-fix-in-remake-but-hes-not-very-involved/
-
-A BioShock remake was announced at The Game Awards , and one of the questions people had was if the franchise's creator, Ken Levine, is involved. He told IGN that he's not, though he was asked for his input. Levine said he had a 30-minute discussion with people at BioShock publisher 2K, during which he was asked what things he would fix. That was the extent of his involvement so far, and he won't work on it going ahead, it seems. "You can't really be involved at [a] half-an-hour level. I appreciate that they asked me, but I'm not really involved with it," he said. "But those guys know what they're doing and it sort of looked pretty to me. I'm not meaningfully involved in it. But I'm psyched to check it out." https://www.youtube.com/watch?v=TEj4Hi1PXcg In addition to the remake, 2K is developing a brand-new BioShock game, Memento Mori . Rod Fergusson, who helped Levine get BioShock Infinite finished and is now the top boss on the BioShock overall, is leading that project. Levine told IGN that he hasn't spoken to Fergusson since he returned to 2K to work on the BioShock series in 2025 . Also in the interview, Levine was asked if BioShock even needs a remake, and he gave a diplomatic answer. He said he's not necessarily for or against remakes as a concept because, as a consumer, he can choose to buy it or not. He said not every remake may appeal to him or feel "necessary," but sometimes there are good reasons to update older games to take advantage of new technology and bring ga
 
 ## Rock Paper Shotgun
 
@@ -381,14 +351,4 @@ The ore seller has laid out five rocks for me to inspect, but I've only enough m
 Tue, 22 Dec 2026 12:00:20 +0000 — https://www.rockpapershotgun.com/resident-evil-requiem-unleashes-the-spookiest-stalker-i-faced-this-year-and-shes-proof-capcoms-still-got-it
 
 A door, huh? Time to shut you up. Calendars? Guess today ain&rsquo;t your day. Ranking PC games? Sorry, but playtime&rsquo;s over. That's right: it's the one-liner factory, slash terrified whimpering inducer, that is Resident Evil Requiem ! Read more
-
-### Organisers of Parallels indie game event apologise to Unpacking developer after investigation found Zionism allegations were "baseless"
-Tue, 22 Dec 2026 11:30:00 +0000 — https://www.rockpapershotgun.com/organisers-of-parallels-indie-game-event-apologise-to-unpacking-developer-after-investigation-found-zionism-allegations-were-baseless
-
-The Freeplay board, organisers of the Australian gaming conference Parallels 2026, have issued an unequivocal apology to Unpacking developer Wren Brier. In October it emerged the group had revoked Brier's sponsorship of the event following an accusation of "Zionism". After an investigation into the claim, the board acknowledges that they "unjustly removed Wren Brier from our list of donors" and that the allegations were "completely baseless". Read more
-
-### Alundra devs Matrix Corporation warn of "firm action" against the RPG's dodgy-looking Steam remaster, while confirming they weren't involved
-Tue, 22 Dec 2026 10:35:20 +0000 — https://www.rockpapershotgun.com/alundra-devs-matrix-corporation-warn-of-firm-action-against-the-rpgs-dodgy-looking-steam-remaster-while-confirming-they-werent-involved
-
-You know the saying: if it quacks like a duck, then it's probably a sloppily cobbled-together recompilation that's been poorly disguised as an authorised remaster. Matrix Corporation, the original developers of classic PS1 RPG Alundra, have confirmed that they had nothing to do with a supposedly updated version that recently appeared on Steam . According to a machine translation of this statement , the Japanese company are now investigating the now-confirmed unauthorised port, in tandem with OG publishers Sony. Read more
 

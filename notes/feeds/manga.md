@@ -1,72 +1,107 @@
-# Manga — harvested 2026-12-23T19:42:12.006Z
+# Manga — harvested 2026-12-24T11:56:46.102Z
 
 ## Anime News Network
 
-### HIDIVE to Stream Historie Anime
-Wed, 23 Dec 2026 14:00:00 -0500 — https://www.animenewsnetwork.com/news/2026-12-23/hidive-to-stream-historie-anime/.245178
+### Arcanadea TV Anime's Main Promotional Video Previews Theme Songs
+Thu, 24 Dec 2026 05:40:14 -0500 — https://www.animenewsnetwork.com/news/2026-12-24/arcanadea-tv-anime-main-promotional-video-previews-theme-songs/.245202
 
-Anime debuts on January 8
+Sou performs "Dear You" opening song, SILENT SIREN perform "Aimuchi" ending song
 
-### Isshiki-san Wants to Know About Love Anime's 2nd Promo Video Previews Ending Theme Song, New Cast Member
-Wed, 23 Dec 2026 13:29:51 -0500 — https://www.animenewsnetwork.com/news/2026-12-23/isshiki-san-wants-to-know-about-love-anime-2nd-promo-video-previews-ending-theme-song-new-cast-/.245170
+### The Demons Are Planning Something Good Anime's Teaser Unveils More Cast & Staff, April Debut
+Thu, 24 Dec 2026 04:53:12 -0500 — https://www.animenewsnetwork.com/news/2026-12-24/the-demons-are-planning-something-good-anime-teaser-unveils-more-cast-and-staff-april-debut/.245201
 
-Series casts Makoto Yasumura for January 7 anime
+Hiroyuki Yoshino, Shūichirō Umeda, Hikaru Tōno join anime's cast
 
-### Reincarnated as a Sword Anime Gets 3rd Season
-Wed, 23 Dec 2026 12:51:19 -0500 — https://www.animenewsnetwork.com/news/2026-12-23/reincarnated-as-a-sword-anime-gets-3rd-season/.245175
+### Ghibli Park to Expand With Nausicaä of the Valley of the Wind Area
+Thu, 24 Dec 2026 04:15:38 -0500 — https://www.animenewsnetwork.com/news/2026-12-24/ghibli-park-to-expand-with-nausicaa-of-the-valley-of-the-wind-area/.245200
 
-Announcement commercial, visual unveiled
+New area to inaugurate park's Phase 3 of expansion in 2030 or later
 
-### A Returner's Magic Should Be Special Anime Gets 3rd Season
-Wed, 23 Dec 2026 12:18:36 -0500 — https://www.animenewsnetwork.com/news/2026-12-23/a-returner-magic-should-be-special-anime-gets-3rd-season/.245174
+### Monster Strike's Mera×Death: Shinigami to Boku no Ijō na Koi Anime Posts 3rd Video
+Thu, 24 Dec 2026 04:15:12 -0500 — https://www.animenewsnetwork.com/news/2026-12-24/monster-strike-mera-death-shinigami-to-boku-no-ijo-na-koi-anime-posts-3rd-video/.245195
 
-Announcement trailer streamed
+Series debuts on January 5
 
-### Father, I Don't Want This Marriage Volumes 5-8 K-Comic Review
-Wed, 23 Dec 2026 11:59:25 -0500 — https://www.animenewsnetwork.com/review/father-i-dont-want-this-marriage/volumes-5-8/.244339
+### Otherworldly Munchkin Anime Casts Ruriko Aoki, Makoto Furukawa
+Thu, 24 Dec 2026 04:11:14 -0500 — https://www.animenewsnetwork.com/news/2026-12-24/otherworldly-munchkin-anime-casts-ruriko-aoki-makoto-furukawa/.245186
 
-While I hesitate to roll out the superlatives for <i>Father, I Don’t Want This Marriage</i>’s major twist, which arrives in these final volumes, I do think it’s a particularly good one.
+Aoki, Furukawa play elf ranger, human cleric
 
-### ghost – end of night Anime Film's New Video Clip Highlights CG
-Wed, 23 Dec 2026 11:30:10 -0500 — https://www.animenewsnetwork.com/news/2026-12-23/ghost-end-of-night-anime-film-new-video-clip-highlights-cg/.245163
+### Ryō Koshino Launches New Hazukashii Byōki de wa Arimasen Manga
+Thu, 24 Dec 2026 01:00:00 -0500 — https://www.animenewsnetwork.com/news/2026-12-24/ryo-koshino-launches-new-hazukashii-byoki-de-wa-arimasen-manga/.245113
 
-Video highlights starry sky, flower elements created by CG visual programmer Kezzardrix
+Manga launches on December 27
 
-### How NOT to Summon a Demon Lord ULT Anime Reveals Returning Cast, Staff, 2027 Debut
-Wed, 23 Dec 2026 11:04:59 -0500 — https://www.animenewsnetwork.com/news/2026-12-23/how-not-to-summon-a-demon-lord-ult-anime-reveals-returning-cast-staff-2027-debut/.245164
+### Shiritsu Para no Maru Kōkō Web Anime Shorts Get TV Anime Run
+Thu, 24 Dec 2026 00:20:40 -0500 — https://www.animenewsnetwork.com/news/2026-12-24/shiritsu-para-no-maru-koko-web-anime-shorts-get-tv-anime-run/.245194
 
-Anime gets new browser game in 2027
+Web shorts about normal high schoolers with paranormal powers launched in 2022
 
-### Latair the Earth Anime Gets 2nd Season
-Wed, 23 Dec 2026 10:38:51 -0500 — https://www.animenewsnetwork.com/news/2026-12-23/latair-the-earth-anime-gets-2nd-season/.245165
+### Fumika Minami's Kawaii Dōmei Manga Ends in 2 Chapters
+Thu, 24 Dec 2026 00:00:00 -0500 — https://www.animenewsnetwork.com/news/2026-12-24/fumika-minami-kawaii-domei-manga-ends-in-2-chapters/.245158
 
-1st season cast members Yukari Tamura, Reo Tanie return as Latair, Kanade, respectively
+Manga about 2 girls finding shared love of cute things launched in June 2025
 
-### The Worst Anime of Fall 2026
-Wed, 23 Dec 2026 09:00:00 -0500 — https://www.animenewsnetwork.com/seasonal/2026/fall/.244125
+### 'Fall in Love, You False Angels' Anime Reveals April 2027 TV Debut
+Wed, 23 Dec 2026 23:26:25 -0500 — https://www.animenewsnetwork.com/news/2026-12-23/fall-in-love-you-false-angels-anime-reveals-april-2027-tv-debut/.245192
 
-Does director Yuki Inaba actually curse every production he touches?
+New Christmas visual for anime also unveiled
 
-### Nia Liston: The Merciless Maiden ‒ Episode 12
-Wed, 23 Dec 2026 08:30:00 -0500 — https://www.animenewsnetwork.com/review/nia-liston-the-merciless-maiden/episode-12/.245146
+### Shinigami-san wa Yomei Hantoshi Manga Gets TV Anime Next April
+Wed, 23 Dec 2026 23:21:48 -0500 — https://www.animenewsnetwork.com/news/2026-12-23/shinigami-san-wa-yomei-hantoshi-manga-gets-tv-anime-next-april/.245193
 
-This anime is a slower experience, and it’s nice to feel like I’m living in this show every time I tune in to it.
+Kurumiya's manga about god of death confronting her own impending end
 
-### Sekiro: No Defeat TV Anime's New Video Reveals Opening Song, January 6 Debut
-Wed, 23 Dec 2026 05:05:17 -0500 — https://www.animenewsnetwork.com/news/2026-12-23/sekiro-no-defeat-tv-anime-new-video-reveals-opening-song-january-6-debut/.245139
+### I Was Sacrificed to a Vampire, But He Spoils Me Instead! Manga to End
+Wed, 23 Dec 2026 23:00:00 -0500 — https://www.animenewsnetwork.com/news/2026-12-23/i-was-sacrificed-to-a-vampire-but-he-spoils-me-instead-manga-to-end/.245141
 
-Staff also apologizes for being unclear on how earlier film is compilation of TV version
+First part of final chapter posted on Monday
 
-### From Far Away Anime's New Video Reveals 2nd Part's Theme Songs
-Wed, 23 Dec 2026 04:36:41 -0500 — https://www.animenewsnetwork.com/news/2026-12-23/from-far-away-anime-new-video-reveals-2nd-part-theme-songs/.245162
+### Hana Hasumi Launches Manga Adaptation of Takako Midori's Roze to Uso Novel
+Wed, 23 Dec 2026 22:00:00 -0500 — https://www.animenewsnetwork.com/news/2026-12-23/hana-hasumi-launches-manga-adaptation-of-takako-midori-roze-to-uso-novel/.245142
 
-ONE N' ONLY perform the new opening song "Light the Dark," CROWN HEAD perform new ending song "Hanarenaide"
+<cite>Roze to Uso ~Daikirai na Kishi-sama wo Techigai de Otoshiteshimaimashita~</cite> manga launched on Monday
 
 ## Crunchyroll News
 
 _Nothing in the last 48 hours._
 
 ## Anime Corner
+
+### Kadokawa Tests AI English Translations on Over 60,000 Manga Pages
+Thu, 24 Dec 2026 09:48:25 GMT — https://animecorner.me/kadokawa-mantra-english-manga-translations-kadocomi/
+
+KADOKAWA and Mantra are testing free AI-assisted English translations on KadoComi across more than 60,000 manga pages.
+
+### Lord of Mysteries Season 2 New Trailer, Visual and January 16 Premiere With Simultaneous English Dub Revealed
+Thu, 24 Dec 2026 08:07:59 GMT — https://animecorner.me/lord-of-mysteries-season-2-new-trailer-key-visual-january-16-premiere/
+
+Lord of Mysteries Season 2 premieres worldwide on January 16, 2027, with an English dub launching the same day overseas.
+
+### SEKIRO: NO DEFEAT Movie vs. TV Anime: What's Different and Which Should You Watch?
+Thu, 24 Dec 2026 07:11:27 GMT — https://animecorner.me/sekiro-no-defeat-movie-vs-tv-anime/
+
+The SEKIRO: NO DEFEAT movie was an edited version of the TV anime. Here's what's different and which version to watch in 2027.
+
+### MAPPA's Fall in Love, You False Angels Anime Confirms April 2027 Netflix Release, Reveals Christmas Visual
+Thu, 24 Dec 2026 05:58:15 GMT — https://animecorner.me/mappas-fall-in-love-you-false-angels-anime-confirms-april-2027-netflix-release-reveals-christmas-visual/
+
+Fall in Love, You False Angels anime revealed a new Christmas Illustration and confirmed an April 2027 premiere, streaming exclusively on Netflix worldwide.
+
+### MAPPA Highlights 13 of Its 2026 Animation Productions in Special Video Featuring Jujutsu Kaisen, Chainsaw Man, and Hell's Paradise
+Thu, 24 Dec 2026 00:23:13 GMT — https://animecorner.me/mappa-highlights-13-of-its-2026-animation-productions-in-special-video/
+
+MAPPA's annual showcase trailer highlights 13 animation productions from 2026, including JUJUTSU KAISEN, Chainsaw Man, Hell's Paradise, among others.
+
+### Isshiki-san Wants to Know About Love Anime Releases New Trailer Featuring Ending Theme Song
+Wed, 23 Dec 2026 22:53:36 GMT — https://animecorner.me/isshiki-san-wants-to-know-about-love-anime-releases-new-trailer-featuring-ending-theme-song/
+
+Isshiki-san Wants to Know About Love anime released a new trailer that features the&hellip;
+
+### Studio Trigger New Original Anime Movie in Development, Targets Global Audience
+Wed, 23 Dec 2026 20:44:40 GMT — https://animecorner.me/studio-trigger-new-original-anime-movie-in-development-targets-global-audience/
+
+Studio Trigger (Cyberpunk: Edgerunners, Kill la Kill, Delicious in Dungeon) has a new original&hellip;
 
 ### HIDIVE to Stream Parasyte Creator's HISTORIĒ Anime Starting on January 8
 Wed, 23 Dec 2026 18:51:55 GMT — https://animecorner.me/hidive-to-stream-parasyte-creators-historie-anime-starting-on-january-8/
@@ -93,42 +128,22 @@ Wed, 23 Dec 2026 14:43:47 GMT — https://animecorner.me/uoto-hallucination-meat
 
 Orb creator Uoto returns to Weekly Big Comic Spirits with Hallucination Meat, a manga about a chef in a world where cattle are extinct.
 
-### SEKIRO: NO DEFEAT TV Anime Reveals Main Trailer, Opening Song and January 6 Premiere
-Wed, 23 Dec 2026 10:22:23 GMT — https://animecorner.me/sekiro-no-defeat-tv-anime-reveals-main-trailer-opening-song-and-january-6-premiere/
-
-SEKIRO: NO DEFEAT TV anime has revealed its main trailer, confirming a January 6, 2027 premiere date and the opening theme song “KIN-GYO” by KITAMI.
-
-### Medalist Movie Reveals Main Trailer, Visual and Theme Song by Tatsuya Kitani
-Wed, 23 Dec 2026 10:06:07 GMT — https://animecorner.me/medalist-movie-reveals-main-trailer-visual-and-theme-song-by-tatsuya-kitani/
-
-The Medalist anime movie has revealed its main trailer and key visual, along with the announcement of its theme song by Tatsuya Kitani.
-
-### Bocchi the Rock Reveals New Hitori Gotoh Illustration for Final Limited-Edition Yamaha Guitar Sales Lottery
-Wed, 23 Dec 2026 07:51:47 GMT — https://animecorner.me/bocchi-the-rock-reveals-new-hitori-gotoh-illustration-for-final-limited-edition-yamaha-guitar-sales-lottery/
-
-Yamaha has announced another round of sales for its Bocchi the Rock! limited-edition electric&hellip;
-
-### Ikki Tousen: Archetype Advent Anime Announced for 2027 With 4 Episodes for Toutaku Arc
-Wed, 23 Dec 2026 07:06:32 GMT — https://animecorner.me/ikki-tousen-archetype-advent-anime-announced-for-2027-with-4-episodes-for-toutaku-arc/
-
-Ikki Tousen: Archetype Advent has been announced as a new TV anime set to premiere in 2027. A teaser visual and trailer were revealed.
-
-### TenSura Spin-Off Anime Clayman’s Revenge Reveals First Trailer, Key Visual and Voice Cast
-Wed, 23 Dec 2026 06:13:08 GMT — https://animecorner.me/tensura-spin-off-anime-claymans-revenge-reveals-first-trailer-key-visual-and-voice-cast/
-
-That Time I Got Reincarnated as a Slime: Clayman’s Revenge anime revealed its first full trailer and key visual, along with the main voice cast and release date.
-
-### TenSura Season 4 Reveals Full Release Schedule Until 2028, New Visual
-Wed, 23 Dec 2026 06:00:52 GMT — https://animecorner.me/tensura-season-4-reveals-full-release-schedule-until-2028-new-visual/
-
-That Time I Got Reincarnated as a Slime (TenSura) Season 4 revealed its full release schedule, with the third and fourth cours to consecutively from July 2027.
-
-### My Bias is Obsessed with Me Webtoon Gets TV Anime in April 2027, Reveals First Visual
-Tue, 22 Dec 2026 16:18:37 GMT — https://animecorner.me/my-bias-is-obsessed-with-me-webtoon-gets-tv-anime-in-april-2027-reveals-first-visual/
-
-My Bias is Obsessed with Me webtoon is officially getting a TV anime adaptation, set to premiere in April 2027.
-
 ## MyAnimeList News
+
+### Additional Cast Pair for Isekai Munchkin Announced
+Thu, 24 Dec 2026 02:43:58 -0800 — https://myanimelist.net/news/75089974?_location=rss
+
+The official website for the television anime adaptation of Yuu Shimizu and Makoto Aogiri s Isekai Munchkin: HP1 no Mama de Saikyou Saisoku Dungeon Kouryaku (Otherworldly Munchkin: Let s Speedrun the Dungeon with Only 1 HP!) manga announced an additional pair of cast on Thursday. The anime will premiere on January 8, 2027 at 12:30 a.m. on Tokyo MX, followed by Me-Television, MBS, and Gunma TV. Voice actors Makoto Furukawa (Tefuda ga Oome no Victoria) and Ruriko Aoki (Reiwa no Dara-san)...
+
+### Ma no Mono-tachi wa Kuwadateru Reveals Additional Cast, Staff, Teaser Promo for Spring 2027
+Thu, 24 Dec 2026 01:39:41 -0800 — https://myanimelist.net/news/75089757?_location=rss
+
+The official website of the Ma no Mono-tachi wa Kuwadateru (The Demons Are Planning Something Good!) television anime revealed additional cast, staff, and a teaser promotional video on Thursday. The anime series adapting Takuji Katou and Gashigashi s comedy ecchi manga will premiere in April 2027. Cast Hypnoeye: Hiroyuki Yoshino (Inazuma Eleven) Metamoworm: Shuuichirou Umeda (Hikaru ga Shinda Natsu) Shirley: Hikaru Tono (Make Heroine ga Oosugiru!) Staff Sub-character Design, Prop Design: J...
+
+### Gattai-shin Series Announces Second Installment for 2027
+Wed, 23 Dec 2026 14:12:16 -0800 — https://myanimelist.net/news/75087665?_location=rss
+
+Good Smile Company announced on Thursday that the second installment of its original mecha anime project, Gattai-shin Series (The God of Combined Series), is scheduled to premiere in 2027. The Gattai-shin Series is a Good Smile Company project launched to mark the company s 25th anniversary. Developed under its Mecha Smile hobby label, the project will feature a new combining robot anime and accompanying toys each year, with a different combining theme for each installment. The first insta...
 
 ### Kikansha no Mahou wa Tokubetsu desu Third Season in Production
 Wed, 23 Dec 2026 10:03:03 -0800 — https://myanimelist.net/news/75086311?_location=rss
@@ -165,24 +180,19 @@ Tue, 22 Dec 2026 07:56:48 -0800 — https://myanimelist.net/news/75081350?_locat
 
 The 12th and final episode of Tsuihou sareta Cheat Fuyo Majutsushi wa Kimama na Second Life wo Ouka suru. Ore wa Buki dake ja Naku, Arayuru Mono ni "Kyouka Point" wo Fuyo Dekiru shi, Ore no Ishi de Itsudemo Kouka wo Kaijo Dekiru kedo, Nokotta Hitotachi Daijoubu? (The Laid-Off Cheat-Granting Mage Enjoys a Second Lease on Life) ended with an announcement on Wednesday that a sequel anime adapting the Hangure Arc is in production. The official website also revealed a commemorative visual (...
 
-### Webtoon Not Your Typical Reincarnation Story Gets TV Anime
-Tue, 22 Dec 2026 02:29:20 -0800 — https://myanimelist.net/news/75080522?_location=rss
-
-Entertainment company Hike announced a television anime adaptation of Lemon Gaeguri and Ajin s Not Your Typical Reincarnation Story webtoon on Tuesday, revealing the main staff and a teaser visual (pictured). The anime will premiere under the Japanese title Yoku Aru Reijou Tensei dato Omotta noni on TV Asahi and BS Asahi. Staff Director: Chihiro Kumano (Otonari no Tenshi-sama ni Itsunomanika Dame Ningen ni Sareteita Ken 2) Series Composition: Ayumi Sekine (IDOLiSH7) Character Design: Eriko...
-
 ## Otaku USA
 
 _Nothing in the last 48 hours._
 
 ## Anime UK News
 
+### My Ex-Boyfriend Loves Boys’ Love Volume 2 Review
+Thu, 24 Dec 2026 10:00:36 +0000 — https://animeuknews.net/2026/12/my-ex-boyfriend-loves-boys-love-volume-2-review/
+
+Katakura and Momo have met again as adults (long after their high school relationship broke up) and now they’re going to see a 2.5D play together! But only as fellow fans… of course.
+
 ### The Relative Worlds Review
 Wed, 23 Dec 2026 10:00:54 +0000 — https://animeuknews.net/2026/12/the-relative-worlds-review/
 
 In one world he's a teenager with a crush on his childhood friend. In the other world he's a freedom fighter, and she's the evil queen he fights against. And these two worlds are going to collide.
-
-### Anime UK News Review of 2026 Anime UK News Review of 2026 Part 2: Manga, Manhwa and Light Novels
-Tue, 22 Dec 2026 10:00:41 +0000 — https://animeuknews.net/2026/12/anime-uk-news-review-of-2026-anime-uk-news-review-of-2026-part-2-manga-manhwa-and-light-novels/
-
-The writers at Anime UK News have been looking back over their favourite reads of 2026 and are here to recommend the titles that stood out – as well as recommending new titles to look out for in 2027!
 
