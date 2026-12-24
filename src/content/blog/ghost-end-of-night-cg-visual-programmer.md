@@ -17,7 +17,6 @@ artistView:
   misses:
     - "Transparency: nobody has said what Kezzardrix wrote, what it ran in, or whether the output was composited straight or corrected by hand afterwards. For a promo built entirely on one person's work, the description is thin."
     - "Art direction: the risk with written effects is uniformity — a procedural star field is evenly beautiful in a way a drawn one is not, and in a film about consciousness uploaded into a machine, evenness may read as the wrong kind of clean. No way to tell from a credit."
-draft: true
 ---
 
 Only Anime News Network has carried this so far. On 23 December a new clip from
