@@ -2054,5 +2054,10 @@
     "at": "2026-12-25T11:24:02.950Z",
     "facebookError": "1098893486828059/feed -> HTTP 400 Error validating access token: The session has been invalidated because the user changed their password or Facebook has changed the session for security reasons.",
     "bluesky": "at://did:plc:jphedra6dqvi3ylpnenvbsch/app.bsky.feed.post/3n5iibvzubz2p"
+  },
+  "capcom-qa-pragmata-feedback": {
+    "at": "2026-12-25T15:11:19.436Z",
+    "facebookError": "1098893486828059/feed -> HTTP 400 Error validating access token: The session has been invalidated because the user changed their password or Facebook has changed the session for security reasons.",
+    "bluesky": "at://did:plc:jphedra6dqvi3ylpnenvbsch/app.bsky.feed.post/3n5iuyd4bpy2j"
   }
 }
