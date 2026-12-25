@@ -1,6 +1,11 @@
-# Games — harvested 2026-12-24T19:40:13.945Z
+# Games — harvested 2026-12-25T11:47:36.879Z
 
 ## Eurogamer
+
+### What we'll be playing this festive period - "It is simply too interesting to ignore"
+Fri, 25 Dec 2026 08:00:00 +0000 — https://www.eurogamer.net/what-well-be-playing-this-festive-period-2026
+
+Hello and Merry Christmas, and welcome to a special edition of our regular feature where we say a bit about the games we've been playing! This time, though, we're marking the holidays with something a bit different. With a bit of time off to relax and unwind, we thought we'd ask the team about the games they hope to be playing: perfect for an annual comfort pick or something that's been on the to-play list all year. Read more
 
 ### What's the secret of Capcom's recent success? Good QA, company says - it's "a huge factor enabling Capcom to do what it's been able to do"
 Thu, 24 Dec 2026 12:41:10 +0000 — https://www.eurogamer.net/capcom-producer-praises-qa-team-secret-to-success
@@ -52,16 +57,6 @@ Wed, 23 Dec 2026 12:21:00 +0000 — https://www.eurogamer.net/ftc-sues-roblox-fo
 
 The US Federal Trade Commission (FTC), alongside the American states of Utah and Pennsylvania, are suing the Roblox Corporation for putting children at risk of online sexual predation, as well as deceiving users of safety and control features, and violating the privacy of children. Read more
 
-### Mortal Shell 2, one of the most brutal Soulslikes, reaches an "incredibly rewarding" sales milestone
-Wed, 23 Dec 2026 11:36:40 +0000 — https://www.eurogamer.net/mortal-shell-2-one-million-sales-major-update-2027
-
-Brutal action RPG Mortal Shell 2 has surpassed 1 million copies sold, publisher Playstack has announced. The game, released in August on PC, PS5 and Xbox Series X/S, achieved the sales milestone in four months. Read more
-
-### A midnight knock at the door turned Village in the Shade's idyllic farming into an unexpectedly thrilling nighttime horror adventure
-Wed, 23 Dec 2026 10:00:00 +0000 — https://www.eurogamer.net/village-in-the-shade-best-of-2026
-
-As 2026 draws to a close, Eurogamer is celebrating another stellar year of releases with a look at some of our favourite video game moments from the last 12 months. Today, Lottie is rudely awakened in the dead of night but delighted by where it all leads. Read more
-
 ## GamesIndustry.biz
 
 ### John and Brenda Romero on the games industry crisis | Best of 2026
@@ -74,16 +69,16 @@ Wed, 23 Dec 2026 13:06:30 +0000 — https://www.gamesindustry.biz/happy-holidays
 
 To follow on from our annual Year In Numbers , I wanted to share some more specific numbers from GamesIndustry.biz , as the team prepares to clock off for the rest of 2026. It's been a very busy year &ndash; my first full year in the role after joining in autumn last year &ndash; and one that myself and the team have spent striving to get closer to the industry and tell the most important stories within it. Read more
 
-### Do game subscription platforms owe developers more? | Opinion
-Wed, 23 Dec 2026 09:00:00 +0000 — https://www.gamesindustry.biz/do-game-subscription-platforms-owe-developers-more-opinion
-
-The role and influence of video game subscription services has become quite the industry talking point. Are services like PC Game Pass, PlayStation Network, and Apple Arcade and publisher portals like EA Play a win-win for studios, players, and platform holders alike? Or is their model now holding back wider industry success? And are they even sustainable? Last year saw Xbox significantly raise the price of all its Game Pass tiers ; a confident move at the time that has since been reversed , potentially following the backlash from subscribers. Read more
-
 ## VG247
 
 _Nothing in the last 48 hours._
 
 ## Push Square
+
+### Game of the Year: Best PS5 Open World Game of 2026
+Thu, 24 Dec 2026 20:00:00 GMT — https://www.pushsquare.com/features/game-of-the-year-best-ps5-open-world-game-of-2026
+
+Take a wild guess. Alongside our Game of the Year top 10 list and personal picks from the Push Square editorial team, we are recognising the best PS5 games of 2026 in select categories. Today is the turn of the best PS5 open world game of 2026 . Bronze Trophy: Assassin's Creed: Black Flag Resynced Read the full article on pushsquare.com
 
 ### Game of the Year: #8 - Marathon Shows Bungie Still Has the Sauce
 Thu, 24 Dec 2026 16:00:00 GMT — https://www.pushsquare.com/features/game-of-the-year-8-marathon-shows-bungie-still-has-the-sauce
@@ -140,22 +135,12 @@ Wed, 23 Dec 2026 17:00:00 GMT — https://www.pushsquare.com/news/2026/12/thank-
 
 Keep on truckin'. We're nearly a year and a half removed from the official announcement of PS5 ports for popular PC haulage sims, American Truck Simulator and Euro Truck Simulator 2 . Developer SCS Software has been somewhat quiet about these since then, although it has provided one or two updates on its progress. Well, today, the studio has opened up about these ports once more in an end-of-year message posted to social media: Read the full article on pushsquare.com
 
-### Game of the Year: #9 - Pragmata Proves Capcom s Winning Streak Doesn t Just Come from the Classics
-Wed, 23 Dec 2026 16:00:00 GMT — https://www.pushsquare.com/features/game-of-the-year-9-pragmata-proves-capcoms-winning-streak-doesnt-just-come-from-the-classics
-
-A Hugh-ge achievement. In what has been a barnstorming year for Capcom, Pragmata is, in some ways, its most impressive achievement of 2026. The vast majority of the games coming out of the Japanese publisher are all based within well-established series, like Resident Evil or Monster Hunter . However, with this sci-fi shooter, the company proved it doesn't have to lean on old favourites to keep its sterling track record going. Read the full article on pushsquare.com
-
 ## Game Developer
 
 ### GDC Side Quest - What Wordle and Connections Taught the New York Times about making Crossplay
 Thu, 24 Dec 2026 15:34:00 GMT — https://www.gamedeveloper.com/mobile/gdc-side-quest-what-wordle-and-connections-taught-the-new-york-times-about-making-crossplay
 
 From Wordle to Connections to Crossplay, the New York Times has made brain games a part of their media business.
-
-### Steam tightens rules around third-party events, eliminates Next Fest replacements
-Tue, 22 Dec 2026 23:45:57 GMT — https://www.gamedeveloper.com/business/steam-tightens-rules-around-third-party-events-and-eliminates-next-fest-replacements
-
-Valve's cancellation of the next Steam Next Fest does not mean they are opening the door for third-parties to simply run their own, the store owner says.
 
 ## VGC
 
@@ -169,69 +154,74 @@ Thu, 24 Dec 2026 12:24:52 +0000 — https://www.videogameschronicle.com/news/mer
 
 Look out for our 2027 features and regular Patreon videos… Source
 
-### Star Wars: KoTOR remake publisher Saber open to Mass Effect revival
-Wed, 23 Dec 2026 11:05:24 +0000 — https://www.videogameschronicle.com/news/star-wars-kotor-remake-publisher-saber-open-to-mass-effect-revival/
-
-Saber says it has internally discussed the possibility of working on Mass Effect… Source
-
-### Platinum boss has ‘no regrets’ over major departures, confirms Project GG ‘on hold’
-Wed, 23 Dec 2026 10:16:00 +0000 — https://www.videogameschronicle.com/news/platinum-boss-has-no-regrets-over-major-departures-confirms-project-gg-on-hold/
-
-Platinum's CEO says the company has shifted gears from ‘making games we wanted to make’… Source
-
 ## Polygon
 
-### What time are the Infinite Hours in Fortnite Infinite Season 1?
-Thu, 24 Dec 2026 19:25:13 GMT — https://www.polygon.com/fortnite-infinite-season-1-hours-start-time/
+### 10 'Avengers: Doomsday' Characters Who Already Have Perfect Magic Cards
+Fri, 25 Dec 2026 11:00:17 GMT — https://www.polygon.com/mtg-avengers-doomsday-best-magic-the-gathering-cards/
 
-Fortnite Infinite Season 1 sees the return of sprites and its weekly hourly events that boost the odds of sprite variants . For this season, they're called Infinite Hours . This week, on Saturday, Dec. 26 , Infinite variant sprites will appear more often in chests. Infinite variant sprites allow you to passively gain sprite dust while you're at a POI. Players will also start each game with three shockwaves.
+With Avengers: Doomsday finally in theaters, Marvel's biggest names are back at the center of every pop culture debate. Between ranking who stole the movie and spinning fresh timeline theories, there’s plenty to dissect in the wake of the MCU’s most divisive outing so far. If you want a break from rewatching the post-credits scenes for the seventh time, why not put some of your favorite Doomsday heroes and villains to the test through their Magic: The Gathering counterparts?
 
-### Is Die Hard a Christmas Movie? Streaming News
-Thu, 24 Dec 2026 19:19:18 GMT — https://www.polygon.com/bruce-willis-action-film-die-hard-leaving-hulu/
+### 3 Elite Shows To Watch on Netflix This Weekend
+Fri, 25 Dec 2026 10:57:17 GMT — https://www.polygon.com/best-shows-on-netflix-right-now/
 
-The holidays have long been a time for traditions, whether shared with friends or family. While some traditions are commonplace, others can spark debate. One such debate centers on what movies should be watched around the holidays — and what qualify as a Christmas film. There is none quite so controversial as a 1988 action film starring Bruce Willis, in what has become one of his most iconic roles.
+With the holiday season in full swing, the weekend might be a great time to unwind with a terrific series that’s bound to impress. Here are three exceptional shows you can watch on Netflix if you plan to stay in this weekend.
 
-### Overwatch Had Its Boldest Year in 2026 — Its Creators Explain How
-Thu, 24 Dec 2026 18:31:19 GMT — https://www.polygon.com/overwatch-2026-blizzard-interview-aaron-keller-alec-dawson/
+### Twilight might be the most underrated X-Men movies
+Fri, 25 Dec 2026 09:04:17 GMT — https://www.polygon.com/defense-of-twilight-x-men-vampires/
 
-Ten years into the life of Overwatch , Blizzard Entertainment managed to revitalize the hero shooter in new and unexpected ways. That included the surprising choice to release 10 new heroes in a single year — five of them all at once — and undo the notion that Overwatch 2 was a sequel to Overwatch . Blizzard removed the "2" from Overwatch 2 in February, a decision that somehow managed to feel like a step forward, not backward.
+When it comes to Cool Factor, let’s be honest: author Stephenie Meyer’s Twilight vampires are far from the top. They aren’t as bloodthirsty as Lestat De Lioncourt in Anne Rice’s Interview with the Vampire, nor do they look as cool in leather as Selene in Underworld . Worst of all, they sparkle, a trait that made them figures of ridicule for years after the first film was released in 2008. It’s hard to defend vampires that look like a child’s art project.
 
-### When HBO's New Harry Potter Series Officially Arrives on Christmas Day
-Thu, 24 Dec 2026 17:30:18 GMT — https://www.polygon.com/harry-potter-tv-series-hbo-release-date-time/
+### 8 Near-Perfect Sci-Fi Miniseries that Hook You in the First Episode
+Fri, 25 Dec 2026 09:04:17 GMT — https://www.polygon.com/8-sci-fi-miniseries-perfect-hook-first-episode/
 
-HBO's new Harry Potter TV series is finally here. Harry Potter and the Philosopher's Stone , a new live-action version of the seven-book fantasy series, arrives this week on HBO and HBO Max, giving Potterheads something new to enjoy on Christmas Day and through early 2027. The new Harry Potter series won't bring back many of the familiar faces from the Warner Bros. film series . It will instead feature an all-new cast of wizards, witches, and sorcerers, led by fresh faces Dominic McLaughlin as Harry Potter, Arabella Stanton as Hermione Granger, and Alastair Stout as Ron Weasley.
+Sci-fi stories are a dime a dozen, but very few sci-fi miniseries manage to make an unforgettable impact . This makes sense. Shows like The Expanse or Westworld need more space to flesh out their multi-season storylines. That said, some sci-fi miniseries accomplish a lot with less. Whether you’re looking for an action-packed show or one that is more philosophical in tone, these eight picks make for near-perfect viewing and can be watched in just a few days .
 
-### The Best Video Game Vampires of 2026, Ranked
-Thu, 24 Dec 2026 17:01:19 GMT — https://www.polygon.com/best-video-game-vampires-2026/
+### 7 Classic ‘Peanuts’ Comics That Capture Charles Schulz’s Sweetest Christmas Tradition
+Fri, 25 Dec 2026 09:01:17 GMT — https://www.polygon.com/peanuts-first-christmas-comic-charles-schulz/
 
-By that metric, 2026 has been bloody amazing (pun intended). Some of the biggest games of the year, like Fire Emblem: Fortune's Weave , include an interpretation of the iconic gothic monster, as do some of the most interesting indie titles you may have missed. Vampires themselves are as varied as this year's video game offerings, from hot to horrifying and everything in between. Here's our ranking of the best video game vampires of 2026.
+The 1965 TV special A Charlie Brown Christmas is required viewing for me every holiday season. I love that catchy music and all the silly little dancing that goes with it. I love Linus’ little sermon, even though I’m not even remotely religious. I also love everything to do with Charlie Brown's pathetic little tree, and I’m not too proud to admit that it gets me a bit teary when all the kids gather around it at the end.
 
-### The 25 Best PS5 Games in 2026
-Thu, 24 Dec 2026 16:28:09 GMT — https://www.polygon.com/best-ps5-playstation-5-games-dec-2026/
+### 3 Underrated Thrillers on Netflix That Are 10/10 Masterpieces
+Fri, 25 Dec 2026 07:00:17 GMT — https://www.polygon.com/3-thriller-masterpieces-netflix-watch-december-2026/
 
-That aside, the PS5's library has grown to the extent that there's a lot to sort through, and new and old PS5 owners will be wondering what to play. So here’s our living list of the best video games we’ve played on the platform — influenced by the personal tastes of the Polygon team — to be updated as more games come out.
+Few things scratch the entertainment itch better than a thriller . The genre is vast, ranging from psychological and domestic dramas to crime stories and mysteries with global repercussions. Still, while the films can vary widely in the topics they explore, most thrillers follow the same rules that make the genre one of the easiest to watch in the world. A good thriller, no matter the scale, tends to push characters to their limits with a ticking clock, clever misdirections, and high stakes.
 
-### 26 Years Later, ‘Avengers: Doomsday’ Finally Does James Marsden’s Cyclops Justice
-Thu, 24 Dec 2026 15:00:17 GMT — https://www.polygon.com/avengers-doomsday-james-marsden-cyclops/
+### Al Pacino’s 10/10 ’80s Gangster Thriller Is Leaving Streaming
+Fri, 25 Dec 2026 02:15:17 GMT — https://www.polygon.com/scarface-streaming-leaving-netflix-december-2026/
 
-Cyclops has never been the coolest X-Man . He tends to be eclipsed by characters like Gambit, with his accent and purple clothes, and Wolverine, with his claws and rebelliousness. While powerful, Scott Summers has always been a bit of a stick in the mud, patiently waiting for Professor Xavier’s instructions or for Jean to stop flirting with someone else. He’s also my favorite X-Man.
+Millions of people have spent the last month back in a world of crime, thanks to Grand Theft Auto 6 and its sun-baked, neon-soaked take on Florida. If that has you craving some classic gangster cinema, one of the genre's most influential movies is about to leave Netflix.
 
-### Where to find the Sotoyama Ski Resort in Forza Horizon 6
-Thu, 24 Dec 2026 14:48:59 GMT — https://www.polygon.com/forza-horizon-6-fh6-sotoyama-ski-resort-location-where-to-find/
+### Bloodborne 2 Is Never Happening But An Alternative Officially Releases Next Month
+Fri, 25 Dec 2026 02:00:17 GMT — https://www.polygon.com/prison-of-husks-fyi/
 
-The Sotoyama Ski Resort is one of the many landmarks in Forza Horizon 6 , as well as one of the Discovery locations in the Collection Journal.
+After years of dominance among action aficionados, the Soulslike genre lost a bit of momentum in 2026. Standout games like Nioh 3 and Mortal Shell 2 still gave players plenty of challenge, but this year was lacking that one ultra-tough action RPG that had everyone talking (and swearing) as more traditional action games came back into fashion. While that might not change in 2027 as FromSoftware itself prepares for an experimental year, there are still some Soulslikes on the horizon that could shake the genre up — and the most exciting one drops in just one month.
 
-### This is why Saros matters
-Thu, 24 Dec 2026 14:25:18 GMT — https://www.polygon.com/video/this-is-why-saros-matters/
+### 6 Magical Fantasy Masterpieces That Put 'Harry Potter' to Shame
+Fri, 25 Dec 2026 01:00:17 GMT — https://www.polygon.com/best-fantasy-books-like-harry-potter-magical-schools/
 
-Rahul Kohli talks about the complexity of POC antiheroes in games like Saros.
+J. K. Rowling’s Harry Potter series captured the imagination of a generation of young readers and inspired one hugely successful film series and a far weaker prequel trilogy. HBO is trying to recapture that magic with a new series launching on Dec. 25, using eight episodes to adapt the plot of Harry Potter and the Philosopher's Stone , which Chris Columbus condensed into a great two-and-a-half-hour movie in 2001.
 
-### Jumanji 3 star Alex Wolff is taking one of the oldest games of all time very seriously
-Thu, 24 Dec 2026 14:00:17 GMT — https://www.polygon.com/i-challenged-jumanjis-alex-wolff-to-chess/
+### Capcom Didn't Think Resident Evil Fans Wanted to See Leon Scared Anymore
+Fri, 25 Dec 2026 00:30:17 GMT — https://www.polygon.com/resident-evil-requiem-leon-kennedy-scared/
 
-Alex Wolff is best known for Hereditary , Oppenheimer , and The Naked Brothers Band . He is not, to my knowledge, particularly well known for playing chess. But when Polygon asked the star if we could talk about a video game he loves and plays for the video-game-themed Jumanji: Open World , he said: we gotta talk about chess. As a bad chess player, I was all in.
+Leon Kennedy has seen some things. Players have learned that when the going gets tough, Leon is the guy you want on the ground, dealing with whatever unfathomable nightmare the world has thrown at the general populace. If the Resident Evil universe has its Superman, in other words, his last name is Kennedy.
 
 ## PC Gamer
+
+### On Saturday, Path of Exile 2's Karui faction is set to unleash a 'weapon of mass corruption' on its foes
+Thu, 24 Dec 2026 22:17:16 +0000 — https://www.pcgamer.com/games/rpg/on-saturday-path-of-exile-2s-karui-faction-is-set-to-unleash-a-weapon-of-mass-corruption-on-its-foes/
+
+With Path of Exile 2's official launch on December 11 came a great war—one that pitted its three big factions against one another in a struggle for supremacy of the Atlas. Two weeks later, the developers have posted a cryptic announcement on their official site, warning that the losing faction, the Karui, have turned to other means of victory and intend to unleash a weapon of mass corruption this Saturday. Path of Exile 2 and its predecessor are refreshed every four months or so with a new league. Each league features a hard reset of everyone's character and the economy, and features new content. The league for PoE2's 1.0 release is called Conquerors of Wraeclast, where players can gather armies and build castles in what is otherwise a loot-driven ARPG. Each player selects from three factions and can battle with other players for control over castles, which grant benefits like lucrative hunting grounds and rarity bonuses for loot drops. Two of the factions, the Ezomytes and the Marraketh, have been vying for supremacy. The Ezomytes are a kind of medieval European send-up with misty moors, swordsmen and archers, and some gloomy undead troops. The Marraketh are a desert people, whose armies include javelineers and snake people. The third faction, the Karui, are loosely based on the Māori people (the developer, Grinding Gear Games, is based in New Zealand). Unfortunately for them, they've been lingering in a distant third place, having as few as 11% of the castles at times. Howe
+
+### Fable 4 devs support 'players who just want to break shit' because it's 'inherently funny': 'It's like taking away the swimming pool steps from your Sims'
+Thu, 24 Dec 2026 22:02:10 +0000 — https://www.pcgamer.com/games/rpg/fable-4-devs-support-players-who-just-want-to-break-shit-because-its-inherently-funny-its-like-taking-away-the-swimming-pool-steps-from-your-sims/
+
+Every day it's getting a little easier to understand what Fable 4 is going to look like when it's finally out in February. For the most part, it's going to be a full-on reboot, with systems that carry some of the original series' ideas forward but have been massaged to fit in a modern game, like the morality system . According to a Game Informer interview with Playground Games co-founder and general manager Ralph Fulton, Fable 4 will also be a game for players who "just want to break shit." Speaking about the open-endedness of the romance system, Fulton says the team researched what players want out of Fable and found that many of them want a game that simply presents them with tons of interconnected systems made to be twisted however they see fit. For them, he says, it's like "playing with levers and sliders and toys," to see what happens. "It's like taking away the swimming pool steps from your Sims." He also points out something that I fully agree with when it comes to wreaking this kind of chaos in a game: it's funny , "inherently funny," he says. Subverting what feels like a game designer wants you to do can be as satisfying as pulling off a good prank, especially in big budget games that are meant to be palatable to as many people as possible. Fulton describes Fable 4 as a game where at least some of the humor will come from how you disobey the rules of its world. I imagine this is why you can just reset your reputation with townsfolk by paying a town crier to change yo
+
+### Knights of the Old Republic Remake took 5 years to resurface because it 'was too big' for its original devs, Saber CEO says
+Thu, 24 Dec 2026 21:55:31 +0000 — https://www.pcgamer.com/games/rpg/knights-of-the-old-republic-remake-took-5-years-to-resurface-because-it-was-too-big-for-its-original-devs-saber-ceo-says/
+
+After The Game Awards trailer , Star Wars: Knights of the Old Republic Remake finally seems like a real videogame that will come out. At the very least, people involved with it are actually able to talk about it, which is a good sign. It hasn't always looked this promising: Bloomberg reported in 2022 that the studio heads of Aspyr, the developer originally in charge of it, were so unimpressed with a demo of it that they decided to delay it indefinitely. A few months later, the CEO of Saber Interactive, also under Embracer at the time, assigned it to Mad Head Studios (now Saber Serbia). Saber's CEO, Matt Karch, spoke to Game File to shed some light on what was going on before the game resurfaced earlier this month. According to Karch, who says he has "nothing but love" for Aspyr, but that KOTOR Remake "was too big for their internal capabilities" and "they were hitting a wall." Karch says Mad Head's passion for Star Wars and convenient location convinced him it was the right choice. Now that it has an impressive new trailer, Karch is calling it "the biggest remake ever," and told Game File "it's by far the most expensive game Saber's ever made." Judging from the trailer and comments from the game's directors, I think I can see why. The scope seems much bigger than you'd expect. Old voice actors are back, the player character will actually talk, it won't be a word-for-word retelling of the story, and its combat won't abide by D&D rules . It sounds like it might be closer to a W
 
 ### Fortnite players get another $48 million in refunds from the US government
 Thu, 24 Dec 2026 19:33:04 +0000 — https://www.pcgamer.com/games/battle-royale/fortnite-players-get-another-usd48-million-in-refunds-from-the-us-government/
@@ -278,26 +268,16 @@ Thu, 24 Dec 2026 01:58:48 +0000 — https://www.pcgamer.com/games/fps/system-sho
 
 It's never struck me before how odd the hybrids in System Shock 2 look when they fire their shotguns. They hold them one-handed at shoulder height like they're weightless. Maybe because the guns are modeled as part of their arms, or the way they step back with the recoil, or the fact they're hosts for alien parasites meant I just didn't notice. But now, thanks to Josh Randall, I do notice. In a recent interview with Nightdive to discuss another Looking Glass classic, Thief: The Dark Project, on which Randall was producer, the topic came up. I hadn't even realized games from 1998 were using motion-capture for 3D characters, but as Randall explains, they had a single session with a single actor to record mocap for both Thief and System Shock 2. No wonder it was a struggle. "We either forgot to record shooting animations or we didn't shoot enough shooting animations," Randall explains. "So that's why you see in System Shock 2 the guys shoot like this, they're holding their gun [mimes holding a gun up high], which was really the mocap for a sword—a Thief guard walking around like, 'Who goes there?' But then they're like, 'What if we just change his hand, and put it kind of like that?' And that's how we made games back then." It was only through luck that Looking Glass even had access to mocap. "Somehow we actually found a motion-capture studio that was in Cambridge, within walking distance of Looking Glass's offices," Randall says. "We walked down the train tracks to go there. Th
 
-### Lego Incredibles game delisted from Steam in the middle of a 95% off sale
-Wed, 23 Dec 2026 23:59:30 +0000 — https://www.pcgamer.com/software/platforms/lego-incredibles-game-delisted-from-steam-in-the-middle-of-a-95-percent-off-sale/
-
-It's annoying enough that licensed games get delisted when the licence runs out, but even more so when it happens without warning. Lego: The Incredibles, a 2018 adaptation of both Incredibles movies, is no longer available on Steam or other storefronts. (Though existing owners can of course still download and play it.) Before its delisting, Lego: The Incredibles was on sale for 95% off as part of the Steam Winter Sale, which ends on January 4. If you were waiting to pull the trigger on completing your collection of Lego games until then, well, good luck finding keys from a third-party reseller, I guess. If this is sounding familiar to you, that's because Lego's Lord of the Rings and Hobbit games were both previously delisted without warning, though they returned to Steam in 2020. So maybe Lego: The Incredibles will be back on sale in time for Incredibles 3 to come out in 2028. Other Lego games have been delisted in the past, though typically it's been those with online multiplayer like Lego Universe, Lego Minifigures Online, and kart racer Lego 2K Drive, which went offline just this year . At least that time they gave everyone a heads-up in advance. Best laptop games : Low-spec life Best Steam Deck games : Handheld must-haves Best browser games : No install needed Best indie games : Independent excellence Best co-op games : Better together ]]>
-
-### Brotato suspends Steam Workshop support because of malicious mods being made with AI: 'We feared for the safety of Brotato modded players'
-Wed, 23 Dec 2026 19:48:39 +0000 — https://www.pcgamer.com/software/ai/brotato-suspends-steam-workshop-support-because-of-malicious-mods-being-made-with-ai-we-feared-for-the-safety-of-brotato-modded-players/
-
-Released in 2023, Brotato is a hit top-down arena shooter in which you play a bipedal spud packing serious heat. It holds an "overwhelmingly positive" rating on Steam across more than 117,000 user reviews, and despite being more than three years old it consistently puts up five-figure concurrent player counts on the platform. It also has what appears to be a pretty active Steam Workshop —but that's now been "temporarily suspended" because of what developer Evil Empire called "the rise of malicious mods posted by ill-intent users." "In our day and age, with the rise of AI facilitating the creation of such mods, the amount of malicious mods posted each day reached a critical point where we feared for the safety of Brotato modded players," the studio wrote . "That is why Valve, being aware of our multiple reports on virus mods, took the decision to temporarily suspend new additions to the workshop." That suggests it was actually Valve's call to suspend the Brotato workshop, but it will be up to Evil Empire to clean up the mess and bring it back. The studio said that going forward, mods will require approval from developers to ensure they're safe before they can be downloaded—but with the holidays upon us, Evil Empire is taking a break, and so there will be no new mods or updates (aside from basic stuff like names, descriptions, and images) until they're back. "We are truly sorry for the modding community who has to suffer because of the actions of a few people. But as we exchang
-
-### Team Cherry delivers for the holidays: A new Silksong expansion is coming next year
-Wed, 23 Dec 2026 18:29:09 +0000 — https://www.pcgamer.com/games/action/team-cherry-delivers-for-the-holidays-a-new-silksong-expansion-is-coming-next-year/
-
-Less than two weeks after the release of the first Hollow Knight: Silksong expansion Sea of Sorrow , Team Cherry has announced that the second one is in the works and expected to be out in 2027, free for all players. "The sleeping blades have woken, and they’re bringing with them all the exciting stuff you’d expect—new lethal boss fights, new tools to expand your arsenal, awesome new music from Chris, and more!" Team Cherry revealed on its website . "Leading the deadly unit is a very important character in the Hollow Knight universe: Steel Assassin Sharpe—a Kickstarter backer character originally conceived by Jaspal Boodram. Sharpe’s squad, and the whole Steelslayer adventure, will be descending on Pharloom in 2027, free for all players!" A new Silksong expansion is going to have a lot of people here at PC Gamer very excited, and that's also very true of everyone else: Just 12 hours after the Steelslayer video was posted to YouTube, it attracted more than 3.1 million views and 248,000 likes. That's hype , baby. The new expansion is the big deal in this update, but the Sea of Sorrow expansion didn't go ignored. A small patch that went live on PC yesterday will "resolve a few niggling issues and should provide a more consistent experience for most players," Team Cherry said, adding that the update should arrive on consoles in early 2027. The studio also shared the full Sea of Sorrow soundtrack, composed by Christopher Larkin, which is now up on YouTube. It's pretty ace! The upd
-
 ## GameSpot
 
 _Nothing in the last 48 hours._
 
 ## Rock Paper Shotgun
+
+### The first RPS Christmas Cracker 2026
+Fri, 25 Dec 2026 10:00:00 +0000 — https://www.rockpapershotgun.com/the-first-rps-christmas-cracker-2026
+
+In this strange twilight. 'twixt Yuletide and the next star voyage, the RPS treehouse hurriedly conspires. Quills scratch and parchments spill as its panicked denizens roll up their explosive-laced gambits: Christmas Crackers. This year's last, desperate chance to be funny. Time to enjoy your lovely joke! Read more
 
 ### Mortal Shell 2 is a crushing action-RPG triumph, and our favourite game of 2026
 Thu, 24 Dec 2026 12:00:00 +0000 — https://www.rockpapershotgun.com/mortal-shell-2-is-a-crushing-action-rpg-triumph-and-our-favourite-game-of-2026
@@ -313,19 +293,4 @@ Way back around 2010, I was at a roundtable discussion with another six or seven
 Wed, 23 Dec 2026 12:00:30 +0000 — https://www.rockpapershotgun.com/the-blood-of-dawnwalkers-volatile-intricate-vampire-realm-helped-make-it-one-of-2026s-most-malleable-rpgs
 
 Egads. More vampires ? And this time you're feeling the thirst yourself: a craving for hot, sweet vein juice, with a strength matched only by your desire to go pick up mum and dad from their unplanned dungeon holiday. Best be quick about it, though. You've only got 30 days. It's The Blood of Dawnwalker ! Read more
-
-### Hollow Knight: Silksong's next expansion Steelslayer sees Hornet hunted by mysterious assassins
-Wed, 23 Dec 2026 11:17:20 +0000 — https://www.rockpapershotgun.com/hollow-knight-silksongs-next-expansion-steelslayer-sees-hornet-hunted-by-mysterious-assassins
-
-Hollow Knight: Silksong is still damp from its recent, rather enjoyable paddle in the Sea of Sorrow expansion , but devs Team Cherry have just revealed the next one: Steelslayer . Promising "lethal boss fights, new tools to expand your arsenal, awesome new music from Chris [Larkin]," and more besides, it's releasing next year and will - like Sea of Sorrow - cost nada. Read more
-
-### Ryn: And the Thread of Life is a metroidvania wearing the skin of a PS2 platformer, and once some loose ends are tied up, it might be a good combo of the two
-Tue, 22 Dec 2026 22:51:00 +0000 — https://www.rockpapershotgun.com/ryn-and-the-thread-of-life-is-a-metroidvania-wearing-the-skin-of-a-ps2-platformer-and-once-some-loose-ends-are-tied-up-it-might-be-a-good-combo-of-the-two
-
-There are few things I'm a mark for, but one of them is most definitely when a game reminds of my childhood PS2 games of yore that's Chappie style. Today's edition of that belongs to Ryn: And the Thread of Life, which on its surface looks like a blend between the likes of Kingdom Hearts , Jak and Daxter and Sly Cooper, but underneath is actually a metroidvania . Read more
-
-### Schnudergoof is a beautifully incomprehensible collage of Y2K notebook drawings and the early internet viewed through the lens of a phone with demonic secrets
-Tue, 22 Dec 2026 21:29:00 +0000 — https://www.rockpapershotgun.com/schnudergoof-is-a-beautifully-incomprehensible-collage-of-y2k-notebook-drawings-and-the-early-internet-viewed-through-the-lens-of-a-phone-with-demonic-secrets
-
-There's a particular flavour of the internet that some of the oldheads reading this might be familiar with, but one that will be utterly mysterious to younger readers. It was that 2000s era of the internet, where it was becoming a lot more ubiquitous in the home, and teenagers would be warned by their parents not to talk to strangers and login to their favourite Sonic the Hedgehog forum and do it anyway. That's sort of what Schnudergoof is about, if it were also about finding a phone full of demonic secrets and being tasked with eating god. Read more
 

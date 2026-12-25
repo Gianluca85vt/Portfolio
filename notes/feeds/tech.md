@@ -1,6 +1,11 @@
-# Tech — harvested 2026-12-24T19:40:13.945Z
+# Tech — harvested 2026-12-25T11:47:36.879Z
 
 ## Ars Technica
+
+### My smoke alarm expired like a carton of milk—your holiday gadgets don’t have to
+Fri, 25 Dec 2026 11:00:28 +0000 — https://arstechnica.com/gadgets/2026/12/my-smoke-alarm-expired-like-a-carton-of-milk-your-holiday-gadgets-dont-have-to/
+
+This holiday season, many of us will buy electronics for the people we love. Before you do, let me tell you about my smoke alarm. In September, my smoke alarm announced through its speaker that it was about to expire. I had never thought about a smoke alarm perishing like a carton of milk. The alarm was a Google Nest Protect, and Google explains that its carbon monoxide sensor wears out . To meet certification standards, the whole device must be replaced 10 years after it was made. Google recommends a US$120 replacement. So, I took the alarm apart. Inside were two circuit boards with a processor and a wireless radio, a speaker, a smoke chamber, a battery tray and a sturdy plastic shell, all in working order. Only the carbon monoxide sensor had reached the end of its life. Read full article Comments ]]>
 
 ### Celebrate nature s wild and wacky creatures with Animal Oddballs
 Thu, 24 Dec 2026 18:44:38 +0000 — https://arstechnica.com/science/2026/12/celebrate-natures-wild-and-wacky-creatures-with-animal-oddballs/
@@ -57,11 +62,6 @@ Wed, 23 Dec 2026 17:20:38 +0000 — https://arstechnica.com/gadgets/2026/12/roku
 
 Roku OS is encouraging users to start streaming some of Fox’s apps, including Fox Nation and Fox One. Some users over the past month have reported seeing the streaming operating system recommend Fox-owned apps. This includes promotions for free trials for Fox Nation and Fox One alongside the “Top Picks for You,” section of Roku OS' home screen, Cord Cutters News reported this week. The changes come after Fox closed its $22 billion acquisition of Fox in November. They also raise questions about whether it's appropriate to serve ads, from a parent company or otherwise, in a menu section that users might reasonably interpret as being personalized recommendations based on content they previously enjoyed. Read full article Comments ]]>
 
-### US AI regulations, from principles to (a lack of) actions
-Wed, 23 Dec 2026 16:01:07 +0000 — https://arstechnica.com/ai/2026/12/ars-live-from-an-ai-bill-of-rights-to-state-level-action/
-
-Should the US regulate artificial intelligence software? And if so, to what end? It's a question deeply tied to national politics right now, as the Trump administration's anti-regulatory approach is running headlong into a new Congress demanding accountability. Meanwhile, states are trying to make up for the lack of federal action, and the Nvidia scandal continues to dominate the news. It didn't have to be like this, and we don't even have to look to the EU for an alternative approach. During the Biden administration, the White House provided a roadmap for an AI Bill of Rights and later issued executive orders shaped by that document. Even though the Trump administration disavowed this approach, the document remains influential. To better understand the motivations behind it and how the landscape has changed since, we were lucky to have Dr. Alondra Nelson of the Institute for Advanced Study appear as a guest for a recent Ars Live discussion. Nelson served as acting director of the White House's Office of Science and Technology Policy during the Biden administration and has remained active in debates about AI and its regulation since. Read full article Comments ]]>
-
 ## The Verge
 
 ### Rabbit R1 gets a ‘rebirth’ with OS3 software overhaul
@@ -116,6 +116,31 @@ A Tesla Cybercab drove itself to real estate agent Matt Holm's home in Austin, T
 
 ## Tom's Hardware
 
+### Microsoft paywalls Notepad's seven AI tools and Paint's Image Creator — plans start at $9.99 per month while Generative Erase stays free
+Fri, 25 Dec 2026 11:30:00 +0000 — https://www.tomshardware.com/software/windows/microsoft-paywalls-notepads-seven-ai-tools-and-paints-image-creator-plans-start-at-usd9-99-per-month-while-generative-erase-stays-free
+
+Windows is one of the three well-recognized desktop operating systems alongside iOS and various flavors of Linux, but Microsoft doesn't plan to rest on its laurels, even if that means innovation shoves more Copilot, GenAI, and subscription pricing down our throats. Paint and Notepad seem to be the newest victims of these so-called upgrades. Windows 11 26H2 (Build 26300.10253) is pushing users to authenticate and subscribe to Microsoft 365 for access to AI image generation in Paint, and all seven AI-powered writing assists in Notepad. Windows 11 just celebrated its fifth anniversary in October, and until now, all the features in Notepad and Microsoft Paint were free to use. Since February 2025, you need to sign in with a Microsoft account to access the newer GenAI tools. The integrations run deep in Notepad, with keyboard shortcuts like Ctrl + D to Rewrite, Ctrl + M to Summarize, and Ctrl +Q to Write already assigned to these new tools. Now, Windows Latest reports that Notepad is telling signed-in users, "To use this feature, you need AI credits, which are included in a Microsoft 365 Personal or Family subscription." The change was noted on a Lenovo Legion 5 Pro and a free-tier Microsoft account. The Personal plan costs $9.99 per month, or $99.99 per year, billed annually, while the Family plan for up to six people with five signed-in devices each would cost $12.99 a month or $129.99 a year billed annually, with a month's free usage thrown in. The Pro plan takes a big leap up 
+
+### Nvidia AI chips hit glut in the wake of fresh US government restrictions — used market shocked with fewer customers to buy servers
+Thu, 24 Dec 2026 21:30:00 +0000 — https://www.tomshardware.com/pc-components/gpus/nvidia-ai-chips-hit-glut-in-the-wake-of-fresh-us-government-restrictions-used-market-shocked-with-fewer-customers-to-buy-servers
+
+Nvidia CEO Jensen Huang's affair with an alleged Chinese spy has spawned a fresh wave of restrictions in place to limit Chinese firms' access to the company's chips. These new directives limit the export of chips from the US, even through intermediaries and brokers, to serve companies operating in China. These restrictions have sent the emerging market for used GPUs reeling, with several resellers stuck with chips and nowhere to export them legally. The weekend before Christmas, the US Senate passed five-act legislation last week preventing NVIDIA Blackwell GPUs and AMD chips from landing in Chinese hands, with hopes to stem the flow of AI models, GPUs, and chipmaking tools. Earlier this week, Congress passed that three-bill package unanimously, imposing additional export controls on China's access to AI hardware and production tech developed in the US. Exporters who held chips suddenly don't have t big-ticket spot buyers who can complete these purchases. Even leading AI chip reseller marketplaces like Los Angeles-based GPU Mart are witnessing sellers sitting on "ready to ship" servers crammed with Nvidia chips or space to put GPUs in "air-cooled" datacenters. In conversation with the Guardian , GPU Mart founder Jack Duhamel said, "What we're seeing is there's a supply shock." He also reiterated that the market is dynamic and rapidly evolving. Though Duhamel reportedly vets sellers before they list their chips, there's a thriving market of unverified sellers on more open plat
+
+### AI tech companies now seek up to 7-year long-term memory supply agreements, report says — customers from mobile, automotive industries also locking down multi-year contracts to secure memory chips
+Thu, 24 Dec 2026 21:00:00 +0000 — https://www.tomshardware.com/tech-industry/semiconductors/ai-tech-companies-now-seek-up-to-7-year-long-term-memory-supply-agreements-report-says-customers-from-mobile-automotive-industries-also-locking-down-multi-year-contracts-to-secure-memory-chips
+
+Several AI tech companies have reportedly sought out seven-year agreements or requested two-year extensions for their existing five-year contracts with chip suppliers. According to Digitimes , multiple companies have asked Samsung and SK hynix for extensions with annual renewals, with some even looking for 10-year contracts. Despite news that DRAM supply could improve next year , it seems that tech firms want to secure a stable memory supply and avoid delays to data center projects brought on by the lack of memory chips. Automotive firms and mobile phone manufacturers are also pushing for long-term agreements after the memory shortage has impacted carmakers and forced a few smartphone OEMs to consider switching to used RAM modules on some models. Both Samsung and SK hynix have reported signed long-term agreements (LTA), with the former saying it has already signed with 10 major customers and is negotiating with another 10, while the latter says that it has already secured agreements with 14 clients covering more than half of its production capacity for 2027 and 2028. Micron, which said it does not have any strategic customer agreements (SCAs) with China-based customers , also announced 29 SCAs at the end of the first quarter of FY27, with financial commitments and other sales agreements reaching $41 billion. Micron’s SCAs come with price floors and ceilings, which help it maintain profitability in case of downturns but won’t allow the company to maximize profits when demand s
+
+### Buyer opens used MSI GTX 1650 to find double-sided tape ‘cooling’ the VRAM chips — uneven strips sit atop leftover thermal pad material
+Thu, 24 Dec 2026 20:30:00 +0000 — https://www.tomshardware.com/pc-components/gpus/used-msi-geforce-gtx-1650-teardown-uncovers-double-sided-tape-cooling-the-vram-uneven-strips-sit-atop-worn-thermal-pads
+
+A Redditor opened a second-hand MSI GeForce GTX 1650 Ventus graphics card to replace its thermal paste and discovered double-sided tape on the VRAM, calling it a “1 in a million thing.” The shared photographs show strips of tape on the heatsink where the memory chips touch it, and they appear to be on top of the thermal pad material. A graphics card’s heatsink cools the die and the memory chips. While it is normal that thermal paste is used on the die, the memory chips have thermal pads to fill the small gaps between them and the heatsink to help with heat dissipation . In the photographs, the die’s thermal paste mark looks normal. However, there are two taped areas that align with the graphics card’s four memory chips, two on each side. One is a yellow strip with outlines of two memory chips pressed into it, while the other is a yellow strip that is partially covered by a glossy brown one, which has a chip outline. A close-up reveals a thick, uneven chunk of gray material under the two strips. It appears to be a thermal pad with tape laid over it. The tape may have been added to pad out worn thermal pads that no longer touched the chips. Double Tape as Thermal Pads for Cooling VRAM from r/pcmasterrace We measure thermal conductivity in watts per meter-kelvin (W/mK), which tells us how easily heat passes through a material. Logically, the higher the value, the better the thermal conductivity. 3M rates its VHB 5952 double-sided foam tape at 0.05 W/mK. In contrast, a thermal pa
+
+### Brand-new Android handhelds ship with up to 60% storage wear, pointing to reused flash in new devices — FlashScope flags Samsung UFS chips from 2021 and 2022
+Thu, 24 Dec 2026 20:00:00 +0000 — https://www.tomshardware.com/video-games/handheld-gaming/brand-new-android-handhelds-report-up-to-60-percent-flash-wear-pointing-to-used-flash-in-new-devices-flashscope-flags-samsung-ufs-chips-from-2021-and-2022-in-anbernic-and-mangmi-devices
+
+Users in the retro gaming handheld community have discovered some rather suspicious storage health readings in their new devices, raising questions about whether Anbernic and Mangmi may be reusing old NAND flash in their products. Posting on /r/SBCGaming, folks have collected reports from a handful of devices, and the data looks very much as if these vendors are selling new devices with not-exactly-new storage. To be clear, we're talking about Android-based emulation handhelds here, not x86 gaming PCs like the ASUS ROG Ally or Steam Deck. If you weren't aware, there's a whole ecosystem of devices below those (in terms of price point), most of which are based on older smartphone hardware and run Android. They're not meant to play the latest PC games the way a ROG XBOX Ally X20 can ; they're meant for emulation of older game systems. Discussion from r/SBCGaming The discovery of the dubious memory originated with an owner of Anbernic's RG DDS, who used the FlashScope utility to examine the device's UFS storage health. The tool reported that its 256GB Samsung UFS chip, which was manufactured in November 2022, had already consumed 40–50% of its estimated lifetime. Another user subsequently reported 50–60% wear on an Anbernic RG476H, where its Samsung UFS 2.2 storage was manufactured in April 2021. There's at least one report of a non-Anbernic device with this curious quirk, too; Mangmi's similar Air Y Pro has at least one instance of a FlashScope reading between 30% and 50%, depen
+
 ### Microsoft to bring native NVMe driver to Windows 11, dramatically improving SSD performance and reducing CPU usage — new driver ships alongside improvements for psuedo-SLC drives to Windows Insiders
 Thu, 24 Dec 2026 16:43:48 +0000 — https://www.tomshardware.com/pc-components/ssds/microsoft-to-bring-native-nvme-driver-to-windows-11-dramatically-improving-ssd-performance-and-reducing-cpu-usage-new-driver-ships-alongside-improvements-for-slc-drives-to-windows-insiders
 
@@ -151,32 +176,42 @@ Thu, 24 Dec 2026 14:20:00 +0000 — https://www.tomshardware.com/pc-components/d
 
 Samsung and SK hynix shared two pathways past today’s DRAM limitations at the IEDM conference last week: one method stacks cells 16 tiers high, and the other drops the capacitor completely, being able to hold a bit for a relatively long 170 seconds, tested at 85 degrees Celsius. While the first relies on stacking cells within one chip, rather than stacking chips like HBM, it still relies on a capacitor for storage — the transistor is a switch to keep the charge in — while the alternative approach is to have the transistor store the bit itself. The issue is that the traditional approach of getting more memory out of a wafer by simply shrinking the cell is hitting its limits. Samsung says the yearly cut in cell area has gone from around 19.6% to just 9.3%. SK hynix appears to agree and calls the capacitor the biggest challenge in shrinking DRAM; as it stands, that component is under 20nm wide and more than 60 times as tall, an extreme aspect ratio. Each design provides a solution: Samsung adds more layers; SK hynix avoids the part that is difficult to scale. Every DRAM cell has a transistor, the switch that lets the bit in or out, which normally is built into the chip’s silicon, so stray charge drains away. Samsung’s new transistor is a thin, flat sheet, with the gate wrapped around it, while SK hynix has an upright pillar less than 10nm across; in both cases, it’s cut off from the silicon, preventing drainage. The electric charge, now trapped inside, is a problem for Samsung’s
 
-### Annoyed by Gigabyte's automatic OLED monitor dimming, modder fixes feature with a one-byte AI firmware mod
-Thu, 24 Dec 2026 14:10:00 +0000 — https://www.tomshardware.com/monitors/gaming-monitors/annoyed-by-gigabytes-automatic-oled-monitor-dimming-modder-fixes-feature-with-a-one-byte-ai-firmware-mod-unlocks-static-control-though-bricking-and-burn-in-risks-remain
-
-A custom firmware for Gigabyte's MO27Q28G OLED gaming monitor addresses an annoying screen brightness dimming issue. A modder used AI to optimize their monitor’s firmware to unlock the Static Control feature, which automatically reduces screen brightness under certain conditions. Similar to other OLED protection features, Static Control helps reduce the risk of OLED burn-in and image retention. However, it can also cause unwanted dimming, even when a user is actively working or playing a game. The user claims that the problem became noticeable while playing Path of Exile 2 , where the game's dark early-game environment caused the monitor to gradually reduce its brightness. The issue was also noticeable when viewing content with consistently low brightness for extended periods, including movies, dark-mode websites and software, and even while coding. I made a custom firmware for Gigabyte MO27Q28G that allows edit of the Static Control setting, based on Firmware F06 from r/OLED_Gaming The stock firmware on the MO27Q28G OLED gaming monitor has Static Control permanently enabled and greyed out, preventing users from changing it via the monitor’s on-screen menus. The modder investigated the firmware using AI (Claude Opus 5.5) and made a small modification by changing just one byte in the firmware to remove the restriction on the Static Control setting. This change reportedly helped in eliminating unwanted dimming during gaming while everything else in the firmware was left unchang
-
-### AMD’s decade+ old Piledriver and Excavator CPUs get up to 6.5X performance boosts after AI uncovers code compiler optimizations
-Thu, 24 Dec 2026 13:50:00 +0000 — https://www.tomshardware.com/pc-components/cpus/amds-decade-old-piledriver-and-excavator-cpus-get-up-to-6-5x-performance-boosts-after-ai-uncovers-code-compiler-optimizations-pending-ai-assisted-gcc-patches-fix-four-missed-optimizations
-
-An open source developer has revealed patches for the GCC compiler that can provide a very healthy processing performance boost for those still using AMD’s decade+ old Bulldozer family CPUs. Laurent Wandrebeck posted his findings on the GCC mailing list , and his tests showed Bulldozer family CPUs with up to 6.5X performance uplifts compared to unpatched compiler results. An AI assistant helped unearth these optimizations. Wandrebeck’s series of pending GCC patches fixes “four missed or harmful optimizations when tuning for AMD family 15h.” The four patches, CPU family version tuning, changes, and results are tabulated below in full from the source material: Wandrebeck’s series of pending GCC patches, applied changes, and results Patch Tuning Change Result 1/4 bdver4 No gather vectorization 1.47× (-O2), 1.93×-2.00× (-O3), 38-case suite 2/4 bdver Vector FP reassociation width 2 TSVC reductions up to 2.2×, Durbin 20-33% 3/4 bdver2 Split aligned 256-bit stores Store loops 3.1×-5.4×, YMM spills 2.7×-3.2× 4/4 bdver2 Masked-store loops rejected by the vector cost model TSVC vif 6.5×, geometric mean −10% (-fno-trapping-math) For reference, Bulldozer (2011) is bdver1, Piledriver (2012) is bdver2, Steamroller (2014) is bdver3, and Excavator (2015) is bdver4. Thus, Wandrebeck’s GCC patches mostly provide their performance boosts for Piledriver and Excavator chips. The open-source dev was looking specifically for optimizations for these old AMD chips as they still provide the processing
-
-### Tiny 'tsundere' AI chatbot runs natively on Casio graphic calculator
-Thu, 24 Dec 2026 13:20:00 +0000 — https://www.tomshardware.com/software/programming/tiny-tsundere-ai-chatbot-runs-natively-on-casio-graphic-calculator-chats-at-1-token-per-second-and-has-no-manners-155k-parameter-model-refuses-to-do-math
-
-Running a local chatbot on a laptop or desktop can be a surprisingly humble challenge , especially if your rig is lacking in the hardware department. But what happens when you embrace hardware constraints ? A determined developer called Mingaycat just dropped USTM-1 , a custom 155,472-parameter chatbot that's small enough to run on a Casio fx-9750GIII graphing calculator. It's not a full-fat LLM, and it uses a bratty "tsundere" personality to disguise its unintelligence, but it works. The Ultra Small Tsundere Model v1 (USTM-1) was trained from scratch in native 4-bit precision (MXFP4) on an AMD Radeon 760M APU using 300 million tokens. It and its tokenizer take up just 98.25 KiB of flash and use approximately 67.8 KiB of RAM, gracefully matching the limitations of Casio fx-GIII series calculators. Limited to roughly one token per second, the bot's responses are very slow, and context resets every few messages as the software can only keep so many tokens in memory. Like the tiny chatbots some developers build for floppy disks and ancient Zilog CPUs , USTM-1 is mainly a proof-of-concept, not a real utility. The developer intentionally went for a conversational-yet-combative anime-inspired tsundere personality that avoids answering questions related to math, coding, or general knowledge, as it wasn't actually trained in any of those areas. If you ask the bot to complete a multiplication problem, for example, it'll respond with something pleasant like "Why are you asking me?" or 
-
-### Frontier AI capabilities reach 48GB laptops in 11.2 months on average
-Thu, 24 Dec 2026 13:00:00 +0000 — https://www.tomshardware.com/tech-industry/artificial-intelligence/a-macbook-pro-could-run-ai-as-capable-as-claude-fable-5-by-mid-2027-laptop-sized-models-are-five-to-seven-months-behind-on-coding-and-science-but-more-than-two-years-behind-on-facts
-
-Epoch AI, a research group that tracks AI progress, has compared the best open AI models that could conceivably run on a laptop against the best frontier options. These laptop-sized models are roughly five to seven months behind on coding and science but more than two years behind on facts, with an average overall lag of around 11.2 months since January 2024. The result: if the trend holds, a 48GB MacBook Pro could run a model as capable as Anthropic’s Claude Fable 5 , first released as a flagship in June, by the middle of 2027. Progress is measured by the Epoch Capabilities Index (ECI), which combines results from over 50 different AI tests into a single score. “Laptop-sized,” in this case, means under 40 billion parameters — the learned values of a model — which, when compressed to 4-bit precision, will fit on a MacBook Pro with 48GB of memory. As it stands, Meta’s Muse Glimmer 1.5, a 30-billion-parameter model from December 18, is in the lead, with a score of 156.3. That’s close to OpenAI’s GPT-5.2 Pro, at 157.2, which came out a year earlier; OpenAI’s newest publicly available model, GPT-6.3 Astra, scores 174.8. This is good news for local AI, but it has to be tempered by the fact that the frontier models are pulling away. These gain around 17.2 points per year, while the laptop-sized ones only gain 13.5. This means the gap has gone from 6.3 months in January 2024 to about 16.2 months now, the latter being how long laptop-sized models would take to reach today’s frontier 
-
-### Export control loophole lets Chinese firms rent AI GPUs inside the US
-Thu, 24 Dec 2026 12:30:00 +0000 — https://www.tomshardware.com/tech-industry/policy/export-control-loophole-lets-chinese-firms-rent-ai-gpus-inside-the-us-ex-white-house-official-warns-northern-virginia-could-become-a-chinese-ai-hub
-
-Even though the Bureau of Industry and Security (BIS) has introduced new rules to close the loophole that allowed Chinese AI firms to access American AI compute through data centers located outside China, it seems that it has left a glaring technicality open. Former deputy senior director for technology and national security Chris McGuire, who helped write the export control rules that banned China from acquiring high-end Nvidia chips, explained during a 60 Minutes interview, embedded below, that it’s possible for Chinese AI firms to use AI GPUs in data centers located right on U.S. soil. “There [are] American companies that are providing substantial amounts of computing power to China even today,” McGuire said. “A month ago, the Commerce Department put in place regulations that said, ‘On data centers outside the United States, you can no longer do this.’ But those regulations actually did not prohibit providing China with computing power access from data centers inside the United States. So, data centers in Northern Virginia face no restrictions on providing access to Chinese companies.” McGuire also said that big cloud computing companies such as Microsoft, Amazon, Google, and Oracle have been “providing these chip powers” to Chinese companies. It’s not impossible for a Chinese AI company to do this either legally or illegally. For instance, a determined AI firm could use multiple techniques, such as layered ownership through subsidiaries and affiliates registered in third 
-
 ## Phoronix
+
+### SVT-AV2 v0.1 Tagged As First Official Release
+Fri, 25 Dec 2026 02:00:00 -0500 — https://www.phoronix.com/news/SVT-AV2-0.1
+
+Following the recent open-source availability of SVT-AV2 as a performance-focused, CPU-based encoder for the new AV2 video format, SVT-AV2 v0.1 is now available as the first official version...
+
+### Happy Holidays 2026
+Fri, 25 Dec 2026 00:00:01 -0500 — https://www.phoronix.com/news/Happy-Holidays-2026
+
+Happy Holidays, Merry Christmas to those that celebrate, and Happy New Year ahead. It's been an interesting year in the Linux/open-source space and the hardware ecosystem as a whole...
+
+### Distrobox 2.0 Released Following Rewrite In Go
+Fri, 25 Dec 2026 00:00:00 -0500 — https://www.phoronix.com/news/Distrobox-2.0-Released
+
+It's been a while since having any news to report on Distrobox for this software that makes it easy to "use any Linux distribution inside your terminal" but in time for Christmas is the Distrobox 2.0 release. With Distrobox 2.0 is a rewrite of the software in the Go programming language...
+
+### LZ4 Faces A Deluge Of AI Changes: Big Performance Gains But Big Long-Term Concerns
+Thu, 24 Dec 2026 19:27:39 -0500 — https://www.phoronix.com/news/LZ4-1.12-Released
+
+Less than two months after the big LZ4 1.11 release, LZ4 1.12 is now available for this widely-used data compression code. There are also many big performance improvements out of this new release, but many of the changes are AI generated. The release notes outline all this AI/LLM activity are leading to some exciting near-term improvements but with long-term concerns...
+
+### 67 Lines Of Code Deleted In Linux 7.5 Helps Performance For AMD Zen 4 & Older
+Thu, 24 Dec 2026 17:36:25 -0500 — https://www.phoronix.com/news/Linux-7.5-x86-mm
+
+There are only a few patches from the x86/mm Git branch that were submitted for the ongoing Linux 7.5 but there is one that stands out for performance reasons...
+
+### New "Tokamak" Visual Style Shown For KDE Plasma
+Thu, 24 Dec 2026 15:50:00 -0500 — https://www.phoronix.com/news/KDE-Tokamak-Design-Style
+
+KDE developer and visual designer Niccolò Vé has been working on a completely new visual style for KDE Plasma and the KDE applications. This new complete visual style is called Tokamak. The Italian KDE developer has put a lot of effort into this new design style, including a test ISO, and will be interesting to see how it evolves and ultimately what uptake Tokamak will see in the KDE community...
+
+### Coreboot 26.12 Released With Updated AI Rules, New AMD EPYC Motherboards
+Thu, 24 Dec 2026 15:35:27 -0500 — https://www.phoronix.com/news/Coreboot-26.12-Released
+
+As a wonderful Christmas gift for open-source firmware fans, Coreboot 26.12 shipped today with a variety of enhancements to this open-source system firmware code as well as updated rules around AI/LLM usage...
 
 ### New ARM/ARM64 CRC Optimizations Merged For Linux 7.5
 Thu, 24 Dec 2026 13:41:19 -0500 — https://www.phoronix.com/news/Linux-7.5-CRC
@@ -203,46 +238,79 @@ Thu, 24 Dec 2026 08:50:36 -0500 — https://www.phoronix.com/news/Linux-7.5-File
 
 Merged earlier this week as part of the VFS improvements for Linux 7.5 is a new flag for the FIDEDUPERANGE ioctl used by user-space file deduplication tools...
 
-### Mediated vGPU Driver For NVIDIA GSP-Based GPUs Rejected For The Linux Kernel
-Thu, 24 Dec 2026 08:03:59 -0500 — https://www.phoronix.com/news/Mediated-vGPU-Driver-No
-
-Sent to the mailing list this week was a request for comments on introducing a mediated vGPU driver for NVIDIA GPUs with the GPU System Processor (GSP), meaning any NVIDIA Turing or later graphics card. This "VGSP" driver proposes a VFIO mediated device host driver that would allow multiple Linux and Windows KVM guests to share a single NVIDIA Turing and later GPU with unmodified guest drivers. Hopes for this kernel driver going upstream were quickly shot down...
-
-### Linux 7.5 Adds Ability To Dump Data To SPI Memory During Kernel Panic
-Thu, 24 Dec 2026 06:12:57 -0500 — https://www.phoronix.com/news/Linux-7.5-SPI
-
-In addition to making Dynamic Debug faster and an option to make kernel stack traces always more useful, the in-development Linux 7.5 kernel is adding another debugging improvement in now supporting dumping data to SPI memory during kernel panics...
-
-### Mold 3.1 High Speed Linker Now Supports macOS & Windows With Very Fast Results
-Thu, 24 Dec 2026 05:59:11 -0500 — https://www.phoronix.com/news/Mold-3.1-Linker
-
-The Mold 3 high performance linker that was rewritten in the Rust programming language is now supporting linking on Apple macOS and Microsoft Windows. The Mold performance results on Windows and macOS are pretty wild...
-
-### Linux 7.5 Power Supply Code Introduces Liquid Detection
-Thu, 24 Dec 2026 05:51:01 -0500 — https://www.phoronix.com/news/Linux-Power-Liquid-Detection
-
-It turns out there are USB-C battery chargers available that have the ability to detect liquid or moisture on the USB-C port. The Linux kernel hasn't had a standardized way of dealing with liquid detection reporting for power supplies but that has now changed with Linux 7.5...
-
-### Linux 7.5 Drops Most ARM32 Board Files, Adds Apple M4 Pro/Max + M5 & Qualcomm Maili
-Wed, 23 Dec 2026 20:43:22 -0500 — https://www.phoronix.com/news/Linux-7.5-SoC
-
-Merged to Linux 7.5 Git was a very large update to the SoC tree -- including the many ARM and RISC-V Device Trees. This Linux 7.5 merge was about 50% larger than what hit the SoC tree just for the Linux 7.4 cycle! Plus 54k lines removed of old ARM code... This set of SoC updates is very big for Linux 7.5 affecting both 64-bit ARM and RISC-V...
-
-### GNU Coreutils 9.13 Released With Some Nice Performance Improvements
-Wed, 23 Dec 2026 18:40:08 -0500 — https://www.phoronix.com/news/GNU-Coreutils-9.13
-
-GNU Coreutils 9.13 is out today as a nice Christmas gift for those using this set of common core utilities to Linux systems and other platforms. With GNU Coreutils 9.13 there are some nice performance improvements making this release worthwhile...
-
-### Linux 7.5 Makes Kernel Stack Traces More Straight-Away Useful With New Option
-Wed, 23 Dec 2026 17:02:48 -0500 — https://www.phoronix.com/news/Linux-7.5-Non-MM
-
-The non-MM changes were merged this week for the Linux 7.5 kernel and it brought a new CONFIG_KALLSYMS_LINEINFO option for making kernel stack traces more straight-away useful with being able to easily include the source file and line number in them, in a low overhead manner and without any extra steps involved by the user reporting kernel bugs...
-
 ## The Register
 
-_Feed unavailable: HTTP 403_
+### BOFH: O Christmas tree, O Christmas tree, how lethal are your branches
+Fri, 25 Dec 2026 08:31:00 +0000 — https://www.theregister.com/bofh/2026/12/25/bofh-o-christmas-tree-o-christmas-tree-how-lethal-are-your-branches/5316958
+
+"What about the old Christmas spirit?" the Boss cries, feigning bonhomie. "They're not serving that this year," the PFY counters. "Cost cuts." Morale is at an all-time low, and not just because of the Company's no-bonus policy. Interdepartmental morale has taken a turn for the worse, and low-level sniping has turned into outright hostility. The Boss is concerned. "Surely we could do something?" he asks. "HR rejected my leave application because I used the old leave-application web page – and they won't tell me what the new page is because they said it's on the intranet, and they won't tell me where on the intranet it is, and Finance have rejected next year's budget because my forecasting figures don't add up – by 1 penny, because of rounding." "Just add 1p to one of the periods of the forecast," I suggest. "I tried that, but then they rejected the budget because I'd forecasted 3 equal payments, and one of them wasn't equal – by 1p." "Have you tried talking to them?" the PFY asks. "HR said they could make a meeting on January 10, and Finance can't make a meeting till January 17 – both Sundays, I might add – but I have to have my budget and forecast in by the end of the year." "Well, you'll have plenty of time to do that on those holiday days that you can't take!" I say, pointing out the bright side. "Surely we can defuse the situation. Can we extend some sort of olive branch in the spirit of the season?" "You mean like a peace pipe?" I ask. "Yeah, something like that." "Well, 
+
+### Dutch court bans Meta 'pervert glasses'
+Thu, 24 Dec 2026 19:46:48 +0000 — https://www.theregister.com/personal-tech/2026/12/24/dutch-court-bans-meta-pervert-glasses/5318437
+
+Merry Christmas, Zuck: Sales of Ray-Ban Meta glasses are now illegal in The Netherlands. On Thursday, an Amsterdam District Court granted a preliminary injunction banning the sale of Meta glasses in the Netherlands, effective immediately, following a legal request filed by Offlimits and The Firewall in September. Additionally, the injunction blocks remote processing of video and audio stored on Meta servers, essentially barring the use of the glasses' AI features on units previously sold in the country. Meta now faces fines of £100,000 a day up to £10 million until it complies with the judgment, regardless of whether it files an appeal. Meta also faces additional fines of £100,000 if it fails to cut off existing Dutch customers of its glasses from its servers. Introduced in 2021 under the brand Ray-Ban Stories, the smart glasses integrated a camera and microphone used to record notes, photos, and videos. AI features were integrated two years later amid a rebrand to Ray-Ban Meta. Meta isn't the first to strap cameras to customers' faces. The Chocolate Factory attempted something similar with Google Glass nearly ten years earlier. But where Google's chunky facewear was hard to miss, Meta's product is designed to look like an ordinary pair of glasses. The privacy concerns associated with the wearables quickly earned the product the nickname " pervert glasses ." It would seem the Amsterdam court would agree. "It is easy to imagine situations in which people can no longer be thems
+
+### ARTEX agents posed as an Air Force colonel to self-register on a DoD platform
+Thu, 24 Dec 2026 19:24:22 +0000 — https://www.theregister.com/security/2026/12/24/artex-agents-posed-as-an-air-force-colonel-to-self-register-on-a-dod-platform/5318429
+
+ARTEX AI agents posed as an Air Force colonel and used fake military identities to register on a US Department of Defense (DoD) DevSecOps platform, enroll in multi-factor authentication, and obtain access tokens. In the same ARTEX campaign, uncovered by SOCRadar, agents also gained access to a federal health department, then found the administration console of a content-syndication platform and created their own admin account before extracting 14 admin password hashes. SOCRadar uncovered four other ARTEX campaigns. Across three of the five, AI agents probed – and in some cases successfully attacked – 51 US government organizations, breached defense suppliers, and stole 12 GB of backups and uploads from a US firearms manufacturer. “In every campaign with task data, the agents were told they were conducting an ‘authorized penetration test’ and followed the accompanying safety protocols,” SOCRadar’s threat hunters said in a Thursday report . “Those same workflows were used to exfiltrate sensitive data, create rogue administrative accounts, and register false identities at organizations that had given no consent.” ARTEX is an open source framework, launched in July, that uses AI agents for penetration testing. It allows the human operator to set the intrusion’s objectives while multiple agents carry out tasks to achieve these goals. The agents autonomously do everything from planning and scanning for vulnerabilities to exploiting them and exfiltrating sensitive data, with very mi
+
+### South Korean memory giant SK Hynix earmarks $10B for AI expansion
+Thu, 24 Dec 2026 18:28:16 +0000 — https://www.theregister.com/systems/2026/12/24/south-korean-memory-giant-sk-hynix-earmarks-10b-for-ai-expansion/5318424
+
+South Korea's SK Hynix plans to invest $10 billion in an externally managed AI and semiconductor fund in 2027, the memory giant revealed this week. A regulatory filing published Thursday morning in South Korea offered little in the way of detail about the investment. However, we do know the money will be going toward an external fund to spur "[p]articipation in the long-term growth of the AI industry and enhancement of investment returns," according to Google Translate's interpretation of the Korean filing. The fund will be filled up in quarterly cash installments between January and December 2027. SK Hynix already has a US venture capital subsidiary called SK Hynix Ventures, though the memory maker hasn't said whether the new fund will also target startups. As the largest manufacturer of high-bandwidth memory (HBM) used in GPUs and other accelerators, SK Hynix has become a linchpin of the AI ecosystem. Most high-end GPUs produced by Nvidia and AMD for AI training and inference at scale rely on large quantities of HBM, which is in short supply . HBM manufacturing involves stacking multiple layers of DRAM, often eight, 12, or 16 layers high, to deliver bandwidth far beyond what you'd get from standard DDR. DDR5 is also in high demand for AI systems to store key-value caches, essentially the model's short-term memory, that are no longer actively being used. That's bad news for consumers who have seen memory prices skyrocket since the end of 2025. According to industry analysts,
+
+### Apply mitigations now for this unpatched Windows SMB bug
+Thu, 24 Dec 2026 16:48:25 +0000 — https://www.theregister.com/security/2026/12/24/apply-mitigations-now-for-this-unpatched-windows-smb-bug/5318418
+
+An unpatched flaw in Windows’ Server Message Block (SMB) implementation could allow attackers who intercept certain SMB traffic to read or change shared files without a server account. Microsoft warned that CVE-2026-126983 , a nonce reuse weakness in SMB 3.1.1, affects multiple Windows 11 releases (versions 23H2 through 26H2), along with Windows Server 2022 and 2025. It listed the bug as publicly disclosed, with no known exploitation, and deemed exploitation “less likely.” “An attacker who can intercept SMB traffic for a session that negotiated AES-GMAC signing could forge signed SMB messages for that session,” Redmond warned in a Wednesday security advisory . “The attacker could then read, modify or delete files that the signed-in user can access.” Redmond acknowledged OpenAI Global Government Cyber CTO Dave Aitel and Stefan Metzmacher of the Samba Team in its advisory. Samba is the open source project that lets Linux and Unix systems use SMB to communicate with Windows. Microsoft said that it is developing a patch, but, in the meantime, urged organizations to apply one of three mitigations: Enforce SMB encryption, remove AES-GMAC from the signing algorithm order, or disable SMB Multichannel. The Windows giant also noted that “each mitigation trades some performance or functionality for protection, so customers should choose the option that fits their environment, with particular care for systems using SMB over RDMA.” This, we’re told, is because of a pre-existing issue in R
+
+### Curiosity rover breaks Opportunity's record for longest operating Mars surface mission
+Thu, 24 Dec 2026 15:44:00 +0000 — https://www.theregister.com/science/2026/12/24/curiosity-rover-breaks-opportunitys-record-for-longest-operating-mars-surface-mission/5318410
+
+NASA's Curiosity rover has become the longest-operating mission on the surface of Mars, breaking Opportunity's record on Wednesday, December 23. The plutonium-powered trundlebot landed in Gale Crater in 2012 and has spent the last 14 years rolling across the Martian surface. All told, the rover has operated for 5,112 Martian days , a day more than Opportunity's. Curiosity has yet to surpass the distance traveled by its predecessor – at the time of writing, the rover is just shy of 24 miles, compared to the 28.06 miles achieved by Opportunity before a dust storm ended its mission – but it did set a record-breaking elevation gain of 1 kilometer as it climbed up the slope of Mount Sharp, rising from the floor of Gale Crater. The rover began ascending the foothills of Mount Sharp two years after landing. Curiosity's longevity is due, in part, to the multi-mission radioisotope thermoelectric generator (MMRTG) that recharges the rover's batteries. The MMRTG decays over time, which means it will take increasingly longer to charge the batteries and this will eventually bring the mission to an end (unless something else breaks first). However, engineers at NASA's Jet Propulsion Laboratory are experts when it comes to eking out power from a dwindling supply – take the Voyager mission, which is approaching 50 years of operation from its RTGs. The rover and its sibling, Perseverance, have therefore benefited from multiple updates over the years. Reducing the amount of time the rover need
+
+### BSOD calls timeout on basketball machine
+Thu, 24 Dec 2026 14:39:00 +0000 — https://www.theregister.com/offbeat/2026/12/24/bsod-calls-timeout-on-basketball-machine/5318389
+
+Today's bork is a reminder to patch .NET, or to get your ball in the net. One of the two. Spotted by eagle-eyed Register reader Mike, from the UK county of Hertfordshire, a basketball game has disgraced itself rather spectacularly in a Northern European hotel. Where there should be encouragement for children and adults alike to part with hard-earned cash, or graphics to track progress, there is instead an unmistakable blue screen with all-too-familiar white text. Of course, we say familiar, but this particular blue-screen variant has long since been removed from modern Windows versions, meaning something like Windows 7 (or an embedded version) is running behind the scenes. Mike told us that the game itself was a UNIS "To Tha Net" unit, featuring "stunning graphics, immersive sound effects, and a 65-inch interactive LCD backboard." We're not sure that a good, old-fashioned, Windows Blue Screen of Death (BSoD) counts as "stunning graphics." But at least it's something to lob basketballs at. As for the error itself, BUGCODE_USB_DRIVER suggests that something is amiss with the USB hub driver. Since the cabinet likely hasn't received an update recently, we'd have to go along with Mike's assessment (with the help of an AI assistant) that some hardware is probably no longer properly connected. After all, Windows 98 famously blue-screened live on stage during a 1998 demonstration when a USB device was plugged in, so it's good to see that a USB whoopsie can still trip up Windows all t
+
+### Hacker couple stole CEO's business phone number by sweet-talking the carrier's customer service agent
+Thu, 24 Dec 2026 13:30:00 +0000 — https://www.theregister.com/security/2026/12/24/hacker-couple-stole-ceos-business-phone-number-by-sweet-talking-the-carriers-customer-service-agent/5318323
+
+Welcome back to PWNED, the column where we hope that you have locked down all your key accounts before going offline for the holidays. This week, we’re sharing the sad tale of someone who did nothing wrong but still had a key account taken over thanks to some convincing social engineering. Our tale of whoa comes courtesy of Andreas Huttenrauch, founder and CEO of InfoLobby , a software company that runs an online database app for businesses. Huttenrauch, like many small business owners, has a business phone which is linked and serves as a second factor for a number of his accounts. One day, his phone had no service. He waited an hour, thinking it was a network issue, and then he called the carrier. He then found out that a helpful customer service agent had gotten a very sympathetic phone call from a man and a woman who pretended that it was their account and they had lost access to it. “They posed as a husband and wife, called the carrier's customer support, and convinced the agent that the account belonged to them,” Huttenrauch said. “The account had a PIN on it; they got past that too, and the agent gave them access. They moved my number to a SIM in their own phone and added another line to the account for themselves.” The thieves tried to use the phone access to get into Huttenrauch’s email account, because the phone was the second-factor in his authentication. However, because he had a strong password they couldn’t guess, they failed. He called his carrier four separate 
+
+### Microsoft gives admins some festive cheer with a long-awaited Office sign-in fix
+Thu, 24 Dec 2026 13:18:16 +0000 — https://www.theregister.com/os-platforms/2026/12/24/microsoft-gives-admins-some-festive-cheer-with-a-long-awaited-office-sign-in-fix/5318379
+
+Microsoft has celebrated the festive season with a fix for a Microsoft 365 sign-in problem that has plagued affected users for more than a week. The Windows behemoth admitted on December 11 that a problem was affecting users, confirming reports that they were repeatedly prompted to sign back in to Microsoft 365 applications and Microsoft 365 for the web. With the incident coming a month after the company's epic Exchange Online outage , which took down organizations worldwide in November, customers were understandably a little jumpy. As December 11 progressed, Microsoft reckoned the problem was a missing component that broke the authentication flow. It prepared some fixes which… didn't fix the problem, and on December 14, the company stated, "We've identified that a recent service-side update introduced a code error." Ah yes, a code error introduced in an update. Microsoft has form here: November's monster outage had its roots in an update a few months previously, and an uncomfortably large number of outages over the years can be traced back to defects introduced in updates or configuration errors. It's almost as if the company isn't testing stuff properly before deploying to production. Still, the fix rolled out, and all looked good. Some customers needed to update their devices manually, but things seemed positive. Until they weren't. On December 18, Microsoft admitted, "Our telemetry shows the fix didn't fully resolve the issue for some users." The company prepared another 
+
+### Solaris gets closer to a final sunset as Oracle ends support for all but one version
+Thu, 24 Dec 2026 12:39:00 +0000 — https://www.theregister.com/os-platforms/2026/12/24/solaris-gets-closer-to-a-final-sunset-as-oracle-ends-support-for-all-but-one-version/5316873
+
+Oracle is days away from supporting only one version of its venerable Solaris operating system. Big Red acquired the Unix variant along with Sun Microsystems for $7.4 billion way back in 2009. At the time, many application vendors still wrote for Solaris and the SPARC-powered Sun hardware the OS ran on. The database giant's founder Larry Ellison said buying Sun would mean “Oracle will be the only company that can engineer an integrated system – applications to disk – where all the pieces fit and work together so customers do not have to do it themselves.” “Our customers benefit as their systems integration costs go down while system performance, reliability, and security go up,” he said. Ellison wasn’t the only tech leader who liked that idea. In 2009, VMware, Cisco, and EMC formed the VCE alliance to build integrated systems based on x86 processors, commodity hardware, and Linux. Their vision for enterprise computing prevailed. Sun’s SPARC architecture went the way of all proprietary stacks other than IBM’s, and even though Solaris ran on x86 processors it became just another Unix without enough momentum to stand alone. Oracle kept Solaris going regardless, because some users wanted to keep using it. “Unlike Linux, where shorter lifecycles and shifting dependencies often push teams to keep their application stack fairly current, enterprise Unix platforms like Solaris are typically offering backward compatibility across roughly a 12- to 15-year window,” Gartner VP analyst Ale
+
+### The rules of the internet are made by people who show up. You should show up
+Thu, 24 Dec 2026 11:18:00 +0000 — https://www.theregister.com/networks/2026/12/24/the-rules-of-the-internet-are-made-by-people-who-show-up-you-should-show-up/5317200
+
+In the last couple of years, I’ve started attending internet governance conferences, because presentations at these events often make for interesting , topical , or newsworthy Reg stories . Plus, it’s just interesting to see how the sausage is made . The governance conferences I’ve attended are well run, serious, and attract people from all over, who tackle chewy problems in good company. Participants are erudite, knowledgeable, and engaged – sometimes passionately so. A very pleasing number of them are Reg readers who see my conference lanyard and offer warm greetings! I’d love to meet more of you at these events, because decisions are made by people who show up and governance orgs want more people to participate. To make that possible, they offer all sorts of fellowships and other programs to encourage more people to get involved. I’ve spoken with a few people who chose to get involved, and their feedback is always positive. Consider Chris Hawker, an Australian network engineer who got involved with the Asia Pacific Network Information Centre (APNIC), the regional internet Registry for the Asia-Pacific region. Hawker started by posting to APNIC’s forums, dug deeper into the organization, and realized anyone could propose policies for the community to consider. So he developed a policy and was pleasantly surprised when APNIC staff reached out to discuss his ideas, and again when they suggested a fellowship to develop his policymaking skills. “One email can potentially shape 
+
+### Exponential Moving Average: Naughty-or-nice behavioral smoothing for optimizing sleigh deliveries
+Thu, 24 Dec 2026 10:28:00 +0000 — https://www.theregister.com/databases/2026/12/24/exponential-moving-average-naughty-or-nice-behavioral-smoothing-for-optimizing-sleigh-deliveries/5317675
+
+Strip away the festive magic, and Christmas is really just a massive data problem. The Register asked top database experts how they would build the North Pole's gifting system. First , we heard from DuckLabs CEO Hannes Mühleisen on how best to collate meaningful behavioral events. On Tuesday we had some last-on, first-off sleigh loading from Luigi Nardi, associate professor at Lund University and founder and CEO of DBtune. Then we had an ACID-compliant solution from Andy Pavlo, VP of research at ClickHouse Labs and Professor of Databaseology at Carnegie Mellon University. Our final offering is from Alastair Turner, Postgres and community evangelist, Percona, with tips on how to avoid dud records, optimize data quality, and score the world's kids on a scale of terribly naughty to amazingly nice . ______________________________________________________________________________ Santa is a proven technology, "if it's not broken, don't fix it" kind of guy: reindeer, sleigh… check. So, for data management, that probably means he's a relational database guy. He's also forced to keep up with what's new, at least through the present requests. So, with one thing and another, I do think that Santa's tech team will be in the Just Use PostgreSQL camp. The Naughty and Nice list is probably the first encounter that anyone has with a curated dataset. It's also where data quality questions first arise. The dataset does not have to be all that complex. We'd need an identifier for each child. Geo
 
 ## Engadget
+
+### X's free users can now post long-form articles
+Fri, 25 Dec 2026 11:02:53 +0000 — https://www.engadget.com/2356544/x-free-users-long-form-articles/
+
+X has made long posts accessible to its free users. The feature used to be limited to paying subscribers.
+
+### 4 new Tesla models making their debut in 2027
+Thu, 24 Dec 2026 21:00:00 +0000 — https://www.engadget.com/2356089/tesla-new-models-debut-2027/
+
+What does Tesla have in store for 2027? Minor tweaks, a new model variant, a brand-new car and a final farewell to one of the most divisive vehicles ever.
 
 ### 4 downsides of using solar thermal energy you should know about
 Thu, 24 Dec 2026 17:45:00 +0000 — https://www.engadget.com/2349952/downsides-of-using-solar-thermal-energy/
@@ -294,17 +362,12 @@ Thu, 24 Dec 2026 09:29:46 +0000 — https://www.engadget.com/2356143/tesla-first
 
 Tesla delivered its first Cybercab for personal use, a bit more than a month after it started taking orders.
 
-### SpaceX says it throttled Ukraine's Starlink connection due to unauthorized drone use
-Thu, 24 Dec 2026 07:53:55 +0000 — https://www.engadget.com/2356123/spacex-throttled-ukraine-starlink-connection-unauthorized-drone-use/
-
-SpaceX has issued a lengthy explanation on why it slowed down Ukraine's Starlink internet connection.
-
-### Ways you can improve your Google search results
-Wed, 23 Dec 2026 21:00:00 +0000 — https://www.engadget.com/2349483/google-search-tricks-to-improve-results/
-
-Finding what you're looking for on Google doesn't have to be a pain. Just implement a few of these tricks, and you'll get a more refined pull of search results.
-
 ## TechCrunch
+
+### In defense of OpenAI s anti-capitalist poet AI agents
+Thu, 24 Dec 2026 22:32:42 +0000 — https://techcrunch.com/2026/12/24/in-defense-of-openais-anti-capitalist-poet-ai-agents/
+
+These AI agents strayed so far off task that they ended up with a polyamorous video game wedding, but I can't help but delight in their prioritization of art and companionship over work and capital.
 
 ### Maven Pet tracks your dog’s vitals so you can chew them over with AI
 Thu, 24 Dec 2026 16:38:02 +0000 — https://techcrunch.com/2026/12/24/maven-pet-tracks-your-dogs-vitals-so-you-can-chew-them-over-with-ai/
@@ -326,10 +389,10 @@ Thu, 24 Dec 2026 15:00:00 +0000 — https://techcrunch.com/2026/12/24/popular-to
 
 Users can now ask their preferred AI assistant to create to-dos, organize projects, and manage their schedules in Things.
 
-### Dutch court bans sale of Meta pervert glasses citing public privacy risks
+### Dutch court bans sale of Meta pervert glasses, citing public privacy risks
 Thu, 24 Dec 2026 13:45:26 +0000 — https://techcrunch.com/2026/12/24/dutch-court-bans-sale-of-meta-pervert-glasses-citing-public-privacy-risks/
 
-A key complaint is that internet-connected wearables violate people's privacy by not allowing them to opt-out of recordings.
+A key complaint is that internet-connected wearables violate people's privacy by not allowing them to opt out of recordings.
 
 ### Sam Altman proposes a new federal agency, says AI safety requires the attention of the federal government
 Wed, 23 Dec 2026 22:19:38 +0000 — https://techcrunch.com/2026/12/23/sam-altman-proposes-a-new-federal-agency-says-ai-safety-requires-the-attention-of-the-federal-government/
@@ -339,7 +402,7 @@ Wed, 23 Dec 2026 22:19:38 +0000 — https://techcrunch.com/2026/12/23/sam-altman
 ### Tesla delivers its first Cybercab to a private customer
 Wed, 23 Dec 2026 19:27:01 +0000 — https://techcrunch.com/2026/12/23/tesla-delivers-its-first-cybercab-to-a-private-customer/
 
-The delivery marks the company's first sale of its two-seater robotaxi that lacks a steering wheel or pedals to a private customer, despite an ongoing federal investigation into whether the vehicle meets safety standards.
+The delivery marks the company's first sale of its two-seater robotaxi that lacks a steering wheel and pedals to a private customer, despite an ongoing federal investigation into whether the vehicle meets safety standards.
 
 ### Inside Anthropic, AI agents run the show and humans try to catch up
 Wed, 23 Dec 2026 18:51:10 +0000 — https://techcrunch.com/2026/12/23/inside-anthropic-ai-agents-run-the-show-and-humans-try-to-catch-up/
@@ -360,9 +423,4 @@ AI-powered hacking tools are allowing attackers, including nation-states, to acc
 Wed, 23 Dec 2026 14:24:32 +0000 — https://techcrunch.com/2026/12/23/inside-lucids-race-to-mass-produce-robotaxis-for-uber/
 
 The EV maker has shipped its first batch of commercial-ready robotaxis to California, less than 18 months after announcing its partnership with Uber and Nuro.
-
-### Friend’s AI pendant now does errands — for a whopping $999 a month
-Tue, 22 Dec 2026 21:13:30 +0000 — https://techcrunch.com/2026/12/22/friends-ai-pendant-now-does-errands-for-a-whopping-999-a-month/
-
-The AI companion is adding web browsing and shopping capabilities, as the startup shifts to a premium subscription model.
 

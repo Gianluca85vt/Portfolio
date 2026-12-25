@@ -1,6 +1,26 @@
-# Manga — harvested 2026-12-24T19:40:13.945Z
+# Manga — harvested 2026-12-25T11:47:36.879Z
 
 ## Anime News Network
+
+### Booty Royale: Never Go Down Without a Fight! Anime's Video Previews Theme Song
+Fri, 25 Dec 2026 01:50:11 -0500 — https://www.animenewsnetwork.com/news/2026-12-25/booty-royale-never-go-down-without-a-fight-anime-video-previews-theme-song/.245218
+
+The official website for the television anime of Rui Takatō's Booty Royale: Never Go Down Without a Fight! (Hagure Idol Jigokuhen) manga began streaming...
+
+### Merry Christmas 2026 From Around the Anime World, Part I
+Fri, 25 Dec 2026 00:00:00 -0500 — https://www.animenewsnetwork.com/interest/2026-12-25/merry-christmas-2026-from-around-the-anime-world-part-i/.245207
+
+Featuring <i>Medalist, Bleach, Mashle, Isshiki-san Wants to Know Love, Solo Leveling, Persona, Street Fighter, Heidi,</i> Sega, & more!
+
+### Promise Me the Spotlight Anime Streams 1st Promo Video
+Thu, 24 Dec 2026 22:00:00 -0500 — https://www.animenewsnetwork.com/news/2026-12-24/promise-me-the-spotlight-anime-streams-1st-promo-video/.245196
+
+Haruna Mikawa, Taihi Kimura, Mai Kanno, Yukari Anzai star in studio Team TillDawn's anime
+
+### Otaku Vampire's Love Bite Anime Casts Kana Ichinose
+Thu, 24 Dec 2026 20:07:47 -0500 — https://www.animenewsnetwork.com/news/2026-12-24/otaku-vampire-love-bite-anime-casts-kana-ichinose/.245210
+
+Ichinose plays protagonist Hina Arukado
 
 ### A Lullaby from Hell Manga Review
 Thu, 24 Dec 2026 12:00:00 -0500 — https://www.animenewsnetwork.com/review/lullabies-from-hell/manga/.243926
@@ -42,31 +62,46 @@ Thu, 24 Dec 2026 04:15:12 -0500 — https://www.animenewsnetwork.com/news/2026-1
 
 Series debuts on January 5
 
-### Otherworldly Munchkin Anime Casts Ruriko Aoki, Makoto Furukawa
-Thu, 24 Dec 2026 04:11:14 -0500 — https://www.animenewsnetwork.com/news/2026-12-24/otherworldly-munchkin-anime-casts-ruriko-aoki-makoto-furukawa/.245186
-
-Aoki, Furukawa play elf ranger, human cleric
-
-### Ryō Koshino Launches New Hazukashii Byōki de wa Arimasen Manga
-Thu, 24 Dec 2026 01:00:00 -0500 — https://www.animenewsnetwork.com/news/2026-12-24/ryo-koshino-launches-new-hazukashii-byoki-de-wa-arimasen-manga/.245113
-
-Manga launches on December 27
-
-### Shiritsu Para no Maru Kōkō Web Anime Shorts Get TV Anime Run
-Thu, 24 Dec 2026 00:20:40 -0500 — https://www.animenewsnetwork.com/news/2026-12-24/shiritsu-para-no-maru-koko-web-anime-shorts-get-tv-anime-run/.245194
-
-Web shorts about normal high schoolers with paranormal powers launched in 2022
-
-### Fumika Minami's Kawaii Dōmei Manga Ends in 2 Chapters
-Thu, 24 Dec 2026 00:00:00 -0500 — https://www.animenewsnetwork.com/news/2026-12-24/fumika-minami-kawaii-domei-manga-ends-in-2-chapters/.245158
-
-Manga about 2 girls finding shared love of cute things launched in June 2025
-
 ## Crunchyroll News
 
 _Nothing in the last 48 hours._
 
 ## Anime Corner
+
+### I Got a Cheat Skill in Another World (Iseleve) Season 2 Reveals Second Key Visual
+Fri, 25 Dec 2026 11:12:55 GMT — https://animecorner.me/i-got-a-cheat-skill-in-another-world-iseleve-season-2-reveals-second-key-visual/
+
+Yuya Tenjo teams up with Iris Knowblade and Mai Kagurazaka in the second key visual for Iseleve Season 2 ahead of its January premiere.
+
+### A-1 Pictures' BLESS Anime Gets Same-Day English Dub on Crunchyroll, Premieres January 8
+Fri, 25 Dec 2026 09:30:36 GMT — https://animecorner.me/a-1-pictures-bless-anime-gets-same-day-english-dub-on-crunchyroll-january-8/
+
+Crunchyroll will stream BLESS in Japanese and English on January 8. The latest trailer previews tuki.’s opening song for the A-1 Pictures anime.
+
+### Japan Plans New Organization to Fight Piracy and Take Anime, Manga and Games Global
+Fri, 25 Dec 2026 06:31:26 GMT — https://animecorner.me/japan-plans-content-industry-support-organization-anime-manga-games-piracy/
+
+Japan’s planned support organization would fight piracy, coordinate funding and help anime, manga and games expand overseas.
+
+### Suikoden Anime Reveals New Trailer, Returns With Cour 2 on January 5, 2027
+Fri, 25 Dec 2026 05:58:17 GMT — https://animecorner.me/suikoden-anime-part-2-trailer-january-2027/
+
+Suikoden: The Anime returns on January 5, 2027. The fourth trailer previews new songs by FictionJunction and Koji Nakamura.
+
+### Promise Me the Spotlight Anime Releases New Trailer
+Fri, 25 Dec 2026 03:16:14 GMT — https://animecorner.me/promise-me-the-spotlight-anime-releases-new-trailer/
+
+Promise Me the Spotlight anime released a new trailer on Friday. Team TillDawn is&hellip;
+
+### Otaku Vampire's Love Bite Anime Casts Kana Ichinose as Main Protagonist Hina Alucard
+Thu, 24 Dec 2026 23:58:50 GMT — https://animecorner.me/otaku-vampires-love-bite-anime-casts-kana-ichinose-as-main-protagonist-hina-alucard/
+
+The previously announced Otaku Vampire's Love Bite anime has cast Kana Ichinose as the&hellip;
+
+### Baki Publisher Officially Allows Fans to Post Manga Panels and Monetize Videos
+Thu, 24 Dec 2026 19:41:55 GMT — https://animecorner.me/baki-manga-panel-sharing-social-media-fan-video-monetization-guidelines/
+
+Baki fans can now share manga panels on social media and monetize eligible videos under new official guidelines. Anime footage is excluded.
 
 ### You and I Are Polar Opposites and The Ramparts of Ice Reveal Joint Finale Illustration
 Thu, 24 Dec 2026 16:48:41 GMT — https://animecorner.me/you-and-i-are-polar-opposites-and-the-ramparts-of-ice-reveal-joint-finale-illustration/
@@ -93,42 +128,12 @@ Thu, 24 Dec 2026 08:07:59 GMT — https://animecorner.me/lord-of-mysteries-seaso
 
 Lord of Mysteries Season 2 premieres worldwide on January 16, 2027, with an English dub launching the same day overseas.
 
-### SEKIRO: NO DEFEAT Movie vs. TV Anime: What's Different and Which Should You Watch?
-Thu, 24 Dec 2026 07:11:27 GMT — https://animecorner.me/sekiro-no-defeat-movie-vs-tv-anime/
-
-The SEKIRO: NO DEFEAT movie was an edited version of the TV anime. Here's what's different and which version to watch in 2027.
-
-### MAPPA's Fall in Love, You False Angels Anime Confirms April 2027 Netflix Release, Reveals Christmas Visual
-Thu, 24 Dec 2026 05:58:15 GMT — https://animecorner.me/mappas-fall-in-love-you-false-angels-anime-confirms-april-2027-netflix-release-reveals-christmas-visual/
-
-Fall in Love, You False Angels anime revealed a new Christmas Illustration and confirmed an April 2027 premiere, streaming exclusively on Netflix worldwide.
-
-### MAPPA Highlights 13 of Its 2026 Animation Productions in Special Video Featuring Jujutsu Kaisen, Chainsaw Man, and Hell's Paradise
-Thu, 24 Dec 2026 00:23:13 GMT — https://animecorner.me/mappa-highlights-13-of-its-2026-animation-productions-in-special-video/
-
-MAPPA's annual showcase trailer highlights 13 animation productions from 2026, including JUJUTSU KAISEN, Chainsaw Man, Hell's Paradise, among others.
-
-### Isshiki-san Wants to Know About Love Anime Releases New Trailer Featuring Ending Theme Song
-Wed, 23 Dec 2026 22:53:36 GMT — https://animecorner.me/isshiki-san-wants-to-know-about-love-anime-releases-new-trailer-featuring-ending-theme-song/
-
-Isshiki-san Wants to Know About Love anime released a new trailer that features the&hellip;
-
-### Studio Trigger New Original Anime Movie in Development, Targets Global Audience
-Wed, 23 Dec 2026 20:44:40 GMT — https://animecorner.me/studio-trigger-new-original-anime-movie-in-development-targets-global-audience/
-
-Studio Trigger (Cyberpunk: Edgerunners, Kill la Kill, Delicious in Dungeon) has a new original&hellip;
-
-### HIDIVE to Stream Parasyte Creator's HISTORIĒ Anime Starting on January 8
-Wed, 23 Dec 2026 18:51:55 GMT — https://animecorner.me/hidive-to-stream-parasyte-creators-historie-anime-starting-on-january-8/
-
-HIDIVE announced that it will exclusively stream the upcoming HISTORIĒ anime as part of its Winter 2027 simulcast lineup, starting on January 8.
-
-### A Returner’s Magic Should Be Special Season 3 Announced With Trailer
-Wed, 23 Dec 2026 17:59:33 GMT — https://animecorner.me/a-returners-magic-should-be-special-season-3-announced-with-trailer/
-
-A Returner’s Magic Should Be Special has officially announced Season 3 of the anime&hellip;
-
 ## MyAnimeList News
+
+### Manga Ninja to Koroshiya no Futarigurashi Concludes Serialization
+Thu, 24 Dec 2026 21:34:23 -0800 — https://myanimelist.net/news/75093239?_location=rss
+
+The February 2027 issue of monthly Comic Dengeki Daioh "g" magazine published the 60th and final chapter of Hundred Burger s Ninja to Koroshiya no Futarigurashi (A Ninja and an Assassin Under One Roof) manga on Friday, marking the end of its over six-year serialization. Hundred Burger began drawing the slice of life comedy manga in Comic Dengeki Daioh "g" magazine in February 2021. Kadokawa published the sixth volume in December 2025, with the seventh volume scheduled fo...
 
 ### Additional Cast Pair for Isekai Munchkin Announced
 Thu, 24 Dec 2026 02:43:58 -0800 — https://myanimelist.net/news/75089974?_location=rss
@@ -155,16 +160,6 @@ Wed, 23 Dec 2026 07:30:02 -0800 — https://myanimelist.net/news/75084686?_locat
 
 Production company Nikkatsu announced a third season for the Tensei shitara Ken deshita (Reincarnated as a Sword) anime series on Thursday, revealing an announcement commercial and a commemorative illustration (pictured above). Produced by animation studio C2C, the first season adapting Yuu Tanaka s action fantasy light novel aired in 12 episodes in Fall 2022. The second season premiered on October 8 and ended with 12 episodes on December 17. Sentai Filmworks licensed the anime in North Am...
 
-### Manga Shikanoko Nokonoko Koshitantan Ends in Next Chapter
-Wed, 23 Dec 2026 01:54:52 -0800 — https://myanimelist.net/news/75084865?_location=rss
-
-The official X account for the manga author Oshioshio announced on Wednesday that the Shikanoko Nokonoko Koshitantan (My Deer Friend Nokotan) manga will end with its next chapter. The 64th and final chapter is scheduled to be released on Magazine Pocket app and web service on January 20, 2027. In their statement, Oshioshio planned to end the manga with its 10th volume, with memories and thanks to readers to follow after the final chapter. Oshioshio began serializing the school comedy manga in Sh...
-
-### New Ikkitousen Anime Archetype Advent Announced for 2027
-Tue, 22 Dec 2026 19:01:32 -0800 — https://myanimelist.net/news/75083946?_location=rss
-
-The official website of the Ikkitousen (Ikki Tousen: Battle Vixens) franchise announced a new anime titled Ikkitousen: Archetype Advent on Wednesday, revealing the main cast, staff, a teaser visual (pictured), and teaser promotional video. The new anime will premiere in 2027. The four-episode anime will adapt the original manga s Dong Zhuo (Chuuei Toutaku) arc, reimagined with a new interpretation by the original creator Yuji Shiozaki. The new anime is commemorating the 20th anniversary of...
-
 ## Otaku USA
 
 _Nothing in the last 48 hours._
@@ -175,9 +170,4 @@ _Nothing in the last 48 hours._
 Thu, 24 Dec 2026 10:00:36 +0000 — https://animeuknews.net/2026/12/my-ex-boyfriend-loves-boys-love-volume-2-review/
 
 Katakura and Momo have met again as adults (long after their high school relationship broke up) and now they’re going to see a 2.5D play together! But only as fellow fans… of course.
-
-### The Relative Worlds Review
-Wed, 23 Dec 2026 10:00:54 +0000 — https://animeuknews.net/2026/12/the-relative-worlds-review/
-
-In one world he's a teenager with a crush on his childhood friend. In the other world he's a freedom fighter, and she's the evil queen he fights against. And these two worlds are going to collide.
 
