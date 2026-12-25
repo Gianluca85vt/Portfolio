@@ -399,4 +399,28 @@ export const tracker: TrackedRelease[] = [
       { label: 'heise online', url: 'https://www.heise.de/en/news/FFmpeg-9-1-adds-frames-with-help-from-an-Nvidia-GPU-11532651.html' },
     ],
   },
+  {
+    tool: 'Rumba',
+    maker: 'Mercenaries Engineering',
+    version: '3.0',
+    status: 'stable',
+    date: '2026-12-17',
+    changed: [
+      'A modular procedural rigging framework now lives inside the animation workspace, so characters can be rigged in the same application the animators work in. Until now the rig was built in Maya and exported to Rumba through the mtorba plugin, which put every rig fix on a re-export and re-sync round trip.',
+      'Reported from the beta announcement: a visual node editor, a node library folded into the existing Library panel, layered reference editing with its own viewer, rig templates and examples, and vertex-level selection for sculpting.',
+      'mtorba covers more Maya nodes, including mathematical operations, colour correction, skinning and curve functionality, so existing Maya rigs keep coming across.',
+    ],
+    watch: [
+      'The Unreal Engine Live Link is labelled beta, and it is one-way: it writes a Geometry Cache, so the engine receives baked deformed meshes and shot-specific deformation rather than the rig or its controls. Usable for layout, lighting and cinematics, not for posing in-engine.',
+      'Windows and Linux only. No macOS build.',
+      'Licensing as reported is a free non-commercial licence plus commercial plans and perpetual licensing options. Current commercial pricing could not be confirmed; the last dated figures are CG Channel\u2019s from February 2023, when Rumba was rental-only at \u20ac200/year Freelance (one per facility or project) and \u20ac600/year Studio. Treat those as history.',
+      'Rig content is a partnership rather than shipped library: rigging artist Ramon Arango\u2019s M-rigs are to be sold to Rumba users through his Gumroad shop.',
+      'Mercenaries Engineering\u2019s own site and digitalproduction.com were both unreachable from the writing environment, so every feature here is as reported rather than as read from the release notes.',
+    ],
+    piece: '/blog/rumba-3-0-rigging-leaves-maya/',
+    sources: [
+      { label: 'CG Channel', url: 'https://www.cgchannel.com/2026/12/mercenaries-engineering-adds-character-rigging-to-rumba-3-0/' },
+      { label: 'Digital Production', url: 'https://digitalproduction.com/2026/12/17/rumba-3-0-procedural-rigging-unreal-live-link/' },
+    ],
+  },
 ];

@@ -1,0 +1,38 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1200" height="900" viewBox="0 0 1200 900" role="img" aria-label="Rumba 3.0 brings procedural character rigging into the animation application, so rigs no longer start in Maya">
+  <defs>
+    <linearGradient id="bg" x1="0" y1="0" x2="0.6" y2="1">
+      <stop offset="0" stop-color="#18011F"/>
+      <stop offset="0.5" stop-color="#2A1133"/>
+      <stop offset="1" stop-color="#BE4C00"/>
+    </linearGradient>
+  </defs>
+  <rect width="1200" height="900" fill="url(#bg)"/>
+
+  <!-- node graph motif, top right -->
+  <g stroke="#BE4C00" stroke-opacity="0.5" fill="none" stroke-width="2">
+    <rect x="860" y="96" width="150" height="54" rx="6"/>
+    <rect x="860" y="190" width="150" height="54" rx="6"/>
+    <rect x="1040" y="143" width="112" height="54" rx="6"/>
+    <path d="M1010 123 C1026 123 1026 170 1040 170"/>
+    <path d="M1010 217 C1026 217 1026 170 1040 170"/>
+  </g>
+  <g fill="#BE4C00" fill-opacity="0.75">
+    <circle cx="860" cy="123" r="5"/>
+    <circle cx="860" cy="217" r="5"/>
+    <circle cx="1152" cy="170" r="5"/>
+  </g>
+
+  <text x="90" y="200" font-family="Georgia, serif" font-size="30" fill="#E7D9EE" fill-opacity="0.72" letter-spacing="3">MERCENARIES ENGINEERING</text>
+
+  <text x="90" y="350" font-family="Georgia, serif" font-size="150" font-weight="bold" fill="#FFFFFF">Rumba 3.0</text>
+
+  <text x="90" y="452" font-family="Georgia, serif" font-size="62" fill="#FFE2C4">rigs without Maya</text>
+
+  <g font-family="Georgia, serif" font-size="34" fill="#E7D9EE" fill-opacity="0.85">
+    <text x="90" y="560">Procedural rigging, in the animation app</text>
+    <text x="90" y="612">Unreal Live Link — beta, geometry cache only</text>
+    <text x="90" y="664">Windows and Linux</text>
+  </g>
+
+  <rect x="90" y="710" width="210" height="4" fill="#BE4C00"/>
+</svg>
