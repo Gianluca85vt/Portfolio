@@ -35,7 +35,6 @@ artistView:
     - "Performance: keying the change to sixteen-odd takes of a convulsing actor means the digital side follows timing nobody blocked out in advance. That is the expensive order to work in, and the right one."
   misses:
     - "Legibility: when this many reviewers reach for words like punishing and murky, that is a warning about the bottom of the curve. A look built to swallow seams will also swallow staging in any cinema running a lamp past its hours."
-draft: true
 ---
 
 Focus Features put a medieval werewolf film into wide release on Christmas
