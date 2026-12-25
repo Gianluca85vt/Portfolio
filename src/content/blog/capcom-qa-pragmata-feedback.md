@@ -16,7 +16,6 @@ artistView:
     - "Pipeline: QA with enough standing to reject a build is a production decision with a price tag, and it shows in what Capcom ships — the defects that survive to release in its recent run are small ones."
   misses:
     - "Scheduling: a verdict that harsh, arriving that late, is paid for by the environment and animation teams rather than by the people who gave it, and no post-mortem ever prices that in."
-draft: true
 ---
 
 Naoto Oyama, producing Pragmata, handed his early builds to Capcom's internal
