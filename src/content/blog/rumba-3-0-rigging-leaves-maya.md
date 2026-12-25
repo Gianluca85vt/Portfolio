@@ -47,6 +47,14 @@ to survive the swap. Sometimes it does. When a control's name or hierarchy
 moved, it does not, and an animator loses a day re-keying something that
 already looked right.
 
+<figure>
+  <button class="video-embed" data-video="YaurMIoZD-s" data-title="Rumba 1.0 - Maya to Rumba" type="button">
+    <img src="/img/blog/rumba-3-0-rigging-leaves-maya/video-thumb.jpg" loading="lazy" width="1440" height="810" alt="Still from Rumba Animation's Maya to Rumba walkthrough" />
+    <span class="play" aria-hidden="true"></span>
+  </button>
+  <figcaption>Mercenaries Engineering's own Maya-to-Rumba walkthrough, on the Rumba Animation channel. This is the export-and-sync loop that 3.0 is built to make optional.</figcaption>
+</figure>
+
 I have unpicked enough of those round trips to know that the cost is almost
 never the rigging. It is the distance between the two applications, and the
 fact that nobody can see both ends at once. Put the rig graph in the same scene
@@ -121,4 +129,7 @@ and the Arango partnership as reported by CG Channel and Digital Production;
 both were read in syndication and in search, as the publishers' pages and
 Mercenaries Engineering's own site are unreachable from the writing
 environment. The 2023 licence figures are CG Channel's, from its Rumba 1.2
-coverage, and are not confirmed as current.*
+coverage, and are not confirmed as current. Mercenaries Engineering publishes no
+downloadable press kit, so the character-rig artwork here is a stand-in: free-licence
+Blender Foundation work from the Sintel open movie, via Wikimedia Commons. None of it
+shows Rumba.*
