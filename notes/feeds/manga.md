@@ -1,6 +1,51 @@
-# Manga — harvested 2026-12-25T11:47:36.879Z
+# Manga — harvested 2026-12-25T19:27:50.598Z
 
 ## Anime News Network
+
+### Merry Christmas 2026 From Around the Anime World, Part V
+Fri, 25 Dec 2026 14:00:00 -0500 — https://www.animenewsnetwork.com/interest/2026-12-25/merry-christmas-2026-from-around-the-anime-world-part-v/.245228
+
+Featuring Makoto Shinkai, <i>Precure, Cosmic Princess Kaguya!, Starship Troopers, Goodbye, Lara,</i> Mappa, <i>Chibi Maruko-chan, I Made Friends with the Second Prettiest Girl in My Class, Chainsmoker Cat, Now That We Draw, Expelled from Paradise</i>, & more!
+
+### Merry Christmas 2026 From Around the Anime World, Part IV
+Fri, 25 Dec 2026 13:00:00 -0500 — https://www.animenewsnetwork.com/interest/2026-12-25/merry-christmas-2026-from-around-the-anime-world-part-iv/.245227
+
+Featuring <i>Re:ZERO, Dr. Stone, RuriDragon,</i> Hatsune Miku, <i>Rascal Does Not Dream of Bunny Girl Senpai,</i> Kizuna Ai, <i>Chibi Maruko-chan, Saiki K.,</i> Kagami Yoshimizu, <i>Is the order a rabbit?, The Angel Next Door Spoils Me Rotten,</i> & more!
+
+### Merry Christmas 2026 From Around the Anime World, Part III
+Fri, 25 Dec 2026 12:15:00 -0500 — https://www.animenewsnetwork.com/interest/2026-12-25/merry-christmas-2026-from-around-the-anime-world-part-iii/.245225
+
+Featuring <i>Oshi no Ko, Detective Conan, Rent-A-Girlfriend, Doraemon,</i> Yuki Kaji, Yuki Midorikawa, BABYMETAL, <i>Alya Sometimes Hides Her Feelings in Russian, Even the Student Council Has Its Holes!, Toilet-Bound Hanako-kun)</i> & more!
+
+### Shiranui Anime Movie Review
+Fri, 25 Dec 2026 12:00:00 -0500 — https://www.animenewsnetwork.com/review/shiranui/anime-movie/.244218
+
+<i>Shiranui</i> absolutely doesn’t shrink from the ugly, painful emotions around abusive families, and this makes it a particularly difficult watch at times.
+
+### Merry Christmas 2026 From Around the Anime World, Part II
+Fri, 25 Dec 2026 11:45:29 -0500 — https://www.animenewsnetwork.com/interest/2026-12-25/merry-christmas-2026-from-around-the-anime-world-part-ii/.245224
+
+Featuring <i>Frieren, My Hero Academia, Pokémon, The Exiled Heavy Knight Knows How to Game the System, Mofusand, Blue Archive, Gundam X</i>, Takeshi Okano, Shinya Owada, Odekake Kozame, Ami Shibata, & more!
+
+### A Certain Scientific Railgun Season 4's New Teaser Announces Title
+Fri, 25 Dec 2026 11:22:03 -0500 — https://www.animenewsnetwork.com/daily-briefs/2026-12-25/a-certain-scientific-railgun-season-4-new-teaser-announces-title/.245230
+
+The YouTube channel for the franchise based on Kazuma Kamachi's A Certain Magical Index light novel series presented a new teaser promotional video on...
+
+### I Lost My Adventurer's License Anime's New Video Unveils Mono no Aware's Ending Song
+Fri, 25 Dec 2026 11:03:48 -0500 — https://www.animenewsnetwork.com/news/2026-12-25/i-lost-my-adventurer-license-anime-new-video-unveils-mono-no-aware-ending-song/.245229
+
+Anime premieres on January 7
+
+### Firefly Wedding Anime Gets 2nd Season in 2027
+Fri, 25 Dec 2026 10:00:00 -0500 — https://www.animenewsnetwork.com/news/2026-12-25/firefly-wedding-anime-gets-2nd-season-in-2027/.245204
+
+Takahiro Kamei returns to direct 2nd season
+
+### The Most Anticipated Anime of Winter 2027
+Fri, 25 Dec 2026 09:00:00 -0500 — https://www.animenewsnetwork.com/seasonal/2027/winter/.244126
+
+Director Sōta Ueno (SHIBOYUGI) is tackling the classic shojo series <cite>Dengeki Daisy</cite>, and programming block Noitamina is adding the gorgeously animated <cite>Bless</cite> to its line-up. Read on below to find out which series to keep an eye out for come January.
 
 ### Booty Royale: Never Go Down Without a Fight! Anime's Video Previews Theme Song
 Fri, 25 Dec 2026 01:50:11 -0500 — https://www.animenewsnetwork.com/news/2026-12-25/booty-royale-never-go-down-without-a-fight-anime-video-previews-theme-song/.245218
@@ -17,56 +62,41 @@ Thu, 24 Dec 2026 22:00:00 -0500 — https://www.animenewsnetwork.com/news/2026-1
 
 Haruna Mikawa, Taihi Kimura, Mai Kanno, Yukari Anzai star in studio Team TillDawn's anime
 
-### Otaku Vampire's Love Bite Anime Casts Kana Ichinose
-Thu, 24 Dec 2026 20:07:47 -0500 — https://www.animenewsnetwork.com/news/2026-12-24/otaku-vampire-love-bite-anime-casts-kana-ichinose/.245210
-
-Ichinose plays protagonist Hina Arukado
-
-### A Lullaby from Hell Manga Review
-Thu, 24 Dec 2026 12:00:00 -0500 — https://www.animenewsnetwork.com/review/lullabies-from-hell/manga/.243926
-
-When people warn you that this book is gory and gross, they aren’t kidding.
-
-### This Week in Anime - Ghosts of TWIA Past Stave Two
-Thu, 24 Dec 2026 10:00:00 -0500 — https://www.animenewsnetwork.com/this-week-in-anime/2026-12-24/.245160
-
-The Grim Spectres now visit Jairus and Sylvia to dispense more anime. Charles Dickens, I am so sorry.
-
-### The Gyaru has Yet to Discover The Guy She Was Interested in Wasn't a Guy at All
-Thu, 24 Dec 2026 09:00:00 -0500 — https://www.animenewsnetwork.com/feature/2026-12-24/the-gyaru-has-yet-to-discover-the-guy-she-was-interested-in-wasnt-a-guy-at-all/.245197
-
-Is it possible to animate a title strongly associated with one color and voice an authentic romantic conversation among music nerds without getting sued?
-
-### The World's Strongest Witch ‒ Episode 12
-Thu, 24 Dec 2026 08:30:00 -0500 — https://www.animenewsnetwork.com/review/the-world-strongest-witch/episode-12/.245188
-
-Aside from the lack of narrative resolution this season, <i>The World's Strongest Witch</i>'s finale is cute, fun, and just a little bit more of all the reasons why I kept tuning into this show.
-
-### Arcanadea TV Anime's Main Promotional Video Previews Theme Songs
-Thu, 24 Dec 2026 05:40:14 -0500 — https://www.animenewsnetwork.com/news/2026-12-24/arcanadea-tv-anime-main-promotional-video-previews-theme-songs/.245202
-
-Sou performs "Dear You" opening song, SILENT SIREN perform "Aimuchi" ending song
-
-### The Demons Are Planning Something Good Anime's Teaser Unveils More Cast & Staff, April Debut
-Thu, 24 Dec 2026 04:53:12 -0500 — https://www.animenewsnetwork.com/news/2026-12-24/the-demons-are-planning-something-good-anime-teaser-unveils-more-cast-and-staff-april-debut/.245201
-
-Hiroyuki Yoshino, Shūichirō Umeda, Hikaru Tōno join anime's cast
-
-### Ghibli Park to Expand With Nausicaä of the Valley of the Wind Area
-Thu, 24 Dec 2026 04:15:38 -0500 — https://www.animenewsnetwork.com/news/2026-12-24/ghibli-park-to-expand-with-nausicaa-of-the-valley-of-the-wind-area/.245200
-
-New area to inaugurate park's Phase 3 of expansion in 2030 or later
-
-### Monster Strike's Mera×Death: Shinigami to Boku no Ijō na Koi Anime Posts 3rd Video
-Thu, 24 Dec 2026 04:15:12 -0500 — https://www.animenewsnetwork.com/news/2026-12-24/monster-strike-mera-death-shinigami-to-boku-no-ijo-na-koi-anime-posts-3rd-video/.245195
-
-Series debuts on January 5
-
 ## Crunchyroll News
 
 _Nothing in the last 48 hours._
 
 ## Anime Corner
+
+### A Certain Scientific Railgun Season 4 Teaser Trailer and Title Revealed
+Fri, 25 Dec 2026 16:43:42 GMT — https://animecorner.me/a-certain-scientific-railgun-season-4-reveals-f-title-and-teaser-trailer/
+
+A Certain Scientific Railgun F (Season 4) revealed a teaser trailer. It will follow Mikoto Misaka as she attempts to escape a prison that suppresses her powers.
+
+### Firefly Wedding Season 2 Officially Announced for 2027
+Fri, 25 Dec 2026 15:03:35 GMT — https://animecorner.me/firefly-wedding-season-2-announced/
+
+Firefly Wedding Season 2 has been officially announced for 2027, with a teaser visual and video released right after the Season 1 finale.
+
+### Demon Slayer Celebrates Christmas 2026 With New Illustration by ufotable
+Fri, 25 Dec 2026 14:24:42 GMT — https://animecorner.me/demon-slayer-celebrates-christmas-2026-with-new-illustration-by-ufotable/
+
+Demon Slayer: Kimetsu no Yaiba released a Christmas poster featuring a new illustration by ufotable on December 25.
+
+### Sakamoto Days, Mashle and 9 More Anime Sequels to Watch in Winter 2027
+Fri, 25 Dec 2026 12:58:53 GMT — https://animecorner.me/11-anime-sequels-to-watch-in-winter-2027/
+
+11 anime sequels to watch in Winter 2027, from Sakamoto Days to Spice and Wolf, with release dates and where to stream each one.
+
+### One-Punch Man Season 3 Part 2 to Stream on Hulu, Netflix, Disney+ and Crunchyroll From January 9
+Fri, 25 Dec 2026 12:45:56 GMT — https://animecorner.me/one-punch-man-season-3-part-2-hulu-netflix-disney-plus-crunchyroll/
+
+One-Punch Man Season 3 Part 2 streams from January 9 on Hulu in the US, with Netflix, Disney+ and Crunchyroll covering other regions.
+
+### Fall 2026 Anime Rankings – Week 12
+Fri, 25 Dec 2026 12:30:00 GMT — https://animecorner.me/fall-2026-anime-rankings-week-12/
+
+Firefly Wedding tops the Fall 2026 anime rankings for a third straight week, while The Ramparts of Ice Season 2 jumps to fourth in Week 12.
 
 ### I Got a Cheat Skill in Another World (Iseleve) Season 2 Reveals Second Key Visual
 Fri, 25 Dec 2026 11:12:55 GMT — https://animecorner.me/i-got-a-cheat-skill-in-another-world-iseleve-season-2-reveals-second-key-visual/
@@ -98,37 +128,17 @@ Thu, 24 Dec 2026 23:58:50 GMT — https://animecorner.me/otaku-vampires-love-bit
 
 The previously announced Otaku Vampire's Love Bite anime has cast Kana Ichinose as the&hellip;
 
-### Baki Publisher Officially Allows Fans to Post Manga Panels and Monetize Videos
-Thu, 24 Dec 2026 19:41:55 GMT — https://animecorner.me/baki-manga-panel-sharing-social-media-fan-video-monetization-guidelines/
-
-Baki fans can now share manga panels on social media and monetize eligible videos under new official guidelines. Anime footage is excluded.
-
-### You and I Are Polar Opposites and The Ramparts of Ice Reveal Joint Finale Illustration
-Thu, 24 Dec 2026 16:48:41 GMT — https://animecorner.me/you-and-i-are-polar-opposites-and-the-ramparts-of-ice-reveal-joint-finale-illustration/
-
-Miyu Suzuki and Koyuki Hikawa thank fans in a new illustration marking the end of the 2026 “Kocha Agasawa Anime Year.”
-
-### Jujutsu Kaisen Gets New JUMP MV Featuring jo0ji's "Yoake no Uta"
-Thu, 24 Dec 2026 14:13:19 GMT — https://animecorner.me/jujutsu-kaisen-jump-mv-jo0ji-yoake-no-uta/
-
-The 63rd JUMP MV features panels from Gege Akutami’s Jujutsu Kaisen manga with jo0ji’s “Yoake no Uta,” the ending theme for The Culling Game Part 1.
-
-### Frieren, Re:ZERO, Oshi no Ko and More Celebrate Christmas 2026 With New Anime and Manga Illustrations
-Thu, 24 Dec 2026 13:41:46 GMT — https://animecorner.me/anime-christmas-2026-illustrations/
-
-Frieren, Re:ZERO, Oshi no Ko, and Roshidere are among the series celebrating Christmas 2026 with new visuals and illustrations.
-
-### Kadokawa Tests AI English Translations on Over 60,000 Manga Pages
-Thu, 24 Dec 2026 09:48:25 GMT — https://animecorner.me/kadokawa-mantra-english-manga-translations-kadocomi/
-
-KADOKAWA and Mantra are testing free AI-assisted English translations on KadoComi across more than 60,000 manga pages.
-
-### Lord of Mysteries Season 2 New Trailer, Visual and January 16 Premiere With Simultaneous English Dub Revealed
-Thu, 24 Dec 2026 08:07:59 GMT — https://animecorner.me/lord-of-mysteries-season-2-new-trailer-key-visual-january-16-premiere/
-
-Lord of Mysteries Season 2 premieres worldwide on January 16, 2027, with an English dub launching the same day overseas.
-
 ## MyAnimeList News
+
+### Hotaru no Yomeiri Season 2 Announced for 2027
+Fri, 25 Dec 2026 07:30:34 -0800 — https://myanimelist.net/news/75094328?_location=rss
+
+The 12th and final episode of Hotaru no Yomeiri (Firefly Wedding) ended with an announcement on Saturday that a second season is in production. The official website also revealed the returning main cast, staff, a teaser visual (pictured), and an announcement promotional video. The second season is scheduled to premiere on Fuji TV network in 2027. Voice actors Lynn (Bukiyou na Senpai.) and Kouki Uchiyama (Horimiya) are starring as Satoko Kirigaya and Shinpei Gotou, respectively. Staff Director: T...
+
+### Light Novel Shibou Yuugi de Meshi wo Kuu. Concludes with 11th Volume
+Fri, 25 Dec 2026 04:12:17 -0800 — https://myanimelist.net/news/75093902?_location=rss
+
+Yuushi Ukai s Shibou Yuugi de Meshi wo Kuu. (Playing Death Games to Put Food on the Table) light novel ended its main story with 11th volume on Friday. Ukai began penning the action suspense novel under the MF Bunko J imprint with illustrations by Necometal in November 2022. Kadokawa published the tenth volume on June 25. Monthly Comp Ace began serializing a manga adaptation by Banzai Kotobuki Daienkai in April 2023. Kadokawa released the sixth volume on July 23. Yen Press licensed the ligh...
 
 ### Manga Ninja to Koroshiya no Futarigurashi Concludes Serialization
 Thu, 24 Dec 2026 21:34:23 -0800 — https://myanimelist.net/news/75093239?_location=rss
@@ -149,16 +159,6 @@ The official website of the Ma no Mono-tachi wa Kuwadateru (The Demons Are Plann
 Wed, 23 Dec 2026 14:12:16 -0800 — https://myanimelist.net/news/75087665?_location=rss
 
 Good Smile Company announced on Thursday that the second installment of its original mecha anime project, Gattai-shin Series (The God of Combined Series), is scheduled to premiere in 2027. The Gattai-shin Series is a Good Smile Company project launched to mark the company s 25th anniversary. Developed under its Mecha Smile hobby label, the project will feature a new combining robot anime and accompanying toys each year, with a different combining theme for each installment. The first insta...
-
-### Kikansha no Mahou wa Tokubetsu desu Third Season in Production
-Wed, 23 Dec 2026 10:03:03 -0800 — https://myanimelist.net/news/75086311?_location=rss
-
-The 12th and final episode of Kikansha no Mahou wa Tokubetsu desu (A Returner s Magic Should Be Special) ended with an announcement on Thursday that the third season is in production. The website also revealed a commemorative illustration (pictured above) and an announcement video. Produced by Arvo Animation, the first season aired in 12 episodes in Fall 2023. The second season premiered on October 8. Crunchyroll simulcast the anime series with subtitles outside of Asia and subsequently be...
-
-### Tensei shitara Ken deshita Third Season in Production
-Wed, 23 Dec 2026 07:30:02 -0800 — https://myanimelist.net/news/75084686?_location=rss
-
-Production company Nikkatsu announced a third season for the Tensei shitara Ken deshita (Reincarnated as a Sword) anime series on Thursday, revealing an announcement commercial and a commemorative illustration (pictured above). Produced by animation studio C2C, the first season adapting Yuu Tanaka s action fantasy light novel aired in 12 episodes in Fall 2022. The second season premiered on October 8 and ended with 12 episodes on December 17. Sentai Filmworks licensed the anime in North Am...
 
 ## Otaku USA
 

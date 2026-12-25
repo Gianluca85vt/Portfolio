@@ -1,6 +1,31 @@
-# Film & TV — harvested 2026-12-25T11:47:36.879Z
+# Film & TV — harvested 2026-12-25T19:27:50.598Z
 
 ## Variety
+
+### Christmas Eve Box Office: Avengers: Doomsday Leads With Sizable $24 Million, Jumanji 3 Scores $5.6 Million in Previews
+Fri, 25 Dec 2026 18:37:40 +0000 — https://variety.com/2026/film/box-office/avengers-doomsday-christmas-eve-box-office-jumanji-3-previews-1236984418/
+
+Avengers: Doomsday dominated at the box office on Christmas Eve, with Disney s Marvel sequel unwrapping $24.2 million on Thursday from 4,020 North American theaters. Doomsday will easily tower over the competition with projections of $115 million to $130 million in its sophomore outing. So far, the comic book epic has grossed $519 million domestically and [ ]
+
+### Trump Tells Troops He Prefers Home Alone 2 to the Original Because I m in It
+Fri, 25 Dec 2026 18:02:34 +0000 — https://variety.com/2026/film/news/trump-favorite-christmas-movie-home-alone-2-1236984431/
+
+Donald Trump was questioned about his favorite Christmas movie, and — surprise! — it s the one in which he makes a cameo. On a phone call with a United States service member on Christmas Eve, Trump first said his most-watched holiday film is Jimmy Stewart, struggling to come up with the title It s a Wonderful [ ]
+
+### Harry Potter Review: HBO Delivers a Whimsical, Magical Reentry Into the Wizarding World
+Fri, 25 Dec 2026 16:57:22 +0000 — https://variety.com/2026/tv/reviews/harry-potter-review-hbo-1236983071/
+
+It’s been nearly 30 years since J.K. Rowling’s novel “Harry Potter and the Philosopher’s Stone” debuted in the U.K., and quickly became a global sensation. Just four years later, Warner Bros. launched the film series starring Daniel Radcliffe, Emma Watson and Rupert Grint. Now, 25 years after the Wizarding World first came to life on [ ]
+
+### Scott Eastwood Thanks Fans for Love and Support Following Dad Clint s Death: Our Family Can Feel It
+Fri, 25 Dec 2026 16:36:57 +0000 — https://variety.com/2026/film/news/clint-eastwood-son-scott-eastwood-tribute-1236983427/
+
+Scott Eastwood has spoken out publicly for the first time since his father, legendary actor and director Clint Eastwood, died Tuesday at 96. Thanks for all the love and support, our family can feel it, Eastwood wrote in a tribute on Instagram with a photo of him as a toddler perched on his dad s shoulders. [ ]
+
+### ‘Bridgerton’ Season 5 First Look: Francesca and Michaela’s Love Story Gets May Release Date, All Episodes Dropping at Once
+Fri, 25 Dec 2026 13:00:00 +0000 — https://variety.com/2026/tv/news/bridgerton-season-5-first-look-photos-may-release-date-francesca-1236982876/
+
+Bridgerton Season 5 is set to premiere May 13, 2027. And as a special treat for the ton that has been awaiting the return of Shonda Rhimes Netflix romance, the streamer will be dropping all eight episodes at once. Here s the official description for Bridgerton Season 5, which will focus on the love story between [ ]
 
 ### Harry Potter Premiere Adds Flashback to Voldemort Killing Harry s Parents, Ron and Hermione s Home Lives and More New Scenes
 Fri, 25 Dec 2026 11:00:00 +0000 — https://variety.com/2026/tv/news/harry-potter-premiere-voldemort-flashback-hermione-parents-1236983042/
@@ -12,47 +37,52 @@ Fri, 25 Dec 2026 09:00:00 +0000 — https://variety.com/2026/tv/news/one-punch-m
 
 One-Punch Man, the anime about a hero who can beat anyone with a single blow, has lined up its international streaming homes, with Crunchyroll, Disney+, Hulu and Netflix set to carry the second part of its third season from Jan. 9, the same day it premieres in Japan. Viz Media announced the rollout. There are [ ]
 
-### Frieren Star Ichinose Kana to Lead Viz Media Anime of Julietta Suzuki s Otaku Vampire s Love Bite (EXCLUSIVE)
-Thu, 24 Dec 2026 23:00:00 +0000 — https://variety.com/2026/tv/news/frieren-star-ichinose-kana-otaku-vampires-love-bite-anime-1236981188/
-
-Ichinose Kana, the voice actor known for Frieren: Beyond Journey s End, Mobile Suit Gundam: The Witch from Mercury and Medalist, has been cast as the lead of Otaku Vampire s Love Bite, the TV anime based on Julietta Suzuki s supernatural romantic comedy manga. Viz Media revealed the casting on Dec. 24. Ichinose plays Hina Alucard, a [ ]
-
 ### Au Revoir, ‘Emily in Paris’: Why Netflix’s Unrepentant Ode to Capitalism Was, Unfortunately, the Show of Our Time
 Thu, 24 Dec 2026 23:00:00 +0000 — https://variety.com/2026/tv/columns/emily-in-paris-series-finale-review-netflix-1236983207/
 
 SPOILER ALERT: This article contains light spoilers for the final season of “Emily in Paris,” now streaming on Netflix. You could find a worse way to track the decline of the American dream than the arc of the Darren Star heroine. After cutting his teeth on primetime soaps, the prolific showrunner pivoted to cable with [ ]
+
+### Frieren Star Ichinose Kana to Lead Viz Media Anime of Julietta Suzuki s Otaku Vampire s Love Bite (EXCLUSIVE)
+Thu, 24 Dec 2026 23:00:00 +0000 — https://variety.com/2026/tv/news/frieren-star-ichinose-kana-otaku-vampires-love-bite-anime-1236981188/
+
+Ichinose Kana, the voice actor known for Frieren: Beyond Journey s End, Mobile Suit Gundam: The Witch from Mercury and Medalist, has been cast as the lead of Otaku Vampire s Love Bite, the TV anime based on Julietta Suzuki s supernatural romantic comedy manga. Viz Media revealed the casting on Dec. 24. Ichinose plays Hina Alucard, a [ ]
 
 ### Harry Potter Takes Over the HBO Max App With New Features (EXCLUSIVE)
 Thu, 24 Dec 2026 20:15:00 +0000 — https://variety.com/2026/tv/global/harry-potter-hbo-max-app-features-profiles-1236984298/
 
 Revelio, HBO Max! Ahead of the launch of HBO’s $200 million adaptation of “Harry Potter,” the marketing team have given its streaming platform, HBO Max, a magical update. The app, which is available in 130 territories worldwide, has transitioned into a “Potter’-themed takeover experience. It includes a themed animation along with audio showing Hogwarts letters [ ]
 
-### Gabriel Iglesias on His 10th Comedy Special, Staying Out of Politics and His Joke About Being in the Epstein Files
-Thu, 24 Dec 2026 19:30:00 +0000 — https://variety.com/2026/tv/news/gabriel-iglesias-netflix-special-epstein-files-joke-1236984346/
-
-Gabriel Iglesias wished his fans a merry Christmas with a new Netflix special. His 10th stand-up hour, “Lone Star Fluffy,” brings the animated, affable comedian to San Antonio, which he calls his “home away from home.” Iglesias riffs on Californians moving to Texas, fanboying over Eddie Murphy and headlining Los Angeles’ SoFi Stadium with Jo [ ]
-
-### Peacock’s The Traitors Season Premiere and Ariana Grande Concert Film to Get Special Airings on NBC
-Thu, 24 Dec 2026 18:00:00 +0000 — https://variety.com/2026/tv/news/ariana-grande-concert-film-traitors-premiere-peacock-nbc-1236984135/
-
-Santa Peacock is leaving an Ariana Grande and “Traitors” surprise in the NBC stockings. NBC was set to announce on Christmas Eve that Ariana Grande’s “The Eternal Sunshine Tour,” currently streaming on Peacock, will get a special airing on NBC next month, while the upcoming Season 5 premiere of Peacock’s “The Traitors” will also get [ ]
-
-### Werwulf Director Robert Eggers on the Movie s Disturbing Transformation Scene and Why It s a Great Christmas Film
-Thu, 24 Dec 2026 18:00:00 +0000 — https://variety.com/2026/film/features/werwulf-robert-eggers-transformation-christmas-release-date-1236976810/
-
-Writer-director Robert Eggers has returned for the holidays with the feel-bad movie of the year. Two years after the Christmas Day release of the blood-drenched romance “Nosferatu,” Eggers is gifting his nightmarish fifth film “Werwulf” to the world, in theaters today via Focus Features. Co-written with his frequent collaborator Sjón, the film stars Aaron Taylor-Johnson, [ ]
-
-### ‘King’ Review: Bollywood’s Emperor Shah Rukh Khan Has No Clothes in A.I. Action Slog
-Thu, 24 Dec 2026 16:33:50 +0000 — https://variety.com/2026/film/news/king-review-1236984165/
-
-Hollywood might survive the one-two punch of Clint Eastwood’s passing and the release of “Avengers: Doomsday,” but its Hindi-language cousin needs to be pulled off life support. With megastar Shah Rukh Khan in the title role — echoing his real-world nickname, “King Khan” — Siddharth Anand’s unpleasant action outing “King” is more meta-text than actual [ ]
-
-### Charter Sues L.A. Lakers Over $200 Million Spectrum SportsNet Deal
-Thu, 24 Dec 2026 16:19:54 +0000 — https://variety.com/2026/tv/news/charter-sues-la-lakers-sportsnet-tv-deal-1236984269/
-
-The fight between cable giant Charter Communications and the Los Angeles Lakers just got litigious. Charter sued the NBA team Dec. 23 in the U.S. District Court for the Central District of California Western Division, preemptively seeking a declaratory ruling that Charter has no obligation or liability under the Lakers local TV contract, worth about [ ]
-
 ## The Hollywood Reporter
+
+### Netflix Drops Christmas Day Look at Bridgerton Season 5, Announces Premiere Date
+Fri, 25 Dec 2026 18:08:37 +0000 — https://www.hollywoodreporter.com/tv/tv-news/netflix-bridgerton-first-look-season-five-1236783922/
+
+The fifth season will center around the romance between Francesca Bridgerton and Michaela Stirling.
+
+### Scott Eastwood Speaks Out After Father Clint Eastwood s Death, Says Family Can Feel the Love and Support
+Fri, 25 Dec 2026 16:43:06 +0000 — https://www.hollywoodreporter.com/movies/movie-news/scott-eastwood-pays-tribute-father-clint-eastwood-death-1236782815/
+
+Scott, who followed in his father's Hollywood footsteps, has appeared in four of Clint's movies.
+
+### Green and Mean 60 Years On: How Dr. Seuss Animated Grinch Special Stole a Holiday and Hearts
+Fri, 25 Dec 2026 15:45:00 +0000 — https://www.hollywoodreporter.com/tv/tv-features/how-the-grinch-stole-christmas-tv-special-60th-anniversary-1236781434/
+
+Chuck Jones Companies President Craig Kausen, Seuss Enterprises CEO Susan Brandt, Sara Karloff and creatives behind Universal theme parks’ bicoastal “Grinchmas” unwrap how the 1966 'How the Grinch Stole Christmas!' adaptation helped shape the timeless character and his poignant message for more than six decades.
+
+### Where to Stream NBA Christmas Day Games Online
+Fri, 25 Dec 2026 14:35:00 +0000 — https://www.hollywoodreporter.com/tv/tv-news/watch-nba-christmas-games-2026-basketball-streaming-free-1236783879/
+
+For the 19th consecutive year, the NBA has five games slated for Dec. 25.
+
+### NBA on Christmas Day: Celebrities Courtside Throughout the Years
+Fri, 25 Dec 2026 14:00:00 +0000 — https://www.hollywoodreporter.com/lists/nba-christmas-day-celebrities-courtside/
+
+It's the most wonderful time of the year... to watch basketball. From Rihanna to Timothée Chalamet, The Hollywood Reporter rounds up stars who've spent the holiday at NBA games.
+
+### What Happened When Jalen Brunson Met Quinta Brunson
+Fri, 25 Dec 2026 13:00:00 +0000 — https://www.hollywoodreporter.com/business/business-news/jalen-brunson-quinta-brunson-chase-freedom-ad-debut-1236782416/
+
+Chase connected the two Brunsons, no relation that they know of, for a comedic ad campaign that debuted on Christmas.
 
 ### When and Where to Watch Harry Potter and the Philosopher s Stone TV Reboot
 Fri, 25 Dec 2026 02:56:45 +0000 — https://www.hollywoodreporter.com/tv/tv-news/where-to-watch-harry-potter-tv-series-2026-hbo-max-free-trial-1236783857/
@@ -74,37 +104,52 @@ Thu, 24 Dec 2026 21:27:35 +0000 — https://www.hollywoodreporter.com/movies/mov
 
 'Werwulf,' 'Mr. Irrelevant' and 'The Angry Birds Movie 3' are among the newcomers for the holiday frame.
 
-### U2 Releasing New Version of Bono The Edge: A Sort of Christmas Homecoming, With David Letterman on Christmas Eve
-Thu, 24 Dec 2026 19:16:02 +0000 — https://www.hollywoodreporter.com/music/music-news/u2-bono-the-edge-christmas-homecoming-david-letterman-new-1236783699/
-
-"A winter's night in a Dublin pub. Music and friends, songs and stories. A very special moment in time," the band posted on X.
-
-### Emily in Paris Stars Tease Serious Closure in Final Season: I Cried When I Read the Ending
-Thu, 24 Dec 2026 18:45:38 +0000 — https://www.hollywoodreporter.com/tv/tv-news/emily-in-paris-end-darren-star-lucas-bravo-minnie-driver-1236783695/
-
-The Lily Collins-starring comedy initially faced criticism from French media outlets, but now the Netflix hit is wrapping on its own terms after six seasons with the denouement creator Darren Star envisioned "for a long time."
-
-### The Studio Creators Seth Rogen and Evan Goldberg Reveal How Madonna Biopic Became Part of Season 2 Story Line
-Thu, 24 Dec 2026 18:03:16 +0000 — https://www.hollywoodreporter.com/tv/tv-news/the-studio-seth-rogen-evan-goldberg-madonna-biopic-season-2-1236783689/
-
-They also hope that this spurs the long-gestating film to finally get made: "I want to see this movie so f***ing badly. I think everyone will after this. And they’ll want Julia Garner to be the star of it.”
-
-### The ‘Cliff Booth’ Novel Explains the Movie’s Biggest Mystery
-Thu, 24 Dec 2026 17:15:00 +0000 — https://www.hollywoodreporter.com/movies/movie-features/quentin-tarantino-cliff-booth-novel-movie-biggest-mystery-1236781589/
-
-The ‘Once Upon a Time in Hollywood’ sequel is raucous and shocking. Quentin Tarantino’s tie-in book reveals it’s also a fond farewell.
-
-### TV s Yule Log Turns 60 This Christmas
-Thu, 24 Dec 2026 16:46:25 +0000 — https://www.hollywoodreporter.com/tv/tv-news/tv-yule-log-60-christmas-1236783665/
-
-How a short, jerky 16mm clip of a cozy fireplace became an American tradition — and evolved into a multiverse of branded tie-ins for streaming’s passive-viewing communities.
-
-### The New Harry Potter Trio Prepares to Stupefy Us All
-Thu, 24 Dec 2026 16:37:09 +0000 — https://www.hollywoodreporter.com/tv/tv-features/harry-potter-actors-interview-tv-series-dominic-mclaughlin-1236778255/
-
-Dominic McLaughlin (Harry Potter), Alastair Stout (Ron Weasley) and Arabella Stanton (Hermione Granger) tell us about carrying the weight of the Wizarding World on their shoulders, their favorite days from filming and which Hogwarts house they're really in.
-
 ## Deadline
+
+### ‘Emily In Paris’ Star Lily Collins Breaks Down “More Mature” New Love Interest In Season 6: “They Couldn’t Help Their Feelings”
+Fri, 25 Dec 2026 18:30:00 +0000 — https://deadline.com/2026/12/emily-in-paris-season-6-new-love-interest-lily-collins-1237258528/
+
+SPOILER ALERT: This post spoils a major plot point of Season 6 of Emily in Paris. The sixth and final season of Netflix’s Emily in Paris introduces one final new beau for Lily Collins’ Emily Cooper, but added complications of a job switch are involved in what becomes a romantic relationship. Following a yay boo [ ]
+
+### Jeff Headlee Dies: Mountain Monsters Cast Member Was 69
+Fri, 25 Dec 2026 17:37:56 +0000 — https://deadline.com/2026/12/jeff-headlee-dead-mountain-monsters-1237258611/
+
+Jeff Headlee, known for his role on the reality show Mountain Monsters, has died. His brother Cody tells TMZ Headlee had been battling health issues and died of natural causes Wednesday at his home in Beverly, Ohio. He was 69. In the show, Headlee was a key member of the Appalachian Investigators of Mysterious Sightings [ ]
+
+### Doomsday Ties With Brand New Day As Fastest To Half Billion At Domestic B.O. After $24M+ 2nd Best Christmas Eve; Jumanji Leads Previews
+Fri, 25 Dec 2026 16:38:00 +0000 — https://deadline.com/2026/12/box-office-doomsday-spider-man-brand-new-day-record-1237258127/
+
+CHRISTMAS DAY UPDATE: Disney/Marvel s Avengers: Doomsday began unwrapping more cash before its Christmas week blitz with an estimated $24.7M yesterday, the second best haul for a movie on Christmas Eve after Star Wars: The Force Awakens $27.3M record for the day and ahead of 2019 s Star Wars: The Rise of Skywalker ($20.2M). That s an awesome [ ]
+
+### ‘Harry Potter’: What The Critics Are Saying About HBO’s Big-Budget TV Adaptation Of J. K. Rowling’s Book Series
+Fri, 25 Dec 2026 16:35:25 +0000 — https://deadline.com/2026/12/harry-potter-reviews-hbo-j-k-rowling-1237257396/
+
+The reviews are coming in for the highly anticipated Harry Potter and the Philosopher s Stone series adaptation, and it is clearly a mixed bag. The first two episodes dropped this morning on HBO Max. We ll start off with a positive review from The Guardian’s Michael Hogan, who describes the series as “the most magical TV [ ]
+
+### How HBO s Harry Potter Series Introduces Paapa Essiedu s Professor Severus Snape
+Fri, 25 Dec 2026 16:30:00 +0000 — https://deadline.com/2026/12/hbo-harry-potter-series-introduces-paapa-essiedu-snape-1237257777/
+
+SPOILER ALERT! This post contains details from the first two episodes of HBO s Harry Potter and the Philosopher s Stone. Harry Potter and the Philosopher s Stone takes its time getting viewers to Hogwarts School of Witchcraft and Wizardry, which delays the introduction of some major characters, including Paapa Essideu s Professor Severus Snape. After a unique opening, [ ]
+
+### HBO s Harry Potter TV Series Distinguishes Itself With Key Changes In Premiere Episode
+Fri, 25 Dec 2026 16:00:00 +0000 — https://deadline.com/2026/12/hbo-harry-potter-tv-series-premiere-changes-differences-1237257764/
+
+SPOILER ALERT! This post contains details from the premiere episode of HBO s Harry Potter and the Philosopher s Stone. HBO’s new Harry Potter television series is setting itself apart from the book and the original film franchise from the opening sequence. Harry Potter and the Philosopher’s Stone, which premiered with two episodes in the early morning [ ]
+
+### A Christmas Cocktail With Cliff Booth: Mixologist Lonnie Finley On The Tiki Secrets Of David Fincher And Quentin Tarantino’s ’70s-set LA Noir
+Fri, 25 Dec 2026 15:30:00 +0000 — https://deadline.com/2026/12/cliff-booth-cocktails-brad-pitt-david-fincher-quentin-tarantino-1237258504/
+
+Brad Pitt is certainly a Jack of all trades in Netflix’s Christmas release The Further Mis-Adventures of Cliff Booth. In David Fincher’s vision of Quentin Tarantino’s scripted sequel to Once Upon a Time in Hollywood, the actor supplements the title character s dwindling work as a ’70s stuntman with side hustles as a rep-cinema projectionist, a [ ]
+
+### Wednesday , One Piece , Untamed , The Watcher , Forever Among 19 Netflix Series To Return In 2027
+Fri, 25 Dec 2026 15:00:00 +0000 — https://deadline.com/2026/12/wednesday-one-piece-untamed-netflix-series-return-2027-1237258177/
+
+Nineteen Netflix scripted series are confirmed to deliver new seasons in 2027. Netflix revealed their returns in a promo spot released Dec. 25 and featured during the streamer s NFL Christmas Gameday coverage. The list includes Netflix s top English-language series, Wednesday, whose upcoming third season will come out two years after Season 2 s 2025 debut, as [ ]
+
+### ‘Bridgerton’ Season 5 Sets Premiere Date On Netflix
+Fri, 25 Dec 2026 13:00:00 +0000 — https://deadline.com/2026/12/bridgerton-season-5-release-date-netflix-1237257502/
+
+Bridgerton fans have one more gift this Christmas Day. Netflix has set the release date for the show’s upcoming fifth season. Season 4 of the Shondaland regency era series — starring Hannah Dodd as Francesca Bridgerton and Masali Baduza as Michaela Stirling — will debut all eight of its episodes on May 13, 2027. This [ ]
 
 ### Scott Eastwood Thanks Fans For Outpouring Of Love Following Dad Clint s Death
 Fri, 25 Dec 2026 06:14:40 +0000 — https://deadline.com/2026/12/scott-eastwood-reaction-clint-death-thanks-1237258526/
@@ -121,51 +166,6 @@ Fri, 25 Dec 2026 01:08:00 +0000 — https://deadline.com/2026/12/artificial-ike-
 
 Although Elon Musk has proven a tough critic when it comes to celebrity impressions of himself, Ike Barinholtz went for a less obvious approach. The Emmy nominee, who plays Musk in Luca Guadagnino s Artificial, explained that he didn t want to do just a straight impression of the trillionaire SpaceX mogul for the film about his [ ]
 
-### Five Anime TV Series Movies Poised To Take Off In 2027
-Fri, 25 Dec 2026 01:00:00 +0000 — https://deadline.com/2026/12/anime-movies-tv-series-to-watch-2027-1237255529/
-
-The year 2027 is set to be a strong on in the world of anime, with several high-profile and long-running properties hitting screens alongside original ideas from buzzy directors. We have collated five anime TV shows and movies that should be on your radar in the new year. Scroll down to check them out. Window [ ]
-
-### Film TV-Themed Yule Logs: Where To Watch How To Stream Them
-Thu, 24 Dec 2026 23:27:05 +0000 — https://deadline.com/2026/12/yule-logs-film-tv-themed-1237258413/
-
-Christmas isn t just for giving anymore, it s also for streaming. And while there will be HBO s new Harry Potter series and an NBA quintiple-header on ABC and ESPN, some folks prefer tradition. For that there is the Yule Log. The Original The original, of course, is the WPIX Yule Log, a three-hour-long loop of a [ ]
-
-### Artificial Gets Real In Buzzy Limited Opening – Specialty Preview
-Thu, 24 Dec 2026 23:00:00 +0000 — https://deadline.com/2026/12/indie-films-opening-artificial-werwulf-coward-1237258246/
-
-Artificial beams onto the big screen Friday with Mubi’s Coward, also in limited releases, and Focus Features’ arthouse gore-fest Werewulf opening wide. A24’s The Debut by Jesse Eisenberg expands to 1,227 theaters this holiday weekend. Neon is sending Artificial, the Luca Guadagnino film that Amazon produced then dropped (for its unflattering portrayal of a key [ ]
-
-### ‘Emily In Paris’ Stars Lily Collins Ashley Park Discuss “Delicious” Cameos In Show’s Final Season: “It Felt Like A Breath Of Fresh Air”
-Thu, 24 Dec 2026 23:00:00 +0000 — https://deadline.com/2026/12/emily-in-paris-season-6-cameos-wallace-shawn-ken-jeong-1237257695/
-
-SPOILER ALERT: This post spoils some plot points for Season 6 of Emily in Paris. It may be the sixth and final season of Emily in Paris, but there are still some surprise guests to look forward to. A gruff jeweler, whom Emily meets with on a park bench monthly to give him Trader Joe’s [ ]
-
-### The Top Late-Night Moments Of 2026
-Thu, 24 Dec 2026 22:30:00 +0000 — https://deadline.com/2026/12/best-late-night-tv-moments-2026-1237254677/
-
-Late-night faced its biggest challenge ever this year with the loss of one of its most storied franchises and a political battle on another. The end of The Late Show, which began airing in 1993, took place on May 21 with Stephen Colbert going out in style. In terms of broadcast television, that only leaves [ ]
-
-### TV Show Book Adaptations Arriving In 2027
-Thu, 24 Dec 2026 21:45:30 +0000 — https://deadline.com/feature/tv-show-based-on-books-this-year-1236035246/
-
-Several best-selling books will make way for returning TV shows and new ones in 2027. The final few weeks of 2026 have Season 3 of Prime Video s Maxton Hall wrapping up in addition to the premiere of Harry Potter The Sorcerer s Stone on HBO Christmas Day. Next year has quite a mix of classics, [ ]
-
-### Book-To-Movie Adaptations Coming Out In 2027
-Thu, 24 Dec 2026 21:45:21 +0000 — https://deadline.com/feature/book-to-movie-adaptations-1236035322/
-
-With Dune: Part Three rounding out the big book-to-movie adaptations coming out in 2026, there are many to look forward to in 2027. Suzanne Collins Hunger Games prequel novel, Sunrise on the Reaping, dominated at the box office after it hit theaters Nov. 20. Denis Villeneuve s third Dune film will take elements from Frank Herbert s [ ]
-
-### ‘Emily In Paris’ Boss Darren Star Breaks Down Season 6’s Difficult New Romance Bids Adieu To French Soap Series
-Thu, 24 Dec 2026 21:00:00 +0000 — https://deadline.com/2026/12/emily-in-paris-season-6-darren-star-interview-ending-1237257728/
-
-SPOILER ALERT: This post spoils Season 6 of Emily in Paris now streaming on Netflix. The sun has set on Emily in Paris, which gifted viewers with its sixth and final season on Christmas Eve 2026. Opening in Greece, Season 6 still has many surprises for viewers including musical numbers, surprise cameos, new tourist destinations [ ]
-
-### Curry Barker s Anything But Ghosts Trailer Becomes Focus Features Biggest Debut Of All Time
-Thu, 24 Dec 2026 20:58:52 +0000 — https://deadline.com/2026/12/curry-barker-anything-but-ghosts-trailer-record-1237258265/
-
-Focus Features said Thursday that after its first 24 hours online, the trailer for Curry Barker s upcoming horror film Anything But Ghosts has surpassed 45 million views, becoming the specialty label s most-watched trailer debut of all time. The pic, about a group of wannabe ghost hunters who find themselves in over their heads, stars Curry [ ]
-
 ## befores & afters
 
 ### A new VFX t-shirt is now available!
@@ -175,7 +175,27 @@ Get Gap in the freeway now. A brand new VFX t-shirt is now available from the be
 
 ## IndieWire
 
-### Clarissa Directors Arie and Chuko Esiri Discuss Marrying Modern Day Nigeria With Mrs. Dalloway
+### Artificial Review: Luca Guadagnino s Dark and Campy Tech Comedy Shows Just How Stupid the Road to Smarter AI Has Already Been
+Fri, 25 Dec 2026 18:09:00 +0000 — https://www.indiewire.com/criticism/movies/artificial-movie-review-andrew-garfield-1235220348/
+
+Andrew Garfield is a diabolical villain as techno-nihilist Sam Altman in the sequel "The Social Network" deserves.
+
+### Box Office: Jumanji: Open World Earns $5.6 Million in Previews, Robert Eggers Werwulf Grosses $2.3 Million
+Fri, 25 Dec 2026 17:19:46 +0000 — https://www.indiewire.com/news/box-office/box-office-jumanji-open-world-previews-robert-eggers-werwulf-1235239430/
+
+It's shaping up to be a very competitive holiday season, with "Mr Irrelevant" also hitting theaters and "Artificial" opening in limited release.
+
+### Coward Review: Lukas Dhont s Study of the Gay Yearning Between Beautiful WWI Soldiers Is His Best Film Yet
+Fri, 25 Dec 2026 14:02:00 +0000 — https://www.indiewire.com/criticism/movies/coward-review-lukas-dhont-1235195618/
+
+"Coward' is yet another story of queer repression and suffering from the director of "Girl" and "Close," and it's often breathtaking, whether in battle or the bedroom, even if too decorous to really steal your heart away.
+
+### The Other Bennet Sister Christmas Special Review: A True Treat, Just in Time for the Holidays
+Fri, 25 Dec 2026 13:00:00 +0000 — https://www.indiewire.com/criticism/shows/the-other-bennet-sister-christmas-special-review-3-episodes-1235237834/
+
+Ella Bruccoleri, Dónal Finn, Tanya Reynolds, Laurie Davidson, and the rest of your faves are back for a three-episode coda to the BritBox hit that both satisfies and leaves us wanting a full second season.
+
+### Clarissa Directors Arie and Chuko Esiri Discuss Marrying Modern Day Nigeria with Mrs. Dalloway
 Thu, 24 Dec 2026 21:30:00 +0000 — https://www.indiewire.com/awards/consider-this/clarissa-interview-arie-chuko-esiri-nigeria-mrs-dalloway-1235239402/
 
 “We kept saying the novel is much harder to follow," joked filmmakers Arie and Chuko Esiri, who spoke to IndieWire about adapting Virginia Woolf's literary classic through the lens of modern day Lagos.
@@ -200,37 +220,32 @@ Wed, 23 Dec 2026 20:14:00 +0000 — https://www.indiewire.com/news/general-news/
 
 The story draws on theater traditions from Greek tragedy to commedia dell'arte and is set in a pressure cooker of a New York estate.
 
-### The Most Important Details in Cliff Booth Are the Ones You Can t See
-Wed, 23 Dec 2026 16:00:00 +0000 — https://www.indiewire.com/features/craft/cliff-booth-set-decorator-jan-pascale-interview-1235236811/
-
-"The Further Mis-Adventures of Cliff Booth" set decorator Jan Pascale talks about making 1977 Los Angeles come alive for the actors as well as the audience.
-
-### Werwulf Review: Robert Eggers Outrageously Powerful, Repulsive, Merciless, and Brilliant Horror Folk Tale Is the Darkest Studio Movie in Years
-Wed, 23 Dec 2026 15:00:00 +0000 — https://www.indiewire.com/criticism/movies/werwulf-review-robert-eggers-1235238320/
-
-Not perhaps since Darren Aronofsky’s “mother!” has a filmmaker, under the awning of a studio, so set himself up to be pilloried by the masses. Happy holidays!
-
-### Chronovisor Comes Home for Christmas: One of the Year s Best Movies Is Releasing on VOD for One Week Only
-Wed, 23 Dec 2026 15:00:00 +0000 — https://www.indiewire.com/news/general-news/chronovisor-vod-streaming-release-date-1235238763/
-
-Grasshopper is giving the gift of archival conspiracy investigations with a limited digital release of the film, beginning on Christmas Day.
-
-### Anything but Ghosts Trailer: Curry Barker s Obsession Horror-Comedy Follow-Up Is Finally Revealed
-Wed, 23 Dec 2026 14:36:00 +0000 — https://www.indiewire.com/news/trailers/anything-but-ghosts-trailer-curry-barker-obsession-1235238469/
-
-The writer-director also stars in the ghostbusting horror-comedy alongside his "Obsession" actor Cooper Tomlinson.
-
-### With ‘Avengers: Doomsday’ and ‘Secret Wars,’ Marvel Studios Is Testing the Limits of Adapting Comic Books into Live-Action Cinema
-Wed, 23 Dec 2026 14:30:00 +0000 — https://www.indiewire.com/news/analysis/avengers-doomsday-secret-wars-marvel-comic-book-problem-mcu-1235238837/
-
-The two "Avengers" films are obscenely expensive ways to go about restarting the MCU, both in budget and brand equity. It’s also not clear they will be able to streamline the company's cinematic output.
-
-### Clint Eastwood: A Maverick Who Leveraged Stardom to Forge an Uncompromising Path as a Filmmaker
-Wed, 23 Dec 2026 12:30:00 +0000 — https://www.indiewire.com/news/obituary/clint-eastwood-appreciation-icon-forged-uncompromising-path-1235238825/
-
-The "The Good, The Bad and the Ugly" and "Dirty Harry" star was a Hollywood throwback in more ways than one.
-
 ## The Wrap
+
+### Scott Eastwood Says Family ‘Can Feel’ the Love Following Father Clint’s Death
+Fri, 25 Dec 2026 17:02:53 +0000 — https://www.thewrap.com/culture-lifestyle/culture/scott-eastwood-speaks-out-father-clint-death/
+
+Scott Eastwood thanked fans for their love and support following the death of his father , Hollywood legend and Oscar-winning director Clint Eastwood. Late on Christmas Eve, the younger Eastwood, who followed in his father s acting footsteps by starring in projects like Regretting You, Stolen Girl, Tin Soldier and Alarum, took to Instagram to share a sweet photo of himself with the acclaimed director. He captioned the post, Thanks for all the love and support, our family can feel it. View this post on Instagram A post shared by Scott Eastwood (@scotteastwood) The Eastwood family confirmed on Tuesday that their patriarch died at the age of 96 of natural causes at his home in Carmel-by-the-Sea, Calif. In the wake of the news, a number of Eastwood s celebrity peers paid tribute to the legendary performer and director. For instance, Morgan Freeman paid tribute to his “Million Dollar Baby” co-star and director, remembering the Hollywood legend for his “quiet wisdom” and “generosity of spirit.” Similarly, Meryl Streep called Eastwood a “singularly American Giant” in her heartfelt tribute . “An artist who resisted every category imposed on him- Clint was a singularly American giant,” she wrote in a statement to media. “With a relentless curiosity and appetite for stories told simply and clearly, he gave us his best- RIP Boss.” Hilary Swank, who won the Best Actress Oscar for her portrayal of amateur boxer Maggie Fitzgerald in “Million Dollar Baby,” shared her own statement on Instag
+
+### Harry Potter Review: HBO Series Kills Whatever Magic Was Left in Wizarding Franchise
+Fri, 25 Dec 2026 15:33:06 +0000 — https://www.thewrap.com/creative-content/tv-shows/harry-potter-review-hbo/
+
+Early on in “ Harry Potter and the Philosopher’s Stone ,” HBO s obviously expensive yet emotionally, artistically empty void of an adaptation of the book series by author J.K. Rowling , a group of first-year students floating along on boats come upon what they’re told is the massive magical school of Hogwarts. But the group, which includes the main trio of Harry Potter (Dominic McLaughlin), Ron Weasley (Alastair Stout) and Hermione Granger (Arabella Stanton), is being set up by their guide Hagrid (Nick Frost), who chuckles to himself at what is clearly a joke he’s pulled on students multiple times. Namely, after all this buildup, all we see is a castle in ruins. But wouldn’t you know it, it s a magical disguise for the school which, when awkwardly revealed to the viewer, is clearly meant to be a spellbinding vision. The reality is there is nothing wondrous to be found here. Not only does this particular scene look shoddily constructed on a visual level, seeming as though the cast is suspended in a digital void resembling the one the similarly abysmal “ Avengers: Doomsday ” took place in, but the rest of the production, from the familiar costumes and flat cinematography to some truly terrible beards, is no better. To say it more closely resembles Harry Potter cosplay would be an insult to cosplayers, as they often bring a genuine passion and creativity to their work. No, this show is something far worse: An exercise in brand management that never once justifies its existence o
+
+### The 10 Best Christmas Movies to Watch on Netflix This Year
+Fri, 25 Dec 2026 15:00:00 +0000 — https://www.thewrap.com/creative-content/what-to-watch/best-christmas-movies-on-netflix-2026/
+
+While Netflix isn t quite the streaming beacon for holiday classics it used to be, you better believe there are a whole lot of Christmas movies ready to stream this year after all, they ve spent the last decade producing seasonal originals for just that purpose. But they re not all worth the watch. So if you re wondering what Christmas movies to stream on Netflix this year, we ve got you covered with a guide to the highlights, from a quintessential early-2000s hit to Netflix s newest Christmas romance worth checking out. Here are the best Christmas movies on Netflix in December 2026. Universal Pictures Love Actually (2003) Arguably the only “Christmas Classic” streaming on Netflix this year, “Love Actually” has been through a few rounds of cultural reappraisal since it first hit theaters in 2003, but it endures as a holiday touchstone all the same. That’s in no small part due to the absurd wealth of charismatic riches in the ensemble, including UK screen heavyweights like Alan Rickman, Emma Thompson, Hugh Grant, Liam Neeson and Colin Firth, the great Laura Linney as an American “fish out of water” tale, and Keira Knightley, pre- Walking Dead” Andrew Lincoln and Chiwetel Ejiofor in one of the least-well-aged stories in the film. Lest we forget the movie-stealing bit parts from Bill Nighy and Rowan Atkinson. It would be hard not to be charmed by that roster in any film, but writer-director Richard Curtis, whose credits include “Notting Hill” and the impeccable “Four Weddings an
+
+### The Biggest Book Changes in HBO s Harry Potter Episodes 1 and 2
+Fri, 25 Dec 2026 15:00:00 +0000 — https://www.thewrap.com/creative-content/tv-shows/biggest-book-changes-hbo-harry-potter-episodes-1-2/
+
+Note: This story contains spoilers from “Harry Potter” Season 1, Episodes 1 – 2. HBO s “Harry Potter” series will stay fairly faithful to J.K. Rowling s books, down to the names of the first two episodes, titled The Boy Who Lived and The Sorting Hat, in alignment of the first and seventh chapters of Harry Potter and the Philosopher s Stone. Broadly speaking, the series is poised to remain even more faithful to the books than the original movies, with the TV adaptation following the books to see twins Parvati and Padma Patil sorted into different houses — while the movies saw them both put in Gryffindor. That said, with eight hours worth of real estate for the series to cover the first book, there s plenty of room to explore other characters and dynamics not explicitly written out in the books, which the showrunners used to introduce Hermione and Ron ahead of their meeting with Harry, and to expand the Gringotts break-in mystery. Check out all the book changes for the first two episodes, which dropped Christmas Day on HBO and HBO Max, below. That opening scene While the Harry Potter and the Philosopher s Stone book opens at the Dursley household on Privet Drive, the TV show put its own twist on the series opening by starting off with a daunting image of Voldemort arriving at the Potters home in Godric s Hollow on Halloween 1981, before an explosion demolishes the house. Identifying the murder of Harry s parents as the inciting incident, director Mark Mylod told TheWrap it seem
+
+### ‘Bridgerton’ Season 5 Gets Spring Premiere, Trailer Teases Francesca and Michaela s Connection
+Fri, 25 Dec 2026 13:00:00 +0000 — https://www.thewrap.com/creative-content/tv-shows/bridgerton-season-5-premiere-date-netflix-teaser-trailer/
+
+Francesca Bridgerton’s second shot at love will be here before you know it, as Netflix just announced the spring premiere date for the highly anticipated fifth season of “Bridgerton.” According to the streamer, all eight episodes of the popular romance drama’s new season will arrive on May 13, 2027. This decision ends the two-part premiere format Netflix used for recent seasons of the Shonda Rhimes-produced series. Netflix broke the news early Christmas morning, dropping not only the premiere date specifics but a brand new teaser, which put Hannah Dodd’s Francesca Bridgerton and Masali Baduza’s Michaela Stirling front and center. In the new footage, Francesca and Michaela find themselves drawn to one another as they get dress fittings at the modiste. Limited time &ndash; 75% off Cyber Sale Get unlimited access to TheWrap. $ 1 /week $52 billed annually &middot; Ends Dec. 31 Subscribe now Already a subscriber? Sign in “A new season is upon us,” Julie Andrews’ Lady Whistledown says in a voiceover. “And with it, one must dress for the occasion. Although, sometimes, the perfect fit may be closer than we think.” Season 5 picks up following the loss of Francesca’s husband, John Stirling, the Earl of Kilmartin (Victor Alli). At the end of Season 4, Francesca found herself drawn to her late husband’s cousin, Michaela, who ultimately pulled away as their connection grew amid their grief. View this post on Instagram A post shared by Bridgerton (@bridgertonnetflix) “The fifth season of ‘
 
 ### Harry Potter Director Mark Mylod Talks Darker Opening Scene, Expanding Gringotts Mystery and How Season 2 Is Going
 Fri, 25 Dec 2026 10:15:00 +0000 — https://www.thewrap.com/creative-content/tv-shows/harry-potter-hbo-mark-mylod-episode-1-2-interview/
@@ -257,80 +272,55 @@ Thu, 24 Dec 2026 20:57:46 +0000 — https://www.thewrap.com/creative-content/mov
 
 Warning: The below features spoilers for Avengers: Doomsday. Avengers: Doomsday may be the last time Marvel fans see Chris Hemsworth as god of thunder Thor after the character s demise in the new MCU film. And, according to directors Anthony and Joe Russo, the decision for Hemsworth to depart his godly role, which he s helmed for 15 years and across 10 MCU films, was a mutual one. On how they decided to share the decision to kill off Thor, as well as Paul Rudd s Scott Lang/Ant-Man, the Russos revealed they gave both performers a heads up over the phone. I had a call with Paul where I mentioned it and just said, This is the stakes, and it s about endings to head to a new beginning. He was very adult about it and thoughtful, said Joe to Collider . It s a character he loves, and it s like killing a part of yourself off and saying, I ll never be able to do that again.' According to Joe, Hemsworth had a similar reaction, noting that the Australian action star had already possibly come to terms with walking away from the MCU. Same with Hemsworth, but I think Hemsworth, I think he s going on two decades with the character, he said. At a certain point, there s somebody telling you, It s time to pack it in, and you saying, It might be time to pack it in. So I think he was in the latter category. Hemsworth hinted at his departure from the MCU Tuesday, releasing a poignant video , in which he thanked fans for making “Avengers: Doomsday” the biggest opening of all time and supporting his
 
-### ‘Heated Rivalry’ Season 2 to Explore New Chapter for Ilya and Shane Without Losing Its Edge: Same Smutty Show
-Thu, 24 Dec 2026 20:22:43 +0000 — https://www.thewrap.com/creative-content/tv-shows/heated-rivalry-creator-season-2-ilya-shane-relationship-update/
-
-While Connor Storrie s Ilya Rozanov and Hudson William s Shane Hollander will enter a new chapter of their relationship when Heated Rivalry returns for Season 2 next year, the creator assured fans that the show won t lose its steamy touch. It’s the same smutty show. We’re not here to change the show,” showrunner Jacob Tierney told EW in an interview . “It’s still a lot of sex. Don’t worry about it.” But while sex will never be off the table for Heated Rivalry, Ilya and Shane s relationship will evolve from sneaking around for hookups every once in a while to being in a committed relationship. We’re picking them up in a very different place where they know they love each other, where they know they wanna make this into an actual relationship,” Tierney said. The next season of Heated Rivalry follows Rachel Reid s The Long Game, which sees Ilya leave Boston to play closer to Shane, with the couple also launching their charity, which enables them to be further associated without raising too many eyebrows. “Where Season 1 is really about them as young guys, we’re seeing them grow up a bit in this second season, producer Brendan Brady said. Those problems that you deal with between 18 and 25 become a little bit more real as you start to get older and you’re more self-aware of what makes you happy.” Tierney complimented Reid for taking Ilya and Shane s efforts to be in a relationship seriously, and emphasizing that it s not a easy pursuit. Often in romance, you can really tap out on
-
-### Bruce Willis Can No Longer Say ‘Die Hard’ Catchphrase Amid Dementia Battle, Wife Shares
-Thu, 24 Dec 2026 20:02:00 +0000 — https://www.thewrap.com/creative-content/movies/bruce-willis-cannot-say-die-hard-catchphrase-dementia/
-
-Bruce Willis wife revealed that the Die Hard actor can no longer say his iconic line because of his aphasia tied to his dementia diagnosis. Emma Heming Willis penned an op-ed Wednesday, calling on Congress to count dementia diagnoses in order to raise awareness for the disease. Every year, the debate returns over whether Die Hard is a Christmas movie. And you can t think of the film without John McClane s yippee-ki-yay popping into your head, she wrote in her USA Today opinion piece. There is an obvious and painful irony in this disease stymying a man whose lines are part of film history, she added. Willis has frontotemporal dementia, and his variant specifically affects his ability to find and form speech. Willis was diagnosed in 2023. His wife wrote that FTD is the most common type of dementia for people under 60, but there are no treatments or cures, and many cases go unreported. There s no single federal or private registry that comprehensively logs individual dementia diagnoses in America, including Alzheimer s disease, she wrote. I can t speak for every dementia family, but I believe this is an enormous gap in our public health system. She specifically advocated for a national registry of FTD patients to help transform the diagnosis from a largely hidden disease into a measurable public health concern. Currently, states like New York and California have state-by-state tracking, but the caregiver believes a national registry would give researchers a larger population to 
-
-### How to Watch the 2026 AKC National Championship Dog Show
-Thu, 24 Dec 2026 20:00:00 +0000 — https://www.thewrap.com/creative-content/what-to-watch/how-to-watch-2026-akc-national-championship-dog-show/
-
-The 2026 AKC National Championship Dog Show has come and gone, but that doesn t mean you ve missed your chance to watch it. As always, the competition will air on TV this holiday season, allowing fans at home to enjoy some talented dogs and pretend for an afternoon that they too have expert dog knowledge. This year, the show falls after Christmas (so, any puppies who end up being Christmas gifts can look up to some heroes on TV in their new homes). Though the actual competition happened earlier this month, you can experience it in full with your family and furry friends just a few days after Santa comes through the neighborhood. Here s all the information you need. When is the show? The actual competition took place on December 12 and 13, 2026. But fans will be able to watch it on December 27. Where can I watch it? ABC will air a 3-hour broadcast of the AKC National Championship on December 27 at 12 p.m. ET. This year, fans can also check out a standalone special at 7 p.m. ET called “America’s Champion Dogs,” presented by Royal Canin. The hour-long show will air on ABC and highlight this year’s seven Group winners. It also offers a behind-the-scenes look at the dogs, handlers and stories from the event. Can I watch the show online? You sure can! In addition to ABC s broadcast, videos of each category are available now on the American Kennel Club s YouTube channel. You can also see results here . The post How to Watch the 2026 AKC National Championship Dog Show appeared first 
-
-### Charter Sues LA Lakers, Seeks ‘No Liability’ Ruling Over $200 Million Spectrum SportsNet Deal
-Thu, 24 Dec 2026 19:01:10 +0000 — https://www.thewrap.com/media-platforms/tv/spectrum-sportsnet-charter-sues-la-lakers-tv-rights-deal/
-
-Charter Communications has filed a lawsuit against the Lakers seeking a no liability ruling from a federal judge in the $200 million deal with regional network Spectrum SportsNet. The move comes less than two weeks after the Lakers threatened legal action against the network upon notification that it would wind down operations and stop paying its media rights fees after the current season, with the Lakers arguing that Spectrum SportsNet and parent company would remain responsible for payments under its $200 million-a-year media rights agreement. In the suit filed by Charter and Spectrum, the network requested that a federal judge rule that the Lakers may not force SportsNet to remain in business and has no recourse against SportsNet’s affiliated entities and has no obligation or liability under the Lakers TV contract, despite the Lakers threat of legal action. We have asked the federal court to confirm what the Rights Agreement plainly provides: Charter Communications, Inc. is not a party to it, and the obligations rest with Spectrum SportsNet, a spokesperson for SportsNet said in a statement. We filed only after the Lakers took positions that contradict the agreement and years of the parties own dealings. They are trying to rewrite the deal and reach parties who never agreed to it. We will not allow that. A spokesperson for the Lakers did not immediately respond to TheWrap s request for comment. The suit expanded on the reasons for Spectrum SportsNet winding down its operati
-
-### Emily in Paris Creator Darren Star Unpacks That Series Finale, Possibility for a Movie
-Thu, 24 Dec 2026 19:00:00 +0000 — https://www.thewrap.com/creative-content/tv-shows/emily-in-paris-season-6-netflix-series-finale-darren-star-interview/
-
-Note: This story contains spoilers from “Emily in Paris” Season 6, Episode 10. After six seasons of bold outfits, love triangles and globe-trotting trips, Netflix s “Emily in Paris” is coming to a close with its final installment. For creator Darren Star, who took beloved longrunning series Sex and the City through six seasons and Beverly Hills, 90210 through 10, the decision to end the Lily Collins-led series rested on his ability to craft strong closers for the characters before potentially wearing out our welcome with the audience. I just felt like the story could have a really great ending for everyone, and I wanted to sort of go out before we wore out our welcome with the audience, Star told TheWrap. I knew that I could create a really great, satisfying ending after six seasons. Some of those ideas had been percolating for a while as he finally brought the will-they-won t-they between Collins Emily and Lucas Bravo s Gabriel to a close, though he admitted he wasn t sure how we were going to get there. Paul Forman as Nico, Ashley Park as Mindy in season 6 of Emily in Paris (Netflix) The final season kicks off with a jaunt to Greece for Mindy s (Ashley Park) sponsored Bachelorette party, combining fun and work for Emily after Gabriel s (Lucas Bravo) post card asking her to meet him in Greece was lost on the Parisian streets, though luckily the pair found their way to each other even so. It was really a wonderful experience to film there, to have the whole cast there togethe
-
 ## Collider
 
-### The Avengers Will Officially Meet Darth Vader in Early 2027
-Fri, 25 Dec 2026 11:45:12 GMT — https://collider.com/star-wars-marvel-hope-assembles-comic-crossover-release-date/
+### Paramount+'s Very Clever Cop Series Is Officially Heading to Netflix in 2027
+Fri, 25 Dec 2026 19:00:12 GMT — https://collider.com/elsbeth-season-1-2-netflix-streaming-2027/
 
-Luke Skywalker has enough to deal with in A New Hope before anyone brings Doctor Doom into it . But a new Marvel comic is taking the story that sent Luke off Tatooine and dropping it into the same universe as Spider-Man and the Avengers . Princess Leia and Han Solo are part of the crossover, too, and Darth Vader is coming with them as well. If you know the original movie well enough to recite it, the fun here is seeing how long that knowledge is good for once Marvel’s characters get involved .
+Of all the rather peculiar things that Carrie Preston and Michael Emerson have been asked to do together over the course of their marriage, we're still not entirely sure anything will ever top Lost casting Preston as her husband's mother. Thankfully, when the opportunity came along for Emerson to return the favor and spend a little time on his wife's television show, the good folks at CBS decided to make the pair of them mortal enemies instead. It's one of the great pleasures of watching Preston's hugely entertaining crime drama , and next month, an awful lot more people are going to get the chance to see it.
 
-### FX's 5-Season Mystery Is Still the Gold Standard for Snowy Crime Thrillers
-Fri, 25 Dec 2026 11:31:12 GMT — https://collider.com/fargo-fx-mystery-crime-thriller-gold-standard/
+### Apple TV’s Next Big Sci-Fi Series Could Finally Break Its Most Familiar Formula
+Fri, 25 Dec 2026 18:29:12 GMT — https://collider.com/apple-tv-sci-fi-neuromancer-break-formula-human-triumph/
 
-In 1996, Joel and Ethan Coen 's black-comedy crime thriller Fargo took the world by storm. Nearly two decades later, Noah Hawley took the story's setting and underlying themes and transported them to the small screen. Inspired by the movie of the same name, Fargo evolved into a masterpiece anthology set in the frozen Midwest. Each season features a new cast of characters whose lives spiral into escalating deception, intrigue, and murder . From ordinary citizens making poor choices to the ruthless criminals and local law enforcement on their tail, Fargo expertly blends dark comedy and crime drama into a story that has successfully captivated viewers over five seasons and counting.
+Science fiction is an incredibly broad genre — not just in terms of style and content, but in the philosophy and worldview underlying each story. Sci-fi has a unique ability to be tragic, pessimistic, and politically shocking in ways that other genres couldn’t pull off. However, when it comes to TV and streaming series, sci-fi tends to play it safe with straightforward themes and tales of human triumph. Apple TV has been leading the pack with great sci-fi shows in recent years, but even here, the same trend persists. That may change next month, depending on how the streamer is approaching its adaptation of Neuromancer by William Gibson .
 
-### Millie Bobby Brown Officially Returns to Netflix Next Month
-Fri, 25 Dec 2026 11:16:12 GMT — https://collider.com/millie-bobby-brown-just-picture-it-netflix-streaming-january-2027/
+### Denis Villeneuve’s ‘Blade Runner 2049’ Is Coming to Netflix on January 1
+Fri, 25 Dec 2026 18:16:12 GMT — https://collider.com/blade-runner-2049-netflix-january-2027/
 
-It's been another busy twelve months for Millie Bobby Brown on Netflix. On December 31, 2025, Brown brought an end to her career-defining performance as Eleven as the final episode of Netflix's flagship sci-fi drama Stranger Things took over the streaming world. With 23.26 billion minutes viewed, Nielsen reported the final Stranger Things season as the most-watched streaming title of 2026 , despite technically not airing this year.
+By the time Ryan Gosling walks into an abandoned Las Vegas in Blade Runner 2049 , the city is so still you can hear every footstep. He’s looking for Harrison Ford ’s Rick Deckard, though anybody who spent years wondering what happened to Deckard after the first movie has a head start on caring whether he’s there. Denis Villeneuve makes you wait for the two of them to meet. By then, you’ve spent enough time with Gosling’s K to understand why he needs answers from a man who went to considerable trouble to disappear.
 
-### 6 Elite Apple TV Thriller Shows That Rival HBO's Best
-Fri, 25 Dec 2026 11:09:12 GMT — https://collider.com/apple-tv-thriller-shows-better-than-hbo/
+### ‘Reacher’ Season 5 Officially Skips 6 Lee Child Novels for Its Next Story
+Fri, 25 Dec 2026 18:00:12 GMT — https://collider.com/reacher-season-5-make-me-plot/
 
-A good thriller can make a locked door terrifying. A great one can make the person holding the key even more frightening. Somewhere behind that door, somebody knows something they're willing to kill to protect. Perhaps it's a government secret, a terrible family betrayal, or the explanation for a seemingly ordinary workplace where employees keep disappearing. The danger becomes irresistible when every answer creates another problem, and even the people asking questions begin behaving suspiciously.
+Remember why Jack Reacher got off the bus in Margrave, Georgia, in the first place? He'd heard that a blues musician by the name of Blind Blake had died there, and he was curious enough to go and have a look around. By the time he'd gotten himself settled in a diner and ordered a slice of peach pie, he was being arrested for murder. Well, you'd think that particular experience might have put Reacher off making any more unscheduled stops on his travels, but thankfully for those of us who enjoy watching Alan Ritchson beat people up, he's learned absolutely nothing.
 
-### 'Yellowjackets' Star Liv Hewson Reveals What They Fought for in Van and Tai’s Biggest Season 4 Moment
-Fri, 25 Dec 2026 11:00:12 GMT — https://collider.com/yellowjackets-season-4-episode-6-van-and-tai-breakup-change-liv-hewson/
+### ‘Dungeon Crawler Carl’ Author Wins Major Award Ahead of Franchise Expansion
+Fri, 25 Dec 2026 17:45:12 GMT — https://collider.com/dungeon-crawler-carl-matt-dinniman-goodreads-choice-awards-2026/
 
-Throughout Yellowjackets ’ four-season run, Van Palmer, played by Liv Hewson and Lauren Ambrose in the present timeline, remains a strong moral compass, while her counterpart, the fiercely ambitious Taissa Turner ( Jasmin Savoy Brown / Tawny Cypress ), challenges the audience’s concept of right and wrong from the very first time we see them on the field in Season 1. Fittingly (opposites attract and all that), it was revealed that these two were secretly dating, but viewers knew this love was doomed from the moment it began thanks to the adult timeline — though they do find their way back to each other, however painfully short-lived the reunion was.
+If you've got somebody in your life who's been desperately trying to get you to read Dungeon Crawler Carl for the last couple of years, we'd like to apologize in advance for giving them considerably more ammunition. It's been quite the year for Matt Dinniman , who, six years after introducing us to a man in his underwear and a particularly opinionated Persian cat, has convinced the folks at Peacock to spend a considerable amount of money bringing the pair to television. And he's going to need to make a little more room on his bookshelf before the year's out.
 
-### Tom Hardy’s $856 Million Blockbuster Is Officially Free to Watch Next Week
-Fri, 25 Dec 2026 11:00:12 GMT — https://collider.com/venom-tom-hardy-free-streaming-tubi-december-2026/
+### Forget ‘Sex/Life,’ Netflix’s Spicy 3-Season Thriller Officially Pulls 86M Viewing Hours
+Fri, 25 Dec 2026 17:37:12 GMT — https://collider.com/fatal-attraction-netflix-sex-life-series-streaming-hours/
 
-By the time Eddie Brock climbs into a lobster tank in the middle of a restaurant, he’s already lost his job, wrecked his relationship, and picked up an alien that won’t stop talking to him. Tom Hardy gets to play both sides of that last problem in Venom , as the reporter trying to keep himself together and the voice in his head making that impossible. Eddie’s trying to explain himself to his ex-fiancée, Anne ( Michelle Williams ), while the symbiote is mostly concerned with lunch. It’s a pretty good introduction to how the two of them are going to get along.
+When we watch a typical film or series, we often feel like a passive observer of the action on screen. But there's something inherently "naughty" about taking in a thriller that leans raunchy. Our cheeky voyeuristic instincts kick in when it comes to erotic thrillers. One of the best in the genre is Sex/Life . The two-season Netflix drama follows Billie Connelly ( Sarah Shahi ), a suburban housewife and mother of two, whose fantasies about her wild past and passionate ex-boyfriend, Brad Simon ( Adam Demos ), collide with her married life after her husband, Cooper ( Mike Vogel ), discovers her secret journal. If you enjoyed Sex/Life , well, the streamer has an equally steamy thriller that will capture the same intrigue: Fatal Seduction .
 
-### Forget James Bond, Robert Pattinson’s Sleek 2012 Thriller Is Coming to Free Streaming
-Fri, 25 Dec 2026 10:45:12 GMT — https://collider.com/robert-pattinson-cosmopolis-streaming-plex-january-2027/
+### 3 Best Oscar Contenders To Watch on Netflix This Weekend (December 26-27)
+Fri, 25 Dec 2026 17:06:13 GMT — https://collider.com/best-netflix-movies-oscar-contenders-watch-weekend-december-26-2026/
 
-Not satisfied with being the current Batman and starring in the biggest sci-fi movie of the year , the brilliant Robert Pattinson has been confirmed as the new James Bond . Pattinson will take the lead in the new Amazon era of the spy franchise, following the company's billion-dollar deal for 007. Denis Villeneuve , after directing Pattinson in Dune: Part Three , will be in charge of him in the next Bond installment, with Peaky Blinders creator Steven Knight writing the script.
+We're halfway through the holiday season, only a few days away from the New Year and with all the promise of a bright start to 2027 filled with joy, food, laughter, and love. However, for all those cinephiles and red carpet aficionados, December and January also mean another thing: awards season. Indeed, we already know the Golden Globe nominations, and many major critics' associations have already announced their picks for the best of 2026; now, all eyes are on the Oscars.
 
-### Denzel Washington’s 109-Minute Epic Action Thriller Is the Perfect Prime Video Watch in 2027
-Fri, 25 Dec 2026 10:41:12 GMT — https://collider.com/denzel-washington-the-equalizer-3-streaming-on-prime-video-jan-1/
+### Netflix’s Sci-Fi Masterpiece Officially Returns in 1 Month After a Nearly 3-Year Wait
+Fri, 25 Dec 2026 16:45:12 GMT — https://collider.com/3-body-problem-season-2-netflix-release-date-january-2027/
 
-In 2014, two action thrillers helped reshape the action movie landscape. The first was John Wick , which revitalized Keanu Reeves ' career and paved the way for a fleet of similarly sleek, intensely violent action movies—most of them helmed or produced by Wick directors David Leitch and/or Chad Stahelski . The second was The Equalizer , which took the idea of " Denzel Washington as an action star" and ran with it. Washington brought a brutal style of justice to the screen as former Marine/CIA agent Robert McCall, and action fans can ring in the New Year with the trilogy's best installment on Prime Video.
+There are a fair few television shows returning in 2027 that we're going to have to go back and watch from the beginning over Christmas because, quite frankly, we've forgotten what happened in them. There is, however, one particular scene from David Benioff and D.B. Weiss ' first big television project after Game of Thrones that we'd quite happily forget, given the opportunity. If you've ever wondered what would happen if you put an enormous cheese slicer across the Panama Canal and sailed a ship through it, we'd direct you toward the fifth episode of the series in question.
 
-### Guillermo del Toro’s ‘Frankenstein’ Extended Cut Officially Hits Netflix in 1 Week
-Fri, 25 Dec 2026 10:30:12 GMT — https://collider.com/guillermo-del-toro-frankenstein-reborn-cut-netflix-release-date/
+### Marvel Teases the Return of Thanos in ‘Avengers: Secret Wars’
+Fri, 25 Dec 2026 16:41:11 GMT — https://collider.com/avengers-secret-wars-thanos-return-tease-robert-downey-jr/
 
-Victor Frankenstein spends years trying to bring a body to life, only to discover how little thought he’s given to what happens the morning after. In Guillermo del Toro ’s adaptation of Mary Shelley ’s novel, Oscar Isaac plays Victor as a scientist so consumed by the idea of defeating death that he barely considers what he owes the person he creates. Jacob Elordi ’ s Creature has to learn how to live in a world where the one man who could explain why he’s here wants nothing to do with him.
+It's been seven years since Robert Downey Jr. managed to kill Josh Brolin in the closing stages of Avengers: Endgame , and, judging by the contents of his Christmas list this year, he'd quite like to have another go at it. Unfortunately for Brolin, should Joe and Anthony Russo decide to stick to the source material for their next installment in the Marvel Cinematic Universe, he's going to find himself wishing Downey had just clicked his fingers again.
 
-### 3 Best Movies on Netflix This Weekend (Dec 26-27)
-Fri, 25 Dec 2026 10:22:12 GMT — https://collider.com/best-netflix-movies-watch-weekend-december-26-2026/
+### Marvel Teases One ‘Avengers: Doomsday’ Death May Not Be Permanent
+Fri, 25 Dec 2026 16:40:34 GMT — https://collider.com/marvel-teases-one-avengers-doomsday-death-may-not-be-permanent/
 
-There will likely be little change in the box office charts this weekend. After earning almost $1 billion in its opening frame and breaking multiple records, Avengers: Doomsday will take home the box office crown for a second week running as 2026 comes to an end. Although Doomsday is behind Avengers: Endgame so far, it will still hope to take the all-time crown after its long theatrical run comes to an end. If you're one of the many millions to have already seen Doomsday , then here's how to make the most of your post-Christmas weekend. Here are three movies you should watch this weekend on Netflix .
+Of all the people you'd imagine might be fairly difficult to track down in the middle of a battle involving several dozen superheroes, a woman who can make herself look like absolutely anybody she likes would probably be fairly high up the list. It's for that very reason that a good number of fans of the original X-Men movies have had a little difficulty accepting the explanation offered up by Joe and Anthony Russo for the disappearance of Rebecca Romijn 's Mystique in Avengers: Doomsday . As it happens, Robert Downey Jr. might be able to shed a little light on her whereabouts.
 

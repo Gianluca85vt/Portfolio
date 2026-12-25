@@ -1,4 +1,4 @@
-# Games — harvested 2026-12-25T11:47:36.879Z
+# Games — harvested 2026-12-25T19:27:50.598Z
 
 ## Eurogamer
 
@@ -37,26 +37,6 @@ Wed, 23 Dec 2026 20:58:00 +0000 — https://www.eurogamer.net/final-fantasy-7-re
 
 To make amends for anyone who had to suffer through two long games worth of Chadley - the Final Fantasy 7 Remake trilogy's android intern, who absolutely sucks - Final Fantasy 7 Revelation is finally letting folks choose how often they're interrupted by its AI NPCs. Read more
 
-### Hollow Knight: Silksong's second free expansion, Steelslayer, is coming next year with "new lethal boss fights, new tools," and much more
-Wed, 23 Dec 2026 18:53:00 +0000 — https://www.eurogamer.net/hollow-knight-silksong-second-expansion-steelslayer
-
-Team Cherry has announced a second expansion coming to Hollow Knight: Silksong next year, just weeks after dropping the awesome and unsurprisingly beefy Sea of Sorrow DLC. It's called Steelslayer, and it'll also be totally free for all players. Read more
-
-### After waiting years for one KOTOR remake, Saber CEO says a Star Wars: Knights of the Old Republic 2 revival is "much more likely than not"
-Wed, 23 Dec 2026 18:09:30 +0000 — https://www.eurogamer.net/saber-star-wars-kotor-2-remake-more-likely
-
-After waiting for what feels like a bajillion years for one KOTOR remake to release, developer Saber Interactive has said the chances of another KOTOR remake are high - talking, of course, about Obsidian's Star Wars: Knights of the Old Republic 2. Read more
-
-### Backlash erupts as popular streamer xQc AI-clones indie game live on camera
-Wed, 23 Dec 2026 14:10:20 +0000 — https://www.eurogamer.net/xqc-generative-ai-clone-basement-to-the-sky
-
-F&eacute;lix "xQc" Lengyel, the former Overwatch pro turned general streamer, is facing backlash after AI-cloning an indie game live on camera to his large audience. Read more
-
-### US Federal Trade Commission sues Roblox for putting children at risk of online sexual predation
-Wed, 23 Dec 2026 12:21:00 +0000 — https://www.eurogamer.net/ftc-sues-roblox-for-putting-children-at-risk-of-online-predators
-
-The US Federal Trade Commission (FTC), alongside the American states of Utah and Pennsylvania, are suing the Roblox Corporation for putting children at risk of online sexual predation, as well as deceiving users of safety and control features, and violating the privacy of children. Read more
-
 ## GamesIndustry.biz
 
 ### John and Brenda Romero on the games industry crisis | Best of 2026
@@ -64,16 +44,21 @@ Thu, 24 Dec 2026 13:17:00 +0000 — https://www.gamesindustry.biz/john-and-brend
 
 GamesIndustry.biz spoke to some of the industry's most high profile figures in 2026, so to end the year, we're spotlighting some of the best features published on the site. Read more
 
-### Happy holidays from GamesIndustry.biz
-Wed, 23 Dec 2026 13:06:30 +0000 — https://www.gamesindustry.biz/happy-holidays-from-gamesindustrybiz-1
-
-To follow on from our annual Year In Numbers , I wanted to share some more specific numbers from GamesIndustry.biz , as the team prepares to clock off for the rest of 2026. It's been a very busy year &ndash; my first full year in the role after joining in autumn last year &ndash; and one that myself and the team have spent striving to get closer to the industry and tell the most important stories within it. Read more
-
 ## VG247
 
 _Nothing in the last 48 hours._
 
 ## Push Square
+
+### This Disturbing PS5 Horror Wants to Make You Feel ILL for the Holidays
+Fri, 25 Dec 2026 13:30:00 GMT — https://www.pushsquare.com/news/2026/12/this-disturbing-ps5-horror-wants-to-make-you-feel-ill-for-the-holidays
+
+Worse than the winter flu. I’m not fully convinced unsettling first-person horror ILL is ever coming out, but Team Clout sure knows how to make a compelling pseudo-gameplay trailer. This new video – filled with unsettling imagery of tentacle-type substances and various viscera – is the latest in a long line of concept trailers, which doesn’t end with a date. Read the full article on pushsquare.com
+
+### Feature: We Wish You a Very Merry Christmas
+Fri, 25 Dec 2026 12:00:00 GMT — https://www.pushsquare.com/features/we-wish-you-a-very-merry-christmas1
+
+Compliments of the season to you. Merry Christmas ! Whether you celebrate it or not, I hope I find you in good spirits today – preferably with a mouth full of Brussel sprouts. Read the full article on pushsquare.com
 
 ### Game of the Year: Best PS5 Open World Game of 2026
 Thu, 24 Dec 2026 20:00:00 GMT — https://www.pushsquare.com/features/game-of-the-year-best-ps5-open-world-game-of-2026
@@ -125,16 +110,6 @@ Thu, 24 Dec 2026 00:00:00 GMT — https://www.pushsquare.com/news/2026/12/lego-t
 
 Not-so incredible. There’s much to criticise about our impending digital future , but one thing that really grinds my gears is sudden delistings. Some publishers will give a heads-up that their games are about to be removed, giving you time to snap up said titles before they’re gone forever. The smart companies will even put their titles on sale, eking out some last-minute profits before their releases are removed. Read the full article on pushsquare.com
 
-### Game of the Year: Best PS5 Indie Game of 2026
-Wed, 23 Dec 2026 20:00:00 GMT — https://www.pushsquare.com/features/game-of-the-year-best-ps5-indie-game-of-2026
-
-Give it up for the little guys. Alongside our Game of the Year top 10 list and personal picks from the Push Square editorial team, we are recognising the best PS5 games of 2026 in select categories. Today is the turn of the best PS5 indie game of 2026 . Bronze Trophy: Silver Pines Read the full article on pushsquare.com
-
-### Thank You for Your Admirable Patience : Truck Simulator Devs Give Update on PS5 Ports
-Wed, 23 Dec 2026 17:00:00 GMT — https://www.pushsquare.com/news/2026/12/thank-you-for-your-admirable-patience-truck-simulator-devs-give-update-on-ps5-ports
-
-Keep on truckin'. We're nearly a year and a half removed from the official announcement of PS5 ports for popular PC haulage sims, American Truck Simulator and Euro Truck Simulator 2 . Developer SCS Software has been somewhat quiet about these since then, although it has provided one or two updates on its progress. Well, today, the studio has opened up about these ports once more in an end-of-year message posted to social media: Read the full article on pushsquare.com
-
 ## Game Developer
 
 ### GDC Side Quest - What Wordle and Connections Taught the New York Times about making Crossplay
@@ -143,6 +118,11 @@ Thu, 24 Dec 2026 15:34:00 GMT — https://www.gamedeveloper.com/mobile/gdc-side-
 From Wordle to Connections to Crossplay, the New York Times has made brain games a part of their media business.
 
 ## VGC
+
+### The Witcher 3 Songs of the Past looks set to be one of the most impressive DLCs in recent memory
+Fri, 25 Dec 2026 14:00:07 +0000 — https://www.videogameschronicle.com/features/the-witcher-3-songs-of-the-past-looks-set-to-be-one-of-the-most-impressive-dlcs-in-recent-memory/
+
+2027 Preview: CD Projekt Red is going all-in on its expansion, which bodes well for fans… Source
 
 ### The Simpsons Hit Run is finally coming back, but what kind of remake are we getting?
 Thu, 24 Dec 2026 14:00:44 +0000 — https://www.videogameschronicle.com/features/the-simpsons-hit-run-remake/
@@ -156,57 +136,97 @@ Look out for our 2027 features and regular Patreon videos… Source
 
 ## Polygon
 
-### 10 'Avengers: Doomsday' Characters Who Already Have Perfect Magic Cards
-Fri, 25 Dec 2026 11:00:17 GMT — https://www.polygon.com/mtg-avengers-doomsday-best-magic-the-gathering-cards/
+### Even 2026's Gentlest Video Game Had to Kill Its Darlings
+Fri, 25 Dec 2026 19:01:20 GMT — https://www.polygon.com/toem-2-fourth-region/
 
-With Avengers: Doomsday finally in theaters, Marvel's biggest names are back at the center of every pop culture debate. Between ranking who stole the movie and spinning fresh timeline theories, there’s plenty to dissect in the wake of the MCU’s most divisive outing so far. If you want a break from rewatching the post-credits scenes for the seventh time, why not put some of your favorite Doomsday heroes and villains to the test through their Magic: The Gathering counterparts?
+Toem 2 took one of the delicate leaps of the year as it leveled up from the 2021 original . The simple but seismic question at the heart of the sequel: What happens when you can go up ? A jump button and a ladder opened up a world of possibilities.
 
-### 3 Elite Shows To Watch on Netflix This Weekend
-Fri, 25 Dec 2026 10:57:17 GMT — https://www.polygon.com/best-shows-on-netflix-right-now/
+### Stephen Chow's Martial Arts Masterpiece Is About to Disappear From Streaming
+Fri, 25 Dec 2026 18:30:17 GMT — https://www.polygon.com/kung-fu-hustle-leaving-tubi-december-2026/
 
-With the holiday season in full swing, the weekend might be a great time to unwind with a terrific series that’s bound to impress. Here are three exceptional shows you can watch on Netflix if you plan to stay in this weekend.
+Martial arts cinema has a reputation for taking itself seriously. There's Bruce Lee's brooding showdown in Enter the Dragon , the monastery training of The 36th Chamber of Shaolin , and the sweeping, poetic duels of Crouching Tiger, Hidden Dragon . Honor, sacrifice and mastery run through most of the genre's best-known entries, and its heroes tend to be stoic, disciplined and, in the best cases, a little tragic.
 
-### Twilight might be the most underrated X-Men movies
-Fri, 25 Dec 2026 09:04:17 GMT — https://www.polygon.com/defense-of-twilight-x-men-vampires/
+### Paramount’s Brutal Survival Thriller Just Delivered One of Its Most Powerful Episodes Yet
+Fri, 25 Dec 2026 17:00:17 GMT — https://www.polygon.com/yellowjackets-season-4-episode-6-queer-tai-van/
 
-When it comes to Cool Factor, let’s be honest: author Stephenie Meyer’s Twilight vampires are far from the top. They aren’t as bloodthirsty as Lestat De Lioncourt in Anne Rice’s Interview with the Vampire, nor do they look as cool in leather as Selene in Underworld . Worst of all, they sparkle, a trait that made them figures of ridicule for years after the first film was released in 2008. It’s hard to defend vampires that look like a child’s art project.
+There are two camps that seem to surround Paramount and Showtime’s survival-thriller TV show, Yellowjackets . The first is people who love the show and are enraptured by each twist , no matter how convoluted and fantastical it may be. They get caught up in theorizing how this twisty-turny show will end.
 
-### 8 Near-Perfect Sci-Fi Miniseries that Hook You in the First Episode
-Fri, 25 Dec 2026 09:04:17 GMT — https://www.polygon.com/8-sci-fi-miniseries-perfect-hook-first-episode/
+### What free games are on Epic Games Store today (Dec. 23)?
+Fri, 25 Dec 2026 16:37:38 GMT — https://www.polygon.com/epic-games-store-free-games-december-2026-download/
 
-Sci-fi stories are a dime a dozen, but very few sci-fi miniseries manage to make an unforgettable impact . This makes sense. Shows like The Expanse or Westworld need more space to flesh out their multi-season storylines. That said, some sci-fi miniseries accomplish a lot with less. Whether you’re looking for an action-packed show or one that is more philosophical in tone, these eight picks make for near-perfect viewing and can be watched in just a few days .
+The Epic Games Store hands out free games weekly, letting PC gamers claim a free-to-keep-forever title for a limited time. During the holidays, Epic Games gets extra generous, giving away a different PC game each day for free until the end of the year. The games are always a mystery and are only available to claim for 24 hours.
 
-### 7 Classic ‘Peanuts’ Comics That Capture Charles Schulz’s Sweetest Christmas Tradition
-Fri, 25 Dec 2026 09:01:17 GMT — https://www.polygon.com/peanuts-first-christmas-comic-charles-schulz/
+### Everything We Know About Avengers: Secret Wars
+Fri, 25 Dec 2026 16:30:18 GMT — https://www.polygon.com/avengers-secret-wars-release-date-cast-story/
 
-The 1965 TV special A Charlie Brown Christmas is required viewing for me every holiday season. I love that catchy music and all the silly little dancing that goes with it. I love Linus’ little sermon, even though I’m not even remotely religious. I also love everything to do with Charlie Brown's pathetic little tree, and I’m not too proud to admit that it gets me a bit teary when all the kids gather around it at the end.
+We're less than a year away from the next Avengers movie, with Avengers: Secret Wars scheduled to premiere in theaters in December 2027. Marvel Studios' follow-up to Avengers: Doomsday will have an even bigger impact on the Marvel Cinematic Universe, as God Emperor Doom has big plans to address the film franchise's maligned multiverse. Secret Wars will be the 40th movie in the MCU, and it promises to set the tone for the coming decades of Marvel superhero cinema.
 
-### 3 Underrated Thrillers on Netflix That Are 10/10 Masterpieces
-Fri, 25 Dec 2026 07:00:17 GMT — https://www.polygon.com/3-thriller-masterpieces-netflix-watch-december-2026/
+### Gary Larson's 10 Greatest Far Side Comics, Ranked
+Fri, 25 Dec 2026 16:11:17 GMT — https://www.polygon.com/best-far-side-comics-ranked-gary-larson/
 
-Few things scratch the entertainment itch better than a thriller . The genre is vast, ranging from psychological and domestic dramas to crime stories and mysteries with global repercussions. Still, while the films can vary widely in the topics they explore, most thrillers follow the same rules that make the genre one of the easiest to watch in the world. A good thriller, no matter the scale, tends to push characters to their limits with a ticking clock, clever misdirections, and high stakes.
+What, exactly, is the measure of greatness when it comes to comic strips ? The daily newspaper comic is a very limiting art form, with only a few panels — sometimes just one panel — to make a joke. Because of its brevity, it's easy to trivialize the medium as simply the “funny papers,” a daily, disposable art form designed to pick you up after reading the actual news.
 
-### Al Pacino’s 10/10 ’80s Gangster Thriller Is Leaving Streaming
-Fri, 25 Dec 2026 02:15:17 GMT — https://www.polygon.com/scarface-streaming-leaving-netflix-december-2026/
+### The Witcher 3 Creators Reveal Why Their Biggest Games Won't Ever Be Truly Finished
+Fri, 25 Dec 2026 16:00:17 GMT — https://www.polygon.com/witcher-3-ongoing-game-interview-cdpr/
 
-Millions of people have spent the last month back in a world of crime, thanks to Grand Theft Auto 6 and its sun-baked, neon-soaked take on Florida. If that has you craving some classic gangster cinema, one of the genre's most influential movies is about to leave Netflix.
+First released in 2015, The Witcher 3 is still widely regarded as one of the best open-world games ever made. In September of this year, CDPR released The Witcher 3: Wild Hunt — Remastered , a version of the game built for PlayStation 5 and Xbox Series X that included both expansions and added a whole bunch of other improvements. For a minute there, before the Zelda: Ocarina of Time and Grand Theft Auto 6 double-header, The Witcher 3 ’s remaster was the highest-reviewed game of 2026 .
 
-### Bloodborne 2 Is Never Happening But An Alternative Officially Releases Next Month
-Fri, 25 Dec 2026 02:00:17 GMT — https://www.polygon.com/prison-of-husks-fyi/
+### Say Goodbye to Brad Pitt’s 123-Minute Sci-Fi Masterpiece on Netflix
+Fri, 25 Dec 2026 15:00:17 GMT — https://www.polygon.com/brad-pitt-space-sci-fi-movie-leaving-netflix/
 
-After years of dominance among action aficionados, the Soulslike genre lost a bit of momentum in 2026. Standout games like Nioh 3 and Mortal Shell 2 still gave players plenty of challenge, but this year was lacking that one ultra-tough action RPG that had everyone talking (and swearing) as more traditional action games came back into fashion. While that might not change in 2027 as FromSoftware itself prepares for an experimental year, there are still some Soulslikes on the horizon that could shake the genre up — and the most exciting one drops in just one month.
+Space sci-fi contains multitudes. These genre movies can play out like the cosmic epic of 2001: A Space Odyssey (1968) or carry the gritty survival stakes of The Martian (2015) and Alien (1979). Things might also take a Lovecraftian turn like in Event Horizon (1997), or make space feel like a torture chamber, like in Sunshine (2007).
 
-### 6 Magical Fantasy Masterpieces That Put 'Harry Potter' to Shame
-Fri, 25 Dec 2026 01:00:17 GMT — https://www.polygon.com/best-fantasy-books-like-harry-potter-magical-schools/
+### 5 Wild ‘Avengers: Doomsday’ Theories Marvel Fans Desperately Want to Believe
+Fri, 25 Dec 2026 15:00:17 GMT — https://www.polygon.com/avengers-doomsday-secret-wars-fan-theories-hopium/
 
-J. K. Rowling’s Harry Potter series captured the imagination of a generation of young readers and inspired one hugely successful film series and a far weaker prequel trilogy. HBO is trying to recapture that magic with a new series launching on Dec. 25, using eight episodes to adapt the plot of Harry Potter and the Philosopher's Stone , which Chris Columbus condensed into a great two-and-a-half-hour movie in 2001.
+With Avengers: Doomsday fast on its way to becoming the biggest movie of 2026 despite its divisive reception among both critics and fans, rumors and theories already abound about what Marvel is cooking up for Avengers: Secret Wars . Slated to hit theaters at the end of next year, the MCU’s next major ensemble event and Marvel’s only feature film of 2027 is set to pull out all the stops in the wake of the multiversal collapse and rise of God Emperor Doom .
 
-### Capcom Didn't Think Resident Evil Fans Wanted to See Leon Scared Anymore
-Fri, 25 Dec 2026 00:30:17 GMT — https://www.polygon.com/resident-evil-requiem-leon-kennedy-scared/
+### The 11 Best RPGs Under $20 in the Steam Winter Sale
+Fri, 25 Dec 2026 14:00:17 GMT — https://www.polygon.com/best-rpgs-under-20-steam-winter-sale/
 
-Leon Kennedy has seen some things. Players have learned that when the going gets tough, Leon is the guy you want on the ground, dealing with whatever unfathomable nightmare the world has thrown at the general populace. If the Resident Evil universe has its Superman, in other words, his last name is Kennedy.
+Between unwrapping presents and falling asleep on the couch, there's a stretch of holiday downtime that belongs solely to you. ( Even if you’re working or have family to care for , this is what the last week of the year feels like, no?) If you spend that quiet week with a fresh Steam gift card, you have perfect timing: The Steam Winter Sale runs through Jan. 4. RPGs are getting some of the steepest price cuts this year. Time to party!
 
 ## PC Gamer
+
+### Genuine question: does anyone really care about DLSS 5 now?
+Fri, 25 Dec 2026 18:00:00 +0000 — https://www.pcgamer.com/hardware/graphics-cards/genuine-question-does-anyone-really-care-about-dlss-5-now/
+
+If Jensen Huang had been better able to keep his pants on, or at least stop his many varied infidelities from intersecting with US national security concerns , then it's easy to forget that we would have probably been talking about his reveal of DLSS 5 as the biggest controversy of 2026. The AI-powered neural rendering tech seriously divided opinion when it was shown off in March of this year, though most PC gamers came down very much on the side of 'f@@k this and the GPU it rode in on'. But as the light fades on 2026—PC gaming's latest annus horribilis—it no longer feels as big of a deal as it did when Huang's usual hyperbole announced "the fusion of 3D graphics and artificial intelligence." What changed, and how has DLSS 5 gone from a feature pariah hidden inside Nvidia's walled garden to some slightly weird GPU-thirsty AI filter that gets slapped onto any new game by modders and then plastered all over Tik Tok for us to shrug and scroll past? It all kicked off with an ill-conceived, almost entirely contextless 66 second reveal by Jensen on stage at his GTC keynote address, just down the road from the Game Developers Conference in San Francisco. The licentious CEO used the reveal merely as a springboard to launch into a spiel about how fusing structured data and generative AI was going to seep into every industry on the planet and never mentioned DLSS 5 again. At which point we tuned out and asked each other, 'What the hell was that?!' and 'Which one of you yassified Grace?
+
+### Paralives is the first life sim I've loved in a long time, and feels like a spark of hope for the genre
+Fri, 25 Dec 2026 18:00:00 +0000 — https://www.pcgamer.com/games/life-sim/paralives-is-the-first-life-sim-ive-loved-in-a-long-time-and-feels-like-a-spark-of-hope-for-the-genre/
+
+Personal Pick (Image credit: Future) In addition to our main Game of the Year Awards 2026 , each member of the PC Gamer team is shining a spotlight on a game they loved this year. We'll post new personal picks each day throughout the rest of the month. You can find them all here . The life sim genre continues to be one of the most criminally underrepresented, massively monopolised corners of gaming. A town with a population of one since the early 2000s. The Sims moved in, built a house, probably filled it with grand pianos, and then spent the following decades quietly proving that doing the same thing was a mighty difficult task. But the last couple of years have seen two neighbours spring up alongside it. The first to join, Krafton's Inzoi, failed to impress me with its clinical vibes and barebones gameplay thinly veiled by an impressive character creator and pretty graphics. If a studio with Krafton kinda money can't make an alternative life sim I enjoy, who can? (Image credit: Paralives Studio) Well, as this year has proven, Paralives Studio can. Originally conceived as a solo project by Alex Massé before expanding out to a small team, Paralives feels like the first game that really has a chance at doing all the things I love about The Sims while sprinkling in a bunch of stuff I wish EA's version had. It's one of those games that feels like it was crafted by people like me—lifelong enjoyers of The Sims who yearned for tiny little tweaks or additions here and there. People 
+
+### My favourite co-op game of the year lacks replayability, but that's exactly why I love it so much
+Fri, 25 Dec 2026 17:00:00 +0000 — https://www.pcgamer.com/games/puzzle/my-favourite-co-op-game-of-the-year-lacks-replayability-but-thats-exactly-why-i-love-it-so-much/
+
+Big Walk is a game I'm still thinking about, even though I rolled credits alongside six of my pals all the way back in August. It's one of the best co-op games I've played for a multitude of reasons—the way cooperation is folded into every facet (including your own character creation), the long stretches between puzzles where you simply get to shoot the shit with your pals, and the way it so excellently enables you to curate your own bespoke communication methods and then challenges you to use them at the end. But there is one thing, more than anything, that I think makes Big Walk so gosh darn good: It's one of the few multiplayer co-op games I've played that doesn't rely on replayability. That's not to say I'm anti-replayability. I love dipping back in for runs on PEAK, and my friends are constantly trying to rally the troops for another R.E.P.O sesh at some point. Multiplayer games by their very nature feed on the desire to return, a quick-and-easy way to get your friends together for a quick game that everyone already knows how to play. And that's great! I need those types of games in my life. (Image credit: Panic) But so much of Big Walk's buildup, payoff, and emotional impact comes from not adhering to that formula. There's no failstate that boots you back to the beginning of the game and forces you to start the entire thing over. Each puzzle can be tried over and over again until you get it right, and many let you leave and return to it later if you're having a hard tim
+
+### I've learned it's never too late to get weirdly into a NAS and spend your evenings and weekends installing Docker containers
+Fri, 25 Dec 2026 16:00:00 +0000 — https://www.pcgamer.com/hardware/storage/ive-learned-its-never-too-late-to-get-weirdly-into-a-nas-and-spend-your-evenings-and-weekends-installing-docker-containers/
+
+Personal pick Ugreen NASync DXP4800 Pro A NAS is a daunting prospect for a complete newbie, but the DXP4800 Pro is incredibly easy to get to grips with out of the box. For the first few days, I was happy. Then came the Docker containers and automations... and the DXP4800 Pro came into its own with its excellent six-core Raptor Lake CPU and DDR5 RAM. Key specs: 4 HDD bays | Intel Core i3 1315U | 8 GB DDR5 | 10GbE LAN | UGOS OS Read our hands-on I stayed up too late the night before writing this. I wasn't out partying or anything like that; I was installing an application onto my NAS that would allow me to ditch cloud-based transcription services and run my own service locally and securely on my own machine. Yeah, you know where the real party is at. Gear of the Year (Image credit: Future) Check out more of the year's best tech in our PC Gamer Hardware Awards 2026 coverage. How did I get here? It all started with the Ugreen NASync DXP4800 Pro. A $680 / £620 shell. My original plan was to buy a couple of big hard drives, install them into the NAS, and call it a day. A place to store my photos and important documents that wasn't totally reliant on Google or any other cloud storage provider. So, I bought a couple of IronWolf Pro drives (on a payment plan because holy s*** those prices), and got them installed. It didn't take long with the DXP4800 Pro. The UGOS operating system is extremely easy to get to grips with and it comes with all the apps a user might need already installed
+
+### In 2026 AI reached its no ethical consumption under capitalism moment
+Fri, 25 Dec 2026 16:00:00 +0000 — https://www.pcgamer.com/gaming-industry/in-2026-ai-reached-its-no-ethical-consumption-under-capitalism-moment/
+
+For several years now, generative AI has loomed over gaming —and almost every other aspect of our lives—like a portent of doom. This year in particular, it's been rough. AI is becoming so ubiquitous that we're seeing it everywhere—including places where it isn't. I've just used a whopping two em dashes in this paragraph, and for a lot of folk that's a clear indicator of AI-generated text. It will never stop being frustrating. AI is trained on the words of professional writers, so not only is it stealing from me, I also need to deal with the fallout. I never signed up for that. But I get it: it has become increasingly difficult to tell what is AI and what isn't. We can't trust what we see. So much of my energy is now spent trying to figure out if I've been fooled again. I occasionally use a tool that employs machine learning to better transcribe audio into text. And that's it. Otherwise, in both my work and personal life, I go out of my way to avoid AI. If I so much as even look at an AI summary on Google, I consider it a personal failing and make sure to throw a bunch of clicks at the reputable sites that show up in the search results. But no amount of diligence is enough. I have been conned by so many videos and pictures of cute dogs. And now, videogames. (Image credit: Paradox Interactive) This month, Paradox Interactive studios revealed the extent of their AI use . It's everywhere. Bug hunting, coding, art, writing—it's an infestation. And this has been the case for most o
+
+### The creators of Doom, Duke Nukem, Esoteric Ebb and more share their fondest PC gaming Christmas memories: 'I think that's when I realized games could be more than just games'
+Fri, 25 Dec 2026 15:00:00 +0000 — https://www.pcgamer.com/gaming-industry/the-creators-of-doom-duke-nukem-esoteric-ebb-and-more-share-their-fondest-pc-gaming-christmas-memories-i-think-thats-when-i-realized-games-could-be-more-than-just-games/
+
+Disk Cleanup (Image credit: Future) Welcome to Disk Cleanup , our regular weekend feature delving into the PCs of PC gaming luminaries. Come back every weekend to read a new interview, digging into the important questions, like "How tidy is your desktop?" and "What game will you never uninstall?" Saint Nicholas's first encounters with gaming date back to the 3 rd Century AD. Growing up in the latter days of the Roman Empire, the patron saint of children and toymakers would likely have been familiar with games like Terni lapilli, Tabula, and Ludus Latrunculorum. The system requirements for these games were, safe to say, low, but as the precursors of board games like nought & crosses, chess, and backgammon, they were nonetheless among the hottest titles of the era. Little is known about Saint Nick's life as a spiritual leader (or, indeed, a gamer). But at some point, he became the immortal symbol of the festive season, associated with bringing Christmas gifts to homes across the globe for centuries. From this, we can extrapolate that the man we call Santa is at least passingly familiar with every PC game ever made. Sadly, jolly Saint Nick was too busy to be interviewed for Disk Cleanup, so we'll never know how tidy his desktop screen is or how many hours he has in Deadlock. But as an alternative, I asked Disk Cleanup participants from across this year to share their fondest PC gaming-related Christmas memories. Ashens, YouTuber, comedian and retro gaming enthusiast (Image credi
+
+### PC Gamer Hardware Awards: The best PC controller of 2026 is... the GameSir Nova Lite 2
+Fri, 25 Dec 2026 14:00:00 +0000 — https://www.pcgamer.com/hardware/controllers/pc-gamer-hardware-awards-the-best-pc-controller-of-2026-is-the-gamesir-nova-lite-2/
+
+GameSir Nova Lite 2 Basically the Nova Lite but better. It's got Hall effect sticks, solid wireless connectivity, a mechanical D-pad, and a 1,000 Hz polling rate. That means, for a base price of $30, you're getting a feature set even greater than Microsoft and Sony currently offer. Key specs: Wireless | 1,000 Hz | Mechanical D-pad | Hall effect triggers and thumbsticks View Deal Read our full review Long gone are the days when buying a budget controller meant paying more in the long run. You now don't need to replace them every few months, and they even have some modern quality-of-life features too. Gear of the Year (Image credit: Future) Check out more of the year's best tech in our PC Gamer Hardware Awards 2026 coverage. In fact, I've had the original GameSir Nova Lite for over two years now, and thanks to solid build quality and Hall effect sticks, it still works perfectly to this day. Its successor, the GameSir Nova Lite 2, is an incremental upgrade but one that we're grateful for, all the same. That's why it's our pick for the best PC controller of 2026. In a time when the memory crisis is gutting pricing, it's great to see the budget picks win the day. At just $30 (and down to $24 in sales events already), the Nova Lite is incredibly cheap. And for that low price, you are getting tons of sweet features. First off is robust wireless connectivity. You get a 2.4 GHz USB receiver in the box, which can connect it seamlessly to your PC, and it comes with Bluetooth to quickly 
+
+### PC Gamer Hardware Awards: The best gaming laptop of 2026 is… the Razer Blade 16
+Fri, 25 Dec 2026 12:00:00 +0000 — https://www.pcgamer.com/hardware/gaming-laptops/pc-gamer-hardware-awards-the-best-gaming-laptop-of-2026-is-the-razer-blade-16/
+
+Best gaming laptop 2026 Razer Blade 16 (2026) The Razer Blade 16's 2026 edition brings a new CPU platform to the fore, switching back to Intel after a brief dalliance with AMD's mobile Ryzen chips. But it's still a stunning-looking laptop, with great performance, and an absolutely stellar screen. The slight chassis might restrict the full RTX 5090 gaming chops, but stick it in Balanced mode and there is no machine that can compete in quiet-running gaming performance. Key specs: Intel Core Ultra 9 386H | RTX 5090 | 32 GB LPDDR5x-9600 | 2 TB SSD | 16-inch OLED Read our full review After an excellent 2025 for new gaming laptops, 2026 has been… Yeah, look we don't have to keep interrogating the moribund wasteland of PC gaming hardware that was the past year. But while the Razer Blade 16 has suffered along with everything else when it comes to memory-related price hikes, its 2026 edition still marks it out as the best gaming laptop of the year. Gear of the Year (Image credit: Future) Check out more of the year's best tech in our PC Gamer Hardware Awards 2026 coverage. When Razer redesigned its Blade 16 chassis back in 2025 it became the object of all our gaming laptop desires. It's robust, slimline, relatively quiet (in gaming laptop terms…), and, oh my word, that screen . Seriously, the 16-inch OLED panel slotted into the Blade's svelte frame is utterly glorious. It is fundamentally the same panel Asus uses in the competing Zephyrus G16 , but is tuned just that little bit better 
 
 ### On Saturday, Path of Exile 2's Karui faction is set to unleash a 'weapon of mass corruption' on its foes
 Thu, 24 Dec 2026 22:17:16 +0000 — https://www.pcgamer.com/games/rpg/on-saturday-path-of-exile-2s-karui-faction-is-set-to-unleash-a-weapon-of-mass-corruption-on-its-foes/
@@ -228,51 +248,21 @@ Thu, 24 Dec 2026 19:33:04 +0000 — https://www.pcgamer.com/games/battle-royale/
 
 The US Federal Trade Commission has sent out more than $48 million to Fortnite players in the US, the latest round of refunds in a settlement with Epic Games that goes all the way back to 2022. Fortnite players began sharing their surprise windfalls earlier this week on Reddit (via Eurogamer ), posting images of refunds ranging from around $10 to more than $200. The refunds were accompanied by a message stating that the payment arises from a settlement between the FTC and Epic Games, which "tricked players into making unwanted in-game purchases, allowed children to make credit card purchases without their parents' knowledge, and locked the accounts of customers who disputed wrongful charges with their credit card companies." FTC V Epic Games settlement out! (Fortnite refund) from r/FortniteBR That might sound a bit scammy, especially in this day and age, but it's legit. In December 2022, Epic agreed to pay a total of $520 million to settle claims that it had violated the Children’s Online Privacy Protection Act (COPPA) and used "dark patterns" to trick players into buying stuff they didn't actually want. The COPPA violation earned the company a $275 million penalty, while the balance—$245 million—was to be paid out as compensation to players. The FTC said a total of 669,977 payments totalling more than $48 million went out in this round of refunds, which comes on top of previous refund rounds in December 2024 and June 2025 that added up to more than $183 million. That's a tot
 
-### Path of Exile 2 review: The pinnacle of modern action RPGs has arrived
-Thu, 24 Dec 2026 18:03:33 +0000 — https://www.pcgamer.com/games/rpg/path-of-exile-2-review/
-
-Need to Know What is it? An action RPG with weighty, soulslike combat, buckets of loot, and expansive character build customization Release date December 11, 2026 Expect to pay Free-to-play Developer Grinding Gear Games Publisher Grinding Gear Games Reviewed on RTX 5090, Intel Core i9 12900K, 32GB RAM Steam Deck Verified Link Official site One might ask if having over 900 hours in an action RPG before it's even left early access is a testament to its quality or an indicator that I might have a problem. The answer, as I've learned over the last two years playing Path of Exile 2, is both. I can't help that I've found an action RPG that demands a lifetime commitment. I thought Diablo 4 was that game, but then I played PoE 2… and kept playing PoE 2. Grinding Gear Games created a game laser-targeted at me: a gorgeous, loot-filled fantasy action RPG with weighty combat and a staggering amount of customization. It's also free-to-play. Now that PoE 2's full release is here I can definitively say it's the greatest action RPG ever made. Sorry, Diablo 2. Look no further than the campaign and you'll see what I mean. Unlike most other seasonal action RPGs, PoE 2's opening 30+ hours—which must be replayed every reset—are where the 'real' game begins. The endless grind in the endgame has its own strengths, but the immaculate quality of PoE 2's six-act campaign is what sets it apart from its contemporaries. (Image credit: Tyler C. / Grinding Gear Games) Nowhere else am I trapped like prey an
-
-### Star Wars: Galactic Racer was such a good time it gave me a blister on my thumb
-Thu, 24 Dec 2026 18:00:00 +0000 — https://www.pcgamer.com/games/racing/star-wars-galactic-racer-was-such-a-good-time-it-gave-me-a-blister-on-my-thumb/
-
-Personal Pick (Image credit: Future) In addition to our main Game of the Year Awards 2026 , each member of the PC Gamer team is shining a spotlight on a game they loved this year. We'll post new personal picks each day throughout the rest of the month. You can find them all here . While Star Wars: Galactic Racer wasn't my favourite game of 2026, all of my other choices made it into our full game of the year list because I have immaculate taste and everyone agrees my brain is massive. And yet, while it is my personal pick this year by process of elimination, it's by no means second-rate in my heart. Galactic Racer is just such an uncomplicatedly good time. Built by Fuse Games, a studio founded by Burnout devs, the central campaign is a roguelike romp through three acts—if you fail a race or challenge too many times on an act, you get punted back to the start with some currency to spend on permanent upgrades, for your trouble. The actual vibes here are spot-on Star Wars. The good bits with all of the side characters, I mean—Galactic Racer has a couple of returning faces, but it's primarily filled with a cast of such colourful weirdos that its rather bland protagonist suffers tremendously by way of comparison. Biddy Blas has no equal. The real first-place winner here, however, lie in its mechanics. Over the course of an act, you get upgrades. Either flat stat boosts or parts, which interact with various mechanics. For instance, one of my favorite combos involved Surging Alarm, w
-
-### Court bans sale of Meta smart glasses in the Netherlands over 'large-scale and structural' privacy concerns
-Thu, 24 Dec 2026 17:36:37 +0000 — https://www.pcgamer.com/hardware/court-bans-sale-of-meta-smart-glasses-in-the-netherlands-over-large-scale-and-structural-privacy-concerns/
-
-An Associated Press report says a court in the Netherlands has banned the sale of Meta's smart glasses in the country over their potential to cause "large-scale and structural" breaches of privacy. Meta says it will appeal the ruling. Apart from the various features touted by Meta's marketing materials , it is "sufficiently plausible that the glasses are also used to record others unnoticed and that the glasses can thereby lead to large-scale and structural unlawful infringement of personal privacy," a summary of the ruling states. It's also becoming increasingly difficult to tell smart glasses from a conventional set: That leaves people forced to consider that "any normal-looking pair of glasses might be Meta glasses," the court stated, which means they "can no longer be themselves without inhibition. The spontaneity that is central to protecting personal privacy is thereby struck at its core." Along with prohibiting the sale of its smart glasses in the Netherlands, Meta was also ordered not to "process or use recordings of individuals residing in the Netherlands for the purpose of training AI models." Failure to comply will incur fines of €100,000 ($107,000) per day, to a maximum of €10 million ($10.7 million). That represents, very roughly, a little more than 0.1% of the $9.86 billion in net income Meta reported in its Q3 2026 financials . That may not be much of a financial deterrent, but the ruling itself represents the rising pushback against smart glasses: In March, fo
-
-### 2026 was the year I got into MOBAs, but only one managed to stick
-Thu, 24 Dec 2026 17:00:00 +0000 — https://www.pcgamer.com/games/moba/2026-was-the-year-i-got-into-mobas-but-only-one-managed-to-stick/
-
-For someone who has dabbled in just about every type of game there is, MOBAs were the one that always managed to slip by me. I've largely put that down to the fact that I spent my entire teenagehood on consoles where the genre is rather lacking, but also? It's just a bit of a scary genre to get into, innit. I remember first going to university in 2017, where all of my housemates were big League of Legends players. Apart from getting roped into attending a Worlds quarter-final game two years prior, I'd had no prior experience with it. Watching pals play felt like peering into some strange club. One which, if you didn't already have your foot in the door, was impossible to enter. (Image credit: Tyler C. / Valve) That forebodingly steep learning curve has been a pretty major roadblock that has continued into years of being asked if I play League/DOTA/insert MOBA here, why I don't play them, and when will I ever play them? Until this year, the answer was no/because they seem insanely difficult/never. And then, well, one friend managed to wear me down just enough that I relented and installed League of Legends. It was… well. It was an absolute shitshow. It's all well and good being gently dipped in the MOBA pool by a stack full of your friends who'll forgive you for being naff, but this dipping was more like being chucked into the deep end. MOBAs are so unlike other games I've played that I felt totally out of my depth, clawing for transferable skills that simply weren't there. Be
-
-### Our GOTY 2026 list is the best one because we included 3 whole strategy games
-Thu, 24 Dec 2026 16:00:00 +0000 — https://www.pcgamer.com/games/strategy/our-goty-2026-list-is-the-best-one-because-we-included-3-whole-strategy-games/
-
-Now that our GOTY 2026 list is out, I'm going to peel back the curtain on our process a wee bit. Exciting! Compared to our very complex Top 100 process, picking our GOTYs is incredibly chill. We each nominate a bunch of games, and then we have a big ol' chat about them. Pretty much every nomination has a shot at making it on the list, and a game only needs a couple of noms to guarantee it gets discussed. Unlike most outlets, we don't have a locked in set of awards. We start with the games themselves, picking the most deserving ones that our writers and editors adore, and then we figure out what award we can give them. If it's been a particularly bad year for a specific genre, for instance, we're not going to force ourselves to pick a mid game just to fill a slot. And if there have been a bunch of exceptional games in that genre, we can give multiple games their flowers. And this is how we ended up putting a trio of strategy games on the list in 2026. (Image credit: Bit Reactor) I tend to be the one most likely to advocate for strategy games when it comes to GOTY nominations, but sometimes we have a bad year. In 2025, for instance, the most notable release was probably Europa Universalis 5, which I didn't feel was a GOTY candidate. Thus, no strategy games made it onto the list last year. As "the global authority on PC games", according to our site tagline, I always feel like we should be going to bat for strategy games. It's the most PC genre, after all, and the most likely to
-
-### I foolishly thought Valve's full ecosystem might just complete PC gaming this year
-Thu, 24 Dec 2026 14:00:00 +0000 — https://www.pcgamer.com/hardware/i-foolishly-thought-valves-full-ecosystem-might-just-complete-pc-gaming-this-year/
-
-What dewy-eyed, naive folk we were back in November 2025. Valve had just announced its triumvirate of new hardware—the Steam Controller, Steam Machine, and Steam Frame—Jacob had just returned from its office in Bellevue, Washington full of tales of bespoke PC hardware and a new approach to what PCs could be , and all seemed right in this PC world. There was a whole new Valve ecosystem on the way, consisting of its dominant store, an already great budget handheld, and soon a console-like, affordable living room PC combined with a very PC controller, and a quality VR headset. And all of this wrapped in a rich software ecosystem designed so that it didn't matter whether you were gaming on a standard x86 Windows PC or a Linux-based Arm device, you could still play all your Steam games without fuss. It felt like Valve was effectively completing PC gaming. Sure, I'd been there when the original Steam Machine had faltered and I struggled not to hate the first Steam Controller, but after the Valve Index and then the excellent Steam Deck, Valve looked like it was hitting its combined software and hardware stride. But it was doing so at precisely the wrong time. There could not have been a worse moment to release a brand new, relatively small batch piece of PC hardware, let alone three of them. It all started to unravel at the end of 2025 when we collectively started to realise what was happening to the memory market as AI datacentres and their associated build-out started greedily cla
-
-### Valve is terrorising its own MOBA with game-breaking items
-Thu, 24 Dec 2026 10:39:11 +0000 — https://www.pcgamer.com/games/moba/valve-is-terrorising-its-own-moba-with-game-breaking-items/
-
-Deadlock is a game that, despite pulling in anywhere from 100,000 to 200,000 concurrent players each day, is a videogame that is not technically out yet. I can only assume that technicality is the reason Valve is more than happy to go all-in on shenanigans, like its brief Christmas update which has introduced all manner of utterly game-breaking items. But what kind of items could possibly break a game that badly, I might hear you asking. Well, how about one that renders 75% of the map unplayable for the enemy team? Or one which disallows an enemy from buying items until they've spent their hard-earned souls purchasing one for their Secret Santa? Or one which lets you scoop up a legendary item—game-changing buffs that are traditionally relegated to its chaotic, quickfire Street Brawl Mode—that can grant you things like permanent stat increases or infinite ammo. I think my favourite one by far, though, has to be Christmas Truce. This one completely nixes the ability for anyone to do… well, anything. All incoming and outgoing damage is disabled and everyone is rendered immune to any sort of crowd control. But hey, you can fling snowballs at each other for a little bit, which is pretty neat. There are 67 holiday-themed items in total, and you can snag them in every game mode . Yes, that means these bonkers, overpowered items are also in Deadlock's ranked mode. Which, y'know, has certainly stirred up some thoughts from the people who are suffering at the hands of these items in a 
-
-### System Shock 2's NPCs had such unusual shooting animations because the developers forgot to record mocap for enemies with guns
-Thu, 24 Dec 2026 01:58:48 +0000 — https://www.pcgamer.com/games/fps/system-shock-2s-npcs-had-such-unusual-shooting-animations-because-the-developers-forgot-to-record-mocap-for-enemies-with-guns/
-
-It's never struck me before how odd the hybrids in System Shock 2 look when they fire their shotguns. They hold them one-handed at shoulder height like they're weightless. Maybe because the guns are modeled as part of their arms, or the way they step back with the recoil, or the fact they're hosts for alien parasites meant I just didn't notice. But now, thanks to Josh Randall, I do notice. In a recent interview with Nightdive to discuss another Looking Glass classic, Thief: The Dark Project, on which Randall was producer, the topic came up. I hadn't even realized games from 1998 were using motion-capture for 3D characters, but as Randall explains, they had a single session with a single actor to record mocap for both Thief and System Shock 2. No wonder it was a struggle. "We either forgot to record shooting animations or we didn't shoot enough shooting animations," Randall explains. "So that's why you see in System Shock 2 the guys shoot like this, they're holding their gun [mimes holding a gun up high], which was really the mocap for a sword—a Thief guard walking around like, 'Who goes there?' But then they're like, 'What if we just change his hand, and put it kind of like that?' And that's how we made games back then." It was only through luck that Looking Glass even had access to mocap. "Somehow we actually found a motion-capture studio that was in Cambridge, within walking distance of Looking Glass's offices," Randall says. "We walked down the train tracks to go there. Th
-
 ## GameSpot
 
 _Nothing in the last 48 hours._
 
 ## Rock Paper Shotgun
+
+### James' most anticipated PC games for 2027
+Fri, 25 Dec 2026 17:00:00 +0000 — https://www.rockpapershotgun.com/james-most-anticipated-pc-games-for-2027
+
+Merry Christmas, happy holidays, and a big ol' RPS welcome back to our annual Most Anticipated series, where we discuss the PC games we're looking forward to next year (while silently hoping that technological rampancy and ecological devastation don't burn out the planet before we can download them on Steam). Last year , fearful of unforeseen delays, I only picked games with relatively solid-seeming 2026 release dates. It's not a treehouse-wide rule but this time I'm inclined to revert to a more inclusive approach . TBCs, TBDs, get in here. We're going anticipating . Read more
+
+### The RPS Selection Box: Julian's bonus games of the year 2026
+Fri, 25 Dec 2026 16:00:00 +0000 — https://www.rockpapershotgun.com/the-rps-selection-box-julians-bonus-games-of-the-year-2026
+
+I don't want to say a bad word about the RPS team, but they're really forcing my hand. After all, what am I supposed to do? The bastards chose barely any of the same Advent Calendar picks as me, leaving my excellent taste languishing in the cupboards while they served up words on Mortal Shell 2 , The Blood of Dawnwalker , and Resident Evil: Requiem . A pox on their picks, it's time to recognise the real gems of 2026. Read more
 
 ### The first RPS Christmas Cracker 2026
 Fri, 25 Dec 2026 10:00:00 +0000 — https://www.rockpapershotgun.com/the-first-rps-christmas-cracker-2026
@@ -283,14 +273,4 @@ In this strange twilight. 'twixt Yuletide and the next star voyage, the RPS tree
 Thu, 24 Dec 2026 12:00:00 +0000 — https://www.rockpapershotgun.com/mortal-shell-2-is-a-crushing-action-rpg-triumph-and-our-favourite-game-of-2026
 
 It all comes down to this. Picking our top PC game of the year has taken 70 votes, dozens of contenders, and about two months of treehouse arguments, but the time has come to see what emerges from the blinding white light of this final Advent Calendar door. Join us, then, as we rest a crown of flowers upon the magnificent head of... Mortal Shell 2 ! Read more
-
-### Nvidia's political melodrama makes more sense when you look at how it's sold graphics cards for the past 20 years
-Wed, 23 Dec 2026 16:58:10 +0000 — https://www.rockpapershotgun.com/nvidias-political-melodrama-makes-more-sense-when-you-look-at-how-its-sold-graphics-cards-for-the-past-20-years
-
-Way back around 2010, I was at a roundtable discussion with another six or seven lowly tech hacks and a certain Jensen Huang. Location? A glassy conference centre meeting room in San Francisco. Other details? Pretty hazy, I shall not claim otherwise. Was Huang clad in his now signature leathers? I don't think so. What did he say? I roughly recall the vibe, but certainly not the specifics. I'm not even absolutely sure it was 2010. It may have been a year or three earlier. Frankly, other tech leaders I met around the same time, for instance Intel's now ex-CEO Pat Gelsinger, made more of an impact. But I can tell you one thing for absolutely sure. Neither I nor any of the other journalists around that table imagined Nvidia would grow to become arguably the most important and, on occasion, certainly the most valuable company in the world. Read more
-
-### The Blood of Dawnwalker's volatile, intricate vampire realm helped make it one of 2026's most malleable RPGs
-Wed, 23 Dec 2026 12:00:30 +0000 — https://www.rockpapershotgun.com/the-blood-of-dawnwalkers-volatile-intricate-vampire-realm-helped-make-it-one-of-2026s-most-malleable-rpgs
-
-Egads. More vampires ? And this time you're feeling the thirst yourself: a craving for hot, sweet vein juice, with a strength matched only by your desire to go pick up mum and dad from their unplanned dungeon holiday. Best be quick about it, though. You've only got 30 days. It's The Blood of Dawnwalker ! Read more
 
