@@ -1,5 +1,5 @@
 ---
-title: "Werwulf review: Eggers splits critics 4 to 10"
+title: "Werwulf"
 date: 2026-12-25
 category: Film & TV
 excerpt: Six numeric verdicts average 8, from four out of ten to a perfect five stars. The transformation was built practically, and the grade is helping it hide.
