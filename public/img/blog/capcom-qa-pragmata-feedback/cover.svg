@@ -1,0 +1,16 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1200 900" width="1200" height="900" role="img" aria-label="Give back the development time you used">
+  <defs>
+    <linearGradient id="g" x1="0" y1="0" x2="0.55" y2="1">
+      <stop offset="0" stop-color="#18011F"/>
+      <stop offset="1" stop-color="#D6294E"/>
+    </linearGradient>
+  </defs>
+  <rect width="1200" height="900" fill="url(#g)"/>
+  <g fill="#ffffff" font-family="Helvetica Neue, Helvetica, Arial, sans-serif">
+    <text x="80" y="140" font-size="30" letter-spacing="7" opacity="0.72">CAPCOM QA</text>
+    <text x="80" y="285" font-size="104" font-weight="700">“Give back</text>
+    <text x="80" y="390" font-size="104" font-weight="700">the time</text>
+    <text x="80" y="495" font-size="104" font-weight="700">you used.”</text>
+    <text x="80" y="580" font-size="32" opacity="0.8">Internal testers, on early Pragmata builds</text>
+  </g>
+</svg>
