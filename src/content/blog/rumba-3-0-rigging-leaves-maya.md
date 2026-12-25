@@ -19,7 +19,6 @@ artistView:
     - "Unreal Live Link, beta: it writes a Geometry Cache. The engine gets deformed meshes, not controls, so there is nothing to adjust on the far side."
     - "Windows and Linux only. Anyone animating on a Mac is still outside this conversation."
     - "A rigging framework with no rig library is a blank node graph. The Ramon Arango partnership exists because of that gap, and it is a Gumroad shop rather than shipped content."
-draft: true
 ---
 
 For six years the sentence that defined Rumba was about Maya. You rigged the
