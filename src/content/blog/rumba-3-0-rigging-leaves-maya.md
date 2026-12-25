@@ -3,7 +3,7 @@ title: "Rumba 3.0 can rig characters without Maya"
 date: 2026-12-25
 category: 3D
 excerpt: Rumba's rigs used to be built in Maya and shipped across with mtorba. Version 3.0 builds them in Rumba, and the Unreal link is a geometry cache, not a rig.
-cover: /img/blog/rumba-3-0-rigging-leaves-maya/cover.svg
+cover: /img/blog/rumba-3-0-rigging-leaves-maya/shot-01.jpg
 sources:
   - outlet: CG Channel
     url: https://www.cgchannel.com/2026/12/mercenaries-engineering-adds-character-rigging-to-rumba-3-0/
