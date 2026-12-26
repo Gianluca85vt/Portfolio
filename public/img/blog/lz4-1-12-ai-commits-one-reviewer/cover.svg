@@ -1,0 +1,15 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1200 900" width="1200" height="900" role="img" aria-label="LZ4 1.12: 300 commits in six weeks, one reviewer">
+  <defs>
+    <linearGradient id="bg" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0" stop-color="#18011F"/>
+      <stop offset="1" stop-color="#7621B0"/>
+    </linearGradient>
+  </defs>
+  <rect width="1200" height="900" fill="url(#bg)"/>
+  <text x="80" y="140" fill="#ffffff" fill-opacity="0.62" font-family="Helvetica, Arial, sans-serif" font-size="30" letter-spacing="6">LZ4 1.12 — 25 DECEMBER 2026</text>
+  <text x="80" y="300" fill="#ffffff" font-family="Helvetica, Arial, sans-serif" font-size="150" font-weight="700">300 commits</text>
+  <text x="80" y="420" fill="#ffffff" font-family="Helvetica, Arial, sans-serif" font-size="150" font-weight="700">six weeks</text>
+  <text x="80" y="540" fill="#ffffff" fill-opacity="0.78" font-family="Helvetica, Arial, sans-serif" font-size="150" font-weight="700">one reviewer</text>
+  <rect x="80" y="600" width="170" height="5" fill="#ffffff" fill-opacity="0.5"/>
+  <text x="80" y="680" fill="#ffffff" fill-opacity="0.72" font-family="Helvetica, Arial, sans-serif" font-size="38">Decode context: 8.13 MB &#8594; 360 bytes</text>
+</svg>
