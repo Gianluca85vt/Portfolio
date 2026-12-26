@@ -1,11 +1,36 @@
-# Film & TV — harvested 2026-12-25T19:27:50.598Z
+# Film & TV — harvested 2026-12-26T11:16:19.975Z
 
 ## Variety
+
+### Shah Rukh Khan s King to Lose Sequence Following Legal Notice, Runtime Also Reduced
+Sat, 26 Dec 2026 11:05:10 +0000 — https://variety.com/2026/film/news/shah-rukh-khan-king-lose-sequence-shorter-runtime-1236984527/
+
+Bollywood star Shah Rukh Khan s action thriller King is losing a sequence two days after opening in theaters, with Indian media reports identifying it as a fight set around the Hindu festival of Durga Puja that had drawn religious objections. Director Siddharth Anand announced the change on X on Saturday. He did not name the [ ]
+
+### Savannah Guthrie Remembers Her Mother in Christmas Eve Message: A Hole in Our Hearts That Will Never Be Filled
+Fri, 25 Dec 2026 22:40:42 +0000 — https://variety.com/2026/tv/news/savannah-guthrie-nancy-christmas-eve-message-hole-hearts-1236984473/
+
+Savannah Guthrie sent a Christmas Eve wish in memory of her mom Nancy. “A hole in our hearts that will never be filled — this day and every day. Bring her home,” she wrote Dec. 24 on Instagram. Guthrie, the longtime anchor of NBC News’ “Today,” anchor has endured nearly a yearlong ordeal that began [ ]
+
+### J.K. Rowling Says Her Family Gave HBO’s ‘New Harry Potter’ Series a 10/10: ‘This Time, We Did It Right’
+Fri, 25 Dec 2026 22:18:41 +0000 — https://variety.com/2026/tv/news/j-k-rowling-harry-potter-series-this-time-we-did-it-right-1236984474/
+
+Harry Potter creator J.K. Rowling appeared to shade the beloved series of movies based on her books in her Christmas Day assessment of HBO s new series about the boy wizard. I said to my family before we pressed play: This time, we did it right,' she wrote in an X reply to a viewer who [ ]
+
+### Rick Du Brow, Longtime TV Columnist for UPI, Los Angeles Herald-Examiner and L.A. Times, Dies at 94
+Fri, 25 Dec 2026 21:20:43 +0000 — https://variety.com/2026/tv/news/rick-du-brow-dead-tv-columnist-upi-la-times-herald-examiner-1236984437/
+
+Rick Du Brow, a TV critic and columnist who served long stretches at UPI, the Los Angeles Herald-Examiner and Los Angeles Times, has died. He was 94. Du Brow died Dec. 22 at an assisted living facility in Rosarito, Mexico. Before his decline, Du Brow had lived in Palm Springs since the 1990s. Du Brow [ ]
+
+### Harry Potter Star Nick Frost on Reimagining Hagrid, His 7 5 Body Double and Finding the Right You re a Wizard, Harry Delivery
+Fri, 25 Dec 2026 21:00:00 +0000 — https://variety.com/2026/tv/news/nick-frost-harry-potter-hagrid-body-double-youre-a-wizard-1236981679/
+
+SPOILER ALERT: This story contains plot details from the first two episodes of “Harry Potter and the Philosopher’s Stone,” now streaming on HBO Max. In the first episode of HBO s Harry Potter series, Nick Frost s lovable half-giant Hagrid delivers one of the franchise s signature lines: You re a wizard, Harry. It s up there with some of [ ]
 
 ### Christmas Eve Box Office: Avengers: Doomsday Leads With Sizable $24 Million, Jumanji 3 Scores $5.6 Million in Previews
 Fri, 25 Dec 2026 18:37:40 +0000 — https://variety.com/2026/film/box-office/avengers-doomsday-christmas-eve-box-office-jumanji-3-previews-1236984418/
 
-Avengers: Doomsday dominated at the box office on Christmas Eve, with Disney s Marvel sequel unwrapping $24.2 million on Thursday from 4,020 North American theaters. Doomsday will easily tower over the competition with projections of $115 million to $130 million in its sophomore outing. So far, the comic book epic has grossed $519 million domestically and [ ]
+Avengers: Doomsday dominated at the box office on Christmas Eve, with Disney s Marvel sequel unwrapping $24.2 million on Thursday from 4,020 North American theaters. It s the second-biggest Christmas Eve haul after 2015 s Star Wars: The Force Awakens with $27.4 million. Doomsday will easily tower over the competition on weekend charts with projections of $120 million [ ]
 
 ### Trump Tells Troops He Prefers Home Alone 2 to the Original Because I m in It
 Fri, 25 Dec 2026 18:02:34 +0000 — https://variety.com/2026/film/news/trump-favorite-christmas-movie-home-alone-2-1236984431/
@@ -22,37 +47,42 @@ Fri, 25 Dec 2026 16:36:57 +0000 — https://variety.com/2026/film/news/clint-eas
 
 Scott Eastwood has spoken out publicly for the first time since his father, legendary actor and director Clint Eastwood, died Tuesday at 96. Thanks for all the love and support, our family can feel it, Eastwood wrote in a tribute on Instagram with a photo of him as a toddler perched on his dad s shoulders. [ ]
 
-### ‘Bridgerton’ Season 5 First Look: Francesca and Michaela’s Love Story Gets May Release Date, All Episodes Dropping at Once
-Fri, 25 Dec 2026 13:00:00 +0000 — https://variety.com/2026/tv/news/bridgerton-season-5-first-look-photos-may-release-date-francesca-1236982876/
+### Harry Potter TV Show Cast Guide: Who s Who in Hogwarts?
+Fri, 25 Dec 2026 15:00:00 +0000 — https://variety.com/lists/harry-potter-tv-show-cast-characters/
 
-Bridgerton Season 5 is set to premiere May 13, 2027. And as a special treat for the ton that has been awaiting the return of Shonda Rhimes Netflix romance, the streamer will be dropping all eight episodes at once. Here s the official description for Bridgerton Season 5, which will focus on the love story between [ ]
-
-### Harry Potter Premiere Adds Flashback to Voldemort Killing Harry s Parents, Ron and Hermione s Home Lives and More New Scenes
-Fri, 25 Dec 2026 11:00:00 +0000 — https://variety.com/2026/tv/news/harry-potter-premiere-voldemort-flashback-hermione-parents-1236983042/
-
-SPOILER ALERT: This story contains plot details from the first two episodes of Harry Potter and the Philosopher s Stone, now streaming on HBO Max. Wands at the ready! It s time to head back to Hogwarts with HBO s highly anticipated Harry Potter TV remake. Christmas is right on time for Potterheads. as the first two episodes [ ]
-
-### One-Punch Man Season 3 Part 2 Lands at Crunchyroll, Disney+, Hulu and Netflix as Viz Media Unveils International Streaming Plans (EXCLUSIVE)
-Fri, 25 Dec 2026 09:00:00 +0000 — https://variety.com/2026/tv/news/one-punch-man-season-3-part-2-streaming-homes-outside-japan-1236984228/
-
-One-Punch Man, the anime about a hero who can beat anyone with a single blow, has lined up its international streaming homes, with Crunchyroll, Disney+, Hulu and Netflix set to carry the second part of its third season from Jan. 9, the same day it premieres in Japan. Viz Media announced the rollout. There are [ ]
-
-### Au Revoir, ‘Emily in Paris’: Why Netflix’s Unrepentant Ode to Capitalism Was, Unfortunately, the Show of Our Time
-Thu, 24 Dec 2026 23:00:00 +0000 — https://variety.com/2026/tv/columns/emily-in-paris-series-finale-review-netflix-1236983207/
-
-SPOILER ALERT: This article contains light spoilers for the final season of “Emily in Paris,” now streaming on Netflix. You could find a worse way to track the decline of the American dream than the arc of the Darren Star heroine. After cutting his teeth on primetime soaps, the prolific showrunner pivoted to cable with [ ]
-
-### Frieren Star Ichinose Kana to Lead Viz Media Anime of Julietta Suzuki s Otaku Vampire s Love Bite (EXCLUSIVE)
-Thu, 24 Dec 2026 23:00:00 +0000 — https://variety.com/2026/tv/news/frieren-star-ichinose-kana-otaku-vampires-love-bite-anime-1236981188/
-
-Ichinose Kana, the voice actor known for Frieren: Beyond Journey s End, Mobile Suit Gundam: The Witch from Mercury and Medalist, has been cast as the lead of Otaku Vampire s Love Bite, the TV anime based on Julietta Suzuki s supernatural romantic comedy manga. Viz Media revealed the casting on Dec. 24. Ichinose plays Hina Alucard, a [ ]
-
-### Harry Potter Takes Over the HBO Max App With New Features (EXCLUSIVE)
-Thu, 24 Dec 2026 20:15:00 +0000 — https://variety.com/2026/tv/global/harry-potter-hbo-max-app-features-profiles-1236984298/
-
-Revelio, HBO Max! Ahead of the launch of HBO’s $200 million adaptation of “Harry Potter,” the marketing team have given its streaming platform, HBO Max, a magical update. The app, which is available in 130 territories worldwide, has transitioned into a “Potter’-themed takeover experience. It includes a themed animation along with audio showing Hogwarts letters [ ]
+It’s finally time to return to Hogwarts with HBO’s highly anticipated TV remake of “Harry Potter.” Releasing on Christmas with two episodes, followed by weekly drops on Sundays, the HBO series reimagines J.K. Rowling’s hit fantasy book series for the small screen. The series comes 25 years after the first movie, “Harry Potter and the [ ]
 
 ## The Hollywood Reporter
+
+### Harry Potter’ Review: HBO s Sumptuous, Detail-Rich Series Adaptation Is Exactly What Fans Have Been Begging For
+Sat, 26 Dec 2026 07:15:16 +0000 — https://www.hollywoodreporter.com/tv/tv-reviews/harry-potter-review-hbo-series-jk-rowling-1236783996/
+
+Dominic McLaughlin plays the title character, with John Lithgow, Janet McTeer, Bel Powley, Paapa Essiedu and Nick Frost in key supporting roles.
+
+### Bozoma Saint John Returns to Los Angeles After Three-Story Fall: I m Not the Same as When I Left
+Sat, 26 Dec 2026 04:25:15 +0000 — https://www.hollywoodreporter.com/news/general-news/bozoma-saint-john-update-three-story-fall-honeymoon-1236783989/
+
+The marketing exec and 'Real Housewives of Beverly Hills' star posted a video of herself in a wheelchair being helped out of a private jet.
+
+### Russell Brand s Company Could Be Dissolved Within Weeks
+Fri, 25 Dec 2026 22:03:32 +0000 — https://www.hollywoodreporter.com/news/general-news/russell-brand-company-dissolved-1236783978/
+
+The U.K.'s corporate registry issued a strike-off notice after a filing deadline passed during his trial.
+
+### Trump Touts Home Alone 2 Cameo as Macaulay Culkin Reveals What Happened On Set
+Fri, 25 Dec 2026 21:21:27 +0000 — https://www.hollywoodreporter.com/movies/movie-news/donald-trump-home-alone-2-cameo-macaulay-culkin-on-set-1236783968/
+
+The president made the case for the sequel and his few seconds in it while taking Santa-tracking calls at Mar-a-Lago.
+
+### Savannah Guthrie Honors Missing Mom Nancy Guthrie on Christmas Eve: A Hole in Our Hearts That Will Never Be Filled
+Fri, 25 Dec 2026 21:15:09 +0000 — https://www.hollywoodreporter.com/news/general-news/savannah-guthrie-christmas-eve-nancy-guthrie-tribute-1236783970/
+
+The 'Today' show host's mother disappeared from her Tucson home in early February with authorities saying they believed she'd been abducted.
+
+### Doomsday Conquers Second-Best Christmas Eve With $24M as Jumanji Unboxes $5M in Previews
+Fri, 25 Dec 2026 20:19:55 +0000 — https://www.hollywoodreporter.com/movies/movie-news/avengers-doomsday-box-office-christmas-jumanji-werwulf-1236783945/
+
+'Avengers: Doomsday' matches a historic pace to $500 million domestically as 'Werwulf' and 'Mr. Irrelevant' also debut as holiday newcomers.
 
 ### Netflix Drops Christmas Day Look at Bridgerton Season 5, Announces Premiere Date
 Fri, 25 Dec 2026 18:08:37 +0000 — https://www.hollywoodreporter.com/tv/tv-news/netflix-bridgerton-first-look-season-five-1236783922/
@@ -62,49 +92,49 @@ The fifth season will center around the romance between Francesca Bridgerton and
 ### Scott Eastwood Speaks Out After Father Clint Eastwood s Death, Says Family Can Feel the Love and Support
 Fri, 25 Dec 2026 16:43:06 +0000 — https://www.hollywoodreporter.com/movies/movie-news/scott-eastwood-pays-tribute-father-clint-eastwood-death-1236782815/
 
-Scott, who followed in his father's Hollywood footsteps, has appeared in four of Clint's movies.
+The son, who followed in his father's Hollywood footsteps, has appeared in four of his dad's movies.
 
 ### Green and Mean 60 Years On: How Dr. Seuss Animated Grinch Special Stole a Holiday and Hearts
 Fri, 25 Dec 2026 15:45:00 +0000 — https://www.hollywoodreporter.com/tv/tv-features/how-the-grinch-stole-christmas-tv-special-60th-anniversary-1236781434/
 
-Chuck Jones Companies President Craig Kausen, Seuss Enterprises CEO Susan Brandt, Sara Karloff and creatives behind Universal theme parks’ bicoastal “Grinchmas” unwrap how the 1966 'How the Grinch Stole Christmas!' adaptation helped shape the timeless character and his poignant message for more than six decades.
+Seuss Enterprises CEO Susan Brandt, the descendants of co-director Chuck Jones and star Boris Karloff and creatives behind Universal theme parks’ bicoastal “Grinchmas” unwrap how 1966's 'How the Grinch Stole Christmas!' adaptation helped shape the timeless character and his poignant message for more than six decades.
 
 ### Where to Stream NBA Christmas Day Games Online
 Fri, 25 Dec 2026 14:35:00 +0000 — https://www.hollywoodreporter.com/tv/tv-news/watch-nba-christmas-games-2026-basketball-streaming-free-1236783879/
 
 For the 19th consecutive year, the NBA has five games slated for Dec. 25.
 
-### NBA on Christmas Day: Celebrities Courtside Throughout the Years
-Fri, 25 Dec 2026 14:00:00 +0000 — https://www.hollywoodreporter.com/lists/nba-christmas-day-celebrities-courtside/
-
-It's the most wonderful time of the year... to watch basketball. From Rihanna to Timothée Chalamet, The Hollywood Reporter rounds up stars who've spent the holiday at NBA games.
-
-### What Happened When Jalen Brunson Met Quinta Brunson
-Fri, 25 Dec 2026 13:00:00 +0000 — https://www.hollywoodreporter.com/business/business-news/jalen-brunson-quinta-brunson-chase-freedom-ad-debut-1236782416/
-
-Chase connected the two Brunsons, no relation that they know of, for a comedic ad campaign that debuted on Christmas.
-
-### When and Where to Watch Harry Potter and the Philosopher s Stone TV Reboot
-Fri, 25 Dec 2026 02:56:45 +0000 — https://www.hollywoodreporter.com/tv/tv-news/where-to-watch-harry-potter-tv-series-2026-hbo-max-free-trial-1236783857/
-
-The adaptation's inaugural season pulls from the first of seven 'Harry Potter' books.
-
-### Please Stop Messing With Fairytale of New York
-Fri, 25 Dec 2026 01:16:16 +0000 — https://www.hollywoodreporter.com/music/music-news/fairytale-of-new-york-best-christmas-holiday-song-pogues-1236783842/
-
-Most holiday covers are chill, but it’s time to go Scrooge on this recent trend.
-
-### Rick Du Brow, Longtime Hollywood Writer and Columnist, Dies at 94
-Thu, 24 Dec 2026 23:11:32 +0000 — https://www.hollywoodreporter.com/news/general-news/rick-du-brow-dead-los-angeles-herald-examiner-times-upi-1236783803/
-
-The journalist worked for the Los Angeles Herald Examiner and Los Angeles Times after two decades at United Press International.
-
-### Jumanji: Open World to Lead New Christmas Box Office Options as Doomsday Eyes Repeat Win
-Thu, 24 Dec 2026 21:27:35 +0000 — https://www.hollywoodreporter.com/movies/movie-news/jumanji-open-world-box-office-christmas-doomsday-werwulf-1236783705/
-
-'Werwulf,' 'Mr. Irrelevant' and 'The Angry Birds Movie 3' are among the newcomers for the holiday frame.
-
 ## Deadline
+
+### Francesca Eastwood Joins Siblings In Paying Tribute To Dad Clint
+Sat, 26 Dec 2026 06:50:22 +0000 — https://deadline.com/2026/12/francesca-eastwood-tribute-dad-clint-1237258713/
+
+Actress Francesca Eastwood marked the first Christmas without her dad, Hollywood icon Clint Eastwood, with a touching Instagram post. In her first public statement following Clint Eastwood s death on Dec. 22 at the age of 96, Francesca Eastwood wrote, The best dad in the world next to a childhood photo with her father. Francesca Eastwood s [ ]
+
+### Mandatory Wood Burning Ban In LA County Beyond Extended Through Midnight
+Sat, 26 Dec 2026 01:48:55 +0000 — https://deadline.com/2026/12/mandatory-wood-burning-ban-in-la-county-through-christmas-1237258704/
+
+You might want to forgo that romantic fire to top off your Christmas; a mandatory wood burning ban has been extended through 11:59 p.m. tonight. The Los Angeles Times reports that the no-burn day alert was initially announced for Dec. 24 by the South Coast Air Quality Management District before it was extended to include [ ]
+
+### Jamie Lee Curtis Shares Holiday Message Inspired By Her Troubled Character on The Bear : Try To Stay Clear Of The Chaos
+Fri, 25 Dec 2026 23:46:33 +0000 — https://deadline.com/2026/12/jamie-lee-curtis-shares-holiday-message-the-bear-donna-1237258693/
+
+Jamie Lee Curtis is sharing a special Christmas Day message for those who may have a woman in the family that seems awfully similar to her character from The Bear. In a Dec. 25 Instagram post, Curtis urged her followers to show some grace to those difficult relatives who are struggling with so many things [ ]
+
+### J.K. Rowling Responds To Comments About HBO s Harry Potter Series Cast
+Fri, 25 Dec 2026 23:22:31 +0000 — https://deadline.com/2026/12/j-k-rowling-harry-potter-series-critics-1237258678/
+
+Critics have weighed in on HBO s new Harry Potter series, and now so has Potter author J.K. Rowling. Rowling said her family just watched the series for the first time. How did they rate it? I got 4 10/10 and one 12/10, she wrote on X. The author also replied to fans comments, including one [ ]
+
+### Robert Downey Jr. Shares Doctor Doom s Christmas List, Which May Hint At Superheroes Set To Join Secret Wars
+Fri, 25 Dec 2026 22:41:04 +0000 — https://deadline.com/2026/12/robert-downey-jr-list-secret-wars-characters-1237258677/
+
+Not surprisingly, Doctor Doom has an unusual Christmas list for Santa. Robert Downey Jr. shared a post to Instagram that included an image of Victor s Xmas List. The tally includes the names of a number of superheroes that Doctor Doom captures and collects from across the multiverse in Avengers: Doomsday. A few of them, specifically [ ]
+
+### Ted Grossman Dies: Stuntman, Actor In Jaws, Indiana Jones Pics Others Who Worked Often With Spielberg Was 95
+Fri, 25 Dec 2026 21:33:15 +0000 — https://deadline.com/2026/12/ted-grossman-dead-stuntman-jaws-spielberg-1237258667/
+
+Ted Grossman, a longtime Hollywood stuntman and bit actor who worked in Jaws, Indiana Jones pics, Return of the Jedi and dozens of other films and TV shows, has died. He was 95. TMZ reports that his nephew told the site that Grossman died in October of natural causes in Santa Monica. Born on April [ ]
 
 ### ‘Emily In Paris’ Star Lily Collins Breaks Down “More Mature” New Love Interest In Season 6: “They Couldn’t Help Their Feelings”
 Fri, 25 Dec 2026 18:30:00 +0000 — https://deadline.com/2026/12/emily-in-paris-season-6-new-love-interest-lily-collins-1237258528/
@@ -136,44 +166,31 @@ Fri, 25 Dec 2026 16:00:00 +0000 — https://deadline.com/2026/12/hbo-harry-potte
 
 SPOILER ALERT! This post contains details from the premiere episode of HBO s Harry Potter and the Philosopher s Stone. HBO’s new Harry Potter television series is setting itself apart from the book and the original film franchise from the opening sequence. Harry Potter and the Philosopher’s Stone, which premiered with two episodes in the early morning [ ]
 
-### A Christmas Cocktail With Cliff Booth: Mixologist Lonnie Finley On The Tiki Secrets Of David Fincher And Quentin Tarantino’s ’70s-set LA Noir
-Fri, 25 Dec 2026 15:30:00 +0000 — https://deadline.com/2026/12/cliff-booth-cocktails-brad-pitt-david-fincher-quentin-tarantino-1237258504/
-
-Brad Pitt is certainly a Jack of all trades in Netflix’s Christmas release The Further Mis-Adventures of Cliff Booth. In David Fincher’s vision of Quentin Tarantino’s scripted sequel to Once Upon a Time in Hollywood, the actor supplements the title character s dwindling work as a ’70s stuntman with side hustles as a rep-cinema projectionist, a [ ]
-
-### Wednesday , One Piece , Untamed , The Watcher , Forever Among 19 Netflix Series To Return In 2027
-Fri, 25 Dec 2026 15:00:00 +0000 — https://deadline.com/2026/12/wednesday-one-piece-untamed-netflix-series-return-2027-1237258177/
-
-Nineteen Netflix scripted series are confirmed to deliver new seasons in 2027. Netflix revealed their returns in a promo spot released Dec. 25 and featured during the streamer s NFL Christmas Gameday coverage. The list includes Netflix s top English-language series, Wednesday, whose upcoming third season will come out two years after Season 2 s 2025 debut, as [ ]
-
-### ‘Bridgerton’ Season 5 Sets Premiere Date On Netflix
-Fri, 25 Dec 2026 13:00:00 +0000 — https://deadline.com/2026/12/bridgerton-season-5-release-date-netflix-1237257502/
-
-Bridgerton fans have one more gift this Christmas Day. Netflix has set the release date for the show’s upcoming fifth season. Season 4 of the Shondaland regency era series — starring Hannah Dodd as Francesca Bridgerton and Masali Baduza as Michaela Stirling — will debut all eight of its episodes on May 13, 2027. This [ ]
-
-### Scott Eastwood Thanks Fans For Outpouring Of Love Following Dad Clint s Death
-Fri, 25 Dec 2026 06:14:40 +0000 — https://deadline.com/2026/12/scott-eastwood-reaction-clint-death-thanks-1237258526/
-
-In his first public comment following the death of Hollywood icon Clint Eastwood, his son, actor Scott Eastwood, posted a message on Instagram on Christmas Eve. Thanks for all the love and support, our family can feel it, he wrote next to an old photo of him as a toddler perched on his dad s shoulders. [ ]
-
-### Brittany Snow On Why She Prefers Filming Intimate Scenes With Women: You Feel Protected
-Fri, 25 Dec 2026 01:37:09 +0000 — https://deadline.com/2026/12/brittany-snow-prefers-filming-intimate-scenes-women-1237258460/
-
-With plenty a steamy scene in The Hunting Wives, Brittany Snow feels fortunate to have an acting partner like Malin Åkerman. The actress noted that she feels protected while filming intimate scenes with her co-star, noting that female co-stars are often more sensitive to our surroundings, while men sometimes don t take the consideration for their [ ]
-
-### Artificial s Ike Barinholtz Explains His Elon Musk Portrayal Is Not A Straight Impression
-Fri, 25 Dec 2026 01:08:00 +0000 — https://deadline.com/2026/12/artificial-ike-barinholtz-elon-musk-portrayal-not-impression-1237258457/
-
-Although Elon Musk has proven a tough critic when it comes to celebrity impressions of himself, Ike Barinholtz went for a less obvious approach. The Emmy nominee, who plays Musk in Luca Guadagnino s Artificial, explained that he didn t want to do just a straight impression of the trillionaire SpaceX mogul for the film about his [ ]
-
 ## befores & afters
 
-### A new VFX t-shirt is now available!
-Thu, 24 Dec 2026 01:38:58 +0000 — https://beforesandafters.com/2026/12/24/a-new-vfx-t-shirt-is-now-available/
-
-Get Gap in the freeway now. A brand new VFX t-shirt is now available from the befores afters store. This is Gap in the freeway . Grab it from the shop link here . And don t miss Flo-mo, Bruce and Pseudopod. The post A new VFX t-shirt is now available! appeared first on befores & afters .
+_Nothing in the last 48 hours._
 
 ## IndieWire
+
+### HBO s Harry Potter Series Splits Critics: It s Either Spellbinding or a Cash Grab, as Reviewers Grapple with J.K. Rowling s Anti-Trans Views
+Sat, 26 Dec 2026 01:24:15 +0000 — https://www.indiewire.com/news/breaking-news/harry-potter-hbo-series-splits-critics-jk-rowling-trans-views-1235239462/
+
+Here's what critics are saying about the cable network's hugely expensive boy wizard reboot.
+
+### ‘King’ Review: Siddharth Anand Once Again Delivers on Nonstop Action-Slop
+Fri, 25 Dec 2026 21:23:10 +0000 — https://www.indiewire.com/criticism/movies/siddharth-anand-king-review-nonstop-action-slop-1235239454/
+
+Hindi cinema icon Shah Rukh Khan continues his downward slide into monotonous action with a nearly four-hour slog.
+
+### How Far Will Avengers: Doomsday Drop at the Christmas Box Office?
+Fri, 25 Dec 2026 20:31:04 +0000 — https://www.indiewire.com/features/podcast/how-far-will-avengers-doomsday-drop-christmas-box-office-1235239451/
+
+IndieWire's Editor-in-Chief Brent Lang joins this week's episode of "Screen Talk," where we also duke it out over "Werwulf," and welcome FilmNation CEO Glen Basner to the podcast to discuss how the Hollywood sausage gets made.
+
+### Harry Potter Review: HBO s Sluggish Adaptation Is the Content Makeover This Worn-Out Franchise Deserves
+Fri, 25 Dec 2026 20:08:27 +0000 — https://www.indiewire.com/criticism/shows/harry-potter-review-hbo-series-d-rating-1235238722/
+
+Even if you think there's magic left in "Harry Potter," the first two episodes of Francesca Gardiner's HBO series offer little by way of improvement, let alone an original reason to exist.
 
 ### Artificial Review: Luca Guadagnino s Dark and Campy Tech Comedy Shows Just How Stupid the Road to Smarter AI Has Already Been
 Fri, 25 Dec 2026 18:09:00 +0000 — https://www.indiewire.com/criticism/movies/artificial-movie-review-andrew-garfield-1235220348/
@@ -183,7 +200,7 @@ Andrew Garfield is a diabolical villain as techno-nihilist Sam Altman in the seq
 ### Box Office: Jumanji: Open World Earns $5.6 Million in Previews, Robert Eggers Werwulf Grosses $2.3 Million
 Fri, 25 Dec 2026 17:19:46 +0000 — https://www.indiewire.com/news/box-office/box-office-jumanji-open-world-previews-robert-eggers-werwulf-1235239430/
 
-It's shaping up to be a very competitive holiday season, with "Mr Irrelevant" also hitting theaters and "Artificial" opening in limited release.
+It's shaping up to be a very competitive holiday season, with “Mr. Irrelevant" also hitting theaters and "Artificial" opening in limited release.
 
 ### Coward Review: Lukas Dhont s Study of the Gay Yearning Between Beautiful WWI Soldiers Is His Best Film Yet
 Fri, 25 Dec 2026 14:02:00 +0000 — https://www.indiewire.com/criticism/movies/coward-review-lukas-dhont-1235195618/
@@ -204,21 +221,6 @@ Thu, 24 Dec 2026 21:30:00 +0000 — https://www.indiewire.com/awards/consider-th
 Thu, 24 Dec 2026 14:00:00 +0000 — https://www.indiewire.com/features/interviews/robert-eggers-werwulf-romeo-and-juliet-cast-nudity-1235239047/
 
 Eggers tells IndieWire that he indeed "went through something" trying to conjure up the darkest film of his career, starring Aaron Taylor-Johnson. "But it wasn’t like I was consciously working through something."
-
-### Not Sold on HBO s Harry Potter Reboot? Percy Jackson and the Olympians Is the Wizarding Alternative You re Looking for
-Wed, 23 Dec 2026 21:30:00 +0000 — https://www.indiewire.com/features/commentary/percy-jackson-olympians-harry-potter-alternative-1235235655/
-
-We already have a great coming-of-age magic story at home. No need to line JK Rowlings' pockets.
-
-### Tender Loving Care Star Kate O Flynn Is Having the Best Year Ever, but She Hasn t Kicked Her Imposter Syndrome Just Yet
-Wed, 23 Dec 2026 20:30:00 +0000 — https://www.indiewire.com/awards/consider-this/tender-loving-care-kate-oflynn-best-year-ever-1235234245/
-
-Armed with her first Emmy (for smash hit "Widow's Bay"), a sunny attitude, and a heartbreaking role in Mike Leigh's latest, the British breakout years in the making tells IndieWire how her latest film came together and what she's learned from a crazy year.
-
-### Bouffons, Short Film From Shy Ranje and Arun Jaxon George, Begins Production
-Wed, 23 Dec 2026 20:14:00 +0000 — https://www.indiewire.com/news/general-news/bouffons-short-film-shy-ranje-arun-jaxon-george-1235239088/
-
-The story draws on theater traditions from Greek tragedy to commedia dell'arte and is set in a pressure cooker of a New York estate.
 
 ## The Wrap
 
@@ -274,53 +276,53 @@ Warning: The below features spoilers for Avengers: Doomsday. Avengers: Doomsday 
 
 ## Collider
 
-### Paramount+'s Very Clever Cop Series Is Officially Heading to Netflix in 2027
-Fri, 25 Dec 2026 19:00:12 GMT — https://collider.com/elsbeth-season-1-2-netflix-streaming-2027/
+### The 10 Greatest Number One Rock Songs of 1986, Ranked
+Sat, 26 Dec 2026 11:06:12 GMT — https://collider.com/greatest-number-one-rock-songs-1986-ranked/
 
-Of all the rather peculiar things that Carrie Preston and Michael Emerson have been asked to do together over the course of their marriage, we're still not entirely sure anything will ever top Lost casting Preston as her husband's mother. Thankfully, when the opportunity came along for Emerson to return the favor and spend a little time on his wife's television show, the good folks at CBS decided to make the pair of them mortal enemies instead. It's one of the great pleasures of watching Preston's hugely entertaining crime drama , and next month, an awful lot more people are going to get the chance to see it.
+1986 delivered a wealth of great rock music, from the catchy pop rock hooks of Huey Lewis and the News , Mr. Mister and The Outfield to the harder-edged sounds of Van Halen and AC/DC . Poison and Cinderella helped fuel hair metal's rise, while the Smiths , R.E.M. and Violent Femmes , offered alternative music that dominated college radio alongside the new wave stylings of the Fixx and the Psychedelic Furs . It was also a breakout year for the likes of Peter Gabriel , INXS and Bon Jovi , whose crossover hits expanded rock's reach across pop radio, MTV and concert stages.
 
-### Apple TV’s Next Big Sci-Fi Series Could Finally Break Its Most Familiar Formula
-Fri, 25 Dec 2026 18:29:12 GMT — https://collider.com/apple-tv-sci-fi-neuromancer-break-formula-human-triumph/
+### 10 Thrillers From the 2010s That Still Hold Up Today
+Sat, 26 Dec 2026 11:05:12 GMT — https://collider.com/thrillers-2010s-still-hold-up-today/
 
-Science fiction is an incredibly broad genre — not just in terms of style and content, but in the philosophy and worldview underlying each story. Sci-fi has a unique ability to be tragic, pessimistic, and politically shocking in ways that other genres couldn’t pull off. However, when it comes to TV and streaming series, sci-fi tends to play it safe with straightforward themes and tales of human triumph. Apple TV has been leading the pack with great sci-fi shows in recent years, but even here, the same trend persists. That may change next month, depending on how the streamer is approaching its adaptation of Neuromancer by William Gibson .
+The evolution of the thriller is quite profound. From early silent chase films and Hitchcockian suspense to darker, twist-heavy mysteries, and more recently to intimate domestic thrillers and sharp social commentary, cinema has hosted a brilliant genre of thrills that continues to entertain. The 2010s leaned heavily into psychological tension, moral gray areas, and genre mashups rather than straightforward whodunits . Filmmakers often blended suspense with social critique, sci-fi, dark comedy, or gritty crime to keep audiences on edge.
 
-### Denis Villeneuve’s ‘Blade Runner 2049’ Is Coming to Netflix on January 1
-Fri, 25 Dec 2026 18:16:12 GMT — https://collider.com/blade-runner-2049-netflix-january-2027/
+### 6 Best Apple TV Shows With Less Than 20 Episodes, Ranked
+Sat, 26 Dec 2026 11:02:12 GMT — https://collider.com/best-apple-tv-shows-shorter-than-20-episodes-ranked/
 
-By the time Ryan Gosling walks into an abandoned Las Vegas in Blade Runner 2049 , the city is so still you can hear every footstep. He’s looking for Harrison Ford ’s Rick Deckard, though anybody who spent years wondering what happened to Deckard after the first movie has a head start on caring whether he’s there. Denis Villeneuve makes you wait for the two of them to meet. By then, you’ve spent enough time with Gosling’s K to understand why he needs answers from a man who went to considerable trouble to disappear.
+Apple TV has exploded within the streaming wars to become a major contender in many genres in making high-quality television. It’s impressive to see how much it has been capable of since launching in 2020, as it has already picked up a number of accolades that rival those of some of the other services that have been there for much longer. Apple TV consistently makes some of the best shows of each given year.
 
-### ‘Reacher’ Season 5 Officially Skips 6 Lee Child Novels for Its Next Story
-Fri, 25 Dec 2026 18:00:12 GMT — https://collider.com/reacher-season-5-make-me-plot/
+### Apple TV’s Next Sci-Fi Hit Officially Debuts in 1 Month
+Sat, 26 Dec 2026 11:01:12 GMT — https://collider.com/neuromancer-release-date-apple-tv-january-2027/
 
-Remember why Jack Reacher got off the bus in Margrave, Georgia, in the first place? He'd heard that a blues musician by the name of Blind Blake had died there, and he was curious enough to go and have a look around. By the time he'd gotten himself settled in a diner and ordered a slice of peach pie, he was being arrested for murder. Well, you'd think that particular experience might have put Reacher off making any more unscheduled stops on his travels, but thankfully for those of us who enjoy watching Alan Ritchson beat people up, he's learned absolutely nothing.
+One of the most important science fiction novels of the 20th century is finally coming to the small screen. The novel that birthed the cyberpunk genre, is coming to Apple TV, and it won't be long before we can meet Callum Turner 's Case and the high-tech world he inhabits. The series will debut on Apple TV next month.
 
-### ‘Dungeon Crawler Carl’ Author Wins Major Award Ahead of Franchise Expansion
-Fri, 25 Dec 2026 17:45:12 GMT — https://collider.com/dungeon-crawler-carl-matt-dinniman-goodreads-choice-awards-2026/
+### Nearly 30 Years Later, Will Smith’s Beloved Sci-Fi Franchise Is Coming to Netflix
+Sat, 26 Dec 2026 10:45:12 GMT — https://collider.com/men-in-black-franchise-streaming-update/
 
-If you've got somebody in your life who's been desperately trying to get you to read Dungeon Crawler Carl for the last couple of years, we'd like to apologize in advance for giving them considerably more ammunition. It's been quite the year for Matt Dinniman , who, six years after introducing us to a man in his underwear and a particularly opinionated Persian cat, has convinced the folks at Peacock to spend a considerable amount of money bringing the pair to television. And he's going to need to make a little more room on his bookshelf before the year's out.
+Here come the Men in Black ...to a new streaming home. The long-running science fiction action comedy franchise is headed to Netlfix in the new year. As whispers of a fifth film bounce around Hollywood, you can catch up with the first four films of the series that began back in the summer of 1997.
 
-### Forget ‘Sex/Life,’ Netflix’s Spicy 3-Season Thriller Officially Pulls 86M Viewing Hours
-Fri, 25 Dec 2026 17:37:12 GMT — https://collider.com/fatal-attraction-netflix-sex-life-series-streaming-hours/
+### Titus Welliver’s Harry Bosch Officially Returns in 2 Months With Another Michael Connelly Adaptation
+Sat, 26 Dec 2026 10:30:12 GMT — https://collider.com/titus-welliver-bosch-return-ballard-season-2-the-waiting-february-2027/
 
-When we watch a typical film or series, we often feel like a passive observer of the action on screen. But there's something inherently "naughty" about taking in a thriller that leans raunchy. Our cheeky voyeuristic instincts kick in when it comes to erotic thrillers. One of the best in the genre is Sex/Life . The two-season Netflix drama follows Billie Connelly ( Sarah Shahi ), a suburban housewife and mother of two, whose fantasies about her wild past and passionate ex-boyfriend, Brad Simon ( Adam Demos ), collide with her married life after her husband, Cooper ( Mike Vogel ), discovers her secret journal. If you enjoyed Sex/Life , well, the streamer has an equally steamy thriller that will capture the same intrigue: Fatal Seduction .
+Considering how thoroughly miserable we were when Prime Video decided to bring Bosch: Legacy to an end after just three seasons, we're rather enjoying the prospect of getting two Harry Bosches for the price of one in February. We'll be heading back to Los Angeles in 1992 next month to meet Cameron Monaghan 's considerably younger version of Michael Connelly 's beloved detective in Bosch: Start of Watch . And once we've finished watching Monaghan learning how to be a police officer, it'll be time to check in with an old friend.
 
-### 3 Best Oscar Contenders To Watch on Netflix This Weekend (December 26-27)
-Fri, 25 Dec 2026 17:06:13 GMT — https://collider.com/best-netflix-movies-oscar-contenders-watch-weekend-december-26-2026/
+### 8 Netflix Crime Series That Are Masterclasses in Suspense
+Sat, 26 Dec 2026 10:18:12 GMT — https://collider.com/netflix-crime-shows-masterclass-suspense/
 
-We're halfway through the holiday season, only a few days away from the New Year and with all the promise of a bright start to 2027 filled with joy, food, laughter, and love. However, for all those cinephiles and red carpet aficionados, December and January also mean another thing: awards season. Indeed, we already know the Golden Globe nominations, and many major critics' associations have already announced their picks for the best of 2026; now, all eyes are on the Oscars.
+Netflix has transformed the streaming ecosystem with shows that are ready to binge immediately, disrupting the weekly release model that had existed on the small screen since its inception. While there are disadvantages to this approach, as it is often that streaming creatives forget the fundamental approach of serialized narrative storytelling, there is also something to be said about a Netflix series that can withhold the same amount of dramatic tension from beginning to end.
 
-### Netflix’s Sci-Fi Masterpiece Officially Returns in 1 Month After a Nearly 3-Year Wait
-Fri, 25 Dec 2026 16:45:12 GMT — https://collider.com/3-body-problem-season-2-netflix-release-date-january-2027/
+### Prime Video’s Fallout Officially Returns on January 13 With New Spin-Off Release
+Sat, 26 Dec 2026 10:15:12 GMT — https://collider.com/prime-video-fallout-reality-show-release-date-january-2027/
 
-There are a fair few television shows returning in 2027 that we're going to have to go back and watch from the beginning over Christmas because, quite frankly, we've forgotten what happened in them. There is, however, one particular scene from David Benioff and D.B. Weiss ' first big television project after Game of Thrones that we'd quite happily forget, given the opportunity. If you've ever wondered what would happen if you put an enormous cheese slicer across the Panama Canal and sailed a ship through it, we'd direct you toward the fifth episode of the series in question.
+Prime Video has debuted dozens of successful movies and shows in the last few years, but there’s one sci-fi series standing tall above the rest that’s set to return in the new year with its third season. We’re talking, of course, about Fallout , the hit video game adaptation starring Walton Goggins and Ella Purnell that premiered its first season in 2024 before releasing its sophomore outing at the end of 2025, which bled into the early days of 2026. The show is not based on a specific game, but instead adds to the existing canon with a new story designed to fit between the cracks of other Fallout games. Prime Video was so sure that the second season of Fallout was going to be a hit that the series was renewed for Season 3 months before the Season 2 premiere.
 
-### Marvel Teases the Return of Thanos in ‘Avengers: Secret Wars’
-Fri, 25 Dec 2026 16:41:11 GMT — https://collider.com/avengers-secret-wars-thanos-return-tease-robert-downey-jr/
+### Netflix Officially Removes Hitchcock’s ‘Psycho’ and Both Sequels in 2027
+Sat, 26 Dec 2026 10:00:12 GMT — https://collider.com/psycho-sequels-leaving-netflix-january-2027/
 
-It's been seven years since Robert Downey Jr. managed to kill Josh Brolin in the closing stages of Avengers: Endgame , and, judging by the contents of his Christmas list this year, he'd quite like to have another go at it. Unfortunately for Brolin, should Joe and Anthony Russo decide to stick to the source material for their next installment in the Marvel Cinematic Universe, he's going to find himself wishing Downey had just clicked his fingers again.
+One of the greatest horror thrillers of all time is leaving its current streaming home soon. Psycho , the 1960 Alfred Hitchcock thriller that brought a new level of visceral terror to movie theaters, is set to depart Netflix. You've got until the end of the month to see not only Psycho but its first two sequels before they check out of the Bates Motel.
 
-### Marvel Teases One ‘Avengers: Doomsday’ Death May Not Be Permanent
-Fri, 25 Dec 2026 16:40:34 GMT — https://collider.com/marvel-teases-one-avengers-doomsday-death-may-not-be-permanent/
+### ‘Abbott Elementary’ Season 6 Officially Returns This January
+Sat, 26 Dec 2026 09:30:12 GMT — https://collider.com/abbott-elementary-season-6-return-january-2027/
 
-Of all the people you'd imagine might be fairly difficult to track down in the middle of a battle involving several dozen superheroes, a woman who can make herself look like absolutely anybody she likes would probably be fairly high up the list. It's for that very reason that a good number of fans of the original X-Men movies have had a little difficulty accepting the explanation offered up by Joe and Anthony Russo for the disappearance of Rebecca Romijn 's Mystique in Avengers: Doomsday . As it happens, Robert Downey Jr. might be able to shed a little light on her whereabouts.
+It's been a milestone year for Abbott Elementary . ABC's school-set sitcom hit a triple-digit episode count earlier this year, and the show's now taking a much-deserved break over the holidays. However, the crew at Philadelphia's most-loved elementary school will return in the New Year, and you won't have to wait long to go back to school.
 

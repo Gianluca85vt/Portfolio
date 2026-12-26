@@ -1,6 +1,11 @@
-# Games — harvested 2026-12-25T19:27:50.598Z
+# Games — harvested 2026-12-26T11:16:19.975Z
 
 ## Eurogamer
+
+### Hearing The Legend of Zelda: Ocarina of Time's Saria's Song for the very first time made me want to live in Kokiri Forest
+Sat, 26 Dec 2026 10:00:00 +0000 — https://www.eurogamer.net/the-legend-of-zelda-ocarina-of-time-best-of-2026
+
+As 2026 draws to a close, Eurogamer is celebrating another stellar year of releases with a look at some of our favourite video game moments from across the last 12 months. Today, Marie recalls her introduction to The Legend of Zelda: Ocarina of Time and a very special song. Read more
 
 ### What we'll be playing this festive period - "It is simply too interesting to ignore"
 Fri, 25 Dec 2026 08:00:00 +0000 — https://www.eurogamer.net/what-well-be-playing-this-festive-period-2026
@@ -17,26 +22,6 @@ Thu, 24 Dec 2026 12:40:10 +0000 — https://www.eurogamer.net/ai-malware-attacks
 
 As 2026 comes to a close, AI-powered malware attacks have taken two more victims: the Steam Workshop page for indie top-down shooter Brotato, and beloved ROM website Vimm's Lair. Read more
 
-### Crimson Desert is coming to Switch 2, and studio Pearl Abyss is making a brand new "Desert MMO"
-Thu, 24 Dec 2026 10:00:50 +0000 — https://www.eurogamer.net/crimson-desert-switch-2-pearl-abyss-new-mmo
-
-Pearl Abyss's CEO Heo Jin-young has announced its next project will be another MMO set in the Desert franchise. This comes after the smash success of single-player open-world RPG Crimson Desert, and after the long-running success of Black Desert Online. Read more
-
-### With a single line of dialogue, Fire Emblem Fortune's Weave has changed the way I play games for good
-Thu, 24 Dec 2026 10:00:00 +0000 — https://www.eurogamer.net/fire-emblem-fortunes-weave-best-of-2026
-
-As 2026 draws to a close, Eurogamer is celebrating another stellar year of releases with a look at some of our favourite video game moments from the last 12 months. Today, Fire Emblem: Fortune's Weave gets emotional, catching Dom by surprise. Read more
-
-### Some Fortnite players are waking up to V-Buck refunds as Epic faces consequences of old FTC legal battle
-Thu, 24 Dec 2026 09:55:40 +0000 — https://www.eurogamer.net/fortnite-ftc-settlement-refunds-v-bucks-dark-patterns
-
-Some Fortnite players have started receiving refunds as a result of a legal settlement between Epic Games and the US Federal Trade Commission (FTC) over a dispute about Fortnite's "dark patterns". Read more
-
-### After suffering through two RPGs worth of Chadley, Final Fantasy 7 Revelation is finally letting players choose "how frequently they receive guidance"
-Wed, 23 Dec 2026 20:58:00 +0000 — https://www.eurogamer.net/final-fantasy-7-revelation-chadley-how-frequently-they-receive-guidance
-
-To make amends for anyone who had to suffer through two long games worth of Chadley - the Final Fantasy 7 Remake trilogy's android intern, who absolutely sucks - Final Fantasy 7 Revelation is finally letting folks choose how often they're interrupted by its AI NPCs. Read more
-
 ## GamesIndustry.biz
 
 ### John and Brenda Romero on the games industry crisis | Best of 2026
@@ -49,6 +34,21 @@ GamesIndustry.biz spoke to some of the industry's most high profile figures in 2
 _Nothing in the last 48 hours._
 
 ## Push Square
+
+### Game of the Year: Jenny s Top 5 PS5 Games of 2026
+Sat, 26 Dec 2026 11:00:00 GMT — https://www.pushsquare.com/features/game-of-the-year-jennys-top-5-ps5-games-of-2026
+
+Resonating. Our individual Game of the Year articles allow our lovely team of writers and editors to share their own personal PS5 picks for 2026. Today, it's the turn of reviewer Jenny Jones . 5. Final Fantasy Resonance Read the full article on pushsquare.com
+
+### Talking Point: What Are You Playing This Weekend? - Issue 664
+Sat, 26 Dec 2026 00:00:00 GMT — https://www.pushsquare.com/features/talking-point-what-are-you-playing-this-weekend-issue-664
+
+Box clever. That’s Christmas done and dusted now! It’s time to sit back and enjoy some good ol’ fashioned video games. Did you get anything new for the holidays? Graham Banas With great progress on Control Resonant , I have a huge backlog to dig into now. Maybe it's time to finally dust off 007 First Light ? My copy's been taunting me from my entertainment center for months. Read the full article on pushsquare.com
+
+### Game of the Year: Best PS5 Art Direction of 2026
+Fri, 25 Dec 2026 20:00:00 GMT — https://www.pushsquare.com/features/game-of-the-year-best-ps5-art-direction-of-2026
+
+Artfully done. Alongside our Game of the Year top 10 list and personal picks from the Push Square editorial team, we are recognising the best PS5 games of 2026 in select categories. Today is the turn of the best PS5 art direction of 2026 . Bronze Trophy: Denshattack Read the full article on pushsquare.com
 
 ### This Disturbing PS5 Horror Wants to Make You Feel ILL for the Holidays
 Fri, 25 Dec 2026 13:30:00 GMT — https://www.pushsquare.com/news/2026/12/this-disturbing-ps5-horror-wants-to-make-you-feel-ill-for-the-holidays
@@ -95,21 +95,6 @@ Thu, 24 Dec 2026 12:00:00 GMT — https://www.pushsquare.com/news/2026/12/were-n
 
 "I feel really really good about it". It's now been over three years since the initial announcement of Jurassic Park: Survival , and in all that time, we've not seen hide nor hair of the game. Details remain scarce; all we know is it's a first-person adventure in development at Saber Interactive, in collaboration with Amblin Entertainment, and that you play a scientist who's left behind on Isla Nublar in the aftermath of the first film. Read the full article on pushsquare.com
 
-### Game of the Year: Liam s Top 5 PS5 Games of 2026
-Thu, 24 Dec 2026 11:00:00 GMT — https://www.pushsquare.com/features/game-of-the-year-liams-top-5-ps5-games-of-2026
-
-Rockstar energy. Our individual Game of the Year articles allow our lovely team of writers and editors to share their own personal PS5 picks for 2026. Today, it's the turn of deputy editor Liam Croft . 5. Resident Evil Requiem Read the full article on pushsquare.com
-
-### GTA 6 s Lucia Actress Stars in New Travis Scott Music Video
-Thu, 24 Dec 2026 00:30:00 GMT — https://www.pushsquare.com/news/2026/12/gta-6s-lucia-actress-stars-in-new-travis-scott-music-video
-
-Burn this shhh down. It was pretty much expected after photos of Manni L. Perez on set with Travis Scott leaked earlier in the year, but here’s the Lucia actress starring alongside the American rapper in his new music video for ‘ Burn This Shit Down ’: The video features numerous references to GTA 6 , as Scott refers to Perez as ‘Lu’ throughout, and a lot of the scenery resembles Leonida. The actress also wears a familiar gold-sparkled dress at the end of the video. Read the full article on pushsquare.com
-
-### LEGO The Incredibles Suddenly Delisted on PS4 without Warning
-Thu, 24 Dec 2026 00:00:00 GMT — https://www.pushsquare.com/news/2026/12/lego-the-incredibles-suddenly-delisted-on-ps4-without-warning
-
-Not-so incredible. There’s much to criticise about our impending digital future , but one thing that really grinds my gears is sudden delistings. Some publishers will give a heads-up that their games are about to be removed, giving you time to snap up said titles before they’re gone forever. The smart companies will even put their titles on sale, eking out some last-minute profits before their releases are removed. Read the full article on pushsquare.com
-
 ## Game Developer
 
 ### GDC Side Quest - What Wordle and Connections Taught the New York Times about making Crossplay
@@ -136,57 +121,62 @@ Look out for our 2027 features and regular Patreon videos… Source
 
 ## Polygon
 
-### Even 2026's Gentlest Video Game Had to Kill Its Darlings
-Fri, 25 Dec 2026 19:01:20 GMT — https://www.polygon.com/toem-2-fourth-region/
+### 10 Classic Books That Are Page-Turners From Start to Finish
+Sat, 26 Dec 2026 10:57:17 GMT — https://www.polygon.com/classic-books-page-turners-start-to-finish/
 
-Toem 2 took one of the delicate leaps of the year as it leveled up from the 2021 original . The simple but seismic question at the heart of the sequel: What happens when you can go up ? A jump button and a ladder opened up a world of possibilities.
+We've all been assigned an old book in English class that failed to captivate our attention, or even keep us awake. With modern media prioritizing fast-paced, high-energy stories, sometimes the classic novels of yesteryear just feel a little too slow. These books are a different story (literally).
 
-### Stephen Chow's Martial Arts Masterpiece Is About to Disappear From Streaming
-Fri, 25 Dec 2026 18:30:17 GMT — https://www.polygon.com/kung-fu-hustle-leaving-tubi-december-2026/
+### Brandon Sanderson’s 10 Best Books, Ranked
+Sat, 26 Dec 2026 09:05:17 GMT — https://www.polygon.com/brandon-sanderson-best-books-ranked-goodreads/
 
-Martial arts cinema has a reputation for taking itself seriously. There's Bruce Lee's brooding showdown in Enter the Dragon , the monastery training of The 36th Chamber of Shaolin , and the sweeping, poetic duels of Crouching Tiger, Hidden Dragon . Honor, sacrifice and mastery run through most of the genre's best-known entries, and its heroes tend to be stoic, disciplined and, in the best cases, a little tragic.
+Brandon Sanderson has become one of modern fantasy's most beloved authors, building an enormous readership through sprawling series like Mistborn and The Stormlight Archive . Since debuting with Elantris in 2005, he's earned a reputation for meticulous plots that culminate with dramatic twists and emotional payoffs. His characters make his stories so enduring. Sanderson often weaves together multiple storylines with different protagonists grappling with themes including sacrifice, redemption, duty, and finding purpose in an unforgiving world.
 
-### Paramount’s Brutal Survival Thriller Just Delivered One of Its Most Powerful Episodes Yet
-Fri, 25 Dec 2026 17:00:17 GMT — https://www.polygon.com/yellowjackets-season-4-episode-6-queer-tai-van/
+### ‘Avengers: Doomsday’ Could Set the Stage for Rune King Thor in ‘Secret Wars’
+Sat, 26 Dec 2026 09:00:17 GMT — https://www.polygon.com/avengers-doomsday-rune-king-thor-marvel/
 
-There are two camps that seem to surround Paramount and Showtime’s survival-thriller TV show, Yellowjackets . The first is people who love the show and are enraptured by each twist , no matter how convoluted and fantastical it may be. They get caught up in theorizing how this twisty-turny show will end.
+A time-honored pastime among comic book fans is "battle-boarding," also known in some circles as a "let's you and him fight" conversation. It's a fun but pointless argument about whether one character could defeat another. Sure, every comic book fight ultimately depends on what the writer wants to happen , but sometimes dudes just want to bash their action figures together.
 
-### What free games are on Epic Games Store today (Dec. 23)?
-Fri, 25 Dec 2026 16:37:38 GMT — https://www.polygon.com/epic-games-store-free-games-december-2026-download/
+### Bruce Willis’ Action Sci-Fi Cult Classic Is About to Disappear From Free Streaming
+Sat, 26 Dec 2026 01:35:17 GMT — https://www.polygon.com/the-fifth-element-leaving-tubi-december-2026/
 
-The Epic Games Store hands out free games weekly, letting PC gamers claim a free-to-keep-forever title for a limited time. During the holidays, Epic Games gets extra generous, giving away a different PC game each day for free until the end of the year. The games are always a mystery and are only available to claim for 24 hours.
+Some science fiction imagines the future as cold, gray, and very serious. Then there’s the kind with flying cars, neon-orange hair, a blue-skinned opera singer, and Bruce Willis trying to hang on to his cab while the universe hangs in the balance. Nearly 30 years after it hit theaters, this gloriously strange space adventure remains hard to mistake for anything else, but your chance to watch it for free is running out.
 
-### Everything We Know About Avengers: Secret Wars
-Fri, 25 Dec 2026 16:30:18 GMT — https://www.polygon.com/avengers-secret-wars-release-date-cast-story/
+### 8 Must-Play Open-World RPGs for People With Real-Life Schedules
+Sat, 26 Dec 2026 01:01:17 GMT — https://www.polygon.com/low-commitment-open-world-rpgs/
 
-We're less than a year away from the next Avengers movie, with Avengers: Secret Wars scheduled to premiere in theaters in December 2027. Marvel Studios' follow-up to Avengers: Doomsday will have an even bigger impact on the Marvel Cinematic Universe, as God Emperor Doom has big plans to address the film franchise's maligned multiverse. Secret Wars will be the 40th movie in the MCU, and it promises to set the tone for the coming decades of Marvel superhero cinema.
+Raise your hand if this has ever happened to you: A friend texts you a screenshot of a map with 400 icons on it and the message “you’re going to love this game.” You’re excited — the map is detailed, the game looks great, and you do love it…for about 10 seconds. Until you check your calendar and remember that you’ve got a dentist appointment, three work deadlines, and a birthday dinner to prepare for, so that map is going to have to stay unexplored for a minute. (My hand is raised.)
 
-### Gary Larson's 10 Greatest Far Side Comics, Ranked
-Fri, 25 Dec 2026 16:11:17 GMT — https://www.polygon.com/best-far-side-comics-ranked-gary-larson/
+### 6 Upcoming Steam Games to Wishlist After Christmas
+Sat, 26 Dec 2026 00:30:16 GMT — https://www.polygon.com/wishlister-dec-25/
 
-What, exactly, is the measure of greatness when it comes to comic strips ? The daily newspaper comic is a very limiting art form, with only a few panels — sometimes just one panel — to make a joke. Because of its brevity, it's easy to trivialize the medium as simply the “funny papers,” a daily, disposable art form designed to pick you up after reading the actual news.
+We’re a few weeks removed from The Game Awards , which means that we’ve had plenty of time to digest all the biggest announcements from the awards show. We’re heading into 2027 hungry for The Witcher 4 , Star Wars: Knights of the Old Republic Remake , Resident Evil Veronica , and more. But the more time passes, the easier it is for some of the smaller announcements from a crowded week to get lost in the shuffle.
 
-### The Witcher 3 Creators Reveal Why Their Biggest Games Won't Ever Be Truly Finished
-Fri, 25 Dec 2026 16:00:17 GMT — https://www.polygon.com/witcher-3-ongoing-game-interview-cdpr/
+### The 25 Best Switch 2 Games
+Sat, 26 Dec 2026 00:24:56 GMT — https://www.polygon.com/best-switch-2-games-december-2026/
 
-First released in 2015, The Witcher 3 is still widely regarded as one of the best open-world games ever made. In September of this year, CDPR released The Witcher 3: Wild Hunt — Remastered , a version of the game built for PlayStation 5 and Xbox Series X that included both expansions and added a whole bunch of other improvements. For a minute there, before the Zelda: Ocarina of Time and Grand Theft Auto 6 double-header, The Witcher 3 ’s remaster was the highest-reviewed game of 2026 .
+That's in addition to stellar third-party support, with almost unanimous buy-in from indies and several big publishers going all-in on porting their biggest titles to Switch 2 — notably Square Enix, with the Final Fantasy 7 series, and Capcom, with Resident Evil, Onimusha, Pragmata , and more coming.
 
-### Say Goodbye to Brad Pitt’s 123-Minute Sci-Fi Masterpiece on Netflix
-Fri, 25 Dec 2026 15:00:17 GMT — https://www.polygon.com/brad-pitt-space-sci-fi-movie-leaving-netflix/
+### Keanu Reeves Sets Official Return to John Wick Franchise for New Movie
+Fri, 25 Dec 2026 23:30:17 GMT — https://www.polygon.com/john-wick-animated-movie-keanu-reeves/
 
-Space sci-fi contains multitudes. These genre movies can play out like the cosmic epic of 2001: A Space Odyssey (1968) or carry the gritty survival stakes of The Martian (2015) and Alien (1979). Things might also take a Lovecraftian turn like in Event Horizon (1997), or make space feel like a torture chamber, like in Sunshine (2007).
+Though John Wick seemingly met his end in John Wick: Chapter 4 , actor Keanu Reeves isn't done with his stylish assassin character just yet. A fifth John Wick live-action movie is reportedly in development, and director Chad Stahelski is also working on an animated prequel film . Now, Reeves is officially confirmed to return for the latter.
 
-### 5 Wild ‘Avengers: Doomsday’ Theories Marvel Fans Desperately Want to Believe
-Fri, 25 Dec 2026 15:00:17 GMT — https://www.polygon.com/avengers-doomsday-secret-wars-fan-theories-hopium/
+### 4 Fantasy RPGs Out in 2027 That Are Better Than Waiting For a New Dragon Age
+Fri, 25 Dec 2026 22:30:17 GMT — https://www.polygon.com/dragon-age-alternatives-2027-rpgs/
 
-With Avengers: Doomsday fast on its way to becoming the biggest movie of 2026 despite its divisive reception among both critics and fans, rumors and theories already abound about what Marvel is cooking up for Avengers: Secret Wars . Slated to hit theaters at the end of next year, the MCU’s next major ensemble event and Marvel’s only feature film of 2027 is set to pull out all the stops in the wake of the multiversal collapse and rise of God Emperor Doom .
+The fire’s burning low. The road ahead looks grim. The companion who has spent half your journey needling you clearly has something on their mind, and you’re one or two correct dialogue choices away from getting them to spill. You pick a reply. You feel it land. Then somebody makes a joke about cheese, and the tension breaks.
 
-### The 11 Best RPGs Under $20 in the Steam Winter Sale
-Fri, 25 Dec 2026 14:00:17 GMT — https://www.polygon.com/best-rpgs-under-20-steam-winter-sale/
+### 10 New Movies to Watch This Weekend on Netflix, Prime Video, and Hulu (December 25 – 27)
+Fri, 25 Dec 2026 22:00:17 GMT — https://www.polygon.com/new-movies-streaming-this-weekend-netflix-december-25-27/
 
-Between unwrapping presents and falling asleep on the couch, there's a stretch of holiday downtime that belongs solely to you. ( Even if you’re working or have family to care for , this is what the last week of the year feels like, no?) If you spend that quiet week with a fresh Steam gift card, you have perfect timing: The Steam Winter Sale runs through Jan. 4. RPGs are getting some of the steepest price cuts this year. Time to party!
+Happy weekend! It’s a hard time for movie fans who are not interested in Avengers: Doomsday and Dune: Part Three . Be sure to read our coverage of some of our theories and what we can expect for Avengers: Secret Wars , scheduled to come out in theaters next December.
 
 ## PC Gamer
+
+### Boxing Day PC gaming deals 2026
+Fri, 25 Dec 2026 20:00:00 +0000 — https://www.pcgamer.com/hardware/boxing-day-pc-gaming-deals-2026-the-best-end-of-year-discounts-on-the-gaming-gear-we-love/
+
+It's Boxing Day, and that can only mean one thing: big discounts on PC gaming hardware! Yes, the Boxing Day sales are here, and I'm busy finding the best deals on all sorts of PC gaming goodies. From gaming PCs, to gaming laptops, to mice, keebs, and headsets, now's a great time to pick up an extra holiday treat for less. Join us on WhatsApp for daily deals , direct to your phone. 2026 has been a year of increased prices across the electronics market, thanks to AI servers hoovering up all the RAM modules, among other factors. It looks like this trend is set to continue into 2027, so shopping now is likely a smart move—particularly if you're looking for a new machine or a high-spec component to make your gaming dreams come true. My Christmas jumper may be mustard-stained, and the turkey is getting ever colder in the fridge, but I'll be keeping this page stuffed with the best deals. Pull up an (easy) chair, and let's get shopping for some glorious PC gaming kit. Boxing Day deals quick links Cheapest Nvidia gaming PCs 🕹️ RTX 5060 - $1,250 @ Newegg 🕹️ RTX 5060 Ti 8 GB - $1,300 @ Newegg 🕹️ RTX 5070 - $1,760 @ Newegg 🕹️ RTX 5070 Ti - $2,650 @ Amazon 🕹️ RTX 5080 - $3,399 @ iBuyPower 🕹️ RTX 5090 - $9,500 @ Corsair Cheapest AMD gaming PCs 🕹️ RX 9070 GRE - $1,650 @ Best Buy 🕹️ RX 9070 XT - $2,300 @ Newegg Cheapest gaming laptops 💻 RTX 5060 - $1,099 @ Walmart (save $1,000) 💻 RTX 5070 - $1,200 @ Best Buy (save $400) 💻 RTX 5070 Ti - $1,600 @ Best Buy (save $200) 💻 RTX 5080 - $
 
 ### Genuine question: does anyone really care about DLSS 5 now?
 Fri, 25 Dec 2026 18:00:00 +0000 — https://www.pcgamer.com/hardware/graphics-cards/genuine-question-does-anyone-really-care-about-dlss-5-now/
@@ -243,16 +233,21 @@ Thu, 24 Dec 2026 21:55:31 +0000 — https://www.pcgamer.com/games/rpg/knights-of
 
 After The Game Awards trailer , Star Wars: Knights of the Old Republic Remake finally seems like a real videogame that will come out. At the very least, people involved with it are actually able to talk about it, which is a good sign. It hasn't always looked this promising: Bloomberg reported in 2022 that the studio heads of Aspyr, the developer originally in charge of it, were so unimpressed with a demo of it that they decided to delay it indefinitely. A few months later, the CEO of Saber Interactive, also under Embracer at the time, assigned it to Mad Head Studios (now Saber Serbia). Saber's CEO, Matt Karch, spoke to Game File to shed some light on what was going on before the game resurfaced earlier this month. According to Karch, who says he has "nothing but love" for Aspyr, but that KOTOR Remake "was too big for their internal capabilities" and "they were hitting a wall." Karch says Mad Head's passion for Star Wars and convenient location convinced him it was the right choice. Now that it has an impressive new trailer, Karch is calling it "the biggest remake ever," and told Game File "it's by far the most expensive game Saber's ever made." Judging from the trailer and comments from the game's directors, I think I can see why. The scope seems much bigger than you'd expect. Old voice actors are back, the player character will actually talk, it won't be a word-for-word retelling of the story, and its combat won't abide by D&D rules . It sounds like it might be closer to a W
 
-### Fortnite players get another $48 million in refunds from the US government
-Thu, 24 Dec 2026 19:33:04 +0000 — https://www.pcgamer.com/games/battle-royale/fortnite-players-get-another-usd48-million-in-refunds-from-the-us-government/
-
-The US Federal Trade Commission has sent out more than $48 million to Fortnite players in the US, the latest round of refunds in a settlement with Epic Games that goes all the way back to 2022. Fortnite players began sharing their surprise windfalls earlier this week on Reddit (via Eurogamer ), posting images of refunds ranging from around $10 to more than $200. The refunds were accompanied by a message stating that the payment arises from a settlement between the FTC and Epic Games, which "tricked players into making unwanted in-game purchases, allowed children to make credit card purchases without their parents' knowledge, and locked the accounts of customers who disputed wrongful charges with their credit card companies." FTC V Epic Games settlement out! (Fortnite refund) from r/FortniteBR That might sound a bit scammy, especially in this day and age, but it's legit. In December 2022, Epic agreed to pay a total of $520 million to settle claims that it had violated the Children’s Online Privacy Protection Act (COPPA) and used "dark patterns" to trick players into buying stuff they didn't actually want. The COPPA violation earned the company a $275 million penalty, while the balance—$245 million—was to be paid out as compensation to players. The FTC said a total of 669,977 payments totalling more than $48 million went out in this round of refunds, which comes on top of previous refund rounds in December 2024 and June 2025 that added up to more than $183 million. That's a tot
-
 ## GameSpot
 
 _Nothing in the last 48 hours._
 
 ## Rock Paper Shotgun
+
+### The second RPS Christmas Cracker 2026
+Sat, 26 Dec 2026 10:00:00 +0000 — https://www.rockpapershotgun.com/the-second-rps-christmas-cracker-2026
+
+In this strange twilight. 'twixt Yuletide and the next star voyage, the RPS treehouse hurriedly conspires. Quills scratch and parchments spill as its panicked denizens roll up their explosive-laced gambits: Christmas Crackers. This year's last, desperate chance to be funny. Time to enjoy your lovely joke! Read more
+
+### What are we all playing this weekend?
+Sat, 26 Dec 2026 08:00:00 +0000 — https://www.rockpapershotgun.com/what-are-we-all-playing-this-weekend-414
+
+Will the weather hold as a cold crisp day suitable for a long woodland walk followed by cups of tea and lashings of leftovers or will it be a downpour that forces a day of indoor activities, such as puzzles and lashings of leftovers? It is the eternal Boxing Day question. While either outcome is excellent, this year I am leaning towards the former. There have been many deskbound days in recent months and I want to get out among some trees. Better still if it's in the window where it's okay to nod a hello to a stranger and wish them a merry Christmas. Read more
 
 ### James' most anticipated PC games for 2027
 Fri, 25 Dec 2026 17:00:00 +0000 — https://www.rockpapershotgun.com/james-most-anticipated-pc-games-for-2027
