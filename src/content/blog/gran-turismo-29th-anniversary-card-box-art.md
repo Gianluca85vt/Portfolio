@@ -19,7 +19,6 @@ artistView:
     - "Typography: reporters describe The Real Driving Simulator on the first game's cover coming out as nonsense characters. Small text is learned as texture statistics rather than glyphs, so it degrades into letter-shaped noise before anything else in the frame does."
     - "Asset management: the stated cause was a missing original from the illustrator, at a studio twenty-nine years old. Marketing art is the category pipelines habitually leave out of the archive, and this is what that costs."
     - "Source resolution: whatever filled the gap was working from a copy, and a copy of flat art posted to social media years ago is a few hundred kilobytes standing in for a layered master."
-draft: true
 ---
 
 The Real Driving Simulator sits under the logotype on the front of the first
