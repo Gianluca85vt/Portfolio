@@ -1,6 +1,46 @@
-# Manga — harvested 2026-12-26T11:16:19.975Z
+# Manga — harvested 2026-12-26T18:22:43.771Z
 
 ## Anime News Network
+
+### Nia Liston: The Merciless Maiden Volumes 9-11 Light Novel Review
+Sat, 26 Dec 2026 12:00:00 -0500 — https://www.animenewsnetwork.com/review/nia-liston/the-merciless-maiden/volumes-9-11/.244799
+
+Nia Liston has achieved everything she can in the country of Altoire. She must leave her home to find greater challenges, so she decides to take on an entire country.
+
+### Merry Christmas 2026 From Around the Anime World, Part VIII
+Sat, 26 Dec 2026 12:00:00 -0500 — https://www.animenewsnetwork.com/interest/2026-12-26/merry-christmas-2026-from-around-the-anime-world-part-viii/.245240
+
+Featuring <i>My Hero Academia, Fairy Tail, Beastars, Natsume's Book of Friends, Blue Exorcist, Votoms: Die Graue Hexe, Chibi Godzilla Raids Again</i>, <i>Bayonetta</i>,Visual Arts/Key, NHK, & more!
+
+### Merry Christmas 2026 From Around the Anime World, Part VII
+Sat, 26 Dec 2026 11:00:00 -0500 — https://www.animenewsnetwork.com/interest/2026-12-26/merry-christmas-2026-from-around-the-anime-world-part-vii/.245239
+
+Featuring <i>Demon Slayer, Kaiju No. 8, Shangri-La Frontier, Monster Hunter Wilds, Mission: Yozakura Family, Akira Failing in Love, Gachiakuta, Solo Leveling,</i> Hitoshi Ariga, Tatsunoko, & more!
+
+### Black Clover Anime Gets 'Final Season'
+Sat, 26 Dec 2026 10:14:27 -0500 — https://www.animenewsnetwork.com/news/2026-12-26/black-clover-anime-gets-final-season/.245241
+
+Announced after season 2's finale
+
+### Merry Christmas 2026 From Around the Anime World, Part VI
+Sat, 26 Dec 2026 09:56:27 -0500 — https://www.animenewsnetwork.com/interest/2026-12-26/merry-christmas-2026-from-around-the-anime-world-part-vi/.245235
+
+Featuring Mamoru Oshii, <i>Chainsaw Man, Frieren</i>, PlayStation, <i>Cardcaptor Sakura, Girls Band Cry, That Time I Got Reincarnated as a Slime, Skip and Loafer,</i> Kodansha, TMS Entertainment, ONE, & more!
+
+### A Tale of the Secret Saint Anime Gets 2nd Season
+Sat, 26 Dec 2026 09:13:19 -0500 — https://www.animenewsnetwork.com/news/2026-12-26/a-tale-of-the-secret-saint-anime-gets-2nd-season/.245238
+
+Event also announced for July 11
+
+### Cosmic Princess Kaguya! Film's Spinoff Manga Gets Anime
+Sat, 26 Dec 2026 09:04:52 -0500 — https://www.animenewsnetwork.com/news/2026-12-26/cosmic-princess-kaguya-film-spinoff-manga-gets-anime/.245237
+
+Staff reunites for gourmet comedy set 10 years after film
+
+### Gundam RG XARX-ZERO Anime's New Trailer Unveils More Cast, Mobile Suits
+Sat, 26 Dec 2026 08:35:59 -0500 — https://www.animenewsnetwork.com/news/2026-12-26/gundam-rg-xarx-zero-anime-new-trailer-unveils-more-cast-mobile-suits/.245213
+
+Yūichi Nakamura, Ayane Sakura, Yui Ishikawa join cast; January's Gundam-Con to stream 3 events in English
 
 ### Seven Seas Licenses A Big Rabbit Has Taken a Liking to Me?! Manga, 17 More Titles
 Fri, 25 Dec 2026 16:55:34 -0500 — https://www.animenewsnetwork.com/news/2026-12-25/seven-seas-licenses-a-big-rabbit-has-taken-a-liking-to-me-manga-17-more-titles/.244636
@@ -22,51 +62,46 @@ Fri, 25 Dec 2026 12:15:00 -0500 — https://www.animenewsnetwork.com/interest/20
 
 Featuring <i>Oshi no Ko, Detective Conan, Rent-A-Girlfriend, Doraemon,</i> Yuki Kaji, Yuki Midorikawa, BABYMETAL, <i>Alya Sometimes Hides Her Feelings in Russian, Even the Student Council Has Its Holes!, Toilet-Bound Hanako-kun)</i> & more!
 
-### Shiranui Anime Movie Review
-Fri, 25 Dec 2026 12:00:00 -0500 — https://www.animenewsnetwork.com/review/shiranui/anime-movie/.244218
-
-<i>Shiranui</i> absolutely doesn’t shrink from the ugly, painful emotions around abusive families, and this makes it a particularly difficult watch at times.
-
-### Merry Christmas 2026 From Around the Anime World, Part II
-Fri, 25 Dec 2026 11:45:29 -0500 — https://www.animenewsnetwork.com/interest/2026-12-25/merry-christmas-2026-from-around-the-anime-world-part-ii/.245224
-
-Featuring <i>Frieren, My Hero Academia, Pokémon, The Exiled Heavy Knight Knows How to Game the System, Mofusand, Blue Archive, Gundam X</i>, Takeshi Okano, Shinya Owada, Odekake Kozame, Ami Shibata, & more!
-
-### A Certain Scientific Railgun Season 4's New Teaser Announces Title
-Fri, 25 Dec 2026 11:22:03 -0500 — https://www.animenewsnetwork.com/daily-briefs/2026-12-25/a-certain-scientific-railgun-season-4-new-teaser-announces-title/.245230
-
-The YouTube channel for the franchise based on Kazuma Kamachi's A Certain Magical Index light novel series presented a new teaser promotional video on...
-
-### I Lost My Adventurer's License Anime's New Video Unveils Mono no Aware's Ending Song
-Fri, 25 Dec 2026 11:03:48 -0500 — https://www.animenewsnetwork.com/news/2026-12-25/i-lost-my-adventurer-license-anime-new-video-unveils-mono-no-aware-ending-song/.245229
-
-Anime premieres on January 7
-
-### Firefly Wedding Anime Gets 2nd Season in 2027
-Fri, 25 Dec 2026 10:00:00 -0500 — https://www.animenewsnetwork.com/news/2026-12-25/firefly-wedding-anime-gets-2nd-season-in-2027/.245204
-
-Takahiro Kamei returns to direct 2nd season
-
-### The Most Anticipated Anime of Winter 2027
-Fri, 25 Dec 2026 09:00:00 -0500 — https://www.animenewsnetwork.com/seasonal/2027/winter/.244126
-
-Director Sōta Ueno (SHIBOYUGI) is tackling the classic shojo series <cite>Dengeki Daisy</cite>, and programming block Noitamina is adding the gorgeously animated <cite>Bless</cite> to its line-up. Read on below to find out which series to keep an eye out for come January.
-
-### Booty Royale: Never Go Down Without a Fight! Anime's Video Previews Theme Song
-Fri, 25 Dec 2026 01:50:11 -0500 — https://www.animenewsnetwork.com/news/2026-12-25/booty-royale-never-go-down-without-a-fight-anime-video-previews-theme-song/.245218
-
-The official website for the television anime of Rui Takatō's Booty Royale: Never Go Down Without a Fight! (Hagure Idol Jigokuhen) manga began streaming...
-
-### Merry Christmas 2026 From Around the Anime World, Part I
-Fri, 25 Dec 2026 00:00:00 -0500 — https://www.animenewsnetwork.com/interest/2026-12-25/merry-christmas-2026-from-around-the-anime-world-part-i/.245207
-
-Featuring <i>Medalist, Bleach, Mashle, Isshiki-san Wants to Know Love, Solo Leveling, Persona, Street Fighter, Heidi,</i> Sega, & more!
-
 ## Crunchyroll News
 
 _Nothing in the last 48 hours._
 
 ## Anime Corner
+
+### What Chapter Does Black Clover Season 2 End On? Where to Start the Manga After the Anime
+Sat, 26 Dec 2026 17:33:41 GMT — https://animecorner.me/black-clover-season-2-ending-chapter-where-to-continue-manga/
+
+Finished Black Clover Season 2? Here is the manga chapter and volume to start with, how much of the story is left and where to read it in English.
+
+### Black Clover Season 2 Releases Finale Scene of Asta Proposing to Sister Lily, Thank-You Video From Cast
+Sat, 26 Dec 2026 15:57:39 GMT — https://animecorner.me/black-clover-season-2-finale-answer-kaf-thank-you-video/
+
+Black Clover Season 2 released the finale scene of Asta proposing to Sister Lily, set to "Answer" by KAF, and a thank-you video from nine cast members.
+
+### Black Clover Final Season Announced With Teaser Visual, Lucius Zogratis Voice Actor and Design
+Sat, 26 Dec 2026 14:51:10 GMT — https://animecorner.me/black-clover-season-3-final-season/
+
+Black Clover Season 3 will be its Final Season. See Asta's teaser visual and a first look at Lucius Zogratis, voiced by Toshiyuki Morikawa.
+
+### A Tale of the Secret Saint Season 2 Announced, Special Cast Event Set for July 2027
+Sat, 26 Dec 2026 13:51:10 GMT — https://animecorner.me/a-tale-of-the-secret-saint-season-2-announced/
+
+A Tale of the Secret Saint Season 2 is in production. The main cast will share new information at a special event on July 11, 2027.
+
+### Cosmic Princess Kaguya Spin-Off Manga Gets Anime Adaptation by Film's Production Team
+Sat, 26 Dec 2026 13:38:24 GMT — https://animecorner.me/cosmic-princess-kaguya-spin-off-cho-kaguya-meshi-anime/
+
+Cosmic Princess Kaguya spin-off manga Cho Kaguya Meshi is getting an anime, with the film's production team returning to make it.
+
+### Mobile Suit Gundam RG XARX-ZERO Reveals Second Trailer, New Cast and Mobile Suits Ahead of April 2027 Premiere
+Sat, 26 Dec 2026 13:07:44 GMT — https://animecorner.me/gundam-rg-xarx-zero-second-trailer-new-cast/
+
+Mobile Suit Gundam RG XARX-ZERO's second trailer adds Yuichi Nakamura, Ayane Sakura and Yui Ishikawa ahead of the anime's April 2027 premiere.
+
+### Gundam-Con 2027 to Stream 3 Stages Worldwide With Live English Interpretation, Including XARX-ZERO and SEED FREEDOM ZERO
+Sat, 26 Dec 2026 12:18:27 GMT — https://animecorner.me/gundam-con-2027-english-livestream-schedule/
+
+Gundam-Con 2027 will stream three stages in North America with live English interpretation, starting January 8 with the opening conference.
 
 ### The Vermilion Mask Celebrates First Cour Finale With New Illustration and Creator Comments Ahead of April Return
 Sat, 26 Dec 2026 10:58:15 GMT — https://animecorner.me/the-vermilion-mask-first-cour-finale-illustration-april-2027-return/
@@ -93,42 +128,32 @@ Fri, 25 Dec 2026 23:12:07 GMT — https://animecorner.me/kagurabachi-anime-jump-
 
 Kagurabachi's Jump Festa 2027 stage report covers the cast's live performance, Junichi Suwabe's surprise appearance and full comments.
 
-### Tokyo Revengers Wraps Up Season 4 After 63 Episodes in Five Years
-Fri, 25 Dec 2026 21:58:52 GMT — https://animecorner.me/tokyo-revengers-season-4-ends-with-three-stories-about-hanma-sanzu-and-kakucho/
-
-From Takemichi’s first leap back in time to his attempt to save Mikey, Tokyo Revengers has aired 63 episodes across four seasons since April 2021.
-
-### Chainsaw Man Was 100% Hand-Drawn in Assassins Arc Teaser, Says Chief Animation Director
-Fri, 25 Dec 2026 21:29:08 GMT — https://animecorner.me/chainsaw-man-assassins-arc-trailer-hand-drawn-kazutaka-sugiyama/
-
-Chainsaw Man character designer Kazutaka Sugiyama says no CG was used for the hero’s shots in the new Assassins Arc teaser.
-
-### The One Piece, Green Yuri and 15 More New Anime to Watch in Winter 2027
-Fri, 25 Dec 2026 19:51:51 GMT — https://animecorner.me/17-new-anime-to-watch-in-winter-2027/
-
-17 new anime to watch in Winter 2027, from Spirit Circle to The One Piece, with release dates and where to stream each one.
-
-### A Certain Scientific Railgun Season 4 Teaser Trailer and Title Revealed
-Fri, 25 Dec 2026 16:43:42 GMT — https://animecorner.me/a-certain-scientific-railgun-season-4-reveals-f-title-and-teaser-trailer/
-
-A Certain Scientific Railgun F (Season 4) revealed a teaser trailer. It will follow Mikoto Misaka as she attempts to escape a prison that suppresses her powers.
-
-### Firefly Wedding Season 2 Officially Announced for 2027
-Fri, 25 Dec 2026 15:03:35 GMT — https://animecorner.me/firefly-wedding-season-2-announced/
-
-Firefly Wedding Season 2 has been officially announced for 2027, with a teaser visual and video released right after the Season 1 finale.
-
-### Demon Slayer Celebrates Christmas 2026 With New Illustration by ufotable
-Fri, 25 Dec 2026 14:24:42 GMT — https://animecorner.me/demon-slayer-celebrates-christmas-2026-with-new-illustration-by-ufotable/
-
-Demon Slayer: Kimetsu no Yaiba released a Christmas poster featuring a new illustration by ufotable on December 25.
-
-### Sakamoto Days, Mashle and 9 More Anime Sequels to Watch in Winter 2027
-Fri, 25 Dec 2026 12:58:53 GMT — https://animecorner.me/11-anime-sequels-to-watch-in-winter-2027/
-
-11 anime sequels to watch in Winter 2027, from Sakamoto Days to Spice and Wolf, with release dates and where to stream each one.
-
 ## MyAnimeList News
+
+### Horror Manga Creator Hideshi Hino Dies at 80
+Sat, 26 Dec 2026 08:52:00 -0800 — https://myanimelist.net/news/75097842?_location=rss
+
+Hideshi Hino, the manga creator known for Zouroku no Kibyou and Jigokuhen, died on December 21. He was 80. Hino s daughter, Naoko Hoshino, announced his death on a statement, writing, "He has departed to be with his beloved wife." She explained that the family held a private funeral in accordance with his wishes, which delayed the announcement. She also declined condolence gifts and visits, while expressing her gratitude to everyone who had shown her father kindness and support du...
+
+### Black Clover Final Season in Production
+Sat, 26 Dec 2026 07:41:27 -0800 — https://myanimelist.net/news/75097560?_location=rss
+
+The 12th and final episode of Black Clover 2nd Season ended with an announcement on Saturday that a final season is in production. The official website also revealed additional cast and a teaser visual (pictured). Cast Lucius Zogratis: Toshiyuki Morikawa (Black Torch) Lilith, Nahamah: Satsuki Kokubu (Chainsaw Man) Megicula: Nozomi (Mizu Zokusei no Mahoutsukai) Lucifero: Takehito Koyasu (Yomi no Tsugai) Adrammelech: Souichirou Hoshi (Fate/strange Fake) Allen Fiarain: Gakuto Kajiwara (Kill Ao) Pro...
+
+### Tensei shita Daiseijo wa, Seijo de Aru Koto wo Hitakakusu Gets Second Season
+Sat, 26 Dec 2026 06:01:32 -0800 — https://myanimelist.net/news/75097229?_location=rss
+
+The 13th and final episode of Tensei shita Daiseijo wa, Seijo de Aru Koto wo Hitakakusu (A Tale of the Secret Saint) ended with an announcement on Saturday that a second season is in production. Produced by Felix Film, the first anime season began airing on October 3. Crunchyroll streamed the anime with subtitles in multiple languages. Touya began penning the adventure fantasy series on the Shousetsuka ni Narou website in January 2019. Earth Star Entertainment began publishing the novel in June...
+
+### Spin-off Manga Chou Kaguya Meshi! Gets Anime Adaptation
+Sat, 26 Dec 2026 05:43:03 -0800 — https://myanimelist.net/news/75097208?_location=rss
+
+The Tsukuyomi Kansha-sai: Mecha Uma Pancake Party online event announced that an anime adaptation of Teruya s Chou Kaguya Meshi! spin-off manga on Saturday, revealing a commemorative illustration (pictured right) by creator and promotional video. Introduction Set a decade after the events of the movie, the story revolves around Kaguya and her friends enjoying their everyday lives through delicious food. The staff behind Chou Kaguya-hime! (Cosmic Princess Kaguya!) movie will reunite for the...
+
+### Kidou Senshi Gundam RG: XARX-ZERO Reveals Additional Cast, Second Promo
+Sat, 26 Dec 2026 04:50:18 -0800 — https://myanimelist.net/news/75097102?_location=rss
+
+The Gunchan Year-End Special 2026 livestream event revealed additional cast and second promotional video for the Kidou Senshi Gundam RG: XARX-ZERO (Mobile Suit Gundam RG: XARX-ZERO) television anime on Saturday. The anime is scheduled to premiere on Fuji TV network in April 2027. Cast Axel Chakil: Yuuichi Nakamura (Koukaku Kidoutai (TV)) Lily Frendly: Ayane Sakura (Gnosia) Thea Relativ: Yui Ishikawa (Kidou Senshi Gundam: GQuuuuuuX) Kenji Kamiyama (Koukaku Kidoutai: Stand Alone Complex) is direct...
 
 ### Hotaru no Yomeiri Season 2 Announced for 2027
 Fri, 25 Dec 2026 07:30:34 -0800 — https://myanimelist.net/news/75094328?_location=rss

@@ -1,11 +1,26 @@
-# Film & TV — harvested 2026-12-26T11:16:19.975Z
+# Film & TV — harvested 2026-12-26T18:22:43.771Z
 
 ## Variety
 
-### Shah Rukh Khan s King to Lose Sequence Following Legal Notice, Runtime Also Reduced
+### Aaron Taylor-Johnson Spent 4 Hours Putting on His ‘Werwulf’ Prosthetic Head and Torso; Makeup Team Used 30 Liters of Blood for the Movie
+Sat, 26 Dec 2026 17:55:18 +0000 — https://variety.com/2026/film/news/aaron-taylor-johnson-werwulf-prosthetic-makeup-team-1236978828/
+
+If watching Robert Eggers’ “Werwulf,” starring Aaron Taylor-Johnson, leaves you feeling unholy, grossed-out and even dirty, then the filmmaker and his department heads achieved their goal. Hair and makeup designer Christine Blundell explains their approach: “We wanted to almost make this like a scratch-and-sniff film. You want people to feel an emotion when watching it [ ]
+
+### Harry Potter Star Bel Powley on Aunt Petunia s Relationship With Lily, Wearing Emma Corrin s Princess Diana Wig and That Episode 1 F-Bomb
+Sat, 26 Dec 2026 17:00:00 +0000 — https://variety.com/2026/tv/global/harry-potter-bel-powley-aunt-petunia-lily-1236982749/
+
+SPOILER ALERT: This story contains plot details from the first two episodes of “Harry Potter and the Philosopher’s Stone,” now streaming on HBO Max. The highly anticipated first two episodes of HBO’s new “Harry Potter” adaptation have finally landed, with fans now able to see Dominic McLaughlin in action as the J.K. Rowling s boy wizard, [ ]
+
+### Christmas Box Office: ‘Avengers: Doomsday’ Remains No. 1 as ‘Jumanji 3’ Powers to $25.8 Million Opening Day
+Sat, 26 Dec 2026 16:35:33 +0000 — https://variety.com/2026/film/box-office/christmas-box-office-avengers-doomsday-jumanji-3-1236984538/
+
+Christmas Day releases “Jumanji: Open World,” “Werwulf” and “Mr. Irrelevant” were no match for the superhero strength of “Avengers: Doomsday,” which, unsurprisingly, defended its top spot at the box office for a second Friday in a row. Marvel and Disney’s blockbuster remained at No. 1 on Friday with $40 million from 4,020 North American locations. [ ]
+
+### Shah Rukh Khan Speaks Out as King Loses Sequence Amid Protests, Legal Notices and Indian Politicians Attacks
 Sat, 26 Dec 2026 11:05:10 +0000 — https://variety.com/2026/film/news/shah-rukh-khan-king-lose-sequence-shorter-runtime-1236984527/
 
-Bollywood star Shah Rukh Khan s action thriller King is losing a sequence two days after opening in theaters, with Indian media reports identifying it as a fight set around the Hindu festival of Durga Puja that had drawn religious objections. Director Siddharth Anand announced the change on X on Saturday. He did not name the [ ]
+Bollywood superstar Shah Rukh Khan has spoken out on the backlash to his action thriller King, confirming that a sequence has been removed from the film two days after it opened in theaters. In a post on X on Saturday, Khan said the film was made purely to entertain and that if any part of [ ]
 
 ### Savannah Guthrie Remembers Her Mother in Christmas Eve Message: A Hole in Our Hearts That Will Never Be Filled
 Fri, 25 Dec 2026 22:40:42 +0000 — https://variety.com/2026/tv/news/savannah-guthrie-nancy-christmas-eve-message-hole-hearts-1236984473/
@@ -37,24 +52,24 @@ Fri, 25 Dec 2026 18:02:34 +0000 — https://variety.com/2026/film/news/trump-fav
 
 Donald Trump was questioned about his favorite Christmas movie, and — surprise! — it s the one in which he makes a cameo. On a phone call with a United States service member on Christmas Eve, Trump first said his most-watched holiday film is Jimmy Stewart, struggling to come up with the title It s a Wonderful [ ]
 
-### Harry Potter Review: HBO Delivers a Whimsical, Magical Reentry Into the Wizarding World
-Fri, 25 Dec 2026 16:57:22 +0000 — https://variety.com/2026/tv/reviews/harry-potter-review-hbo-1236983071/
-
-It’s been nearly 30 years since J.K. Rowling’s novel “Harry Potter and the Philosopher’s Stone” debuted in the U.K., and quickly became a global sensation. Just four years later, Warner Bros. launched the film series starring Daniel Radcliffe, Emma Watson and Rupert Grint. Now, 25 years after the Wizarding World first came to life on [ ]
-
-### Scott Eastwood Thanks Fans for Love and Support Following Dad Clint s Death: Our Family Can Feel It
-Fri, 25 Dec 2026 16:36:57 +0000 — https://variety.com/2026/film/news/clint-eastwood-son-scott-eastwood-tribute-1236983427/
-
-Scott Eastwood has spoken out publicly for the first time since his father, legendary actor and director Clint Eastwood, died Tuesday at 96. Thanks for all the love and support, our family can feel it, Eastwood wrote in a tribute on Instagram with a photo of him as a toddler perched on his dad s shoulders. [ ]
-
-### Harry Potter TV Show Cast Guide: Who s Who in Hogwarts?
-Fri, 25 Dec 2026 15:00:00 +0000 — https://variety.com/lists/harry-potter-tv-show-cast-characters/
-
-It’s finally time to return to Hogwarts with HBO’s highly anticipated TV remake of “Harry Potter.” Releasing on Christmas with two episodes, followed by weekly drops on Sundays, the HBO series reimagines J.K. Rowling’s hit fantasy book series for the small screen. The series comes 25 years after the first movie, “Harry Potter and the [ ]
-
 ## The Hollywood Reporter
 
-### Harry Potter’ Review: HBO s Sumptuous, Detail-Rich Series Adaptation Is Exactly What Fans Have Been Begging For
+### Francesca Eastwood and Siblings Pay Tribute to Clint Eastwood After His Death: The Best Dad in the World
+Sat, 26 Dec 2026 17:44:41 +0000 — https://www.hollywoodreporter.com/movies/movie-news/clint-eastwood-children-francesca-eastwood-tributes-death-1236784013/
+
+The four-time Oscar winner's only daughter with actress Frances Fisher, along with several of her half-siblings are remembering their father.
+
+### Jumanji: Open World Roars to $25M Christmas Opening Day Record as Doomsday Stays on Top
+Sat, 26 Dec 2026 17:33:21 +0000 — https://www.hollywoodreporter.com/movies/movie-news/jumanji-open-world-box-office-christmas-doomsday-werwulf-2-1236784018/
+
+'Werwulf,' 'Mr. Irrelevant' and 'Artificial' also opened in theaters over the festive frame.
+
+### Harry Potter Premiere: Bel Powley and Daniel Rigby on That Mega Opener — and Showing a New Side to the Dursleys
+Sat, 26 Dec 2026 14:45:00 +0000 — https://www.hollywoodreporter.com/tv/tv-features/harry-potter-show-premiere-bel-powley-daniel-rigby-dursleys-1236782124/
+
+"We really aim to interrogate a little bit more why they're so scared of magic, [and] why Petunia is so cruel to Harry," says Powley about the heart-wrenching — and surprisingly hilarious — first episode of the HBO series.
+
+### Harry Potter’ Review: HBO s Sumptuous, Detail-Rich Series Adaptation Is Exactly What Fans Have Been Begging for
 Sat, 26 Dec 2026 07:15:16 +0000 — https://www.hollywoodreporter.com/tv/tv-reviews/harry-potter-review-hbo-series-jk-rowling-1236783996/
 
 Dominic McLaughlin plays the title character, with John Lithgow, Janet McTeer, Bel Powley, Paapa Essiedu and Nick Frost in key supporting roles.
@@ -89,22 +104,22 @@ Fri, 25 Dec 2026 18:08:37 +0000 — https://www.hollywoodreporter.com/tv/tv-news
 
 The fifth season will center around the romance between Francesca Bridgerton and Michaela Stirling.
 
-### Scott Eastwood Speaks Out After Father Clint Eastwood s Death, Says Family Can Feel the Love and Support
-Fri, 25 Dec 2026 16:43:06 +0000 — https://www.hollywoodreporter.com/movies/movie-news/scott-eastwood-pays-tribute-father-clint-eastwood-death-1236782815/
-
-The son, who followed in his father's Hollywood footsteps, has appeared in four of his dad's movies.
-
-### Green and Mean 60 Years On: How Dr. Seuss Animated Grinch Special Stole a Holiday and Hearts
-Fri, 25 Dec 2026 15:45:00 +0000 — https://www.hollywoodreporter.com/tv/tv-features/how-the-grinch-stole-christmas-tv-special-60th-anniversary-1236781434/
-
-Seuss Enterprises CEO Susan Brandt, the descendants of co-director Chuck Jones and star Boris Karloff and creatives behind Universal theme parks’ bicoastal “Grinchmas” unwrap how 1966's 'How the Grinch Stole Christmas!' adaptation helped shape the timeless character and his poignant message for more than six decades.
-
-### Where to Stream NBA Christmas Day Games Online
-Fri, 25 Dec 2026 14:35:00 +0000 — https://www.hollywoodreporter.com/tv/tv-news/watch-nba-christmas-games-2026-basketball-streaming-free-1236783879/
-
-For the 19th consecutive year, the NBA has five games slated for Dec. 25.
-
 ## Deadline
+
+### Harry Potter Conjures Up Biggest UK Audience For An HBO Series Since Game Of Thrones Finale
+Sat, 26 Dec 2026 17:57:33 +0000 — https://deadline.com/2026/12/harry-potter-uk-rating-hbo-biggest-game-of-thrones-finale-1237258849/
+
+You re a (ratings) wizard, Harry! Harry Potter and the Philosopher s Stone premiered on Christmas Day, helping an HBO series reach its biggest UK audience in more than seven years when comparing overnight viewing figures like-for-like. The television adaptation of J.K. Rowling s novels was watched by an overnight audience of 2.7 million viewers on Friday, according [ ]
+
+### Doomsday At $120M+ Leading Near-Record Holiday Frame; Jumanji Posts Record $25M+ Christmas Day Bow Saturday AM Box Office
+Sat, 26 Dec 2026 16:16:27 +0000 — https://deadline.com/2026/12/box-office-christmas-doomsday-jumanji-werwulf-1237258800/
+
+It s close to a record Christmas weekend at the box office with all movies, pulled by the Avengers: Doomsday sleigh, ringing up an estimated $280 million, which is the second best total of all time behind 2015 s $296.7M. The latest Disney/Marvel Studios title at this point in time isn t zapping a record second weekend with [ ]
+
+### The Biggest Stories Set To Dominate The International Film TV Biz In 2027
+Sat, 26 Dec 2026 14:00:00 +0000 — https://deadline.com/2026/12/biggest-international-media-stories-2027-predictions-1237250583/
+
+Seismic shocks continued hitting the international film and TV biz in 2026. In an industry that feels as globalized as it has ever been, a number of stories look set to erupt next year. Read on for the ones Deadline deems the biggest. Skydance International Takes Shape The biggest entertainment industry deal of a generation [ ]
 
 ### Francesca Eastwood Joins Siblings In Paying Tribute To Dad Clint
 Sat, 26 Dec 2026 06:50:22 +0000 — https://deadline.com/2026/12/francesca-eastwood-tribute-dad-clint-1237258713/
@@ -151,26 +166,21 @@ Fri, 25 Dec 2026 16:38:00 +0000 — https://deadline.com/2026/12/box-office-doom
 
 CHRISTMAS DAY UPDATE: Disney/Marvel s Avengers: Doomsday began unwrapping more cash before its Christmas week blitz with an estimated $24.7M yesterday, the second best haul for a movie on Christmas Eve after Star Wars: The Force Awakens $27.3M record for the day and ahead of 2019 s Star Wars: The Rise of Skywalker ($20.2M). That s an awesome [ ]
 
-### ‘Harry Potter’: What The Critics Are Saying About HBO’s Big-Budget TV Adaptation Of J. K. Rowling’s Book Series
-Fri, 25 Dec 2026 16:35:25 +0000 — https://deadline.com/2026/12/harry-potter-reviews-hbo-j-k-rowling-1237257396/
-
-The reviews are coming in for the highly anticipated Harry Potter and the Philosopher s Stone series adaptation, and it is clearly a mixed bag. The first two episodes dropped this morning on HBO Max. We ll start off with a positive review from The Guardian’s Michael Hogan, who describes the series as “the most magical TV [ ]
-
-### How HBO s Harry Potter Series Introduces Paapa Essiedu s Professor Severus Snape
-Fri, 25 Dec 2026 16:30:00 +0000 — https://deadline.com/2026/12/hbo-harry-potter-series-introduces-paapa-essiedu-snape-1237257777/
-
-SPOILER ALERT! This post contains details from the first two episodes of HBO s Harry Potter and the Philosopher s Stone. Harry Potter and the Philosopher s Stone takes its time getting viewers to Hogwarts School of Witchcraft and Wizardry, which delays the introduction of some major characters, including Paapa Essideu s Professor Severus Snape. After a unique opening, [ ]
-
-### HBO s Harry Potter TV Series Distinguishes Itself With Key Changes In Premiere Episode
-Fri, 25 Dec 2026 16:00:00 +0000 — https://deadline.com/2026/12/hbo-harry-potter-tv-series-premiere-changes-differences-1237257764/
-
-SPOILER ALERT! This post contains details from the premiere episode of HBO s Harry Potter and the Philosopher s Stone. HBO’s new Harry Potter television series is setting itself apart from the book and the original film franchise from the opening sequence. Harry Potter and the Philosopher’s Stone, which premiered with two episodes in the early morning [ ]
-
 ## befores & afters
 
 _Nothing in the last 48 hours._
 
 ## IndieWire
+
+### Werwulf Isn t Black-and-White — Robert Eggers Explains Why It Almost Looks That Way
+Sat, 26 Dec 2026 18:21:48 +0000 — https://www.indiewire.com/features/podcast/werwulf-cinematography-black-and-white-explained-1235239381/
+
+Shot in color, printed in black and white, and graded like orthochromatic early silent film — inside the “Werwulf” cinematography experiment.
+
+### ‘The Other Bennet Sister’ Christmas Costumes Marry ‘Bridgerton’ and (the Best) ‘Pride and Prejudice’
+Sat, 26 Dec 2026 16:00:00 +0000 — https://www.indiewire.com/features/craft/the-other-bennet-sister-christmas-special-costume-interview-1235237043/
+
+Costume Designer Siân Jenkins tells IndieWire about Mary becoming Mrs. Hayward and 2026’s Jane Austen renaissance.
 
 ### HBO s Harry Potter Series Splits Critics: It s Either Spellbinding or a Cash Grab, as Reviewers Grapple with J.K. Rowling s Anti-Trans Views
 Sat, 26 Dec 2026 01:24:15 +0000 — https://www.indiewire.com/news/breaking-news/harry-potter-hbo-series-splits-critics-jk-rowling-trans-views-1235239462/
@@ -217,12 +227,37 @@ Thu, 24 Dec 2026 21:30:00 +0000 — https://www.indiewire.com/awards/consider-th
 
 “We kept saying the novel is much harder to follow," joked filmmakers Arie and Chuko Esiri, who spoke to IndieWire about adapting Virginia Woolf's literary classic through the lens of modern day Lagos.
 
-### Robert Eggers on Werwulf, Romeo and Juliet, and Why Focus Was Very Courageous to Greenlight His Brutal New Movie
-Thu, 24 Dec 2026 14:00:00 +0000 — https://www.indiewire.com/features/interviews/robert-eggers-werwulf-romeo-and-juliet-cast-nudity-1235239047/
-
-Eggers tells IndieWire that he indeed "went through something" trying to conjure up the darkest film of his career, starring Aaron Taylor-Johnson. "But it wasn’t like I was consciously working through something."
-
 ## The Wrap
+
+### Steve Bannon Draws Line on Trump s Cuba Plans
+Sat, 26 Dec 2026 18:18:54 +0000 — https://www.thewrap.com/media-platforms/politics/steve-bannon-trump-military-action-cuba-maga/
+
+Steve Bannon isn t opposed to a political change in Cuba but warning against using US military force to achieve it, putting the former Trump adviser at odds with the president s increasingly aggressive rhetoric toward the island nation. In a message posted Saturday on Bannon s WarRoom X account , Bannon argued that the president s supporters have very little appetite for another overseas conflict while the United States remains entangled in wars elsewhere. The liberation of Cuba is one thing; a military action to force that liberation is another, Bannon wrote. He added that MAGA supporters have seen enough wars and want the conflicts involving Iran, Gaza and Ukraine addressed first. “Steve Bannon has also weighed in on the issue. ‘The liberation of Cuba is one thing; a military action to force that liberation is another: the MAGA supporters have seen enough wars and consider it a priority to end those in Persia, Gaza and Ukraine first.’ This is the warning… pic.twitter.com/RpOZjZRLFC &mdash; Bannon’s WarRoom (@Bannons_WarRoom) December 26, 2026 The comments put a spotlight on an increasingly consequential question for Trump s political coalition about how far the president can pursue his foreign policy ambitions before alienating supporters who embraced his promise to put America s interests ahead of foreign military commitments. Trump has made considerable efforts to change Cuba s political trajectory starting in January when, following the removal of Venezuelan President Ni
+
+### Where Was HBO s Harry Potter Series Filmed?
+Sat, 26 Dec 2026 18:15:00 +0000 — https://www.thewrap.com/creative-content/tv-shows/where-was-hbo-harry-potter-series-filmed/
+
+As HBO s “Harry Potter” TV series bring fans back into the Wizarding world, the new show transformed a handful of towns and cities across the U.K. into a magical backdrop. The majority of filming on the new series took place at Warner Bros. Studios Leavesden due to the difficulty of moving the massive operation beyond the set, with EP Tim Wellspring explaining that with an operation that size, it’s such a big thing to move around the country it just gets, very, very expensive. We’d like to go on location to expand our universe, but with 300 children, their chaperones, teachers and everything else that comes with it, it’s a massive, massive operation, Wellspring said during a set visit. So we are very, very careful about what we choose to go on location to expand the look of the whole show. That said, there are a number of spots across the U.K. that were specially selected to be featured in the Harry Potter series. Check them out below. Warner Bros. Studios Leavesden Featuring some of the U.K. s biggest soundstages, Warner Bros. Studios Leavesden is the home to the majority of the Harry Potter sets. It includes the Leaky Cauldron, Diagon Alley, Gringotts Bank and the entirety of Hogwarts, including the Quidditch arena. The studio is also home to the school constructed for the child actors, who will spend about a decade filming the series, should the plan of filming a season per book in J.K. Rowling s series continue to be HBO s directive. Borough High Street Production travele
+
+### Emily in Paris Stars on Those Romantic Gestures and Ending the Series Right Where They Started
+Sat, 26 Dec 2026 18:00:00 +0000 — https://www.thewrap.com/creative-content/tv-shows/emily-in-paris-series-finale-lily-collins-ashley-park-interview/
+
+Note: This story contains spoilers from the “Emily in Paris” series finale. After six seasons of yearning, love triangles and false starts, the Emily in Paris series finale finally brought some closure to the ongoing connection between Lily Collins Emily and Lucas Bravo s Gabriel. Though their future had been put on pause after a romantic night in Monaco was interrupted by Rémi (Alexis Michalik), Emily geared up to make a grand gesture to win Gabriel back — though, it didn t quite go as planned. As Emily enthusiastically attempted to re-route her flight from Chicago to Cairo — where she knew Gabriel was headed — her outburst got her flagged by TSA in a scene Collins called psychotic. There s literally tourists traveling, and I m talking about like love bombing, and I m like screaming that grand gesture didn t go so well, but it was so funny to film, Collins recalled to TheWrap. Emily did not get to Cairo, and instead ended up right where she started at her Parisian apartment, only to find Gabriel waiting for her, prompting a quiet but loving reunion for the couple. The explosion at the airport the verbal explosion, was almost a bigger moment than when they end up getting together, Collins said. I liked it because if you had a big moment and a big moment it just felt like too many. I really liked that the reunion was just more calm and a breath of air. Grand gestures are not for everyone. She couldn t make it, but Gabriel did, Bravo told TheWrap. I love after all these years o
+
+### The 10 Best MCU TV Episodes on Disney+, Ranked
+Sat, 26 Dec 2026 17:30:00 +0000 — https://www.thewrap.com/creative-content/tv-shows/best-mcu-tv-episodes-ranked-disney/
+
+This article is part of TheWrap s series The Road to Avengers: Doomsday,' looking back at the history of the MCU. In 2021, the MCU branched onto Disney+ with mixed results. Some characters and concepts translated well to television, but occasionally they felt too small for a series or too much for one film. But when the MCU TV worked, it really worked. Shows like Loki, Wonder Man, WandaVision and Ms. Marvel all proved to be genuine delights. Within those great shows were great singular episodes worth any MCU fan s time or a revisit. The Marvel TV crop gets more hate than love, and often undeservedly, but it has become a true cornerstone to a world being built and deserves to be celebrated. As Avengers: Doomsday nears, TheWrap looks back at the first 19 years of the MCU. In this list, we rank the ten best TV episodes in the Marvel Cinematic Universe. Moon Knight (Credit: Disney+) 10. The Goldfish Problem Moon Knight Episode 1 Some stars step into an MCU role and go through the motions – that can t be said for Oscar Issac. From the moment the Moon Knight premiere starts, he s putting his all into playing both Steven Grant (and eventually Marc Spector) and proving why he s in the top acting echelons. The premiere spends the whole episode deep in Steven s head, for better and worse, and remains disorienting in the best way as the character blacks in and out and finds himself immediately wrapped up in an intriguing mystery. Moon Knight can be a hard sell for some people, but Issac
+
+### The Best Action Movies of 2026
+Sat, 26 Dec 2026 17:00:00 +0000 — https://www.thewrap.com/creative-content/movies/the-best-action-movies-of-2026/
+
+What makes a great action movie? If you said “great action” you are, of course, damn right, but what separates movies with great action from great action movies? The best action movies of 2026 teach us that when you’ve got a reason for your heroes and villains to kick ass, we care a lot more about whose ass is getting kicked. That could mean stopping white supremacists from taking over the world, that could mean getting an organ transplant to a dying child, that could even mean reuniting with your best bro to win a cheesy fighting tournament, but no matter what the stakes are, you need them if the audience is going be impressed by your whole movie, and not just your stunt choreography. There were a whole lot of action movies released this last year. A lot of them were fun. But only some of them made us care so much that we thought they were amazing. These are those films. Lulu Wilson in The Last Temptation of Becky (Credit: Quiver Distribution) 10. The Last Temptation of Becky Lulu Wilson has made a cottage industry of killing white supremacists — on film, of course, unless she’s super into method acting and amazing at covering her tracks. The third film in the “Becky” series finds the star working for the CIA and stopping Nazi mad scientists from taking over the world. There scheme is bonkers, and it ends so spectacularly badly, for the Nazis, that is, that it makes you want to stand up and cheer for our homicidal hero, who has a heart of 100% pure antifa gold. “ The Last Te
+
+### Avengers: Doomsday Rules Over Xmas Box Office With $122 Million 2nd Weekend
+Sat, 26 Dec 2026 16:31:33 +0000 — https://www.thewrap.com/creative-content/movies/avengers-doomsday-saturday-christmas-box-office/
+
+After setting a new all-time domestic opening record with its $365 million launch, Marvel Studios Avengers: Doomsday continues its box office reign on a Christmas weekend that has been as lucrative as hoped, earning a second frame of $122 million. After making $519 million domestically in its opening week a new record before inflation adjustment Doomsday is set to push its North American total to an estimated $642 million through Sunday as months worth of presales, holiday playtime, and a desire among casual moviegoers to be a part of the conversation have so far lifted the worst-received Avengers film to date above the effects of tepid word-of-mouth. While still likely to finish below the $968 million domestic/$2.54 billion global total of Spider-Man: Brand New Day making that Sony-released MCU film the highest grossing title of 2026 a $900 million domestic/$2 billion-plus global run is still very much within reach, which would make Doomsday the second highest grossing Avengers film before inflation behind only Avengers: Endgame, which retook the all-time global record with $2.94 billion after last September s reissue. In a distant second but leading all Christmas newcomers is Sony/Columbia s Jumanji: Open World, the final chapter in Jake Kasdan s trilogy of revival films based on the 1995 Robin Williams adventure title. After a $25.8 million opening day the largest opening day recorded on December 25 the movie is headed for a $56 million domestic opening from 3,757 location
 
 ### Scott Eastwood Says Family ‘Can Feel’ the Love Following Father Clint’s Death
 Fri, 25 Dec 2026 17:02:53 +0000 — https://www.thewrap.com/culture-lifestyle/culture/scott-eastwood-speaks-out-father-clint-death/
@@ -244,85 +279,55 @@ Fri, 25 Dec 2026 15:00:00 +0000 — https://www.thewrap.com/creative-content/tv-
 
 Note: This story contains spoilers from “Harry Potter” Season 1, Episodes 1 – 2. HBO s “Harry Potter” series will stay fairly faithful to J.K. Rowling s books, down to the names of the first two episodes, titled The Boy Who Lived and The Sorting Hat, in alignment of the first and seventh chapters of Harry Potter and the Philosopher s Stone. Broadly speaking, the series is poised to remain even more faithful to the books than the original movies, with the TV adaptation following the books to see twins Parvati and Padma Patil sorted into different houses — while the movies saw them both put in Gryffindor. That said, with eight hours worth of real estate for the series to cover the first book, there s plenty of room to explore other characters and dynamics not explicitly written out in the books, which the showrunners used to introduce Hermione and Ron ahead of their meeting with Harry, and to expand the Gringotts break-in mystery. Check out all the book changes for the first two episodes, which dropped Christmas Day on HBO and HBO Max, below. That opening scene While the Harry Potter and the Philosopher s Stone book opens at the Dursley household on Privet Drive, the TV show put its own twist on the series opening by starting off with a daunting image of Voldemort arriving at the Potters home in Godric s Hollow on Halloween 1981, before an explosion demolishes the house. Identifying the murder of Harry s parents as the inciting incident, director Mark Mylod told TheWrap it seem
 
-### ‘Bridgerton’ Season 5 Gets Spring Premiere, Trailer Teases Francesca and Michaela s Connection
-Fri, 25 Dec 2026 13:00:00 +0000 — https://www.thewrap.com/creative-content/tv-shows/bridgerton-season-5-premiere-date-netflix-teaser-trailer/
-
-Francesca Bridgerton’s second shot at love will be here before you know it, as Netflix just announced the spring premiere date for the highly anticipated fifth season of “Bridgerton.” According to the streamer, all eight episodes of the popular romance drama’s new season will arrive on May 13, 2027. This decision ends the two-part premiere format Netflix used for recent seasons of the Shonda Rhimes-produced series. Netflix broke the news early Christmas morning, dropping not only the premiere date specifics but a brand new teaser, which put Hannah Dodd’s Francesca Bridgerton and Masali Baduza’s Michaela Stirling front and center. In the new footage, Francesca and Michaela find themselves drawn to one another as they get dress fittings at the modiste. Limited time &ndash; 75% off Cyber Sale Get unlimited access to TheWrap. $ 1 /week $52 billed annually &middot; Ends Dec. 31 Subscribe now Already a subscriber? Sign in “A new season is upon us,” Julie Andrews’ Lady Whistledown says in a voiceover. “And with it, one must dress for the occasion. Although, sometimes, the perfect fit may be closer than we think.” Season 5 picks up following the loss of Francesca’s husband, John Stirling, the Earl of Kilmartin (Victor Alli). At the end of Season 4, Francesca found herself drawn to her late husband’s cousin, Michaela, who ultimately pulled away as their connection grew amid their grief. View this post on Instagram A post shared by Bridgerton (@bridgertonnetflix) “The fifth season of ‘
-
-### Harry Potter Director Mark Mylod Talks Darker Opening Scene, Expanding Gringotts Mystery and How Season 2 Is Going
-Fri, 25 Dec 2026 10:15:00 +0000 — https://www.thewrap.com/creative-content/tv-shows/harry-potter-hbo-mark-mylod-episode-1-2-interview/
-
-Note: This story contains spoilers from “Harry Potter” Season 1, Episodes 1 2. HBO will give the gift of “Harry Potter” on Christmas day with the first two episodes of the TV adaptation, but before laying eyes on the whimsical Wizarding World, and even before seeing orphan Harry Potter struggle in the Dursley household, viewers will get a taste of the series main antagonist. Opening in Godric s Hollow on Halloween 1981, the first scene of Harry Potter and the Philosopher s Stone transports viewers to the pivotal incident that gave Harry the nickname the boy who lived, with the hooded figure of Voldemort arriving at the Potter household, which subsequently erupts in a fiery explosion. It s a stark departure from the opening of both J.K. Rowling s books and the original Harry Potter films, which both kick off with Harry at the Dursleys, but to director Mark Mylod, it was an apt way to introduce the new TV series. It s the inciting incident, isn t it? The murder of Harry s parents in terms of pure storytelling, it seemed like a great way to kick off the show, Mylod told TheWrap, adding that while the plan is to revisit the incident in later seasons, the scene provided a hint of what this character is capable [of]. Story-wise, it was also just great for our audience. I think, to get an understanding, a hint of our chief antagonist, Voldemort, of course, and to see some of his capabilities. Mylod noted the darker introduction also served as a way to balance the tone of the series,
-
-### Oprah Daily Bids Farewell After More Than 25 Years: ‘Thank You for Reading’
-Thu, 24 Dec 2026 22:33:03 +0000 — https://www.thewrap.com/media-platforms/journalism/oprah-daily-bids-farewell-after-more-than-25-years/
-
-Oprah Daily, the television personality s digital-first lifestyle brand, bid farewell to fans ahead of its planned shutdown at the end of December. The Oprah Daily account penned a goodbye on Thursday after a quarter century in the media business, thanking the community for their support since 2000. While this is our final chapter, everything we’ve stood for continues, the statement read. The pursuit of more conscious life. The joy of a really good book. The power of gratitude. The freedom to speak openly about menopause and embrace every stage of womanhood. The wonder of exploring the world. The belief that there is always more to learn, discover and become. Limited time &ndash; 75% off Cyber Sale Get unlimited access to TheWrap. $ 1 /week $52 billed annually &middot; Ends Dec. 31 Subscribe now Already a subscriber? Sign in Oprah Daily was initially branded as O and The Oprah Magazine. The monthly magazine was first published in 2000, ending its regular monthly print run in 2020. However, in 2021, Winfrey relaunched the publication as a website and digital-first brand with Hearst Magazines. The relaunch saw the beginnings of a membership community Oprah Insider and a quarterly print magazine, O Quarterly. Through it all, our intention has remained the same: to inspire you to live your best life, the statement continued. As we bring Oprah Daily to a close at the end of 2026, we want to thank you for reading, watching, sharing and showing up for us and one another. Thank you f
-
-### Savannah Guthrie Renews Emotional Plea for Missing Mom Nancy: ‘Bring Her Home’
-Thu, 24 Dec 2026 21:55:11 +0000 — https://www.thewrap.com/culture-lifestyle/culture/savannah-guthrie-renews-plea-nancy-bring-her-home/
-
-Savannah Guthrie renewed her emotional plea for the return of her missing mother on Christmas Eve, begging on social media: “Bring her home.” The Today anchor, whose mother Nancy has been missing nearly 11 months, took to Instagram to reflect on the hole that is the Guthrie matriarch s absence. Alongside photos of Nancy s Christmas stocking, labeled Nonie, the newswoman wrote, A hole in our hearts that will never be filled this day and every day. Bring her home. She also shared a black-and-white image of Nancy, which had a Bible quote beneath it. The message read: “Let your hope keep you joyful, be patient in your troubles and pray at all times. Romans 12:12. View this post on Instagram A post shared by Savannah Guthrie (@savannahguthrie) The mother of the “Today” anchor was last seen on the evening of Jan. 31, when family dropped her off at her Tucson, Ariz. home. However, by late-midday on Feb. 1, the elder Guthrie was reported missing after she didn’t show up at a friend’s place to watch a virtual church service. Pima County investigators later shared that they believed Nancy was taken against her will. Her security camera, which had been disabled, later revealed images of a man in a ski mask, jacket, gloves and a backpack outside her property. FBI Phoenix later described the suspect “as a male, approximately 5’9” – 5’10” tall, with an average build.” Savannah, along with her siblings, have made several public pleas for their mother’s return. In November, Guthrie once agai
-
-### The 10 Best Netflix Original Movies of 2026, Ranked
-Thu, 24 Dec 2026 21:00:00 +0000 — https://www.thewrap.com/creative-content/movies/best-2026-netflix-original-movies-ranked/
-
-Netflix may have permanently shattered Hollywood s distribution paradigm, but the streamer is still desperate to be viewed as a serious, old school studio, producing and acquiring crowd-pleasing comedies and thrillers, along with award-worthy dramas that are, routinely, some of the best films of the year. Of course, actually finding those movies is easier said than done, thanks to a persnickety homepage, slapdash marketing and a baffling tendency to bury their best films. So it s important to sift through Netflix s offerings and single out the best movies they released every year, so they don t get lost in all the detritus. So if you find yourself watching 72 Hours or Unabomber and wondering why Netflix doesn t make better original movies, we assure you that they do. They really do. And here, dear readers, they are. Michael B. Jordan and Juno Temple in Swapped (Credit: Netflix) 10. Swapped In a magical forest, a species of rodents falls prey to an invasive bird species that’s eating all their food. When one such rodent, voiced by Michael B. Jordan, accidentally touches a magic MacGuffin and turns into a bird — and a bird, voiced by Juno Temple, turns into a rodent — they experience a profound change in perspective. The whole “walk a mile in my shoes” message is effective, if heavy-handed, but the animation in “ Swapped ” is the real selling point. The world these creatures inhabit is beautiful and filled with memorably strange creatures you’ve never seen before. Don’t Say Goo
-
-### The Russo Brothers Reveal It Was a Mutual Decision to Kill Off [Spoiler] in ‘Avengers: Doomsday’
-Thu, 24 Dec 2026 20:57:46 +0000 — https://www.thewrap.com/creative-content/movies/the-russo-brothers-discuss-decision-to-kill-off-characters-avengers-doomsday/
-
-Warning: The below features spoilers for Avengers: Doomsday. Avengers: Doomsday may be the last time Marvel fans see Chris Hemsworth as god of thunder Thor after the character s demise in the new MCU film. And, according to directors Anthony and Joe Russo, the decision for Hemsworth to depart his godly role, which he s helmed for 15 years and across 10 MCU films, was a mutual one. On how they decided to share the decision to kill off Thor, as well as Paul Rudd s Scott Lang/Ant-Man, the Russos revealed they gave both performers a heads up over the phone. I had a call with Paul where I mentioned it and just said, This is the stakes, and it s about endings to head to a new beginning. He was very adult about it and thoughtful, said Joe to Collider . It s a character he loves, and it s like killing a part of yourself off and saying, I ll never be able to do that again.' According to Joe, Hemsworth had a similar reaction, noting that the Australian action star had already possibly come to terms with walking away from the MCU. Same with Hemsworth, but I think Hemsworth, I think he s going on two decades with the character, he said. At a certain point, there s somebody telling you, It s time to pack it in, and you saying, It might be time to pack it in. So I think he was in the latter category. Hemsworth hinted at his departure from the MCU Tuesday, releasing a poignant video , in which he thanked fans for making “Avengers: Doomsday” the biggest opening of all time and supporting his
-
 ## Collider
 
-### The 10 Greatest Number One Rock Songs of 1986, Ranked
-Sat, 26 Dec 2026 11:06:12 GMT — https://collider.com/greatest-number-one-rock-songs-1986-ranked/
+### 10 Best Animated Shows of 2026, Ranked
+Sat, 26 Dec 2026 18:19:12 GMT — https://collider.com/best-animated-shows-2026-ranked/
 
-1986 delivered a wealth of great rock music, from the catchy pop rock hooks of Huey Lewis and the News , Mr. Mister and The Outfield to the harder-edged sounds of Van Halen and AC/DC . Poison and Cinderella helped fuel hair metal's rise, while the Smiths , R.E.M. and Violent Femmes , offered alternative music that dominated college radio alongside the new wave stylings of the Fixx and the Psychedelic Furs . It was also a breakout year for the likes of Peter Gabriel , INXS and Bon Jovi , whose crossover hits expanded rock's reach across pop radio, MTV and concert stages.
+Animation has come a long way, evolving from a medium that was exclusively for kids into something that all ages can enjoy, from darker stories to spectacles of action. Now that the year is basically over, fans can reflect on 2026 and remember all the good animated series they watched , which included some tearful farewells and introductions to new projects to fall in love with.
 
-### 10 Thrillers From the 2010s That Still Hold Up Today
-Sat, 26 Dec 2026 11:05:12 GMT — https://collider.com/thrillers-2010s-still-hold-up-today/
+### 5 Netflix Mystery Miniseries You Can Watch in One Sitting
+Sat, 26 Dec 2026 18:04:12 GMT — https://collider.com/netflix-mystery-miniseries-watch-one-sitting/
 
-The evolution of the thriller is quite profound. From early silent chase films and Hitchcockian suspense to darker, twist-heavy mysteries, and more recently to intimate domestic thrillers and sharp social commentary, cinema has hosted a brilliant genre of thrills that continues to entertain. The 2010s leaned heavily into psychological tension, moral gray areas, and genre mashups rather than straightforward whodunits . Filmmakers often blended suspense with social critique, sci-fi, dark comedy, or gritty crime to keep audiences on edge.
+Netflix has found great success in the miniseries format, which has become increasingly popular as the medium expands. While the service has suffered from some challenges in continuing its drama shows, mostly because audiences cannot be expected to wait several years between seasons, a miniseries offers an opportunity to tell a complete story that is wrapped up concisely. It is interesting to see the pivot that Netflix has made into this type of storytelling, given that the "prestige miniseries" model used to be one that was exclusive to premium networks like HBO and FX. Netflix has found struggles in recent years in making multi-season programs that sustain viewership throughout, but it has also not done great with its original films; a miniseries is somewhere in the middle, which is a sweet spot that allows great storytelling to thrive.
 
-### 6 Best Apple TV Shows With Less Than 20 Episodes, Ranked
-Sat, 26 Dec 2026 11:02:12 GMT — https://collider.com/best-apple-tv-shows-shorter-than-20-episodes-ranked/
+### Dave Filoni Is Filling In a Major ‘Ahsoka’ Gap Just in Time for Season 2
+Sat, 26 Dec 2026 18:00:12 GMT — https://collider.com/star-wars-ahsoka-escape-from-thrawn-dave-filoni-season-2/
 
-Apple TV has exploded within the streaming wars to become a major contender in many genres in making high-quality television. It’s impressive to see how much it has been capable of since launching in 2020, as it has already picked up a number of accolades that rival those of some of the other services that have been there for much longer. Apple TV consistently makes some of the best shows of each given year.
+When Ezra Bridger finally sees Hera Syndulla again in the Ahsoka Season 1 finale, she gets the surprise of her life . Viewers get a question the episode leaves hanging: how did Ezra get from the inside of Grand Admiral Thrawn’s Star Destroyer to a reunion with Hera and Chopper? We saw him get aboard the Chimaera on Peridea, and we saw him make it home. Everything that happened on the ship in between was left to the imagination.
 
-### Apple TV’s Next Sci-Fi Hit Officially Debuts in 1 Month
-Sat, 26 Dec 2026 11:01:12 GMT — https://collider.com/neuromancer-release-date-apple-tv-january-2027/
+### Russell Crowe's 138-Minute War Thriller Deserves Another Look on Disney+ This Weekend
+Sat, 26 Dec 2026 17:52:12 GMT — https://collider.com/russell-crowe-master-and-commander-disney-plus-war-thriller/
 
-One of the most important science fiction novels of the 20th century is finally coming to the small screen. The novel that birthed the cyberpunk genre, is coming to Apple TV, and it won't be long before we can meet Callum Turner 's Case and the high-tech world he inhabits. The series will debut on Apple TV next month.
+Russell Crowe has been in a lot over the years, or more accurately, over the decades now. Romper Stomper is the role that first got him some attention, and that was way back in 1992, but much more recognition followed with L.A. Confidential half a decade later. And then a few years on from that, Crowe was the unequivocal lead of Gladiator , which is a great movie overall and also one that won Crowe an Oscar. The momentum was maintained for a while post-2000, as 2003’s Master and Commander: The Far Side of the World shows, with this one potentially scratching a similar itch as Gladiator .
 
-### Nearly 30 Years Later, Will Smith’s Beloved Sci-Fi Franchise Is Coming to Netflix
-Sat, 26 Dec 2026 10:45:12 GMT — https://collider.com/men-in-black-franchise-streaming-update/
+### 6 Elite Sci-Fi Books That Have Defined the 2020s
+Sat, 26 Dec 2026 17:36:12 GMT — https://collider.com/sci-fi-books-defined-the-2020s/
 
-Here come the Men in Black ...to a new streaming home. The long-running science fiction action comedy franchise is headed to Netlfix in the new year. As whispers of a fifth film bounce around Hollywood, you can catch up with the first four films of the series that began back in the summer of 1997.
+If the 2020s have proved anything, it's that sci-fi no longer feels like a distant projection of what might happen but rather a diagnostic of the world we're already living in. The genre's recent masterpieces have been shaped by a decade of global pandemics, accelerating climate anxiety, rampant disinformation, and rapid leaps in AI.
 
-### Titus Welliver’s Harry Bosch Officially Returns in 2 Months With Another Michael Connelly Adaptation
-Sat, 26 Dec 2026 10:30:12 GMT — https://collider.com/titus-welliver-bosch-return-ballard-season-2-the-waiting-february-2027/
+### Green Lantern Is Getting a Very Dark Sci-Fi Reinvention in January
+Sat, 26 Dec 2026 17:30:12 GMT — https://collider.com/green-lantern-doomed-cosmos-dc-elseworlds-release-date/
 
-Considering how thoroughly miserable we were when Prime Video decided to bring Bosch: Legacy to an end after just three seasons, we're rather enjoying the prospect of getting two Harry Bosches for the price of one in February. We'll be heading back to Los Angeles in 1992 next month to meet Cameron Monaghan 's considerably younger version of Michael Connelly 's beloved detective in Bosch: Start of Watch . And once we've finished watching Monaghan learning how to be a police officer, it'll be time to check in with an old friend.
+In Green Lantern : Doomed Cosmos , Hal Jordan owes his life to the people he used to fight. He was a soldier for the Empire of Humanity until Oliver Queen, the man he fought beside, betrayed him and left him for dead on an alien world. The Green Lantern Corps found him there. By the time Hal is back on his feet, he’s had to reckon with what he was taught about the war and decide what to do with the people who gave him a second chance .
 
-### 8 Netflix Crime Series That Are Masterclasses in Suspense
-Sat, 26 Dec 2026 10:18:12 GMT — https://collider.com/netflix-crime-shows-masterclass-suspense/
+### The 10 Best-Loved Psychological Thrillers of All Time, Ranked
+Sat, 26 Dec 2026 17:18:12 GMT — https://collider.com/best-loved-psychological-thrillers-all-time-ranked/
 
-Netflix has transformed the streaming ecosystem with shows that are ready to binge immediately, disrupting the weekly release model that had existed on the small screen since its inception. While there are disadvantages to this approach, as it is often that streaming creatives forget the fundamental approach of serialized narrative storytelling, there is also something to be said about a Netflix series that can withhold the same amount of dramatic tension from beginning to end.
+Most scary movies give you a monster to run from. Psychological thrillers do something much sneakier. They make you doubt what you're seeing. You start trusting a character and then you're not so sure. You think you've figured out the twist and then the floor drops out from under you.
 
-### Prime Video’s Fallout Officially Returns on January 13 With New Spin-Off Release
-Sat, 26 Dec 2026 10:15:12 GMT — https://collider.com/prime-video-fallout-reality-show-release-date-january-2027/
+### Tom Cruise’s ‘Digger’ Officially Sets Digital Release Date
+Sat, 26 Dec 2026 17:15:12 GMT — https://collider.com/tom-cruise-digger-digital-release-date/
 
-Prime Video has debuted dozens of successful movies and shows in the last few years, but there’s one sci-fi series standing tall above the rest that’s set to return in the new year with its third season. We’re talking, of course, about Fallout , the hit video game adaptation starring Walton Goggins and Ella Purnell that premiered its first season in 2024 before releasing its sophomore outing at the end of 2025, which bled into the early days of 2026. The show is not based on a specific game, but instead adds to the existing canon with a new story designed to fit between the cracks of other Fallout games. Prime Video was so sure that the second season of Fallout was going to be a hit that the series was renewed for Season 3 months before the Season 2 premiere.
+One of the biggest tentpoles of 2026 is finally coming to the PVOD market, months after its theatrical run was cut short because of poor box-office results. The movie in question, Digger , aimed to replicate the success of last year's fellow auteur-driven title One Battle After Another . While that movie wasn't exactly a blockbuster, it recouped its reported budget in theaters and went on to win the coveted Best Picture honor at the Oscars. The reviews for Digger were far more divisive, leaving its Academy Awards prospects uncertain.
 
-### Netflix Officially Removes Hitchcock’s ‘Psycho’ and Both Sequels in 2027
-Sat, 26 Dec 2026 10:00:12 GMT — https://collider.com/psycho-sequels-leaving-netflix-january-2027/
+### HBO’s New ‘Harry Potter’ Golden Trio Officially Gets the Funko Pop! Treatment
+Sat, 26 Dec 2026 17:00:12 GMT — https://collider.com/harry-potter-hbo-series-funko-pop-harry-ron-hermione-first-look/
 
-One of the greatest horror thrillers of all time is leaving its current streaming home soon. Psycho , the 1960 Alfred Hitchcock thriller that brought a new level of visceral terror to movie theaters, is set to depart Netflix. You've got until the end of the month to see not only Psycho but its first two sequels before they check out of the Bates Motel.
+Now, far be it from us to tell the good folks over at Funko how to do their jobs, but we do have one very small complaint about the latest additions to their Harry Potter collection. If you're going to give Harry his owl, then surely it's only fair that Ron Weasley gets to bring his rat along with him, too? The poor kid has already had to put up with the fact that his new best friend can afford to buy the entire contents of the trolley on the Hogwarts Express while he's sitting there with a pile of corned beef sandwiches. And he doesn't even like corned beef.
 
-### ‘Abbott Elementary’ Season 6 Officially Returns This January
-Sat, 26 Dec 2026 09:30:12 GMT — https://collider.com/abbott-elementary-season-6-return-january-2027/
+### Magneto Seeks Revenge on Doctor Doom in New Marvel Release
+Sat, 26 Dec 2026 17:00:12 GMT — https://collider.com/marvel-challenges-of-doom-magneto-one-shot-release-date/
 
-It's been a milestone year for Abbott Elementary . ABC's school-set sitcom hit a triple-digit episode count earlier this year, and the show's now taking a much-deserved break over the holidays. However, the crew at Philadelphia's most-loved elementary school will return in the New Year, and you won't have to wait long to go back to school.
+Doctor Doom likes to be the best-prepared person in the room, and he usually has the armor to show for it. That’s part of what makes his next opponent such a good choice . A suit that can keep most of Marvel’s heroes at arm’s length looks a lot less reassuring across from someone who can move metal without touching it. And Victor von Doom is exactly the sort of man who would take it personally if someone made him think twice about what he wears into a fight .
 
