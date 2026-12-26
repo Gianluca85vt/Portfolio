@@ -36,6 +36,11 @@ heard nothing back.
 
 ## The cheap half of a builder game
 
+<figure>
+  <img src="/img/blog/xqc-ai-clone-basement-to-the-sky/shot-02.jpg" loading="lazy" width="1440" height="810" alt="" />
+  <figcaption>Orange3000K / Pretty Soon, via the official Steam page</figcaption>
+</figure>
+
 What a session like that produces is a flight toy, and a flight toy is the part
 of a rocket game an engine mostly hands you. You need a mass, a thrust value
 over time, some approximation of drag, a collider, and a camera that keeps the
