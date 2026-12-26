@@ -1,0 +1,17 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1200 900" width="1200" height="900" role="img" aria-label="Open-IOV: four VMs on one GeForce">
+  <defs>
+    <linearGradient id="bg" x1="0" y1="0" x2="0.65" y2="1">
+      <stop offset="0" stop-color="#18011F"/>
+      <stop offset="0.55" stop-color="#1C1036"/>
+      <stop offset="1" stop-color="#2E6F8E"/>
+    </linearGradient>
+  </defs>
+  <rect width="1200" height="900" fill="url(#bg)"/>
+  <text x="80" y="150" fill="#8FD0E8" font-family="Helvetica,Arial,sans-serif" font-size="30" letter-spacing="7">OPEN-IOV vGSP 1.0.9</text>
+  <text x="80" y="330" fill="#FFFFFF" font-family="Helvetica,Arial,sans-serif" font-size="210" font-weight="700">3.87x</text>
+  <text x="80" y="400" fill="#D9E8F2" font-family="Helvetica,Arial,sans-serif" font-size="40">compute across four guests, one RTX 4090</text>
+  <rect x="80" y="450" width="420" height="3" fill="#2E6F8E"/>
+  <text x="80" y="520" fill="#FFFFFF" font-family="Helvetica,Arial,sans-serif" font-size="46" font-weight="700">16.1 ms</text>
+  <text x="80" y="570" fill="#9FB4C4" font-family="Helvetica,Arial,sans-serif" font-size="34">frame-time deviation on a 34 ms median</text>
+  <text x="80" y="700" fill="#7E93A4" font-family="Helvetica,Arial,sans-serif" font-size="26">Refused for the mainline kernel, 24 December 2026</text>
+</svg>
