@@ -1,0 +1,21 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1200 900" width="1200" height="900" role="img" aria-label="Gran Turismo anniversary card: the tagline broke">
+  <defs>
+    <linearGradient id="bg" x1="0" y1="0" x2="0.8" y2="1">
+      <stop offset="0" stop-color="#18011F"/>
+      <stop offset="0.58" stop-color="#4A0B2A"/>
+      <stop offset="1" stop-color="#D6294E"/>
+    </linearGradient>
+  </defs>
+  <rect width="1200" height="900" fill="url(#bg)"/>
+  <g font-family="Helvetica, Arial, sans-serif" fill="#ffffff">
+    <text x="80" y="130" font-size="26" letter-spacing="6" opacity="0.72">GRAN TURISMO · 29 YEARS</text>
+    <text x="80" y="296" font-size="190" font-weight="700" letter-spacing="-6">12-point type</text>
+    <text x="80" y="428" font-size="112" font-weight="700" letter-spacing="-3">is where it broke</text>
+    <text x="80" y="508" font-size="34" opacity="0.88">The wordmarks survived. The Real Driving Simulator</text>
+    <text x="80" y="556" font-size="34" opacity="0.88">came back as characters that are not words.</text>
+    <g opacity="0.5">
+      <rect x="80" y="600" width="300" height="3" fill="#ffffff"/>
+    </g>
+    <text x="80" y="668" font-size="25" opacity="0.6" letter-spacing="1">THE ORIGINAL FILE WAS MISSING</text>
+  </g>
+</svg>
