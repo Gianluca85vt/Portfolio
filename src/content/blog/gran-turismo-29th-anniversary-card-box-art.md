@@ -3,7 +3,7 @@ title: "Gran Turismo's AI image and the lost art file"
 date: 2026-12-26
 category: Games
 excerpt: "Yamauchi's 29th anniversary post had garbled box-art text, and his explanation names the hole every pipeline has: the original file was missing."
-cover: /img/blog/gran-turismo-29th-anniversary-card-box-art/cover.svg
+cover: /img/blog/gran-turismo-29th-anniversary-card-box-art/shot-01.jpg
 sources:
   - outlet: Push Square
     url: https://www.pushsquare.com/news/2026/12/i-recreated-it-gran-turismo-creator-under-fire-for-ai-slop-anniversary-post
@@ -40,6 +40,11 @@ artefacts rather than a statement. The artefacts are fairly conclusive. But it
 is worth being precise about which part is reported and which part is inferred.
 
 ## Why the tagline was always going to be the thing that broke
+
+<figure>
+  <img src="/img/blog/gran-turismo-29th-anniversary-card-box-art/shot-01.jpg" loading="lazy" width="1440" height="810" alt="" />
+  <figcaption>Kazunori Yamauchi, photograph via Wikimedia Commons</figcaption>
+</figure>
 
 A diffusion model has no glyph model. It has never been told that a letter is a
 discrete symbol drawn from a finite set; it learned letterforms the way it
