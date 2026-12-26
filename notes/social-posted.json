@@ -2064,5 +2064,10 @@
     "at": "2026-12-25T19:19:25.586Z",
     "facebookError": "1098893486828059/feed -> HTTP 400 Error validating access token: The session has been invalidated because the user changed their password or Facebook has changed the session for security reasons.",
     "bluesky": "at://did:plc:jphedra6dqvi3ylpnenvbsch/app.bsky.feed.post/3n5jctxgx2424"
+  },
+  "gran-turismo-29th-anniversary-card-box-art": {
+    "at": "2026-12-26T11:28:01.167Z",
+    "facebookError": "1098893486828059/feed -> HTTP 400 Error validating access token: The session has been invalidated because the user changed their password or Facebook has changed the session for security reasons.",
+    "bluesky": "at://did:plc:jphedra6dqvi3ylpnenvbsch/app.bsky.feed.post/3n5kyxwrmpo2p"
   }
 }
