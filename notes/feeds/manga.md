@@ -1,6 +1,26 @@
-# Manga — harvested 2026-12-27T11:26:42.458Z
+# Manga — harvested 2026-12-27T18:35:16.667Z
 
 ## Anime News Network
+
+### Even the Student Council Has Its Holes! Anime Gets Console Game by Entergram
+Sun, 27 Dec 2026 12:15:25 -0500 — https://www.animenewsnetwork.com/news/2026-12-27/even-the-student-council-has-its-holes-anime-gets-console-game-by-entergram/.245262
+
+Series ended with 12th episode on Saturday
+
+### Spirit Circle TV Anime Unveils More Cast, Ending Theme Song Artist
+Sun, 27 Dec 2026 12:04:18 -0500 — https://www.animenewsnetwork.com/news/2026-12-27/spirit-circle-tv-anime-unveils-more-cast-ending-theme-song-artist/.245267
+
+Susumu Chiba, Yōji Ueda, Sachiko Kojima, Fūka Izumi, Nobutoshi Canna join cast
+
+### The Remarried Empress Live-Action Series Season 1 Review
+Sun, 27 Dec 2026 12:00:00 -0500 — https://www.animenewsnetwork.com/review/the-remarried-empress/live-action-series-season-1/.244370
+
+Whether you see <i>The Remarried Empress</i> as the flip side of fairy tales or as the embodiment of Ava Max’s song "Kings and Queens," this is a stellar adaptation.
+
+### Charisma TV Anime Streams Main Promotional Video
+Sun, 27 Dec 2026 11:53:59 -0500 — https://www.animenewsnetwork.com/news/2026-12-27/charisma-tv-anime-streams-main-promotional-video/.245263
+
+Series debuts on January 7
 
 ### Millennium Family Anime's 1st Promo Video Unveils More Staff, April 2027 Debut
 Sun, 27 Dec 2026 04:01:37 -0500 — https://www.animenewsnetwork.com/news/2026-12-27/millennium-family-anime-1st-promo-video-unveils-more-staff-april-2027-debut/.245250
@@ -42,31 +62,31 @@ Sat, 26 Dec 2026 11:00:00 -0500 — https://www.animenewsnetwork.com/interest/20
 
 Featuring <i>Demon Slayer, Kaiju No. 8, Shangri-La Frontier, Monster Hunter Wilds, Mission: Yozakura Family, Akira Failing in Love, Gachiakuta, Solo Leveling,</i> Hitoshi Ariga, Tatsunoko, & more!
 
-### Black Clover Anime Gets 'Final Season'
-Sat, 26 Dec 2026 10:14:27 -0500 — https://www.animenewsnetwork.com/news/2026-12-26/black-clover-anime-gets-final-season/.245241
-
-Announced after season 2's finale
-
-### Merry Christmas 2026 From Around the Anime World, Part VI
-Sat, 26 Dec 2026 09:56:27 -0500 — https://www.animenewsnetwork.com/interest/2026-12-26/merry-christmas-2026-from-around-the-anime-world-part-vi/.245235
-
-Featuring Mamoru Oshii, <i>Chainsaw Man, Frieren</i>, PlayStation, <i>Cardcaptor Sakura, Girls Band Cry, That Time I Got Reincarnated as a Slime, Skip and Loafer,</i> Kodansha, TMS Entertainment, ONE, & more!
-
-### A Tale of the Secret Saint Anime Gets 2nd Season
-Sat, 26 Dec 2026 09:13:19 -0500 — https://www.animenewsnetwork.com/news/2026-12-26/a-tale-of-the-secret-saint-anime-gets-2nd-season/.245238
-
-Event also announced for July 11
-
-### Cosmic Princess Kaguya! Film's Spinoff Manga Gets Anime
-Sat, 26 Dec 2026 09:04:52 -0500 — https://www.animenewsnetwork.com/news/2026-12-26/cosmic-princess-kaguya-film-spinoff-manga-gets-anime/.245237
-
-Staff reunites for gourmet comedy set 10 years after film
-
 ## Crunchyroll News
 
 _Nothing in the last 48 hours._
 
 ## Anime Corner
+
+### Sakamoto Days Season 2 Reveals Episode 1 Preview, Christmas Visual and Audio Drama
+Sun, 27 Dec 2026 18:16:18 GMT — https://animecorner.me/sakamoto-days-season-2-episode-1-preview/
+
+Sakamoto and Shin go undercover at the JCC in the first episode preview of Sakamoto Days Season 2, premiering January 18.
+
+### Voice Actress Akari Kito Drew Key Animation of Her Own Character in Bride of the Barrier Master
+Sun, 27 Dec 2026 17:58:02 GMT — https://animecorner.me/akari-kito-second-key-animation-bride-of-the-barrier-master/
+
+Akari Kito voices Hana Ichise in Bride of the Barrier Master and also drew key animation of her for the anime, a first for the voice actress.
+
+### Even the Student Council Has Its Holes! Announces Console Game After Anime Finale
+Sun, 27 Dec 2026 17:50:38 GMT — https://animecorner.me/even-the-student-council-has-its-holes-console-game/
+
+Even the Student Council Has Its Holes! is getting a console game from Entergram, announced right after the anime's 12th and final episode.
+
+### Winter 2027 Most Anticipated Anime Rankings
+Sun, 27 Dec 2026 13:30:00 GMT — https://animecorner.me/winter-2027-most-anticipated-anime-rankings/
+
+The Guy She Was Interested in Wasn't a Guy at All tops the Winter 2027 most anticipated anime rankings, ahead of Mashle and Sakamoto Days.
 
 ### Millennium Family Anime Reveals First Trailer, April 2027 Premiere
 Sun, 27 Dec 2026 09:54:10 GMT — https://animecorner.me/millennium-family-first-trailer-april-2027-premiere/
@@ -108,27 +128,22 @@ Sat, 26 Dec 2026 13:38:24 GMT — https://animecorner.me/cosmic-princess-kaguya-
 
 Cosmic Princess Kaguya spin-off manga Cho Kaguya Meshi is getting an anime, with the film's production team returning to make it.
 
-### Mobile Suit Gundam RG XARX-ZERO Reveals Second Trailer, New Cast and Mobile Suits Ahead of April 2027 Premiere
-Sat, 26 Dec 2026 13:07:44 GMT — https://animecorner.me/gundam-rg-xarx-zero-second-trailer-new-cast/
-
-Mobile Suit Gundam RG XARX-ZERO's second trailer adds Yuichi Nakamura, Ayane Sakura and Yui Ishikawa ahead of the anime's April 2027 premiere.
-
-### Gundam-Con 2027 to Stream 3 Stages Worldwide With Live English Interpretation, Including XARX-ZERO and SEED FREEDOM ZERO
-Sat, 26 Dec 2026 12:18:27 GMT — https://animecorner.me/gundam-con-2027-english-livestream-schedule/
-
-Gundam-Con 2027 will stream three stages in North America with live English interpretation, starting January 8 with the opening conference.
-
-### The Vermilion Mask Celebrates First Cour Finale With New Illustration and Creator Comments Ahead of April Return
-Sat, 26 Dec 2026 10:58:15 GMT — https://animecorner.me/the-vermilion-mask-first-cour-finale-illustration-april-2027-return/
-
-The Vermilion Mask marks the end of its first cour with a new illustration and creator comments. The second cour premieres in April 2027.
-
-### Blue Box Season 2 Finale Preview Teases Valentine's Day for Taiki and Chinatsu
-Sat, 26 Dec 2026 08:33:15 GMT — https://animecorner.me/blue-box-season-2-finale-episode-37-preview/
-
-Blue Box Season 2 ends on December 27. The Episode 37 preview, images and synopsis tease Valentine's Day for Taiki and Chinatsu.
-
 ## MyAnimeList News
+
+### Light Novel Nigashita Sakana wa Ookikatta ga Tsuriageta Sakana ga Ookisugita Ken Concludes with 8th Volume
+Sun, 27 Dec 2026 08:20:35 -0800 — https://myanimelist.net/news/75102017?_location=rss
+
+The official X account for author Mayo Momoyo announced on Thursday that the Nigashita Sakana wa Ookikatta ga Tsuriageta Sakana ga Ookisugita Ken (Always a Catch!) light novel series will end with its eighth volume, scheduled to be released on January 7. Momoyo originally penned the fantasy romance series as a short story on the Shousetsuka ni Narou website in October 2020, before launching a sequel series in December 2020. Square Enix began publishing the light novel under their SQEX Novel impr...
+
+### Hataraku Maou-sama! Author Begins New Light Novel
+Sun, 27 Dec 2026 05:56:29 -0800 — https://myanimelist.net/news/75101568?_location=rss
+
+Publishing company Kadokawa announced on November 5 that Satoshi Wagahara, author of the Hataraku Maou-sama! (The Devil Is a Part-Timer!) light novel, will launch a new light novel titled Maigo-senpai to Isekai de Shitai Koto: Isekai Tansaku-bu Katsudou Kiroku, with illustration by Mashiro Kta. The first volume will publish under the Dengeki Bunko imprint on January 8, 2027. Wagahara originally began penning the Hataraku Maou-sama! (The Devil Is a Part-Timer!) light novel as a novel submission u...
+
+### Additional Cast for Spirit Circle Announced
+Sun, 27 Dec 2026 04:21:31 -0800 — https://myanimelist.net/news/75101386?_location=rss
+
+The official website for the television anime adaptation of Satoshi Mizukami s Spirit Circle manga announced additional cast on Sunday. The anime premiered with its first seven episodes airing consecutively as a three-hour special on Tokyo MX on Sunday at 6 p.m., followed by broadcasts on BS12, Sun TV, and other stations. The 18-episode series will continue airing and streaming weekly from episode 8 onward, beginning January 8 at 11.30 p.m. Cast Azuma-sensei: Susumu Chiba (Chiyu Mahou no Ma...
 
 ### Odoru Sennen Kazoku Reveals Additional Staff, First Promo, Spring 2027 Premiere
 Sun, 27 Dec 2026 01:27:32 -0800 — https://myanimelist.net/news/75101074?_location=rss
@@ -164,16 +179,6 @@ The Tsukuyomi Kansha-sai: Mecha Uma Pancake Party online event announced that an
 Sat, 26 Dec 2026 04:50:18 -0800 — https://myanimelist.net/news/75097102?_location=rss
 
 The Gunchan Year-End Special 2026 livestream event revealed additional cast and second promotional video for the Kidou Senshi Gundam RG: XARX-ZERO (Mobile Suit Gundam RG: XARX-ZERO) television anime on Saturday. The anime is scheduled to premiere on Fuji TV network in April 2027. Cast Axel Chakil: Yuuichi Nakamura (Koukaku Kidoutai (TV)) Lily Frendly: Ayane Sakura (Gnosia) Thea Relativ: Yui Ishikawa (Kidou Senshi Gundam: GQuuuuuuX) Kenji Kamiyama (Koukaku Kidoutai: Stand Alone Complex) is direct...
-
-### Hotaru no Yomeiri Season 2 Announced for 2027
-Fri, 25 Dec 2026 07:30:34 -0800 — https://myanimelist.net/news/75094328?_location=rss
-
-The 12th and final episode of Hotaru no Yomeiri (Firefly Wedding) ended with an announcement on Saturday that a second season is in production. The official website also revealed the returning main cast, staff, a teaser visual (pictured), and an announcement promotional video. The second season is scheduled to premiere on Fuji TV network in 2027. Voice actors Lynn (Bukiyou na Senpai.) and Kouki Uchiyama (Horimiya) are starring as Satoko Kirigaya and Shinpei Gotou, respectively. Staff Director: T...
-
-### Light Novel Shibou Yuugi de Meshi wo Kuu. Concludes with 11th Volume
-Fri, 25 Dec 2026 04:12:17 -0800 — https://myanimelist.net/news/75093902?_location=rss
-
-Yuushi Ukai s Shibou Yuugi de Meshi wo Kuu. (Playing Death Games to Put Food on the Table) light novel ended its main story with 11th volume on Friday. Ukai began penning the action suspense novel under the MF Bunko J imprint with illustrations by Necometal in November 2022. Kadokawa published the tenth volume on June 25. Monthly Comp Ace began serializing a manga adaptation by Banzai Kotobuki Daienkai in April 2023. Kadokawa released the sixth volume on July 23. Yen Press licensed the ligh...
 
 ## Otaku USA
 
