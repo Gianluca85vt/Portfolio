@@ -17,7 +17,6 @@ artistView:
   misses:
     - "Scope: offline modes and local split-screen only, and Jak X was a game people played against each other. The missing netcode is most of the reason to go back to it."
     - "Provenance: nothing ships without your own disc image, so the thing is unplayable for anyone who sold their PS2 copy — correct legally, awkward as preservation."
-draft: true
 ---
 
 *PC Gamer is so far the only outlet carrying this. Everything else below comes from the project's own release notes and policy files, which I read directly.*
