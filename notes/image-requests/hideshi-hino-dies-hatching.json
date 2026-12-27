@@ -1,9 +1,0 @@
-{
-  "slug": "hideshi-hino-dies-hatching",
-  "urls": [
-    "https://commons.wikimedia.org/wiki/Special:FilePath/TT061125D_Hideshi_Hino.jpg"
-  ],
-  "credit": "Hideshi Hino in 2006, via Wikimedia Commons",
-  "comparison": false,
-  "note": "Only candidate found. The filename comes from the photo in the English Wikipedia infobox, captioned 'Hino in 2006'. I could not open Commons from the writer environment (host blocked) to confirm the exact filename or the licence, so please verify the licence before this ships. If the fetch 404s or the licence is not free, no real photograph was found for this piece and the SVG fallback is all there is."
-}

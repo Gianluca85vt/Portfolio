@@ -50,6 +50,11 @@ pulp horror monthlies he ended up defining.
 
 ## The mismatch is the mechanism
 
+<figure>
+  <img src="/img/blog/hideshi-hino-dies-hatching/shot-01.jpg" loading="lazy" width="1440" height="810" alt="" />
+  <figcaption>Hideshi Hino in 2006, via Wikimedia Commons</figcaption>
+</figure>
+
 Current practice says keep your detail density consistent. Texel density gets
 measured across an asset; if the face is at one resolution and the coat beside
 it is at four times that, a reviewer finds the seam before the audience does,
