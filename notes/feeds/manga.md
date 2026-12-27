@@ -1,6 +1,31 @@
-# Manga — harvested 2026-12-26T18:22:43.771Z
+# Manga — harvested 2026-12-27T11:26:42.458Z
 
 ## Anime News Network
+
+### Millennium Family Anime's 1st Promo Video Unveils More Staff, April 2027 Debut
+Sun, 27 Dec 2026 04:01:37 -0500 — https://www.animenewsnetwork.com/news/2026-12-27/millennium-family-anime-1st-promo-video-unveils-more-staff-april-2027-debut/.245250
+
+Rikuya Yasuda, Katsuyuki Konishi, Lynn, more star in anime
+
+### Blue Box Anime Gets 3rd Season, Confirms 2 New Cast Members
+Sun, 27 Dec 2026 03:50:02 -0500 — https://www.animenewsnetwork.com/news/2026-12-27/blue-box-anime-gets-3rd-season-confirms-2-new-cast-members/.245260
+
+Yūsuke Kobayashi, Konomi Kohara performed in season 2 finale on Sunday
+
+### Merry Christmas 2026 From Around the Anime World, Part X
+Sat, 26 Dec 2026 15:30:00 -0500 — https://www.animenewsnetwork.com/interest/2026-12-26/merry-christmas-2026-from-around-the-anime-world-part-x/.245245
+
+Featuring <i>Witch Hat Atelier, DAN DA DAN, Pragmata, Kingdom, Dragon Quest</i>, Tadatoshi Fujimaki, Jōji Nakata, The Beloved Incompetent Stepmom, Happy Kanako's Killer Life, Tama & Friends: Uchi no Tama Shirimasen ka?, & more!
+
+### Merry Christmas 2026 From Around the Anime World, Part IX
+Sat, 26 Dec 2026 14:30:00 -0500 — https://www.animenewsnetwork.com/interest/2026-12-26/merry-christmas-2026-from-around-the-anime-world-part-ix/.245242
+
+Featuring <i>Dragon Ball, Naruto, Digimon, Danmachi, Mega Man</i>, Yui Ogura, <i>MARRIAGETOXIN, Where is the Elf Teacher's Toilet?, Fatal Fury: City of the Wolves,</i> Hikaru Iida, & more!
+
+### Horror Manga Creator Hideshi Hino Dies at 80
+Sat, 26 Dec 2026 13:47:33 -0500 — https://www.animenewsnetwork.com/news/2026-12-26/horror-manga-creator-hideshi-hino-dies-at-80/.245246
+
+Creator of <cite>Panorama of Hell, Red Snake, The Town of Pigs</cite> manga was diagnosed with pancreatic cancer
 
 ### Nia Liston: The Merciless Maiden Volumes 9-11 Light Novel Review
 Sat, 26 Dec 2026 12:00:00 -0500 — https://www.animenewsnetwork.com/review/nia-liston/the-merciless-maiden/volumes-9-11/.244799
@@ -37,36 +62,26 @@ Sat, 26 Dec 2026 09:04:52 -0500 — https://www.animenewsnetwork.com/news/2026-1
 
 Staff reunites for gourmet comedy set 10 years after film
 
-### Gundam RG XARX-ZERO Anime's New Trailer Unveils More Cast, Mobile Suits
-Sat, 26 Dec 2026 08:35:59 -0500 — https://www.animenewsnetwork.com/news/2026-12-26/gundam-rg-xarx-zero-anime-new-trailer-unveils-more-cast-mobile-suits/.245213
-
-Yūichi Nakamura, Ayane Sakura, Yui Ishikawa join cast; January's Gundam-Con to stream 3 events in English
-
-### Seven Seas Licenses A Big Rabbit Has Taken a Liking to Me?! Manga, 17 More Titles
-Fri, 25 Dec 2026 16:55:34 -0500 — https://www.animenewsnetwork.com/news/2026-12-25/seven-seas-licenses-a-big-rabbit-has-taken-a-liking-to-me-manga-17-more-titles/.244636
-
-Volume 1 ships in November 2027
-
-### Merry Christmas 2026 From Around the Anime World, Part V
-Fri, 25 Dec 2026 14:00:00 -0500 — https://www.animenewsnetwork.com/interest/2026-12-25/merry-christmas-2026-from-around-the-anime-world-part-v/.245228
-
-Featuring Makoto Shinkai, <i>Precure, Cosmic Princess Kaguya!, Starship Troopers, Goodbye, Lara,</i> Mappa, <i>Chibi Maruko-chan, I Made Friends with the Second Prettiest Girl in My Class, Chainsmoker Cat, Now That We Draw, Expelled from Paradise</i>, & more!
-
-### Merry Christmas 2026 From Around the Anime World, Part IV
-Fri, 25 Dec 2026 13:00:00 -0500 — https://www.animenewsnetwork.com/interest/2026-12-25/merry-christmas-2026-from-around-the-anime-world-part-iv/.245227
-
-Featuring <i>Re:ZERO, Dr. Stone, RuriDragon,</i> Hatsune Miku, <i>Rascal Does Not Dream of Bunny Girl Senpai,</i> Kizuna Ai, <i>Chibi Maruko-chan, Saiki K.,</i> Kagami Yoshimizu, <i>Is the order a rabbit?, The Angel Next Door Spoils Me Rotten,</i> & more!
-
-### Merry Christmas 2026 From Around the Anime World, Part III
-Fri, 25 Dec 2026 12:15:00 -0500 — https://www.animenewsnetwork.com/interest/2026-12-25/merry-christmas-2026-from-around-the-anime-world-part-iii/.245225
-
-Featuring <i>Oshi no Ko, Detective Conan, Rent-A-Girlfriend, Doraemon,</i> Yuki Kaji, Yuki Midorikawa, BABYMETAL, <i>Alya Sometimes Hides Her Feelings in Russian, Even the Student Council Has Its Holes!, Toilet-Bound Hanako-kun)</i> & more!
-
 ## Crunchyroll News
 
 _Nothing in the last 48 hours._
 
 ## Anime Corner
+
+### Millennium Family Anime Reveals First Trailer, April 2027 Premiere
+Sun, 27 Dec 2026 09:54:10 GMT — https://animecorner.me/millennium-family-first-trailer-april-2027-premiere/
+
+The Millennium Family anime premieres in April 2027 on TBS and BS11. Watch the first trailer and see the cast playing the seven immortal Benfield siblings.
+
+### Blue Box Season 3 Announced With Trailer, Visual and New Cast
+Sun, 27 Dec 2026 08:15:04 GMT — https://animecorner.me/blue-box-season-3-announced/
+
+Blue Box Season 3 was announced with a special trailer and visual following the Season 2 finale. Yusuke Kobayashi and Konomi Kohara join the cast.
+
+### Witch Hat Atelier Kitchen & the Magic of Cooking
+Sun, 27 Dec 2026 04:20:47 GMT — https://animecorner.me/witch-hat-atelier-kitchen-the-magic-of-cooking/
+
+I picked up most of my hobbies from anime/manga. That makes me intimately aware&hellip;
 
 ### What Chapter Does Black Clover Season 2 End On? Where to Start the Manga After the Anime
 Sat, 26 Dec 2026 17:33:41 GMT — https://animecorner.me/black-clover-season-2-ending-chapter-where-to-continue-manga/
@@ -113,22 +128,17 @@ Sat, 26 Dec 2026 08:33:15 GMT — https://animecorner.me/blue-box-season-2-final
 
 Blue Box Season 2 ends on December 27. The Episode 37 preview, images and synopsis tease Valentine's Day for Taiki and Chinatsu.
 
-### AnimeJapan 2027: Vote for the Manga You Want Animated Next, All 48 Nominees Revealed
-Sat, 26 Dec 2026 08:00:39 GMT — https://animecorner.me/animejapan-2027-manga-poll-how-to-vote-and-all-48-nominees/
-
-AnimeJapan’s 10th Manga We Want to See Animated poll features 48 nominees, including Centuria and WITCHRIV. Voting runs through January 30.
-
-### Detective Conan Movie 30 Teaser Features Late Ran Voice Actress Wakana Yamazaki
-Sat, 26 Dec 2026 07:32:31 GMT — https://animecorner.me/detective-conan-30th-movie-futari-no-sherlock-teaser-april-2027/
-
-Detective Conan’s 30th movie teaser features the voice of the late Wakana Yamazaki as Ran. It opens in Japan on April 16, 2027.
-
-### Kagurabachi Anime Shares Jump Festa 2027 Stage Highlights, Cast Comments and World Tour Finale Details
-Fri, 25 Dec 2026 23:12:07 GMT — https://animecorner.me/kagurabachi-anime-jump-festa-2027-stage-highlights-cast-comments-world-tour-finale/
-
-Kagurabachi's Jump Festa 2027 stage report covers the cast's live performance, Junichi Suwabe's surprise appearance and full comments.
-
 ## MyAnimeList News
+
+### Odoru Sennen Kazoku Reveals Additional Staff, First Promo, Spring 2027 Premiere
+Sun, 27 Dec 2026 01:27:32 -0800 — https://myanimelist.net/news/75101074?_location=rss
+
+The official website for the television anime adaptation of Akira Kazugai s Odoru Sennen Kazoku (Millennium Family) manga revealed additional staff and first promotional video on Sunday. The anime will premiere on 28 TBS-affiliated stations and BS11 in April 2027. Staff Color Design: Akiko Shibata (Choujun! Choujou-senpai) Art Director: Norifumi Nakamura (Ame to Kimi to) Director of Photography: Shinya Kanetake (Mizu Zokusei no Mahoutsukai) Editing: Mutsumi Takemiya (Witch Watch) Sound Dire...
+
+### Ao no Hako Season 3 Announced
+Sun, 27 Dec 2026 00:36:22 -0800 — https://myanimelist.net/news/75100974?_location=rss
+
+The 12th and final episode of Ao no Hako Season 2 (Blue Box Season 2) ended with an announcement of a third season on Sunday. The website also revealed additional cast pair and announcement visual (pictured), and promotional video. Voice actors Yuusuke Kobayashi (Tetsunabe no Jan!) and Konomi Kohara (Awajima Hyakkei) are joining the cast as Haruto Yusa and Akari Hyodo, respectively. Produced by Telecom Animation Film, the first season aired in 25 episodes in Fall 2024. The second season produced...
 
 ### Horror Manga Creator Hideshi Hino Dies at 80
 Sat, 26 Dec 2026 08:52:00 -0800 — https://myanimelist.net/news/75097842?_location=rss
@@ -165,16 +175,16 @@ Fri, 25 Dec 2026 04:12:17 -0800 — https://myanimelist.net/news/75093902?_locat
 
 Yuushi Ukai s Shibou Yuugi de Meshi wo Kuu. (Playing Death Games to Put Food on the Table) light novel ended its main story with 11th volume on Friday. Ukai began penning the action suspense novel under the MF Bunko J imprint with illustrations by Necometal in November 2022. Kadokawa published the tenth volume on June 25. Monthly Comp Ace began serializing a manga adaptation by Banzai Kotobuki Daienkai in April 2023. Kadokawa released the sixth volume on July 23. Yen Press licensed the ligh...
 
-### Manga Ninja to Koroshiya no Futarigurashi Concludes Serialization
-Thu, 24 Dec 2026 21:34:23 -0800 — https://myanimelist.net/news/75093239?_location=rss
-
-The February 2027 issue of monthly Comic Dengeki Daioh "g" magazine published the 60th and final chapter of Hundred Burger s Ninja to Koroshiya no Futarigurashi (A Ninja and an Assassin Under One Roof) manga on Friday, marking the end of its over six-year serialization. Hundred Burger began drawing the slice of life comedy manga in Comic Dengeki Daioh "g" magazine in February 2021. Kadokawa published the sixth volume in December 2025, with the seventh volume scheduled fo...
-
 ## Otaku USA
 
 _Nothing in the last 48 hours._
 
 ## Anime UK News
+
+### Engage Kiss Collector s Edition Review
+Sun, 27 Dec 2026 10:00:52 +0000 — https://animeuknews.net/2026/12/engage-kiss-collectors-edition-review-2/
+
+Sometimes a kiss is just a kiss, but for Shu Ogata, a kiss is the price of the deal he made with the devil for the sake of revenge.
 
 ### I’m Living with an Otaku NEET Kunoichi!? Complete Collection Review
 Sat, 26 Dec 2026 10:00:52 +0000 — https://animeuknews.net/2026/12/im-living-with-an-otaku-neet-kunoichi-complete-collection-review/

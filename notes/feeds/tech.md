@@ -1,16 +1,8 @@
-# Tech — harvested 2026-12-26T18:22:43.771Z
+# Tech — harvested 2026-12-27T11:26:42.458Z
 
 ## Ars Technica
 
-### My smoke alarm expired like a carton of milk—your holiday gadgets don’t have to
-Fri, 25 Dec 2026 11:00:28 +0000 — https://arstechnica.com/gadgets/2026/12/my-smoke-alarm-expired-like-a-carton-of-milk-your-holiday-gadgets-dont-have-to/
-
-This holiday season, many of us will buy electronics for the people we love. Before you do, let me tell you about my smoke alarm. In September, my smoke alarm announced through its speaker that it was about to expire. I had never thought about a smoke alarm perishing like a carton of milk. The alarm was a Google Nest Protect, and Google explains that its carbon monoxide sensor wears out . To meet certification standards, the whole device must be replaced 10 years after it was made. Google recommends a US$120 replacement. So, I took the alarm apart. Inside were two circuit boards with a processor and a wireless radio, a speaker, a smoke chamber, a battery tray and a sturdy plastic shell, all in working order. Only the carbon monoxide sensor had reached the end of its life. Read full article Comments ]]>
-
-### Celebrate nature s wild and wacky creatures with Animal Oddballs
-Thu, 24 Dec 2026 18:44:38 +0000 — https://arstechnica.com/science/2026/12/celebrate-natures-wild-and-wacky-creatures-with-animal-oddballs/
-
-One of the best animal documentaries last year was National Geographic's Underdogs . Narrated with hilarious irreverence by Ryan Reynolds—the anti-Richard Attenborough—the five-part series highlighted nature’s less cool and majestic creatures: the outcasts and benchwarmers, more noteworthy for their “unconventional hygiene choices” and “unsavory courtship rituals.” It was like The Suicide Squad or Thunderbolts* , except these creatures actually exist. Reynolds has teamed up again with National Geographic for a fun new docuseries, Animal Oddballs. It's not exactly a sequel to Underdogs , and it's shorter, with just three episodes. But it captures the same free spirit, striking the perfect balance between scientific revelation and accurate natural history, all delivered with Reynolds' trademark edgy comic tone. It's perfect fare for combatting that post-holiday malaise. "Of all the miracles we witnessed making Animal Oddballs , watching our whole family agree on what to watch might be the most impressive," Reynolds said in a statement. "It's literally the only time anyone listens to me." As before, the episodes organize the various oddball creatures according to themes: "Daringly Different," "Terrible Kids," and "Scrappy Eaters." The film crew spent over 700 days, across five continents, capturing the behavior of these very unusual creatures, employing underwater drones, motion-controlled robotics, and custom-built macro camera systems to do so. Read full article Comments ]]>
+_Nothing in the last 48 hours._
 
 ## The Verge
 
@@ -40,6 +32,21 @@ It was such a transparently bad idea to put Jensen Huang back in charge of Nvidi
 A VW ID. Polo electric automobile and a VW ID. Cross electric automobile inside an Autostadt Delivery Tower at the Volkswagen AG headquarters in Wolfsburg, Germany, on Friday, November 27th. | Photo: Bloomberg via Getty Images Volkswagen Group is in crisis right now. The German auto giant is reeling from a $6.5 billion quarterly loss - and facing an existential threat that money alone can't fix. Some have even questioned whether it will live to see its 90th anniversary next year. Given this is a corporation that breezed through Dieselgate and the $33.3 billion in penalties that came along with it, that's truly saying something. That regulatory debacle, stemming from the EPA's 2015 discovery that VW's diesel engines could detect regulatory emissions tests and run more cleanly to pass them, was surely expensive, but the fallout never broke VW's core business. This … Read the full story at The Verge. ]]>
 
 ## Tom's Hardware
+
+### Indie dev runs full neural path tracing at 60 FPS on an RTX 4070 — Neushade engine shades 3D scenes with tiny 10,000-weight neural networks
+Sun, 27 Dec 2026 11:20:00 +0000 — https://www.tomshardware.com/video-games/pc-gaming/indie-dev-runs-full-neural-path-tracing-at-60-fps-on-an-rtx-4070-neushade-engine-shades-3d-scenes-with-tiny-10-000-weight-neural-networks
+
+Using neural networks to speed up performance-intensive path tracing lighting in raytraced games, aka Radiance Cache, is still a fairly novel technique, first researched by Nvidia in early 2021 , with AMD following suit not too long after. No full game engines had integrated that optimization until now, when indie developer FrostPunchGames (FPG) demoed what appears to be its own take on the subject . The realistic-looking video shows an entire scene being rendered at a claimed 60 FPS on an RTX 4070 with full path-traced lighting, using the dev's Neushade renderer. The demo scene itself is the Bistro from Amazon Lumberyard, an environment previously used by Nvidia for showing off its path tracing SDKs. It contains both indoor and outdoor lighting, as well as numerous reflecting and refractive objects — combinations that are exceedingly slow to render using conventional techniques. At around 00:12, the video shows off refraction from wine bottles and glass that is darn convincing and not too dissimilar from real-life video if it wasn't for the relatively low polygon counts. Real-time Neural Path Tracing is in. This is Neushade.A game engine I'm building from scratch that strictly uses tiny neural networks to shade a 3D scene. Usually normal path tracing takes tens of seconds to generate one frame. This runs in real-time at 60fps on my RTX 4070. it supports everything a path tracer supports, from real refraction to path traced reflections. more info soon!!#gamedev #gamedevelopme
+
+### DOS95 operating system runs vintage DOS, Windows 3.1, and classic Mac applications natively on both old and modern PCs — custom 32-bit OS switches between BIOS and UEFI while needing just a 486DX2 and 32 MB of RAM
+Sun, 27 Dec 2026 11:00:00 +0000 — https://www.tomshardware.com/video-games/retro-gaming/dos95-operating-system-runs-vintage-dos-windows-and-mac-applications-natively-on-both-old-and-modern-pcs-custom-kernel-and-operating-system-comes-with-built-in-wine-and-executer-2000-needs-only-a-486dx2-and-32-mb-of-ram
+
+With subscription fatigue setting in plus AI-provoked hardware shortages, retrocomputing and physical media are hotter than ever, evidenced by the recent rise in CD and Blu-ray purchases . Running various pieces of vintage hardware and software simultaneously can be quite a chore, though, leading to efforts like Joel Lagage's DOS95 , a new OS offering to seamlessly run DOS, Windows, and vintage Mac software on old or new PCs with a mere 32 MB of RAM. According to the project page, the DOS95 kernel is a unique 32-bit affair that can run on both old and newer PCs, switching from BIOS to UEFI booting with the corresponding drivers as necessary. DOS and Windows applications should run directly on the CPU, while Mac PowerPC binaries are recompiled into x86 code on the fly via PowerCore and syn68k, to keep speed up. To accomplish this three-way compatibility, DOS95 includes Wine and Executor 2000 Pro running as services, along with copious amounts of API emulators, including QuickDraw 3D, RAVE, and Glide. The UI theme is reminiscent of Windows 2000, and supports IceWM themes — there are a handful built in, and users can import their own. The window system and basic user-facing functionality like Explorer and Control Panel are likewise custom work. The author seems to take pride in how light and efficient the kernel is, and says the mouse pointer and cursor are always responsive past the initial load. Likewise, the sound engine runs its own mixer and "has no gaps under load." The de
+
+### Save $400 on an RTX 5060 Ti 16GB prebuilt gaming PC – complete liquid-cooled Micro-ATX rig with 32GB DDR5, 1TB SSD and 20-Core Intel Core Ultra 7 260K
+Sat, 26 Dec 2026 20:00:00 +0000 — https://www.tomshardware.com/pc-components/save-usd400-on-an-rtx-5060-ti-16gb-prebuilt-gaming-pc-complete-liquid-cooled-micro-atx-rig-with-32gb-ddr5-1tb-ssd-and-20-core-intel-core-ultra-7-260k
+
+Looking for a new PC before the end of the year? Newegg has you covered with the ABS Kaze II Mini Aqua prebuilt gaming PC. With a solid $400 (17%) discount, you get this all-black Micro-ATX gaming PC with a powerful Nvidia RTX 5060 Ti 16GB video card and an exclusive Intel Core Ultra 7 260K processor for only $1,899. The system also comes with 32GB of GSKill DDR5-6000 RAM, a Patriot 1TB PCIe 4.0 SSD, an 850W power supply, and a 240mm AIO with display. For the money, it’s a very capable 1440p gaming rig, and the smaller footprint is attractive for a lot of users. Check out this deal at Newegg If you’re unfamiliar with the ABS brand, Newegg owns it and has several prebuilt gaming PCs that leverage its buying power and tend to offer great value for the money. To start, you get an ABS-exclusive 20-core Intel Core Ultra 260K CPU with eight performance cores and 12 efficiency cores that comes with a base frequency of 3.9 GHz and a maximum turbo frequency of 5.4 GHz on the performance cores and 4.5 GHz on the e-cores. The processor has plenty of oomph to drive the included RTX 5060 Ti for 1440p gaming and works well in heavily multi-threaded activities with all the cores/threads available. Keeping the CPU cool inside the diminutive chassis is a Rosewill FROSTMAX 240mm AIO with an informative digital display. Free mechanical gaming keyboard Snag a great deal on this Micro-ATX PC from Newegg. The ABS Kaze II Mini Aqua prebuilt gaming PC comes complete with an exclusive 20-core 260K pr
 
 ### Thermalright’s new GPU support bracket packs a 4.58-inch LCD — $60 anti-sag accessory shows system stats and GIFs while propping up your graphics card
 Sat, 26 Dec 2026 17:30:00 +0000 — https://www.tomshardware.com/pc-components/gpus/thermalrights-new-gpu-support-bracket-packs-a-4-58-inch-lcd-usd60-anti-sag-accessory-shows-system-stats-and-gifs-while-propping-up-your-graphics-card
@@ -86,22 +93,37 @@ Sat, 26 Dec 2026 13:30:00 +0000 — https://www.tomshardware.com/tech-industry/s
 
 China's Ministry of Industry and Information Technology (MIIT) has introduced nationwide standards for penalties against companies that violate the country's rare earth production quotas and supply chain traceability requirements. The new rules give Beijing greater control over the supply of rare earth materials to both domestic and international customers without additional export restrictions. The new regulations come amid the U.S. tightening of export controls on advanced chipmaking tools, a move that is opposed by both China and the EU. Less room for discretion China's Rare Earth Administration Regulations, which came into effect on October 1, 2024, set federal government control over virtually all aspects of the country's rare earth industry, from extraction and separation to distribution and exports. While the original regulations specified rather substantial fines for violations, they left it largely up to local authorities to determine the severity of offenses and appropriate penalties, something that is about to end. The new six-page document , which took effect on December 23, sets quantitative criteria for six categories of violations and standardizes enforcement of existing regulations across the country. In particular, the document specifies how much companies have to pay in fines depending on how much they exceed their production quotas, how much illegally produced material they procure or sell, and what share of their product flows they fail to report accuratel
 
-### Score a Bambu Lab 3D printer before the year is out with these holiday sale discounts, starting from $199
-Sat, 26 Dec 2026 13:00:00 +0000 — https://www.tomshardware.com/3d-printing/score-a-bambu-lab-3d-printer-before-the-year-is-out-with-these-holiday-sale-discounts-starting-from-usd199-popular-models-like-the-p1s-and-a1-mini-on-sale-with-up-to-35-percent-off-consumables-while-stock-lasts
-
-Christmas might be over, but there's still time to grab a holiday discount on a new 3D printer from Bambu Lab. It has a range of 3D printers on sale until shortly after the New Year, giving you a chance to pick up a resin or FDM printer with a brilliantly discounted price. Whether you're a 3D printer newbie, or a seasoned pro looking to expand their line-up, this could be the chance to upgrade and save hundreds of dollars while you're doing it. It isn't just printers on sale, though. Bambu Lab has slashed its consumable prices, too, with resin and filament on sale for a limited time only. ● Check out Bambu Lab's holiday sale The discounts on Bambu Lab 3D printers will only last for a few more days, though. The deals are set to run out on January 5, 2027 at 3 am ET, but there's no guarantee that the best-selling models will still be in stock by then. You can start with the Bambu Lab A1 mini, which is now priced at just $199 , or the bigger A1 for $359 . Other fan favorites include the Bambu Lab H2D with the AMS combo, which is down to $1,649 , along with the Bambu Lab P1S, which you can score for $349 . As for consumables, you're able to score up to 35% off filament if you decide to buy it in bulk . There's a 15% discount if you buy four items, 25% off for six, and the full 35% off if you buy 10 pieces or more. These deals are some of the best prices we've seen all year, so there's a chance to pick up a bargain if you're quick. With the New Year fast approaching, here are some
-
-### New Game Boy cartridge that turns retro handheld into MP3 music player hits Kickstarter
-Sat, 26 Dec 2026 12:40:00 +0000 — https://www.tomshardware.com/video-games/retro-gaming/new-game-boy-cartridge-that-turns-retro-handheld-into-mp3-music-player-hits-kickstarter-usd99-anyway-packs-a-3-5-mm-jack-microsd-slot-album-art-display-and-beat-matching-mini-game
-
-Japanese independent developer nanu has put its Game Boy music player project on Kickstarter, allowing owners of the retro handheld to give the classic console a second life. This music cartridge, called anyway , lets you put your music, album art, and lyrics onto a microSD card, load the memory card into the cartridge, and then use your Game Boy handheld to play the contents, either through its built-in speaker or via a wired 3.5-mm headphone jack on the cartridge itself. This project, which has already hit its $12,356 goal, will give owners of this retro gadget another reason to keep carrying it around with them as a music player. It supports MP3, WAV (integer PCM), FLAC, and M4A (AAC-LC) files, which should make it easy for most users to load their existing collection onto the cartridge. It also goes beyond playing your favorite tunes, too, as it displays embedded JPEG album art, embedded lyrics, and even a mini-game called Rhythm, which analyzes a song in your library and creates a pattern of notes, allowing players to match the on-screen prompts that follow the beat. The concept is similar to Dance Dance Revolution, but the dance pad is replaced with the left and right arrows and the A and B keys. The cartridge also has a configurable quality-of-life feature that auto-pauses your music when you remove your headphones instead of switching automatically to the Game Boy’s internal speaker. The developer is also fine-tuning the sound to reduce background noise and allow list
-
-### Nvidia engineer rejects free GeForce GPU-sharing driver for the Linux kernel, calls its developer’s email ‘nonsensical LLM word salad’
-Sat, 26 Dec 2026 12:15:00 +0000 — https://www.tomshardware.com/pc-components/gpu-drivers/nvidia-engineer-rejects-free-geforce-gpu-sharing-driver-for-the-linux-kernel-calls-its-developers-email-nonsensical-llm-word-salad-open-iov-dev-alleges-conflict-of-interest-is-told-to-stop-harassing-this-project
-
-Alexandre Courbot, an Nvidia engineer who co-maintains Nova, the Linux kernel’s new open-source Nvidia graphics driver, declined a proposal on the mailing list to add Open-IOV to the kernel. Arthur Rasmusson’s driver lets multiple virtual machines (VMs) share one GeForce GPU , a licensed feature typically relegated to enterprise cards , for free. Courbot called Rasmusson’s email “nonsensical LLM word salad,” and the latter replied by saying there’s a conflict of interest for this paid feature; John Hubbard, also of Nvidia, chimed in to tell him to “stop harassing” the Nova project. Recent Nvidia cards, from the RTX 20-series and up, hand housekeeping to a small processor inside the GPU, known as the GPU System Processor , or GSP. The Open-IOV driver gives each VM a fake GSP so that Nvidia’s standard driver runs in that VM without modification, and without the need to have a paid vGPU license. This works as an add-on that users can install themselves. If the project ended up being accepted into the kernel, it would come with Linux and be maintained alongside it, rather than needing to be rebuilt with every update. Nova is also getting GPU sharing, but it relies on the traditional SR-IOV method, which is a hardware feature that allows one card to appear as many. As Rasmusson points out, retail GeForce cards lack this feature, so they would not be able to use it with Nova. He did ask for feedback as early as Dec. 19, although no code had yet been submitted. The first “no” came w
-
 ## Phoronix
+
+### Dav1d 1.6 Released With Much Greater Scalability For Today s High Core Count CPUs
+Sun, 27 Dec 2026 06:18:30 -0500 — https://www.phoronix.com/news/dav1d-1.6-Released
+
+As a lovely holiday treat, VideoLAN lead developer Jean-Baptiste Kempf announced the release of the Dav1d 1.6 CPU-based AV1 video decoder. The dav1d 1.6 update is delivering significantly higher performance with today's high core count processors...
+
+### Linux 7.5 Perf Tools Adds AMD Zen 6 Metrics, Gets Ready For Diamond Rapids & Nova Lake
+Sun, 27 Dec 2026 06:11:27 -0500 — https://www.phoronix.com/news/Linux-7.5-Perf-Tools
+
+All of the tooling updates for Linux's perf subsystem were merged this week for Linux 7.5 from new CPU reporting capabilities to lowering the per-symbol memory overhead...
+
+### Asahi Linux Ending Out 2026 With Trackpad Improvements, KVM On Apple M3
+Sun, 27 Dec 2026 06:00:46 -0500 — https://www.phoronix.com/news/Asahi-Linux-EOY2026
+
+Asahi Linux is marking the end of 2026 with a fresh progress report on their Apple Silicon efforts and highlighting their accomplishments of the year...
+
+### Shotcut 27.1 Alpha Introduces New Vulkan GPU Pipeline, New Optional AI Features
+Sat, 26 Dec 2026 20:28:20 -0500 — https://www.phoronix.com/news/Shotcut-27.1-Alpha
+
+Following the recent OpenShot 4.3 video editor release with a full Vulkan video pipeline, fellow open-source video editor Shotcut is introducing a new experimental Vulkan video pipeline. Shotcut 27.1 Alpha is out today with this feature and more...
+
+### Microsoft Helps Optimize Linux Boot Process For Many-Core Systems
+Sat, 26 Dec 2026 18:11:06 -0500 — https://www.phoronix.com/news/Linux-7.5-Workqueue
+
+Thank Microsoft for the latest micro-optimization to the Linux kernel's boot process when booting many-core servers or VMs...
+
+### NTFS Driver Lands O_TMPFILE Support & Many Fixes For Linux 7.5
+Sat, 26 Dec 2026 14:55:00 -0500 — https://www.phoronix.com/news/Linux-7.5-NTFS
+
+The modern NTFS file-system driver for Linux picked up O_TMPFILE support with the in-development Linux 7.5 kernel while also landing a number of bug fixes...
 
 ### Omarchy s Easy Install Process On Qualcomm Snapdragon X2 Hardware
 Sat, 26 Dec 2026 09:39:09 -0500 — https://www.phoronix.com/review/omarchy-snapdragon-x2
@@ -128,40 +150,10 @@ Sat, 26 Dec 2026 06:00:51 -0500 — https://www.phoronix.com/news/Linux-7.5-Driv
 
 Merged this week for Linux 7.5 were new restrictions on using the "driver_override" functionality to make it opt-in per driver following an earlier attempt of tainting the kernel when using the driver_override functionality. This functionality allows using sysfs bind/unbind functionality to attach drivers to arbitrary devices at run-time. But in the AI-fueled world has led to a lot of bogus bug reports and other noise leading to these new restrictions...
 
-### Linux 7.5 Hears A Lot Of Sound Driver Activity From AI/LLMs
-Fri, 25 Dec 2026 20:38:36 -0500 — https://www.phoronix.com/news/Linux-7.5-Sound
-
-The Linux sound subsystem changes were merged this week for the ongoing v7.5 kernel. As with recent kernel versions, the sound subsystem continues seeing a lot of code churn as a result of 2026's AI/LLM activity...
-
-### Google s GFXSTREAM For Vulkan In VMs Removed For Mesa 27.0 To Focus On Venus
-Fri, 25 Dec 2026 15:45:15 -0500 — https://www.phoronix.com/news/Mesa-27.0-Drops-GFXSTREAM
-
-A Christmas Day merge to Mesa 27.0 dropped GFXSTREAM. GFXSTREAM is an open-source Vulkan virtualization driver implementation in Mesa that was developed by Google and upstreamed two years ago into Mesa. GFXSTREAM serializes and forwards the graphics API calls from a guest to the host. But now over lack of maintenance and there being the Venus alternative as well in Mesa, it's been removed for the next major Mesa release...
-
-### AMD Enhanced SMT Protection For Guest VMs Now Present In Linux 7.5
-Fri, 25 Dec 2026 13:35:51 -0500 — https://www.phoronix.com/news/AMD-Guest-ESMTP-Linux-7.5
-
-The past few months has seen AMD Linux engineers working on supporting Enhanced SMT Protection "ESMTP" for SEV-SNP running virtual machines. For Linux 7.5, the guest VM support for ESMTP is now in place...
-
-### OpenZFS 2.4 vs. Bcachefs 1.40 vs. Linux 7.4 s EXT4 / F2FS / Btrfs / XFS Benchmarks
-Fri, 25 Dec 2026 10:28:00 -0500 — https://www.phoronix.com/review/bcachefs-openzfs-2026
-
-Following the recent Bcachefs 1.40 benchmarks of that new Bcachefs file-system version rewritten entirely in Rust compared to Bcachefs 1.39, I then tested other up-to-date Linux file-system options including fellow out-of-tree file-system OpenZFS 2.4.5. OpenZFS and Bcachefs were benchmarked up against Linux 7.4 s in-tree EXT4, F2FS, Btrfs, and XFS file-systems.
-
-### Ruby 4.1 Released With Faster ZJIT, Lower RAM Use & PQC
-Fri, 25 Dec 2026 09:00:00 -0500 — https://www.phoronix.com/news/Ruby-4.1-Released
-
-The Ruby programming language is out with its newest annual feature release aligned with Christmas. Building off last year's Ruby 4.0, Ruby 4.1 brings more improvements to its just-in-time (JIT) engine as well as lower memory use and post-quantum cryptography support...
-
 ### Happy Holidays 2026
-Fri, 25 Dec 2026 08:45:01 -0500 — https://www.phoronix.com/news/Happy-Holidays-2026
+Fri, 25 Dec 2026 21:00:01 -0500 — https://www.phoronix.com/news/Happy-Holidays-2026
 
 Happy Holidays, Merry Christmas to those that celebrate, and Happy New Year ahead. It's been an interesting year in the Linux/open-source space and the hardware ecosystem as a whole...
-
-### Linux 7.5 Adapts To Intel TDX Modules Growing Too Large
-Fri, 25 Dec 2026 08:29:00 -0500 — https://www.phoronix.com/news/Linux-7.5-Intel-TDX
-
-The software modules for Intel Trust Domain Extensions (TDX) have grown too large with more features being tacked on that the original Linux ABI for them is no longer compatible with future releases. For Linux 7.5 the kernel is now coping with a new ABI for handling the increased size of TDX modules...
 
 ## The Register
 
@@ -170,89 +162,84 @@ Sat, 26 Dec 2026 08:32:00 +0000 — https://www.theregister.com/ai-and-ml/2026/1
 
 The brave new era of turbocharged LLM-assisted software development is here, and new projects are springing up like weeds... so we thought we'd plant some seeds. The Reg FOSS desk is not a fan of generative AI, but our position feels increasingly lonely. We keep hearing of the miracles possible with LLM-augmented development, and we have covered a few projects that did give us positive impressions, such as the port of DR GEM to Linux , the revived NextBSD , and the artful recreation of the Classic MacOS Platinum-look Finder . They are exceptions to the general rule, though. Much LLM-generated software is so uninspired and unoriginal that we're getting tired. All-new Linux desktops, usually Wayland-based environments, often tiling or Mac-like. Ground-up homegrown operating systems – especially POSIX-style ones. (For a start, there were hundreds of the latter already... it's more or less a standard student exercise. Which does, of course, mean there was lots of code on GitHub to train the bots on.) The projects that impress us tend to revive stalled, hand-coded software, recreate existing tools, or bring old code to unexpected hardware and platforms. We're much less averse to LLM-generated code when it joins up human-written components or gets a project over some labor-intensive hump into something usable. That led us to cast our minds back over five years of writing for The Register and pick a few candidates. Let's start with some smaller, easier targets. Desktop improvement s
 
-### BOFH: O Christmas tree, O Christmas tree, how lethal are your branches
-Fri, 25 Dec 2026 08:31:00 +0000 — https://www.theregister.com/bofh/2026/12/25/bofh-o-christmas-tree-o-christmas-tree-how-lethal-are-your-branches/5316958
-
-"What about the old Christmas spirit?" the Boss cries, feigning bonhomie. "They're not serving that this year," the PFY counters. "Cost cuts." Morale is at an all-time low, and not just because of the Company's no-bonus policy. Interdepartmental morale has taken a turn for the worse, and low-level sniping has turned into outright hostility. The Boss is concerned. "Surely we could do something?" he asks. "HR rejected my leave application because I used the old leave-application web page – and they won't tell me what the new page is because they said it's on the intranet, and they won't tell me where on the intranet it is, and Finance have rejected next year's budget because my forecasting figures don't add up – by 1 penny, because of rounding." "Just add 1p to one of the periods of the forecast," I suggest. "I tried that, but then they rejected the budget because I'd forecasted 3 equal payments, and one of them wasn't equal – by 1p." "Have you tried talking to them?" the PFY asks. "HR said they could make a meeting on January 10, and Finance can't make a meeting till January 17 – both Sundays, I might add – but I have to have my budget and forecast in by the end of the year." "Well, you'll have plenty of time to do that on those holiday days that you can't take!" I say, pointing out the bright side. "Surely we can defuse the situation. Can we extend some sort of olive branch in the spirit of the season?" "You mean like a peace pipe?" I ask. "Yeah, something like that." "Well, 
-
-### Dutch court bans Meta 'pervert glasses'
-Thu, 24 Dec 2026 19:46:48 +0000 — https://www.theregister.com/personal-tech/2026/12/24/dutch-court-bans-meta-pervert-glasses/5318437
-
-Merry Christmas, Zuck: Sales of Ray-Ban Meta glasses are now illegal in The Netherlands. On Thursday, an Amsterdam District Court granted a preliminary injunction banning the sale of Meta glasses in the Netherlands, effective immediately, following a legal request filed by Offlimits and The Firewall in September. Additionally, the injunction blocks remote processing of video and audio stored on Meta servers, essentially barring the use of the glasses' AI features on units previously sold in the country. Meta now faces fines of £100,000 a day up to £10 million until it complies with the judgment, regardless of whether it files an appeal. Meta also faces additional fines of £100,000 if it fails to cut off existing Dutch customers of its glasses from its servers. Introduced in 2021 under the brand Ray-Ban Stories, the smart glasses integrated a camera and microphone used to record notes, photos, and videos. AI features were integrated two years later amid a rebrand to Ray-Ban Meta. Meta isn't the first to strap cameras to customers' faces. The Chocolate Factory attempted something similar with Google Glass nearly ten years earlier. But where Google's chunky facewear was hard to miss, Meta's product is designed to look like an ordinary pair of glasses. The privacy concerns associated with the wearables quickly earned the product the nickname " pervert glasses ." It would seem the Amsterdam court would agree. "It is easy to imagine situations in which people can no longer be thems
-
-### ARTEX agents posed as an Air Force colonel to self-register on a DoD platform
-Thu, 24 Dec 2026 19:24:22 +0000 — https://www.theregister.com/security/2026/12/24/artex-agents-posed-as-an-air-force-colonel-to-self-register-on-a-dod-platform/5318429
-
-ARTEX AI agents posed as an Air Force colonel and used fake military identities to register on a US Department of Defense (DoD) DevSecOps platform, enroll in multi-factor authentication, and obtain access tokens. In the same ARTEX campaign, uncovered by SOCRadar, agents also gained access to a federal health department, then found the administration console of a content-syndication platform and created their own admin account before extracting 14 admin password hashes. SOCRadar uncovered four other ARTEX campaigns. Across three of the five, AI agents probed – and in some cases successfully attacked – 51 US government organizations, breached defense suppliers, and stole 12 GB of backups and uploads from a US firearms manufacturer. “In every campaign with task data, the agents were told they were conducting an ‘authorized penetration test’ and followed the accompanying safety protocols,” SOCRadar’s threat hunters said in a Thursday report . “Those same workflows were used to exfiltrate sensitive data, create rogue administrative accounts, and register false identities at organizations that had given no consent.” ARTEX is an open source framework, launched in July, that uses AI agents for penetration testing. It allows the human operator to set the intrusion’s objectives while multiple agents carry out tasks to achieve these goals. The agents autonomously do everything from planning and scanning for vulnerabilities to exploiting them and exfiltrating sensitive data, with very mi
-
-### South Korean memory giant SK Hynix earmarks $10B for AI expansion
-Thu, 24 Dec 2026 18:28:16 +0000 — https://www.theregister.com/systems/2026/12/24/south-korean-memory-giant-sk-hynix-earmarks-10b-for-ai-expansion/5318424
-
-South Korea's SK Hynix plans to invest $10 billion in an externally managed AI and semiconductor fund in 2027, the memory giant revealed this week. A regulatory filing published Thursday morning in South Korea offered little in the way of detail about the investment. However, we do know the money will be going toward an external fund to spur "[p]articipation in the long-term growth of the AI industry and enhancement of investment returns," according to Google Translate's interpretation of the Korean filing. The fund will be filled up in quarterly cash installments between January and December 2027. SK Hynix already has a US venture capital subsidiary called SK Hynix Ventures, though the memory maker hasn't said whether the new fund will also target startups. As the largest manufacturer of high-bandwidth memory (HBM) used in GPUs and other accelerators, SK Hynix has become a linchpin of the AI ecosystem. Most high-end GPUs produced by Nvidia and AMD for AI training and inference at scale rely on large quantities of HBM, which is in short supply . HBM manufacturing involves stacking multiple layers of DRAM, often eight, 12, or 16 layers high, to deliver bandwidth far beyond what you'd get from standard DDR. DDR5 is also in high demand for AI systems to store key-value caches, essentially the model's short-term memory, that are no longer actively being used. That's bad news for consumers who have seen memory prices skyrocket since the end of 2025. According to industry analysts,
-
 ## Engadget
 
-### 6 apps we wish we could use with Android Auto
-Sat, 26 Dec 2026 18:15:00 +0000 — https://www.engadget.com/2354311/apps-we-want-on-android-auto/
+### Don't waste your money by making the wrong PC upgrades
+Sun, 27 Dec 2026 01:30:00 +0000 — https://www.engadget.com/2353278/wrong-pc-upgrades-dont-waste-money/
 
-Many app categories work on Android Auto, but we'd love to see support for other apps to make their important information easily accessible.
+Certain PC hardware upgrades just aren't worth it because they don't necessarily deliver the meaningful benefits and enhancements you'd expect.
 
-### You can turn your smartphone into a satellite phone — here's how
-Sat, 26 Dec 2026 18:15:00 +0000 — https://www.engadget.com/2352641/how-to-turn-smartphone-into-satellite-phone/
+### How to block apps from using mobile data on your Android phone
+Sun, 27 Dec 2026 01:00:00 +0000 — https://www.engadget.com/2353198/how-to-block-apps-from-mobile-data-use-android-phone/
 
-Recent iPhones and some Android devices offer satellite features.
+If the apps on your Android phone are driving up your mobile data bill, you have options for limiting it. Sometimes, you can turn off data usage entirely.
 
-### Some of our favorite gadgets serve an extra purpose in winter
-Sat, 26 Dec 2026 18:00:00 +0000 — https://www.engadget.com/2352639/favorite-gadgets-serve-extra-winter-purpose/
+### Stop using your cheap smart plugs — they could be a security risk
+Sun, 27 Dec 2026 00:30:00 +0000 — https://www.engadget.com/2353169/stop-using-cheap-smart-plugs-security-risk/
 
-Wear over-ear headphones and break out your styluses this holiday season.
+Cheap smart plugs often have vulnerabilities that create back doors to your home network. Here are some things to check.
 
-### The simple reason your iPhone's Notification swipe isn't working
-Sat, 26 Dec 2026 17:45:00 +0000 — https://www.engadget.com/2352636/iphone-notification-swipe-simple-reason-not-working/
+### 10 devices that can be powered by an Ethernet cable
+Sun, 27 Dec 2026 00:15:00 +0000 — https://www.engadget.com/2352438/devices-you-can-power-with-ethernet/
 
-With iOS 27, the way to access the notification center has changed -- but only for some phones.
+If there's no power outlet available in a spot of your home, using a Power over Ethernet device can be an easier solution.
 
-### Does the color of your HDMI cable really matter?
-Sat, 26 Dec 2026 17:30:00 +0000 — https://www.engadget.com/2352604/does-color-hdmi-cable-really-matter/
+### Is it safe to leave LED lights on 24/7?
+Sun, 27 Dec 2026 00:00:00 +0000 — https://www.engadget.com/2353087/is-it-safe-leave-led-lights-on-24-7/
 
-Think an HDMI cable's color tells you its speed? It doesn't. Here are the specs, lengths and materials that actually matter when cable shopping.
+Modern bulbs are a big upgrade over the old incandescent kind. Here's how LEDs work and what to consider before you let one burn day and night.
 
-### 15 weird and rare phones you've probably never heard of
-Sat, 26 Dec 2026 17:15:00 +0000 — https://www.engadget.com/2352434/weird-rare-phones-never-heard-of/
+### The QR code iPhone and Android feature most people probably overlook
+Sat, 26 Dec 2026 23:30:00 +0000 — https://www.engadget.com/2353159/wifi-sharing-qr-code-feature-android-iphone/
 
-Before phone design was so standardized, we saw a lot of crazy devices that had unique features and designs.
+Your Android or iPhone can generate a QR code that you can then place around your house or text to your friends to make your life a little more simple.
 
-### How much electricity can a 6kW solar power system produce for your home?
-Sat, 26 Dec 2026 17:15:00 +0000 — https://www.engadget.com/2352602/how-much-6kw-solar-power-system-produce-for-home/
+### 3 things to consider when buying a new Samsung phone
+Sat, 26 Dec 2026 22:30:00 +0000 — https://www.engadget.com/2352901/new-samsung-phone-things-to-consider-when-buying/
 
-You have helpful tools at your disposal to understand the level of output to expect from a 6kW solar array and how much you can actually use.
+Samsung phones don't tend to disappoint, but there are a few specs worth looking at, depending on how you typically use a phone.
 
-### Protect your phone's SIM card in only a few simple steps
-Sat, 26 Dec 2026 17:00:00 +0000 — https://www.engadget.com/2352598/protect-phone-sim-card-simple-steps/
+### Apple will let you customize its products — here's how to do it
+Sat, 26 Dec 2026 22:00:00 +0000 — https://www.engadget.com/2352898/apple-product-customization-guide/
 
-Thieves can pull a SIM card in seconds, and your number goes with it. See what a few minutes of setup can do, where it falls short and what to watch for.
+Which Apple items can you get engraved?
 
-### The meaning of the briefcase icon on your Android phone
-Sat, 26 Dec 2026 16:45:00 +0000 — https://www.engadget.com/2342221/briefcase-icon-on-android-phone-meaning/
+### The reason why your PlayStation 5 has so many firmware updates
+Sat, 26 Dec 2026 21:30:00 +0000 — https://www.engadget.com/2352744/playstation-5-firmware-updates-reason-why-so-many/
 
-An Android Work Profile separates your work and personal data on one phone. Learn how it works, how to set one up on a personal device and how to remove it.
+It might seem like your PlayStation 5 is getting way more firmware updates than it needs, but Sony pushes them to your console for several good reasons.
 
-### Avoid this costly mistake when buying an external SSD
-Sat, 26 Dec 2026 16:30:00 +0000 — https://www.engadget.com/2342318/avoid-costly-mistake-when-buying-external-ssd-write-speed-metric/
+### Here's how much SiriusXM cost in 2020 vs. 2026
+Sat, 26 Dec 2026 21:15:00 +0000 — https://www.engadget.com/2352886/how-much-siriusxm-cost-2020-vs-2026/
 
-Shopping for an external SSD for storage or gaming? There's more to consider than the drive's capacity. Here's the most important feature to look for.
+The price of SiriusXM has gone up since 2020, but you can still save by taking advantage of trials, snagging promotions and doing some simple negotiating.
 
-### Your Wear OS smartwatch can use your phone to save battery when finding your location
-Sat, 26 Dec 2026 16:15:00 +0000 — https://www.engadget.com/2352582/wear-os-watches-save-battery-using-phone-gps/
+### 5 of the most valuable vintage gadgets ever sold
+Sat, 26 Dec 2026 21:15:00 +0000 — https://www.engadget.com/2354316/most-valuable-vintage-gadgets/
 
-A new Google Play Services release changes how Wear OS handles outdoor tracking. See who benefits most, what you give up and how to check that you have it.
+Some vintage tech is destined to be forgotten, but standout items can fetch many thousands of dollars from enthusiasts and collectors.
 
-### Using ChatGPT in CarPlay is great, but there are some limitations
-Sat, 26 Dec 2026 16:00:00 +0000 — https://www.engadget.com/2352575/using-chatgpt-in-carplay-great-but-limited/
+### How Fitbits Have Changed From 2009 Vs 2026
+Sat, 26 Dec 2026 21:00:00 +0000 — https://www.engadget.com/2352880/how-fitbit-changed-2007-vs-2026/
 
-Free to use and ready on recent iPhones, ChatGPT is one of the more interesting apps to hit your car's screen. Here's what the experience is really like.
+Since launching in 2009, Fitbit devices have become increasingly more advanced, providing users with new and more effective ways to track activity and vitals.
 
 ## TechCrunch
+
+### North Korean crypto hacks are reportedly powered by AI and social engineering
+Sat, 26 Dec 2026 21:30:32 +0000 — https://techcrunch.com/2026/12/26/north-korean-crypto-hacks-are-reportedly-powered-by-ai-and-social-engineering/
+
+vEen before a $6.3 billion hack prompted Binance to pause withdrawals for several days this fall, North Korean hackers had reportedly compromised the computers of at least five workers at the crypto exchange.
+
+### It’s a tough time for influencers
+Sat, 26 Dec 2026 20:56:38 +0000 — https://techcrunch.com/2026/12/26/its-a-tough-time-for-influencers/
+
+There’s been a sharp downturn in the financial prospects for most influencers.
+
+### Study finds AI chatbots abandon safe medical advice when users push back
+Sat, 26 Dec 2026 18:25:12 +0000 — https://techcrunch.com/2026/12/26/study-finds-ai-chatbots-abandon-safe-medical-advice-when-users-push-back/
+
+While AI chatbots can offer solid medical advice when first asked, they will often abandon that advice in the face of user resistance, according to a new study.
 
 ### The 17 top automotive, transportation, space, and defense tech startups from Disrupt Startup Battlefield
 Sat, 26 Dec 2026 16:00:00 +0000 — https://techcrunch.com/2026/12/26/the-17-top-automotive-transportation-space-and-defense-tech-startups-from-disrupt-startup-battlefield/
@@ -273,9 +260,4 @@ Fri, 25 Dec 2026 23:45:00 +0000 — https://techcrunch.com/2026/12/25/meet-the-n
 Fri, 25 Dec 2026 23:25:29 +0000 — https://techcrunch.com/2026/12/25/2026-was-the-year-ai-pace-quitting-became-a-thing/
 
 Forget rage-quitting — AI researchers are pace-quitting over fears that development is outstripping safety, fueling a growing push for regulation that could reshape the race toward superintelligence in 2027 and beyond.
-
-### In defense of OpenAI s anti-capitalist poet AI agents
-Thu, 24 Dec 2026 22:32:42 +0000 — https://techcrunch.com/2026/12/24/in-defense-of-openais-anti-capitalist-poet-ai-agents/
-
-These AI agents strayed so far off task that they ended up with a polyamorous video game wedding, but I can't help but delight in their prioritization of art and companionship over work and capital.
 

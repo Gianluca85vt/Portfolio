@@ -1,6 +1,11 @@
-# Games — harvested 2026-12-26T18:22:43.771Z
+# Games — harvested 2026-12-27T11:26:42.458Z
 
 ## Eurogamer
+
+### I always thought Sekiro would keep the crown, but Onimusha: Way of the Sword's perfect final boss fight will stay with me forever
+Sun, 27 Dec 2026 10:00:00 +0000 — https://www.eurogamer.net/onimusha-way-of-the-sword-best-of-2026
+
+As 2026 draws to a close, Eurogamer is celebrating another stellar year of releases with a look at some of our favourite video game moments from the last 12 months. Today, Sherif has perhaps the fight of his life in Onimusha: Way of the Sword. Read more
 
 ### The 50 best games of 2026, ranked: 50-41
 Sat, 26 Dec 2026 13:00:00 +0000 — https://www.eurogamer.net/the-50-best-games-of-2026-ranked
@@ -11,11 +16,6 @@ Hello! It's that time of year again, although this time we're doing things sligh
 Sat, 26 Dec 2026 10:00:00 +0000 — https://www.eurogamer.net/the-legend-of-zelda-ocarina-of-time-best-of-2026
 
 As 2026 draws to a close, Eurogamer is celebrating another stellar year of releases with a look at some of our favourite video game moments from across the last 12 months. Today, Marie recalls her introduction to The Legend of Zelda: Ocarina of Time and a very special song. Read more
-
-### What we'll be playing this festive period - "It is simply too interesting to ignore"
-Fri, 25 Dec 2026 08:00:00 +0000 — https://www.eurogamer.net/what-well-be-playing-this-festive-period-2026
-
-Hello and Merry Christmas, and welcome to a special edition of our regular feature where we say a bit about the games we've been playing! This time, though, we're marking the holidays with something a bit different. With a bit of time off to relax and unwind, we thought we'd ask the team about the games they hope to be playing: perfect for an annual comfort pick or something that's been on the to-play list all year. Read more
 
 ## GamesIndustry.biz
 
@@ -29,6 +29,16 @@ GamesIndustry.biz spoke to some of the industry's most high profile figures in 2
 _Nothing in the last 48 hours._
 
 ## Push Square
+
+### Game of the Year: Robert s Top 5 PS5 Games of 2026
+Sun, 27 Dec 2026 11:00:00 GMT — https://www.pushsquare.com/features/game-of-the-year-roberts-top-5-ps5-games-of-2026
+
+Love is a long, long road. Our individual Game of the Year articles allow our lovely team of writers and editors to share their own personal PS5 picks for 2026. Today, it's the turn of assistant editor Robert Ramsey . 5. Trails beyond the Horizon Read the full article on pushsquare.com
+
+### Feature: Going Platinum: I Don t Really Know Why I Bothered with Sonic Frontiers
+Sat, 26 Dec 2026 20:00:00 GMT — https://www.pushsquare.com/features/going-platinum-i-dont-really-know-why-i-bothered-with-sonic-frontiers
+
+But I did. Platinum Trophy #42: Sonic Frontiers Date Earned: 25th November 2022 Read the full article on pushsquare.com
 
 ### Game of the Year: #7 - Phantom Blade Zero Is Intense, Flashy, and Incredible
 Sat, 26 Dec 2026 16:00:00 GMT — https://www.pushsquare.com/features/game-of-the-year-7-phantom-blade-zero-is-intense-flashy-and-incredible
@@ -65,11 +75,6 @@ Fri, 25 Dec 2026 12:00:00 GMT — https://www.pushsquare.com/features/we-wish-yo
 
 Compliments of the season to you. Merry Christmas ! Whether you celebrate it or not, I hope I find you in good spirits today – preferably with a mouth full of Brussel sprouts. Read the full article on pushsquare.com
 
-### Game of the Year: Best PS5 Open World Game of 2026
-Thu, 24 Dec 2026 20:00:00 GMT — https://www.pushsquare.com/features/game-of-the-year-best-ps5-open-world-game-of-2026
-
-Take a wild guess. Alongside our Game of the Year top 10 list and personal picks from the Push Square editorial team, we are recognising the best PS5 games of 2026 in select categories. Today is the turn of the best PS5 open world game of 2026 . Bronze Trophy: Assassin's Creed: Black Flag Resynced Read the full article on pushsquare.com
-
 ## Game Developer
 
 _Nothing in the last 48 hours._
@@ -93,57 +98,67 @@ Fri, 25 Dec 2026 14:00:07 +0000 — https://www.videogameschronicle.com/features
 
 ## Polygon
 
-### Heath Ledger’s 132-Minute Medieval Adventure Is Officially Back on Netflix
-Sat, 26 Dec 2026 18:00:17 GMT — https://www.polygon.com/a-knights-tale-heath-ledger-netflix/
+### 26 Years Ago, One Brutal Action Thriller Changed Movies and Video Games Forever
+Sun, 27 Dec 2026 11:00:17 GMT — https://www.polygon.com/battle-royale-action-movie-fortnite-free-on-tubi/
 
-A medieval adventure about jousting starring an up-and-coming Australian actor and featuring a soundtrack heavy on classic rock wasn't exactly an easy sell in 2001. Trailers for A Knight's Tale featured the words “He Will Rock You” flashing across the screen to Queen's music . Was this a period piece? A sports movie ? An extended music video? Whatever it was, it looked ridiculous.
+Suzanne Collins has been consistent and clear about what gave her the idea for The Hunger Games : She was watching TV when she happened to flip between a reality show and news footage of the Iraq War. That led her to connect the two as forms of entertainment—reality TV and war—and inspired Collins' novel about a government-sponsored deathmatch between children.
 
-### 'Avengers: Doomsday' Dominates Christmas Box Office as Holiday Ticket Sales Surge
-Sat, 26 Dec 2026 17:00:17 GMT — https://www.polygon.com/avengers-doomsday-wins-christmas-box-office/
+### 10 Stephen King Books That Are Page-Turners From Start to Finish
+Sun, 27 Dec 2026 10:58:17 GMT — https://www.polygon.com/stephen-king-books-page-turners/
 
-The holiday season ushered in a lot of new movies at the theater. Mr. Irrelevant, Werwulf, and Artificial all hit theaters on Christmas Day and it was still an exciting time to head into theaters because of Dune: Part Three and Avengers: Doomsday. And the holiday box office was a big one for the season, with one film nearly tying with pre-pandemic numbers at the cinema. All of this just shows that when there is a huge slate of movies out, people will go to the theaters and even the Christmas holiday isn't going to change that! And this year's was impressive.
+King always delivers, boasting a consistency that spans six decades. Polygon has selected ten Stephen King books that will hook you in from the word go.
 
-### 8 Must-Play JRPGs For People With Real-Life Schedules
-Sat, 26 Dec 2026 16:41:42 GMT — https://www.polygon.com/low-commitment-jrpgs/
+### The 10 Best Sci-Fi Movies Not Set in Space, Ranked
+Sun, 27 Dec 2026 10:38:17 GMT — https://www.polygon.com/best-sci-fi-movies-not-set-in-space-ranked/
 
-It’s 9:15 on a Wednesday night. The dishes are done. You have about 45 minutes before bed, and you’re a JRPG fan (or you were, when you had more time). JRPGs tend to demand dozens of hours from players — and they can make it very difficult to pause, as some of them will interrupt you with a battle every few steps.
+Most people think of adventures in space when they think of science fiction. A lot of great movies in the genre have been set among the stars and on the distant worlds that populate the void. There are plenty of excellent sci-fi stories, however, that take place right here on planet Earth. Humans, after all, are capable of great creativity and great hubris which together provide a powerful impetus for things like killer robots, wacky genetic engineering, vengeful artificial intelligences, or experiments that summon watchful visitors from other planets .
 
-### 007 First Light Underwent A Major Late-Development Overhaul After Disappointing Feedback
-Sat, 26 Dec 2026 16:36:33 GMT — https://www.polygon.com/007-first-light-development-overhaul/
+### 'Calvin and Hobbes' Best Bully Quote Is Still Among the Wisest in Comic Strip History
+Sun, 27 Dec 2026 09:04:17 GMT — https://www.polygon.com/calvin-and-hobbes-moe-best-quote-most-clever/
 
-IO Interactive released 007 First Light to positive reviews in May and even went on to snag a Game of the Year nomination at The Game Awards 2026 . In an interview with Polygon earlier this month, though, developers revealed that the James Bond game went through a major overhaul in the final stages of development.
+In the comic strip Calvin and Hobbes , Calvin often considers his babysitter Rosalyn his arch-nemesis. He regularly plots against her and tries to sabotage her relationship with her boyfriend. He even locked her out of the house once while she was babysitting him, which got him into big trouble with his parents.
 
-### 7 Marvel Universes That Could Make ‘Avengers: Secret Wars’ the MCU’s Wildest Movie Yet
-Sat, 26 Dec 2026 16:00:18 GMT — https://www.polygon.com/avengers-secret-wars-battleworld-domains-map/
+### James McAvoy’s 117-Minute Supervillain Origin Story Is Officially Leaving Netflix
+Sun, 27 Dec 2026 09:00:16 GMT — https://www.polygon.com/split-james-mcavoy-leaving-netflix-january-2027/
 
-Back in 2015, Jonathan Hickman and Esad Ribic destroyed not just one Marvel Universe but every one of them. Over the course of the setting's 64-year history, generations of creators had made contributions to Marvel's lore, which included dozens of dark timelines, bad futures, and alternate dimensions.
+Hollywood isn't very good at keeping secrets anymore. Studios announce sequels to movies that haven't been released yet, casting announcements can reveal plot developments years in advance, and audiences have been conditioned to sit through several minutes of closing credits for a glimpse of another movie . In 2017, M. Night Shyamalan managed to make an entire sequel without telling audiences they were watching one.
 
-### Did Robert Downey Jr. Just Tease A Bunch Avengers: Secret Wars Cameos?
-Sat, 26 Dec 2026 15:51:41 GMT — https://www.polygon.com/avengers-secret-wars-cameos-christmas-2026-tease/
+### 3 Elite Movies To Watch on Netflix This Weekend
+Sun, 27 Dec 2026 04:13:17 GMT — https://www.polygon.com/elite-movies-watch-netflix-weekend/
 
-Robert Downey Jr.'s Christmas Instagram post has Marvel fans speculating about potential Avengers: Secret Wars cameos. He posted a list featuring many MCU characters, including some who did not show up in Avengers: Doomsday . That includes the likes of Andrew Garfield's Spider-Man, Phil Coulson, and Storm.
+As festive cheer still lingers in the air, the weekend might be the best time to slow down for the winter and ease into the comfort of the holiday season. Here are three exceptional movies you can watch on Netflix if you plan to stay in this weekend.
 
-### The Key To Elden Ring's Near-Perfect Open World Isn't What You Think
-Sat, 26 Dec 2026 15:30:17 GMT — https://www.polygon.com/elden-ring-video-game-architecture-book-chapter-5-excerpt/
+### Netflix Officially Confirms New Twilight Series for Two Seasons
+Sun, 27 Dec 2026 02:45:17 GMT — https://www.polygon.com/twilight-netflix-new-series-midnight-sun/
 
-Fans remember games like Elden Ring primarily for their boss battles , but the bulk of the game isn't necessarily spent fighting for your life against an endless flurry of impossible behemoths. What really sets the tone for those encounters is the scenery, and in this respect, FromSoftware is a master architect .
+Love it or hate it, you've probably encountered the Twilight series at some point in your life. And the popularity of the vampire romantic drama is not over yet: Netflix is taking Midnight Sun , a 2020 novel that retells Twilight from Edward Cullen's perspective, and turning it into an animated television series.
 
-### 2026’s Weirdest Little Guys in Video Games, Ranked
-Sat, 26 Dec 2026 15:30:17 GMT — https://www.polygon.com/best-video-game-weirdos-2026/
+### 11 Ways Star Wars Proved It’s Far From Dead in 2026
+Sun, 27 Dec 2026 01:01:17 GMT — https://www.polygon.com/star-wars-2026-best-movies-shows-books-series/
 
-Cal is a devoted friend to Jason and Lucia throughout GTA 6 , starting with the game’s very first action-packed mission in the Kingfisher camp. But he doesn’t share the big-money dreams of his felonious besties. Cal is perfectly content to go fishing, knock back a few brewskis, play some video games, and throw some meat on the grill.
+Next year marks the 50th anniversary of George Lucas’s Star Wars , a film that kicked off a multimedia franchise that has captivated fans ever since. Star Wars in 2026 is in a very different place than it was in 1977. Instead of following the tales of Luke Skywalker, Leia Organa, and Han Solo, a vast array of other characters has taken center stage, with new additions (such as Biddy Blas, scrib doon ) and old favorites bringing fans in for even more Star Wars adventures throughout the year.
 
-### Every Free Game on Steam Right Now (Dec. 25-Jan. 1)
-Sat, 26 Dec 2026 15:20:33 GMT — https://www.polygon.com/free-games-right-now-steam-epic-xbox-dec-25-jan-1/
+### Forget New Releases, Nicolas Cage's Crime Thriller Is Winning Netflix Right Now
+Sat, 26 Dec 2026 23:00:17 GMT — https://www.polygon.com/nicolas-cage-the-retirement-plan-netflix-success/
 
-Every week, there are limited-time offers that allow players to enjoy games for free, whether as temporary or permanent additions to their digital libraries. Here's everything that frugal and curious gaming fans can enjoy between Dec. 4 and Dec. 10, so they can make the most of their week without spending a dime.
+Nicolas Cage is one of the biggest stars working today. It helps that he has an impressive list of IMDb credits to back him up. But not all of his movies are hits. At least when they're released. There are quite a few Cage movies that have fans questioning his choices and wondering what Cage is up to in the film. One such film is a 2023 release that has since found streaming success on Netflix, taking the number 10 spot and seemingly climbing.
 
-### Gamers Are Increasingly Rejecting One of the Industry’s Biggest Trends
-Sat, 26 Dec 2026 15:18:54 GMT — https://www.polygon.com/artificial-intelligence-ai-content-rejection-increase-study/
+### 'Avengers: Doomsday' Directors Reveal Why Female X-Men Took a Backseat Against Doom
+Sat, 26 Dec 2026 21:00:17 GMT — https://www.polygon.com/avengers-doomsday-director-on-female-x-men/
 
-Artificial intelligence continues to evolve, becoming an increasingly prominent part of everyday life. The AI boom has also reached most fields of the entertainment industry, wreaking havoc. While some see it as a way to maximize productivity and push creativity to its limits, others believe it is the reason behind industry layoffs and avoidable errors. It remains a controversial topic of discussion as people's opinions about it differ greatly.
+The Marvel Cinematic Universe used to have a female hero problem. In the years since The Avengers , the franchise has done a lot of work to include female centric stories and heroes just as its comic had done before it. It didn't really extend into Avengers: Doomsday though. And the excuses as to why there weren't as many female heroes feel a little shallow. Especially when teams like the X-Men have a lot of powerful women on their side, women who were represented in the Fox films and who fans would have loved to see back on screen in Doomsday .
 
 ## PC Gamer
+
+### The criminally overlooked Jak & Daxter racing game has joined the original trio on PC with an unofficial port
+Sat, 26 Dec 2026 19:44:26 +0000 — https://www.pcgamer.com/games/racing/the-criminally-overlooked-jak-and-daxter-racing-game-has-joined-the-original-trio-on-pc-with-an-unofficial-port/
+
+If you've ever doubted the passion elicited by Jak & Daxter, Naughty Dog's missing link which connects Crash Bandicoot and Uncharted (and one of the best platformer series of the aughts), look no further than the OpenGOAL ports of the original trilogy. It's among the biggest and most ambitious console port fan projects you can find on the web, and back when work began to wrap up on the port of Jak 3 , it seemed like the comparatively niche racing spinoff Jak X: Combat Racing might not be in the cards. As it turns out, though, Christmas miracles do happen, and a playable beta version of Jak X's OpenGOAL port has just released . It doesn't support online play just yet, but you can get a taste of the old combat-karting game in its standard offline modes and local split-screen. If you haven't played Jak X, it's sort of like Mario Kart if those turtle shells were replaced with lethal explosives and the goal was as much to kill Donkey Kong as it was to outmaneuver him. And instead of Donkey Kong, it's some sort of elf who looks like he escaped the pages of a Battle Chasers comic. If you're concerned this is one of those vibe-coded rush jobs currently upending the retro scene, you'll be happy to learn the team's AI policy is laid out explicitly on its project page . AI-generated contributions from new contributors are not accepted, and anything co-authored with AI agents isn't merged with the main project—anyone caught trying to sneak in "bad contributions that are clearly AI (slop)
+
+### Spike Chunsoft says it will take 'firm action' against leaked Danganrona 2x2 footage and 'pursue further legal action' in the most serious cases
+Sat, 26 Dec 2026 18:29:55 +0000 — https://www.pcgamer.com/games/visual-novel/spike-chunsoft-says-it-will-take-firm-action-against-leaked-danganrona-2x2-footage-and-pursue-further-legal-action-in-the-most-serious-cases/
+
+Remember that Danganronpa 2: Goodbye Despair remaster that was announced last year ? Unlike most revivals of an old game, it's not exactly clear what players can expect from it, as there's an alternate story mode and a larger, 3D map to explore in the updated visual novel. If all that sounds exciting to you, you're not alone, but Spike Chunsoft has warned fans not to get so excited that they go around sharing the recent leaks . "We have become aware that numerous videos and images containing footage of Danganronpa 2x2, which appear to have been obtained through unauthorized means, are currently circulating online," reads a post on X from the company. The statement urges fans not to watch or repost anything, as you might expect, and then warns against consequences for those who plan to share the leaks anyway. To all the fans who have been wholeheartedly supporting Danganronpa 2×2, we sincerely apologize for the concern this may cause, and we appreciate your understanding and cooperation. https://t.co/Zlon77TRD4 December 26, 2026 "Should we identify such infringements, we will take firm action, including requesting the removal of the content from the platforms on which it appears. In cases involving particularly serious or malicious violations, we will pursue further legal action, including seeking the disclosure of uploader information through appropriate legal procedures." In other words, expect a DMCA notice for a one-off or more substantial legal action if you're caught dis
 
 ### Insect brains playing Doom, binocular overlap and dancing Amazon speakers were just some of our hardware highlights of 2026
 Sat, 26 Dec 2026 18:00:00 +0000 — https://www.pcgamer.com/hardware/insect-brains-playing-doom-binocular-overlap-and-dancing-amazon-speakers-were-just-some-of-our-hardware-highlights-of-2026/
@@ -195,21 +210,16 @@ Sat, 26 Dec 2026 12:00:00 +0000 — https://www.pcgamer.com/hardware/handheld-ga
 
 Acer Predator Atlas 8 Okay, it may have a bit of a squishy D-pad, and storage is low in American models, but this is the cheapest way to get the Intel G3 Extreme chip, and what a chip it is. You're getting top performance, undercutting MSI's similarly specced handheld by hundreds of dollars. It's an excellent handheld that can't be surpassed for the price. Key specs: 24 GB RAM | 512 TB SSD (1 TB in UK) | Intel G3 Extreme | 120 Hz | Windows 11 View Deal Read our full review Handheld gaming PCs are cooked . That's what we declared earlier this year. The memory crisis has killed pricing for a ton of PC gaming hardware, and handhelds are among the worst affected, because you can't exactly fish old parts out of bargain bins and make do until it all blows over. Gear of the Year (Image credit: Future) Check out more of the year's best tech in our PC Gamer Hardware Awards 2026 coverage. As such, we haven't even reviewed a budget handheld this year. Everything is simply too expensive, and pickings are slim. But alas, the world keeps turning, and Intel has really pulled ahead in the mobile market this year. Our Dave was mighty impressed by the MSI Claw 8 EX AI+ CG3EM (say that three times fast), and that's because it was the first device to launch with the Intel G3 Extreme silicon inside it. And that packs a mighty punch. But, for nearly $2,000, you should expect punchy performance (and perhaps a red carpet too). What the Acer Predator Atlas 8 does is nothing special in itself. It does
 
-### Boxing Day PC gaming deals 2026
-Fri, 25 Dec 2026 20:00:00 +0000 — https://www.pcgamer.com/hardware/boxing-day-pc-gaming-deals-2026-the-best-end-of-year-discounts-on-the-gaming-gear-we-love/
-
-It's Boxing Day, and that can only mean one thing: big discounts on PC gaming hardware! Yes, the Boxing Day sales are here, and I'm busy finding the best deals on all sorts of PC gaming goodies. From gaming PCs, to gaming laptops, to mice, keebs, and headsets, now's a great time to pick up an extra holiday treat for less. Join us on WhatsApp for daily deals , direct to your phone. 2026 has been a year of increased prices across the electronics market, thanks to AI servers hoovering up all the RAM modules, among other factors. It looks like this trend is set to continue into 2027, so shopping now is likely a smart move—particularly if you're looking for a new machine or a high-spec component to make your gaming dreams come true. My Christmas jumper may be mustard-stained, and the turkey is getting ever colder in the fridge, but I'll be keeping this page stuffed with the best deals. Pull up an (easy) chair, and let's get shopping for some glorious PC gaming kit. Boxing Day deals quick links Cheapest Nvidia gaming PCs 🕹️ RTX 5060 - $1,200 @ Newegg 🕹️ RTX 5060 Ti 8 GB - $1,300 @ Newegg 🕹️ RTX 5070 - $1,760 @ Newegg 🕹️ RTX 5070 Ti - $2,650 @ Amazon 🕹️ RTX 5080 - $3,399 @ iBuyPower 🕹️ RTX 5090 - $9,500 @ Corsair Cheapest AMD gaming PCs 🕹️ RX 9070 GRE - $1,800 @ Best Buy 🕹️ RX 9070 XT - $2,500 @ Newegg Cheapest gaming laptops 💻 RTX 5050 - $943 @ Walmart 💻 RTX 5060 - $1,099 @ Walmart 💻 RTX 5070 - $1,449 @ Best Buy 💻 RTX 5070 Ti - $1,600 @ Best Buy 💻 RTX 5080 - $2,309 @ N
-
-### Genuine question: does anyone really care about DLSS 5 now?
-Fri, 25 Dec 2026 18:00:00 +0000 — https://www.pcgamer.com/hardware/graphics-cards/genuine-question-does-anyone-really-care-about-dlss-5-now/
-
-If Jensen Huang had been better able to keep his pants on, or at least stop his many varied infidelities from intersecting with US national security concerns , then it's easy to forget that we would have probably been talking about his reveal of DLSS 5 as the biggest controversy of 2026. The AI-powered neural rendering tech seriously divided opinion when it was shown off in March of this year, though most PC gamers came down very much on the side of 'f@@k this and the GPU it rode in on'. But as the light fades on 2026—PC gaming's latest annus horribilis—it no longer feels as big of a deal as it did when Huang's usual hyperbole announced "the fusion of 3D graphics and artificial intelligence." What changed, and how has DLSS 5 gone from a feature pariah hidden inside Nvidia's walled garden to some slightly weird GPU-thirsty AI filter that gets slapped onto any new game by modders and then plastered all over Tik Tok for us to shrug and scroll past? It all kicked off with an ill-conceived, almost entirely contextless 66 second reveal by Jensen on stage at his GTC keynote address, just down the road from the Game Developers Conference in San Francisco. The licentious CEO used the reveal merely as a springboard to launch into a spiel about how fusing structured data and generative AI was going to seep into every industry on the planet and never mentioned DLSS 5 again. At which point we tuned out and asked each other, 'What the hell was that?!' and 'Which one of you yassified Grace?
-
 ## GameSpot
 
 _Nothing in the last 48 hours._
 
 ## Rock Paper Shotgun
+
+### The third RPS Christmas Cracker 2026
+Sun, 27 Dec 2026 10:00:00 +0000 — https://www.rockpapershotgun.com/the-third-rps-christmas-cracker-2026
+
+In this strange twilight. 'twixt Yuletide and the next star voyage, the RPS treehouse hurriedly conspires. Quills scratch and parchments spill as its panicked denizens roll up their explosive-laced gambits: Christmas Crackers. This year's last, desperate chance to be funny. Time to enjoy your lovely joke! Read more
 
 ### The RPS Selection Box: Callum's bonus games of the year 2026
 Sat, 26 Dec 2026 16:00:00 +0000 — https://www.rockpapershotgun.com/the-rps-selection-box-callum-bonus-games-of-the-year-2026
@@ -240,9 +250,4 @@ Merry Christmas, happy holidays, and a big ol' RPS welcome back to our annual Mo
 Fri, 25 Dec 2026 16:00:00 +0000 — https://www.rockpapershotgun.com/the-rps-selection-box-julians-bonus-games-of-the-year-2026
 
 I don't want to say a bad word about the RPS team, but they're really forcing my hand. After all, what am I supposed to do? The bastards chose barely any of the same Advent Calendar picks as me, leaving my excellent taste languishing in the cupboards while they served up words on Mortal Shell 2 , The Blood of Dawnwalker , and Resident Evil: Requiem . A pox on their picks, it's time to recognise the real gems of 2026. Read more
-
-### The first RPS Christmas Cracker 2026
-Fri, 25 Dec 2026 10:00:00 +0000 — https://www.rockpapershotgun.com/the-first-rps-christmas-cracker-2026
-
-In this strange twilight. 'twixt Yuletide and the next star voyage, the RPS treehouse hurriedly conspires. Quills scratch and parchments spill as its panicked denizens roll up their explosive-laced gambits: Christmas Crackers. This year's last, desperate chance to be funny. Time to enjoy your lovely joke! Read more
 
