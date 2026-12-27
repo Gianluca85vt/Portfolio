@@ -36,7 +36,7 @@ The 19.5GB official release is not raw weights. Twenty-six billion parameters at
 
 Fermion took that and went to 1.45. Four times smaller again, on a file that was already squeezed once.
 
-How is the interesting question, and it is the one nobody outside the company can answer, because Fermion has not named the format or published a bits-per-weight figure of its own. Every such number in circulation this week, mine included, is derived from dividing the file size by the parameter count. One write-up puts it at 1.34 and ties it to a trellis coding scheme; the model card describes bit widths varying from one to five across the model. Those are not the same claim, and until the method is written down they cannot be reconciled.
+How is the interesting question, and it is the one nobody outside the company can answer, because Fermion has not named the format or published a bits-per-weight figure of its own. Every such number in circulation this week, mine included, is derived from dividing the file size by the parameter count. One write-up puts it at 1.34 and ties it to a trellis coding scheme; a Hugging Face listing for one build describes bit widths varying from one to five across the model. Those are not the same claim, and until the method is written down they cannot be reconciled.
 
 Sub-two-bit quantization is real and it works, broadly, by giving up the idea that each weight gets its own slot. Weights get grouped, the group gets a shared codebook, and what is stored is an index into it. The accuracy you keep depends entirely on which layers you protect and how the codebook was fitted. That is the part a one-line file size cannot tell you.
 
