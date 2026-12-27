@@ -2074,5 +2074,10 @@
     "at": "2026-12-27T16:27:15.554Z",
     "facebookError": "1098893486828059/feed -> HTTP 400 Error validating access token: The session has been invalidated because the user changed their password or Facebook has changed the session for security reasons.",
     "bluesky": "at://did:plc:jphedra6dqvi3ylpnenvbsch/app.bsky.feed.post/3n5o25wftp52k"
+  },
+  "hideshi-hino-dies-hatching": {
+    "at": "2026-12-27T19:19:02.801Z",
+    "facebookError": "1098893486828059/feed -> HTTP 400 Error validating access token: The session has been invalidated because the user changed their password or Facebook has changed the session for security reasons.",
+    "bluesky": "at://did:plc:jphedra6dqvi3ylpnenvbsch/app.bsky.feed.post/3n5odr4vvwp2o"
   }
 }
