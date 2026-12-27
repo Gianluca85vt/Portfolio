@@ -1,0 +1,19 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1200" height="900" viewBox="0 0 1200 900" role="img" aria-label="Neutrino-2: 1.45 bits per weight">
+  <defs>
+    <linearGradient id="bg" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0%" stop-color="#18011F"/>
+      <stop offset="62%" stop-color="#4A0A52"/>
+      <stop offset="100%" stop-color="#B600A8"/>
+    </linearGradient>
+  </defs>
+  <rect width="1200" height="900" fill="url(#bg)"/>
+  <g fill="#D7E2EA" font-family="Inter, Helvetica, Arial, sans-serif">
+    <text x="80" y="118" font-size="30" letter-spacing="7" opacity="0.62">NEUTRINO-2</text>
+    <text x="80" y="300" font-size="210" font-weight="700">1.45</text>
+    <text x="80" y="366" font-size="44" font-weight="600" opacity="0.92">bits per weight</text>
+    <text x="80" y="452" font-size="38" opacity="0.78">26.4B parameters, 4.8GB on disk</text>
+    <text x="80" y="508" font-size="38" opacity="0.78">6.3GB with the full 131K context</text>
+    <rect x="80" y="556" width="300" height="3" fill="#D7E2EA" opacity="0.35"/>
+    <text x="80" y="620" font-size="29" opacity="0.6">Fermion Research, 26 December 2026</text>
+  </g>
+</svg>
