@@ -1,0 +1,3 @@
+OpenGOAL project, via its own jak-project repository
+
+- /img/blog/jak-x-pc-port-opengoal-beta/shot-02.jpg

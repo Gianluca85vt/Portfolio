@@ -3,7 +3,7 @@ title: "Jak X PC port: OpenGOAL rebuilt a Lisp engine"
 date: 2026-12-27
 category: Games
 excerpt: A playable Jak X beta landed on 26 December, twenty-one years after the PS2 original. It runs on rebuilt source code rather than emulation.
-cover: /img/blog/jak-x-pc-port-opengoal-beta/shot-01.jpg
+cover: /img/blog/jak-x-pc-port-opengoal-beta/shot-02.jpg
 sources:
   - outlet: PC Gamer
     url: https://www.pcgamer.com/games/racing/the-criminally-overlooked-jak-and-daxter-racing-game-has-joined-the-original-trio-on-pc-with-an-unofficial-port/
@@ -29,6 +29,11 @@ Jak X: Combat Racing came out in 2005, the kart-combat spin-off that closed out 
 Earlier this year the team had not committed to doing it at all.
 
 ## What "port" means here, because it does not mean emulation
+
+<figure>
+  <img src="/img/blog/jak-x-pc-port-opengoal-beta/shot-02.jpg" loading="lazy" width="1440" height="810" alt="" />
+  <figcaption>OpenGOAL project, via its own jak-project repository</figcaption>
+</figure>
 
 The Jak games were written in GOAL — Game Oriented Assembly Lisp, a language Naughty Dog built in-house and used on nothing else. There is no compiler for it. There has not been one outside Naughty Dog's building since the PS2 era, and the company never released it.
 
