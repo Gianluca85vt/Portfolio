@@ -17,7 +17,6 @@ artistView:
     - "Composition: black sits as mass rather than as shading, which keeps the pages legible at tankobon size, where a softer tonal approach would have gone to mud."
   misses:
     - "Reproduction: that line has a native size and no headroom in either direction. A clean high-dpi scan separates the strokes back into a fence, and a phone screen aliases them into grey. The work is harder to reissue than it looks."
-draft: true
 ---
 
 Open almost any Hideshi Hino page and two different drawings are sharing it.
