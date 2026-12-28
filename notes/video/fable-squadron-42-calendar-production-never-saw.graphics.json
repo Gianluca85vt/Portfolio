@@ -1,0 +1,94 @@
+[
+  {
+    "id": "who-i-am",
+    "kind": "lower",
+    "name": "Gianluca Scattarella",
+    "role": "3D Environment & Technical Artist",
+    "handle": "gianlucascattarella.it — Backdrop, every Monday"
+  },
+  {
+    "id": "the-dates",
+    "kind": "bars",
+    "title": "Years from announce to date",
+    "rows": [
+      {
+        "label": "Squadron 42 (2012 to 30 June 2027)",
+        "value": 15,
+        "display": "15 years"
+      },
+      {
+        "label": "Project G.G. (2020, now on hold)",
+        "value": 7,
+        "display": "7 years, no date"
+      },
+      {
+        "label": "Fable (2020, now February 2027)",
+        "value": 7,
+        "display": "7 years, 3 windows"
+      }
+    ],
+    "note": "Announce dates as published by the studios. Squadron 42 counts from the 2012 campaign; Fable's windows are 2025, autumn 2026, February 2027."
+  },
+  {
+    "id": "what-was-said",
+    "kind": "compare",
+    "title": "Two ways to talk about time",
+    "left": "Xbox on Fable, May 2026",
+    "right": "Platinum on Project G.G., 23 Dec",
+    "rows": [
+      [
+        "\"In great shape\"",
+        "\"Could not keep up with the scale\""
+      ],
+      [
+        "\"A window all to its own\"",
+        "No window given"
+      ],
+      [
+        "Moved off a crowded quarter",
+        "Method named as the limit"
+      ],
+      [
+        "About the market",
+        "About the production"
+      ]
+    ],
+    "note": "Both statements are about time. Only one of them describes making a game."
+  },
+  {
+    "id": "vr-cost",
+    "kind": "beats",
+    "title": "What day-one VR re-opens",
+    "items": [
+      "Second camera",
+      "UI in worldspace",
+      "Cutscenes redone",
+      "Scale remeasured",
+      "Weeks per area"
+    ],
+    "note": "Squadron 42 is dated to 30 June 2027 with full VR at launch. No recommended spec and no headset list published."
+  },
+  {
+    "id": "what-gets-eaten",
+    "kind": "timeline",
+    "title": "Where a slip actually lands",
+    "stages": [
+      "Concept",
+      "Blockout",
+      "Model",
+      "Texture",
+      "First light",
+      "Second light",
+      "Bake redo"
+    ],
+    "markAt": 5,
+    "markLabel": "Cut first, every time",
+    "note": "The feature survives a date move. The last ten per cent of the environment does not."
+  },
+  {
+    "id": "the-line",
+    "kind": "statement",
+    "text": "A release date is the one number in this business announced before anybody has costed it.",
+    "attribution": "Architectures of the Void — the Monday editorial"
+  }
+]
