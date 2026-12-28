@@ -17,7 +17,6 @@ artistView:
   misses:
     - "Art direction: in the stills, every bay matches every other bay. Variation is what sells a hand-built interior, and a generator gives you none unless you spend code asking for it."
     - "Reference: reviewers in the thread read it as an interpretation rather than a reconstruction, and that reading is fair — the Mouseion's plan is not known well enough to model it. A consistent scene looks authoritative whether or not it is."
-draft: true
 ---
 
 Open a Corinthian column in a viewport and look at what it costs. The fluting
