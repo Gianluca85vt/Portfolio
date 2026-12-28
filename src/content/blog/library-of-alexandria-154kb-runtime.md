@@ -41,6 +41,11 @@ you can read, a time-of-day switch, and a scholar at a desk.
 
 ## What the 154 KB is counting
 
+<figure>
+  <img src="/img/blog/library-of-alexandria-154kb-runtime/shot-02.jpg" loading="lazy" width="1440" height="810" alt="" />
+  <figcaption>O. Von Corven, 19th century, public domain via Wikimedia Commons</figcaption>
+</figure>
+
 The number drew an argument within hours of being posted, and the argument is
 the useful part. The 154 KB is Sunfield's own code. It does not include Three.js,
 which is what interprets that code into a scene, and Three.js is not small. Load
