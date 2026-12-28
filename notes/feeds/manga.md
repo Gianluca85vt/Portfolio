@@ -1,72 +1,97 @@
-# Manga — harvested 2026-12-28T13:41:24.564Z
+# Manga — harvested 2026-12-28T23:31:13.464Z
 
 ## Anime News Network
 
-### Suikoden: The Anime ‒ Episode 12
-Mon, 28 Dec 2026 08:30:00 -0500 — https://www.animenewsnetwork.com/review/suikoden-the-anime/episode-12/.245247
+### Nintendo Files Patent Application for AI-powered Game Data Compression Technology
+Mon, 28 Dec 2026 18:00:00 -0500 — https://www.animenewsnetwork.com/news/2026-12-28/nintendo-files-patent-application-for-ai-powered-game-data-compression-technology/.245198
 
-The fact that the team chose to animate scenes of the party from a top-down view with a treasure chest in the dungeon with the peculiarities of that semi-flat viewpoint classic RPGs are known for is a cute nod to that effect.
+Patent uses bespoke neural networks to efficiently compress groups of files
 
-### The Ramparts of Ice Season 2 ‒ Episode 27
-Mon, 28 Dec 2026 07:33:40 -0500 — https://www.animenewsnetwork.com/review/the-ramparts-of-ice-season-2/episode-27/.245244
+### Tokyopop Licenses 3 BL Manga, 4 Tokyopop Kids Titles, Kilala Princess Deluxe Omnibus
+Mon, 28 Dec 2026 17:30:00 -0500 — https://www.animenewsnetwork.com/news/2026-12-28/tokyopop-licenses-3-bl-manga-4-tokyopop-kids-titles-kilala-princess-deluxe-omnibus/.245223
 
-Now that I can look back on the show as a whole, this finale acts as a perfect representation of my problems with this season.
+<cite>Strobe in the Dark: Spotlight</cite>, <cite>Set My Heart on Fire</cite>, <cite>Let's Fall in Love in Every Lifetime</cite>
 
-### Voice Actor Ruriko Aoki Announces Marriage
-Mon, 28 Dec 2026 02:23:53 -0500 — https://www.animenewsnetwork.com/interest/2026-12-28/voice-actor-ruriko-aoki-announces-marriage/.245291
+### The Apothecary Diaries Anime Film Drops to #3, Chiikawa Anime Film Stays at #4
+Mon, 28 Dec 2026 17:00:00 -0500 — https://www.animenewsnetwork.com/news/2026-12-28/the-apothecary-diaries-anime-film-drops-to-no.3-chiikawa-anime-film-stays-at-no.4/.245129
 
-Voice of <i>Idolm@ster Cinderella Girls'</i> Riina Tada & <i>Uma Musume's</i> Air Groove posts letter to her fans & colleagues
+<cite>Godzilla Minus Zero</cite> drops to #6, <cite>The Witch on the Holy Night</cite> anime film to #9
 
-### Merry Christmas 2026 From Around the Anime World, Part XV
-Sun, 27 Dec 2026 21:00:00 -0500 — https://www.animenewsnetwork.com/interest/2026-12-27/merry-christmas-2026-from-around-the-anime-world-part-xv/.245272
+### The Winter 2027 Anime Trailer Watch Party Premieres Tonight!
+Mon, 28 Dec 2026 16:45:00 -0500 — https://www.animenewsnetwork.com/watch/2026-12-28/the-winter-2027-anime-trailer-party-premieres-tonight/.245311
 
-Featuring <i>Death Note,</i> Kuromi, Shoko Nakagawa, Minori Chihara, Rumi Okubo, Sayuri Hara, <i>I Want to Love You Till Your Dying Day, Food for the Soul,</i> <i>My Stepmother and Stepsisters Aren't Wicked, Atashin'chi, Everyday Host,</i> & more!
+Watch all the upcoming season's anime trailers with us at 5pm Pacific/8pm Eastern.
 
-### Under Ninja Manga Goes on 3-Month Hiatus to Prepare for Final Arc
-Sun, 27 Dec 2026 20:29:57 -0500 — https://www.animenewsnetwork.com/news/2026-12-27/under-ninja-manga-goes-on-3-month-hiatus-to-prepare-for-final-arc/.245275
+### Viz Adds Frieren: Beyond Journey's End Manga Mini-Series in English
+Mon, 28 Dec 2026 16:30:00 -0500 — https://www.animenewsnetwork.com/news/2026-12-28/viz-adds-frieren-beyond-journey-end-manga-mini-series-in-english/.245183
 
-Manga returns on March 29
+<cite>Frieren: Beyond Journey's End—Prelude: The Manga</cite> debuted on December 2
 
-### Merry Christmas 2026 From Around the Anime World, Part XIV
-Sun, 27 Dec 2026 20:00:00 -0500 — https://www.animenewsnetwork.com/interest/2026-12-27/merry-christmas-2026-from-around-the-anime-world-part-xiv/.245271
+### Monster Strike's Mera×Death: Shinigami to Boku no Ijō na Koi Anime Streams 1st 2 Episodes Early on YouTube
+Mon, 28 Dec 2026 16:04:05 -0500 — https://www.animenewsnetwork.com/news/2026-12-28/monster-strike-mera-death-shinigami-to-boku-no-ijo-na-koi-anime-streams-1st-2-episodes-early-on-/.245304
 
-Featuring <i>Mononoke, Quintessential Quintuplets, Café Terrace and Its Goddesses, Witchblade, A Lull in the Sea,</i> Cogimyun, Daisuke Sakuma, <i>Let's Make a Mug Too, Hell's Paradise,</i> & more!
+1st 2 episodes stream on Tuesday ahead of series' debut on January 5
 
-### Spirit Circle Episodes 1-7 Anime Review
-Sun, 27 Dec 2026 19:30:00 -0500 — https://www.animenewsnetwork.com/review/spirit-circle-episodes-1-7-anime/.245276
+### Live-Action This World is Worth Fighting For Series' Trailer Reveals Theme Song by Asian Kung-fu Generation, January 7 Debut
+Mon, 28 Dec 2026 15:00:00 -0500 — https://www.animenewsnetwork.com/news/2026-12-28/live-action-this-world-is-worth-fighting-for-series-trailer-reveals-theme-song-by-asian-kung-fu-/.245211
 
-It’s heartening that director Tatsuo Sato’s final anime series should be such a high point for his career to end on.
+Asian Kung-fu Generation perform theme song "Watashi o Mamoranaide/Don't Fix Me"
 
-### Merry Christmas 2026 From Around the Anime World, Part XIII
-Sun, 27 Dec 2026 19:00:00 -0500 — https://www.animenewsnetwork.com/interest/2026-12-27/merry-christmas-2026-from-around-the-anime-world-part-xiii/.245268
+### HIDIVE to Stream Tsugumi Project Anime
+Mon, 28 Dec 2026 14:15:01 -0500 — https://www.animenewsnetwork.com/news/2026-12-28/hidive-to-stream-tsugumi-project-anime/.245306
 
-Featuring <i>JoJo's Bizarre Adventure</i>, Cinnamoroll, <i>Takopi's Original Sin,</i> Square Enix, Kojima Productions, Dara-san of Reiwa, Warner Bros. Japan, Makeine: Too Many Losing Heroines!, Mitsuru Miura, <i>Pac-Man</i>, Spike Chunsoft, & more!
+Anime debuts on January 7
 
-### Merry Christmas 2026 From Around the Anime World, Part XII
-Sun, 27 Dec 2026 18:00:00 -0500 — https://www.animenewsnetwork.com/interest/2026-12-27/merry-christmas-2026-from-around-the-anime-world-part-xii/.245266
+### OceanVeil Streams Flip Flappers Anime From January 1
+Mon, 28 Dec 2026 14:00:00 -0500 — https://www.animenewsnetwork.com/news/2026-12-28/oceanveil-streams-flip-flappers-anime-from-january-1/.245295
 
-Featuring <i>Final Fantasy, Spice & Wolf, Mushoku Tensei, Prince of Tennis, Girl Meets Rock!, Dara-san of Reiwa, Tamon's B-Side, </i> Kikuko Inoue, Hamtaro, Project Eevee, & more!
+Series originally aired in Japan in 2016
 
-### Merry Christmas 2026 From Around the Anime World, Part XI
-Sun, 27 Dec 2026 17:00:00 -0500 — https://www.animenewsnetwork.com/interest/2026-12-27/merry-christmas-2026-from-around-the-anime-world-part-xi/.245265
+### One-Punch Man Season 3 Part 2 Streams on Hulu in U.S., Disney+ in Canada on January 9
+Mon, 28 Dec 2026 13:30:00 -0500 — https://www.animenewsnetwork.com/news/2026-12-28/one-punch-man-season-3-part-2-streams-on-hulu-in-u.s-disney-in-canada-on-january-9/.245277
 
-Featuring <i>Chainsaw Man, Street Fighter 6</i>, <i>Sonic the Hedgehog</i>, Chiikawa, <i>Haruhi Suzumiya,</i> Nintendo, Kodansha, <i>Space Brothers,</i> Ryu Ga Gotoku Studio, Tezuka Productions, & more!
+Crunchyroll streams in Latin America, Oceania; Neflix streams in Latin America, ANZ
 
-### Even the Student Council Has Its Holes! Anime Gets Console Game by Entergram
-Sun, 27 Dec 2026 12:15:25 -0500 — https://www.animenewsnetwork.com/news/2026-12-27/even-the-student-council-has-its-holes-anime-gets-console-game-by-entergram/.245262
+### A Certain Dark Item ‒ Episode 11
+Mon, 28 Dec 2026 13:30:00 -0500 — https://www.animenewsnetwork.com/review/a-certain-dark-item/episode-11/.245285
 
-Series ended with 12th episode on Saturday
+Neither superpowers nor intelligence are what make Mugino truly dangerous. Rather, it's simply not caring about the consequences of her actions.
 
-### Spirit Circle TV Anime Unveils More Cast, Ending Theme Song Artist
-Sun, 27 Dec 2026 12:04:18 -0500 — https://www.animenewsnetwork.com/news/2026-12-27/spirit-circle-tv-anime-unveils-more-cast-ending-theme-song-artist/.245267
+### Oceanveil Streams 'In a World Full of Zombies I'm the Only One Who Doesn't Get Attacked' Anime
+Mon, 28 Dec 2026 13:00:00 -0500 — https://www.animenewsnetwork.com/news/2026-12-28/oceanveil-streams-in-a-world-full-of-zombies-im-the-only-one-who-doesnt-get-attacked-anime/.245187
 
-Susumu Chiba, Yōji Ueda, Sachiko Kojima, Fūka Izumi, Nobutoshi Canna join cast
+Series debuts on January 1
 
 ## Crunchyroll News
 
 _Nothing in the last 48 hours._
 
 ## Anime Corner
+
+### HIDIVE to Exclusively Stream Tsugumi Project Starting January 7
+Mon, 28 Dec 2026 18:16:40 GMT — https://animecorner.me/hidive-tsugumi-project-january-7-premiere/
+
+The anime adaptation of ippatu’s post-apocalyptic manga Tsugumi Project premieres January 7, completing HIDIVE’s Winter 2027 simulcast lineup.
+
+### Madoka Magica: Rebellion Returns to US Theaters January 2 Ahead of Walpurgisnacht: Rising
+Mon, 28 Dec 2026 18:14:04 GMT — https://animecorner.me/madoka-magica-rebellion-us-theaters-january-2027/
+
+Madoka Magica: Rebellion returns to select US theaters on January 2, 3 and 6, ahead of Walpurgisnacht: Rising on January 16.
+
+### Sony Takes Down 103-Minute Demon Slayer AI Film From YouTube, X Upload Also Disabled
+Mon, 28 Dec 2026 16:31:13 GMT — https://animecorner.me/sony-demon-slayer-ai-film-taken-down/
+
+An unofficial 103-minute Demon Slayer film made with AI has been removed from YouTube after a copyright request by Sony Music Entertainment (Japan).
+
+### Psyren Anime Returns March 28, 2027 With Three New Episodes
+Mon, 28 Dec 2026 16:17:24 GMT — https://animecorner.me/psyren-anime-new-episodes-announced/
+
+The Psyren anime is set to return on March 28, 2027, with three Kagetora Rescue Arc episodes airing back to back.
+
+### New Gridman Anime Announced With Mecha-Ude Director Okamoto, Reveals First Trailer
+Mon, 28 Dec 2026 15:15:06 GMT — https://animecorner.me/new-gridman-anime-announced/
+
+A new Gridman anime is in production at Mecha-Ude studio TriF, with a first trailer, concept visual and main staff revealed.
 
 ### Interview: Director Seiji Kishi on Maiden Blood - "There Will Be a Lot of Blood"
 Mon, 28 Dec 2026 13:31:05 GMT — https://animecorner.me/interview-director-seiji-kishi-on-maiden-blood-there-will-be-a-lot-of-blood/
@@ -103,32 +128,27 @@ Sun, 27 Dec 2026 09:54:10 GMT — https://animecorner.me/millennium-family-first
 
 The Millennium Family anime premieres in April 2027 on TBS and BS11. Watch the first trailer and see the cast playing the seven immortal Benfield siblings.
 
-### Blue Box Season 3 Announced With Trailer, Visual and New Cast
-Sun, 27 Dec 2026 08:15:04 GMT — https://animecorner.me/blue-box-season-3-announced/
-
-Blue Box Season 3 was announced with a special trailer and visual following the Season 2 finale. Yusuke Kobayashi and Konomi Kohara join the cast.
-
-### Witch Hat Atelier Kitchen & the Magic of Cooking
-Sun, 27 Dec 2026 04:20:47 GMT — https://animecorner.me/witch-hat-atelier-kitchen-the-magic-of-cooking/
-
-I picked up most of my hobbies from anime/manga. That makes me intimately aware&hellip;
-
-### What Chapter Does Black Clover Season 2 End On? Where to Start the Manga After the Anime
-Sat, 26 Dec 2026 17:33:41 GMT — https://animecorner.me/black-clover-season-2-ending-chapter-where-to-continue-manga/
-
-Finished Black Clover Season 2? Here is the manga chapter and volume to start with, how much of the story is left and where to read it in English.
-
-### Black Clover Season 2 Releases Finale Scene of Asta Proposing to Sister Lily, Thank-You Video From Cast
-Sat, 26 Dec 2026 15:57:39 GMT — https://animecorner.me/black-clover-season-2-finale-answer-kaf-thank-you-video/
-
-Black Clover Season 2 released the finale scene of Asta proposing to Sister Lily, set to "Answer" by KAF, and a thank-you video from nine cast members.
-
-### Black Clover Final Season Announced With Teaser Visual, Lucius Zogratis Voice Actor and Design
-Sat, 26 Dec 2026 14:51:10 GMT — https://animecorner.me/black-clover-season-3-final-season/
-
-Black Clover Season 3 will be its Final Season. See Asta's teaser visual and a first look at Lucius Zogratis, voiced by Toshiyuki Morikawa.
-
 ## MyAnimeList News
+
+### Gals! Creator Mihona Fujii Begins New Manga in January 2027
+Mon, 28 Dec 2026 09:54:21 -0800 — https://myanimelist.net/news/75106068?_location=rss
+
+Manga creator Mihona Fujii announced on her X (formerly Twitter) account that she will begin serializing a new manga, titled Pappara Legal! in the March 2027 issue of Cocohana magazine on January 28, 2027. The new manga is described as a legal drama with elements of romantic comedy. Fujii expressed her enthusiasm for the upcoming series and encouraged readers to look forward to the new serialization. Fujii is best known for the comedy romance manga Gals!, which was serialized in Ribon Magazine f...
+
+### Psyren Announces Additional Cast, "Kagetora Dakkan-hen" Airs in Winter 2027
+Mon, 28 Dec 2026 08:03:42 -0800 — https://myanimelist.net/news/75105820?_location=rss
+
+The official X (formerly Twitter) account for the television anime adaptation of Toshiaki Iwashiro s Psyren manga revealed additional cast on Monday. It also announced that the three episodes of Kagetora Dakkan-hen (Kagetora Rescue Arc) are scheduled to premiere on March 28, 2027. Cast Grana: Katsuyuki Konishi (Grand Blue) Junas: Kouki Uchiyama (Sakamoto Days) Shaina: Kengo Kawanishi (Tsue to Tsurugi no Wistoria) Caplico: Yuu Sasahara (Dungeon Meshi) Katsumi Ono (Gaikotsu Kishi-sama, Tadai...
+
+### Pop Band fhána Announces Hiatus Following April 2027 Concert
+Mon, 28 Dec 2026 07:46:31 -0800 — https://myanimelist.net/news/75105760?_location=rss
+
+Pop band fh&aacute;na has announced that they will suspend their activities following a final live concert on April 7, 2027, at EX Theater Roppongi in Tokyo. The announcement was made on Monday through their official website. In their statement, fh&aacute;na said that after carefully discussing their future, they had concluded it would be difficult to continue as a group. They apologized to fans for the sudden announcement and thanked everyone who had supported them throughout their career. Pre...
+
+### New Gridman Anime Project Announced
+Mon, 28 Dec 2026 06:31:11 -0800 — https://myanimelist.net/news/75105563?_location=rss
+
+The Ultraman&times;Gridman Special Night: Yume no Hero Show special event at Tokyo Dome City announced a new Gridman anime project, titled Next Gridman Project on Sunday, revealing the main staff, a concept visual (pictured), and an announcement promo. Staff Director: Okamoto (Mecha-ude) Series Composition, Script: Toshizou Nemoto (Macross &Delta;) Special Effects Supervisor: Takanori Tsujimoto (Monster Strike The Animation) Music: Kow Otani (Kenja no Mago) Studio: TriF Studio Based on the Denk...
 
 ### Ruri Dragon Reveals Lead Cast, Main Staff, Teaser Promo, Fall 2027 Premiere
 Mon, 28 Dec 2026 02:27:09 -0800 — https://myanimelist.net/news/75105070?_location=rss
@@ -159,26 +179,6 @@ The official website for the television anime adaptation of Akira Kazugai s Odor
 Sun, 27 Dec 2026 00:36:22 -0800 — https://myanimelist.net/news/75100974?_location=rss
 
 The 12th and final episode of Ao no Hako Season 2 (Blue Box Season 2) ended with an announcement of a third season on Sunday. The website also revealed additional cast pair and announcement visual (pictured), and promotional video. Voice actors Yuusuke Kobayashi (Tetsunabe no Jan!) and Konomi Kohara (Awajima Hyakkei) are joining the cast as Haruto Yusa and Akari Hyodo, respectively. Produced by Telecom Animation Film, the first season aired in 25 episodes in Fall 2024. The second season produced...
-
-### Horror Manga Creator Hideshi Hino Dies at 80
-Sat, 26 Dec 2026 08:52:00 -0800 — https://myanimelist.net/news/75097842?_location=rss
-
-Hideshi Hino, the manga creator known for Zouroku no Kibyou and Jigokuhen, died on December 21. He was 80. Hino s daughter, Naoko Hoshino, announced his death on a statement, writing, "He has departed to be with his beloved wife." She explained that the family held a private funeral in accordance with his wishes, which delayed the announcement. She also declined condolence gifts and visits, while expressing her gratitude to everyone who had shown her father kindness and support du...
-
-### Black Clover Final Season in Production
-Sat, 26 Dec 2026 07:41:27 -0800 — https://myanimelist.net/news/75097560?_location=rss
-
-The 12th and final episode of Black Clover 2nd Season ended with an announcement on Saturday that a final season is in production. The official website also revealed additional cast and a teaser visual (pictured). Cast Lucius Zogratis: Toshiyuki Morikawa (Black Torch) Lilith, Nahamah: Satsuki Kokubu (Chainsaw Man) Megicula: Nozomi (Mizu Zokusei no Mahoutsukai) Lucifero: Takehito Koyasu (Yomi no Tsugai) Adrammelech: Souichirou Hoshi (Fate/strange Fake) Allen Fiarain: Gakuto Kajiwara (Kill Ao) Pro...
-
-### Tensei shita Daiseijo wa, Seijo de Aru Koto wo Hitakakusu Gets Second Season
-Sat, 26 Dec 2026 06:01:32 -0800 — https://myanimelist.net/news/75097229?_location=rss
-
-The 13th and final episode of Tensei shita Daiseijo wa, Seijo de Aru Koto wo Hitakakusu (A Tale of the Secret Saint) ended with an announcement on Saturday that a second season is in production. Produced by Felix Film, the first anime season began airing on October 3. Crunchyroll streamed the anime with subtitles in multiple languages. Touya began penning the adventure fantasy series on the Shousetsuka ni Narou website in January 2019. Earth Star Entertainment began publishing the novel in June...
-
-### Spin-off Manga Chou Kaguya Meshi! Gets Anime Adaptation
-Sat, 26 Dec 2026 05:43:03 -0800 — https://myanimelist.net/news/75097208?_location=rss
-
-The Tsukuyomi Kansha-sai: Mecha Uma Pancake Party online event announced that an anime adaptation of Teruya s Chou Kaguya Meshi! spin-off manga on Saturday, revealing a commemorative illustration (pictured right) by creator and promotional video. Introduction Set a decade after the events of the movie, the story revolves around Kaguya and her friends enjoying their everyday lives through delicious food. The staff behind Chou Kaguya-hime! (Cosmic Princess Kaguya!) movie will reunite for the...
 
 ## Otaku USA
 

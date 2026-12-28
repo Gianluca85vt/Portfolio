@@ -1,4 +1,4 @@
-# Games — harvested 2026-12-28T13:41:24.564Z
+# Games — harvested 2026-12-28T23:31:13.464Z
 
 ## Eurogamer
 
@@ -45,6 +45,26 @@ _Nothing in the last 48 hours._
 
 ## Push Square
 
+### Game of the Year: Best PS5 Story Game of 2026
+Mon, 28 Dec 2026 20:00:00 GMT — https://www.pushsquare.com/features/game-of-the-year-best-ps5-story-game-of-2026
+
+Proper page turners. Alongside our Game of the Year top 10 list and personal picks from the Push Square editorial team, we are recognising the best PS5 games of 2026 in select categories. Today is the turn of the best PS5 story game of 2026 . Bronze Trophy: The Blood of Dawnwalker Read the full article on pushsquare.com
+
+### Game of the Year: #5 - Control Resonant Is Brilliant Remedy Quirkiness
+Mon, 28 Dec 2026 16:00:00 GMT — https://www.pushsquare.com/features/game-of-the-year-5-control-resonant-is-brilliant-remedy-quirkiness
+
+Weird and wonderful. Remedy is quite possibly the most inventive developer working today. Across everything from Quantum Break to Alan Wake 2 , each game has that undeniable Remedy flare. That intangible quirkiness that permeates every gameplay system, every story moment, and every music choice. Read the full article on pushsquare.com
+
+### Ananta s Watch Dogs-Inspired Gameplay Revealed in New PS5 Promo Video
+Mon, 28 Dec 2026 14:30:00 GMT — https://www.pushsquare.com/news/2026/12/anantas-watch-dogs-inspired-gameplay-revealed-in-new-ps5-promo-video
+
+But is it shameless? Ananta has showcased a series of short promo videos which will presumably run on YouTube and television in the weeks leading up to its 15th January launch. These give us our first look at the game’s Watch Dogs -inspired hacking gameplay, which allows you to move cars, commandeer security cameras, and even eject items from vending machines. Read the full article on pushsquare.com
+
+### Updated PS5 Privacy Policy Allows Your Personal Data to Be Used for AI Training
+Mon, 28 Dec 2026 14:00:00 GMT — https://www.pushsquare.com/news/2026/12/updated-ps5-privacy-policy-allows-your-personal-data-to-be-used-for-ai-training
+
+It's not sitting well. PS5 fans are fuming over a new global PS5 privacy policy which appears to suggest Sony can use your data to train AI tools. The document – sent out to players on Boxing Day but in effect since September 2026 – permits personal player information to be used to develop machine learning models. Read the full article on pushsquare.com
+
 ### Game of the Year: Stephen s Top 5 PS5 Games of 2026
 Mon, 28 Dec 2026 11:00:00 GMT — https://www.pushsquare.com/features/game-of-the-year-stephens-top-5-ps5-games-of-2026
 
@@ -70,26 +90,21 @@ Sun, 27 Dec 2026 11:00:00 GMT — https://www.pushsquare.com/features/game-of-th
 
 Love is a long, long road. Our individual Game of the Year articles allow our lovely team of writers and editors to share their own personal PS5 picks for 2026. Today, it's the turn of assistant editor Robert Ramsey . 5. Trails beyond the Horizon Read the full article on pushsquare.com
 
-### Feature: Going Platinum: I Don t Really Know Why I Bothered with Sonic Frontiers
-Sat, 26 Dec 2026 20:00:00 GMT — https://www.pushsquare.com/features/going-platinum-i-dont-really-know-why-i-bothered-with-sonic-frontiers
-
-But I did. Platinum Trophy #42: Sonic Frontiers Date Earned: 25th November 2022 Read the full article on pushsquare.com
-
-### Game of the Year: #7 - Phantom Blade Zero Is Intense, Flashy, and Incredible
-Sat, 26 Dec 2026 16:00:00 GMT — https://www.pushsquare.com/features/game-of-the-year-7-phantom-blade-zero-is-intense-flashy-and-incredible
-
-S-Game debuts with an S rank. Phantom Blade Zero is the first game S-Game released in the West, so to go from unknown newcomer to Game of the Year contender within just one release is a highly commendable feat in itself. What makes the achievement even more impressive is it's blatantly obvious the team knew it had something special on its hands all this time. Read the full article on pushsquare.com
-
-### These 3+ PS5 Games Will Be Delisted or Disabled in January & February 2027
-Sat, 26 Dec 2026 14:00:00 GMT — https://www.pushsquare.com/news/2026/12/these-3plus-ps5-games-will-be-delisted-or-disabled-in-january-and-february-2027
-
-We hardly knew ye. As Sony’s deadline for physical games gets agonisingly close, these articles about delisted games are only going to grow in importance. I’ve made it my mission to collate every upcoming PS5 game removal, server delisting, and more for some time now. Read the full article on pushsquare.com
-
 ## Game Developer
 
 _Nothing in the last 48 hours._
 
 ## VGC
+
+### Pokémon Winds and Waves needs to avoid Scarlet and Violet s biggest mistakes on Switch 2
+Mon, 28 Dec 2026 16:00:30 +0000 — https://www.videogameschronicle.com/features/pokemon-winds-and-waves/
+
+2027 preview: Can Pokémon kick off the next generation with a bang? Source
+
+### Final Fantasy 7 Revelation finally ends a story announced 11 years ago, and everyone s invited
+Mon, 28 Dec 2026 14:00:30 +0000 — https://www.videogameschronicle.com/features/final-fantasy-7-revelation-2027/
+
+2027 Preview: Square Enix's epic remake trilogy will roll credits on all formats at once… Source
 
 ### Will Resident Evil Veronica finally give the Dreamcast classic the mainstream recognition it deserves?
 Sun, 27 Dec 2026 16:00:51 +0000 — https://www.videogameschronicle.com/features/will-resident-evil-veronica-finally-give-the-dreamcast-classic-the-mainstream-recognition-it-deserves/
@@ -101,69 +116,99 @@ Sun, 27 Dec 2026 14:00:18 +0000 — https://www.videogameschronicle.com/features
 
 2027 Preview: Kirby's next 3D game promises to finally be a fully open-world adventure… Source
 
-### Virtua Fighter Crossroads looks like the fighting game to watch in 2027
-Sat, 26 Dec 2026 16:00:54 +0000 — https://www.videogameschronicle.com/features/virtua-fighter-crossroads-looks-like-the-fighting-game-to-watch-in-2027/
-
-2027 Preview: Virtua Fighter Crossroads is set to be the freshest fighting game in years… Source
-
-### After years of delays, will Playground s Fable deliver the same magic as Lionhead s classics?
-Sat, 26 Dec 2026 14:00:32 +0000 — https://www.videogameschronicle.com/features/fable-2027/
-
-2027 Preview: After numerous delays Fable is finally, definitely, probably coming in February… Source
-
 ## Polygon
 
-### Disney Under Fire After Plan Restrictions Block Streaming Away from Home
-Mon, 28 Dec 2026 13:30:24 GMT — https://www.polygon.com/disney-plus-im-away-request-single-household-controversy/
+### Indie Studio Pre-Releases Game on Roblox to Stay Ahead of AI Clones
+Mon, 28 Dec 2026 23:05:24 GMT — https://www.polygon.com/draw-a-line-roblox-pre-release-ai-clones/
 
-Disney Plus has introduced policies that prevent fans from escaping ads regardless of their subscription plan and raised its prices several times. The streaming service has thousands of beloved shows and movies that scratch just about anyone's nostalgic itch, but sometimes it feels like that's all it has going for it, as fans become increasingly unhappy.
+AI and vibe coding make it possible for anyone to create their own game, whether or not they have game development skills. While many use AI tools to turn their original concepts into reality, others take advantage of AI to make clone games.
 
-### Nintendo Was Practically Invincible in 2026
-Mon, 28 Dec 2026 13:00:18 GMT — https://www.polygon.com/nintendo-2026-switch-2-year-in-review/
+### One of the Year's Best Indie Games Was Made Largely in 40-Minute Increments
+Mon, 28 Dec 2026 20:46:48 GMT — https://www.polygon.com/titanium-court-ap-thomson-interview/
 
-Except Nintendo, it seems. Amid unprecedented turmoil, the company executed the Switch 2's second year so smoothly, it almost defies belief.
+Before Grand Theft Auto 6 began sweeping awards shows, there was another ambitious game winning gold near the start of 2026: Titanium Court . The oddball match-3 strategy game by AP Thomson made a splash at this year’s Independent Games Festival, winning the show’s coveted Seumas McNally Grand Prize ahead of its public release one month later. That feat was all the more impressive because Thomson had also won that award one year earlier for his work on Consume Me alongside Jenny Jiao Hsia.
 
-### Saber Interactive Shows Interest in Reviving Mass Effect After KOTOR
-Mon, 28 Dec 2026 12:41:17 GMT — https://www.polygon.com/saber-interactive-mass-effect-revival-kotor-remake-devs/
+### 8 Near-Perfect Thriller Miniseries That Hook You in the First Episode
+Mon, 28 Dec 2026 20:42:21 GMT — https://www.polygon.com/8-near-perfect-thriller-miniseries-instant-hook/
 
-Saber Interactive took over BioWare's Star Wars: Knights of the Old Republic remake after Aspyr stepped away from the project. For years, there was barely any news about the game, leading many to believe it had been put on the back burner. That changed when a new trailer aired at The Game Awards earlier this month.
+An engaging first episode is a promising marker that differentiates an exceptional miniseries from a middling one. Even if the pacing is languid, the tension surrounding unanswered questions can hook you immediately . Whether you’re looking for fast-paced thrillers or ones that keep the cards close to their chest, here are 8 near-perfect thriller miniseries that are well worth your time.
 
-### Polygon's Sexiest (Digital) Man (Not) Alive 2026
-Mon, 28 Dec 2026 12:00:18 GMT — https://www.polygon.com/hottest-men-video-games-2026/
+### One of GTA 6's Best Missions Is Officially Getting Backlash From Doctors IRL
+Mon, 28 Dec 2026 20:17:52 GMT — https://www.polygon.com/gta-6-hospital-violence-acep-letter/
 
-Insomniac’s latest superhero romp may have gotten a mixed reception from fans and critics, but ahead of the launch of Marvel's Wolverine , the internet was in an absolute lather over Logan’s body hair. A deep dive preview at State of Play in June prompted social media users to shower praise on the character’s luxuriant — and comics-accurate — pelt of torso fur. While some quibbled over the character’s lack of armpit hair, the overwhelming reaction was one of intense thirst.
+Chapter 1 of Grand Theft Auto 6 closes with a visit to the hospital that goes very wrong. In "Discharge Time," Lucia arrives at Vice City Hospital to collect a badly wounded Jason, only for corrupt cops and masked men to come after them. With Jason unable to walk, Lucia puts him in a wheelchair and hands him a gun, and players fight through the corridors and emergency room, switching between the two.
 
-### 32 Years Later, Star Trek's Most Important Movie Is Officially Free on Streaming
-Mon, 28 Dec 2026 03:55:17 GMT — https://www.polygon.com/star-trek-generations-streaming-free-december-2026/
+### How to hunt animals in GTA 6
+Mon, 28 Dec 2026 19:46:49 GMT — https://www.polygon.com/gta-6-hunting-unlock-sell-how-to/
 
-Released in 1994 and currently available to stream for free on Pluto TV, Star Trek: Generations brought Captain James T. Kirk (William Shatner) and Captain Jean-Luc Picard ( Patrick Stewart ) together on the big screen for the first and only time. The result is a movie that divided fans, delivered one of the franchise's most controversial deaths, and destroyed one of television's most beloved starships. More than three decades later, Generations deserves another look, particularly for what it has to say about growing older, accepting loss, and knowing when it's time to move on.
+Hunting animals is one of the secondary activities in Grand Theft Auto 6 . There's a list of 61 animals to hunt, including some rare ones to look for, and even a system where the quality of each target is examined. Although completely optional, hunting is a good way to earn some money and get closer to reaching 100% completion.
 
-### Steven Spielberg Officially Taking on New Genre for Next Movie
-Mon, 28 Dec 2026 02:45:17 GMT — https://www.polygon.com/steven-spielberg-new-movie-western-heart-in-winter/
+### Mixtape's Soundtrack Is Licensed in Perpetuity, and Artists Licensed Songs 'for Pennies'
+Mon, 28 Dec 2026 19:00:21 GMT — https://www.polygon.com/mixtape-licensing-johnny-galvatron-interview/
 
-Steven Spielberg is finally getting his chance to make a Western, and he's bringing some serious star power along for the ride. The legendary filmmaker is developing an adaptation of The Heart in Winter , with Jessie Buckley ( Men ), Cillian Murphy ( Oppenheimer ), and Mark Rylance ( Bridge of Spies ) set to star.
+As a three-hour indie game, Mixtape might sound like a low-cost project from a development standpoint. That equation changes as soon as you play the game and hear songs by the likes of The Smashing Pumpkins, Joy Division, and The Cure. Music licensing can be a pricey proposition. Grand Theft Auto 6 is living proof of that, which is estimated to have spent up to $16 million of its budget on music alone. Thankfully, Mixtape didn’t need to break the bank to land killer songs.
 
-### Robert Pattinson's James Bond Officially Has a New Role in Bond 26
-Mon, 28 Dec 2026 01:15:17 GMT — https://www.polygon.com/james-bond-26-robert-pattinson-007-changes/
+### Marvel Officially Confirms Where ‘Daredevil: Born Again’ Season 3 Fits Into the MCU Timeline
+Mon, 28 Dec 2026 18:40:59 GMT — https://www.polygon.com/daredevil-born-again-season-3-mcu-timeline-avengers-doomsday/
 
-Director Denis Villeneuve's upcoming James Bond has finally found its 007. In November, Amazon MGM Studios announced Robert Pattinson will be donning the tux and wearing the gadget-infused watch as the seventh big-screen Bond.
+Daredevil: Born Again season 2 ended on a huge cliffhanger . The finale saw Karen Page (Deborah Ann Woll) put on trial for acts of vigilantism with Matt Murdock (Charlie Cox) defending her. Because she is being charged under the Safer Streets Initiative enacted by Mayor Wilson Fisk (Vincent D’Onofrio), Fisk is called to the witness stand.
 
-### Samuel L. Jackson’s R-Rated 105-Minute Disaster Movie Is Officially Free to Stream
-Mon, 28 Dec 2026 01:01:17 GMT — https://www.polygon.com/snakes-on-a-plane-20th-anniversary-pluto-tv-free-streaming/
+### All active Petit Planet codes list
+Mon, 28 Dec 2026 17:38:40 GMT — https://www.polygon.com/petit-planet-codes-list-redeem-how-to/
 
-Hollywood marketing departments spend millions of dollars trying to communicate the appeal of a movie to potential audiences. In 2006, New Line Cinema managed to do it in four words, although its leading man had to do some convincing . Snakes on a Plane was both a synopsis and a sales pitch, and putting Samuel L. Jackson's name on the movie poster made the movie even more enticing . The film became an internet sensation months before anyone had seen it.
+Petit Planet codes make your interstellar life that bit more comfortable with the free stuff they provide. You'll get things like Sea Whistles (one of the game's currency types) and Lucasprouts, another currency you can turn into Sea Whistles, among other things. Petit Planet launched with a handful of active codes, and HoYoverse has a tradition of providing at least a few during every update even well after launch.
 
-### Baldur's Gate 3 Prequel Officially Announced for June 2027 Release
-Mon, 28 Dec 2026 00:45:17 GMT — https://www.polygon.com/baldurs-gate-3-shadowheart-prequel-book-2027-release-date/
+### PlayStation Quietly Changes Privacy Policy, and Your Data Can Now Train AI
+Mon, 28 Dec 2026 17:20:11 GMT — https://www.polygon.com/playstation-privacy-policy-ai-training-person-info/
 
-The world of Baldur’s Gate 3 is expanding beyond video games once again, with a new official prequel novel set to explore the darker corners of the Forgotten Realms . The upcoming book will take readers beneath the streets of Baldur’s Gate, where a murder threatens to expose the secrets of a secretive religious order.
+PlayStation will now exploit its users' personal information to develop and train artificial intelligence and machine learning models. In fact, it appears to have been doing so since September, according to a recently publicized update to Sony Interactive Entertainment's privacy policy, which permits Sony to use personal information (PI) to "develop, enhance, and optimize new technologies, such as AI-powered tools and capabilities."
 
-### Sylvester Stallone’s Rocky Biopic Just Vanished From Most Theaters — Here’s Where to Watch It At Home
-Sun, 27 Dec 2026 23:00:17 GMT — https://www.polygon.com/sylvester-stallones-rocky-biopic-just-vanished-from-most-theaters-heres-where-to-watch-it-at-home/
+### GTA 6's Chapter 4 Comes With A Ragebaiting Catch
+Mon, 28 Dec 2026 16:47:28 GMT — https://www.polygon.com/gta-6-chapter-4-3-hotel-y-fast-travel-tablet-hideout/
 
-Sylvester Stallone's hit film Rocky put him on the map. Throughout the years, the story of how Stallone made the film has become the stuff of legend. Now, with the film I Play Rocky , star Anthony Ippolito plays Stallone during that time period, exploring how Rocky came to be in a film by Peter Farrelly. And now, after being in theaters for over a month, I Play Rocky is slowly being pushed out thanks to its streaming debut. But it isn't necessarily a bad thing given the indie film's relatively strong box office pull in cinemas!
+After spending maybe 100 hours in the third chapter of Grand Theft Auto 6 , I did the brave thing and finally moved on to chapter four. The post-heist chapter feels luxurious at first — Jason and Lucia get to check into a five-star hotel with a dedicated concierge. There's room service and all sorts of car services at the Y Hotel. The ocean view from the hotel room's balcony? Gorgeous. Yet there's one quiet downside to this land of luxury that's making chapter 4 feel like a slog.
 
 ## PC Gamer
+
+### Tabletop Simulator dev uses 'AI-assisted programming' but denies use of AI-generated art following community suspicions
+Mon, 28 Dec 2026 22:42:48 +0000 — https://www.pcgamer.com/gaming-industry/game-development/tabletop-simulator-dev-uses-ai-assisted-programming-but-denies-use-of-ai-generated-art-following-community-suspicions/
+
+Earlier this month, Tabletop Simulator developers Berserk Games addressed suspicion from players that it used AI-generated art and other assets in its massive 2.0 update. "Tabletop simulator has zero AI assets in the game or outside it," creator Jason Henry wrote at the time in a now-edited Reddit post . Last week, Berserk Games released a full AI statement to clear things up even more. In it, Henry reiterates that neither the new logo nor "any of the artwork, models, textures, icons or other player-facing assets" were made with generative AI. However, the statement does confirm that the developer uses "AI-assisted programming" to help it "write code more efficiently, create automated tests and investigate bugs." Henry said the game engine Tabletop Simulator uses, Unity, is phasing out some of the systems it's built on and the AI-assisted programming tools are "particularly useful" for rewriting old systems and testing new ones. "What we love most about working on Tabletop Simulator is coming up with new ideas and figuring out how to bring them to life," Henry wrote. "Spending less time rewriting existing systems gives us more time to build tools like the Object Editor and Table Builder and see what you guys create with them." Berserk Games also points to Steam's AI disclosure guidelines for why it hasn't noted this on Tabletop Simulator's store page. Valve only requires developers to disclose AI-generated assets that players can see in the game rather than code running under
+
+### In a year of great 80+ hour games, Creature Kitchen is bite-sized but plenty fulfilling
+Mon, 28 Dec 2026 17:29:20 +0000 — https://www.pcgamer.com/games/sim/in-a-year-of-great-80-hour-games-creature-kitchen-is-bite-sized-but-plenty-fulfilling/
+
+Personal Pick (Image credit: Future) In addition to our main Game of the Year Awards 2026 , each member of the PC Gamer team is shining a spotlight on a game they loved this year. We'll post new personal picks each day throughout the rest of the month. You can find them all here . I'm tired, boss. In September Valheim hit 1.0, so I put another 90 or so hours into it (having already played it for 100 over the years). In October, Enshrouded went full release so now I've banked 80 more hours there. November was all GTA 6, all the time, to the tune of well over 100 hours (and I'm still nowhere near to being done). I love those long games, games you can play every day for weeks or even months, where they legitimately feel like they become a part of your life. But after the past few overly busy months I'm feeling a special appreciation for games that let me sit down and get through them in a single evening. Not every experience needs to provide endless hours of entertainment. Some can be just as effective within a single session. (Image credit: The Rat Zone) Creature Kitchen is. It's an offbeat cooking sim where you find yourself in a creaky little cabin in the woods preparing meals for a bunch of spooky creatures and critters. I finished it in a total of three hours (though it'll take another few hours to 100% it, which I plan to do on another delightful evening over the holiday break), and those three hours were just as satisfying as any three hours in all those bigger and longer
+
+### PC Gamer's hardware reviews of 2026: The PC gear which scored the highest... and the pariahs which scored the lowest
+Mon, 28 Dec 2026 17:00:00 +0000 — https://www.pcgamer.com/hardware/pc-gamers-hardware-reviews-of-2026-the-pc-gear-which-scored-the-highest-and-the-pariahs-which-scored-the-lowest/
+
+It's kinda tempting to look back on 2026 like it was some sort of fallow year for PC gaming hardware. A hiatus in tech owing to the fact that Sam Altman was greedily gathering RAM modules like some morally bankrupt vision of Smaug coiled around a mountain of memory. Actually, that's not fair. Gear of the Year (Image credit: Future) Check out more of the year's best tech in our PC Gamer Hardware Awards 2026 coverage. All the morally bankrupt AI moguls have been just as desperate to fit out more and more data centres with as much memory as their little fists can hold onto to justify balancing the global economy on the altar of an approximation of super-intelligence. And breathe. But while we've not had either a new graphics card generation from Nvidia or AMD, or a new round of desktop CPUs from AMD or Intel—refreshes and respins aside—there has still been a huge number of products released this year. And some of them have been genuinely great, too. Monitors have been some of the shining lights of PC gaming tech released in 2026, and we've actually reviewed more screens than any other category of hardware this year. That's been followed by mice and keyboards and headsets, because if you can't buy a damned gaming PC or upgrade your graphics card, you sure as hell better be able to upgrade your setup with some stellar peripherals. We have also reviewed a ton of laptops this year, too, though that has been among our lowest average scoring category of product. And I reckon I could h
+
+### Deus Ex 'would have had to think about Marxism' if it was made in the age of AI, says one of its writers, but instead it came at 'the end of history'
+Mon, 28 Dec 2026 16:00:00 +0000 — https://www.pcgamer.com/games/rpg/deus-ex-would-have-had-to-think-about-marxism-if-it-was-made-in-the-age-of-ai-says-one-of-its-writers-but-instead-it-came-at-the-end-of-history/
+
+Here's the thing: Deus Ex is one of the greatest games of all time. This is partly because it's one of very few entertainment products that let you construct ladders out of landmines and comfort someone on the death of their father with a fat wet lip smack . But it's also because it takes a sprawling swing at all sorts of weighty matters of political philosophy. Deus Ex is home to Situationists , right-wing militias, musings on god and the state and at least one Australian bartender who loves market authoritarianism. But in spite of the various thinkers and thoughts it namedrops, one is notably absent: Karl Marx. When I spoke to Deus Ex and Invisible War writer Sheldon Pacotti earlier this year, I asked him why. "There was, like, the [Francis] Fukuyama moment of The End of History: liberal democracy's gonna conquer the world. Marx is no longer relevant". Coming after the collapse of the Soviet Union and before global capitalism tottered following the 2008 financial crisis, Deus Ex and its sequel reflect the conditions of their production—there was very little Marx in the water back then. "And I hadn't read a lot [of Marx]. I had read some Karl Marx: I'd read The German Ideology, a few essays and stuff, but not deeply." Pacotti's engagement with Marx, and particularly Capital , came only after his work on the Deus Ex games was finished. "Marx characterises capital as just a living organism, right? … For me it was kind of like a lightbulb going on, reading the book, because you
+
+### It might not be the best gaming mouse to launch in 2026, but my heart is with the Logitech G Pro X2 Superstrike and its revolutionary analog click tech
+Mon, 28 Dec 2026 16:00:00 +0000 — https://www.pcgamer.com/hardware/gaming-mice/it-might-not-be-the-best-gaming-mouse-to-launch-in-2026-but-my-heart-is-with-the-logitech-g-pro-x2-superstrike-and-its-revolutionary-analog-click-tech/
+
+Gear of the year Logitech G Pro X2 Superstrike The G Pro X2 Superstrike was the first gaming mouse to launch with proper analog click technology, allowing for super speedy clicks that promise to reduce reaction time. It's not perfect, and it's expensive, but it looks like it's set in motion the wheels of the gaming mouse industry to hopefully make analog switches a staple, just like they are for gaming keyboards. Key specs: Haptic-inductive analog clicks | 44K DPI | 59–61 g | Wireless Read our full review The Razer Viper V4 Pro is the best gaming mouse to launch in 2026. However. There's a special place in my heart for the Logitech G Pro X2 Superstrike . It made me a little sad, in one respect, to hand the title over to the Viper V4 Pro, given the Superstrike has done something much more revolutionary by throwing analog switches into the mix. Gear of the Year (Image credit: Future) Check out more of the year's best tech in our PC Gamer Hardware Awards 2026 coverage. I got my mitts on the Superstrike for the first time early in the year, at Logitech's Swiss HQ. There, myself and the others granted the inside scoop were shown exactly how the Superstrike came into being and what makes it tick . And I was smitten. I'm no longer quite as smitten as I was back then, but I still have a lot of time for it—especially how it will likely change the gaming mouse industry. But I'm getting ahead of myself. What exactly makes it special, you ask? That would be its 'haptic inductive trigger 
+
+### 2026 was the year of Deadlock—a high-quality live service antidote, lifted high by the power of fanart
+Mon, 28 Dec 2026 15:00:00 +0000 — https://www.pcgamer.com/games/moba/2026-was-the-year-of-deadlock-a-high-quality-live-service-antidote-lifted-high-by-the-power-of-fanart/
+
+Deadlock's been on a meteoric rise this year—while I've been playing Valve's new MOBA off and on again since it went into its 'closed' beta (getting an invite is super easy), it really has been staggering just how many players it's been raking in despite not technically being released just yet. Hopping over onto SteamDB, we can see the game's gone from around 15,000-30,000 concurrents in 2025 to well over the 100,000 mark in 2026. This all kicked off with the Old Gods, New Blood update back in January, which saw a spike up to that 100k mark for the first time since the game's publicity restrictions were lifted in late 2024. Since then, it's been a steady climb, with the City Never Sleeps update knocking its concurrents above the 300,000 mark. That puts it in an all-time peak company with some real heavy-hitters. It's number 59 on those all-timer charts at the time of writing, which really isn't bad for a game that isn't even out yet. So, why is that? Stating the obvious Reason number one: It's good. Alright, let me get a little more specific—Deadlock is a fantastic videogame. It's a meeting of some of the industry's best experts in their respective fields. Valve, just as a studio, has nigh-on perfected the art of shooter design. You put some of the same minds that made Team Fortress 2, Counter-Strike, and Half-Life together in one third-person shooter, and it's bound to be good. (Image credit: Valve) That it's in the source engine helps, too. This thing's already somewhat-sol
+
+### The future of Fallout and The Elder Scrolls: Everything Bethesda announced in 2026
+Mon, 28 Dec 2026 14:00:00 +0000 — https://www.pcgamer.com/games/the-elder-scrolls/the-future-of-fallout-and-the-elder-scrolls-everything-bethesda-announced-in-2026/
+
+In July, Bethesda told YouTuber MrMattyPlays , "All of our fans and plenty of creators have been asking for us to lay out our road map for a long time." And so, in 2026 the floodgates opened and the studio finally laid bare everything it has in development. Officially, Bethesda said, "This is a shift in our approach to communication that Bethesda Game Studios has been contemplating for some time now." It's tough not to put this in the context of Microsoft laying off 3,200 staff at studios it owns, though. While Bethesda may not have known layoffs were coming when it decided to change its communication strategy, the atmosphere at Microsoft-owned studios can't have been great. Making sure everyone knows how busy you are and how valuable your future projects will be is one way to keep your head off the chopping block. And Bethesda sure does seem busy. After the Starfield diversion it's doubling down on fan-favorite moneyspinners—the Elder Scrolls and Fallout. While there's definitely a non-zero amount of cynicism about whatever Bethesda does next among those who were underwhelmed by Starfield, there are also plenty of people with fond memories of Skyrim waiting for a "return to form". Bethesda's eager to win them back with something more crowd-pleasing, and the suite of things it talked about in 2026 is full of exactly that. The Elder Scrolls 6: Sentinel While it made sense for Bethesda to announce The Elder Scrolls 6 early to get ahead of the inevitable complaints about Fallout
+
+### PC Gamer Hardware Awards: The best gaming monitor of 2026 is… the Alienware AW3426DW
+Mon, 28 Dec 2026 14:00:00 +0000 — https://www.pcgamer.com/hardware/gaming-monitors/pc-gamer-hardware-awards-the-best-gaming-monitor-of-2026-is-the-alienware-aw3426dw/
+
+Best handheld 2026 Alienware AW3426DW The Alienware AW3426DW is a worthy successor to the display which arguably really kicked off the OLED gaming monitor boom times. It's a real glossy b. which allows the impeccable contrast of OLED panels to really shine through, it's sporting the best and the brightest QD-OLED RGB stripe panel from Samsung, and it delivers all that while undercutting the competition on pricing, too. Key specs: 34-inches | 3440 x 1440 | 280 Hz | 300 nits (full screen) | DisplayHDR True Black 500 Read our full review If you were looking for a bright centre to the PC hardware universe in 2026 then gaming monitors were it. And not just when it comes to OLED displays, either. But, without doubt, it has been the rise of the OLED gaming monitor which has caused the dramatic shift in PC displays, where the premium panels of yesterday are now the absolute budget bargains of today. And still mighty fine monitors they are, too. Gear of the Year (Image credit: Future) Check out more of the year's best tech in our PC Gamer Hardware Awards 2026 coverage. So, it should be no surprise that we have given the Alienware AW3426DW , a glorious QD-OLED ultrawide, the award for the best gaming monitor of 2026. Though, in truth, there were plenty of worthy candidates this year from across the board. We reviewed more gaming monitors in 2026 than any other category of PC hardware, and they had the joint highest average scores alongside PC controllers this year. So yeah, there were 
 
 ### PC Gamer Hardware Awards: The best GPU of 2026 is... the AMD Radeon RX 9070 GRE
 Mon, 28 Dec 2026 12:00:00 +0000 — https://www.pcgamer.com/hardware/graphics-cards/pc-gamer-hardware-awards-the-best-gpu-of-2026-is-the-amd-radeon-rx-9070-gre/
@@ -185,51 +230,16 @@ Sun, 27 Dec 2026 18:00:00 +0000 — https://www.pcgamer.com/games/life-sim/i-hav
 
 I have a crush on Nivalis Nights. A curiosity butterflies, infatuated by flaws, awake at 3 am replaying conversations kind of crush. It's a "slice of life" sim: shop management, farming, open world exploration, and lite dating events all cable tied together by a cybernoir mystery about surviving a hypercapitalist neon cityscape prowled by a serial killer. The enchanting layered maze of a city is alluring, with its massive flying koi fish projections and video advertisements for copying the consciousness of your pet dog. What entranced me even more than any of the simulation gameplay was its cast of 134 unique, fully voice acted weirdos. (Image credit: Ion Lands) Personal Pick (Image credit: Future) In addition to our main Game of the Year Awards 2026 , each member of the PC Gamer team is shining a spotlight on a game they loved this year. We'll post new personal picks each day throughout the rest of the month. You can find them all here . They come in every shade: a donut seller with a thick Bostonian accent, an awkward game developer shut-in, a stiff CorpSec agent fond of handing out fines, a screaming chef with autonomous arms, an adulterous band frontman, and a surprisingly soulful graffiti artist—plus 128 other city dwellers. Nivalis introduces all of its characters with those sitcom sketch concepts and then, in the same way it nudges me towards all the ramps and catwalks of its hive-like city, shows me the layers in its characters too. As she got to know me, Lois melted 
 
-### PC Gamer crafting menace Andrea Shearon's top 10 games of 2026
-Sun, 27 Dec 2026 17:00:00 +0000 — https://www.pcgamer.com/games/pc-gamer-crafting-menace-andrea-shearons-top-10-games-of-2026/
-
-In addition to our official GOTY list and personal picks , an excellent collection of 2026 games that represent the site as a whole, a few PCG staffers also wrote more personal lists of the games they loved most in 2026 . This is as personal as an end-of-year list gets, and that means no hard rules: Personal lists may contain games that aren't on PC, aren't videogames at all (board games are on the table), and games that didn't release in 2026—as long as they were played this year. 10 Grand Theft Auto 6 I've got to get something off my chest: I am a card-carrying Grand Theft Auto hater. I never played the first Red Dead, barely touched the second, and went into GTA 6 kicking and screaming. It's important you know all that to appreciate how much egg is on my face now. I've been rooting for Jason and Lucia's love story every step of the way, and I can't get over how much I adore Raul's particular brand of criminal finesse. I'm creeping up on 200 hours of playtime now. I feel ill. My only qualm is with Rockstar's usual PC release schedule, so I've sequestered GTA 6 to the bottom of my rankings out of spite. My list, my arbitrary rules. But assuming Rockstar's PC release isn't a mess, this won't be the last time I'm swooning over it. 9 Tomodachi Life: Living the Dream Tomadachi Life eased the sting of my slow and painful breakup with The Sims 4. It's gotten too bloated, but somehow still incapable of surprising me. And while I figured Tomodachi Life's lack of control and customiz
-
-### It may not be the most powerful gaming handheld I used this year, but the Asus ROG Ally X20 is the prettiest and the best feeling
-Sun, 27 Dec 2026 16:00:00 +0000 — https://www.pcgamer.com/hardware/handheld-gaming-pcs/it-may-not-be-the-most-powerful-gaming-handheld-i-used-this-year-but-the-asus-rog-ally-x20-is-the-prettiest-and-the-best-feeling/
-
-Asus ROG Xbox Ally X20 Basically the Xbox Ally X from last year but better in almost every way. Cooler temps, a sweeter screen, snappier sticks, and a whole host of extras. The only thing that's not been upgraded is the thing that cost it gaming handheld of the year: the no longer top-of-the-line Z2 Extreme chip. Key specs: 24 GB RAM | 1 TB SSD | AMD Ryzen Z2 Extreme| 120 Hz | Windows 11 View Deal Read our full review If you want the highest frames possible from a handheld gaming PC, I wouldn't recommend the Asus ROG Xbox Ally X20 , the boujee black and gold version of the Xbox Ally X . Its Ryzen Z2 Extreme chip simply can't outpace the Intel G3 Extreme chip in the Acer Predator Atlas 8 . And that's why the Atlas 8 is our pick for the gaming handheld of the year . Gear of the Year (Image credit: Future) Check out more of the year's best tech in our PC Gamer Hardware Awards 2026 coverage. But, in almost every other regard, the X20 wins, and that's why I have kept thinking about it since reviewing it back in October. From the outside, it simply seems like the Ally X with a new aesthetic and an OLED screen, but it's actually quite a bit more than that. For one, it's positively frosty, achieving some of the coolest gaming temps I've ever seen in a handheld despite being pushed to its 35 W limits. At its absolute max, the X20 got up to a CPU temperature of 79°C, which is between 10 and 20°C less than comparable handhelds. That not only means it's cooler on your hands, but importan
-
-### Games are better when they don't worry whether you'll see everything
-Sun, 27 Dec 2026 16:00:00 +0000 — https://www.pcgamer.com/games/games-are-better-when-they-dont-worry-whether-youll-see-everything/
-
-One of my favorite feelings while playing a game is I shouldn't be seeing this . The Ash Lake in Dark Souls, a rare NPC contingency in Baldur's Gate 3, a secret level in a platformer or FPS. That feeling of discovery and thrill requires, on some level, exclusivity. The possibility that I might not have seen the cool thing, and that someone else definitely didn't. Luckily, I also love learning that I missed out on something in a game. When I spoke to Esoteric Ebb ( PCG's RPG of the year ) developer Christoffer Bodegård earlier this year, he told me that he planned on the average player witnessing only 60% of what he actually put in the game. He then revealed to me that I'm not far off from the average player , describing scenes, a boss fight, and even a major area that I completely missed. I was elated. Ditto for Queen's Domain, which took home our metroidvania of the year award . There's a one-way drop to a punishingly difficult late-game area hidden in the second room. I didn't find it until much later, but I did get sucked down a rabbit hole into another, different late-game area from one of the other starting zones. Queen's Domain has multiple such moments that could make formative gaming memories. If you miss one, that's fine: You'll probably organically stumble on a different one. Thief: The Dark Project is an old-school master of this sensation with its massive, open-ended levels. There's no shame in playing through on normal just to get through the game, but I've found
-
-### Silent Hill: Townfall was robbed of its rightful place in the limelight this awards season—I blame myself
-Sun, 27 Dec 2026 15:00:00 +0000 — https://www.pcgamer.com/games/horror/silent-hill-townfall-was-robbed-of-its-rightful-place-in-the-limelight-this-awards-season-i-blame-myself/
-
-I failed you Silent Hill: Townfall . After having an absurdly good time wandering through your foggy and confusing streets, I failed to convey my love of this Scottish horror outside of my Silent Hill: Townfall review . I should have pestered my colleagues more. I should have gone to bat for you during the awards season. I should have done right by what is frankly the best horror game to release this year. But amid the end-of-year fatigue and a little game called Grand Theft Auto 6 , I was distracted and failed to do so. It's only now that I realise my error, but I am too late. (Image credit: Konami) Silent Hill: Townfall is the best horror game this year. And yes, I'm giving it this praise over Resident Evil Requiem, a game I also reviewed and absolutely loved. The margins between these two games are tight, and while some Resident Evil games certainly meet the criteria for a horror game, the swerve back into action for Requiem meant that it wasn't very scary. It rivals my love for the actual town of Silent Hill Townfall, however, was unnerving the whole way through. There was horror in its monsters, story, setting, characters, hell, even some of its puzzles scared me . At times, it was suffocating, but in a way that makes for an excellent horror game. I can still feel the sense of dread that washed over me every time I stepped into the 'other' world (spoiler-free, you're welcome). Its long, narrow hallways, dark empty rooms, echoing wails of monsters, knowing that I was in f
-
-### PC Gamer Hardware Awards: The best gaming headset of 2026 is... the PowerA LucidSound LS500
-Sun, 27 Dec 2026 14:00:00 +0000 — https://www.pcgamer.com/hardware/gaming-headsets/pc-gamer-hardware-awards-the-best-gaming-headset-of-2026-is-the-powera-lucidsound-ls500/
-
-Best gaming headset 2026 PowerA LucidSound LS500 Budget wireless gaming headsets have come a long way in recent years, and the LucidSound LS500 is a great example of those improvements. It's very comfortable over long sessions, sounds great for the cash, and even looks good enough to be taken outside with the Bluetooth connection without embarrassment. And up to 70-hour battery life, for $70? A definite winner. 50 mm drivers | 20-20,000 Hz | Closed-back | Wireless | 70-hour battery life Read our full review It's true that a lot of PC gaming gear can be very pricey these days. Mostly those components that actually go inside your PC. However, budget peripherals have come a long way in the past few years, with far fewer drawbacks than you might expect—and there are few better examples than the PowerA LucidSound LS500 , the winner of our best gaming headset of 2026 award. Gear of the Year (Image credit: Future) Check out more of the year's best tech in our PC Gamer Hardware Awards 2026 coverage. What do you really need from a great affordable gaming headset? Well, a good set of drivers is a must, and the LucidSound LS500's 50 mm units are certainly up to the task. Our Hope found them to deliver "a surprisingly good breadth of sound" in her review. Surprising, because this wireless set has a $70 MSRP . Many headsets in this price range are lacking in the audio department, but not the LS500. It's also very comfortable, owing to its 261 gram weight and mesh construction headband, an
-
-### There were some positives about PC hardware in 2026
-Sun, 27 Dec 2026 14:00:00 +0000 — https://www.pcgamer.com/hardware/there-were-some-positives-about-pc-hardware-in-2026/
-
-You don't need me to tell you the memory crisis sucks, but boy, does the memory crisis suck. AI has been hoovering up a ton of resources; that has taken the pricing of graphics cards, memory, and storage with it. Gear of the Year (Image credit: Future) Check out more of the year's best tech in our PC Gamer Hardware Awards 2026 coverage. In the process, that has made it really tough to buy a somewhat reasonably priced gaming PC, gaming handheld, or gaming laptop this year. And chances are 2027 is going to continue that trend, unless the bubble completely pops or supply suddenly catches up and surpasses demand. And even in the latter scenario, it will still take some time for pricing to come back down Many PC gamers have rightfully been hit by the doom and gloom of it all in 2026, but it was still a good year for a lot of things in the hardware space. We got new tech, we got cheaper tech, and we got lots of it. If you missed some of the best news of the year, here are some positives we found in 2026. Playing all the HITS Logitech really smashed it out of the park with the Logitech G Pro X2 Superstrike . Its inclusion of Haptic Inductive Trigger System (HITS) switches means you're getting rapid trigger in a mouse. The inductive sensing in the clicks means it can register them super quickly and unregister just as quickly. (Image credit: Future) That makes it excellent for precise shots but also for spamming. Then, it adds haptics to give you the feel of a physical switch, and in 
-
-### PC Gamer Hardware Awards: The best gaming keyboard of 2026 is... the Wooting 60HE v2
-Sun, 27 Dec 2026 12:00:00 +0000 — https://www.pcgamer.com/hardware/gaming-keyboards/pc-gamer-hardware-awards-the-best-gaming-keyboard-of-2026-is-the-wooting-60he-v2/
-
-Best gaming keyboard 2026 Wooting 60HE v2 The Wooting 60HE v2 doesn't offer anything drastically new—no TMR switches, for instance, instead sticking with Hall effect—but it has everything you might want from a gaming keyboard and pairs this with a fantastic typing feel. It's a small keyboard but is very customisable, and its software is the best we've used. Key specs: 60% size | Lekker Tikken switches (or choice of others) | Hall effect | Split space bar option Read our full review In a year of soaring hardware prices, the peripherals world—very much including gaming keyboards—has been a big relief. We've clicked and clacked a bunch of new gaming keyboards in 2026, and there have been at least a handful that we really like. That makes picking a winner for the year more difficult, but I reckon the Wooting 60HE v2 takes the title. It's the best gaming keyboard we've seen launch in 2026. Gear of the Year (Image credit: Future) Check out more of the year's best tech in our PC Gamer Hardware Awards 2026 coverage. This year, we've seen some great budget keyboards , as well as some, er, incredibly expensive ones (seriously, come on, Asus ). We've also seen new TMR tech enter the scene , but that tech is often too expensive for what it delivers compared to Hall effect—for most gamers, just better battery life in a peripheral that's fine to leave plugged in anyway. The Razer Reclusa X Mini comes close to taking the crown this year, because it's a very solid mechanical keyboard and cos
-
-### The criminally overlooked Jak & Daxter racing game has joined the original trio on PC with an unofficial port
-Sat, 26 Dec 2026 19:44:26 +0000 — https://www.pcgamer.com/games/racing/the-criminally-overlooked-jak-and-daxter-racing-game-has-joined-the-original-trio-on-pc-with-an-unofficial-port/
-
-If you've ever doubted the passion elicited by Jak & Daxter, Naughty Dog's missing link which connects Crash Bandicoot and Uncharted (and one of the best platformer series of the aughts), look no further than the OpenGOAL ports of the original trilogy. It's among the biggest and most ambitious console port fan projects you can find on the web, and back when work began to wrap up on the port of Jak 3 , it seemed like the comparatively niche racing spinoff Jak X: Combat Racing might not be in the cards. As it turns out, though, Christmas miracles do happen, and a playable beta version of Jak X's OpenGOAL port has just released . It doesn't support online play just yet, but you can get a taste of the old combat-karting game in its standard offline modes and local split-screen. If you haven't played Jak X, it's sort of like Mario Kart if those turtle shells were replaced with lethal explosives and the goal was as much to kill Donkey Kong as it was to outmaneuver him. And instead of Donkey Kong, it's some sort of elf who looks like he escaped the pages of a Battle Chasers comic. If you're concerned this is one of those vibe-coded rush jobs currently upending the retro scene, you'll be happy to learn the team's AI policy is laid out explicitly on its project page . AI-generated contributions from new contributors are not accepted, and anything co-authored with AI agents isn't merged with the main project—anyone caught trying to sneak in "bad contributions that are clearly AI (slop)
-
 ## GameSpot
 
 _Nothing in the last 48 hours._
 
 ## Rock Paper Shotgun
+
+### Callum's most anticipated PC games for 2027
+Mon, 28 Dec 2026 17:00:00 +0000 — https://www.rockpapershotgun.com/callum-most-anticipated-pc-games-for-2027
+
+2027 feels like a big year. Mainly because I turn 30 and will finally be able to relate to that one Bo Burnham song where he's terrified that no one will say "Ah, you're in your twenties. You're still young" ever again. But alas, I'm currently still 28 (or, actually, 29 by the time you're reading this). So, let's cover a few of the releases that will get the coveted, highly sought-after accomplishment of being the final games Callum Williams will play as a spry young man. Read more
 
 ### The fourth RPS Christmas Cracker 2026
 Mon, 28 Dec 2026 10:00:00 +0000 — https://www.rockpapershotgun.com/the-fourth-rps-christmas-cracker-2026
@@ -250,9 +260,4 @@ Being RPS' resident Boring Boris, a lot of my picks made it into this year&rsquo
 Sun, 27 Dec 2026 10:00:00 +0000 — https://www.rockpapershotgun.com/the-third-rps-christmas-cracker-2026
 
 In this strange twilight. 'twixt Yuletide and the next star voyage, the RPS treehouse hurriedly conspires. Quills scratch and parchments spill as its panicked denizens roll up their explosive-laced gambits: Christmas Crackers. This year's last, desperate chance to be funny. Time to enjoy your lovely joke! Read more
-
-### The RPS Selection Box: Callum's bonus games of the year 2026
-Sat, 26 Dec 2026 16:00:00 +0000 — https://www.rockpapershotgun.com/the-rps-selection-box-callum-bonus-games-of-the-year-2026
-
-And so we reach the end of another year. I must say, it's not been my best in terms of gaming efficiency. I played all sorts for guides, and found myself finishing very little of what I'd pick up. Largely because I forgot I was playing them in the first place the moment the scent of the next shiny new game wafted in my direction. At the same time, I sank hundreds of hours into games I never figured I'd love so much. I'm looking at you, Mewgenics . And don't think you're off the hook, Satisfactory , which everyone should feel very lucky didn't come out this year. You were spared from a truly legendary ADHD-powered ramble (particularly about how setting up my oil pipes took years off my life). Either way, I did get some time in for some real gems. Here's a handful of games I had a great time with this year, even if they didn't quite make it into the Advent Calendar. Read more
 
