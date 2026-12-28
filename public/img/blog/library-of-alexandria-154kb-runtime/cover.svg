@@ -1,0 +1,27 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1200 900" width="1200" height="900">
+  <defs>
+    <linearGradient id="bg" x1="0" y1="0" x2="0.6" y2="1">
+      <stop offset="0%" stop-color="#18011F"/>
+      <stop offset="100%" stop-color="#BE4C00"/>
+    </linearGradient>
+  </defs>
+  <rect width="1200" height="900" fill="url(#bg)"/>
+  <g fill="none" stroke="#FFC08A" stroke-opacity="0.26" stroke-width="3">
+    <path d="M820 470 L820 790"/>
+    <path d="M884 470 L884 790"/>
+    <path d="M948 470 L948 790"/>
+    <path d="M1012 470 L1012 790"/>
+    <path d="M1076 470 L1076 790"/>
+    <path d="M790 470 L1106 470"/>
+    <path d="M790 452 L1106 452"/>
+    <path d="M806 790 L1090 790"/>
+  </g>
+  <g fill="none" stroke="#FFD166" stroke-opacity="0.75" stroke-width="2">
+    <path d="M790 452 L948 372 L1106 452"/>
+  </g>
+  <text x="90" y="140" fill="#FFFFFF" font-family="Helvetica,Arial,sans-serif" font-size="36" font-weight="700" letter-spacing="6">ALEXANDRIA, 48 BC</text>
+  <text x="90" y="268" fill="#FFFFFF" font-family="Helvetica,Arial,sans-serif" font-size="150" font-weight="700">154 KB</text>
+  <text x="90" y="372" fill="#FFD166" font-family="Helvetica,Arial,sans-serif" font-size="56" font-weight="700">1.9 MB loaded</text>
+  <text x="90" y="444" fill="#FFFFFF" fill-opacity="0.78" font-family="Helvetica,Arial,sans-serif" font-size="34">Every column generated in JS at page load</text>
+  <text x="90" y="830" fill="#FFFFFF" fill-opacity="0.55" font-family="Helvetica,Arial,sans-serif" font-size="28" letter-spacing="3">BACKDROP</text>
+</svg>
