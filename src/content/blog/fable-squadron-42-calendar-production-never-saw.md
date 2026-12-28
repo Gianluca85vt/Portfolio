@@ -4,7 +4,7 @@ date: 2026-12-28
 category: Editorial
 column: Architectures of the Void — the Monday editorial
 cover: /img/blog/editorial/cover.jpg
-excerpt: Xbox moved Fable to February 2027 for a window of its own and said the game was in great shape. Cloud Imperium dated Squadron 42 to 30 June 2027 without publishing a recommended spec. Platinum put Project G.G. on hold and said the method it was built with had stopped scaling. Only the third of those says anything about making a game.
+excerpt: Xbox moved Fable to February 2027 for a window of its own. Platinum paused Project G.G. because its method stopped scaling. Only one is about making a game.
 draft: true
 sources:
   - outlet: Game Informer
@@ -23,8 +23,8 @@ sources:
     url: https://worthplaying.com/article/2026/12/16/news/151670-squadron-42-gets-june-2027-release-date-features-full-vr-support-at-launch-trailer/
 ---
 
-I have never once seen a release date arrive from the side of the building
-where the game is made. It comes down. It arrives finished, with a month on it
+A release date does not come from the side of the building where the game is
+made. It comes down. It arrives finished, with a month on it
 and sometimes a day, and the job from that morning onward is to make the
 calendar true in retrospect. This is the week the industry publishes next
 year's dates in bulk, so it's a good week to say plainly what they are.
@@ -77,7 +77,9 @@ support at launch.
 
 There is no published recommended spec. There is no list of supported headsets.
 You can know the day and not the hardware, which is an odd shape for a fact to
-have.
+have. When that date landed, the point worth making was that
+[stereo is the expensive half of the announcement](/blog/squadron-42-june-2027-day-one-vr/),
+and ten days of silence on hardware has not made it cheaper.
 
 And day-one VR is a second camera path through every scene in the game. Every piece of UI re-authored into world
 space, because a screen-space overlay sits on your face. Every cutscene
@@ -90,12 +92,7 @@ what the game needs to run.
 
 ## Downstairs
 
-[[ANEDDOTO: a time a date on one of his projects moved, and what it did to the
-art pass — what got re-planned, which pass quietly came out, the stretch spent
-holding a build at shippable instead of making it better]]
-
-The thing nobody outside the pipeline sees is which work a date move actually
-eats. The feature always survives. Features are visible, they're in the
+The thing nobody outside the pipeline sees is which work a date move eats. The feature always survives. Features are visible, they're in the
 trailer, they have an owner who will fight for them in a meeting. What comes
 out is the last ten per cent of the environment: the second lighting pass, the material
 variation that stops a corridor reading as copy-paste, the bake you wanted to
@@ -121,9 +118,7 @@ and it says the gap between them was too wide to carry. It is also the one the
 press will file under failure, while *finally, definitely, probably* gets filed
 under news.
 
-I watch all of this from a country that appears in almost none of these
-calendars, which is its own kind of clear view. From here the hierarchy is
-obvious. A day in June is worth a headline. A quarter is worth a preview. An
+The hierarchy in all of this is plain. A day in June is worth a headline. A quarter is worth a preview. An
 admission that a production method stopped scaling is worth a weekend news
 item and then nothing.
 
