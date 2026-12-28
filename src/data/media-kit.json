@@ -1,42 +1,42 @@
 {
-  "updated": "2026-12-21",
+  "updated": "2026-12-28",
   "search": {
-    "from": "2026-11-21",
-    "to": "2026-12-18",
-    "impressions": 17378,
-    "clicks": 151,
-    "position": 10.4,
+    "from": "2026-11-28",
+    "to": "2026-12-25",
+    "impressions": 18156,
+    "clicks": 135,
+    "position": 10.3,
     "queries": [
       "blender vs websocket",
       "dlss 5 price",
       "dlss 5 cost",
-      "3ds max vibe coded",
       "duke nukem 3d dlss 5",
-      "dlss 5 pass count",
-      "dlss 5 size",
-      "3ds max in blender",
+      "3ds max vibe coded",
       "3ds max interface for blender",
+      "blender 3ds max ui",
+      "blender light accumulation node",
+      "dlss 5 size",
+      "blender light evaluation",
+      "dlss 5 pass count",
+      "3ds max in blender",
+      "blender 5.3 light nodes",
       "blender painterly shadows",
-      "3ds max ui for blender",
+      "dlss 5 proce",
       "blender 5.2 lts vs 5.3",
       "blender 5.3 caustics",
-      "blender krita bridge",
-      "blender krita plugin",
       "blender light path node",
-      "dlss 5 new model",
-      "dlss 5 proce",
+      "dlss 5 model",
+      "does dlss 5 reduce performance",
       "downtown generator blender",
+      "3dsmax blender",
       "blender 3d max",
-      "blender 5.3 dispersion",
+      "blender 5.3 light accumulation",
+      "blender android 2026",
       "blender feather",
-      "blender for photographers 2024",
-      "blender spectral rendering",
+      "blender krita plugin",
+      "blender material lighting nodes",
       "blender true depth",
-      "dawn of war 4 frame generation",
-      "dlss 5 how much",
-      "dlss 5 improvements",
-      "does dlss 5 reduce fps",
-      "does dlss 5 reduce performance"
+      "dawn of war 4 frame generation"
     ],
     "countries": [
       {
@@ -49,30 +49,30 @@
       },
       {
         "name": "Germany",
-        "share": 6
+        "share": 5
       },
       {
         "name": "Canada",
         "share": 5
       },
       {
-        "name": "India",
+        "name": "Brazil",
         "share": 4
       },
       {
-        "name": "Australia",
+        "name": "India",
         "share": 4
       }
     ]
   },
   "archive": {
-    "articles": 359,
-    "craft": 134,
-    "reviews": 59
+    "articles": 371,
+    "craft": 137,
+    "reviews": 61
   },
   "newsletter": {
-    "subscribers": 3,
+    "subscribers": 4,
     "openRate": 0
   },
-  "bluesky": 57
+  "bluesky": 58
 }
