@@ -1,0 +1,13 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1200" height="900" viewBox="0 0 1200 900" role="img" aria-label="Spirit Circle: seven episodes at once">
+  <defs>
+    <linearGradient id="bg" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0" stop-color="#18011F"/>
+      <stop offset="1" stop-color="#C8891B"/>
+    </linearGradient>
+  </defs>
+  <rect width="1200" height="900" fill="url(#bg)"/>
+  <text x="80" y="140" font-family="Helvetica, Arial, sans-serif" font-size="32" fill="#F3E6D2" opacity="0.85" letter-spacing="6">SPIRIT CIRCLE</text>
+  <text x="80" y="330" font-family="Helvetica, Arial, sans-serif" font-size="168" font-weight="bold" fill="#FFFFFF">7 AT ONCE</text>
+  <text x="80" y="408" font-family="Helvetica, Arial, sans-serif" font-size="44" fill="#F3E6D2" opacity="0.92">Finished before episode one aired</text>
+  <text x="80" y="474" font-family="Helvetica, Arial, sans-serif" font-size="30" fill="#F3E6D2" opacity="0.72">Tatsuo Sato's final show — 18 episodes, NAGOMI x EOTA</text>
+</svg>
