@@ -1,6 +1,56 @@
-# Manga — harvested 2026-12-27T18:35:16.667Z
+# Manga — harvested 2026-12-28T13:41:24.564Z
 
 ## Anime News Network
+
+### Suikoden: The Anime ‒ Episode 12
+Mon, 28 Dec 2026 08:30:00 -0500 — https://www.animenewsnetwork.com/review/suikoden-the-anime/episode-12/.245247
+
+The fact that the team chose to animate scenes of the party from a top-down view with a treasure chest in the dungeon with the peculiarities of that semi-flat viewpoint classic RPGs are known for is a cute nod to that effect.
+
+### The Ramparts of Ice Season 2 ‒ Episode 27
+Mon, 28 Dec 2026 07:33:40 -0500 — https://www.animenewsnetwork.com/review/the-ramparts-of-ice-season-2/episode-27/.245244
+
+Now that I can look back on the show as a whole, this finale acts as a perfect representation of my problems with this season.
+
+### Voice Actor Ruriko Aoki Announces Marriage
+Mon, 28 Dec 2026 02:23:53 -0500 — https://www.animenewsnetwork.com/interest/2026-12-28/voice-actor-ruriko-aoki-announces-marriage/.245291
+
+Voice of <i>Idolm@ster Cinderella Girls'</i> Riina Tada & <i>Uma Musume's</i> Air Groove posts letter to her fans & colleagues
+
+### Merry Christmas 2026 From Around the Anime World, Part XV
+Sun, 27 Dec 2026 21:00:00 -0500 — https://www.animenewsnetwork.com/interest/2026-12-27/merry-christmas-2026-from-around-the-anime-world-part-xv/.245272
+
+Featuring <i>Death Note,</i> Kuromi, Shoko Nakagawa, Minori Chihara, Rumi Okubo, Sayuri Hara, <i>I Want to Love You Till Your Dying Day, Food for the Soul,</i> <i>My Stepmother and Stepsisters Aren't Wicked, Atashin'chi, Everyday Host,</i> & more!
+
+### Under Ninja Manga Goes on 3-Month Hiatus to Prepare for Final Arc
+Sun, 27 Dec 2026 20:29:57 -0500 — https://www.animenewsnetwork.com/news/2026-12-27/under-ninja-manga-goes-on-3-month-hiatus-to-prepare-for-final-arc/.245275
+
+Manga returns on March 29
+
+### Merry Christmas 2026 From Around the Anime World, Part XIV
+Sun, 27 Dec 2026 20:00:00 -0500 — https://www.animenewsnetwork.com/interest/2026-12-27/merry-christmas-2026-from-around-the-anime-world-part-xiv/.245271
+
+Featuring <i>Mononoke, Quintessential Quintuplets, Café Terrace and Its Goddesses, Witchblade, A Lull in the Sea,</i> Cogimyun, Daisuke Sakuma, <i>Let's Make a Mug Too, Hell's Paradise,</i> & more!
+
+### Spirit Circle Episodes 1-7 Anime Review
+Sun, 27 Dec 2026 19:30:00 -0500 — https://www.animenewsnetwork.com/review/spirit-circle-episodes-1-7-anime/.245276
+
+It’s heartening that director Tatsuo Sato’s final anime series should be such a high point for his career to end on.
+
+### Merry Christmas 2026 From Around the Anime World, Part XIII
+Sun, 27 Dec 2026 19:00:00 -0500 — https://www.animenewsnetwork.com/interest/2026-12-27/merry-christmas-2026-from-around-the-anime-world-part-xiii/.245268
+
+Featuring <i>JoJo's Bizarre Adventure</i>, Cinnamoroll, <i>Takopi's Original Sin,</i> Square Enix, Kojima Productions, Dara-san of Reiwa, Warner Bros. Japan, Makeine: Too Many Losing Heroines!, Mitsuru Miura, <i>Pac-Man</i>, Spike Chunsoft, & more!
+
+### Merry Christmas 2026 From Around the Anime World, Part XII
+Sun, 27 Dec 2026 18:00:00 -0500 — https://www.animenewsnetwork.com/interest/2026-12-27/merry-christmas-2026-from-around-the-anime-world-part-xii/.245266
+
+Featuring <i>Final Fantasy, Spice & Wolf, Mushoku Tensei, Prince of Tennis, Girl Meets Rock!, Dara-san of Reiwa, Tamon's B-Side, </i> Kikuko Inoue, Hamtaro, Project Eevee, & more!
+
+### Merry Christmas 2026 From Around the Anime World, Part XI
+Sun, 27 Dec 2026 17:00:00 -0500 — https://www.animenewsnetwork.com/interest/2026-12-27/merry-christmas-2026-from-around-the-anime-world-part-xi/.245265
+
+Featuring <i>Chainsaw Man, Street Fighter 6</i>, <i>Sonic the Hedgehog</i>, Chiikawa, <i>Haruhi Suzumiya,</i> Nintendo, Kodansha, <i>Space Brothers,</i> Ryu Ga Gotoku Studio, Tezuka Productions, & more!
 
 ### Even the Student Council Has Its Holes! Anime Gets Console Game by Entergram
 Sun, 27 Dec 2026 12:15:25 -0500 — https://www.animenewsnetwork.com/news/2026-12-27/even-the-student-council-has-its-holes-anime-gets-console-game-by-entergram/.245262
@@ -12,61 +62,21 @@ Sun, 27 Dec 2026 12:04:18 -0500 — https://www.animenewsnetwork.com/news/2026-1
 
 Susumu Chiba, Yōji Ueda, Sachiko Kojima, Fūka Izumi, Nobutoshi Canna join cast
 
-### The Remarried Empress Live-Action Series Season 1 Review
-Sun, 27 Dec 2026 12:00:00 -0500 — https://www.animenewsnetwork.com/review/the-remarried-empress/live-action-series-season-1/.244370
-
-Whether you see <i>The Remarried Empress</i> as the flip side of fairy tales or as the embodiment of Ava Max’s song "Kings and Queens," this is a stellar adaptation.
-
-### Charisma TV Anime Streams Main Promotional Video
-Sun, 27 Dec 2026 11:53:59 -0500 — https://www.animenewsnetwork.com/news/2026-12-27/charisma-tv-anime-streams-main-promotional-video/.245263
-
-Series debuts on January 7
-
-### Millennium Family Anime's 1st Promo Video Unveils More Staff, April 2027 Debut
-Sun, 27 Dec 2026 04:01:37 -0500 — https://www.animenewsnetwork.com/news/2026-12-27/millennium-family-anime-1st-promo-video-unveils-more-staff-april-2027-debut/.245250
-
-Rikuya Yasuda, Katsuyuki Konishi, Lynn, more star in anime
-
-### Blue Box Anime Gets 3rd Season, Confirms 2 New Cast Members
-Sun, 27 Dec 2026 03:50:02 -0500 — https://www.animenewsnetwork.com/news/2026-12-27/blue-box-anime-gets-3rd-season-confirms-2-new-cast-members/.245260
-
-Yūsuke Kobayashi, Konomi Kohara performed in season 2 finale on Sunday
-
-### Merry Christmas 2026 From Around the Anime World, Part X
-Sat, 26 Dec 2026 15:30:00 -0500 — https://www.animenewsnetwork.com/interest/2026-12-26/merry-christmas-2026-from-around-the-anime-world-part-x/.245245
-
-Featuring <i>Witch Hat Atelier, DAN DA DAN, Pragmata, Kingdom, Dragon Quest</i>, Tadatoshi Fujimaki, Jōji Nakata, The Beloved Incompetent Stepmom, Happy Kanako's Killer Life, Tama & Friends: Uchi no Tama Shirimasen ka?, & more!
-
-### Merry Christmas 2026 From Around the Anime World, Part IX
-Sat, 26 Dec 2026 14:30:00 -0500 — https://www.animenewsnetwork.com/interest/2026-12-26/merry-christmas-2026-from-around-the-anime-world-part-ix/.245242
-
-Featuring <i>Dragon Ball, Naruto, Digimon, Danmachi, Mega Man</i>, Yui Ogura, <i>MARRIAGETOXIN, Where is the Elf Teacher's Toilet?, Fatal Fury: City of the Wolves,</i> Hikaru Iida, & more!
-
-### Horror Manga Creator Hideshi Hino Dies at 80
-Sat, 26 Dec 2026 13:47:33 -0500 — https://www.animenewsnetwork.com/news/2026-12-26/horror-manga-creator-hideshi-hino-dies-at-80/.245246
-
-Creator of <cite>Panorama of Hell, Red Snake, The Town of Pigs</cite> manga was diagnosed with pancreatic cancer
-
-### Nia Liston: The Merciless Maiden Volumes 9-11 Light Novel Review
-Sat, 26 Dec 2026 12:00:00 -0500 — https://www.animenewsnetwork.com/review/nia-liston/the-merciless-maiden/volumes-9-11/.244799
-
-Nia Liston has achieved everything she can in the country of Altoire. She must leave her home to find greater challenges, so she decides to take on an entire country.
-
-### Merry Christmas 2026 From Around the Anime World, Part VIII
-Sat, 26 Dec 2026 12:00:00 -0500 — https://www.animenewsnetwork.com/interest/2026-12-26/merry-christmas-2026-from-around-the-anime-world-part-viii/.245240
-
-Featuring <i>My Hero Academia, Fairy Tail, Beastars, Natsume's Book of Friends, Blue Exorcist, Votoms: Die Graue Hexe, Chibi Godzilla Raids Again</i>, <i>Bayonetta</i>,Visual Arts/Key, NHK, & more!
-
-### Merry Christmas 2026 From Around the Anime World, Part VII
-Sat, 26 Dec 2026 11:00:00 -0500 — https://www.animenewsnetwork.com/interest/2026-12-26/merry-christmas-2026-from-around-the-anime-world-part-vii/.245239
-
-Featuring <i>Demon Slayer, Kaiju No. 8, Shangri-La Frontier, Monster Hunter Wilds, Mission: Yozakura Family, Akira Failing in Love, Gachiakuta, Solo Leveling,</i> Hitoshi Ariga, Tatsunoko, & more!
-
 ## Crunchyroll News
 
 _Nothing in the last 48 hours._
 
 ## Anime Corner
+
+### Interview: Director Seiji Kishi on Maiden Blood - "There Will Be a Lot of Blood"
+Mon, 28 Dec 2026 13:31:05 GMT — https://animecorner.me/interview-director-seiji-kishi-on-maiden-blood-there-will-be-a-lot-of-blood/
+
+We interviewed director Seiji Kishi about the upcoming original anime Maiden Blood during his&hellip;
+
+### Kyoto Animation's RuriDragon Anime Reveals Teaser Visual, Fall 2027 Premiere, Main Cast & Staff
+Mon, 28 Dec 2026 10:02:51 GMT — https://animecorner.me/kyoto-animations-ruri-dragon-anime-reveals-teaser-visual-fall-2027-premiere/
+
+The previously announced Ruri Dragon anime by Kyoto Animation revealed a teaser visual and&hellip;
 
 ### Sakamoto Days Season 2 Reveals Episode 1 Preview, Christmas Visual and Audio Drama
 Sun, 27 Dec 2026 18:16:18 GMT — https://animecorner.me/sakamoto-days-season-2-episode-1-preview/
@@ -118,17 +128,12 @@ Sat, 26 Dec 2026 14:51:10 GMT — https://animecorner.me/black-clover-season-3-f
 
 Black Clover Season 3 will be its Final Season. See Asta's teaser visual and a first look at Lucius Zogratis, voiced by Toshiyuki Morikawa.
 
-### A Tale of the Secret Saint Season 2 Announced, Special Cast Event Set for July 2027
-Sat, 26 Dec 2026 13:51:10 GMT — https://animecorner.me/a-tale-of-the-secret-saint-season-2-announced/
-
-A Tale of the Secret Saint Season 2 is in production. The main cast will share new information at a special event on July 11, 2027.
-
-### Cosmic Princess Kaguya Spin-Off Manga Gets Anime Adaptation by Film's Production Team
-Sat, 26 Dec 2026 13:38:24 GMT — https://animecorner.me/cosmic-princess-kaguya-spin-off-cho-kaguya-meshi-anime/
-
-Cosmic Princess Kaguya spin-off manga Cho Kaguya Meshi is getting an anime, with the film's production team returning to make it.
-
 ## MyAnimeList News
+
+### Ruri Dragon Reveals Lead Cast, Main Staff, Teaser Promo, Fall 2027 Premiere
+Mon, 28 Dec 2026 02:27:09 -0800 — https://myanimelist.net/news/75105070?_location=rss
+
+Production company Shochiku opened an official website for the Ruri Dragon television anime on Monday, revealing the lead cast, main staff, teaser visual (pictured right), and teaser promotional video. Produced by Kyoto Animation, the anime adapting Masaoki Shindou s supernatural comedy manga, will premiere in Fall 2027. Voice actress Chiaki Omigawa (Hanasaku Iroha, Soul Eater) is starring the anime as Ruri Aoki. Staff Director: Takuya Yamamura (Tsurune: Kazemai Koukou Kyuudou-bu) Series C...
 
 ### Light Novel Nigashita Sakana wa Ookikatta ga Tsuriageta Sakana ga Ookisugita Ken Concludes with 8th Volume
 Sun, 27 Dec 2026 08:20:35 -0800 — https://myanimelist.net/news/75102017?_location=rss
@@ -175,24 +180,19 @@ Sat, 26 Dec 2026 05:43:03 -0800 — https://myanimelist.net/news/75097208?_locat
 
 The Tsukuyomi Kansha-sai: Mecha Uma Pancake Party online event announced that an anime adaptation of Teruya s Chou Kaguya Meshi! spin-off manga on Saturday, revealing a commemorative illustration (pictured right) by creator and promotional video. Introduction Set a decade after the events of the movie, the story revolves around Kaguya and her friends enjoying their everyday lives through delicious food. The staff behind Chou Kaguya-hime! (Cosmic Princess Kaguya!) movie will reunite for the...
 
-### Kidou Senshi Gundam RG: XARX-ZERO Reveals Additional Cast, Second Promo
-Sat, 26 Dec 2026 04:50:18 -0800 — https://myanimelist.net/news/75097102?_location=rss
-
-The Gunchan Year-End Special 2026 livestream event revealed additional cast and second promotional video for the Kidou Senshi Gundam RG: XARX-ZERO (Mobile Suit Gundam RG: XARX-ZERO) television anime on Saturday. The anime is scheduled to premiere on Fuji TV network in April 2027. Cast Axel Chakil: Yuuichi Nakamura (Koukaku Kidoutai (TV)) Lily Frendly: Ayane Sakura (Gnosia) Thea Relativ: Yui Ishikawa (Kidou Senshi Gundam: GQuuuuuuX) Kenji Kamiyama (Koukaku Kidoutai: Stand Alone Complex) is direct...
-
 ## Otaku USA
 
 _Nothing in the last 48 hours._
 
 ## Anime UK News
 
+### Rock is a Lady’s Modesty Volume 1 Review
+Mon, 28 Dec 2026 10:00:42 +0000 — https://animeuknews.net/2026/12/rock-is-a-ladys-modesty-volume-1-review/
+
+Forced to give up a love of her father’s rock music after her mother remarries into high society, Lilisa Suzunomiya is roughly pulled back into that world after meeting fellow student Otoha Kurogane. Striking up a rivalry with the potty-mouthed drummer, the pair start a band to challenge the prim and proper façade they have to put up at school.
+
 ### Engage Kiss Collector s Edition Review
 Sun, 27 Dec 2026 10:00:52 +0000 — https://animeuknews.net/2026/12/engage-kiss-collectors-edition-review-2/
 
 Sometimes a kiss is just a kiss, but for Shu Ogata, a kiss is the price of the deal he made with the devil for the sake of revenge.
-
-### I’m Living with an Otaku NEET Kunoichi!? Complete Collection Review
-Sat, 26 Dec 2026 10:00:52 +0000 — https://animeuknews.net/2026/12/im-living-with-an-otaku-neet-kunoichi-complete-collection-review/
-
-Can an urban fantasy ninja girls battling monsters plot be the setting for a romantic comedy? It could be, but Kunoichi focuses so much on its derivative, stereotypical jokes that it forgets that its action and storytelling are the things it is best at.
 

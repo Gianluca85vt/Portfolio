@@ -1,31 +1,41 @@
-# Games — harvested 2026-12-27T18:35:16.667Z
+# Games — harvested 2026-12-28T13:41:24.564Z
 
 ## Eurogamer
+
+### PlayStation UK tells fans to throw away their PS5 boxes and gets corrected by its own returns policy
+Mon, 28 Dec 2026 12:51:00 +0000 — https://www.eurogamer.net/playstation-uk-ps5-box-throw-away-returns-policy
+
+PlayStation UK has found itself corrected by its own returns policy after telling fans it's okay to throw away their PS5 boxes. Read more
+
+### Game Freak says Pokémon Winds and Waves development is "going strong" as gameplay leaks over Christmas
+Mon, 28 Dec 2026 12:20:10 +0000 — https://www.eurogamer.net/pokemon-winds-waves-development-going-strong-gameplay-leak
+
+Game Freak has revealed development on Pok&eacute;mon Winds and Waves is "still going strong" but did not firm up either game's existing 2027 window. Read more
+
+### Kingdom Hearts 4 will finish development and launch in 2027, says co-director
+Mon, 28 Dec 2026 10:59:30 +0000 — https://www.eurogamer.net/kingdom-hearts-4-2027-gold-master-yasue
+
+It's happening: Kingdom Hearts 4 co-director Tai Yasue has confirmed that 2027 will be the year the hugely anticipated game will finally launch. Read more
+
+### My best gaming moment in 2026 was bullying a sweet old man in his home, via Zero Parades: For Dead Spies
+Mon, 28 Dec 2026 10:00:00 +0000 — https://www.eurogamer.net/zero-parades-for-dead-spies-best-of-2026
+
+As 2026 draws to a close, Eurogamer is celebrating another stellar year of releases with a look at some of our favourite video game moments from the last 12 months. Today, Zero Parades: For Dead Spies takes a deliciously cruel turn, for Alexis Ong. Read more
 
 ### I always thought Sekiro would keep the crown, but Onimusha: Way of the Sword's perfect final boss fight will stay with me forever
 Sun, 27 Dec 2026 10:00:00 +0000 — https://www.eurogamer.net/onimusha-way-of-the-sword-best-of-2026
 
 As 2026 draws to a close, Eurogamer is celebrating another stellar year of releases with a look at some of our favourite video game moments from the last 12 months. Today, Sherif has perhaps the fight of his life in Onimusha: Way of the Sword. Read more
 
-### The 50 best games of 2026, ranked: 40-31
-Sat, 26 Dec 2026 13:00:00 +0000 — https://www.eurogamer.net/the-50-best-games-of-2026-ranked
-
-Hello! It's that time of year again, although this time we're doing things slightly differently. Here on this page we'll be counting down our 50 best games of 2026 as ever, but rather than publishing them in one big go, we're going to tease you a little - sorry - and spread them out over several days. We'll be starting at numbers 50-41 and continuing each day, 10 at a time, until the big top 10 appears and rounds out the final list, the day before New Year's Eve. Read more
-
-### Hearing The Legend of Zelda: Ocarina of Time's Saria's Song for the very first time made me want to live in Kokiri Forest
-Sat, 26 Dec 2026 10:00:00 +0000 — https://www.eurogamer.net/the-legend-of-zelda-ocarina-of-time-best-of-2026
-
-As 2026 draws to a close, Eurogamer is celebrating another stellar year of releases with a look at some of our favourite video game moments from across the last 12 months. Today, Marie recalls her introduction to The Legend of Zelda: Ocarina of Time and a very special song. Read more
-
 ## GamesIndustry.biz
 
-### The rise of the grey gamers | Best of 2026
-Sun, 27 Dec 2026 16:12:00 +0000 — https://www.gamesindustry.biz/the-rise-of-the-grey-gamers-best-of-2026
+### Fuse Games head Matt Webster on how Star Wars: Galactic Racer was made using distributed development | Best of 2026
+Mon, 28 Dec 2026 11:01:00 +0000 — https://www.gamesindustry.biz/fuse-games-head-matt-webster-on-how-star-wars-galactic-racer-was-made-using-distributed-development-best-of-2026
 
 GamesIndustry.biz spoke to some of the industry's most high profile figures in 2026, so to end the year, we're spotlighting some of the best features published on the site. Read more
 
-### Joe Brammer, CEO of Wardogs studio Bulkhead, on going independent from Tencent | Best of 2026
-Sat, 26 Dec 2026 11:55:00 +0000 — https://www.gamesindustry.biz/joe-brammer-ceo-of-wardogs-studio-bulkhead-on-going-independent-from-tencent-best-of-2026
+### The rise of the grey gamers | Best of 2026
+Sun, 27 Dec 2026 16:12:00 +0000 — https://www.gamesindustry.biz/the-rise-of-the-grey-gamers-best-of-2026
 
 GamesIndustry.biz spoke to some of the industry's most high profile figures in 2026, so to end the year, we're spotlighting some of the best features published on the site. Read more
 
@@ -34,6 +44,16 @@ GamesIndustry.biz spoke to some of the industry's most high profile figures in 2
 _Nothing in the last 48 hours._
 
 ## Push Square
+
+### Game of the Year: Stephen s Top 5 PS5 Games of 2026
+Mon, 28 Dec 2026 11:00:00 GMT — https://www.pushsquare.com/features/game-of-the-year-stephens-top-5-ps5-games-of-2026
+
+Starting from zero. Our individual Game of the Year articles allow our lovely team of writers and editors to share their own personal PS5 picks for 2026. Today, it's the turn of assistant editor Stephen Tailby . 5. Denshattack Read the full article on pushsquare.com
+
+### Game of the Year: Best PS5 RPG of 2026
+Sun, 27 Dec 2026 20:00:00 GMT — https://www.pushsquare.com/features/game-of-the-year-best-ps5-rpg-of-2026
+
+Let's role. Alongside our Game of the Year top 10 list and personal picks from the Push Square editorial team, we are recognising the best PS5 games of 2026 in select categories. Today is the turn of the best PS5 RPG of 2026 . Bronze Trophy: The Blood of Dawnwalker Read the full article on pushsquare.com
 
 ### Game of the Year: #6 - Saros Is a Dazzling Second Act in Housemarque s Generational Shooter Duology
 Sun, 27 Dec 2026 16:00:00 GMT — https://www.pushsquare.com/features/game-of-the-year-6-saros-is-a-dazzling-second-act-in-housemarques-generational-shooter-duology
@@ -65,21 +85,6 @@ Sat, 26 Dec 2026 14:00:00 GMT — https://www.pushsquare.com/news/2026/12/these-
 
 We hardly knew ye. As Sony’s deadline for physical games gets agonisingly close, these articles about delisted games are only going to grow in importance. I’ve made it my mission to collate every upcoming PS5 game removal, server delisting, and more for some time now. Read the full article on pushsquare.com
 
-### Game of the Year: Jenny s Top 5 PS5 Games of 2026
-Sat, 26 Dec 2026 11:00:00 GMT — https://www.pushsquare.com/features/game-of-the-year-jennys-top-5-ps5-games-of-2026
-
-Resonating. Our individual Game of the Year articles allow our lovely team of writers and editors to share their own personal PS5 picks for 2026. Today, it's the turn of reviewer Jenny Jones . 5. Final Fantasy Resonance Read the full article on pushsquare.com
-
-### Talking Point: What Are You Playing This Weekend? - Issue 664
-Sat, 26 Dec 2026 00:00:00 GMT — https://www.pushsquare.com/features/talking-point-what-are-you-playing-this-weekend-issue-664
-
-Box clever. That’s Christmas done and dusted now! It’s time to sit back and enjoy some good ol’ fashioned video games. Did you get anything new for the holidays? Graham Banas With great progress on Control Resonant , I have a huge backlog to dig into now. Maybe it's time to finally dust off 007 First Light ? My copy's been taunting me from my entertainment center for months. Read the full article on pushsquare.com
-
-### Game of the Year: Best PS5 Art Direction of 2026
-Fri, 25 Dec 2026 20:00:00 GMT — https://www.pushsquare.com/features/game-of-the-year-best-ps5-art-direction-of-2026
-
-Artfully done. Alongside our Game of the Year top 10 list and personal picks from the Push Square editorial team, we are recognising the best PS5 games of 2026 in select categories. Today is the turn of the best PS5 art direction of 2026 . Bronze Trophy: Denshattack Read the full article on pushsquare.com
-
 ## Game Developer
 
 _Nothing in the last 48 hours._
@@ -108,57 +113,62 @@ Sat, 26 Dec 2026 14:00:32 +0000 — https://www.videogameschronicle.com/features
 
 ## Polygon
 
-### 5 Essential ‘X-Files’ Episodes to Watch Before the Sci-Fi Classic Leaves Pluto TV
-Sun, 27 Dec 2026 18:00:17 GMT — https://www.polygon.com/best-x-files-episodes-leaving-pluto-tv/
+### Disney Under Fire After Plan Restrictions Block Streaming Away from Home
+Mon, 28 Dec 2026 13:30:24 GMT — https://www.polygon.com/disney-plus-im-away-request-single-household-controversy/
 
-You’re running out of time. All year, one of the best sci-fi TV shows in the history of television has been available to stream for free (with ads) on Pluto TV, but now there are only a few days left before it leaves the streamer on Jan. 1. The X-Files follows two FBI agents investigating paranormal phenomena, but with 218 episodes spanning 11 seasons, there’s no time to binge the whole series now.
+Disney Plus has introduced policies that prevent fans from escaping ads regardless of their subscription plan and raised its prices several times. The streaming service has thousands of beloved shows and movies that scratch just about anyone's nostalgic itch, but sometimes it feels like that's all it has going for it, as fans become increasingly unhappy.
 
-### 2026's Big Hidden Gem RPG Stole From a Legendary Unreleased Game
-Sun, 27 Dec 2026 17:30:17 GMT — https://www.polygon.com/earthbound-mother-like-rpg-hermit-pig/
+### Nintendo Was Practically Invincible in 2026
+Mon, 28 Dec 2026 13:00:18 GMT — https://www.polygon.com/nintendo-2026-switch-2-year-in-review/
 
-Heavy Lunch Studios' Hermit and Pig is one of 2026's most charming hidden gems. It's a funny and charming RPG that wears its Mother franchise inspiration on its sleeve without feeling very derivative.
+Except Nintendo, it seems. Amid unprecedented turmoil, the company executed the Switch 2's second year so smoothly, it almost defies belief.
 
-### Jumanji And Angry Birds Can't Dethrone Avengers: Doomsday At The Christmas Weekend Box Office
-Sun, 27 Dec 2026 17:06:26 GMT — https://www.polygon.com/avengers-doomsday-jumanji-angry-birds-christmas-box-office/
+### Saber Interactive Shows Interest in Reviving Mass Effect After KOTOR
+Mon, 28 Dec 2026 12:41:17 GMT — https://www.polygon.com/saber-interactive-mass-effect-revival-kotor-remake-devs/
 
-The first estimates for the full Christmas box office weekend are in, and Avengers: Doomsday held strong and remained on top. Still, it faced stiff competition as movies like Jumanji: Open World, The Angry Birds Movie 3 , and Werwulf opened strong and drew substantial audiences alongside the MCU flick.
+Saber Interactive took over BioWare's Star Wars: Knights of the Old Republic remake after Aspyr stepped away from the project. For years, there was barely any news about the game, leading many to believe it had been put on the back burner. That changed when a new trailer aired at The Game Awards earlier this month.
 
-### Batgirl’s Canceled Movie Villain Is Getting a Second Chance — And It’s Not Where You’d Expect
-Sun, 27 Dec 2026 17:00:18 GMT — https://www.polygon.com/batgirl-firefly-comic-return/
+### Polygon's Sexiest (Digital) Man (Not) Alive 2026
+Mon, 28 Dec 2026 12:00:18 GMT — https://www.polygon.com/hottest-men-video-games-2026/
 
-Back in 2022, news broke that the Leslie Grace-led Batgirl movie would not be released. This was at the same time that Warner Bros. announced they were shelving Coyote vs. Acme , which Ketchup Entertainment then released to praise. Batgirl did not have the same chance and it meant that fans who were excited to see a Barbara Gordon solo film were left stunned as the film never made it past the cutting room floor. And Brendan Fraser's turn as a lesser known villain in the DC canon never got to see the light of day. Now, the character is returning in a fun new way!
+Insomniac’s latest superhero romp may have gotten a mixed reception from fans and critics, but ahead of the launch of Marvel's Wolverine , the internet was in an absolute lather over Logan’s body hair. A deep dive preview at State of Play in June prompted social media users to shower praise on the character’s luxuriant — and comics-accurate — pelt of torso fur. While some quibbled over the character’s lack of armpit hair, the overwhelming reaction was one of intense thirst.
 
-### 5 Animated Sci-Fi Thrillers That Are 10/10 Masterpieces
-Sun, 27 Dec 2026 16:01:17 GMT — https://www.polygon.com/best-animated-sci-fi-thrillers-anime-masterpieces/
+### 32 Years Later, Star Trek's Most Important Movie Is Officially Free on Streaming
+Mon, 28 Dec 2026 03:55:17 GMT — https://www.polygon.com/star-trek-generations-streaming-free-december-2026/
 
-There are plenty of excellent animated sci-fi movies, but only a handful are truly flawless in execution. Some helped shape the genre with a novel vision, while others carved their niche in subtler ways. Polygon has selected five perfect animated sci-fi thrillers that you’ll want to revisit time and again.
+Released in 1994 and currently available to stream for free on Pluto TV, Star Trek: Generations brought Captain James T. Kirk (William Shatner) and Captain Jean-Luc Picard ( Patrick Stewart ) together on the big screen for the first and only time. The result is a movie that divided fans, delivered one of the franchise's most controversial deaths, and destroyed one of television's most beloved starships. More than three decades later, Generations deserves another look, particularly for what it has to say about growing older, accepting loss, and knowing when it's time to move on.
 
-### 8 Most Entertaining Sci-Fi Books of the 21st Century That Are Impossible to Put Down
-Sun, 27 Dec 2026 15:47:17 GMT — https://www.polygon.com/most-fun-best-sci-fi-books-21st-century-so-far/
+### Steven Spielberg Officially Taking on New Genre for Next Movie
+Mon, 28 Dec 2026 02:45:17 GMT — https://www.polygon.com/steven-spielberg-new-movie-western-heart-in-winter/
 
-Science fiction writers imagine humanity's future in order to explore our present and past. The best sci-fi is a mix of a cautionary tale with social commentary, but books about heady topics like artificial intelligence, alien encounters, and galaxy-spanning wars are often filled with dense explanations of theoretical technologies or complex political factions. It doesn't have to be that way. While dry and heavy sci-fi can be extremely rewarding to read, the genre also offers plenty of lighter options filled with humor and adventure. If you want some laughs in your future, check out these eight extremely fun sci-fi books that grapple with modern issues facing humanity in the 21st century .
+Steven Spielberg is finally getting his chance to make a Western, and he's bringing some serious star power along for the ride. The legendary filmmaker is developing an adaptation of The Heart in Winter , with Jessie Buckley ( Men ), Cillian Murphy ( Oppenheimer ), and Mark Rylance ( Bridge of Spies ) set to star.
 
-### Move Over, Scalebound. PlatinumGames Shelved Another Promising Project
-Sun, 27 Dec 2026 15:19:33 GMT — https://www.polygon.com/platinum-games-cancels-project-gg/
+### Robert Pattinson's James Bond Officially Has a New Role in Bond 26
+Mon, 28 Dec 2026 01:15:17 GMT — https://www.polygon.com/james-bond-26-robert-pattinson-007-changes/
 
-Ever since Hideki Kamiya left PlatinumGames in 2023 to work on a new Okami game with Capcom, fans have been wondering about the status of Project G.G., an original game that he was working on before his departure. Unfortunately, it can be added to the list of infamous canceled PlatinumGames titles, as the studio recently confirmed that Project G.G. has been put on hold indefinitely.
+Director Denis Villeneuve's upcoming James Bond has finally found its 007. In November, Amazon MGM Studios announced Robert Pattinson will be donning the tux and wearing the gadget-infused watch as the seventh big-screen Bond.
 
-### 'Reacher' Star Alan Ritchson's Critically Panned Christmas Movie Just Shattered a Massive Prime Video Streaming Record
-Sun, 27 Dec 2026 15:00:17 GMT — https://www.polygon.com/man-with-the-bag-alan-ritchson-streaming-prime-video/
+### Samuel L. Jackson’s R-Rated 105-Minute Disaster Movie Is Officially Free to Stream
+Mon, 28 Dec 2026 01:01:17 GMT — https://www.polygon.com/snakes-on-a-plane-20th-anniversary-pluto-tv-free-streaming/
 
-Alan Ritchson is the prince of Prime Video with the success of his hit series Reacher . Starting back in 2022, the show is the streaming platform's huge hit and it is all thanks to Ritchson's performance as Jack Reacher. The show has since ushered in spin-off shows and catapulted Ritchson into household stardom and it has now given him a new holiday film that fans are clearly enjoying. The once Smallville Aquaman has become an action hero, despite his background in comedy, and now his latest Christmas film is defying the odds. An action-comedy, the new film has brought in 1.9 billion minutes viewed since its premiere.
+Hollywood marketing departments spend millions of dollars trying to communicate the appeal of a movie to potential audiences. In 2006, New Line Cinema managed to do it in four words, although its leading man had to do some convincing . Snakes on a Plane was both a synopsis and a sales pitch, and putting Samuel L. Jackson's name on the movie poster made the movie even more enticing . The film became an internet sensation months before anyone had seen it.
 
-### Don't Expect A Metaphor: ReFantazio Follow Up Announcement Anytime Soon
-Sun, 27 Dec 2026 14:37:25 GMT — https://www.polygon.com/metaphor-refantazio-director-new-project/
+### Baldur's Gate 3 Prequel Officially Announced for June 2027 Release
+Mon, 28 Dec 2026 00:45:17 GMT — https://www.polygon.com/baldurs-gate-3-shadowheart-prequel-book-2027-release-date/
 
-The director of Metaphor: ReFantazio briefly teased his next project, confirming that he is working on another JRPG. Unfortunately, he also hinted that the project is still a ways off and that we shouldn't expect an announcement anytime soon.
+The world of Baldur’s Gate 3 is expanding beyond video games once again, with a new official prequel novel set to explore the darker corners of the Forgotten Realms . The upcoming book will take readers beneath the streets of Baldur’s Gate, where a murder threatens to expose the secrets of a secretive religious order.
 
-### The 9 Biggest Gaming Disappointments of 2026
-Sun, 27 Dec 2026 14:00:17 GMT — https://www.polygon.com/biggest-gaming-disappointments-2026/
+### Sylvester Stallone’s Rocky Biopic Just Vanished From Most Theaters — Here’s Where to Watch It At Home
+Sun, 27 Dec 2026 23:00:17 GMT — https://www.polygon.com/sylvester-stallones-rocky-biopic-just-vanished-from-most-theaters-heres-where-to-watch-it-at-home/
 
-Nevertheless, as someone following the game industry, the year often felt tough to get through. The industry's ongoing sustainability crisis seemed to deepen, especially around the economics of both blockbuster game development and consumer electronics hardware, just as the turbulent influence of AI threatened further disruption. The biggest players responded with increasing ruthlessness, leading to some unthinkable changes.
+Sylvester Stallone's hit film Rocky put him on the map. Throughout the years, the story of how Stallone made the film has become the stuff of legend. Now, with the film I Play Rocky , star Anthony Ippolito plays Stallone during that time period, exploring how Rocky came to be in a film by Peter Farrelly. And now, after being in theaters for over a month, I Play Rocky is slowly being pushed out thanks to its streaming debut. But it isn't necessarily a bad thing given the indie film's relatively strong box office pull in cinemas!
 
 ## PC Gamer
+
+### PC Gamer Hardware Awards: The best GPU of 2026 is... the AMD Radeon RX 9070 GRE
+Mon, 28 Dec 2026 12:00:00 +0000 — https://www.pcgamer.com/hardware/graphics-cards/pc-gamer-hardware-awards-the-best-gpu-of-2026-is-the-amd-radeon-rx-9070-gre/
+
+Best GPU 2026 AMD Radeon RX 9070 GRE AMD's previously China-only mid-range card felt like sweet relief when it launched earlier this year with a $549 MSRP, although it's much pricier these days. Still, it's got 86% the performance of the RX 9070 proper—and can occasionally be found on discount while its mid-range competition soars to the moon. Amid a barren year for GPUs, it's pretty much the only pick. Key specs: 3072 shaders | 2920 MHz boost | 12 GB GDDR6 Read our full review Let's face it, 2026 has been a year to forget for graphics cards. Nvidia gave us precisely zero new consumer GPUs to play with this year, as the RTX 50-series hits middle age and the rumoured Super refresh models are still AWOL . And the massive price increases across the market, affecting Nvidia, AMD, and Intel alike, have made GPU shopping a painful experience. But the AMD Radeon RX 9070 GRE bucked the trend upon its worldwide release in June—at least for a while, anyway. Gear of the Year (Image credit: Future) Check out more of the year's best tech in our PC Gamer Hardware Awards 2026 coverage. With an MSRP of $549, it looked like AMD was going straight to bat with a mid-range card for actual mid-range prices, even if retailer markups were certain to arrive after it hit the shelves. And for a while, the RX 9070 GRE could be found for around the $550 to $600 mark, while its bigger brother, the RX 9070 proper, soared off into $750+ territory. Making the cut-down version a canny buy for those looking f
 
 ### Doja Cat has spoken: 'Square Enix your website is so garbage'
 Sun, 27 Dec 2026 18:03:36 +0000 — https://www.pcgamer.com/games/final-fantasy/doja-cat-has-spoken-square-enix-your-website-is-so-garbage/
@@ -215,16 +225,16 @@ Sat, 26 Dec 2026 19:44:26 +0000 — https://www.pcgamer.com/games/racing/the-cri
 
 If you've ever doubted the passion elicited by Jak & Daxter, Naughty Dog's missing link which connects Crash Bandicoot and Uncharted (and one of the best platformer series of the aughts), look no further than the OpenGOAL ports of the original trilogy. It's among the biggest and most ambitious console port fan projects you can find on the web, and back when work began to wrap up on the port of Jak 3 , it seemed like the comparatively niche racing spinoff Jak X: Combat Racing might not be in the cards. As it turns out, though, Christmas miracles do happen, and a playable beta version of Jak X's OpenGOAL port has just released . It doesn't support online play just yet, but you can get a taste of the old combat-karting game in its standard offline modes and local split-screen. If you haven't played Jak X, it's sort of like Mario Kart if those turtle shells were replaced with lethal explosives and the goal was as much to kill Donkey Kong as it was to outmaneuver him. And instead of Donkey Kong, it's some sort of elf who looks like he escaped the pages of a Battle Chasers comic. If you're concerned this is one of those vibe-coded rush jobs currently upending the retro scene, you'll be happy to learn the team's AI policy is laid out explicitly on its project page . AI-generated contributions from new contributors are not accepted, and anything co-authored with AI agents isn't merged with the main project—anyone caught trying to sneak in "bad contributions that are clearly AI (slop)
 
-### Spike Chunsoft says it will take 'firm action' against leaked Danganronpa 2x2 footage and 'pursue further legal action' in the most serious cases
-Sat, 26 Dec 2026 18:29:55 +0000 — https://www.pcgamer.com/games/visual-novel/spike-chunsoft-says-it-will-take-firm-action-against-leaked-danganrona-2x2-footage-and-pursue-further-legal-action-in-the-most-serious-cases/
-
-Remember that Danganronpa 2: Goodbye Despair remaster that was announced last year ? Unlike most revivals of an old game, it's not exactly clear what players can expect from it, as there's an alternate story mode and a larger, 3D map to explore in the updated visual novel. If all that sounds exciting to you, you're not alone, but Spike Chunsoft has warned fans not to get so excited that they go around sharing the recent leaks . "We have become aware that numerous videos and images containing footage of Danganronpa 2x2, which appear to have been obtained through unauthorized means, are currently circulating online," reads a post on X from the company. The statement urges fans not to watch or repost anything, as you might expect, and then warns against consequences for those who plan to share the leaks anyway. To all the fans who have been wholeheartedly supporting Danganronpa 2×2, we sincerely apologize for the concern this may cause, and we appreciate your understanding and cooperation. https://t.co/Zlon77TRD4 December 26, 2026 "Should we identify such infringements, we will take firm action, including requesting the removal of the content from the platforms on which it appears. In cases involving particularly serious or malicious violations, we will pursue further legal action, including seeking the disclosure of uploader information through appropriate legal procedures." In other words, expect a DMCA notice for a one-off or more substantial legal action if you're caught dis
-
 ## GameSpot
 
 _Nothing in the last 48 hours._
 
 ## Rock Paper Shotgun
+
+### The fourth RPS Christmas Cracker 2026
+Mon, 28 Dec 2026 10:00:00 +0000 — https://www.rockpapershotgun.com/the-fourth-rps-christmas-cracker-2026
+
+In this strange twilight. 'twixt Yuletide and the next star voyage, the RPS treehouse hurriedly conspires. Quills scratch and parchments spill as its panicked denizens roll up their explosive-laced gambits: Christmas Crackers. This year's last, desperate chance to be funny. Time to enjoy your lovely joke! Read more
 
 ### Julian's most anticipated PC games for 2027
 Sun, 27 Dec 2026 17:00:00 +0000 — https://www.rockpapershotgun.com/julians-most-anticipated-pc-games-for-2027
@@ -245,19 +255,4 @@ In this strange twilight. 'twixt Yuletide and the next star voyage, the RPS tree
 Sat, 26 Dec 2026 16:00:00 +0000 — https://www.rockpapershotgun.com/the-rps-selection-box-callum-bonus-games-of-the-year-2026
 
 And so we reach the end of another year. I must say, it's not been my best in terms of gaming efficiency. I played all sorts for guides, and found myself finishing very little of what I'd pick up. Largely because I forgot I was playing them in the first place the moment the scent of the next shiny new game wafted in my direction. At the same time, I sank hundreds of hours into games I never figured I'd love so much. I'm looking at you, Mewgenics . And don't think you're off the hook, Satisfactory , which everyone should feel very lucky didn't come out this year. You were spared from a truly legendary ADHD-powered ramble (particularly about how setting up my oil pipes took years off my life). Either way, I did get some time in for some real gems. Here's a handful of games I had a great time with this year, even if they didn't quite make it into the Advent Calendar. Read more
-
-### The RPS 100: Reader Edition (2026) - your favourite games of all time
-Sat, 26 Dec 2026 12:00:00 +0000 — https://www.rockpapershotgun.com/the-rps-100-reader-edition-2025-your-favourite-games-of-all-time-1
-
-Welcome to the fourth RPS 100: Reader Edition. Coming hot on the tails of our staff rundown of the best PC games of all time , this is your opportunity to tell us what we got wrong, what we missed out, and why Troubleshooter: Abandoned Children should actually be #1. The list below is your list, voted for by your fellow readers. Read more
-
-### The second RPS Christmas Cracker 2026
-Sat, 26 Dec 2026 10:00:00 +0000 — https://www.rockpapershotgun.com/the-second-rps-christmas-cracker-2026
-
-In this strange twilight. 'twixt Yuletide and the next star voyage, the RPS treehouse hurriedly conspires. Quills scratch and parchments spill as its panicked denizens roll up their explosive-laced gambits: Christmas Crackers. This year's last, desperate chance to be funny. Time to enjoy your lovely joke! Read more
-
-### What are we all playing this weekend?
-Sat, 26 Dec 2026 08:00:00 +0000 — https://www.rockpapershotgun.com/what-are-we-all-playing-this-weekend-414
-
-Will the weather hold as a cold crisp day suitable for a long woodland walk followed by cups of tea and lashings of leftovers or will it be a downpour that forces a day of indoor activities, such as puzzles and lashings of leftovers? It is the eternal Boxing Day question. While either outcome is excellent, this year I am leaning towards the former. There have been many deskbound days in recent months and I want to get out among some trees. Better still if it's in the window where it's okay to nod a hello to a stranger and wish them a merry Christmas. Read more
 
