@@ -1,0 +1,14 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1200 900" width="1200" height="900" role="img" aria-label="Harry Potter HBO review: six verdicts, four to ten">
+  <defs>
+    <linearGradient id="g" x1="0" y1="0" x2="0.6" y2="1">
+      <stop offset="0" stop-color="#18011F"/>
+      <stop offset="1" stop-color="#33166B"/>
+    </linearGradient>
+  </defs>
+  <rect width="1200" height="900" fill="url(#g)"/>
+  <text x="80" y="150" font-family="Georgia, serif" font-size="34" fill="#C9B6F2" letter-spacing="4">FILM &amp; TV — REVIEW</text>
+  <text x="80" y="330" font-family="Georgia, serif" font-size="210" font-weight="700" fill="#FFFFFF">4 → 10</text>
+  <text x="80" y="420" font-family="Georgia, serif" font-size="46" fill="#E4D9FB">six critics, six points apart</text>
+  <text x="80" y="500" font-family="Georgia, serif" font-size="46" fill="#9C84D8">Harry Potter, HBO, Christmas 2026</text>
+  <rect x="80" y="560" width="420" height="4" fill="#5B3FBF"/>
+</svg>
