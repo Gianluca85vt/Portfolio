@@ -1,6 +1,16 @@
-# Tech — harvested 2026-12-28T23:31:13.464Z
+# Tech — harvested 2026-12-29T13:04:21.840Z
 
 ## Ars Technica
+
+### A look ahead at health news to watch in 2027 after a brutal year with RFK Jr.
+Tue, 29 Dec 2026 13:00:18 +0000 — https://arstechnica.com/health/2026/12/a-look-ahead-at-health-news-to-watch-in-2027-after-a-brutal-year-with-rfk-jr/
+
+It's been a tumultuous year for health in the US, with the news often feeling consumed by the realities of having an anti-vaccine activist with no medical or scientific background as the country's top health official. The year began with the US officially withdrawing from the World Health Organization. Although the Trump administration had effectively severed ties by then, it was still a dark milestone. The US has increasingly isolated itself from global health and withdrawn lifesaving aid around the world. Infectious threats, meanwhile, continue to disregard trifling borders and politics. As the year progressed, anti-science and anti-vaccine forces only seemed to escalate as the Trump administration and Health Secretary Robert F. Kennedy Jr. continued to dismantle and thwart the government's public health, research, and medical capabilities. Still, despite slashed funding and political interference, biomedical researchers trudged on, producing advances that offer hope and a sense of normalcy. Read full article Comments ]]>
+
+### Film Technica: Our top picks for the best films of 2026
+Tue, 29 Dec 2026 12:00:15 +0000 — https://arstechnica.com/culture/2026/12/film-technica-our-top-picks-for-the-best-films-of-2026/
+
+Editor’s note: Although we’ve done our best to avoid spoiling anything too major, please note this list does include a few specific references that some might consider spoiler-y. Cinephiles have a lot of genres to choose from in our list of the best films of 2026: comedy, drama, rom-com, biopic, documentary, superhero blockbuster, sci-fi, dystopian satire, animated fantasy, historical epic, and a generous serving of horror. The entities that produced the films are equally diverse. Sure, heavy-hitter studios Sony, Warner Bros., and Universal each have two entries, as does Amazon MGM Studios, while Netflix snagged one entry for good measure. But if there's a noticeable trend in this year's list, it's the dominance of smaller, independent production companies—especially A24, which got four entries. Read full article Comments ]]>
 
 ### Trump s attempts to prop up coal aren t working
 Mon, 28 Dec 2026 21:06:04 +0000 — https://arstechnica.com/science/2026/12/trumps-attempts-to-prop-up-coal-arent-working/
@@ -39,6 +49,26 @@ Editor’s note : Although we’ve done our best to avoid spoiling anything majo
 
 ## The Verge
 
+### Claude’s office suite is a logical step toward workplace slopification
+2026-12-29T08:00:00-05:00 — https://www.theverge.com/ai-artificial-intelligence/1058674/claude-docs-slides-office-suite-ai-slop
+
+Prompt your way through your next PowerPoint. | Image: Anthropic / The Verge Claude's version of Google Docs makes perfect sense. If you spend a lot of time with Claude at work, and I know people who do, then why not have a handy place to build shareable documents right alongside the chatbot? But something slippery nagged at me as I tried using Claude's office suite over the past week: Putting office tools right inside the chatbot charts a direct course to the inevitable slopification of the workplace. The AI office looks innocent enough. On Claude's library tab, you'll find a familiar set of tools: docs, sheets, and slides included. But Microsoft Office (Claude's Version) is a little more malleable than the enter … Read the full story at The Verge. ]]>
+
+### A guide to Congress’ big plans for Big Tech
+2026-12-29T08:00:00-05:00 — https://www.theverge.com/policy/1062287/democrats-congress-tech-policy-ai-data-centers
+
+Democrats talked a big game in the 2026 midterm elections about Big Tech and AI regulation. Come January 3rd, they'll get a chance to put those plans into action. The election was dominated by messaging about accountability and affordability, some of which was connected to fears about AI data centers raising energy rates and tech billionaires exerting undue influence over policymaking. Those narratives shot Democrats into the majority in both chambers of Congress with fairly wide margins, giving them a real shot at passing legislation that makes it to President Donald Trump's desk - whether or not he signs it. "I think voters gave Democrat … Read the full story at The Verge. ]]>
+
+### The movies we couldn’t stop talking about in 2026
+2026-12-29T07:00:00-05:00 — https://www.theverge.com/entertainment/1055966/2026-movies-best-most-important
+
+2026 really brought new meaning to "let's all go to the movies." Sure, there were (as always) IP-driven four-quadrant hits with something for everyone - the feat Hollywood has been trying to achieve since seemingly the silent era - but, more interestingly, people seemed to show up in droves for less expected, often more challenging stuff. You Can See Everything , a two-and-a-half-hour meta documentary, broke $100 million at the box office. Two 20-something directors, Obsession 's Curry Barker (27) and Backrooms ' Kane Parsons (21), made their studio debuts with blockbuster horror films that brought Zoomers to the cinema . Christopher Nolan's Th … Read the full story at The Verge. ]]>
+
+### Anthropic removes Claude feature that silently scanned your devices
+2026-12-29T06:11:29-05:00 — https://www.theverge.com/ai-artificial-intelligence/1063167/anthropic-claude-umber-finch-module-device-scanner
+
+Anthropic has removed an intrusive module from the Claude Desktop app that was used to silently gather information about some users' devices, following backlash that described the inspection feature as "spyware." The undisclosed "Umber Finch" module was uncovered by Chinese developer WildVariable , who found that it performed 153 native system queries about his PC and generated a report containing 136 data fields. Information gathered by the feature included details about hardware specifications, security software, and even user activity. In an updated Claude Support article , Anthropic said the module was a "fraud prevention test" that ran b … Read the full story at The Verge. ]]>
+
 ### The Apple Watch Series 12 is back to its best price ahead of the new year
 2026-12-28T12:16:06-05:00 — https://www.theverge.com/gadgets/1062901/apple-watch-series-12-crunchyroll-deal-sale
 
@@ -69,27 +99,37 @@ If we can’t abolish email, then let’s just leave it to the robots. | Image: 
 
 AI writing is everywhere: on fanfiction websites and the opinion pages of major newspapers , in small literary journals you've never heard of, and magazines you have. Publishers are pulling books whose authors have been credibly accused of using AI; literary prizes are being awarded to stories likely generated, or perhaps assisted, by large language models. At the center of it all is Pangram, an AI-detection startup founded in 2023, whose mission is to "rebuild trust amid the increase in generative AI content." A noble mission indeed. But rather than rebuilding trust, Pangram is becoming an avatar for the fissures in the hopelessly fractured … Read the full story at The Verge. ]]>
 
-### The Pixel Tag is almost the best Android tracker around
-2026-12-28T07:00:00-05:00 — https://www.theverge.com/tech/1059189/google-pixel-tag-review
-
-The Pixel Tag is pretty, sleek, and only available in gray. Google has always been late to smart trackers. It didn't launch its tracking network, now called Find Hub , until April 2024 - three years after Apple released the AirTag , and over a decade after the first Tile. It took it another two and a half years to release its own hardware: the Pixel Tag . Was it worth the wait? The Pixel Tag doesn't do anything we've never seen before, so it's not like Google used that time to reinvent the tracker. But it combines the latest tech - Bluetooth 6.0 Channel Sounding - with a smart design and competitive features across the board. It's enough to make this a good smart tag option for Android owners who just … Read the full story at The Verge. ]]>
-
-### The AI race to where?
-2026-12-28T07:00:00-05:00 — https://www.theverge.com/ai-artificial-intelligence/1061012/ai-race-rush-openai-anthropic-win
-
-Whatever it is we're trying to achieve with AI, it feels like we're not doing it fast enough. We hear so much about the great AI race - the wonderfully versatile excuse for everything from spending extraordinary sums of money on compute and unleashing torrents of slop to relaxing safety standards and accelerating the development of a technology that even its own creators believe has a non-negligible chance of wiping out humanity. AI companies, investors, and politicians all need you to understand: This is urgent. But a race to what , exactly? It's almost comical that a concept invoked to explain so much of what happens in AI is itself so po … Read the full story at The Verge. ]]>
-
-### The latest Yoto Mini is my kid’s favorite (and only) gadget
-2026-12-27T09:00:00-05:00 — https://www.theverge.com/tech/1059074/yoto-mini-4th-gen-kids-music-player-hands-on
-
-The Yoto Mini comes with us everywhere, whether our son is coloring, bathing, or having his diaper changed. | Photo: Cameron Faulkner / The Verge The Yoto Mini is one of those devices I wanted to have an excuse to try before I had a kid. I mean, just look at it. Well, I now have an almost-three-year-old who loves music. My son has been spending a lot of time with the latest generation of Yoto's music player since it launched in late September for $109.99. While he's too young to write a formal review, based on his near-daily use, he clearly adores it. One of the things he loves most is what I really hoped would click with him: inserting and removing the cards. I know calling the Yoto player a "physical media" player isn't totally accurate. It's a speaker with Bluetooth and Wi-Fi conn … Read the full story at The Verge. ]]>
-
-### How China’s EVs became an existential threat to the US
-2026-12-27T07:00:00-05:00 — https://www.theverge.com/policy/1060125/michael-dunne-car-wars-china-ev-tsunami-detroit
-
-A BYD cargo ship loads vehicles destined for overseas markets at Taicang Port area of Suzhou Port on December 21st, 2026, in Taicang, Jiangsu Province of China. | Photo: VCG via Getty Images Few people have watched the global auto industry transform from as close range as Michael Dunne. The son of legendary Popular Mechanics car spy Jim Dunne , Michael grew up in Detroit driving his father's getaway car as they hunted for camouflaged prototypes. After studying the languages of China in college, Michael Dunne moved there in 1990 - when the country was still mostly on bicycles - and went on to build a market research firm later acquired by J.D. Power. He also served as president of GM's operations in Indonesia before relocating to California in 2015, where he watched Silicon Valley reshape the car business firsthand. Now the hea … Read the full story at The Verge. ]]>
-
 ## Tom's Hardware
+
+### Free tool unlocks disabled CUDA cores on RTX 40-series GPUs without a VBIOS flash — RTX 4080 hits RTX 4080 Super core count while RTX 4050 laptop gains 20% more cores
+Tue, 29 Dec 2026 13:00:00 +0000 — https://www.tomshardware.com/pc-components/gpus/free-tool-unlocks-disabled-cuda-cores-on-rtx-40-series-gpus-without-a-vbios-flash-rtx-4080-hits-rtx-4080-super-core-count-while-rtx-4050-laptop-gains-20-percent-more-cores
+
+Modders are switching back on disabled CUDA cores on RTX 40-series cards with help from the free, open-source nv-uefi-unlocker, with no VBIOS flash needed. One RTX 4080 went from 9,728 to 9,984 cores in a documented test , while a second got all 10,240, the same count as an RTX 4080 Super. An RTX 4050 laptop GPU saw the largest relative gain, going from 2,560 to 3,072 cores, or 20% more, while scoring 13% higher in one graphics benchmark. Nvidia often sells multiple cards using the same chip, segmenting the stack by switching certain parts on or off, either because a part is flawed or to hit a lower product’s spec. The RTX 4080 and RTX 4080 Super, for example, use the same AD103 chip: the latter has all 80 core blocks enabled by default, while the former only has 76. Each of these blocks, known as a streaming multiprocessor, or SM, contains 128 CUDA cores, which are the GPU’s main processing units used to render games. For RTX 40-series cards, blocks are disabled in one of two ways. The first is a permanent fuse, which modders generally have no way to bypass without specialized hardware. A modder named Kate managed to beat fuses on an Nvidia CMP 170HX mining card last month to turn 8GB of VRAM into 80GB, but that is a one-way mod needing a custom circuit board. Another modder unlocked an Nvidia A30X server card to double the core count, using the same technique, voltage glitching, with the help of a Raspberry Pi Pico taped to the card. The other way is a setting that can be t
+
+### Asus, Acer, and MSI inventories rocket as they seek to protect themselves from price rises — but consumers are losing interest in their pricey PCs
+Tue, 29 Dec 2026 12:42:51 +0000 — https://www.tomshardware.com/pc-components/asus-acer-and-msi-inventories-rocket-as-they-seek-to-protect-themselves-from-price-rises-but-consumers-are-losing-interest-in-their-pricey-pcs
+
+Taiwan’s biggest PC brands have been stockpiling components to ensure they have enough parts to assemble laptops and desktops for the markets they serve. Unfortunately, while protecting themselves against shortages and further price increases, their customers are buying fewer and fewer devices. This mounting inventory pressure combined with weakening end-market demand means combined inventories of Asus, Acer, and MSI surged nearly 140% YoY, reports TrendForce . Asus's finished goods stocks look particularly overladen, with this inventory category jumping 760.8% YoY. Regular readers of Tom’s Hardware are usually PC enthusiasts that love to buy, build, and upgrade their PCs regularly. In the current market, though, the fun is wearing thin, with many key components like RAM, GPUs, and even storage being priced at multiple values compared to before the AI-pocalypse . We reported back in summer on how price hikes and component shortages were already taking the shine off the PC market. In July market researchers highlighted the bad news that U.S. PC shipments had declined by 7% , and that the market wasn’t expected to bounce until 2029. Now think about how much more expensive some PC components have gotten since then. If we could turn back the clock to July 2026 for component pricing I’d happily take it… It is understandable that these PC-making Goliaths decided to stockpile for supply/pricing, but they are now “facing inventory write-downs and mounting operating cash outflows,” sa
+
+### Researchers stand 48 DRAM dies on edge, aim to put 336GB of memory directly atop a GPU — rivals HBM4E without TSVs, targets 84GB and 3.1 TB/s per stack at less than half the energy
+Tue, 29 Dec 2026 12:30:00 +0000 — https://www.tomshardware.com/pc-components/dram/researchers-stand-48-dram-dies-on-edge-aim-to-put-336gb-of-memory-directly-atop-a-gpu-rivals-hbm4e-without-tsvs-targets-84gb-and-3-1-tb-s-per-stack-at-less-than-half-the-energy
+
+Researchers from the University of Tokyo are working on memory that could match the bandwidth of HBM4E at a considerably lower cost and power consumption. Researchers from the University of Tokyo have demonstrated a new method to stack 48 DRAM dies vertically without through-silicon vias (TSVs) that enables them to place 84GB of DRAM with a bandwidth of 3.1 TB/s directly atop a GPU. The ultimate goal of the research is to match the bandwidth of HBM4 at less than half the energy per transferred bit and potentially at a considerably lower cost. Traditional high-bandwidth memory (HBM) provides unbeatable performance, but at a high cost with certain trade-offs imposed by a very wide interface. To overcome limitations imposed by the wide interface, the industry is adopting customized versions of HBM, including cHBM4E and cHBM5. But while cHBM4E and cHBM5 are different from standard HBM4E and HBM5, their fundamental architectures are similar, and the costs tend to be high. Here's how this new type of memory could change the calculus. Make DRAMs stand "Our idea is to stand the memory chips up on their edges, like books on a bookshelf, and move the difficult wiring away from the memory chips and onto a relatively simple circuit board, or interposer," said Associate Professor Atsutake Kosuge from the Department of Electrical Engineering and Information Systems. "This means the memory chips themselves do not need to be specially modified. We built a working stack of 48 chips, and our a
+
+### South Korea emerges as a new route for RTX 5090 smuggling into China, triples prices to $12,000 — GPUs reportedly surface with Korean-market warranty stickers
+Tue, 29 Dec 2026 12:00:00 +0000 — https://www.tomshardware.com/pc-components/gpus/south-korea-emerges-as-a-new-route-for-rtx-5090-smuggling-into-china-gpus-reportedly-surface-with-korean-market-warranty-stickers
+
+Nvidia's flagship RTX 5090 graphics cards are yet again reportedly being smuggled into China, this time through South Korea. Despite heavy U.S. export restrictions, ETNews reports that some of these cards have surfaced at Shenzhen's Huaqiangbei electronics market carrying Korean-market authenticity stickers and warranty labels, suggesting they were originally intended for South Korean customers. Since the standard RTX 5090 was restricted from export to China due to U.S. trade rules, Nvidia offered China-specific alternatives, including the RTX 5090D and RTX 5090D V2 with reduced video memory . However, official distribution channels were eventually cut off, leaving Chinese customers with limited options to acquire the high-end graphics card. The RTX 5090 uses Nvidia’s GB202 Blackwell GPU with 32GB of GDDR7 memory. While it lacks high-bandwidth memory (HBM) and support for the NVLink interconnect found on dedicated accelerators such as the B200, its compute performance makes it a suitable option for Chinese businesses that require hardware for AI workloads. ETNews ETNews As previously reported, one of the easiest ways to move high-end graphics cards across borders is to completely disassemble the bulky cooling assembly and ship only the PCB. This apparently helps in passing it off as a generic electronic component. The cards are then reassembled in Shenzhen or modified into blower-style GPUs for AI servers. Other methods include splitting the shipment among couriers carrying o
+
+### Open-source Linux project nearly triples battery life on M4 Max MacBook Pro — Aurora Silicon hits 32.7 hours of desktop use and doubles macOS screen-idle time
+Tue, 29 Dec 2026 11:30:00 +0000 — https://www.tomshardware.com/software/linux/open-source-linux-on-mac-project-claims-1-5-2-8x-battery-life-improvement-on-m4-max-macs-aurora-silicon-linux-found-the-biggest-gains-from-dropping-gpu-wakes-by-99-8-percent
+
+Although developers and techies have historically run Linux on their Macs, completely trouble-free hardware support has become elusive — a situation made harder still by the quick release cycle of M-series Macs that routinely pack new hardware. Aurora Silicon is an open-source project that aims to make Linux life easier on M-series Macs, and it's recently announced a bevy of impressive battery life improvements ranging from 32% to 64% (over extant code), and even doubling the screen-idle time compared to macOS itself. Compared to the existing Aurora Silicon based off of Linux 7.4, light desktop usage time almost doubled from 18.1 to 32.7h, video playback time nearly tripled from 11.3 to 31.6h, and intensive scrolling with a page moving constantly at 120 FPS also yielded nearly a triple jump, from 6.4 to 17.5h. The bulk of the improvements came from judicious adjustments that keep GPU usage at a bare minimum under many scenarios, though background task scheduling and hardware sleep states also got substantial work. This kind of improvement almost always comes with some performance catch, but the author at least tested 3D performance using glmark2 and recorded the same score of 4962 pre- and post-optimization. One measurement is not an extensive test, but it's good news nonetheless. The code changes mainly touch upon a significant number of hardware drivers, but interestingly, there are even fixes for the Mesa backend and Hyprland compositor. The tests were performed on an M4 M
+
+### RTX 3090 compiles 1.46 million lines of Linux kernel code 49x faster than an AMD EPYC CPU — experimental gpucc hits 61x in SQLite, with major performance catches
+Tue, 29 Dec 2026 11:00:00 +0000 — https://www.tomshardware.com/software/programming/gpu-accelerated-c-compiler-produces-a-linux-kernel-49x-faster-than-an-epyc-cpu-with-only-an-rtx-3090-experimental-effort-yields-impressive-results-but-currently-produces-in-slower-binaries
+
+Even though today's CPUs no longer make you wait for hours to compile code, even minutes spent waiting add up to frustration. Developer Kristian Klemon must have been fed up with waiting, too, as he developed gpucc . This CUDA-based C compiler runs entirely on the GPU, with pretty insane preliminary speedups ranging from 35x to 61x. He got these results when measuring compilation times on a humble RTX 3090, compared to an AMD Epyc 7H12 CPU with 32 of its 64 cores allocated to the test. When compiling the SMP version of the Linux 6.12.6 kernel — a total of 1.46 million lines of code — the graphics card tore through it in only 0.56 seconds, compared to 27.6s for the CPU. Other compilation tests like SQLite yielded even more impressive results, up to 61x. Besides the compilation proper, gpucc also handles pre- and post-flight tasks like preprocessing, lexing, parsing, and the creation of ELF64 object files ready for linking. The author says that apart from handling inline assembly code, the host CPU doesn't do much beyond copying the source code to VRAM, launching the CUDA work, and copying the generated object files back. There are, however, a handful of catches, as you'd expect for both a nascent project and for figures that sound too good to be true. First, the gpucc can only currently compile standard C code with no optimizations, with resulting binaries slower even than gcc with optimization level 0 — the standard is level 2, and most techies push that switch further when g
 
 ### US Navy highlights benefits of shipboard 3D printing for mission readiness — onboard workshops can make critical parts in hours, avoiding weeks-long waits for traditional logistics supply chains
 Mon, 28 Dec 2026 20:30:49 +0000 — https://www.tomshardware.com/3d-printing/us-navy-highlights-benefits-of-shipboard-3d-printing-for-mission-readiness-onboard-workshops-can-make-critical-parts-in-hours-avoiding-weeks-long-waits-for-traditional-logistics-supply-chains
@@ -121,37 +161,32 @@ Mon, 28 Dec 2026 17:15:00 +0000 — https://www.tomshardware.com/pc-components/d
 
 Today, the U.S. Department of Defense issued a notice removing Chinese memory maker ChangXin Memory Technologies, or CXMT, from a list of Chinese military companies. The list prevents companies that work with the Pentagon from using devices using CXMT memory chips. From June 2027, companies contracting with the Pentagon will be barred from purchasing products that include components from those on the list. The DRAM-maker was originally added to a list of Chinese military companies back in January 2025. CXMT sued the Pentagon over it being registered as a Chinese military company in August 2026, arguing that it is a memory maker and not a military company. This new notice removes that classification from the memory maker following an appeal brought forth by Chinese Lidar company Hesai. However, a separate federal law that restricts government-associated agencies from buying products containing CXMT's chips remains in place until December 2027. Additionally, the company can be put back onto the list of Chinese military companies and be added to the export controls entity list at any time the DoD chooses. Go deeper with TH Premium: Taiwan, trade, and tariffs (Image credit: tsmc) The state of China's decade-long semiconductor push China's CXMT targets 30% DRAM memory market share by 2030 with sixth mega-fab Hygon unveils 290-billion-transistor AI accelerator CXMT is the world's fourth-largest memory maker and produces around 300,000 wafers of memory every month across DDR5 and LP
 
-### ASRock shows off new Intel Z990 motherboards, other PC components ahead of CES 2027
-Mon, 28 Dec 2026 16:50:00 +0000 — https://www.tomshardware.com/pc-components/motherboards/asrock-shows-off-new-intel-z990-motherboards-other-pc-components-ahead-of-ces-2027-next-gen-boards-520hz-triple-mode-gaming-monitor-3-000w-supply-and-more-teased-before-the-show-opens
-
-ASRock shared details of its latest innovations at CES 2027 ahead of the show. As usual, the company will be showing a wide variety of new components, including the first ASRock monitor with a triple-mode 520Hz refresh rate (and a new 32-inch OLED), a high-wattage PSU lineup up to a staggering (and breaker-tripping) 3,000W, and new additions to the Taichi series of AIO coolers. We’ll cover it all in more detail during the show after we've seen the products in person in Las Vegas. One of the most exciting things at CES this year will be the new platform supporting the LGA 1954 socket and Intel's Nova Lake . ASRock revealed a series of new Intel motherboards based on the Z990 ( the flagship ) chipset, across every segment. Many familiar names reappear, including Taichi, which comes in four flavors (Taichi, Taichi White, Taichi Creator, and Taichi OCF). Taichi and Taichi White are both flagships, while Taichi Lite offers a pared-down version that keeps the high-end hardware but drops some aesthetic features to save money. The Taichi Creator is for workstations, and AI offers fast connectivity, including networking. ASRock ASRock ASRock also shared some features on a couple of mid-range boards, the Z990 Nova Wifi and Steel Legend, moving most of their high-speed M.2 sockets above the graphics card for better cooling. I don’t think we’ve seen a motherboard designed like that, so it will be interesting to test in the coming months. You’ll also see other mainstream boards like the Z
-
-### Anthropic engineer says Claude 'should be allowed to kill in some circumstances'
-Mon, 28 Dec 2026 16:27:53 +0000 — https://www.tomshardware.com/tech-industry/artificial-intelligence/anthropic-engineer-says-claude-should-be-allowed-to-kill-in-some-circumstances-compares-lethal-ai-autonomy-to-police-military-and-congressionally-authorized-acts-of-war
-
-In an X post lamenting Anthropic's updated Claude Constitution, Anthropic engineer Michael Graczyk shared his belief that "Claude should be allowed to kill in some circumstances." The post, made in response to a University of Toronto professor's concerns that the constitution may leave room for Claude to kill or take military power in some situations, was later deleted but resurfaced in screenshots on December 26. Graczyk's X bio states that his opinions are his own, though the comment has fueled questions about lethal autonomy in the AI era. Daniel Litt, the University of Toronto professor who sparked the discussion, specifically questioned a set of lines in Claude's constitution: "Claude should never engage in or assist with an attempt to kill or disempower a large fraction of humanity or the human species as a whole," and it should never "seize illegitimate forms of extreme societal, military, or economic control." As Litt interprets it, these clauses don't equate to "do not kill" or "do not seize power." Instead, they suggest that Anthropic believes in lethal autonomy or AI-led power grabs in some circumstances . The professor said that those circumstances, as understood by Anthropic, may be a "matter of substantial public interest." Anthropic employee (Michael Graczyk) thinks Claude should be allowed to autonomously kill people.You know, for safety. pic.twitter.com/Eue3y2TcXJ December 27, 2026 While Anthropic hasn't clarified its official stance, Michael Graczyk's respon
-
-### Cooler Master MWE Gold 1000 V4 power supply review: Platinum certified, accurately priced
-Mon, 28 Dec 2026 16:00:00 +0000 — https://www.tomshardware.com/pc-components/power-supplies/cooler-master-mwe-gold-1000-v4-power-supply-review
-
-Cooler Master occupies an unusual position in the power supply market. Founded in Taiwan in 1992 and best known for the cases and coolers that made its name, the company has spent more than two decades selling PSUs without ever being a PSU manufacturer in the strict sense. Like most brands in this space, it commissions platforms from numerous OEMs, and the quality of a given Cooler Master unit has historically tracked the quality of whoever built it. The MWE line sits at the volume end of the company's catalog: sensible, mainstream units aimed at builders who want a dependable supply without paying for a flagship badge. We already tested the 750W version of the MWE Gold V4 and came away fairly impressed, and the 1000W model we are looking at today follows the same recipe at a higher power level. Let us take a closer look to see if the MWE Gold 1000 V4 earns a spot in our best power supplies list. It is built by Gospower on a platform developed together with Cooler Master and, for the time being, dedicated to them. The feature list has not changed: full ATX 3.1 and PCIe 5.1 compliance, a native 12V-2x6 connector, digital control of the PFC and LLC stages and Cooler Master's patent-pending GPU Shield current-monitoring feature. One thing has changed since our previous review, though, is that the MWE V4 units are now also Cybenetics certified, with the 1000W model earning Platinum ratings for both 115V and 230V input. Aimed at gaming systems with high-end graphics cards, the MWE
-
-### Unreleased Nintendo Switch 2 homebrew said to put PC games on the console
-Mon, 28 Dec 2026 15:35:12 +0000 — https://www.tomshardware.com/video-games/nintendo/unreleased-nintendo-switch-2-homebrew-said-to-put-pc-games-on-the-console-ounce86-runs-linux-with-windows-and-x86-translation-layers-to-play-various-3d-titles-smoothly
-
-Console modder PLK teased their Ounce86 project today, an unreleased homebrew that allows the Nintendo Switch 2 to play x86/x64 PC games. It uses compatibility and translation layers, such as DXVK, on Linux to play Windows games. The teaser shows the homebrew playing various AAA PC titles at decent frame rates, with older titles running smoothly. From PLK’s sneak peek on X, we can see that Ounce86 puts Linux and Windows on games on the Switch 2. It doesn’t say whether the device runs Linux or Windows, only that it runs the games. From the list of games with Wine, DXVK, and SDL2 appended after the titles, it seems that it runs Linux natively and uses Windows compatibility layers for Windows games. Games that run natively on Linux, like Portal 2, Neverball, and Rogue Legacy , don’t have compatibility layers in their titles, further suggesting that it’s mainly running Linux. Further, modders have previously booted Linux on the console. Sneak peek of ounce86 - everything in this video is x86-64 PC games running directly on Switch 2.Still needs a bit of work before release, though many games already work with little to no fixes. Right now a clanker is going through my Steam library on Switch 2 to find more bugs. https://t.co/SI9rPYvv9b December 27, 2026 It also appears that it may be a heavily pared-down version of Linux, only meant to play games, as it only has the list of games on the command-line interface, opening it up immediately without a desktop environment. This would mak
-
-### Seagate replaces rare $1,000 Cyberpunk 2077 SSD after YouTube backlash
-Mon, 28 Dec 2026 15:29:41 +0000 — https://www.tomshardware.com/pc-components/ssds/seagate-replaces-customers-limited-edition-cyberpunk-2077-ssd-after-online-backlash-but-the-original-usd1-000-drive-was-destroyed-along-with-all-data
-
-What happens when a unique, limited-edition SSD dies and you send it in for repair? YouTuber Avrona found out the hard way. His Seagate FireCuda Cyberpunk 2077 Limited Edition SSD failed, and after a lot of back-and-forth, Seagate determined it couldn't repair the drive or replace the unique heatsink. However, online backlash made the company change its mind. Avrona talked about losing his initial SSD in a video posted in mid-December. The drive is more than just Seagate's FireCuda 520 SSD; with just 2,077 launched worldwide in a limited run in 2021 , it's a collectible. It features a custom yellow heatsink branded with the game's logo. Unfortunately, Avrona found that the drive wouldn't boot anymore, and after trying it on two separate PCs, he sent it to Seagate. It was still under warranty and eligible for the company's data recovery service. Before the process even started, Avrona requested that no matter the outcome, the custom heatsink be returned to him, and Seagate acknowledged this request. The YouTuber was then informed that the SSD couldn't be fixed and that data recovery was impossible, so the drive was disposed of. There's one problem with that, though. Since the SSD is so rare, buying a new one with that same Cyberpunk 2077 heatsink would cost close to $1,000 on eBay—so it should come as no surprise that Avrona wanted the heatsink back, if nothing else. Seagate initially promised to look into it, but then said that the entire SSD was "no longer available within t
-
-### Anthropic disables hidden Claude Desktop device-inspection test following 'spyware' accusations
-Mon, 28 Dec 2026 15:05:00 +0000 — https://www.tomshardware.com/tech-industry/artificial-intelligence/anthropic-disables-hidden-claude-desktop-device-inspection-test-following-spyware-accusations-umber-finch-component-could-tally-keypresses-check-open-ports-and-scan-hardware-to-detect-misuse
-
-Anthropic has disabled a previously undisclosed device-inspection tool in Claude Desktop following outcry on social media. The tool, called Umber Finch, ran 153 system queries and generated a 136-field report in an offline test conducted in Windows by LiteLoaderCC . While the full scope of Claude's telemetry is still unknown, LiteLoaderCC confirms that the app can log user hardware identifiers, network details, and session activity, including a tally of keyboard and mouse actions. Addy Osmani, a Member of Technical Staff at Anthropic, clarified on X that Umber Finch "didn't read your chats" and that its purpose was to "catch account farms and people who resell access to Claude ," though Anthropic has not provided any official statements related to Umber Finch. LiteLoaderCC detected similar telemetry tools in Claude Desktop for macOS and Claude Code CLI, though its deep analysis focused on the Windows app. This isn't the first time Anthropic has used hidden telemetry to curb unauthorized Claude access. The company previously employed hidden code to detect whether users were based in China , where stolen Claude credentials are sold at a discount and utilized in distillation by competitors like DeepSeek , Moonshot, and MiniMax. Addy Osmani described the telemetry as a "test on some Claude Desktop accounts," and although the feature is now disabled, Osmani said that more information will be revealed if Umber Finch becomes "part of our abuse prevention." This was a test on some Cl
-
 ## Phoronix
+
+### Ur Project Achieving Up To 54% Faster Performance With -O3, PGO + LTO Optimizations
+Tue, 29 Dec 2026 06:22:19 -0500 — https://www.phoronix.com/news/Ur-Project-PGO-LTO
+
+Taking shape this year has been a new Linux distribution initiative led by a former Intel Clear Linux architect. That is The Ur Project and its Sandcastle general purpose OS. Similar to the nice performance gains achieved with Intel's former Clear Linux project, The Ur Project is also making extensive use of compiler optimization techniques as they recently outlined in a new blog post...
+
+### Zlib Modernization Off To A "Good Start" In Linux 7.5, More Coming In Linux 7.6
+Tue, 29 Dec 2026 06:11:02 -0500 — https://www.phoronix.com/news/Zlib-Modernization-LInux-7.5
+
+As covered a few weeks ago on Phoronix, patches have been floating about for updating Zlib's DEFLATE code to advance it beyond its late 1990s state. Yes, the Zlib code in the kernel hadn't been updated in many years but thankfully there's a new maintainer stepping into the role for getting the code updated. The initial updates to Zlib have been merged for Linux 7.5 with more expected to follow in Linux 7.6...
+
+### Con Kolivas Posts New MuQSS Scheduler Patches For The Linux Kernel
+Tue, 29 Dec 2026 05:58:18 -0500 — https://www.phoronix.com/news/MuQSS-Linux-7.4-ck2
+
+A big surprise this year was Con Kolivas returning to Linux kernel development in maintaining his various out-of-tree patches. He revived his "-ck" patchset and his work on the MuQSS scheduler that evolved from his former Brain F*** Scheduler initiative. Out for the holidays is an updated -ck patchset with the latest MuQSS scheduler improvements...
+
+### Linux 7.5 Speeding Up IOremap, vmalloc & vmap With Contiguous Memory
+Tue, 29 Dec 2026 05:45:06 -0500 — https://www.phoronix.com/news/Linux-7.5-ioremap-vmalloc-vmap
+
+In addition to the Core MM pull last week introducing MGLRU-FG for better performance, there was another interesting memory management change also benefiting performance for Linux 7.5 that I initially had overlooked...
+
+### USB4STREAM Improvements For Linux 7.5, LLM Bots Dig Into The "Gadget Driver Mess"
+Mon, 28 Dec 2026 20:47:58 -0500 — https://www.phoronix.com/news/Linux-7.5-USB
+
+Along with the unusual staging pull request for Linux 7.5 given its uncertainty moving forward, Greg Kroah-Hartman also today submitted all of the USB/Thunderbolt updates for this next version of the Linux kernel...
 
 ### Linux Staging Area's Future Unknown With Running Out Of Low-Hanging Fruit
 Mon, 28 Dec 2026 15:15:06 -0500 — https://www.phoronix.com/news/Linux-7.5-Staging
@@ -188,32 +223,22 @@ Mon, 28 Dec 2026 06:09:00 -0500 — https://www.phoronix.com/news/Linux-7.5-Loon
 
 China's LoongArch CPU architecture support continues being improved upon within the mainline Linux kernel. One of my Linux hardware testing highlights this year was finally being able to try out LoongArch CPUs in the form of the Loongson 3B6000 and that worked out fairly well. Since then the Linux LoongArch support continues to improve and will re-visit those benchmarks soon...
 
-### F2FS Enables Sub-Page Block Size Support + Other Enhancements For Linux 7.5
-Mon, 28 Dec 2026 05:56:30 -0500 — https://www.phoronix.com/news/Linux-7.5-F2FS
-
-The Flash-Friendly file-System (F2FS) updates have been submitted for the Linux 7.5 kernel...
-
-### Intel s Jay Compiler Providing Nice Performance Gains For Intel Gaming / AI / Graphics On Linux
-Sun, 27 Dec 2026 15:09:00 -0500 — https://www.phoronix.com/review/intel-jay-linux
-
-Intel s Jay shader compiler within Mesa has come together quite nicely this year as a replacement to their older "BRW" shader compiler code. With this quarter s Mesa 26.3 release, newer Xe2 and Xe3 graphics are benefiting from it by default to help provide better Intel Linux graphics performance as we move into the new year.
-
-### APITrace 15.0 Released For Tracing OpenGL / Direct3D API Calls
-Sun, 27 Dec 2026 08:27:10 -0500 — https://www.phoronix.com/news/APITrace-15.0-Released
-
-One of the open-source tools that has been useful for Mesa graphics driver developers and those profiling/fixing game engine issues and other 3D driver bugs on Linux over the years has been APITrace for tracing OpenGL and Direct3D API calls in an effective manner. Out today is APITrace 15.0 with more enhancements to this long-used open-source tool...
-
-### GCC LLM Skills To Help Open-Source Compiler Developers
-Sun, 27 Dec 2026 08:17:55 -0500 — https://www.phoronix.com/news/GCC-LLM-Skills
-
-While the current GCC AI policy blocks any "legally significant" code contributions having LLM-generated content to the GNU Compiler Collection, it doesn't stop GCC developers from making use of AI/LLMs in their own personal workflows for enhancing their development experience. Posted this week were some unofficial new GCC LLM skills for helping developers...
-
-### Early Linux 7.5 Benchmarks Showing Some Nice Performance Gains On AMD Strix Halo
-Sun, 27 Dec 2026 06:37:41 -0500 — https://www.phoronix.com/news/Linux-7.5-Early-Benchmarks
-
-While the Linux 7.5 merge window is only half-way through, curiosity got the best of me over the holidays to begin some early Linux 7.5 kernel benchmarking for seeing how the performance is looking relative to the current Linux 7.4 stable series...
-
 ## The Register
+
+### How I vibe-coded local replacements to several important work apps to save hundreds of dollars a year
+Tue, 29 Dec 2026 12:24:00 +0000 — https://www.theregister.com/ai-and-ml/2026/12/29/how-i-vibe-coded-local-replacements-to-several-important-work-apps-to-save-hundreds-of-dollars-a-year/5316195
+
+Earlier this year, there was a brief moment of chatter on Wall Street and among AI types about the SaaSpocalypse – the end of pricey business software subscriptions as companies started to code their own replacements with the help of AI. While I don't think the death bell is tolling for big SaaS vendors like Salesforce or Atlassian, I'm having a mini SaaSpocalypse right at my house. Software written with the help of AI agents and tailored to the way I work are already replacing subscription services I've depended on for the better part of a decade. If I can dream it, there's a good chance that, with enough encouragement, an AI agent can build it for me. This idea that AI coding assistants and agents like Claude Code, Codex, and Antigravity will free enterprises from their dependence on subscription services, a phenomenon better known as the SaaSpocolypse, has been the subject of intense debate through much of 2026. If you ask Salesforce CEO Marc Benioff, the SaaSpocolypse is utter nonsense . In an August interview with CNBC's Jim Cramer, the exec argued that AI models rely on the customer data collated by his platform, and Salesforce was stronger for it. The analysts at IDC would tend to agree , though Basecamp CEO Jason Fried in a December podcast offered a more nuanced perspective. AI is not the end for most established SaaS vendors, but it has lowered the barrier to entry to such a degree that building a successful SaaS company today has become incredibly difficult. I'm pe
+
+### Efficiency, economics, and physics: 3 reasons for the mini-boom in HPC cooling systems
+Tue, 29 Dec 2026 09:28:00 +0000 — https://www.theregister.com/hpc/2026/12/29/efficiency-economics-and-physics-3-reasons-for-the-mini-boom-in-hpc-cooling-systems/5312472
+
+The SC26 exhibition area in Chicago in November looked to be more than twice the size of what we had in St. Louis last year. But like that SC25 floor, I couldn't look anywhere without seeing some sort of cooling display. In my first 10 minutes walking the floor, I counted 20 companies I hadn't seen before at any SC show. The large industrial players from last year were back again with their massive displays, but they were joined by even more companies offering full-service systems. The size of their booths and the masses of equipment told me they weren't new to the business, they were just new to SC. There were still plenty of smaller component purveyors and specialists arrayed in every row and aisle. But one thing that stuck out to me was the large number of chip-to-rooftop one-stop shops. Many of them, if not most, offer multiple technology choices. These may have been new names at SC, but they were definitely not new to moving heat from here to there. Questions shift – answers emerging? Whether or not to liquid cool is no longer the question. Physics made that call. Today it's all about customers evaluating different technologies, vendors, scale, and costs while factoring in their unique situation and future path. Watching fluid surge through plumbing next to LEDs flipping PowerPoint marketing slides at a booth isn't going to answer those questions. A very timely new Open Compute Project paper, "Thermal Boundaries in AI Infrastructure, " [PDF], which came out in October, i
+
+### AWS has a new way to hike prices, and GPUs may just be the beginning
+Tue, 29 Dec 2026 01:28:51 +0000 — https://www.theregister.com/columnists/2026/12/29/aws-has-a-new-way-to-hike-prices-and-gpus-may-just-be-the-beginning/5318535
+
+For years now, as someone with arcane hobbies, I've watched a number of websites for changes. Many of these are AWS-specific sites. In particular, there's a PDF hanging around in an S3 bucket that's linked from an awful lot of places, including but not limited to the contracts that companies sign with AWS. It's called "Ineligible Services." What makes this PDF particularly interesting is the fact that it's incorporated by reference into contracts that are worth many billions of dollars in some individual cases, and collectively far more than that. And today, on December 28, my monitoring system went off. How enterprise cloud discounts actually work AWS private pricing addenda are interesting contracts. The shape of them is that in return for committing an obscene amount of money over one or more years to AWS, you receive a negotiated discount across eligible services. You also frequently get service-specific discounts that are in excess of the cross-service discount, but that's neither here nor there. There's a remarkably short list of services that are excluded from that discounting, and historically, there's been a very reasonable commercial rationale for most of them. Think third-party licensing, professional services, training, and exceptionally cheap archival storage. Although you don't get discounts on these services, they generally do accrue toward the amount you've committed to spend. On December 28, two new items showed up on that list: Amazon EC2 Capacity Blocks off
 
 ### Anthropic under fire for hoovering up metadata on Claude users
 Mon, 28 Dec 2026 22:03:09 +0000 — https://www.theregister.com/security/2026/12/28/anthropic-under-fire-for-hoovering-up-metadata-on-claude-users/5318502
@@ -245,12 +270,37 @@ Sun, 27 Dec 2026 14:28:00 +0000 — https://www.theregister.com/software/2026/12
 
 Alan Morris was a software test engineer at Microsoft from 1996 until 2014, specializing in Windows print functionality. If you've had to restart the spooler service or wondered what happened to testing at Microsoft, he likely has the answer. Morris left Microsoft in 2014, just as the company decided it didn't need the testing teams of old. "We had a boatload of testers that were pounding on Windows every day, he recalls. "You wanted to make sure that you found the bugs and that we could fix the bugs before any customers ever had those." Bugs still escaped, and testers had to judge which edge cases customers were likely to encounter. "I also spent time managing the print lab, which originally was basically two regular offices with a little bit of additional electrical outlets. The rooms were lined with shelves that had printers to the ceiling, and then we had a bunch of computers on the floor, and those were our print servers. "The testing environment wasn't the greatest," Morris laughs, "until later when we actually got real lab space [in around 1996]." Morris says his goal, working on Windows and testing the print system, was to ensure that as far as the consumer was concerned, he did not exist: "That things just worked because we found everything that could go wrong. That's every engineer's dream." Printing is harder to ignore when it stops working. "Quite frankly, I hate printer drivers," says Morris. "I love printer driver developers – I worked with a bunch of them – but
 
-### Supercomputing gets trendy as the AI kids confront the same problems HPC boffins have been solving for decades
-Sun, 27 Dec 2026 11:41:00 +0000 — https://www.theregister.com/hpc/2026/12/27/supercomputing-gets-trendy-as-the-ai-kids-confront-the-same-problems-hpc-boffins-have-been-solving-for-decades/5313276
-
-The 39th International Conference for High Performance Computing, Networking, Storage, and Analysis – aka SC26 – in Chicago in November pulled in a final count of 23,777 people. That's 44 percent more than last year's 16,499 in St Louis and still more than 30 percent above the old record of 18,104 set in Atlanta in 2024. So why the big jump? The famous Chicago deep dish pizza? Vienna all-beef hotdogs? Did we suddenly do a whole lot more science in 2026? Nope. I've been saying for years that HPC is not an application or a set of applications. HPC is a broad category of workloads that share a set of demanding characteristics: high computational intensity, fast time-to-solution and quality-of-solution requirements, and problems that cannot be efficiently run or scaled reliably on garden-variety compute infrastructure. The outcomes from HPC applications are critically important whether pushing the boundaries of pure science, discovering new materials, designing airplane wings, or making sure products are safe and effective. AI is one application within the HPC category. It's a very important one, yes, and will have a huge impact, but AI isn't a completely different "thing" as too many seem to think. I think most of the new SC attendees are from commercial AI and enterprise teams who have discovered that adding AI to their application mix ramps up compute infrastructure requirements (and costs) to painful levels. Many of them don't think of themselves as HPC in any way. But as the
-
 ## Engadget
+
+### Google finally pledges to stop Gemini breaking widely used cryptography
+Tue, 29 Dec 2026 10:06:37 +0000 — https://www.engadget.com/2358596/google-finally-pledges-to-stop-gemini-breaking-widely-used-cryptography/
+
+Google is responding to the government's warnings around AI and cybersecurity.
+
+### Pentagon removes Chinese RAM manufacturer CXMT from its blacklist
+Tue, 29 Dec 2026 02:51:38 +0000 — https://www.engadget.com/2358525/pentagon-removes-cxmt-blacklist/
+
+The US Defense Department has removed CXMT from the list of companies with ties to the Chinese military. Apple is reportedly looking to use its memory chips.
+
+### Here's how much a cell phone plan cost in 2016 vs 2026
+Tue, 29 Dec 2026 01:30:00 +0000 — https://www.engadget.com/2354122/how-much-cell-phone-plan-cost-2016-vs-2026/
+
+While almost everything else seems to skyrocket in price, the price of a cell phone plan has actually gone down over the last 10 years.
+
+### What actually happens when an EV runs out of battery power while you're driving?
+Tue, 29 Dec 2026 00:30:00 +0000 — https://www.engadget.com/2354127/ev-runs-out-of-battery-power-while-driving-what-happens/
+
+Running out of juice in an EV is a very different can of worms than doing so in a gas car. Here's what actually happens when that battery reaches 0 percent.
+
+### What causes your phone to get hot while charging and when should you be worried?
+Tue, 29 Dec 2026 00:00:00 +0000 — https://www.engadget.com/2354132/causes-phone-hot-while-charging/
+
+Smartphone batteries do some surprising physics once plugged in. Find out why warmth builds, which red flags matter, plus ways of cooling things off.
+
+### What is Sleep Mode on your Fitbit and when should you use it?
+Mon, 28 Dec 2026 23:30:00 +0000 — https://www.engadget.com/2354134/what-is-sleep-mode-on-fitbit/
+
+Keep your screen dim when you toss and turn.
 
 ### Don't throw away your old Fitbit: Here's what still works after the Google Health switch
 Mon, 28 Dec 2026 21:00:00 +0000 — https://www.engadget.com/2354155/dont-throw-away-your-old-fitbit/
@@ -281,36 +331,6 @@ Costco's TVs look just like the ones at Walmart or Best Buy, but one small detai
 Mon, 28 Dec 2026 17:24:27 +0000 — https://www.engadget.com/2357835/samsung-is-bringing-an-oled-display-to-ces-with-an-astounding-1100hz-refresh-rate/
 
 It's as cool as it is unnecessary.
-
-### How to copy text from photos on your iPhone or Android
-Mon, 28 Dec 2026 17:15:00 +0000 — https://www.engadget.com/2354292/copy-text-from-photos-on-iphone-and-android/
-
-We've come a long way from having to type out text you see in a photo or video. Here's how to grab the text directly, whether you're on Android or iOS.
-
-### The pros and cons of enabling XMP or EXPO on your RAM
-Mon, 28 Dec 2026 16:45:00 +0000 — https://www.engadget.com/2354291/enabling-xmp-expo-ram-pros-and-cons/
-
-Speed up your RAM without having to shell out for an upgrade
-
-### This car gadget might be illegal to use in your state
-Mon, 28 Dec 2026 16:15:00 +0000 — https://www.engadget.com/2354288/car-gadget-laser-jammer-might-be-illegal-in-your-state/
-
-Some states ban this speeding-related device, but fortunately, there's probably already an app on your phone that accomplishes a similar goal.
-
-### 7 things you can do with your iPhone while it's locked
-Mon, 28 Dec 2026 15:45:00 +0000 — https://www.engadget.com/2354287/iphone-locked-screen-features-things-can-do/
-
-There are a surprisingly large number of things somebody could do and see on your iPhone without unlocking it. Some are helpful, but others not so much.
-
-### Common problems with FaceTime and how to fix them
-Mon, 28 Dec 2026 14:45:00 +0000 — https://www.engadget.com/2354286/facetime-common-problems-and-fixes/
-
-FaceTime is a delight until it isn't. Here are the most common problems Apple users run into and a few easy ways to get your calls working again.
-
-### How to stop the endless spinning wheel on your MacBook Pro
-Mon, 28 Dec 2026 14:15:00 +0000 — https://www.engadget.com/2354284/how-stop-endless-spinning-wheel-macbook-pro/
-
-Is your MacBook Pro stuck on the spinning beachball? Find out why it happens and try a few easy fixes before you book a trip to the Apple Store.
 
 ## TechCrunch
 
