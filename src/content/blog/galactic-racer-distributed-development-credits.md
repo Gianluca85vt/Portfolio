@@ -19,7 +19,6 @@ artistView:
   misses:
     - "Onboarding: every partner has to learn the project before they are worth anything, and on a three-year production that ramp is paid again with each new contract. The early partners end up subsidised by whoever arrives late and inherits a working standard."
     - "Set variety: outsourcing scales asset production and changes nothing upstream of it. A run-based campaign that sends you to the same handful of planets dozens of times is a track-count decision made in year one, and no number of partner studios reaches back that far."
-draft: true
 ---
 
 Sit through the credits on Star Wars: Galactic Racer and you will be there a
