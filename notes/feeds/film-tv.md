@@ -1,170 +1,170 @@
-# Film & TV — harvested 2026-12-29T13:04:21.840Z
+# Film & TV — harvested 2026-12-29T20:57:23.970Z
 
 ## Variety
 
-### RECLab Prizes: ‘Mother of Sugar,’ ‘Off-Season,’ ‘La Unión’ Stand Out as Spanish Films to Track in 2027
-Tue, 29 Dec 2026 13:03:28 +0000 — https://variety.com/2026/film/global/reclab-prizes-mother-of-sugar-off-season-la-union-1236985464/
+### Emily in Paris Ratings: Final Season Dominates Netflix Top 10 in Christmas Week Debut
+Tue, 29 Dec 2026 20:15:10 +0000 — https://variety.com/2026/tv/news/emily-in-paris-ratings-final-season-netflix-top-10-1236985597/
 
-“Mother of Sugar,” Marta Font’s “Off-Season,” Cordelia Alegre’s “La Unión” and Lluís Segura’s “Electronica” have scored the biggest prizes at this year’s RECLab Primer Test, one of Spain’s most prominent sneak-peak platforms for festival-bound films in post. A high-concept arthouse feature delivering an affecting story on María, 35, a woman with a 65% intellectual discapacity [ ]
+The sixth and final season of Emily in Paris made a strong debut in the Netflix Top 10. Season 6 of the popular show scored the number one position in the English language TV chart for the week of Dec. 21 with 12.7 million views. Netflix defines a view as total hours viewed divided by [ ]
 
-### Michael Sirow and Tennyson Crowe Join Russell Crowe and Priyanka Chopra Jonas in Sci-Fi Action Thriller Bluefly (EXCLUSIVE)
-Tue, 29 Dec 2026 12:39:58 +0000 — https://variety.com/2026/film/global/michael-sirow-tennyson-crowe-join-russell-crowe-bluefly-1236985463/
+### SiriusXM’s Annual Toast to the Hosts Brunch, in Partnership With Variety, to Celebrate Podcasting’s Biggest Names During Golden Globes Weekend
+Tue, 29 Dec 2026 19:46:52 +0000 — https://variety.com/2026/biz/news/siriusxm-annual-toast-to-the-hosts-podcasting-brunch-1236985396/
 
-Michael Sirow ( The Wrath of Becky, Best Pancakes in the County ) and Tennyson Crowe ( The Get Out, The Last Druid ) have joined upcoming sci-fi action thriller Bluefly. The pair join a cast being led by Oscar winner (and Tennyson Crowe s father) Russell Crowe ( Nuremberg, Highlander ) and Priyanka Chopra Jonas ( The White Tiger, The Bluff ), alongside [ ]
+In partnership with Variety, SiriusXM will host its second annual Toast to the Hosts brunch celebrating some of the biggest names in podcasting on Jan. 9 in Los Angeles. The intimate, invite-only gathering will kick off Golden Globes weekend. The event will recognize the talent and creativity driving the podcast medium forward. For the second [ ]
 
-### Hiam Abbass and Sofia Asir Reunite for Gaza-Set Sci-Fi Song of the Birds (EXCLUSIVE)
-Tue, 29 Dec 2026 11:11:49 +0000 — https://variety.com/2026/film/global/hiam-abbass-sofia-asir-gaza-sci-fi-song-of-the-birds-1236985458/
+### Mazzy Star Founding Member Suki Ewers Dies at 66
+Tue, 29 Dec 2026 19:02:16 +0000 — https://variety.com/2026/music/obituaries-people-news/suki-ewers-dead-mazzy-star-1236985554/
 
-Hiam Abbass ( Succession ) and Sofia Asir ( Moonknight ) have teamed for Song of the Birds from BAFTA-nominated British-Lebanese filmmaker Naaman Azhari. The sci-fi short — set in Gaza in 2048 — reunites the pair following their appearance together in Annemarie Jacir’s 2025 feature Palestine 36. George Kreitem, who recently performed in Majaneen – A Palestinian Love Story at [ ]
+Suki Ewers, one of the founding members of Mazzy Star, the dream-pop group best known for the song Fade Into You, died Sunday at 66. The death was announced on the band s Facebook account Monday, with no cause of death given. We have lost a true artist, the statement said of Ewers, who played keyboards, [ ]
 
-### Macaulay Culkin Says He and Catherine O Hara Had Lost Track of Each Other Before His Walk of Fame Ceremony, But They Began Talking About Doing Some Stuff Together
-Tue, 29 Dec 2026 10:20:20 +0000 — https://variety.com/2026/film/news/macaulay-culkin-catherine-ohara-home-alone-reunion-1236985450/
+### Francesca Eastwood Shares a Final Photo She Took of Dad Clint Eastwood Before His Death: We Never Said Goodbye, Just See You Later
+Tue, 29 Dec 2026 18:20:46 +0000 — https://variety.com/2026/film/news/clint-eastwood-final-photo-daughter-francesca-death-1236985546/
 
-At Macaulay Culkin s Walk of Fame ceremony in December 2023, Catherine O Hara delivered an emotional speech praising her Home Alone co-star. Thank you for including me, your fake mom, who left you home alone not once, but twice, she said, adding: I am so proud of you. Three years on and Culkin has revealed he [ ]
+Francesca Eastwood, the daughter of Clint Eastwood and Frances Fischer, took to Instagram in the aftermath of her father’s death to share one of the final photos she took of the Hollywood icon. Clint Eastwood died at 96 years old of natural causes on Dec. 22. “This is the last photo I took on a [ ]
 
-### Adam Schiff Vows to Bring Back Hollywood Tax Credit Bill in 2027
-Tue, 29 Dec 2026 10:00:00 +0000 — https://variety.com/2026/film/news/adam-schiff-hollywood-tax-credit-2027-1236984855/
+### Writers Lab Seeks to Rethink Jewish Representation on Screen
+Tue, 29 Dec 2026 18:05:00 +0000 — https://variety.com/2026/film/news/writers-lab-jewish-representation-on-screen-1236985242/
 
-Congress closed out 2026 without taking up a multibillion-dollar incentive for U.S. film and TV production. But Sen. Adam Schiff said Tuesday that the effort will resume in 2027. In a statement, Schiff quoted The Princess Bride to make the point that the bill can be revived. I am disappointed that we were not able [ ]
+In 2021, writer, director, producer and Jewish advocate Allison Josephs founded the Jewish Institute for Television and Cinema Hollywood Bureau to help bring more authentic, nuanced Jewish representation to the screen while pushing back on antisemitic tropes and cartoonish depictions. This year, the organization launched the Jewish Roots Screenwriters Collective, a writers lab designed to [ ]
 
-### Lucas Wong, Ning Chang and Tsao Jui-yuan on A Time, a Boy Frozen at 18 and the Friends Who Grow Old Without Him
-Tue, 29 Dec 2026 07:58:03 +0000 — https://variety.com/2026/tv/news/lucas-wong-ning-chang-tsao-jui-yuan-a-time-1236985440/
+### Diddy s Prison Release Date Moves Up to First Week of 2028
+Tue, 29 Dec 2026 17:46:34 +0000 — https://variety.com/2026/music/news/diddy-prison-release-date-moves-to-first-week-2028-1236985536/
 
-The boy Lucas Wong plays in A Time is 18, adored by everyone around him and about to dive into a swimming pool with no water in it. He will spend the next four decades in a coma. As first acting jobs go, it is a lot to take on. I honestly hadn t given it [ ]
+Sean Diddy Combs may be getting out of prison a bit earlier than expected as his release date has been moved up to the first week of 2028. The 57-year-old mogul, who is currently serving a 50-month sentence, is slated to be released from prison on January 7, 2028, up from his previous date of [ ]
 
-### ‘XO, Kitty’ Star Anna Cathcart Reacts to Netflix Series Cancellation: ‘A Corner of My Heart Will Always Have an XO Engraved on It’
-Tue, 29 Dec 2026 05:48:43 +0000 — https://variety.com/2026/tv/news/xo-kitty-anna-cathcart-reacts-netflix-series-cancellation-1236985429/
+### The Necessary Foundation Opens Applications for Inaugural LGBTQ+ Filmmaker Grants (EXCLUSIVE)
+Tue, 29 Dec 2026 17:30:00 +0000 — https://variety.com/2026/film/news/necessary-foundation-applications-lgbtq-filmmaker-grants-1236985316/
 
-Anna Cathcart is reacting to the cancellation of the Netflix series “XO, Kitty after three seasons. The actress took to social media on Sunday and shared a heartfelt tribute to the show, in which she starred as the titular Kitty Song Covey. Created as a spin-off series to Jenny Han’s popular book and film franchise [ ]
+The Necessary Foundation has opened applications for its inaugural round of grants to support first-time queer filmmakers, Variety can reveal exclusively. Through the Necessary Foundation, the Reyes Doyle Storytellers Grant (via Equites Productions) and the Dweck Productions Grant will each provide $20,000 to an up-and-coming LGBTQ+ filmmaker to help produce their first short film, pilot [ ]
 
-### New ‘Star Wars’ Boss Dave Filoni Rejects Claim He’s Recycling Characters, Says He ‘Never Thought’ of ‘Ahsoka’ as ‘Rebels’ Season 5: ‘It’s Just So Separate’
-Tue, 29 Dec 2026 04:16:15 +0000 — https://variety.com/2026/tv/news/star-wars-boss-dave-filoni-characters-ahsoka-rebels-1236985418/
+### Yellowstone Actor Marlin Boots Southerland s Cause of Death Revealed
+Tue, 29 Dec 2026 17:26:34 +0000 — https://variety.com/2026/tv/news/marlin-boots-southerland-cause-of-death-yellowstone-1236985533/
 
-Dave Filoni, Lucasfilm’s president and chief creative officer, is pushing back on claims that he’s recycling the same “Star Wars” characters across the franchise’s projects. Filoni, who was promoted to the position from chief creative officer in January, is deeply involved with “Ahsoka,” “The Mandalorian,” and “The Book of Boba Fett,” and created the company’s [ ]
+The cause of death for Marlin Boots Southerland, an actor who appeared in Yellowstone, No Country for Old Men and more films and TV shows, has been revealed after he died on Christmas Day at 80 years old. His daughter Tara told TMZ that he died of stomach cancer after being diagnosed in September. The [ ]
 
-### David Ellison Praises Record-Breaking ‘Harry Potter’ HBO Premiere: It’s a ‘Testament’ to ‘the Enduring Magic’ of J.K. Rowling’s World
-Tue, 29 Dec 2026 01:33:36 +0000 — https://variety.com/2026/tv/news/david-ellison-harry-potter-record-breaking-hbo-premiere-1236985405/
+### A Record-Breaking Cast and a Whole Lot of Chutzpah: Inside the Making of ‘Being Heumann’
+Tue, 29 Dec 2026 17:00:00 +0000 — https://variety.com/2026/biz/news/inside-making-of-being-heumann-casting-directors-bernard-telsey-adam-caldwell-ruth-madeley-1236976110/
 
-Skydance Chairman and CEO David Ellison is applauding the record-breaking viewership HBO’s “Harry Potter” series amassed after its first two episodes premiered on Christmas Day. “Congratulations to the @hbo and @hbomax teams on Harry Potter and the Philosopher’s Stone becoming the biggest series premiere in their history! What a testament to @jk_rowling extraordinary imagination and [ ]
+A few improv games or group vocal warm-ups might be the typical solution for a director looking to break the ice among a new cast. Siân Heder on the other hand, had something else in mind. “Alright, guys, I need you to build a sex tent,” Ruth Madeley laughingly recalled. With zero context, Madeley and [ ]
 
-### Neon’s Jeff Deutchman to Exit Studio After Nearly a Decade
-Tue, 29 Dec 2026 01:18:31 +0000 — https://variety.com/2026/film/news/neons-jeff-deutchman-exit-president-acquisition-development-1236985393/
+### Top-Rated Television Networks: Ranking 2026’s Winners and Losers
+Tue, 29 Dec 2026 17:00:00 +0000 — https://variety.com/2026/tv/news/top-rated-channels-2026-tv-network-ratings-most-watched-1236982966/
 
-Jeff Deutchman, president of acquisition, production and development at Neon, is set to step down from his role at the end of the year after almost a decade at the studio, Variety has confirmed. “After ten remarkable years, I’ve decided to leave Neon,” Deutchman revealed in a statement. “Overseeing the company’s acquisitions and production slate [ ]
+Between the Winter Olympics and Super Bowl on NBC, followed by the FIFA World Cup on Fox and Telemundo (en Español), it was a big year for sports. And the year-end broadcast and cable ratings once again proved that when live events are involved, linear’s still got game. With so many major events — as [ ]
 
 ## The Hollywood Reporter
 
-### Brand, BAFTA and a Bombshell Diana Memoir: The U.K. s Top Entertainment Scandals of 2026
-Tue, 29 Dec 2026 12:05:00 +0000 — https://www.hollywoodreporter.com/news/general-news/russell-brand-andrew-david-walliams-uk-film-tv-scandal-bbc-1236775835/
+### Sean Diddy Combs Now Set to Leave Prison in Early January 2028
+Tue, 29 Dec 2026 20:21:13 +0000 — https://www.hollywoodreporter.com/news/general-news/sean-diddy-combs-prison-release-early-january-2028-1236786846/
 
-A royal arrest, Ed Sheeran's clash with Macklemore and David Walliams' grooming allegations headline a year full of bleak news for Britain — take a look at THR's round-up.
+Bureau of Prisons records show another shift for the mogul, who was moved to a Pennsylvania facility in October.
 
-### The Push for a Federal Film and TV Tax Credit Will Resume in 2027, Vows Adam Schiff
-Tue, 29 Dec 2026 10:00:00 +0000 — https://www.hollywoodreporter.com/business/business-news/sen-adam-schiff-federal-film-tv-tax-credit-push-continue-1236786518/
+### Francesca Eastwood Reveals Last Photo She Took of Dad Clint Eastwood: He Doesn’t Just Belong to Me, He Belongs to the Whole World
+Tue, 29 Dec 2026 19:53:07 +0000 — https://www.hollywoodreporter.com/movies/movie-news/clint-eastwood-last-photo-daughter-francesca-eastwood-1236786713/
 
-"We will be back at it in January,” the California lawmaker promised ahead of a Democrat majority taking control of Congress in 2027.
+"In the end there was still a twinkle in his eye," the 33-year-old actress wrote in a lengthy Instagram post remembering her father.
 
-### THR s Most Anticipated Books of 2027
-Tue, 29 Dec 2026 02:21:01 +0000 — https://www.hollywoodreporter.com/lifestyle/arts/most-anticipated-books-2027-1236780395/
+### Avengers: Doomsday Directors Commentary Coming to Theaters (Exclusive)
+Tue, 29 Dec 2026 19:00:00 +0000 — https://www.hollywoodreporter.com/movies/movie-news/avengers-doomsday-directors-commentary-1236786538/
 
-Novels from big literary stars, a (hopefully) bombshell industry memoir and essay collections abound.
+Joe and Anthony Russo call the track a “thank-you” to fans.
 
-### David Ellison Praises Harry Potter Show for Biggest Series Premiere in HBO Max History
-Tue, 29 Dec 2026 00:45:52 +0000 — https://www.hollywoodreporter.com/tv/tv-news/david-ellison-praises-harry-potter-show-premiere-success-1236786574/
+### Joyce Carol Oates Body Shames Seth Rogen for Some Reason: Thoroughly Unattractive
+Tue, 29 Dec 2026 18:55:08 +0000 — https://www.hollywoodreporter.com/movies/movie-news/joyce-carol-body-shame-seth-rogen-the-invite-1236786768/
 
-The new TV adaptation of J.K. Rowling’s books debuted its first two episodes on Dec. 25.
+The author is criticizing Rogen in his hit comedy 'The Invite.'
 
-### 30 After-Christmas Sales That Beat Black Friday, From Streaming to Designer Fashion
-Mon, 28 Dec 2026 23:07:51 +0000 — https://www.hollywoodreporter.com/lifestyle/shopping/best-after-christmas-sales-2026-end-of-year-clearance-1236786465/
+### DC Studios New Boss Is Hiring for a Busy Office — In Austin, Texas
+Tue, 29 Dec 2026 18:12:12 +0000 — https://www.hollywoodreporter.com/movies/movie-news/dc-studios-hiring-austin-texas-1236786691/
 
-Plus, premium beauty, wellness, home and tech deals.
+A listing suggests Skydance is looking to add staff outside the Hollywood bubble.
 
-### Daniel Lillford, ‘Trailer Park Boys’ Actor, Dies
-Mon, 28 Dec 2026 22:59:41 +0000 — https://www.hollywoodreporter.com/tv/tv-news/daniel-lillford-dead-trailer-park-boys-actor-1236786540/
+### Barry Cutler, the Parrot Man on ‘Days of Our Lives,’ Dies at 79
+Tue, 29 Dec 2026 17:03:56 +0000 — https://www.hollywoodreporter.com/tv/tv-news/barry-cutler-dead-days-of-our-lives-parrot-man-1236786702/
 
-He played Private/Colonel Leslie Dancer on the mockumentary sitcom from 2015 to 2016.
+He showed up on everything from ‘Knots Landing,’ ‘Cheers’ and ‘Hill Street Blues’ to ‘Deuce Bigelow: Male Gigolo,’ ‘Roseanne’ and ‘Scrubs.’
 
-### Craig Baldwin, Influential Collage Filmmaker, Dies at 74
-Mon, 28 Dec 2026 22:38:42 +0000 — https://www.hollywoodreporter.com/movies/movie-news/craig-baldwin-dead-collage-filmmaker-found-footage-1236786546/
+### Lox Pratt Puts His Own Spin on Draco Malfoy: He s Not Who He Wants to Be
+Tue, 29 Dec 2026 16:22:59 +0000 — https://www.hollywoodreporter.com/tv/tv-features/lox-pratt-draco-malfoy-harry-potter-neville-longbottom-show-1236786624/
 
-Based in San Francisco, he employed found footage to make ‘Wild Gunman,’ ‘RocketKitKongoKit,’ ‘Tribulation 99’ and more.
+The Slytherin superstar of HBO's 'Harry Potter' sits down with Rory Wilmot (Neville Longbottom) to talk about which book they're most excited to tackle and advice from their movie predecessors: "He said, 'Make as much mischief as you want.'"
 
-### Hollywood’s Most Notable Deaths of 2026
-Mon, 28 Dec 2026 22:16:25 +0000 — https://www.hollywoodreporter.com/lists/notable-deaths-2026-hollywood-entertainment/
+### Six Flags Magic Mountain to Demolish X2 Coaster After Brain Injury Claims Forced Its Closure
+Tue, 29 Dec 2026 15:05:13 +0000 — https://www.hollywoodreporter.com/business/business-news/six-flags-magic-mountain-demolish-x2-coaster-brain-injury-1236786670/
 
-Dolly Parton, Clint Eastwood, Patrick Stewart, Catherine O’Hara, Tim Curry, James Van Der Beek, Robert Duvall, Eric Dane, James Tolkan and Michael Caine are among the entertainment legends the industry lost this year.
+The theme park giant said that it would "permanently retire" X2 in September.
 
-### Where to Watch One Night in Idaho Season Two: Stream Catching a Killer Online for Free
-Mon, 28 Dec 2026 21:42:52 +0000 — https://www.hollywoodreporter.com/tv/tv-news/watch-one-night-in-idaho-catching-a-killer-stream-online-free-1236786459/
+### Stephen Karpf, Co-Creator of the Soap Opera ‘Capitol,’ Dies at 86
+Tue, 29 Dec 2026 15:03:28 +0000 — https://www.hollywoodreporter.com/tv/tv-news/stephen-karpf-dead-capitol-jayne-mansfield-story-1236786577/
 
-The new season of the docuseries features the investigators who tracked 'Idaho killer' Bryan Kohberger, many of whom are speaking out for the first time.
+He and his late wife, Elinor Karpf, also wrote ‘Adam at Six A.M.,’ starring Michael Douglas, and ‘The Jayne Mansfield Story,’ starring Loni Anderson.
 
-### My First Produced Film Credit Was Clint Eastwood’s Last: How ‘Juror #2’ Ended Up in His Hands
-Mon, 28 Dec 2026 21:38:14 +0000 — https://www.hollywoodreporter.com/movies/movie-news/clint-eastwood-film-juror-2-jonathan-abrams-column-1236786440/
+### Oscars YouTube Future Recalls Wild West Past
+Tue, 29 Dec 2026 14:06:24 +0000 — https://www.hollywoodreporter.com/business/digital/oscars-youtube-future-recalls-wild-west-1236786360/
 
-The screenwriter and producer recalls what he learned from the late film legend while working on the 2024 courtroom drama: “Listen to [the studio]. They’re smart and they’re our partners … but then do what I say.”
+The film Academy has ended its near-century-old romance with network broadcasting. Its long ago history could provide cues for its next, creator-driven chapter.
 
 ## Deadline
 
-### Marlin Boots Southerland Dies: Yellowstone Star Was 80
-Tue, 29 Dec 2026 11:37:40 +0000 — https://deadline.com/2026/12/marlin-boots-southerland-dead-yellowstone-star-80-1237259543/
-
-Marlin Boots Southerland, who played Wade Morrow in Yellowstone, has died aged 80. His sister confirmed the news on Facebook and said Southerland passed away peacefully on Christmas Day. Today, Christmas Day of 2026, at 3:07 p.m., my father, the infamous cowboy, Marlin “Boots” Southerland, passed away peacefully at the age of 80, wrote Southerland s [ ]
-
-### Adam Schiff Resurrects The Princess Bride Quote To Prove Dedication For Passing Federal Film Incentive
-Tue, 29 Dec 2026 10:54:34 +0000 — https://deadline.com/2026/12/federal-film-incentive-adam-schiff-2027-princess-bride-1237259534/
-
-Senator Adam Schiff (D-CA) wants it to be known that he is not giving up on the federal film and TV tax incentive. Schiff leveraged The Princess Bride to stress that even before New Year s Day, the lucrative incentive is front and center of his thinking. “The momentum we’ve built over the past few months [ ]
-
-### Jennifer Saunders Says BBC Doesn t Have Will Or Money For Sketch Comedy Today
-Tue, 29 Dec 2026 10:24:46 +0000 — https://deadline.com/2026/12/jennifer-saunders-sketch-comedy-bbc-not-returning-1237259526/
-
-Jennifer Saunders, who alongside Dawn French made one of the BBC s most popular sketch comedies of all time, has said the corporation doesn t have the will or the money for sketch today. Speaking to The Sun, Saunders cited this as the reason a reboot of her French Saunders sketch is unlikely. French, meanwhile, said [ ]
-
-### Everything We Know About Netflix’s ‘The Corrections’ Adaptation So Far
-Tue, 29 Dec 2026 02:11:05 +0000 — https://deadline.com/feature/the-corrections-series-adaptation-netflix-news-updates-1237259473/
-
-Netflix’s next starry series continues to gather some of the top talent in Hollywood. The Corrections, based on Jonathan Franzen’s National Book Award-winning novel, will serve as the foundation of the streamer’s next literary adaptation. HBO ordered a pilot episode in 2011 that marked the first attempt to translate book to small screen, starring Ewan [ ]
-
-### Jeff Deutchman Exiting President Post At Neon
-Tue, 29 Dec 2026 02:10:27 +0000 — https://deadline.com/2026/12/jeff-deutchman-neon-exit-nearly-10-years-1237259474/
-
-Jeff Deutchman is leaving his post as President of Acquisitions, Production and Development at Neon, Deadline can confirm. No reason for Deutchman s exit was given, nor was a next destination. He had been with the celebrated indie studio since inception — for nearly a decade. Tom Quinn, the company s founder and CEO, called Deutchman an [ ]
-
 ### Book-To-Movie Adaptations Coming Out In 2027
-Tue, 29 Dec 2026 00:40:53 +0000 — https://deadline.com/feature/book-to-movie-adaptations-1236035322/
+Tue, 29 Dec 2026 20:45:59 +0000 — https://deadline.com/feature/book-to-movie-adaptations-1236035322/
 
 With Dune: Part Three rounding out the big book-to-movie adaptations coming out in 2026, there are many to look forward to in 2027. Suzanne Collins Hunger Games prequel novel, Sunrise on the Reaping, dominated at the box office after it hit theaters Nov. 20. Denis Villeneuve s third Dune film will take elements from Frank Herbert s [ ]
 
-### Hooray Hogwarts! David Ellison Lauds Harry Potter TV Series Debut Success: Can’t Wait For You To See The Rest Of The Season
-Mon, 28 Dec 2026 23:44:14 +0000 — https://deadline.com/2026/12/harry-potter-david-ellison-congratulations-1237259392/
+### ‘Raising The Cannons’ Becomes Netflix’s Biggest New Reality Show Of 2026
+Tue, 29 Dec 2026 20:45:58 +0000 — https://deadline.com/2026/12/raising-the-cannons-netflix-biggest-new-reality-show-2026-1237259729/
 
-The corporate headmaster is pretty stoked over the boy wizard s opening trick. After record breaking viewership numbers dropped for the Christmas Day debuting Harry Potter and the Philosopher’s Stone, Skydance CEO David Ellison took to social media today to effusively praise the TV series and everyone involved with it. Congratulations to the HBO and HBO [ ]
+Nick Cannon has a lot of children and thanks to his profligate ways he now has a big hit on Netflix. The entertainer, who has 12 children with six mothers, is the star of Raising the Cannons, which just became Netflix’s biggest new reality series of the year. In its second week on the service, [ ]
 
-### The Only Living Pickpocket In New York : Read The Screenplay For Noah Segan s Bite Of A Changing Big Apple
-Mon, 28 Dec 2026 22:45:00 +0000 — https://deadline.com/2026/12/the-only-living-pickpocket-in-new-york-script-noah-segan-1237258879/
+### The Traitors UK Host Reveals Covert Way She Communicates With Alan Cumming In The Castle
+Tue, 29 Dec 2026 20:00:00 +0000 — https://deadline.com/2026/12/the-traitors-claudia-winkleman-alan-cumming-castle-notes-1237259551/
 
-Deadline s Read the Screenplay series spotlighting the scripts behind the awards season s buzziest films continues with The Only Living Pickpocket in New York, the latest film from writer-director Noah Segan. The indie crime thriller made its world premiere at this year s Sundance Film Festival, after which Sony Pictures Classics scooped up rights from producers MRC [ ]
+The American and UK versions of The Traitors are filmed in the same castle, giving hosts Claudia Winkleman and Alan Cumming ample opportunity to communicate. While Winkleman today revealed the pair have never met, she confirmed they have a very Traitors’ method of covertly keeping in touch. I ve not crossed paths with the brilliant Alan [ ]
 
-### Daniel Lillford Dies: Character Actor Played Private/Colonel Leslie Dancer On Trailer Park Boys
-Mon, 28 Dec 2026 21:45:17 +0000 — https://deadline.com/2026/12/daniel-lillford-dies-private-colonel-leslie-dancer-trailer-park-boys-1237259357/
+### The Good Daughter s Rose Byrne Meghann Fahy On Who s Truly Worthy Of The Title; Plus, Author Karin Slaughter Addresses Sequel Hopes
+Tue, 29 Dec 2026 19:15:00 +0000 — https://deadline.com/2026/12/the-good-daughter-rose-byrne-meghann-fahy-interview-1237255844/
 
-Daniel Lillford, a character actor who appeared on such shows as Trailer Park Boys and Diggstown, has died. His passing on Christmas Day was confirmed on social media by the official site for Trailer Park Boys, a Canadian mockumentary sitcom. It follows a trio of petty felons who plan out their scores from their Sunnyvale [ ]
+The title of Peacock’s exhilarating limited series The Good Daughter seems to suggest that only one of the two main characters is worthy of patriarchal praise. But stars Rose Byrne and Meghann Fahy hope that viewers don’t take the story by Karin Slaughter too literally while watching the six-episode thriller. “I understand how it could [ ]
 
-### Everything We Know About Wednesday Season 3 So Far
-Mon, 28 Dec 2026 21:34:41 +0000 — https://deadline.com/feature/wednesday-season-3-news-updates-everything-we-know-1236859744/
+### ‘Spider-Man: Brand New Day’: Read The Screenplay That Finds Tom Holland’s Peter Parker In A World That Has Forgotten Him
+Tue, 29 Dec 2026 18:30:00 +0000 — https://deadline.com/2026/12/spider-man-brand-new-day-script-read-the-screenplay-1237259590/
 
-Wednesday’s third season is officially on its way with quite a few new stars joining the already stacked cast that has been established in the first two seasons. Season 2 ended on quite some cliffhangers for certain characters with a clear lead as to where Season 3 would go for the Addams family. For everything [ ]
+Deadline’s Read the Screenplay series spotlighting the year’s most talked-about scripts continues with Sony Pictures and Marvel Studios’ Spider-Man: Brand New Day, written by Chris McKenna and Erik Sommers, who co-wrote all four installments of the Tom Holland-led franchise based on the Marvel comic book by Stan Lee and Steve Ditko. For the latest pic, [ ]
 
-### How The Liberation Filmmaker Guy Nattiv Investigated His Grandmother s Life Inside A Cult
-Mon, 28 Dec 2026 21:30:00 +0000 — https://deadline.com/2026/12/the-liberation-guy-nattiv-carrie-coon-interview-1237252594/
+### The Rookie North Star Jay Ellis Talks Playing Black Cop On TV In 2027, Teases Multiple The Rookie Crossovers, Including Tim Lucy Visit, And More
+Tue, 29 Dec 2026 18:00:00 +0000 — https://deadline.com/2026/12/the-rookie-north-jay-ellis-crossovers-tim-lucy-interview-1237258244/
 
-SPOILER ALERT: The following interview contains some spoilers for The Liberation. Guy Nattiv was only 8 years old when he first visited a cult. This bizarre experience happened on a trip to see his grandmother Rita, who had absconded from her life as a bank employee, wife and mother to live in all-female cult. While [ ]
+Jay Ellis, who came to prominence with his series regular roles on BET s The Game revival and HBO s Insecure, has been busy juggling multiple streaming shows in the last two years: he was a series regular on Peacock s limited drama series All Her Fault and Hulu s 20somethings comedy Not Suitable For Work and has been [ ]
 
-### Eve Brenner Dies: Great Mouse Detective s Mouse Queen, Longtime TV Film Character Actor Was 101
-Mon, 28 Dec 2026 21:20:24 +0000 — https://deadline.com/2026/12/eve-brenner-dead-great-mouse-detective-1237259324/
+### Francesca Eastwood Shares Final Photo She Took Of Her Dad Clint Eastwood Before His Death; Kyle Morgan Eastwood Tributes
+Tue, 29 Dec 2026 17:42:34 +0000 — https://deadline.com/2026/12/francesca-eastwood-last-photo-clint-eastwood-kyle-eastwood-1237259602/
 
-Eve Brenner, a longtime film and TV character actor who voiced the Mouse Queen in Disney s The Great Mouse Detective, recurred on FX s Baskets and had scores of other screen and stage credits has died. She was 101. Interact Theater Company, of which Brenner was a longtime member, confirmed in an Instagram post that she [ ]
+Francesca Eastwood has shared the last photo she took of her dad Clint Eastwood shortly before his death on December 22. The poignant image, which you can see above and below, shows her dad smiling outside on a sunny day. This is the last photo I took on a film camera he gave me, she [ ]
+
+### TV Casting Conundrums: From Star Trek To Warcraft , Clueless To Glee , The Biggest Roles To Be Filled In 2027
+Tue, 29 Dec 2026 17:30:00 +0000 — https://deadline.com/2026/12/tv-casting-2027-star-trek-warcraft-glee-clueless-1237256420/
+
+There are some major TV roles to be filled in 2027, including casts for major franchises like Star Trek, Fast The Furious, Warhammer and Glee, as well iconic parts such as the next Doctor Who (probably) and Voldemort. Below, we run through some of the major upcoming casting decisions for the small screen. Other [ ]
+
+### XO Kitty Star Anna Cathcart On Series Cancellation: A Corner Of My Heart Will Always Have An XO Engraved On It
+Tue, 29 Dec 2026 16:49:48 +0000 — https://deadline.com/2026/12/xo-kitty-anna-cathcart-series-cancellation-reaction-1237259583/
+
+XO Kitty star Anna Cathcart is saying farewell and thank you to Kitty Song Covey. Cathcart is reacting to the Netflix series cancellation after three seasons. A few days ago I found out that XO, Kitty is officially coming to an end, she wrote on Instagram alongside a behind-the-scenes video montage . Though I’m so [ ]
+
+### Doomsday Has Robust Second Monday Of $21M+, Ahead Of Spider-Man: Brand New Day Box Office
+Tue, 29 Dec 2026 16:33:23 +0000 — https://deadline.com/2026/12/box-office-avengers-doomsday-second-monday-1237259575/
+
+While the second Monday of Disney/Marvel s Avengers: Doomsday wasn t one for the record books, it was still pretty high at $21.2 million at 4,020 theaters, ahead of the second Mondays of Spider-Man: Brand New Day ($16.6M) and the Russo Brothers Avengers: Endgame ($10.7M) and Avengers: Infinity War ($8.2M). Its first Monday, Doomsday charted the highest-grossing [ ]
+
+### House Democrats Schedule AI Safety Hearing With Tech Titans: We Are Ready To Deliver Strong, Enforceable Guardrails
+Tue, 29 Dec 2026 16:02:48 +0000 — https://deadline.com/2026/12/ai-hearing-house-democrats-1237259573/
+
+When the Democrats take control of Congress on Sunday, there will be a blizzard of hearings and investigations, with one of the marquee events now on the schedule. Anthropic CEO Dario Amodei, Google CEO Sundar Pichai, Meta CEO Mark Zuckerberg, OpenAI CEO Sam Altman and SpaceX CEO Elon Musk are scheduled to appear at a [ ]
+
+### 82 Movies That Could Light Up Festivals In 2027, From Pedro Pascal s Gay Romance To Billie Eilish s Movie Debut Long-Awaited The Entertainment System Is Down
+Tue, 29 Dec 2026 14:00:00 +0000 — https://deadline.com/2026/12/2027-film-festival-movie-predictions-1237249363/
+
+Season’s greetings. With a new year fast approaching, here is the Deadline international film team’s annual list of movies we expect to see on the festival circuit from the Berlinale onward in 2027. As ever, we’ve focused on titles that have already started filming or are in post-production and which haven’t yet been announced for [ ]
 
 ## befores & afters
 
@@ -184,6 +184,41 @@ Mon, 28 Dec 2026 10:00:45 +0000 — https://beforesandafters.com/2026/12/28/on-t
 Crop circles, car chases and the gripping train crash in Disclosure Day. An excerpt from issue #74 of befores & afters magazine. At one point in Steven Spielberg s Disclosure Day , on the run from Wardex operatives, the character Daniel makes a call in the middle of a field. His connection to things extraterrestrial seemingly come into being as a crop circle forms around him. “That was storyboarded first, then previs d to choreograph the animation of wheat laying down,” advises production visual effects supervisor Matthew Butler. “We had to work out, what do we film? What do we keep? We don t really want to have to replace our actor. That s the biggest asset there. So, we figured, let s have him on a location that s as close to the right color values for the right lighting. Adam Stockhausen and his team built a lay-down section of grass. We shot that on location, and that location we scanned and LiDAR d and texture photographed. Then, we kept some of the terrain there, but Digital Domain did the crop circle in CG. The fun thing for this shot is the dynamic simulation of wheat falling down in a choreographed way.” Daniel features in another memorable shot near a farmhouse he is hiding out in. Realizing that the agents have tracked him there, he is shown sneaking up to and into a parked car in a sweeping camera rotation that weaves over and around a fence line—all in one unbroken shot. “This was another classic Steven shot which he boarded with Adam,” relates Butler. “Then we’d
 
 ## IndieWire
+
+### Congress Is Summoning AI Leaders to Talk Safety — When Will It Have an Impact on Hollywood?
+Tue, 29 Dec 2026 20:30:00 +0000 — https://www.indiewire.com/news/general-news/congress-summons-ai-leaders-safety-impact-on-hollywood-1235239931/
+
+Dario Amodei, Elon Musk, Mark Zuckerberg, Sam Altman, and Sundar Pichai will all be grilled by the incoming Democrat-led Congress.
+
+### Harry Potter Series Shatters Ratings Records for HBO Max — but Will Those Numbers Keep Their Magic?
+Tue, 29 Dec 2026 20:27:40 +0000 — https://www.indiewire.com/news/breaking-news/harry-potter-series-shatters-ratings-records-hbo-max-1235239958/
+
+"Harry Potter and the Philosopher's Stone" in its Christmas premiere drew 46.8 million cross-platform viewers, way outpacing "House of the Dragon."
+
+### Tangles Blends Old School Animation with New Tricks to Make You Laugh-Cry About Alzheimer s
+Tue, 29 Dec 2026 20:00:00 +0000 — https://www.indiewire.com/features/animation/tangles-2026-director-interview-leah-nelson-1235239876/
+
+Director Leah Nelson tells IndieWire about bringing Sarah Leavitt's very personal graphic novel to life.
+
+### How Accurate Is ‘Artificial’? Inside the Deep Research and Legal Vetting That Went Into Capturing OpenAI’s Rise
+Tue, 29 Dec 2026 18:30:00 +0000 — https://www.indiewire.com/features/interviews/artificial-accurate-legal-vetting-research-openai-1235239660/
+
+Luca Guadagnino embraced Amazon’s lawyers' restrictions and worked with anonymous OpenAI insiders to get the dialogue, faces, spaces, and even Sam Altman’s couch right.
+
+### La Bola Negra Will Be the 15th Netflix Title to Join the Criterion Collection
+Tue, 29 Dec 2026 18:00:00 +0000 — https://www.indiewire.com/news/general-news/la-bola-negra-netflix-criterion-collection-1235239878/
+
+Javier Ambrossi and Javier Calvo’s Spanish-language epic will get a Blu-ray and 4K release in 2027.
+
+### This Year’s Sloan Student Prize-Winning Scripts Ask If We Can Trust the Government, Save the Planet, and More
+Tue, 29 Dec 2026 17:00:00 +0000 — https://www.indiewire.com/news/general-news/2027-sloan-student-prize-winners-scripts-1235239851/
+
+Exclusive: The Sloan Student Prizes aim to advance the professional paths of diverse, emerging filmmakers as they transition out of school and into the film industry.
+
+### Marvel, ‘Avengers: Doomsday,’ and the Big Business of Fan Disappointment
+Tue, 29 Dec 2026 15:30:00 +0000 — https://www.indiewire.com/features/commentary/marvel-avengers-doomsday-fan-disappointment-1235239855/
+
+Marvel's latest blockbuster is a reminder that Hollywood can count on our devotion — even when it has stopped earning it.
 
 ### Neon s Jeff Deutchman Stepping Down as President of Acquisition, Production, and Development
 Mon, 28 Dec 2026 22:15:00 +0000 — https://www.indiewire.com/news/breaking-news/neon-jeff-deutchman-departing-president-acquisition-production-1235239067/
@@ -205,117 +240,107 @@ Mon, 28 Dec 2026 19:06:09 +0000 — https://www.indiewire.com/awards/industry/ar
 
 For awards contenders, a high per-screen average at the box office can translate into an over-performance on Oscar nominations morning.
 
-### Box Office: Artificial Generates the Third-Highest Per-Screen Average of 2026 in Limited Release
-Sun, 27 Dec 2026 18:09:12 +0000 — https://www.indiewire.com/news/box-office/box-office-artificial-scores-per-screen-average-2026-1235239489/
-
-Luca Guadagnino’s acclaimed look at the origins of OpenAI impressed across five screens in New York and Los Angeles. But how much interest in AI is there from audiences living in the rest of the country?
-
-### Box Office: Werwulf Earns Impressive $20 Million Opening, Solidifying Robert Eggers as King of Christmas Counter-Programming
-Sun, 27 Dec 2026 17:44:13 +0000 — https://www.indiewire.com/news/box-office/werwulf-box-office-werwulf-robert-eggers-earns-20-million-1235239486/
-
-Focus Features opted to distribute the hard-R horror film over the holidays — the same strategy it used for 2024's "Nosferatu."
-
 ## The Wrap
 
-### Jeff Deutchman Exits Neon After 9 Years
-Tue, 29 Dec 2026 01:57:21 +0000 — https://www.thewrap.com/industry-news/business/neon-jeff-deutchman-exit/
+### Netflix’s ‘Cliff Booth’ Launches to Nearly 21 Million Views After Limited Theatrical Run
+Tue, 29 Dec 2026 20:01:20 +0000 — https://www.thewrap.com/media-platforms/streaming/the-further-mis-adventures-of-cliff-booth-netflix-ratings-emily-in-paris/
 
-Jeff Deutchman, Neon s longtime president of acquisition, production and development, is set to step away from the studio at the end of the year. After ten remarkable years, I’ve decided to leave Neon , Deutchman said in a statement. Overseeing the company’s acquisitions and production slate through every chapter of Neon’s growth has been an unforgettable privilege. I’m enormously proud of what we built together and deeply grateful to Tom and to the many colleagues who have been alongside me since the early days. Deutchman was a part of Neon as a founding member when the indie studio launched in 2017. He originally worked at the studio as its vice president of content and digital distribution. Over the nearly 10 years since then, his role at Neon has shifted from SVP and EVP of acquisitions and production to president of acquisitions, production and development, a title he has held since Jan. 2023. Jeff has been an instrumental part of Neon’s success, with an unmatched combination of taste, industry knowledge and an unwavering belief in the power of independent cinema, Tom Quinn, Neon founder and CEO, said in a statement on Monday. We are incredibly grateful for his contributions and the impact he has made, and wish him nothing but the best in what comes next. In the nine years since it launched, Neon has emerged as a powerhouse in the independent and awards scenes. The studio has released two Best Picture winners (2019 s Parasite and 2024 s Anora ), as well as a number of ot
+The Further Mis-Adventures of Cliff Booth launched big with its streaming debut on Netflix , following a limited run in theaters. The film, a follow-up to Quentin Tarantino s Once Upon a Time in Hollywood written by Tarantino and directed by David Fincher, premiered at the top of Netflix s English film list with 20.9 million views, appearing in the top 10 in 83 countries and hitting No. 1 in 28. It stars Brad Pitt as the titular former stuntman, who finds himself working a slew of odd jobs — including as a fixer for some of Hollywood s shadiest characters. The film had a brief, mostly IMAX run in select theaters starting on Thanksgiving week, before debuting Dec. 23 on Netflix. On the TV side, the final season of Emily in Paris debuted with 12.7 million views, marking the biggest opening weekend for a returning scripted comedy series in 2026. It landed atop the U.S. English TV list and reached the top 10 in 92 countries — in total it made no. 1 in 51 countries (up from 24 for Season 5). The new season saw Lily Collins Emily visit Greece and Monaco, while also returning to Paris for plenty of professional and romantic chaos before saying au revoir for the last time. Other highlights from Netflix s post-Christmas Top 10 update included Taraji P. Henson s Give Me Some Sugah landing at No. 3 with 19.9 million views, and director Brad Bird s Ray Gunn scoring No. 4 with 11 million views. Reality series Raising the Cannons took the No. 2 English TV spot with 6.6 million views, marki
 
-### Billie Lourd Pays Tribute to Grandma Debbie Reynolds One Day After Honoring Mom Carrie Fisher
-Tue, 29 Dec 2026 01:14:45 +0000 — https://www.thewrap.com/culture-lifestyle/culture/billie-lourd-debbie-reynolds-tribute-carrie-fisher/
+### The 11 Best Overlooked Movies of 2026
+Tue, 29 Dec 2026 19:49:41 +0000 — https://www.thewrap.com/creative-content/movies/best-overlooked-movies-2026/
 
-On Monday, Billie Lourd took to Instagram to remember her late grandmother Debbie Reynolds on the 10-year anniversary of her death. In a post captioned by with multiple heart emojis, Lourd shared a photo of her, her late mother Carrie Fisher and Reynolds all walking across a stage together in 2003. In her Instagram stories, Lourd also reposted multiple candid photos of her with her late mother and grandmother. The tribute to Reynolds came just one day after Lourd also used her Instagram account to pen a heartfelt tribute to Fisher , writing on Sunday, There is no time limit on grief. It’s been 10 years since my mom died, Lourd observed on social media this past weekend. You would think that after 10 years I would be an expert in this thing called grief. But you can’t really become an expert in something that is forever changing. It would be like if every time you mastered the piano the keys changed shape and tone. Some days it would be like the piano you had mastered and some days it would sound terrible and you’d have to relearn it from scratch. Some days I feel like I have a handle on my grief and I’ve mastered how to cope with it and some days I feel like she died yesterday and I have no idea how to control what I’m feeling, she continued. There is no time limit on grief. 10 years is not like 10 thousand hours. It doesn’t make you an expert. Time doesn’t make you stop missing the person you lost. View this post on Instagram A post shared by Billie Lourd (@praisethelourd) F
+If there s one thing you learn from watching and reviewing hundreds of new movies every year, it s that there isn t enough time to watch them all. And if that s true for film critics, who turned watching movies into their literal day job, that s quadruply true for everyone else, many of whom can only fit a few films into their busy schedule every week, every month, or sometimes every year. So while these end-of-2026 retrospectives usually highlight the best of the year, there are always great films that slipped through the cracks, didn t get enough buzz, and/or unfairly tanked at the box office. What follows is my list of the films that are great, and deserve to be seen, but were edged out of the other lists I ve published. Many of the films on those other lists were also overlooked or underrated — including The Rivals of Amziah King , my pick for The Best Movie of 2026 — but these recommendations are reserved for the movies I haven t written about yet. It s only fair. So don t let these movies slip through the cracks. Heck, give them a few years, and they may someday develop a cult following large enough that future generations forget this year s Oscar contenders ever existed. (It s happened before and on a long enough timeline that it s bound to happen again.) Sandra Guldberg Kampp and Tracy Gotoas in Bloody Tennis (Credit: Shudder) Bloody Tennis If you ever wondered what you d find at the intersection between Dario Argento s Suspiria and Stephen Chow s Shaolin Soccer, then
 
-### The 12 Best LGBTQ+ Movies of 2026
-Tue, 29 Dec 2026 00:30:00 +0000 — https://www.thewrap.com/creative-content/movies/best-lgbtq-movies-2026/
+### Bari Weiss Relaunches Honestly Podcast After CBS Role Put It on Year-Long Hiatus
+Tue, 29 Dec 2026 19:30:49 +0000 — https://www.thewrap.com/media-platforms/journalism/bari-weiss-relaunches-free-press-podcast-honestly/
 
-It s a contradictory time for the queer community. More of us are living and expressing ourselves openly, in beautiful, groundbreaking, challenging and extremely enjoyable art, than ever before. At the same time, right-wing backlash against queer rights, and especially trans rights, has led to frightening displays of public bigotry and cruel rollbacks of hard-earned social and legal progress. We need queer art in the 2020s. We ve always needed queer art, and of course we ve always had queer art, even when it had to be coded. But in this frustrating era, every openly lesbian, gay, bisexual, trans, intersex, asexual, pansexual, two spirit, and everything else that falls under the + in LGBTQ+ is a vital exploration of what we re going through, where we ve been, and where we re heading. And thank god we have them. There weren t enough queer films in 2026 (there never are), but these were the best. (And before you ask, yes, we have indeed seen Club Kid, and no, it s not on our list.) The Amazing Digital Circus: The Last Act (Credit: Glitch Productions) The Amazing Digital Circus: The Last Act The Amazing Digital Circus: The Last Act was the number one movie in the United States for a brief, shining moment in early June, in the midst of the summer blockbuster season. Pretty impressive for a film comprised of two episodes of an online series, one of which had already premiered months earlier, which ingeniously dissects contemporary escapism while carefully crafting one of the most p
+A year after putting it on pause, Bari Weiss announced Tuesday that her podcast Honestly is relaunching for 2027. The Free Press founder and current CBS News editor-in-chief took to thefp.com to share that her podcast, which went on hiatus in January while Weiss navigated early-day tumult at CBS News, was back with a new episode looking ahead to 2027. My podcast, Honestly, began with a simple premise back in 2021. It was the same premise that animated the founding of The Free Press, Weiss wrote Tuesday. And that was this: Many of the most interesting, important conversations in American life were happening behind closed doors. People were scared — and for good reason — to say what they actually believed out loud and in public, she continued. Both projects began as an effort to try to change that. Limited time &ndash; 75% off Cyber Sale Get unlimited access to TheWrap. $ 1 /week $52 billed annually &middot; Ends Dec. 31 Subscribe now Already a subscriber? Sign in Weiss, who was installed by David Ellison as editor-in-chief of CBS News in October 2025 and has since driven significant changeover of staffing and content at the organization, wrote that the goal of her podcast and The Free Press was to take up the flag that so many journalistic outlets had put down. Our reporting and commentary would be honest, dogged, and ferociously independent. Paramount Skydance acquired The Free Press in October 2025 for a reported $150 million, with the new organization now existing as an ind
 
-### Rapper Future Sued by Ex for Alleged Sexual Assault, Domestic Violence
-Tue, 29 Dec 2026 00:26:09 +0000 — https://www.thewrap.com/culture-lifestyle/culture/rapper-future-sued-by-ex-for-sexual-assault-domestic-violence/
+### ‘Pose’ Star Angelica Ross Calls Out Gay ‘Harry Potter’ Fans for Continuing to Support J.K. Rowling Series
+Tue, 29 Dec 2026 19:18:49 +0000 — https://www.thewrap.com/creative-content/tv-shows/pose-angelica-ross-condemns-gay-harry-potter-fans-watching-hbo-series-jk-rowling/
 
-Rapper Future (real name Nayvadius DeMun Wilburn) has been sued for sexual assault and battery, domestic violence, and a slew of other complaints by his ex, Brittni Mealy, according to a lawsuit obtained by TheWrap Monday. What began as a loving romantic relationship between Plaintiff and Defendant devolved into a pattern of grooming, control, manipulation, threats, vicious violence, emotional abuse and financial coercion, the lawsuit read. Defendant has raped Plaintiff multiple times, drugged Plaintiff without her knowledge, physically attacked Plaintiff while she was pregnant with his child, abandoned Plaintiff in a foreign country, manipulated Plaintiff with money, and silenced Plaintiff through threats of retribution, it continues. Reps for Future did not immediate respond to TheWrap s request for comment. In the lawsuit, Mealy, who has one child with Future, alleges that he raped her on three occasions: once in 2016 at his home, once in 2018 at the Waldorf Astoria in Los Angeles, and once in 2021 at the Four Seasons in Los Angeles. The lawsuit also alleges multiple incidents of physical assault. It also alleges that that Future poisoned Mealy with an unknown substance that she ingested as a pill while at his recording studio. She also claims that he abandoned her in Finland during a European leg of his tour. Mealy is suing for damages to be proven at a jury trial. Future is a three-time Grammy winner, most recently taking home Best Rap Performance in 2024 for Scientists 
+Angelica Ross is calling out any gay fans of Harry Potter who are watching HBO s new TV adaptation of the fantasy book series. In a social media post on Tuesday morning, the former Pose star slammed gay audience who stand with the project, saying they stand on necks and shoulders of trans people. Ross is an openly transgender actress, who starred as Candy for the show s run, but also the CEO of TransTech Social Enterprises, a firm that helps employ transgender people in the tech industry. She has long been an activist for LGBTQ+ rights. The gays watching Harry Potter are the same gays whose advocacy ends at marriage equality, Ross wrote. They proudly stand on necks and shoulders of trans people. They dangle a crumple dollar at drag queens to make them WERK! Whew … do not get me started. View on Threads J.K. Rowling, who wrote the Potter books and is an executive producer on the new series, has long been vocal about her anti-trans views, pushing for legislation against trans rights and starting a legal fund for women who believe they ve been discriminated against because of their expressed beliefs on biological sex being unchangeable. It s not even the first time Rowling s rhetoric has sparked outcry from the historically trans cast of Pose. In 2020, Ross co-stars Michaela Jaé, Indya Moore and Dominique Jackson ridiculed the author for her harmful anti-trans views. “I think she’s speaking from this place of just sheer stupidity,” Moore, who played Angel on the FX series, said 
 
-### Aaron Taylor-Johnson Praises Robert Pattinson s Brilliant James Bond Casting: I m Super Excited
-Mon, 28 Dec 2026 23:34:34 +0000 — https://www.thewrap.com/creative-content/movies/aaron-taylor-johnson-james-bond-robert-pattinson-casting/
+### 10 New Shows Coming to HBO in 2027
+Tue, 29 Dec 2026 18:00:00 +0000 — https://www.thewrap.com/creative-content/what-to-watch/new-hbo-shows-2027-release-dates/
 
-Aaron Taylor-Johnson may have missed out on the role of James Bond but the actor says he is super excited to see Robert Pattinson s take on the iconic spy, calling his pairing with director Denis Villeneuve a brilliant collaboration. I’m super excited for Rob and Denis. I think the pairing is a brilliant collaboration, Taylor-Johnson told Variety , adding of Pattinson, I’m also close with him as a friend. We all grew up together on the casting circuit. After years of speculation, Pattinson was officially announced on Nov. 16 as the next actor to play 007. The star will make his big-screen debut as Bond in a film directed by Villeneuve and written by Peaky Blinders creator Steven Knight. The project will mark a reunion between Pattinson and Villeneuve, following their work together on this year s Dune: Part Three. Before Pattinson was cast, Taylor-Johnson was one of a number of British actors whose name was frequently tossed around online as being potentially in contention for the role. Despite the many fans who spent years campaigning for his casting, though, Taylor-Johnson was reportedly not one of the final few actors on Amazon MGM Studios shortlist for the role. Fortunately, he does not seem to be harboring any ill will about how the 007 casting process shook out. Speaking further with Variety, Taylor-Johnson confirmed that there is no animosity between him and Pattinson, remarking, Everyone is where they deserve to be. Pattinson s name came up late in the Bond casting pro
+After HBO kicked off Christmas Day with the new Harry Potter series, there s still much more to come in the new year on HBO Max. Spring 2027 will see the return of beloved series like The Pitt, I Love LA, A Knight of the Seven Kingdoms and Heated Rivalry, to name a few, while new shows like limited true crime series The Trial of Louise Woodward and DC Studios docuseries The People v. Gorilla Grodd are also set to debut. Check out the 10 shows slated to premiere on HBO in 2027, below: The Pitt Season 3 Thursday, Jan. 7 The Pitt is back in session when the HBO medical drama returns for its annual January release. Picking up the day after Noah Wyle s Dr. Robby returns from sabbatical, Season 3 will see how the time away changed Robby — if it did, at all. Season 3 will also see an expanded role for Ayesha Harris Dr. Ellis after she was elevated to series regular amid Supriya Ganesh s departure from the show. I Love LA Season 2 Sunday, Feb. 7 Jordan Firstman, Rachel Sennott and Odessa A zion in I Love LA (Credit: HBO) Rachel Sennott s I Love LA will return for its second season, and based on the first-look photos of the crew in court and Sennott s Maia as a blond, we re sure we re in for a chaotic ride ahead. Picking up after the Season 1 finale that saw Josh Hutcherson s Dylan cement his breakup with Maia after sleeping with Claire — his co-worker Maia had suspected he had feelings for — it seems like Maia will be playing the field a bit in Season 2, and keeping up with the shena
 
-### Trump Corrected After Repeatedly Calling GOP Congressman the Wrong Name
-Mon, 28 Dec 2026 22:41:07 +0000 — https://www.thewrap.com/media-platforms/politics/trump-corrected-after-repeatedly-calling-gop-congressman-the-wrong-name/
+### Willem Dafoe Recounts a Previously Untold Brush With Death While Filming ‘Platoon’: ‘It Could Have Been Me’
+Tue, 29 Dec 2026 17:23:52 +0000 — https://www.thewrap.com/creative-content/movies/willem-dafoe-recounts-brush-with-death-while-filming-platoon-video/
 
-President Trump repeatedly called Rep. Mario Díaz-Balart (R-Fla) by the wrong name on Monday, moments after the GOP congressman heavily hyped Trump up and his decision to attack a shipyard in Cuba. Mr. President, the world is better off, the hemisphere is better off, and more importantly, this country is safer because of what you did yesterday and what you do every single day as President of the United States, an impassioned Díaz-Balart said during a press conference at Mar-a-lago, Trump s Florida property. This is a great president for our national security. Thank you, President Trump! he added. Thank you Carlos, Trump told Díaz-Balart as they exchanged places at the lectern. Mario Díaz-Balart: The world is better off because of what you did! Trump: Thanks Carlos Crowd: Mario pic.twitter.com/6rCj6l07oT &mdash; Acyn (@Acyn) December 28, 2026 Trump continued to call Díaz-Balart by the wrong name while addressing the room. I m glad I asked him to come up. Right? That was good, Trump said. Well, I want to thank you very much Carlos. Carlos has been through a lot. Mario, the crowd repeatedly corrected him. Mario! Trump may have confused Díaz-Balart with Carlos A. Gimenez, another Republican representative from Florida. Although he is from New York, Florida is Trump s current home state. He has spent much of the month at his Mar-a-Lago resort in Palm Beach, Fla. Florida s 22nd congressional district, where Mar-a-Lago is situated, is actually represented by a Democratic congresswom
+Four decades after Willem Dafoe got his big break for his Oscar-nominated turn in Oliver Stone s Platoon, the actor has revealed a harrowing story about a real-life brush with death while filming that early entry in his filmography. Dafoe, who is currently starring in the haunting horror film Werwulf, appeared on Conan O Brien Needs a Friend on Monday to talk about his latest collaboration with Robert Eggers. There, Dafoe recalled a time when he nearly boarded a motorcycle to leave the set of Platoon before being stopped by a producer and ushered into a car. It didn t seem like a big deal, and these motorcycles were going to follow us, Dafoe said. It s nighttime. We go to this little town. Guys never show up. Never show up. What happened is, the motorcycle I was on and another guy, they missed the turn and went off the side of the road and had a really bad accident. Dafoe said the motorcyclists laid in the wreckage in the rural Philippines for like a day after the accident before they were eventually taken to a village to get patched up. Later, they were airlifted to Manila for more serious medical treatment. It could ve been me, Dafoe said before donning a smirk. So there s a reason for producers. Limited time &ndash; 75% off Cyber Sale Get unlimited access to TheWrap. $ 1 /week $52 billed annually &middot; Ends Dec. 31 Subscribe now Already a subscriber? Sign in Dafoe starred in Platoon as Sergeant Elias, a character who is (spoiler alert!) betrayed by Tom Berenger s Sergea
 
-### Kit Harington Laments James Bond Star Shortlist as ‘Shockingly White’
-Mon, 28 Dec 2026 21:08:31 +0000 — https://www.thewrap.com/creative-content/movies/kit-harington-laments-james-bond-star-shortlist-as-shockingly-white/
+### King of Queens Writer Says She Did Not Get Along With Kevin James While Working on ‘Nightmare’ Sitcom
+Tue, 29 Dec 2026 17:10:51 +0000 — https://www.thewrap.com/creative-content/tv-shows/king-of-queens-michelle-nader-kevin-james-nightmare-show/
 
-Kit Harington called the shortlist of actors in the running to play James Bond shockingly white, adding that he would have liked to have seen some non-white actors in the mix. As previously reported by TheWrap, Robert Pattinson landed the 007 role , besting Callum Turner, Josh O’Connor and Jack Lowden who also screentested for the suave spy. “I thought there were a lot of white actors in that list,” Harington told The Independent . “I would have liked to have seen some non-white actors,” he said of the shortlist. “But that’s nothing against Robert Pattinson, who is perfect for the role, and will do something really interesting with it. And who knows with these rumors, if there were other people up for it, but I thought the list of actors was slightly shockingly white.” The Game of Thrones alum clarified that he was absolutely not up for the role. Zero calls on that front, he quipped. Harington then praised Pattinson further, saying, He’s a fantastic actor, and he more than deserves it. He has done some astonishing work over the years. I think he’s the right fit. James Bond is one of the most legendary characters in cinema, and to be entrusted with 007 is the honour of a lifetime,” Pattinson said in a statement after he was announced as the new Bond back in November. “I’m deeply grateful to Denis, Amy, David, Tanya and everyone at Amazon MGM Studios for their belief in me. To say this role is a dream come true is an understatement. I couldn’t be more excited about this partner
+Former King of Queens writer Michelle Nader opened up about her nightmare experience working on the beloved sitcom, including not getting along with star Kevin James. I can say this openly, he knows it, I did not get along with Kevin James,” she said in an April interview of The Ok Sweetie Show that resurfaced online over the holidays, though she did not share specifics on the reasons for the strained working relationship. The writer, who now serves as showrunner in the ABC sitcom Shifting Gears and the recently canceled Hulu comedy Deli Boys, said she begrudgingly set up a nursery in her office at the CBS series after being told to return to work just weeks after giving birth. “I got hired on that show pregnant, and they were like, ‘You have to come back to work’ after two weeks, three weeks. I’m not kidding, Nader said. To go back to work after three weeks … you’re not ready to go outside. You’re supposed to be bonding with your baby.” “That was a nightmare show and a terrible experience,” she added. Limited time &ndash; 75% off Cyber Sale Get unlimited access to TheWrap. $ 1 /week $52 billed annually &middot; Ends Dec. 31 Subscribe now Already a subscriber? Sign in She opted to bring her son to work with a nanny, which Nader said brought its own set of issues. “At that point I was a co-executive producer. I had a little bit more experience and a little more clout — not a lot. So I just did it, she said. “There were times when I would nurse in my office and and stuff like t
 
-### Joyce Carol Oates Takes Personal Dig at Seth Rogen in The Invite Review
-Mon, 28 Dec 2026 21:00:52 +0000 — https://www.thewrap.com/creative-content/movies/joyce-carol-oates-insults-seth-rogen-the-invite/
+### ‘Baywatch’ Review: Fox Reboot Makes a Splash With Surprisingly Fun Retro Fantasy
+Tue, 29 Dec 2026 17:00:00 +0000 — https://www.thewrap.com/creative-content/reviews/baywatch-2027-review-fox/
 
-Joyce Carol Oates gave her unsolicited review of The Invite on Monday and bafflingly took a personal swipe at star Seth Rogen s appearance, saying the actor was thoroughly unattractive while questioning why Olivia Wilde s character would ever want to be with him. Was impressed with performance by Olivia Wilde; Seth Rogen, how thoroughly unattractive & yet (!) a beautiful young woman is willing to have sex with him for what reason, exactly? Oates wrote on X, explaining that she didn t finish the film and had previously resisted tuning in thinking it must be Who s Afraid of Virginia Woolf? lite. had been resisting watching "The Invite" (often on HBO) thinking it must be "Who's Afraid of Virginia Woolf" lite but last night saw most of it, was impressed with performance by Olivia Wilde; Seth Rogen, how thoroughly unattractive & yet (!) a beautiful young woman is willing to… &mdash; Joyce Carol Oates (@JoyceCarolOates) December 28, 2026 Oates confirmed that her fears for The Invite proved true, as she assessed it as lite Edward Albee but more focused as a comedy/drama, much shorter, less histrionic. She argued that the Wilde-directed feature from distributor A24 is content with much less at stake than Who s Afraid of Virginia Woolf? (as iconized by Elizabeth Taylor and Richard Burton in the 1966 Mike Nichols feature. A touching ending (at the piano, where the deeper soul of the Rogen character is revealed) & once over, over. a miserable marriage is revealed but the point is, wife 
+Is there a greater recession indicator in pop culture of this brand new year than the arrival of a “Baywatch” sequel/reboot? 10 years after a tongue-in-cheek movie version with Dwayne Johnson underperformed, Fox and Fremantle are ready to bring back what was once called by Guinness World Records the show with the largest TV audience of all-time (more than 1.1 billion, according to their numbers.) It’s all here, just as it was back in the ‘90s: the high-cut swimsuits, the inconsistent acting, and the highest accident rate of any California beach. Hobie Buchannon (Stephen Amell) is the head honcho of Baywatch, following in the footsteps of his father, Mitch. He’s grown up since his days of being the most annoying damn weiner kid on TV, and now he’s got his own parental problems to worry about. Charlie (Jessica Belkin), his long-estranged daughter, has arrived on his doorstep from Texas with a desire to reconnect and enough lifeguard hours to qualify her for a job on Hobie’s squad. Noah Beck and Jessica Belkin in Baywatch. (Michael Becker/Fox) Time has not been kind to “Baywatch.” To be more accurate, it seems to have forgotten the show altogether. Despite those gargantuan ratings — a symbol of the glorious excesses of ‘90s syndication — it’s not a series with a heavy nostalgic afterglow or decades-late critical reassessment. In fairness, “Baywatch” was always a proudly low-brow combination of soap, scenery and slow-mo shamelessness. There wasn’t much to misunderstand, although 
 
-### AI-Generated Demon Slayer Movie Taken Down for Copyright Infringement by Sony
-Mon, 28 Dec 2026 20:32:06 +0000 — https://www.thewrap.com/creative-content/movies/ai-generated-demon-slayer-movie-sony-copyright-takedown/
+### Brad Bird, Andy Garcia and Marlon Wayans Among Astra Film Award Honorees Exclusive
+Tue, 29 Dec 2026 16:30:00 +0000 — https://www.thewrap.com/industry-news/awards/brad-bird-andy-garcia-and-marlon-wayans-among-astra-award-honorees-exclusive/
 
-Sony has taken down a viral fan-made Demon Slayer film created with AI. The 103-minute film, which was an imagining of the “Sunrise Countdown” finale of the manga series, was made by a creator named Ezjie, who posted it on X on Dec. 26. They noted that the project took about 5 days and nearly 200,000 credits with Kling 4.5, Antigravity, Claude, and original music made in Suno. In total, there were about 1,519 generated clips, not including all the failed runs, as well as full Japanese voice acting and EN/JP subs. In a follow-up post , Ezjie said that the video is a non-profit fan animation bringing the manga finale to life while we wait for the official movies. I ll be in the theater day one like everyone else, they added. Totally get that AI isn t everyone s cup of tea, if it s not for you just scroll past, no hard feelings at all. Thanks so much to everyone who enjoyed it! The video has over 17 million views, 21,000 likes, 3,200 reposts and 820 comments. However, it has since been taken down and replaced by a message that states that it was disabled in response to a report by the copyright owner. A spokesperson for Sony Music Entertainment Japan did not immediately return TheWrap s request for comment, while a spokesperson for Sony Pictures declined to comment. Upon learning that the video was taken down, Ezjie said it stings a bit after putting a decent chunk of their own money into it. However, they acknowledged that they borrowed a world and characters that aren t mine. 
+Brad Bird, Andy Garcia and Marlon Wayans will be among the talents honored by the Hollywood Creative Alliance at the Astra Film Awards on Jan. 6 in Beverly Hills, TheWrap can report exclusively. Bird will receive the Filmmaking Achievement Award, honoring his extraordinary contributions to cinema across animation and live action. A two-time Academy Award-winning director, writer and producer, Bird is best known as the creator of the globally successful The Incredibles franchise and the filmmaker behind the acclaimed animated features Ratatouille and The Iron Giant. His live-action work includes the blockbuster Mission: Impossible – Ghost Protocol and Tomorrowland. Most recently, Bird directed, wrote and produced the Golden Globe and Critics Choice Award-nominated animated feature Ray Gunn, which is also nominated for Best Animated Feature at this year s Astra Film Awards. Garcia will receive the Timeless Award for his work as an actor, director in both film and television and as a music producer. Garcia garnered Academy Award and Golden Globe Award nominations for Best Supporting Actor for his performance in Francis Ford Coppola’s “The Godfather: Part III” in 1990. He later received an Emmy Award nomination and his second Golden Globe bid for his portrayal of legendary Cuban trumpeter Arturo Sandoval in HBO’s biopic “For Love or Country: The Arturo Sandoval Story.” Wayans will receive the Legacy Award, honoring his celebrated career as an actor, comedian, writer and producer 
 
-### HBO s Harry Potter Summons Nearly 47 Million Global Viewers With Record-Breaking Christmas Release
-Mon, 28 Dec 2026 20:05:56 +0000 — https://www.thewrap.com/creative-content/tv-shows/harry-potter-hbo-episodes-1-2-ratings/
+### Elon Musk, Sam Altman and Other AI Leaders to Testify in Congress on Guardrails
+Tue, 29 Dec 2026 16:26:30 +0000 — https://www.thewrap.com/media-platforms/politics/ai-leaders-congress-testify-elon-musk-sam-altman-february-2027/
 
-“Harry Potter” summoned record-breaking ratings with its Christmas Day release. After HBO dropped the first two episodes of the series across the globe on Dec.25, the Harry Potter premiere installment brought in 46.8 million viewers within its first three days of viewing, according to internal numbers and Nielsen data. That shatters the record for the network s previous premiere record by 18 million viewers, held by Game of Thrones spinoff House of the Dragon. For comparison, the 2022 series premiere of “House of the Dragon” brought in 28.8 million global viewers in the same time period, while the 2023 series premiere of “The Last of Us” brought in 21.6 million viewers. 2024 s A Knight of the Seven Kingdoms drew 11.1 million. “The embrace of this story across the world exceeded even our highest expectations. Mark, Francesca and the entire team dove deep into the remarkable work of J.K. Rowling and delivered. We cannot wait for fans to see what’s to come,” said Casey Bloys, Skydance direct-to-consumer co-chair and chief content officer. Skydance CEO David Ellison shared his own congratulations to the HBO team on the achievement. Congratulations to the @hbo and @hbomax teams on Harry Potter and the Philosopher’s Stone becoming the biggest series premiere in their history! What a testament to @jk_rowling extraordinary imagination and the enduring magic of the world she created. Congratulations as well to… pic.twitter.com/plXkIbXoXB &mdash; David Ellison (@davidellison) December 
+Elon Musk, Sam Altman and other tech leaders on the frontlines of artificial intelligence will testify before Congress in February on safety guardrails, Rep. Frank Pallone (D-N.J.), incoming chairman of the Energy and Commerce Committee, announced Tuesday. Joining the X and OpenAI chief executives will be Anthropic CEO Dario Amodei, Meta s Mark Zuckerberg and Google s Sundar Pichai. The hearing is scheduled for Feb. 9. “The American people want Congress to establish rules of the road for A.I., and we are ready to deliver strong, enforceable guardrails,” Pallone said in a statement to the New York Times , which first reported the news. “I’m hopeful these companies will be a productive part of that process.” In a separate X post promoting the hearing, Pallone added, As Congress works to establish strong, enforceable guardrails, it is imperative that the American people hear directly from the companies developing these technologies. As Chairman of the Energy and Commerce Committee, I’m convening a hearing with the CEOs of America’s leading AI companies. As Congress works to establish strong, enforceable guardrails, it is imperative that the American people hear directly from the companies developing these… &mdash; Rep. Frank Pallone (@FrankPallone) December 29, 2026 The Feb. 9 session will mark one of the first hearings in the Democratic-led Congress as concerns around the tech giants rapidly developing AI capabilities continue mounting through the new year. Pallone and other la
 
 ## Collider
 
-### ‘Hogwarts Legacy 2’ Has a Major Connection to HBO’s ‘Harry Potter’ Reboot
-Tue, 29 Dec 2026 13:01:18 GMT — https://collider.com/harry-potter-hbo-hogwarts-legacy-2-story-connection/
+### 10 Greatest Sci-Fi Movies of 2026, Ranked
+Tue, 29 Dec 2026 20:44:19 GMT — https://collider.com/greatest-sci-fi-movies-2026-ranked/
 
-It's probably just as well for Harry Potter that he was born when he was. Had the Boy Who Lived arrived at Hogwarts School of Witchcraft and Wizardry a century earlier, he'd have been greeted in the Great Hall by Sirius Black's great-great-grandfather, who would promptly have informed him that Quidditch had been canceled for the remainder of the school year. And, given how much trouble Harry managed to get himself into during the seven years he was supposed to be attending classes, it's fairly difficult to imagine Simon Pegg 's Professor Phineas Nigellus Black being quite as accommodating as Albus Dumbledore.
+2026 has been a pretty solid year for cinema as a whole, but sci-fi movies have had an especially great time. From unexpected blockbusters like Project Hail Mary to the trilogy-ending Dune: Part Three , 2026 has delivered some amazing sci-fi movies that make full use of the theatrical experience, delivering visual spectacle and thoughtful narratives at the same time.
 
-### The Best Spy Thriller of 2026 Officially Arrives at Home
-Tue, 29 Dec 2026 13:01:18 GMT — https://collider.com/wild-horse-nine-digital-streaming-release-date/
+### Win Free Tickets to Our Collider Ladies Night Screening of 'River' + Cast Q&A
+Tue, 29 Dec 2026 20:35:55 GMT — https://collider.com/river-screening-jane-levy-jessica-rothe-ladies-night/
 
-2026 has brought a wave of great movies across several genres, but one that has taken the world by storm, perhaps more than anyone expected, has been Wild Horse Nine . Hailing from writer/director Martin McDonagh , it should come as no surprise that the movie has been such a smash hit so far, and it’s expected to be a major player at the Academy Awards next year when it’s time to decide the best movies and the best performers. Leading the charge who is sure to be near the front of the line to win an Oscar for Best Actor in a Leading Role is John Malkovich , who was previously nominated for Best Supporting Actor for Places in the Heart (1984) and In the Line of Fire (1993). 42 years after his first nomination could finally be the year he wins the award.
+Collider is thrilled to announce that we’re kicking off 2027 in a big way with a very special edition of Collider Ladies Night ! We’re proud to be teaming up with Universal Pictures and Blumhouse Atomic Monster to offer readers and fans the opportunity to see an early screening of River , starring scream queens Jane Levy ( Don’t Breathe , Evil Dead ) and Jessica Rothe ( Happy Death Day films, Pulse ). The movie will be followed up by a deep dive Q&A with Levy and Rothe to discuss the behind-the-scenes details and what it takes to survive a slasher movie — or die trying — from two of the genre’s best in the business, moderated by our own Perri Nemiroff !
 
-### 8 Elite Movies To Watch on Netflix Right Now
-Tue, 29 Dec 2026 12:53:18 GMT — https://collider.com/elite-movies-netflix/
+### 6 Great Sci-Fi Books With Perfect Endings
+Tue, 29 Dec 2026 20:23:19 GMT — https://collider.com/best-sci-fi-books-perfect-endings/
 
-In the modern age of streaming, it becomes all the more important for each individual service to offer up the very best films and experiences for their audiences to watch, so as to keep them enthralled and subscribed to their service over the likes of all of the others. This specific strength comes in the form of both library titles and original films, with one of the very best at finding the perfect balance of these two being Netflix . Netflix has been a dominating force in the streaming service for over a decade now , as they are to many people the go-to platform when it comes to streaming great movies and television shows online.
+Science fiction is one of the most intricate and layered storytelling genres, a form that demands imaginative splendor, intense worldbuilding craft, and thematically resonant visions of futuristic or alternate realities. Just conjuring such a world, regardless of whether it’s a universe-spanning epic or a tight-knit, character-based drama, is a feat that demands meticulous care and detail. As such, finding ways to end such stories, to bring the whole, expansive breadth of the creation to a fine, rewarding conclusion, is no easy feat.
 
-### 25 Years Later, The Lord of the Rings Officially Brings Back 5 Iconic Characters for a New Crossover
-Tue, 29 Dec 2026 12:31:18 GMT — https://collider.com/fortnite-lord-of-the-rings-crossover-skins-one-ring/
+### 'Avengers: Doomsday' Is Officially Getting Another New Version Added to Theaters in 2027
+Tue, 29 Dec 2026 19:25:54 GMT — https://collider.com/avengers-doomsday-russo-brothers-directors-commentary-theaterears/
 
-For the past 25 years, there's been a particularly irritating question that fans of The Lord of the Rings have found themselves having to answer on an almost daily basis. Why, given that Gandalf was on such good terms with a group of enormous eagles, did he insist on sending a couple of Hobbits to Mordor on foot? Well, in a development that's going to do absolutely nothing to discourage those asking the question, it's now possible to get your hands on the One Ring and fly around on the back of an eagle without either Frodo or Sam having to get involved at all.
+Ordinarily, if you'd paid good money to go and see the latest Avengers movie at your local theater and the two gentlemen sitting behind you proceeded to talk their way through the entire thing, you'd be well within your rights to ask somebody to have them removed from the building. Mind you, if you turned around and discovered that the two gentlemen in question were Anthony and Joe Russo , you might be inclined to let them carry on. As of Friday, you can even bring the pair of them along with you.
 
-### The 8 Greatest Crime Thrillers of the Last 15 Years, Ranked
-Tue, 29 Dec 2026 12:03:18 GMT — https://collider.com/best-crime-thrillers-last-15-years-ranked/
+### Behind the Scenes of 2026’s Biggest Movies & TV Shows | Collider
+Tue, 29 Dec 2026 19:15:19 GMT — https://collider.com/video/behind-the-scenes-of-2026-s-biggest-movies-tv-shows-collider/
 
-The beauty of movies is the plethora of genres that fans can enjoy, but most of the fun is the tension and buildup, which is why so many viewers love the thriller . From classics such as North by Northwest to modern hits including Parasite , there are so many gems that viewers can discover. However, the thriller is best when paired with another subgenre, and it goes perfectly with crime.
+Go behind the scenes of 2026’s biggest movies and TV shows with Collider’s exclusive celebrity interviews, set visits, and conversations with the filmmakers bringing these stories to life.
 
-### HBO’s ‘Harry Potter’ Star Reveals Surprising Season 2 Progress: “I’ve Almost Finished!”
-Tue, 29 Dec 2026 12:00:19 GMT — https://collider.com/harry-potter-season-2-filming-update-bel-powley/
+### 10 Must-Watch Sci-Fi Movies, Ranked
+Tue, 29 Dec 2026 18:53:18 GMT — https://collider.com/best-sci-fi-movies-must-watch-ranked/
 
-There are certain advantages to being cast as a member of the Dursley family in HBO's Harry Potter series. For one thing, provided everything goes according to plan, you've got a fairly reliable source of income for the best part of the next decade. For another, once you've managed to get your nephew out of the house and onto a train to Scotland at the beginning of September, you're more or less free to go and find yourself another acting job until the following summer. And it appears Bel Powley is about to have a little bit of free time on her hands.
+Science fiction can be fun and adventurous, or it can ask meaningful questions about ethics, humanity, and what may come next in the world. Many of the best sci-fi movies manage to combine both elements, which can create a movie night that is both exciting and meaningful. Sci-fi has always been an amazing vehicle to explore political, ethical, and social questions that can otherwise feel unapproachable.
 
-### The 10 Best Detective Films of All Time, Ranked
-Tue, 29 Dec 2026 11:41:19 GMT — https://collider.com/best-detective-films-all-time-ranked/
+### Scarlett Johansson’s (Very) R-Rated Movie Is Officially Leaving Netflix
+Tue, 29 Dec 2026 18:15:18 GMT — https://collider.com/don-jon-streaming-exit-netflix-january-9-2027/
 
-There's a particular kind of humiliation reserved for people who think they've solved a murder mystery halfway through the movie. Every clue seems obvious. The suspicious character has practically confessed through body language. Then the detective asks one apparently harmless question, and the entire theory collapses. It's infuriating. It's beautiful. And naturally, the only reasonable response is to watch the film again and discover everything that should have been obvious the first time.
+Back in 2013, Scarlett Johansson starred in a movie about a man who was having considerably more success establishing a meaningful relationship with his computer than he was with any of the women in his life. Actually, come to think of it, Scarlett Johansson starred in two of those movies in 2013. And while Joaquin Phoenix was having the time of his life chatting away to Johansson's operating system in Spike Jonze 's Her , Joseph Gordon-Levitt was using his laptop for something else entirely.
 
-### Netflix Officially Confirms Its ‘Yellowstone’ Replacement Will Return in 2027
-Tue, 29 Dec 2026 11:30:19 GMT — https://collider.com/the-hunting-wives-season-3-netflix-release-window-2027/
+### Anne Hathaway and Dakota Johnson’s (Very) R-Rated Thriller Is Officially a Prime Video Smash
+Tue, 29 Dec 2026 18:00:19 GMT — https://collider.com/verity-streaming-success-prime-video/
 
-Having made the somewhat questionable decision to release eight brand-new episodes of The Hunting Wives on a day when a good number of its subscribers would have their parents and grandparents over for dinner, Netflix has followed up its Thanksgiving treat for fans of the series with a little something for Christmas as well. And, thankfully, on this occasion, you're perfectly safe to watch it in the company of your extended family.
+If, at any point over the Christmas holidays, your mother asked you to put on that movie on Prime Video with Anne Hathaway in it, hopefully you took a moment to establish which of the two Michael Showalter movies she was referring to. There's the one where Hathaway takes her daughter to Coachella and ends up going out with the lead singer of a boy band. That one's called The Idea of You . It's probably best you let her watch the other one in her own time.
 
-### The 15 Greatest War Shows Based on Books, Ranked From Worst to Best
-Tue, 29 Dec 2026 11:28:19 GMT — https://collider.com/best-war-shows-based-on-books-ranked/
+### Apple’s 700-Day Streaming Streak Proves This (Currently) 6-Part Crime Thriller Is Better Than ‘Severance’ and ‘Silo’
+Tue, 29 Dec 2026 17:45:19 GMT — https://collider.com/slow-horses-700-day-streaming-streak/
 
-There are a lot of TV shows that have their roots in literature, and these come from a wide variety of genres. Anything from fantasy to comedy to sci-fi can have literary origins and tend to be a treat (or in some cases, a major disappointment) for readers or fans of the original author's work. Since these book adaptations cover all sorts of bases, one can assume that many war-themed TV shows are also based on books.
+On Friday, April 8, 2022, Apple TV subscribers sat down to watch Adam Scott discover that his wife was still alive in the quite magnificent first season finale of Severance . Now, if you were looking for something else to watch on Apple that particular evening, you might have stumbled across a brand-new British spy thriller starring Gary Oldman , which had just released its third episode. By the time Scott got back in the elevator at Lumon Industries, you'd have had another 21 episodes of Slow Horses to get through. And that was nearly two years ago.
 
-### The 5 Greatest Space Western Books of All Time, Ranked
-Tue, 29 Dec 2026 11:23:19 GMT — https://collider.com/best-space-western-books-all-time-ranked/
+### The 10 Best Neo-Noirs Ever Made, Ranked
+Tue, 29 Dec 2026 17:45:19 GMT — https://collider.com/best-neo-noir-movies/
 
-Science fiction has a myriad of subgenres, each one as fascinating and engaging as the one before. There's hard and soft sci-fi, climate fiction, weird fiction, space operas, and let's not forget the punks — cyberpunk, steampunk, biopunk, et al. Yet, out of all these subgenres, few are more intriguing than the space Western. As its name implies, these works borrow all the themes and tropes from the American Western — lawlessness, lone cowboys looking for redemption or out for vengeance, bandits causing trouble, damsels in distress, secluded towns — and translate them into a sci-fi setting, perhaps a distant planet or a far-away mining colony.
+The classic noir period, which roughly encompasses the 40s and 50s , was one that wasn’t openly recognized by many of the filmmakers who were making the films that defined it. Directors like Billy Wilder and Howard Hawks were making what were commonly referred to as melodramas, often pulled straight from the pages of popular detective and crime novels. It wasn’t until after the genre had reached the end of its classic period, that filmmakers really began to dig into the specifics of it, to deliberately subvert and exploit. Neo-noirs have arguably had an even larger impact on cinema than their classic predecessors based simply on the sheer quantity of them made over the past 60 plus years.
 

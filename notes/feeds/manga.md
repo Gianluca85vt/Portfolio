@@ -1,6 +1,41 @@
-# Manga — harvested 2026-12-29T13:04:21.840Z
+# Manga — harvested 2026-12-29T20:57:23.970Z
 
 ## Anime News Network
+
+### Ryōma Kitada Launches Yua-san wa (Kakko) Kawaii Manga
+Tue, 29 Dec 2026 15:00:00 -0500 — https://www.animenewsnetwork.com/news/2026-12-29/ryoma-kitada-launches-yua-san-wa-kawaii-manga/.245294
+
+Manga about cute boy that wants to be cool, along with his beautiful older neighbor
+
+### Psyren ‒ Episode 10
+Tue, 29 Dec 2026 14:30:00 -0500 — https://www.animenewsnetwork.com/review/psyren/episode-10/.245335
+
+The <i>Psyren</i> anime's only real merit as an adaptation, is as a stark reminder that anime isn't an inherently superior medium to manga.
+
+### Hideyoshico Launches New Seventh Sense Fantasy Manga
+Tue, 29 Dec 2026 14:00:00 -0500 — https://www.animenewsnetwork.com/news/2026-12-29/hideyoshico-launches-new-seventh-sense-fantasy-manga/.245313
+
+Otherworld fantasy BL story debuts on February 25
+
+### Mihona Fujii Launches New Pappara-legal! Romantic Comedy Manga
+Tue, 29 Dec 2026 13:00:00 -0500 — https://www.animenewsnetwork.com/news/2026-12-29/mihona-fujii-launches-new-pappara-legal-romantic-comedy-manga/.245314
+
+Legal rom-com manga debuts on January 28
+
+### Witch and Mercenary Volumes 5-6 Light Novel Review
+Tue, 29 Dec 2026 12:00:00 -0500 — https://www.animenewsnetwork.com/review/witch-and-mercenary-volumes-5-6/light-novel/.244382
+
+Our <i>Witch and Mercenary</i> are settling in just fine on the Unknown Continent, but they’re about to face their greatest battle yet: getting separated. And is the writing on the wall for their developing partnership?
+
+### Gintama: Smartphone Battle Chronicle Game Ends Service on February 24
+Tue, 29 Dec 2026 12:00:00 -0500 — https://www.animenewsnetwork.com/news/2026-12-29/gintama-smartphone-battle-chronicle-game-ends-service-on-february-24/.245320
+
+Game launched on February 4 earlier this year
+
+### New Konosuba Game Launches for Smartphones, PC on February 28
+Tue, 29 Dec 2026 11:00:00 -0500 — https://www.animenewsnetwork.com/news/2026-12-29/new-konosuba-game-launches-for-smartphones-pc-on-february-28/.245318
+
+Trailer previews game's theme song by Machico
 
 ### 'Ippon' Again! Creator Yu Muraoka Launches Lacrosse Manga
 Tue, 29 Dec 2026 05:12:23 -0500 — https://www.animenewsnetwork.com/news/2026-12-29/ippon-again-creator-yu-muraoka-launches-lacrosse-manga/.245328
@@ -27,46 +62,46 @@ Tue, 29 Dec 2026 00:00:00 -0500 — https://www.animenewsnetwork.com/news/2026-1
 
 Series returns on February 4
 
-### The Happiest In The World! Manga Ends in Next Chapter
-Mon, 28 Dec 2026 23:00:00 -0500 — https://www.animenewsnetwork.com/news/2026-12-28/the-happiest-in-the-world-manga-ends-in-next-chapter/.245308
-
-Series debuted on January 26
-
-### Heavenly Delusion Manga Enters Final Arc
-Mon, 28 Dec 2026 22:00:00 -0500 — https://www.animenewsnetwork.com/news/2026-12-28/heavenly-delusion-manga-enters-final-arc/.245189
-
-Manga skips 1 issue, returns in February 2027
-
-### Variety: Sony Removes 103-Minute Unofficial AI-Generated Demon Slayer Video
-Mon, 28 Dec 2026 21:29:50 -0500 — https://www.animenewsnetwork.com/news/2026-12-28/variety-sony-removes-103-minute-unofficial-ai-generated-demon-slayer-video/.245315
-
-News outlet: Video adapting manga's final arc taken down for copyright infringement
-
-### fhána Band to Go on Hiatus After April 2027
-Mon, 28 Dec 2026 21:06:32 -0500 — https://www.animenewsnetwork.com/news/2026-12-28/fhana-band-to-go-on-hiatus-after-april-2027/.245316
-
-Group to hold final performance on April 7
-
-### Kimi to Hanabi to Yakusoku to Manga Adaptation Ends
-Mon, 28 Dec 2026 21:00:00 -0500 — https://www.animenewsnetwork.com/news/2026-12-28/kimi-to-hanabi-to-yakusoku-to-manga-adaptation-ends/.245184
-
-Series debuted on March 26
-
-### 6 MechaComic Original Manga Gets Live-Action Shorts on TikTok
-Mon, 28 Dec 2026 20:00:00 -0500 — https://www.animenewsnetwork.com/news/2026-12-28/6-mechacomic-original-manga-gets-live-action-shorts-on-tiktok/.245261
-
-"Kejime Tsukesasete Moraimasu. Moto Yan Bengoshi Tōya Itsuki", "Ore de Amaeru Renshū shite Miru?" started streaming on Friday
-
-### Hollywood Actor Lance Henriksen Dies at 86
-Mon, 28 Dec 2026 19:00:00 -0500 — https://www.animenewsnetwork.com/news/2026-12-28/hollywood-actor-lance-henriksen-dies-at-86/.245290
-
-<cite>Aliens</cite>, <cite>The Terminator</cite> films actor, <cite>Immortal Grand Prix</cite> voice actor died on December 17
-
 ## Crunchyroll News
 
 _Nothing in the last 48 hours._
 
 ## Anime Corner
+
+### Anime Market Tops ¥4 Trillion for the First Time, With 57% Coming From Outside Japan
+Tue, 29 Dec 2026 19:53:20 GMT — https://animecorner.me/japan-anime-market-record-4-45-trillion-yen-2025/
+
+Japan’s anime market hit a record ¥4.45 trillion (about $27.3 billion USD) in 2025, with 57% coming from overseas, the AJA reports.
+
+### Monogatari Returns on December 31 With New Karen Ogre Anime Episode
+Tue, 29 Dec 2026 18:38:55 GMT — https://animecorner.me/monogatari-returns-december-31-karen-ogre-anime-episode/
+
+Karen Araragi heads to the mountains for solo training in the new Monogatari episode, which airs in Japan on December 31.
+
+### Where to Watch Winter 2027 Anime: US Streaming Guide and Premiere Dates
+Tue, 29 Dec 2026 16:59:43 GMT — https://animecorner.me/winter-2027-anime-streaming-guide-premiere-dates/
+
+Find Winter 2027 anime premiere dates by streaming service in the US, including Crunchyroll, Netflix, HIDIVE, Hulu and Disney+.
+
+### Nia Liston: The Merciless Maiden Cour 2 Reveals New Trailer, Four Cast Members and Theme Songs
+Tue, 29 Dec 2026 16:05:27 GMT — https://animecorner.me/nia-liston-cour-2-trailer-cast-theme-songs/
+
+Shirakami Fubuki will perform “White Dawn” as the opening theme for the second cour of Nia Liston: The Merciless Maiden, which begins January 5.
+
+### Comiket 109 Draws 140,000 Visitors on Opening Day, Returns to Three-Day Format
+Tue, 29 Dec 2026 15:42:38 GMT — https://animecorner.me/comiket-109-draws-140000-visitors-on-opening-day/
+
+Comiket 109 drew about 140,000 visitors on its opening day at Tokyo Big Sight. The three-day winter event runs through December 31.
+
+### Chiikawa Becomes Japan's 7th Highest-Grossing Anime Film of All Time, Nears 20 Billion Yen
+Tue, 29 Dec 2026 15:10:04 GMT — https://animecorner.me/chiikawa-movie-nears-20-billion-yen-at-japanese-box-office/
+
+Chiikawa has overtaken Howl’s Moving Castle to rank seventh among anime films and 11th overall at the Japanese box office.
+
+### Mugendai MewType Releases “KEEP ON” Music Video
+Tue, 29 Dec 2026 14:08:42 GMT — https://animecorner.me/mugendai-mewtype-releases-keep-on-music-video/
+
+Mugendai MewType released a music video for their song “mugamuchu” on Tuesday. The song&hellip;
 
 ### The Guy She Was Interested In Wasn't a Guy at All Voted Most Anticipated Anime of Winter 2027
 Tue, 29 Dec 2026 11:43:36 GMT — https://animecorner.me/the-guy-she-was-interested-in-wasnt-a-guy-at-all-voted-most-anticipated-anime-of-winter-2027/
@@ -93,42 +128,12 @@ Tue, 29 Dec 2026 04:58:20 GMT — https://animecorner.me/the-apothecary-diaries-
 
 The Apothecary Diaries’ first movie has sold over 1.91 million tickets in Japan since its December 11 premiere.
 
-### Horror Manga Creator Hideshi Hino Dies at 80
-Tue, 29 Dec 2026 04:57:06 GMT — https://animecorner.me/horror-manga-creator-hideshi-hino-dies-at-80/
-
-Hideshi Hino, the horror manga creator behind Panorama of Hell and Zoroku’s Strange Disease, died on December 21 at the age of 80.
-
-### Jujutsu Kaisen Season 3 Wins Top Prize at ABEMA's Japan Anime Trend Awards 2026
-Tue, 29 Dec 2026 04:54:02 GMT — https://animecorner.me/jujutsu-kaisen-season-3-wins-top-prize-at-abemas-japan-anime-trend-awards-2026/
-
-JUJUTSU KAISEN won two of ABEMA’s eight awards, with King Gnu’s “AIZO” also taking home the Anime Song Award.
-
-### BanG Dream! MyGO!!!!! // Ave Mujica Anime Releases Countdown Video Starring Sakiko Togawa
-Tue, 29 Dec 2026 03:11:40 GMT — https://animecorner.me/bang-dream-mygo-ave-mujica-anime-releases-countdown-video-starring-sakiko-togawa/
-
-BanG Dream! MyGO!!!!! // Ave Mujica anime released its first countdown video starring Sakiko&hellip;
-
-### HIDIVE to Exclusively Stream Tsugumi Project Starting January 7
-Mon, 28 Dec 2026 18:16:40 GMT — https://animecorner.me/hidive-tsugumi-project-january-7-premiere/
-
-The anime adaptation of ippatu’s post-apocalyptic manga Tsugumi Project premieres January 7, completing HIDIVE’s Winter 2027 simulcast lineup.
-
-### Madoka Magica: Rebellion Returns to US Theaters January 2 Ahead of Walpurgisnacht: Rising
-Mon, 28 Dec 2026 18:14:04 GMT — https://animecorner.me/madoka-magica-rebellion-us-theaters-january-2027/
-
-Madoka Magica: Rebellion returns to select US theaters on January 2, 3 and 6, ahead of Walpurgisnacht: Rising on January 16.
-
-### Sony Takes Down 103-Minute Demon Slayer AI Film From YouTube, X Upload Also Disabled
-Mon, 28 Dec 2026 16:31:13 GMT — https://animecorner.me/sony-demon-slayer-ai-film-taken-down/
-
-An unofficial 103-minute Demon Slayer film made with AI has been removed from YouTube after a copyright request by Sony Music Entertainment (Japan).
-
-### Psyren Anime Returns March 28, 2027 With Three New Episodes
-Mon, 28 Dec 2026 16:17:24 GMT — https://animecorner.me/psyren-anime-new-episodes-announced/
-
-The Psyren anime is set to return on March 28, 2027, with three Kagetora Rescue Arc episodes airing back to back.
-
 ## MyAnimeList News
+
+### Mou Ippon! Creator Begins New Manga Hoshikuzu Cross in January 2027
+Tue, 29 Dec 2026 09:17:04 -0800 — https://myanimelist.net/news/75109594?_location=rss
+
+Manga creator Yuu Muraoka announced on his official X account on Monday that he will launch a new manga titled Hoshikuzu Cross (Stardust Cross) on MangaONE platform on January 10, 2027. The series will follow a biweekly Sunday release schedule. Muraoka is best known for the sports manga Mou Ippon! ("Ippon" Again!), which began serialization in Weekly Shounen Champion magazine in October 2018. The manga transferred to the Manga Cross web service in April 2023 and concluded on the renewe...
 
 ### Kyouran Reijou Nia Liston Unveils Supporting Cast, Theme Songs, Third Promo for Second Cour
 Tue, 29 Dec 2026 01:44:34 -0800 — https://myanimelist.net/news/75108513?_location=rss
@@ -159,16 +164,6 @@ The Ultraman&times;Gridman Special Night: Yume no Hero Show special event at Tok
 Mon, 28 Dec 2026 02:27:09 -0800 — https://myanimelist.net/news/75105070?_location=rss
 
 Production company Shochiku opened an official website for the Ruri Dragon television anime on Monday, revealing the lead cast, main staff, teaser visual (pictured right), and teaser promotional video. Produced by Kyoto Animation, the anime adapting Masaoki Shindou s supernatural comedy manga, will premiere in Fall 2027. Voice actress Chiaki Omigawa (Hanasaku Iroha, Soul Eater) is starring the anime as Ruri Aoki. Staff Director: Takuya Yamamura (Tsurune: Kazemai Koukou Kyuudou-bu) Series C...
-
-### Light Novel Nigashita Sakana wa Ookikatta ga Tsuriageta Sakana ga Ookisugita Ken Concludes with 8th Volume
-Sun, 27 Dec 2026 08:20:35 -0800 — https://myanimelist.net/news/75102017?_location=rss
-
-The official X account for author Mayo Momoyo announced on Thursday that the Nigashita Sakana wa Ookikatta ga Tsuriageta Sakana ga Ookisugita Ken (Always a Catch!) light novel series will end with its eighth volume, scheduled to be released on January 7. Momoyo originally penned the fantasy romance series as a short story on the Shousetsuka ni Narou website in October 2020, before launching a sequel series in December 2020. Square Enix began publishing the light novel under their SQEX Novel impr...
-
-### Hataraku Maou-sama! Author Begins New Light Novel
-Sun, 27 Dec 2026 05:56:29 -0800 — https://myanimelist.net/news/75101568?_location=rss
-
-Publishing company Kadokawa announced on November 5 that Satoshi Wagahara, author of the Hataraku Maou-sama! (The Devil Is a Part-Timer!) light novel, will launch a new light novel titled Maigo-senpai to Isekai de Shitai Koto: Isekai Tansaku-bu Katsudou Kiroku, with illustration by Mashiro Kta. The first volume will publish under the Dengeki Bunko imprint on January 8, 2027. Wagahara originally began penning the Hataraku Maou-sama! (The Devil Is a Part-Timer!) light novel as a novel submission u...
 
 ## Otaku USA
 

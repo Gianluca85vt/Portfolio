@@ -1,4 +1,4 @@
-# AI — harvested 2026-12-29T13:04:21.840Z
+# AI — harvested 2026-12-29T20:57:23.970Z
 
 ## OpenAI
 
@@ -10,8 +10,7 @@ _Nothing in the last 48 hours._
 
 ## Google DeepMind
 
-### Dedicated cryptanalysis safeguards for Gemini
-Sun, 27 Dec 2026 14:50:31 +0000 — https://deepmind.google/blog/dedicated-cryptanalysis-safeguards-for-gemini/
+_Nothing in the last 48 hours._
 
 ## VentureBeat AI
 
