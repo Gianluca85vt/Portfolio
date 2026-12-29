@@ -31,6 +31,11 @@ is sitting in it.
 
 ## What was taken down, and by whom
 
+<figure>
+  <img src="/img/blog/demon-slayer-ai-film-1519-clips/shot-02.jpg" loading="lazy" width="1440" height="810" alt="" />
+  <figcaption>Aniplex / SEGA, via the official Steam page for Demon Slayer -Kimetsu no Yaiba- The Hinokami Chronicles 2</figcaption>
+</figure>
+
 The film is a fan version of the Sunrise Countdown arc — the finale of
 Koyoharu Gotouge's manga, and the material for the third of the three
 *Infinity Castle* features announced as the cinematic ending of the anime. Sony has not dated that third film. Estimates
