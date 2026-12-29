@@ -1,0 +1,13 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1200 900" width="1200" height="900" role="img" aria-label="1,519 clips across 103 minutes">
+  <defs>
+    <linearGradient id="bg" x1="0" y1="0" x2="0.6" y2="1">
+      <stop offset="0" stop-color="#18011F"/>
+      <stop offset="1" stop-color="#C8891B"/>
+    </linearGradient>
+  </defs>
+  <rect width="1200" height="900" fill="url(#bg)"/>
+  <text x="90" y="170" fill="#F3E6D2" font-family="Georgia, serif" font-size="40" letter-spacing="6">GENERATED IN FIVE DAYS</text>
+  <text x="90" y="390" fill="#FFFFFF" font-family="Georgia, serif" font-size="210" font-weight="bold">1,519</text>
+  <text x="90" y="470" fill="#F3E6D2" font-family="Georgia, serif" font-size="56">clips across 103 minutes</text>
+  <text x="90" y="560" fill="#F3E6D2" font-family="Georgia, serif" font-size="44" opacity="0.85">one shot every four seconds</text>
+</svg>
