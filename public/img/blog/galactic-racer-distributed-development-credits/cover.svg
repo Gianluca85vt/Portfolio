@@ -1,0 +1,26 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1200 900" width="1200" height="900" role="img" aria-label="Galactic Racer: a core team of 75 and about 1,100 credited roles">
+  <defs>
+    <linearGradient id="bg" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0%" stop-color="#18011F"/>
+      <stop offset="55%" stop-color="#3A0F1E"/>
+      <stop offset="100%" stop-color="#D6294E"/>
+    </linearGradient>
+  </defs>
+
+  <rect width="1200" height="900" fill="url(#bg)"/>
+
+  <!-- faint credit-roll ruling -->
+  <g stroke="#FFFFFF" stroke-opacity="0.06" stroke-width="2">
+    <path d="M80 640H560M80 690H640M80 740H520M80 790H610M80 840H480"/>
+  </g>
+
+  <text x="80" y="140" font-family="Helvetica, Arial, sans-serif" font-size="32" fill="#F2A8B8" letter-spacing="6">STAR WARS: GALACTIC RACER</text>
+
+  <text x="80" y="330" font-family="Helvetica, Arial, sans-serif" font-size="190" font-weight="700" fill="#FFFFFF">75</text>
+  <text x="300" y="330" font-family="Helvetica, Arial, sans-serif" font-size="70" font-weight="600" fill="#F6D4DC">in-house</text>
+
+  <text x="80" y="500" font-family="Helvetica, Arial, sans-serif" font-size="190" font-weight="700" fill="#FFFFFF">1,100</text>
+  <text x="560" y="500" font-family="Helvetica, Arial, sans-serif" font-size="70" font-weight="600" fill="#F6D4DC">in the credits</text>
+
+  <text x="80" y="580" font-family="Helvetica, Arial, sans-serif" font-size="38" fill="#E8B7C4">Distributed development, in three tiers</text>
+</svg>
