@@ -36,6 +36,11 @@ than reading as a headcount scandal.
 
 ## Three kinds of outside
 
+<figure>
+  <img src="/img/blog/galactic-racer-distributed-development-credits/shot-02.jpg" loading="lazy" width="1440" height="810" alt="" />
+  <figcaption>Fuse Games / Secret Mode, via the official Steam page</figcaption>
+</figure>
+
 Fuse calls it distributed development, and the structure sorts partners by how
 far they sit from the core team.
 
