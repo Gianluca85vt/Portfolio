@@ -17,7 +17,6 @@ artistView:
   misses:
     - "Editing: a near-uniform four-second average means every shot cost the same to make, so none of them can be expensive, and anime timing is built on shots that are not equal."
     - "Animation: limited animation works by deciding where the drawing stops moving, and continuous video generation has no hold in it — the held frame is the thing the format cannot spend."
-draft: true
 ---
 
 Run the division first. A creator going by Ezjie posted a 103-minute *Demon
