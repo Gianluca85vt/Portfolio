@@ -1,0 +1,15 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1200 900" width="1200" height="900">
+  <defs>
+    <linearGradient id="bg" x1="0" y1="0" x2="0.4" y2="1">
+      <stop offset="0" stop-color="#18011F"/>
+      <stop offset="1" stop-color="#1F7A6B"/>
+    </linearGradient>
+  </defs>
+  <rect width="1200" height="900" fill="url(#bg)"/>
+  <text x="90" y="150" fill="#8FE3D2" font-family="Helvetica,Arial,sans-serif" font-size="30" letter-spacing="6">FINAL FANTASY VI HD-2D</text>
+  <text x="90" y="310" fill="#FFFFFF" font-family="Helvetica,Arial,sans-serif" font-size="150" font-weight="bold">8 years</text>
+  <text x="90" y="395" fill="#FFFFFF" font-family="Helvetica,Arial,sans-serif" font-size="52">of hand-built sets</text>
+  <text x="90" y="470" fill="#9FD9CE" font-family="Helvetica,Arial,sans-serif" font-size="34">Tile-identity kits, surveyed hero rooms,</text>
+  <text x="90" y="518" fill="#9FD9CE" font-family="Helvetica,Arial,sans-serif" font-size="34">and an SNES frame when it cannot tell</text>
+  <rect x="90" y="570" width="150" height="5" fill="#8FE3D2"/>
+</svg>
