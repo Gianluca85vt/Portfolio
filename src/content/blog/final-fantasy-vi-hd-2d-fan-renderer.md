@@ -37,6 +37,11 @@ eight years of somebody's evenings.
 
 ## How you get a 3D set out of a tilemap
 
+<figure>
+  <img src="/img/blog/final-fantasy-vi-hd-2d-fan-renderer/shot-02.jpg" loading="lazy" width="1440" height="810" alt="" />
+  <figcaption>Square Enix, via the official FINAL FANTASY VI store page</figcaption>
+</figure>
+
 The README's own description is "uses the original pixel art to build a
 miniature 3D set", and the development log says how. Town geometry is sorted
 **by tile identity** — roofs, walls, ground and props each recognised as a
