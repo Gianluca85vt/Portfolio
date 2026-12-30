@@ -1,6 +1,41 @@
-# Manga — harvested 2026-12-30T12:16:45.682Z
+# Manga — harvested 2026-12-30T20:26:09.701Z
 
 ## Anime News Network
+
+### OMORI Manga Switches to Bimonthly Serialization
+Wed, 30 Dec 2026 14:00:00 -0500 — https://www.animenewsnetwork.com/news/2026-12-30/omori-manga-switches-to-bimonthly-serialization/.245191
+
+Manga launched in June 2024 with monthly serialization
+
+### March on Earth's Mikase Hayashi Launches New Manga in January
+Wed, 30 Dec 2026 13:00:00 -0500 — https://www.animenewsnetwork.com/news/2026-12-30/march-on-earth-mikase-hayashi-launches-new-manga-in-january/.245199
+
+<cite>Ao wa Megutte Haru ni Naru</cite> centers on amnesiac girl sent back in time to high school
+
+### Rent-A-Girlfriend Season 5 Anime Series Review
+Wed, 30 Dec 2026 12:00:00 -0500 — https://www.animenewsnetwork.com/review/rent-a-girlfriend-season-5/anime-series/.244306
+
+This is probably the second most interesting season of <i>Rent-A-Girlfriend</i> that has come out thus far. Does that mean that the season was good? Absolutely not.
+
+### Duel Masters GT Manga Launches 4th Part 'Girls of Traversal'
+Wed, 30 Dec 2026 12:00:00 -0500 — https://www.animenewsnetwork.com/news/2026-12-30/duel-masters-gt-manga-launches-4th-part-girls-of-traversal/.245349
+
+<cite>Duel Masters GT4 -Girls of Traversal-</cite> features Techno Samurai
+
+### Mobile Suit Gundam Battle Operation 2 Game Ends Service, Gets Offline Version
+Wed, 30 Dec 2026 11:00:00 -0500 — https://www.animenewsnetwork.com/news/2026-12-30/mobile-suit-gundam-battle-operation-2-game-ends-service-gets-offline-version/.245348
+
+Game ends service in spring 2027
+
+### K MANGA Reports Data Breach for 3rd-Party Service KARTE
+Wed, 30 Dec 2026 10:00:42 -0500 — https://www.animenewsnetwork.com/news/2026-12-30/k-manga-reports-data-breach-for-3rd-party-service-karte/.245339
+
+Some users' reference ID numbers, birth year/month exposed, but no other data or login credentials accessed
+
+### Interview: Director Atsushi Nishigori on Making Something Truly "GROTESQQQUE"
+Wed, 30 Dec 2026 09:00:00 -0500 — https://www.animenewsnetwork.com/interview/2026-12-30/director-atsushi-nishigori-on-making-something-truly-grotesqqque/.245286
+
+"Structure-wise and style-wise, I think that the word 'grotesque' really expresses the whole film. And as for adding the Qs, I like the shape of the letter Q and think it's really cute."
 
 ### Shunji Etō's New Manga Launches on WEBTOON in 9 Languages
 Wed, 30 Dec 2026 04:38:22 -0500 — https://www.animenewsnetwork.com/news/2026-12-30/shunji-eto-new-manga-launches-on-webtoon-in-9-languages/.245280
@@ -27,46 +62,21 @@ Wed, 30 Dec 2026 00:00:00 -0500 — https://www.animenewsnetwork.com/news/2026-1
 
 Manga about editor, aspiring manga creator launched in April 2025
 
-### Voice-Acting Couple Yūki Kaji, Ayana Taketatsu Appear in Wedding Ad
-Tue, 29 Dec 2026 23:59:00 -0500 — https://www.animenewsnetwork.com/interest/2026-12-29/voice-acting-couple-yuki-kaji-ayana-taketatsu-appear-in-wedding-ad/.245203
-
-It's the 1st time they have co-starred in a live-action commercial
-
-### Piero Karasu, Shimazu's The Saint Teacher's Witchcraft Is Progressive! Manga Ends
-Tue, 29 Dec 2026 23:00:00 -0500 — https://www.animenewsnetwork.com/news/2026-12-29/piero-karasu-shimazu-the-saint-teacher-witchcraft-is-progressive-manga-ends/.245233
-
-3rd, final volume ships digitally on February 27
-
-### Takuma Morishige's Ō ga Neko ni Natta Manga Ends
-Tue, 29 Dec 2026 22:00:00 -0500 — https://www.animenewsnetwork.com/news/2026-12-29/takuma-morishige-o-ga-neko-ni-natta-manga-ends/.245234
-
-<cite>My Neighbor Seki</cite> creator's fantasy manga launched in February 2025
-
-### Chihiro Orihi, Mushihara's Jūji Tonbo wa Sora o Tobanai Manga Ends
-Tue, 29 Dec 2026 21:00:00 -0500 — https://www.animenewsnetwork.com/news/2026-12-29/chihiro-orihi-mushihara-juji-tonbo-wa-sora-o-tobanai-manga-ends/.245270
-
-Final volume ships on February 26
-
-### Before You Go Extinct Manga Duo Launch New Manga
-Tue, 29 Dec 2026 20:00:00 -0500 — https://www.animenewsnetwork.com/news/2026-12-29/before-you-go-extinct-manga-duo-launch-new-manga/.245273
-
-<cite>Tomodachi ga Zombie ni Natta</cite> debuted on December 24
-
-### Let Me Listen to Your Heartbeat Manga Ends
-Tue, 29 Dec 2026 19:00:00 -0500 — https://www.animenewsnetwork.com/news/2026-12-29/let-me-listen-to-your-heartbeat-manga-ends/.245269
-
-Final volume ships on February 22
-
-### Fall in Love Like a Comic's Chitose Yagami Launches New Manga
-Tue, 29 Dec 2026 18:00:00 -0500 — https://www.animenewsnetwork.com/news/2026-12-29/fall-in-love-like-a-comic-chitose-yagami-launches-new-manga/.245274
-
-<cite>Kuroba Jin ni wa Koishinai?</cite> debuts on February 3
-
 ## Crunchyroll News
 
 _Nothing in the last 48 hours._
 
 ## Anime Corner
+
+### The Guy She Was Interested In Wasn't a Guy at All Episode 1 Preview Images, Synopsis, Staff Revealed
+Wed, 30 Dec 2026 13:07:12 GMT — https://animecorner.me/the-guy-she-was-interested-in-wasnt-a-guy-at-all-episode-1-preview-images-synopsis/
+
+The Guy She Was Interested In Wasn't a Guy at All reveals its Episode 1 preview images, synopsis, and staff ahead of January 8.
+
+### Interview: The Apothecary Diaries Author Hyuganatsu on Maomao's Popularity - "She Says Everything She Thinks, Straight Up"
+Wed, 30 Dec 2026 12:52:39 GMT — https://animecorner.me/interview-hyuganatsu-the-apothecary-diaries-manga-barcelona-2026/
+
+The Apothecary Diaries author Hyuganatsu spoke with us at Manga Barcelona about Maomao's popularity and bringing the web novel to print.
 
 ### BanG Dream! MyGO!!!!! // Ave Mujica Anime Unveils Countdown Video Highlighting Taki Shiina
 Wed, 30 Dec 2026 03:02:31 GMT — https://animecorner.me/bang-dream-mygo-ave-mujica-anime-unveils-countdown-video-highlighting-taki-shiina/
@@ -118,16 +128,6 @@ Tue, 29 Dec 2026 14:08:42 GMT — https://animecorner.me/mugendai-mewtype-releas
 
 Mugendai MewType released a music video for their song “mugamuchu” on Tuesday. The song&hellip;
 
-### The Guy She Was Interested In Wasn't a Guy at All Voted Most Anticipated Anime of Winter 2027
-Tue, 29 Dec 2026 11:43:36 GMT — https://animecorner.me/the-guy-she-was-interested-in-wasnt-a-guy-at-all-voted-most-anticipated-anime-of-winter-2027/
-
-The Guy She Was Interested In Wasn’t a Guy at All took 4.95% of the votes, narrowly beating Mashle Season 3 in our Winter 2027 poll.
-
-### Ace of the Diamond Act II Season 2 Ends, Brings Anime to 203 Episodes
-Tue, 29 Dec 2026 11:00:02 GMT — https://animecorner.me/ace-of-the-diamond-act-ii-season-2-finale/
-
-Ace of the Diamond Act II Season 2 concludes with Episode 25, bringing the TV anime to 203 episodes since its October 2013 debut.
-
 ## MyAnimeList News
 
 ### Mou Ippon! Creator Begins New Manga Hoshikuzu Cross in January 2027
@@ -139,26 +139,6 @@ Manga creator Yuu Muraoka announced on his official X account on Monday that he 
 Tue, 29 Dec 2026 01:44:34 -0800 — https://myanimelist.net/news/75108513?_location=rss
 
 The official website for the television anime adaptation of Umikaze Minamino s Kyouran Reijou Nia Liston: Byoujaku Reijou ni Tensei shita Kamigoroshi no Bujin no Karei naru Musouroku (Nia Liston: The Merciless Maiden) light novel unveiled supporting cast, the theme songs, and third promotional video for the second cour on Tuesday. The second half will begin with episode 13 on January 5 at 9:25 p.m. on Tokyo MX, followed by BS Nippon TV and MBS. Cast Gasing Garde: Daisuke Hirakawa (Noblesse)...
-
-### Gals! Creator Mihona Fujii Begins New Manga in January 2027
-Mon, 28 Dec 2026 09:54:21 -0800 — https://myanimelist.net/news/75106068?_location=rss
-
-Manga creator Mihona Fujii announced on her X (formerly Twitter) account that she will begin serializing a new manga, titled Pappara Legal! in the March 2027 issue of Cocohana magazine on January 28, 2027. The new manga is described as a legal drama with elements of romantic comedy. Fujii expressed her enthusiasm for the upcoming series and encouraged readers to look forward to the new serialization. Fujii is best known for the comedy romance manga Gals!, which was serialized in Ribon Magazine f...
-
-### Psyren Announces Additional Cast, "Kagetora Dakkan-hen" Airs in Winter 2027
-Mon, 28 Dec 2026 08:03:42 -0800 — https://myanimelist.net/news/75105820?_location=rss
-
-The official X (formerly Twitter) account for the television anime adaptation of Toshiaki Iwashiro s Psyren manga revealed additional cast on Monday. It also announced that the three episodes of Kagetora Dakkan-hen (Kagetora Rescue Arc) are scheduled to premiere on March 28, 2027. Cast Grana: Katsuyuki Konishi (Grand Blue) Junas: Kouki Uchiyama (Sakamoto Days) Shaina: Kengo Kawanishi (Tsue to Tsurugi no Wistoria) Caplico: Yuu Sasahara (Dungeon Meshi) Katsumi Ono (Gaikotsu Kishi-sama, Tadai...
-
-### Pop Band fhána Announces Hiatus Following April 2027 Concert
-Mon, 28 Dec 2026 07:46:31 -0800 — https://myanimelist.net/news/75105760?_location=rss
-
-Pop band fh&aacute;na has announced that they will suspend their activities following a final live concert on April 7, 2027, at EX Theater Roppongi in Tokyo. The announcement was made on Monday through their official website. In their statement, fh&aacute;na said that after carefully discussing their future, they had concluded it would be difficult to continue as a group. They apologized to fans for the sudden announcement and thanked everyone who had supported them throughout their career. Pre...
-
-### New Gridman Anime Project Announced
-Mon, 28 Dec 2026 06:31:11 -0800 — https://myanimelist.net/news/75105563?_location=rss
-
-The Ultraman&times;Gridman Special Night: Yume no Hero Show special event at Tokyo Dome City announced a new Gridman anime project, titled Next Gridman Project on Sunday, revealing the main staff, a concept visual (pictured), and an announcement promo. Staff Director: Okamoto (Mecha-ude) Series Composition, Script: Toshizou Nemoto (Macross &Delta;) Special Effects Supervisor: Takanori Tsujimoto (Monster Strike The Animation) Music: Kow Otani (Kenja no Mago) Studio: TriF Studio Based on the Denk...
 
 ## Otaku USA
 
