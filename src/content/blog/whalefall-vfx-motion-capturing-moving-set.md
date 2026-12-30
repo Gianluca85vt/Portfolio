@@ -20,7 +20,6 @@ artistView:
   misses:
     - "Lighting: standing LEDs in for bioluminescence buys on-set interaction and hands comp a removal job on the same shots, so the practical glow is paid for twice."
     - "Disclosure: the vendor split across Wētā Workshop, ILM and The Yard is reported by trade sites rather than stated by the production, which leaves the handover between the practical build and the digital tissue undocumented."
-draft: true
 ---
 
 Camera tracking rests on one assumption, and it is load-bearing: the world
