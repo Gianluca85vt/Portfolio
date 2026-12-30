@@ -1,0 +1,16 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1200" height="900" viewBox="0 0 1200 900">
+  <defs>
+    <linearGradient id="g" x1="0" y1="0" x2="0.6" y2="1">
+      <stop offset="0" stop-color="#18011F"/>
+      <stop offset="1" stop-color="#D6294E"/>
+    </linearGradient>
+  </defs>
+  <rect width="1200" height="900" fill="url(#g)"/>
+  <text x="90" y="150" font-family="Helvetica, Arial, sans-serif" font-size="34" fill="#ffffff" opacity="0.72" letter-spacing="3">STEAM REPLAY 2026</text>
+  <text x="90" y="330" font-family="Helvetica, Arial, sans-serif" font-size="210" font-weight="700" fill="#ffffff">10%</text>
+  <text x="90" y="400" font-family="Helvetica, Arial, sans-serif" font-size="40" fill="#ffffff" opacity="0.9">of all playtime went to games released in 2026</text>
+  <text x="90" y="520" font-family="Helvetica, Arial, sans-serif" font-size="110" font-weight="700" fill="#ffffff" opacity="0.85">46%</text>
+  <text x="90" y="575" font-family="Helvetica, Arial, sans-serif" font-size="36" fill="#ffffff" opacity="0.75">went to games eight years and older</text>
+  <rect x="90" y="640" width="430" height="4" fill="#ffffff" opacity="0.45"/>
+  <text x="90" y="700" font-family="Helvetica, Arial, sans-serif" font-size="30" fill="#ffffff" opacity="0.6">~34,000 releases. Around a hundred a day.</text>
+</svg>
