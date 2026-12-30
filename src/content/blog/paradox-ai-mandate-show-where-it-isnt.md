@@ -11,7 +11,6 @@ sources:
     url: https://www.gamedeveloper.com/business/paradox-interactive-reportedly-mandates-generative-ai-usage-in-game-development
 artistView:
   take: "There is no footage here to judge, only a policy, and the policy asks for something a pipeline cannot produce. Every tool that touches a file leaves a record, so showing where a generator was used is a query. Explaining where it was not used has no artefact behind it at all, which means the answer has to be written by the person, under review, about work they chose to do by hand."
-draft: true
 ---
 
 A slide went up at a Paradox Interactive town hall on 17 December telling staff
