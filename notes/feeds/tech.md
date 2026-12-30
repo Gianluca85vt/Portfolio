@@ -1,6 +1,11 @@
-# Tech — harvested 2026-12-29T20:57:23.970Z
+# Tech — harvested 2026-12-30T12:16:45.682Z
 
 ## Ars Technica
+
+### Prediction markets in 2026: We don t offer gambling. Judges: Yes you do.
+Wed, 30 Dec 2026 12:00:04 +0000 — https://arstechnica.com/tech-policy/2026/12/prediction-markets-in-2026-we-dont-offer-gambling-judges-yes-you-do/
+
+2026 was a year in which gambling on prediction markets boomed across the US, even as operators of prediction markets tried and failed to convince judges that they don't offer gambling at all. Market leader Kalshi boasted in January 2025 of bringing " 100% legal sports trading to all 50 states ," even states that ban or heavily restrict sports gambling. Kalshi advertisements insist that "we operate under US law," and its lawyers argue that it doesn't have to follow state laws. But Kalshi sports bets are no longer available nationwide because of court rulings that forced the company to halt trading in certain states. Kalshi says its event contracts are swaps that cannot be regulated by state governments. When a Kalshi user risks money on the possibility of a specific sports outcome, the company says the user is not placing a bet but rather buying a " Yes contract " for that outcome. Read full article Comments ]]>
 
 ### Politics overrules personal experience: partisanship and antidepressants
 Tue, 29 Dec 2026 20:41:40 +0000 — https://arstechnica.com/science/2026/12/rfk-jr-may-have-exacerbated-partisan-polarization-on-antidepressants/
@@ -52,12 +57,27 @@ Mon, 28 Dec 2026 13:00:38 +0000 — https://arstechnica.com/security/2026/12/202
 
 The biggest security stories of 2026 were dominated by AI. In some cases, the AI was being hacked. In others, AI systems assisted in vulnerability discoveries that wouldn’t have been possible otherwise. Elsewhere, it helped unleash attacks with unprecedented speed. And of course, the role of AI in security was hyped to shameful, never-before-seen levels. Let’s unpack. Muse: The poster child for AI insecurity Muse, Meta’s extraordinarily privileged agentic assistant, was the poster child for AI security failures so severe that they pose a clear and present danger not only to users but potentially to non-AI users who interact with them. Within days of CEO and founder Mark Zuckerberg declaring that Muse was “built from the ground up for privacy and security,” researcher Patrick Wardle discovered a zero-day vulnerability that gave installed apps and terminal commands complete control of the agent . Read full article Comments ]]>
 
-### TV Technica: Our picks for best 2026 shows
-Mon, 28 Dec 2026 12:00:05 +0000 — https://arstechnica.com/culture/2026/12/tv-technica-our-picks-for-best-2026-shows/
-
-Editor’s note : Although we’ve done our best to avoid spoiling anything major, please note this list does include a few specific references to several of the listed shows that some might consider spoiler-y—and there's one major spoiler for Daredevil: Born Again . We'll give you a heads-up when we get there. Streaming television still reigns supreme over traditional broadcast TV on our annual year-end list of our favorite shows of 2026. Prime Video and Netflix dominated, with seven and five entries, respectively, followed by HBO, Apple TV, Disney+, and FX/Hulu. In fact, the streaming landscape seems to be consolidating among those key players, a few scattered shows on other platforms notwithstanding. It was frankly a challenge to keep this year's selection down to a manageable number, which meant a few gems—such as Netflix's How to Get to Heaven from Belfast, Peacock's The 'Burbs , and BritBox's A Woman of Substance —ended up getting edged out, albeit still worthy of honorable mention. Also missing from this year's list is perennial favorite Only Murders in the Building —not because the latest London-based season isn't as wonderful as the earlier seasons but because the episodes began airing too late in December for timely inclusion. Ditto for S2 of Bad Monkey . The abundance of high-quality programming this year certainly attests to a creatively rich TV environment, however uncertain the future might be. Read full article Comments ]]>
-
 ## The Verge
+
+### The year AI hacked it all
+2026-12-30T07:00:00-05:00 — https://www.theverge.com/ai-artificial-intelligence/1061417/ai-security-hugging-face-openai-anthropic
+
+2026 was the year of fibermaxxing, Robert Pattinson's omnipresence, and the Knicks' historic championship run. It was also, undoubtedly, the year of AI security disasters - and the people trying to stop them. Starting in April, AI cybersecurity hiccups came fast and furious, with a new headline or disclosure every month, if not every week or even few days. Anthropic carefully rolled out a model that found vulnerabilities in "every major operating system and web browser," only to see it fall into the hands of unauthorized users, then - a couple of months later - get briefly pulled offline due to national security concerns. Immediately after, … Read the full story at The Verge. ]]>
+
+### Google pulls yet another Pixel AI feature that it hyped at launch
+2026-12-30T06:00:48-05:00 — https://www.theverge.com/tech/1063485/google-pixel-ai-removes-camera-coach-feature
+
+After making its debut on the Pixel 10 last year , Google is now scrapping the Camera Coach feature that's designed to help you take better photos. In an email sent to Pixel users, Google says Camera Coach will be automatically removed from the Camera app on Pixel 10 and Pixel 11 devices on January 31st, 2027. It's the second AI-powered Pixel 10 launch feature to be pulled, following the removal of Daily Hub in September last year , which recommended online content and compiled information around daily weather and your calendar events. While Google withdrew Daily Hub to "enhance its performance," it makes no mention in its email as to why Cam … Read the full story at The Verge. ]]>
+
+### Trump’s strikes on Cuba put key energy shipping routes at risk
+2026-12-29T18:24:45-05:00 — https://www.theverge.com/news/1063453/cuba-us-strikes-energy-gas-shipping-costs
+
+Storage tanks stand in the evening sun at the Golden Pass LNG Terminal in Sabine Pass, TX, on Thursday, April 14, 2022. | Photo: Getty Images The Trump administration's attacks on Cuban military facilities this week suddenly thrust the security of major oil and gas shipping lanes into question. The US is the world's biggest exporter of liquefied natural gas (LNG) used for electricity and heating, and nearly all of it leaves from the Gulf Coast and passes near Cuba. The White House has tried to frame its strikes on Cuba as necessary for "securing the Western Hemisphere" - including the Straits of Florida and Yucat&aacute;n Channel through which 94 percent of LNG pass, according to a map it posted on X Monday. But the safety of those shipping routes didn't become a tangible concern until … Read the full story at The Verge. ]]>
+
+### Meta’s AI chief called humans ‘stupid’ and predicted a post-AI society where humans don’t work
+2026-12-29T17:44:41-05:00 — https://www.theverge.com/ai-artificial-intelligence/1063402/meta-ai-alexandr-wang-recording
+
+Alexandr Wang, chief AI officer of Meta, speaks at the Bloomberg Tech conference in San Francisco on June 4th, 2026. | Photo: Bloomberg via Getty Images Alexandr Wang, Meta's 29-year-old AI chief, told a room of startup founders at a private event this year that the AI his company and others are developing would "obviously" outrun their capabilities at some point, reports The New York Times . In a recording obtained by the paper, he said, "We're such retards. Humans are so stupid. AI is definitely going to be better at building businesses than humans." The quotes have a different tone from the way Meta and Mark Zuckerberg have preferred to portray its AI goals in public . Recently, Zuckerberg wrote about entrepreneurship , for example , saying in his manifesto that "everyone will have powerful … Read the full story at The Verge. ]]>
 
 ### The Beats Powerbeats Pro 2 are $80 off, marking a new low price
 2026-12-29T11:30:00-05:00 — https://www.theverge.com/gadgets/1063007/beats-powerbeats-pro-2-google-nest-thermostat-deal-sale
@@ -89,27 +109,22 @@ Sony may have been using personal data it automatically collects from PlayStatio
 
 Prompt your way through your next PowerPoint. | Image: Anthropic / The Verge Claude's version of Google Docs makes perfect sense. If you spend a lot of time with Claude at work, and I know people who do, then why not have a handy place to build shareable documents right alongside the chatbot? But something slippery nagged at me as I tried using Claude's office suite over the past week: Putting office tools right inside the chatbot charts a direct course to the inevitable slopification of the workplace. The AI office looks innocent enough. On Claude's library tab, you'll find a familiar set of tools: docs, sheets, and slides included. But Microsoft Office (Claude's Version) is a little more malleable than the enter … Read the full story at The Verge. ]]>
 
-### A guide to Congress’ big plans for Big Tech
-2026-12-29T08:00:00-05:00 — https://www.theverge.com/policy/1062287/democrats-congress-tech-policy-ai-data-centers
-
-Democrats talked a big game in the 2026 midterm elections about Big Tech and AI regulation. Come January 3rd, they'll get a chance to put those plans into action. The election was dominated by messaging about accountability and affordability, some of which was connected to fears about AI data centers raising energy rates and tech billionaires exerting undue influence over policymaking. Those narratives shot Democrats into the majority in both chambers of Congress with fairly wide margins, giving them a real shot at passing legislation that makes it to President Donald Trump's desk - whether or not he signs it. "I think voters gave Democrat … Read the full story at The Verge. ]]>
-
-### The movies we couldn’t stop talking about in 2026
-2026-12-29T07:00:00-05:00 — https://www.theverge.com/entertainment/1055966/2026-movies-best-most-important
-
-2026 really brought new meaning to "let's all go to the movies." Sure, there were (as always) IP-driven four-quadrant hits with something for everyone - the feat Hollywood has been trying to achieve since seemingly the silent era - but, more interestingly, people seemed to show up in droves for less expected, often more challenging stuff. You Can See Everything , a two-and-a-half-hour meta documentary, broke $100 million at the box office. Two 20-something directors, Obsession 's Curry Barker (27) and Backrooms ' Kane Parsons (21), made their studio debuts with blockbuster horror films that brought Zoomers to the cinema . Christopher Nolan's Th … Read the full story at The Verge. ]]>
-
-### Anthropic removes Claude feature that silently scanned your devices
-2026-12-29T06:11:29-05:00 — https://www.theverge.com/ai-artificial-intelligence/1063167/anthropic-claude-umber-finch-module-device-scanner
-
-Anthropic has removed an intrusive module from the Claude Desktop app that was used to silently gather information about some users' devices, following backlash that described the inspection feature as "spyware." The undisclosed "Umber Finch" module was uncovered by Chinese developer WildVariable , who found that it performed 153 native system queries about his PC and generated a report containing 136 data fields. Information gathered by the feature included details about hardware specifications, security software, and even user activity. In an updated Claude Support article , Anthropic said the module was a "fraud prevention test" that ran b … Read the full story at The Verge. ]]>
-
-### The Apple Watch Series 12 is back to its best price ahead of the new year
-2026-12-28T12:16:06-05:00 — https://www.theverge.com/gadgets/1062901/apple-watch-series-12-crunchyroll-deal-sale
-
-The Apple Watch Series 12 is on sale in multiple colors and sizes. | Image: The Verge If you didn’t get the Apple Watch you were hoping for this Christmas, you can still treat yourself to one for considerably less ahead of the new year. Right now, Amazon , Best Buy , and Target are once again selling the 42mm, GPS-enabled Apple Watch Series 12 for $299 ($100 off), which is its best price to date. The 46mm version is also on sale for $349 ($100 off) at Amazon , Best Buy , and Target . Apple Watch Series 12 Where to Buy: $399 $299 at Amazon (42mm, GPS) $399 $299 at Best Buy (42mm, GPS) $399 $299.99 at Target (42mm, GPS) If you’re looking to build healthier habits in 2027, Apple’s latest flagship smartwatch offers a number of ways to do so. Along with tracking a wide variety of workouts and providing daily sleep scores, the Series 12 monitors your heart rate more frequently than its predecessor, giving you a better picture of how it fluctuates throughout the day. Its new Readiness app can also help you figure out whether to increase the intensity of your workouts or give your body more time to recover. The watch can even alert you to potential signs of hypertension and sleep apnea, helping you catch health issues you might otherwise overlook. The Series 12 introduces several improvements that make it more useful to use on a daily basis, too. Notably, it now features the S11 chip, which enables Apple’s new AI-powered Audio Intelligence features. The watch can alert you to sounds 
-
 ## Tom's Hardware
+
+### Modder uses two RTX 5090 cards in 'SLI' to nearly top the 3DMark Fire Strike Extreme leaderboards — modded setup leverages a pair of GPUs for a world first
+Wed, 30 Dec 2026 12:00:00 +0000 — https://www.tomshardware.com/pc-components/gpus/modder-uses-two-rtx-5090-cards-in-sli-to-nearly-top-the-3dmark-fire-strike-extreme-leaderboards-modded-setup-leverages-a-pair-of-gpus-for-a-world-first
+
+Gamers active around 2010 might remember all the hubbub about building machines with two GPUs, in setups called SLI or CrossFireX, depending on whether they used Nvidia or AMD graphics cards. Although SLI went away in the RTX 3000 era, multi-GPU rendering pops up on occasion. Hardware enthusiast Madness just posted a tweet saying he employed two RTX 5090s and an SLI mod to "cheese" the 3DMark Time Spy Extreme leaderboards. Madness' scores for that benchmark are 40160 and 38925, respectively, putting his setup in places #3 and #5 of the leaderboard as of this writing. The boards are littered with modded setups, and the current highest score is a configuration with two Blackwell RTX Pro 6000 cards. NVIDIA SLI Has been Unlocked and can be Enabled on RTX50 series GPUs!Thanks to this Unlock I was able to cheese the 3DMARK Timespy Extreme standings and score #3 in the Hall of Fame with Two RTX5090 and 14900kHuge props to the incredible guys in the OC community for making this a reality! You're awesomeLink to the score: 3dm/169325865 December 29, 2026 His efforts sit just behind those of Frenchman Dr. Antoine, who managed to somehow boost his cards' GPU clock to an absurd 7600 MHz, a significant step up from Madness' 6200 MHz. The RTX 5090 results are all from today, too, indicating that whichever mod was used, it's very recent, and Madness didn't reveal it. The bigger question here, though, is what type of mod that was. The last card to support SLI was the RTX 3090 — the only card 
+
+### Residents sue Vantage Data Centers under federal racketeering laws over noisy onsite gas turbines — 59-page complaint alleges firm hid 40+ diesel generators and eight gas turbines
+Wed, 30 Dec 2026 11:30:00 +0000 — https://www.tomshardware.com/tech-industry/data-centers/residents-of-virginia-suburb-sue-vantage-data-centers-for-noisy-gas-turbines-plaintiffs-invoke-federal-rico-laws-claim-pattern-of-deception
+
+Following OpenAI and Georgia county leaders being hit with a RICO lawsuit, another data center is facing a potential class-action case that invokes the same statute. According to the 59-page complaint filed in a Virginia federal court, Vantage’s VA2 data center campus in Sterling, located in Virginia's Loudoun County, has been generating so much noise that several residents can no longer enjoy living in their homes. It has gotten to the point that some residents have started blocking their windows with mattresses or installing Plexiglass sheets just to attenuate the sound invading their homes. “You just hear this noise, it’s just like, you just want to curse, you know, it’s that bad,” one of the residents was quoted as saying in the complaint. But more than the noise that the site generated, the plaintiffs are making a case for a RICO claim due to Vantage’s alleged pattern of deception when it was applying for the data center’s permit. The plaintiffs claim that Dominion Energy had been warning the developer that it could not connect the site to the grid for years, and that by August 2022, Vantage knew or should have known that it needed onsite power if it wanted to hit its planned operational target date. Despite that, it told the county’s Department of Planning and Zoning that a nearby substation would serve the project and told community members that it would run on grid power. In October 2022, the company revised its submitted plans to Loudoun’s Department of Building and 
+
+### Hackers steal 'copies of code' for Google's Gemini 4 Hydrogen and Carbon models — company files SEC Form 8K warning of a 'material cybersecurity incident'
+Wed, 30 Dec 2026 11:00:00 +0000 — https://www.tomshardware.com/tech-industry/cyber-security/google-reports-that-hackers-got-their-hands-on-copies-of-code-related-to-its-latest-gemini-4-models-company-stops-short-of-saying-that-crucial-model-weights-were-stolen
+
+Google reports that a hacker has made off with "copies of code" related to its Gemini 4 Hydrogen and Gemini 4 Carbon AI models. The company says "an employee credential" was used to gain access to a testing environment where that valuable information was being stored. Google says it's blocked the cybercriminals' access to the test environment, and that its public AI model weights and customer data are unaffected. Google also says that it sees no signs the attackers accessed any of its other models, including "unreleased, next-generation" ones. Going off the company's disclosure, it's a bit difficult to gauge just how severe this exfiltration incident is. The company's use of "copies of code" in this context would seem to explicitly rule out the theft of model weights, which are the crown jewel for anybody who might want to perform inference with a model or fine-tune it outside of the bounds of Google's data centers. The distinction regarding what exactly has been taken is important, because the affected models are just a few weeks old . Weights for Gemini 4 Carbon, released late in October, could potentially give a bad actor unfettered access to Google's "most capable reasoning model, built for complex software engineering, mathematical and scientific problem solving." It could be a powerful weapon in a threat actor's arsenal. An unnamed cybersecurity expert, in a statement to Reuters , explained that the stolen information could be the "inferencing stack or surrounding syste
 
 ### Elon Musk denies that SpaceXSI gets discounts from Nvidia on AI hardware — ‘We’re paying the same price as everyone else’, says CEO, but doesn't address other possible perks
 Tue, 29 Dec 2026 20:49:42 +0000 — https://www.tomshardware.com/tech-industry/data-centers/elon-musk-denies-that-spacexsi-gets-discounts-from-nvidia-on-ai-hardware-were-paying-the-same-price-as-everyone-else-says-ceo-but-doesnt-address-other-possible-perks
@@ -156,22 +171,32 @@ Tue, 29 Dec 2026 15:03:14 +0000 — https://www.tomshardware.com/pc-components/s
 
 Kioxia builds reliable drives without a lot of fanfare and, frankly, that’s the way we like it. The Exceria G3 is an efficient, cool-running drive that performs at or above PCIe 4.0 levels without too much complaint. It’s particularly good in PCMark, which reflects general, everyday application performance, too. It is still a QLC drive, though, so you have to contend with slow writes if you get outside the cache. We have nothing but good things to say about the hardware on this one, although Kioxia seems to have, as usual, tuned the firmware to suit its aims. In this and other cases, that usually means opting for a more reliable, and often more consistent, user experience. We’re perfectly fine with the trade-offs if you can find the drive at a good price. If it’s in a sea of drives and especially if you’re gunning for a PCIe 4.0 system solution, it’s probably not the best in most cases. That said, it’s quite nice for a laptop system or as a secondary drive, regardless of anything else, if that’s what you need. Kioxia Exceria G3 Specifications Product 4TB Pricing N/A Form Factor M.2 2280 (Single-sided) Interface / Protocol PCIe 5.0 x4 / NVMe 2.0 Controller Phison E31T DRAM N/A (HMB) Memory Kioxia 218-Layer QLC (BiCS8) Sequential Read 10,000 MB/s Sequential Write 9,600 MB/s Random Read 1,450K Random Write 1,450K Security N/A Endurance (TBW) 2,400TB Part Number LVC10Z004TG8 Height 2.38 mm Warranty 5-Year The Kioxia Exceria G3 has a pretty standard capacity range, covering 1TB, 2
 
-### Hobbyists run neural networks and DOOM inside 1985's Super Mario Bros. game
-Tue, 29 Dec 2026 14:46:22 +0000 — https://www.tomshardware.com/software/programming/hobbyists-run-neural-networks-and-doom-inside-1985s-super-mario-bros-game-controller-only-memory-exploit-injects-code-right-into-nes-ram
-
-On Christmas Day, software engineer Mikola Lysenko shared a 3,416-frame tool-assisted speedrun (TAS) of the original Super Mario Bros. that completed the game in 56.839 seconds by injecting 6502 instructions into RAM, modifying the game using only controller inputs. His technique, which leverages ratnes , a custom NES emulator built on Anthropic's Rattle programming language, provides a new method of arbitrary code execution (ACE) in the classic NES game. Hobbyists are now using the same technique to run DOOM and play clips of You Can See Everything inside Super Mario Bros. But a Ph.D. student named William Echols took things a step further, building a tiny neural network that can run inside the game and beat the first level autonomously. The neural network isn't a chatbot. Instead, it's a super-lightweight quantized 4-input perceptron, effectively a simple artificial neuron that uses math to make yes-no decisions. Echols used Gemini 4 Neon to design a series of controller inputs that insert the neural net into the game after triggering ACE through a memory corruption exploit. Other recent examples of ACE in Super Mario Bros. exploit this memory corruption bug, which Mikola Lysenko uncovered while trying to mathematically prove the lower bound on Mario speedruns . Super Mario Bros can play itself using a neural network inserted with an arbitrary code execution bug.Inspired by @MikolaLysenko's speedrun, and made with Gemini 4 Neon. https://t.co/xqjFFjetYv pic.twitter.com/q9l19
-
-### Silicon Power’s 4TB PCIe 4.0 SSD is now less than $0.12 cents per GB – at almost $100 off, it’s one of the best deals available for a 4TB PCIe 4.0 M.2 SSD
-Tue, 29 Dec 2026 14:45:46 +0000 — https://www.tomshardware.com/pc-components/silicon-powers-4tb-pcie-4-0-ssd-is-now-less-than-usd0-12-cents-per-gb-at-almost-usd100-off-its-one-of-the-best-deals-available-for-a-4tb-pcie-4-0-m-2-ssd
-
-With Black Friday and Cyber Monday long gone, the excellent deals we found then are few and far between. However, Newegg has a great deal on the Silicon Power 4TB UD90 PCIe 4.0 NVMe SSD. For only $459, or 11.5 cents /GB, a savings of almost $100 (17% off), you can get your hands on the 4TB UD90 and expand your storage in a major way. In fact, this is one of the least expensive PCIe 4.0 4TB drives around at the time of this writing. We also had a chance to review the 1TB UD90 when it was released (2022), and loved the budget PCIe 4.0 SSD. It actually made our best SSD list at the time. The review said performance was good all-around, competitive with similar drives and more than enough for the average user. It is also power-efficient and offers a standard 5-year warranty. Check out this deal at Newegg The drive uses a Phison E21T controller, which was common on budget-class PCIe 4.0 drives at the time. It’s a DRAM-less controller (supports HMB) that uses 176-layer QLC flash (4 chips @ 8TBit). The drive supports up to 5,000 MB/s reads and 4,800 MB/s writes. It also supports SLC caching to help improve short reads and writes. Note that newer revisions use a different controller and NAND, but this looks like the older version based on the part number (performance didn't change, though TBW dropped quite a bit on the newer parts). You can see our 1TB UD90 benchmarks below (4TB is typically a bit faster). 4TB UD90: was $559.79 now $459.99 Expand your storage to the Silicon Power UD9
-
-### Big Tech offers up to $295,000 a year salaries for community managers to win over residents near data centers
-Tue, 29 Dec 2026 14:15:49 +0000 — https://www.tomshardware.com/tech-industry/data-centers/big-tech-offers-up-to-usd295-000-a-year-salaries-for-community-managers-to-win-over-residents-near-data-centers-anthropic-openai-and-meta-ramp-up-local-outreach-amid-over-500-bans-and-moratoriums
-
-Leading AI tech companies are willing to spend hundreds of thousands of dollars to hire community managers to build rapport and trust with the communities around their data centers. According to Business Insider , some of the companies offering these kinds of high-paying local positions include Amazon, Anthropic, Google, Meta, and OpenAI. SpaceX also posted a comparable position but removed the listing in early December. These companies are offering relatively large pay packages to successful applicants. Anthropic is willing to pay as much as $295,000 annually for a Community Engagement Manager, Data Centers (Indiana & Kentucky), while OpenAI lists compensation of $251,000 plus equity for Community Engagement Lead, Southeast. Meta is looking for a Data Center Content Manager with a top offer of $232,000 per year plus bonus, equity, and benefits; Google Careers also lists Community Development Manager, Google Data Centers, with a compensation of up to $230,000, plus a 15% bonus target, equity, and benefits. Microsoft’s and Amazon’s offers are on the lower end of the spectrum, with the former listing a $188,000 (EUR 176,200) annual salary for a Senior Community Affairs Manager, while the latter is looking for a Community Engagement Manager and is offering up to $175,000 annually. While each of these positions has its unique responsibilities, they generally focus on the same thing — building and maintaining relationships with local communities, particularly their leaders, around
-
 ## Phoronix
+
+### Linux 7.5 Shows Up To 4.2x Improvement From Scalability Enhancements For Dentry Refcounts
+Wed, 30 Dec 2026 06:56:18 -0500 — https://www.phoronix.com/news/Linux-7.5-Dentry-Refcounts
+
+Merged on Tuesday were some late patches for the Linux 7.5 merge window but were still honored by Linus Torvalds as they contain a nice improvement to some core kernel code. As Torvalds noted, "I really like these patches, so I'm merging it asap." I like them too as another nice performance win for Linux 7.5...
+
+### Niri 26.12 Scrollable-Tiling Wayland Compositor Ships Latest Features
+Wed, 30 Dec 2026 06:37:08 -0500 — https://www.phoronix.com/news/Niri-26.12-Released
+
+Niri 26.12 released on Tuesday as the newest feature release for this scrollable-tiling Wayland compositor with its newest features for capping off 2026...
+
+### NVIDIA Develops Open-Source VA-API Driver Built Atop Vulkan Video
+Wed, 30 Dec 2026 06:11:44 -0500 — https://www.phoronix.com/news/NVIDIA-VA-API-On-Vulkan
+
+As an interesting open-source holiday present from NVIDIA, they developed a Video Acceleration API (VA-API) implementation built atop the Vulkan Video interfaces...
+
+### Ceph Seeing As Much As 5x Read Bandwidth Improvement In Linux 7.5
+Wed, 30 Dec 2026 05:57:32 -0500 — https://www.phoronix.com/news/Linux-7.5-Ceph
+
+Ceph is seeing some nice improvements in the performance department to round out 2026 with code now merged for Linux 7.5...
+
+### ReactOS Ends 2026 With Big Improvement Toward Booting On Modern Hardware & Driver Fixes
+Tue, 29 Dec 2026 19:45:43 -0500 — https://www.phoronix.com/news/ReactOS-2026-Arbiter
+
+The ReactOS project for providing an open-source operating system with Windows software/driver binary compatibility had a pretty successful 2026. This year ReactOS saw SMP progress, initial USB 3.0 support, install and usage on its NTFS driver, a big update to its DirectX stack, and onto running more games and applications like Half-Life 2. In one of the final big merges of 2026, ReactOS saw some significant work land for enhancing its ability to boot on modern hardware and fixing various driver issues...
 
 ### NVIDIA RTX 50 vs. AMD RX 9000 vs. Intel Arc B-Series Linux Performance For EOY2026
 Tue, 29 Dec 2026 10:00:49 -0500 — https://www.phoronix.com/review/linux-graphics-eoy2026
@@ -208,32 +233,32 @@ Mon, 28 Dec 2026 20:47:58 -0500 — https://www.phoronix.com/news/Linux-7.5-USB
 
 Along with the unusual staging pull request for Linux 7.5 given its uncertainty moving forward, Greg Kroah-Hartman also today submitted all of the USB/Thunderbolt updates for this next version of the Linux kernel...
 
-### Linux Staging Area's Future Unknown With Running Out Of Low-Hanging Fruit
-Mon, 28 Dec 2026 15:15:06 -0500 — https://www.phoronix.com/news/Linux-7.5-Staging
-
-The Linux kernel's staging area with the drivers/staging/ directory has long been where drivers still being reworked and cleaned-up live until being ready to being promoted to the appropriate Linux kernel subsystem. Or in some instances, live in staging until ultimately being removed for lack of development activity. But the Linux kernel staging area has begun running out of "low-hanging fruit" that now calls into question the future of the staging area...
-
-### Linux Performance Very Competitive To macOS On Apple M6 With Aurora Silicon
-Mon, 28 Dec 2026 11:51:43 -0500 — https://www.phoronix.com/review/apple-m6-macos-linux
-
-Released last week was the Aurora Silicon Beta with Apple M1 to M6 coverage as quite an AI engineering feat. While Asahi Linux is only supporting M3 and older and Gravity Linux rolled out M4 support earlier in December, the Aurora Silicon Linux distribution is in beta with not only M4 but also M5 and M6 Apple hardware support. Last week I provided a look at running Aurora Silicon on the Apple M6 Mac Mini while in this article are our first benchmarks of the Apple M6 on Linux.
-
-### OpenSSH 10.7 Released, More Frequent Releases Expected Due To AI Security Reports
-Mon, 28 Dec 2026 09:01:48 -0500 — https://www.phoronix.com/news/OpenSSH-10.7-Released
-
-OpenSSH 10.7 is out today as the newest version of the widely-used SSH client/server code. OpenSSH 10.7 follows a surge in recent AI security bug reports. This increase in security tickets is also leading to more OpenSSH releases expected at least in the near-term...
-
-### The Many Great Graphics Driver Additions In Linux 7.5 From RDNA5 To Crescent Island
-Mon, 28 Dec 2026 08:24:40 -0500 — https://www.phoronix.com/news/Linux-7.5-DRM-Graphics
-
-The Linux 7.5 DRM changes were merged last week and as usual the Direct Rendering Manager updates for the kernel graphics drivers and AI/NPU hardware are quite heavy...
-
-### Microsoft Engineer Nearly Halves Linux s SMP Init Time With 3 Lines Of Code
-Mon, 28 Dec 2026 08:05:59 -0500 — https://www.phoronix.com/news/Linux-Init-SMP-Half-Microsoft
-
-A few days ago I wrote about a Microsoft engineer optimizing the Linux boot process for many-core systems. That yielded some nice speed-ups for the smp_init() time for the kernel function bringing up secondary CPU cores during the system boot process. Another recently merged patch is nearly halving that SMP init time, again thanks to Microsoft...
-
 ## The Register
+
+### MariaDB welcomes AI-assisted contributions, but wants humans accountable
+Wed, 30 Dec 2026 11:59:00 +0000 — https://www.theregister.com/databases/2026/12/30/mariadb-welcomes-ai-assisted-contributions-but-wants-humans-accountable/5317036
+
+Where there was once code, now there is AI – and AI code, not all of it good. It's true in open source software as much as the proprietary stuff. According to a Linux Foundation survey in October, the time-saving upside to AI-assisted coding is winning back hours of work, but it also offers maintainers piles more substandard code. Open source communities are battling to respond. Among them is the MariaDB Foundation, the nonprofit custodian of the database system forked from MySQL in 2009. Speaking to The Register this month, CEO Anna Widenius said the advent of AI has boosted developer involvement. "We have never seen as many external contributions – from outside the Foundation or the PLC – as we have in the past year," says Widenius. "It is the combination of AI – because people write code more – but also our work with the community and hackathons that we are running and generally having more activity around engaging more contributions into the service." The new governance policy sets out a number of common-sense but important principles: stand behind your code, check its provenance, and so on. The Foundation is also working to make its contribution review process more transparent. "There was our collaboration track with the commercial companies, where they basically provide a certain amount of engineering resources to do in-depth reviews of everything that is being submitted to us," says Widenius. "On the coordination side, we have a team that does first-level review and re
+
+### Freenet, a decentralized web alternative, goes 1.0 without flagship privacy guarantee
+Wed, 30 Dec 2026 10:41:00 +0000 — https://www.theregister.com/networks/2026/12/30/freenet-a-decentralized-web-alternative-goes-10-without-flagship-privacy-guarantee/5318588
+
+Twenty-seven years after development began, Freenet 1.0 was released on Christmas Day, marking a backward-compatibility milestone after a year of live testing. An alternative to the World Wide Web, Freenet is a peer-to-peer network in which each peer, or user’s computer, serves as a node to ferry traffic to its destination. No web servers required. Freenet version 1.0 has a design far different from what was originally envisioned, even as it remains a decentralized alternative to the web. Privacy seekers may want to check out Hyphanet — built from the old Freenet code — instead. A directory built on Freenet called Atlas contains over 180 Freenet apps and sites. Thus far, people have uploaded chat apps, games, blogging sites, search consoles, and other apps into this alternative virtual universe. What it lacks is built-in anonymity for its users, which graybeards will remember as one of the chief features the project originally promised. “We still consider anonymity important, but we've changed our approach to it,” wrote Freenet founder Ian Clarke in an email to The Register . “Strong anonymity comes with significant tradeoffs in latency and bandwidth, particularly for the real-time applications the new Freenet supports.” Real-time apps killed the anonymity Clarke started the Freenet project at the University of Edinburgh in 1999. A foundational 2001 paper [PDF] co-written by Clarke and others described the architecture as “an adaptive peer-to-peer network application that per
+
+### Many are queued, few are chosen in the scrap for public supercomputer time
+Wed, 30 Dec 2026 09:26:00 +0000 — https://www.theregister.com/hpc/2026/12/30/many-are-queued-few-are-chosen-in-the-scrap-for-public-supercomputer-time/5312374
+
+Public supercomputers have a problem that has little to do with floating-point arithmetic: more people want to use them than there are computing hours to go around. University researchers want to simulate everything from molecules to the universe. Manufacturers need to test designs they cannot easily build. AI startups want access to GPUs they could not otherwise afford. Governments paying for the machines would also like some scientific discoveries and economic returns for their money. The tension is visible at Oak Ridge's Leadership Computing Facility, where CTO Scott Atchley says requests for Frontier run three to five times higher than available capacity. The European Union and the UK have their own schemes for dividing publicly backed AI compute between research and industry. So when scientists and businesses both have a good case for access, who gets the GPUs? And what does the public get in exchange? The queue is longer than the machine Publicly funded computing sounds like an open door. In practice, there are different queues, and the rules depend on which one you join. At Oak Ridge, 60 percent of Frontier's traditional computing allocation goes through INCITE, a peer-reviewed scheme for large scientific projects. Another 30 percent goes through the ASCR Leadership Computing Challenge, which supports US Department of Energy priorities. The remaining 10 percent is reserved for smaller, director-approved projects, including work to get applications ready for larger runs
+
+### Google cries thief as attacker steals code from two AI models
+Tue, 29 Dec 2026 23:24:30 +0000 — https://www.theregister.com/cyber-crime/2026/12/29/google-cries-thief-as-attacker-steals-code-from-two-ai-models/5318581
+
+Google said in a government filing on Tuesday that an unidentified attacker broke into a cloud testing environment and obtained copies of code from two of its proprietary AI models, Gemini 4 Hydrogen and Carbon. This is a particularly embarrassing gaffe as, like most proprietary software companies, the Chocolate Factory jealously guards the source code for its most important commercial products, even as it makes open source contributions where advantageous to do so. Indeed, the transformer architecture that sparked the current AI boom was first described in a paper by Google researchers in 2017, and the company released some early versions of code used to train LLMs under open source licenses. Google also has its own open-weight model family, Gemma. But these are two of its most advanced models meant to compete with the latest from frontier labs Anthropic and OpenAI. Google unveiled Carbon in late October, whereupon it scored top marks in several benchmarks. In a touching bit of irony, the company boasted of Carbon's "state-of-the-art" capabilities in cybersecurity, as well as its ability to succeed in long-running tasks. Hydrogen followed two weeks later, with a focus on "rapid execution across diverse agentic workflows." The SEC filing said the intrusion occurred over Christmas Eve and Day, and that the attacker got in by exploiting a "vulnerability involving an employee credential." The company's security gurus blocked the attacker's access to the test environment, and Goo
+
+### AI-free Haiku OS seeing lots of AI-related activity
+Tue, 29 Dec 2026 19:58:57 +0000 — https://www.theregister.com/os-platforms/2026/12/29/ai-free-haiku-os-seeing-lots-of-ai-related-activity/5318553
+
+The Haiku Project, which aims to recreate the magic of BeOS in an open source operating system, explicitly bans LLM-generated contributions, but even so, a bug’s a bug, whatever found it. What’s new, though, is a whole family of forks which are embracing LLM-driven enhancements. Whether you’re pro or anti, there are goodies to try. The Haiku Project’s November activity report mentions lots of small improvements in recent weeks, and says that more is to come in the December report. One that sounds especially promising is that the team is actively working on ports for Arm64, RISC-V and SPARC, and the Raspberry Pi 4 is getting close to running: the kernel now starts successfully, but can’t mount the boot device so it stops there. The report says that the project is seeing an influx of bugs found with bots: Also worth noting is that there are now a lot of changes appearing in Haiku that are due to developers noticing problems being fixed (or 'fixed', i.e. incorrectly, in many cases) in the pro-LLM forks of Haiku. While Haiku does not accept any LLM-generated code and all changes are thus hand-written, a bug is a bug no matter how it’s discovered, so we consider this 'fair game'. When we last looked at Haiku beta 6 in September , we mentioned one "unofficial" port, called Tabby-PPC , developed by Sean Malseed, AKA YouTuber "ActionRetro" with the Claude LLM. This is an out-of-tree build of the OS that runs on G3 and G4 Power Mac hardware. There was also an unofficial Arm64 variant,
 
 ### HPE boss says there's no AI bubble, just a possible shortage of bottomless money
 Tue, 29 Dec 2026 14:47:00 +0000 — https://www.theregister.com/ai-and-ml/2026/12/29/hpe-boss-says-theres-no-ai-bubble-just-a-possible-shortage-of-bottomless-money/5317461
@@ -270,17 +295,37 @@ Mon, 28 Dec 2026 14:01:00 +0000 — https://www.theregister.com/security/2026/12
 
 Launched in July 2026, ARTEX has only recently come onto the radar. As of December 2026, the offensive framework and cousins like CAIRN, CyberStrikeAI, HexStrike AI, and PentAGI have struck fear into the hearts of defenders everywhere with their ability to find and exploit vulns with minimal human involvement. This month alone, we saw digital intruders use ARTEX and other tools to run lightning-fast, automated attack chains against thousands of internet-facing Microsoft IIS servers , planting web shells on more than 80 US government servers, stealing credentials and other secrets from enterprises, and deploying ransomware and other malware across the globe. “We're in a period of SI-enabled attacks right now, with minimal human involvement, and ARTEX certainly being the most popular,” Michael Machtinger, deputy assistant director in the FBI's Cyber Division, told The Register . The FBI and the rest of the US federal government have been directed by President Trump to call the tech “super intelligence” and “SI” instead of artificial intelligence and AI. “We had been in a transition space where, a couple years ago, we saw malicious cyber actors, be they nation-state or criminal actors, using SI in the way that the rest of the population uses it: to help them write things, to help research things,” Machtinger said. Then, in September 2025, law enforcement and the rest of the world got a “preview of what was to come,” he added. This is when Anthropic detected a Chinese state-spons
 
-### Airbus files 10-year flight plan to herd 100+ SAP systems into the cloud
-Mon, 28 Dec 2026 11:42:00 +0000 — https://www.theregister.com/databases/2026/12/28/airbus-files-10-year-flight-plan-to-herd-100-sap-systems-into-the-cloud/5315361
-
-Airbus has started a decade-long "journey" to consolidate its patchwork of SAP installations by moving to S/4HANA and the ERP vendor’s sovereign public cloud. “Today we are running more than 100 [SAP] environments in production,” said Catherin Jestin, Airbus executive vice president of digital. She said that along with SAP “we have built together a convergence plan that is bringing us back to around 30 applications.” The program has two components: the switch to S/4HANA, and a migration to a sovereign cloud that SAP is currently building in Waldorf, Germany. “ So we will move our environment there to have an integrated service from the software to the infrastructure, including cybersecurity, including upgrade. We have started that journey, but again, it will be a 10 year journey… we started in July." HR is the first department within Airbus scheduled to move to SAP’s sovereign cloud, Jestin confirmed. Airbus currently uses multiple versions of SAP, customized to suit its business processes. Last year, Jestin told us she doubted many CIOs would have completed their S/4HANA migrations by 2030 , and said Airbus intended to stop tailoring the software because doing so makes upgrades more complex. Running software in the public cloud removes technical complexity, but customers cannot carry their customizations across. Many SAP customers still run ECC 6, for which mainstream support ends at the close of next year. After that, they must pay a premium for extended support, which runs
-
-### What evil lurks in the hearts of LLMs? AI forensics is on the case
-Mon, 28 Dec 2026 08:24:00 +0000 — https://www.theregister.com/columnists/2026/12/28/what-evil-lurks-in-the-hearts-of-llms-ai-forensics-is-on-the-case/5316953
-
-Any sufficiently advanced technology is indistinguishable from magic, and never leave your AI in charge of life support and the pod bay doors. Two ineluctable 20th-century truths from the Arthurian legend himself that have only become more potent in the 21st. The M in LLM might as well stand for magic. Nobody completely understands how the damn things work, which is slightly concerning for two reasons – they sometimes don't work, and they are being left in charge of the life support of modern commerce, data, code, and infrastructure. Using powerful technology you don't understand has potentially existential consequences, as evidenced by the environmental consequences of that earlier industrial revolution. AI researchers know this and are gratifyingly public about the problem. Better yet, a branch of forensic investigation into LLMs' generative processes has grown up alongside the model making. Known by the frankly ugly phrase "mechanistic interpretability," this research field has started making significant advances lately. It's yet to hit mainstream awareness – it will – but the speed at which it is developing and its potential to divest LLMs of their mysteries make it a good contender for one of the most important areas of research in 2026 . It's also very hard. With billions of parameters and an internal logic evolved from training rather than design, there's no immediate pattern to investigate. The models are intrinsically perplexing. It's relatively easy to identify neur
-
 ## Engadget
+
+### Trump's paid access to Truth Social posts could be unconstitutional, judge says
+Wed, 30 Dec 2026 10:49:52 +0000 — https://www.engadget.com/2359775/truth-social-federal-court-ruling-likely-violates-constitution/
+
+Trump may not be able to sell early access to his Truth Social posts for much longer.
+
+### How to block any website on Chrome
+Wed, 30 Dec 2026 01:00:00 +0000 — https://www.engadget.com/2355973/how-to-block-websites-on-chrome/
+
+The internet can be dangerous, and sometimes the only way to keep the threat at bay is to block certain sites outright. Here's how to do that in Chrome.
+
+### The reason why some USB ports are white
+Wed, 30 Dec 2026 00:00:00 +0000 — https://www.engadget.com/2354142/reason-why-usb-ports-white/
+
+Older USB hardware plays by different rules, and one clue on its connector reveals that. Learn to read the sign, where it misleads and how to confirm the rest.
+
+### What Apple's iCloud link checks could mean for your security
+Tue, 29 Dec 2026 23:00:00 +0000 — https://www.engadget.com/2352889/what-apple-icloud-link-checks-mean/
+
+Apple will scan public iCloud links for harmful content starting with iOS 27.3. Here's what gets checked, and what it means for your privacy.
+
+### Meta AI chief says 'humans are so stupid' in leaked comments
+Tue, 29 Dec 2026 22:49:58 +0000 — https://www.engadget.com/2359570/meta-ai-chief-says-humans-are-so-stupid-in-leaked-comments/
+
+He also described the company's previous AI work as a "s**t show."
+
+### How long is a new Samsung Galaxy phone actually supposed to last?
+Tue, 29 Dec 2026 21:00:00 +0000 — https://www.engadget.com/2355966/how-long-should-samsung-galaxy-phone-last/
+
+Before you buy a Samsung Galaxy phone, take a look at what the expected lifespan actually is, factoring in both software updates and hardware durability.
 
 ### These 5 MacBook Pro settings can help boost your productivity
 Tue, 29 Dec 2026 19:00:00 +0000 — https://www.engadget.com/2355965/macbook-pro-settings-help-boost-productivity/
@@ -312,42 +357,22 @@ Tue, 29 Dec 2026 17:15:00 +0000 — https://www.engadget.com/2355260/what-is-con
 
 If you're in the market for a new CPU and want something more mid-range than high-end, you can identify a good option by checking these specs.
 
-### Polymega Remix Review: Retro console emulation made easy
-Tue, 29 Dec 2026 17:00:00 +0000 — https://www.engadget.com/2358912/polymega-remix-review/
-
-Polymega's latest system isn't a console, but it makes playing your old games easy, and potentially even legal, if you play by the rules.
-
-### Here's the real reason why Apple CarPlay cuts out in some areas
-Tue, 29 Dec 2026 16:45:00 +0000 — https://www.engadget.com/2354861/why-apple-carplay-disconnects-in-some-areas/
-
-As annoying as it is when wireless Apple CarPlay suddenly disconnects, it isn't without explanation. Several culprits can cause disruption.
-
-### Anthropic removes device fingerprinting code from Claude apps following public backlash
-Tue, 29 Dec 2026 16:40:41 +0000 — https://www.engadget.com/2358950/anthropic-removes-device-fingerprinting-code-from-claude-apps/
-
-The company says fewer than 10 percent of Claude Desktop users on personal plans were enrolled in the test.
-
-### New LG Gram Pro laptops just dropped ahead of CES 2027
-Tue, 29 Dec 2026 16:21:06 +0000 — https://www.engadget.com/2358915/lg-just-unveiled-several/
-
-Babe wake up!
-
-### What is the difference between a serial port and a parallel port?
-Tue, 29 Dec 2026 16:15:00 +0000 — https://www.engadget.com/2354740/serial-port-vs-parallel-port-differences/
-
-Both serial and parallel ports were common in the early days of personal computing, but one of them has since evolved and remains in use today.
-
-### Google says a hacker stole code from two of its Gemini AI models
-Tue, 29 Dec 2026 16:10:24 +0000 — https://www.engadget.com/2358887/google-says-a-hacker-stole-code-from-two-of-its-gemini-ai-models/
-
-It's unclear exactly what the attacker obtained.
-
 ## TechCrunch
+
+### Meta has been selling a sunny story about AI, but in private, its chief AI officer painted a different picture
+Wed, 30 Dec 2026 00:02:26 +0000 — https://techcrunch.com/2026/12/29/meta-has-been-selling-a-sunny-story-about-ai-but-in-private-its-chief-ai-officer-painted-a-different-picture/
+
+If you think anything is private anymore, ask Alexandr Wang how his day is going.
+
+### We dug, we pestered, we published: our favorite scoops of 2026
+Tue, 29 Dec 2026 23:23:56 +0000 — https://techcrunch.com/2026/12/29/we-dug-we-pestered-we-published-our-favorite-scoops-of-2026/
+
+Below is a list of some of our favorites that covered cybersecurity and defense, AI, EVs and autonomous vehicles, venture capital, and climate tech.
 
 ### XPeng CEO says humanoid robots could become more profitable than its cars
 Tue, 29 Dec 2026 20:15:00 +0000 — https://techcrunch.com/2026/12/29/xpeng-ceo-says-humanoid-robots-could-become-more-profitable-than-its-cars/
 
-XPeng founder and CEO Xiaopeng He told TechCrunch that he expects the company’s humanoid robotics business to generate more profit than its automotive business within three to four years.
+XPeng founder and CEO He Xiaopeng told TechCrunch that he expects the company’s humanoid robotics business to generate more profit than its automotive business within three to four years.
 
 ### SpaceX made Future Ventures investors a lot of money. Now they want more.
 Tue, 29 Dec 2026 19:44:30 +0000 — https://techcrunch.com/2026/12/29/spacex-made-future-ventures-investors-a-lot-of-money-now-they-want-more/
@@ -393,14 +418,4 @@ Perplexity offers a way to accurately measure the capabilities of frontier AI mo
 Mon, 28 Dec 2026 21:24:37 +0000 — https://techcrunch.com/2026/12/28/megaspeed-now-faces-criminal-charges-in-singapore/
 
 Singapore has charged Megaspeed, the company tied to the Nvidia scandal, over the alleged illegal transfer of about $162 million in servers containing Nvidia chips. The case is separate from the U.S. export investigation, and the company is due back in court in late February.
-
-### When OpenAI ships your roadmap: 5 lessons for AI founders in 2027
-Mon, 28 Dec 2026 20:33:01 +0000 — https://techcrunch.com/2026/12/28/when-openai-ships-your-roadmap-5-lessons-for-ai-founders-in-2027/
-
-As OpenAI and Anthropic expand into new markets, a venture capitalist and two tech executives share five lessons for AI startup founders looking to stay competitive and succeed in 2027.
-
-### Talk softly and carry a smart ring? Six dictation gadgets for the new year
-Mon, 28 Dec 2026 19:41:10 +0000 — https://techcrunch.com/2026/12/28/talk-softly-and-carry-a-smart-ring-six-dictation-gadgets-for-the-new-year/
-
-Dictation gadgets are coming in different form factors, like rings, keypads, and earbuds.
 

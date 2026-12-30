@@ -1,172 +1,177 @@
-# Film & TV — harvested 2026-12-29T20:57:23.970Z
+# Film & TV — harvested 2026-12-30T12:16:45.682Z
 
 ## Variety
 
-### Emily in Paris Ratings: Final Season Dominates Netflix Top 10 in Christmas Week Debut
-Tue, 29 Dec 2026 20:15:10 +0000 — https://variety.com/2026/tv/news/emily-in-paris-ratings-final-season-netflix-top-10-1236985597/
+### Timothée Chalamet Says People Are Yearning for Great Movies Made Real, in Promotional Behind-the-Scenes Video for Dune: Part Three (EXCLUSIVE)
+Wed, 30 Dec 2026 10:16:36 +0000 — https://variety.com/2026/film/global/timothee-chalamet-dune-part-three-behind-the-scenes-video-1236985448/
 
-The sixth and final season of Emily in Paris made a strong debut in the Netflix Top 10. Season 6 of the popular show scored the number one position in the English language TV chart for the week of Dec. 21 with 12.7 million views. Netflix defines a view as total hours viewed divided by [ ]
+“People are yearning for great movies made real,” says Timothée Chalamet in a promotional behind-the-scenes video for “Dune: Part Three,” a comment reminiscent of the actor’s recent rant against artificial intelligence as he closed out his latest “Saturday Night Live” hosting gig. Chalamet, who returns as the warrior prince and chosen one Paul Atreides in [ ]
 
-### SiriusXM’s Annual Toast to the Hosts Brunch, in Partnership With Variety, to Celebrate Podcasting’s Biggest Names During Golden Globes Weekend
-Tue, 29 Dec 2026 19:46:52 +0000 — https://variety.com/2026/biz/news/siriusxm-annual-toast-to-the-hosts-podcasting-brunch-1236985396/
+### Dune: Part Three to Open in China on Schedule Despite Dalai Lama Row
+Wed, 30 Dec 2026 08:32:28 +0000 — https://variety.com/2026/film/news/dune-part-three-china-release-dalai-lama-1236985946/
 
-In partnership with Variety, SiriusXM will host its second annual Toast to the Hosts brunch celebrating some of the biggest names in podcasting on Jan. 9 in Los Angeles. The intimate, invite-only gathering will kick off Golden Globes weekend. The event will recognize the talent and creativity driving the podcast medium forward. For the second [ ]
+Dune: Part Three will open in mainland China on Dec. 31 as planned, an official notice has confirmed, ending nearly two weeks of uncertainty after advance screenings and the film s Beijing premiere were canceled amid a row over costume designer Jacqueline West s remarks linking star Timothee Chalamet s robes to the Dalai Lama. The notice, issued [ ]
 
-### Mazzy Star Founding Member Suki Ewers Dies at 66
-Tue, 29 Dec 2026 19:02:16 +0000 — https://variety.com/2026/music/obituaries-people-news/suki-ewers-dead-mazzy-star-1236985554/
+### Göteborg Festival Unveils First International Documentary Competition, Featuring ‘Hazara Town,’ ‘Father’s House,’ ‘Ashland’
+Wed, 30 Dec 2026 08:00:03 +0000 — https://variety.com/2026/film/global/goteborg-festival-international-documentary-competition-1236985937/
 
-Suki Ewers, one of the founding members of Mazzy Star, the dream-pop group best known for the song Fade Into You, died Sunday at 66. The death was announced on the band s Facebook account Monday, with no cause of death given. We have lost a true artist, the statement said of Ewers, who played keyboards, [ ]
+Three doc features that have sparked glowing reviews – Khadim Dai’s “Hazara Town,” Andreas Koefoed and Eva Mulvad’s “Father’s House” and American Wyatt Maw’s “Ashland” – have made the cut of the Göteborg’s Festival’s first International Documentary Competition. Expanded from the fest’s former Nordic Documentary Competition to take in films from around the world, the [ ]
 
-### Francesca Eastwood Shares a Final Photo She Took of Dad Clint Eastwood Before His Death: We Never Said Goodbye, Just See You Later
-Tue, 29 Dec 2026 18:20:46 +0000 — https://variety.com/2026/film/news/clint-eastwood-final-photo-daughter-francesca-death-1236985546/
+### ‘Pose’ Star Angelica Ross Slams Gay ‘Harry Potter’ Fans Supporting J.K. Rowling: They ‘Proudly Stand on Necks and Shoulders of Trans People’
+Wed, 30 Dec 2026 05:45:43 +0000 — https://variety.com/2026/tv/news/angelica-ross-slams-gay-harry-potter-fans-supporting-series-1236985911/
 
-Francesca Eastwood, the daughter of Clint Eastwood and Frances Fischer, took to Instagram in the aftermath of her father’s death to share one of the final photos she took of the Hollywood icon. Clint Eastwood died at 96 years old of natural causes on Dec. 22. “This is the last photo I took on a [ ]
+“Pose” star Angelica Ross took to social media Tuesday to denounce gay “Harry Potter” fans who are tuning in to HBO’s recently released series. “The gays watching ‘Harry Potter’ are the same gays whose advocacy ends at marriage equality,” Ross wrote on Threads. “They proudly stand on necks and shoulders of trans people. They dangle [ ]
 
-### Writers Lab Seeks to Rethink Jewish Representation on Screen
-Tue, 29 Dec 2026 18:05:00 +0000 — https://variety.com/2026/film/news/writers-lab-jewish-representation-on-screen-1236985242/
+### Marvel Studios Is Developing a ‘Canon Map’ Database So That MCU Screenwriters Can ‘Pull Up, Access and Reference Anything’ in the Franchise
+Wed, 30 Dec 2026 03:35:28 +0000 — https://variety.com/2026/film/news/marvel-developing-story-database-screenwriters-franchise-1236985873/
 
-In 2021, writer, director, producer and Jewish advocate Allison Josephs founded the Jewish Institute for Television and Cinema Hollywood Bureau to help bring more authentic, nuanced Jewish representation to the screen while pushing back on antisemitic tropes and cartoonish depictions. This year, the organization launched the Jewish Roots Screenwriters Collective, a writers lab designed to [ ]
+If you’ve ever wondered how Marvel’s screenwriters keep track of every character, plot point and storyline within the 39-film franchise, you’re not alone. During a recent episode of the “HUGE Conversations” podcast, host Cleo Abram asked Marvel Studios president Kevin Feige how he keeps every detail straight — “Is there a map somewhere, a notebook, [ ]
 
-### Diddy s Prison Release Date Moves Up to First Week of 2028
-Tue, 29 Dec 2026 17:46:34 +0000 — https://variety.com/2026/music/news/diddy-prison-release-date-moves-to-first-week-2028-1236985536/
+### Original Doctor Doom Actor Who Appears in ‘Avengers: Doomsday’ Urges Fans to Sign Petition Calling for the Release of 1994 s Shelved ‘Fantastic Four’ Movie
+Wed, 30 Dec 2026 00:35:17 +0000 — https://variety.com/2026/film/news/doctor-doom-avengers-doomsday-release-fantastic-four-movie-1236985846/
 
-Sean Diddy Combs may be getting out of prison a bit earlier than expected as his release date has been moved up to the first week of 2028. The 57-year-old mogul, who is currently serving a 50-month sentence, is slated to be released from prison on January 7, 2028, up from his previous date of [ ]
+Before there was Robert Downey Jr., there was Joseph Culp — the original Victor Von Doom. Only his portrayal of the supervillain never officially made it to the big screen, since “The Fantastic Four,” the unreleased 1994 film in which he starred, was shelved. Now, more than 30 years later, Culp is petitioning for the [ ]
 
-### The Necessary Foundation Opens Applications for Inaugural LGBTQ+ Filmmaker Grants (EXCLUSIVE)
-Tue, 29 Dec 2026 17:30:00 +0000 — https://variety.com/2026/film/news/necessary-foundation-applications-lgbtq-filmmaker-grants-1236985316/
+### Meta Chief AI Officer Apologizes For Using Slur During Private Retreat: It Was Totally Dumb and Wrong
+Wed, 30 Dec 2026 00:15:18 +0000 — https://variety.com/2026/biz/news/meta-chief-ai-officer-alexander-wang-apology-slur-1236985838/
 
-The Necessary Foundation has opened applications for its inaugural round of grants to support first-time queer filmmakers, Variety can reveal exclusively. Through the Necessary Foundation, the Reyes Doyle Storytellers Grant (via Equites Productions) and the Dweck Productions Grant will each provide $20,000 to an up-and-coming LGBTQ+ filmmaker to help produce their first short film, pilot [ ]
+Alexandr Wang, chief AI officer at Meta, issued an apology on X after the New York Times published a report that stated Wang called humans “retards” while speaking to startup founders at a private retreat. “Hey everyone, I apologize for language I used at a private event last summer,” Wang wrote. “It was totally dumb [ ]
 
-### Yellowstone Actor Marlin Boots Southerland s Cause of Death Revealed
-Tue, 29 Dec 2026 17:26:34 +0000 — https://variety.com/2026/tv/news/marlin-boots-southerland-cause-of-death-yellowstone-1236985533/
+### Chevy Chase Drops Out of National Lampoon Live Event Due to Health Issues
+Tue, 29 Dec 2026 23:52:00 +0000 — https://variety.com/2026/film/news/chevy-chase-drops-out-national-lampoon-event-health-1236985828/
 
-The cause of death for Marlin Boots Southerland, an actor who appeared in Yellowstone, No Country for Old Men and more films and TV shows, has been revealed after he died on Christmas Day at 80 years old. His daughter Tara told TMZ that he died of stomach cancer after being diagnosed in September. The [ ]
+Chevy Chase will no longer appear at an upcoming National Lampoon event, the actor confirmed Tuesday. A rep for Chase told TMZ that he d dropped out of the appearance as he was still recovering from earlier health issues. The comedian shared a screenshot of the story on Instagram the same day, further confirming his absence. [ ]
 
-### A Record-Breaking Cast and a Whole Lot of Chutzpah: Inside the Making of ‘Being Heumann’
-Tue, 29 Dec 2026 17:00:00 +0000 — https://variety.com/2026/biz/news/inside-making-of-being-heumann-casting-directors-bernard-telsey-adam-caldwell-ruth-madeley-1236976110/
+### Journey s Neal Schon and Jonathan Cain Say They ve Reconciled, With the Help of Their Wives, the Lord and ChatGPT
+Tue, 29 Dec 2026 22:27:32 +0000 — https://variety.com/2026/music/news/journey-neal-schon-jonathan-cain-reconcile-1236985664/
 
-A few improv games or group vocal warm-ups might be the typical solution for a director looking to break the ice among a new cast. Siân Heder on the other hand, had something else in mind. “Alright, guys, I need you to build a sex tent,” Ruth Madeley laughingly recalled. With zero context, Madeley and [ ]
+For years, if anyone was going to cite an example of band members sticking with a group despite apparently despising each other (not counting brother acts), music fans would have named Neal Schon and Jonathan Cain, the oft-feuding, occasionally litigating guitarist and keyboardist of Journey. But the truce that has long existed on-stage, with the [ ]
 
-### Top-Rated Television Networks: Ranking 2026’s Winners and Losers
-Tue, 29 Dec 2026 17:00:00 +0000 — https://variety.com/2026/tv/news/top-rated-channels-2026-tv-network-ratings-most-watched-1236982966/
+### Seth Rogen’s Mom Slams Author Joyce Carol Oates for Calling Him ‘Thoroughly Unattractive’ in ‘The Invite’: ‘You Are Not a Nice Person!’
+Tue, 29 Dec 2026 21:32:34 +0000 — https://variety.com/2026/film/news/seth-rogen-mom-slams-joyce-carol-oates-unattractive-1236985654/
 
-Between the Winter Olympics and Super Bowl on NBC, followed by the FIFA World Cup on Fox and Telemundo (en Español), it was a big year for sports. And the year-end broadcast and cable ratings once again proved that when live events are involved, linear’s still got game. With so many major events — as [ ]
+Joyce Carol Oates may be lauded for her literary work, but she’s made an enemy for her film criticism. The author, who sometimes weighs in with movie opinions on X, wrote about “The Invite” on Dec. 28. Although Olivia Wilde’s film, which stars her, Seth Rogen, Penélope Cruz and Edward Norton as two couples who [ ]
 
 ## The Hollywood Reporter
 
-### Sean Diddy Combs Now Set to Leave Prison in Early January 2028
-Tue, 29 Dec 2026 20:21:13 +0000 — https://www.hollywoodreporter.com/news/general-news/sean-diddy-combs-prison-release-early-january-2028-1236786846/
+### China s Film Censors Grant Dune: Part Three Last-Minute Reprieve Amid Dalai Lama Controversy
+Wed, 30 Dec 2026 10:48:39 +0000 — https://www.hollywoodreporter.com/movies/movie-news/dune-part-three-china-screenings-dalai-lama-denis-timothee-1236787313/
 
-Bureau of Prisons records show another shift for the mogul, who was moved to a Pennsylvania facility in October.
+Denis Villeneuve's film will open as planned in China as the country's box office — down 34 percent this year — has Beijing regulators keen for struggling local cinemas to benefit from the tentpole’s ticket sales, a source tells THR.
 
-### Francesca Eastwood Reveals Last Photo She Took of Dad Clint Eastwood: He Doesn’t Just Belong to Me, He Belongs to the Whole World
-Tue, 29 Dec 2026 19:53:07 +0000 — https://www.hollywoodreporter.com/movies/movie-news/clint-eastwood-last-photo-daughter-francesca-eastwood-1236786713/
+### French Box Office Hits Post-Pandemic High in 2026
+Wed, 30 Dec 2026 10:35:32 +0000 — https://www.hollywoodreporter.com/movies/movie-news/france-box-office-hits-post-pandemic-high-film-movies-2026-1236787304/
 
-"In the end there was still a twinkle in his eye," the 33-year-old actress wrote in a lengthy Instagram post remembering her father.
+Cinema attendance hit 190 million admissions, the highest level since 2019, with almost equal contributions from Hollywood and French-language hits.
 
-### Avengers: Doomsday Directors Commentary Coming to Theaters (Exclusive)
-Tue, 29 Dec 2026 19:00:00 +0000 — https://www.hollywoodreporter.com/movies/movie-news/avengers-doomsday-directors-commentary-1236786538/
+### Law Roach Reveals He Hasn t Invoiced Zendaya in a Decade: A True Partnership
+Wed, 30 Dec 2026 05:36:55 +0000 — https://www.hollywoodreporter.com/lifestyle/style/law-roach-hasnt-invoiced-zendaya-decade-partnership-1236787281/
 
-Joe and Anthony Russo call the track a “thank-you” to fans.
+"When I first started working with Zendaya, her rate for me was $350 a look," the stylist and image architect shared.
 
-### Joyce Carol Oates Body Shames Seth Rogen for Some Reason: Thoroughly Unattractive
-Tue, 29 Dec 2026 18:55:08 +0000 — https://www.hollywoodreporter.com/movies/movie-news/joyce-carol-body-shame-seth-rogen-the-invite-1236786768/
+### Meta Chief AI Officer Apologizes for Using Slur at Private Tech Retreat: Totally Dumb and Wrong
+Wed, 30 Dec 2026 04:14:26 +0000 — https://www.hollywoodreporter.com/business/digital/meta-chief-ai-officer-apologizes-slur-private-tech-retreat-1236787249/
 
-The author is criticizing Rogen in his hit comedy 'The Invite.'
+Alexandr Wang allegedly called humans "retards" and "stupid" while speaking to startup founders at the private event.
 
-### DC Studios New Boss Is Hiring for a Busy Office — In Austin, Texas
-Tue, 29 Dec 2026 18:12:12 +0000 — https://www.hollywoodreporter.com/movies/movie-news/dc-studios-hiring-austin-texas-1236786691/
+### Friday the 13th Franchise Owners Take a Machete to Paramount s Math in Latest Lawsuit
+Wed, 30 Dec 2026 01:07:16 +0000 — https://www.hollywoodreporter.com/movies/movie-news/friday-the-13th-franchise-owners-sue-paramount-lawsuit-1236787144/
 
-A listing suggests Skydance is looking to add staff outside the Hollywood bubble.
+The complaint claims streaming money was misclassified as home video, with the studio keeping 80 percent.
 
-### Barry Cutler, the Parrot Man on ‘Days of Our Lives,’ Dies at 79
-Tue, 29 Dec 2026 17:03:56 +0000 — https://www.hollywoodreporter.com/tv/tv-news/barry-cutler-dead-days-of-our-lives-parrot-man-1236786702/
+### Suki Ewers, Mazzy Star Co-Founder, Dies at 66
+Tue, 29 Dec 2026 23:04:37 +0000 — https://www.hollywoodreporter.com/music/music-news/suki-ewers-dead-mazzy-star-co-founder-66-1236786996/
 
-He showed up on everything from ‘Knots Landing,’ ‘Cheers’ and ‘Hill Street Blues’ to ‘Deuce Bigelow: Male Gigolo,’ ‘Roseanne’ and ‘Scrubs.’
+"We have lost a true artist," the band said in a social media post.
 
-### Lox Pratt Puts His Own Spin on Draco Malfoy: He s Not Who He Wants to Be
-Tue, 29 Dec 2026 16:22:59 +0000 — https://www.hollywoodreporter.com/tv/tv-features/lox-pratt-draco-malfoy-harry-potter-neville-longbottom-show-1236786624/
+### The Ivy Reveals How Many $54 Lobster Salads It s Really Selling After Nicky Hilton Uproar
+Tue, 29 Dec 2026 22:53:56 +0000 — https://www.hollywoodreporter.com/news/local-news/nicky-hilton-lobster-salad-ivy-sales-1236786975/
 
-The Slytherin superstar of HBO's 'Harry Potter' sits down with Rory Wilmot (Neville Longbottom) to talk about which book they're most excited to tackle and advice from their movie predecessors: "He said, 'Make as much mischief as you want.'"
+It's more than you think, but perhaps less than you've heard.
 
-### Six Flags Magic Mountain to Demolish X2 Coaster After Brain Injury Claims Forced Its Closure
-Tue, 29 Dec 2026 15:05:13 +0000 — https://www.hollywoodreporter.com/business/business-news/six-flags-magic-mountain-demolish-x2-coaster-brain-injury-1236786670/
+### The Moguls Who Saw Their Wealth Soar or Collapse in 2026
+Tue, 29 Dec 2026 22:40:31 +0000 — https://www.hollywoodreporter.com/business/business-news/media-moguls-billionaire-list-2026-lost-money-gained-1236786953/
 
-The theme park giant said that it would "permanently retire" X2 in September.
+Larry Ellison and fashion mogul Bernard Arnault saw their fortunes fall this year, while Barry Diller, Charlie Ergen and tech titans like Jeff Bezos and Mark Zuckerberg saw their wealth soar.
 
-### Stephen Karpf, Co-Creator of the Soap Opera ‘Capitol,’ Dies at 86
-Tue, 29 Dec 2026 15:03:28 +0000 — https://www.hollywoodreporter.com/tv/tv-news/stephen-karpf-dead-capitol-jayne-mansfield-story-1236786577/
+### Conan O’Brien Issues Apology to Willem Dafoe Over Fake Celebrity Feud: “It Was Such a Weird Left Turn”
+Tue, 29 Dec 2026 22:28:50 +0000 — https://www.hollywoodreporter.com/lifestyle/lifestyle-news/conan-obrien-apology-willem-dafoe-fake-celebrity-feud-1236786958/
 
-He and his late wife, Elinor Karpf, also wrote ‘Adam at Six A.M.,’ starring Michael Douglas, and ‘The Jayne Mansfield Story,’ starring Loni Anderson.
+“I just doubled down on it, and I would talk about it every night to the crowd for just a little bit," the comedian told Dafoe about their made-up "beef."
 
-### Oscars YouTube Future Recalls Wild West Past
-Tue, 29 Dec 2026 14:06:24 +0000 — https://www.hollywoodreporter.com/business/digital/oscars-youtube-future-recalls-wild-west-1236786360/
+### 2026 by the Ratings Numbers: A Deep Pitt, Dancing Days and World Cup Fever
+Tue, 29 Dec 2026 22:10:40 +0000 — https://www.hollywoodreporter.com/tv/tv-features/2026-tv-ratings-year-in-review-world-cup-the-pitt-dwts-1236786971/
 
-The film Academy has ended its near-century-old romance with network broadcasting. Its long ago history could provide cues for its next, creator-driven chapter.
+Recounting some of the most watched shows, networks and moments of the past year.
 
 ## Deadline
+
+### French Box Office Rebounds In 2026 As Admissions Hit 190M; Spider-Man: Brand New Day The Odyssey Top Chart
+Wed, 30 Dec 2026 10:42:20 +0000 — https://deadline.com/2026/12/french-box-office-rebounds-2026-admissions-190m-1237260065/
+
+French cinema admissions rose 18.9% in 2026 to hit 189.8M, against 159.7M in 2025, for a rough gross of €1.4B ($1.49B). France s National Cinema Centre (CNC), which announced the figures up to December 28 on Wednesday, said the result also represented a 2.5% rise on 2024 entries and the best annual box office for France [ ]
+
+### Bomb Cyclone Forecast To Dump More Than Half A Year s Worth Of Rain On L.A. In Just A Few Days
+Wed, 30 Dec 2026 03:04:56 +0000 — https://deadline.com/2026/12/los-angeles-bomb-cyclone-rain-1237259916/
+
+El Niño may have finally arrived. ABC7 Chief Meteorologist Dallas Raines warned this evening of an impending bomb cyclone set to hit Los Angeles in the next few days. A bomb cyclone would generate an atmospheric river into Southern California, feeding off the record warm ocean temperatures for this time of year. Such a storm [ ]
+
+### With NFL Playoff Field Nearly Set, Final Weekend Of Regular Season May Not Be Must-See TV
+Wed, 30 Dec 2026 00:15:09 +0000 — https://deadline.com/2026/12/nfl-week-18-tv-schedule-playoffs-1237259822/
+
+It may be a champagne problem, but a problem nonetheless for the NFL and its media partners. The league, for all its dominance in the ratings and popular culture, is heading toward a final regular-season weekend in early January with potentially ho-hum stakes for viewers. With 15 of the season s 17 games now in the [ ]
+
+### Broadcast And Cable News Ratings Takeaways For 2026: Fox And ABC Come Out On Top, With Some Rivals Posting Notable Gains
+Wed, 30 Dec 2026 00:01:43 +0000 — https://deadline.com/2026/12/news-ratings-2026-broadcast-cable-1237256587/
+
+The ratings snapshot for 2026 looks much the way it did in 2025: Fox News will top the cable news numbers, and ABC News will come out ahead in total viewers, each by wide margins. But beneath the figures, there has been some movement, including NBC Nightly News narrowing the gap with ABC World News [ ]
+
+### The Next Level: Video Game Adaptations Heading To Film TV In 2027 And Beyond
+Tue, 29 Dec 2026 23:45:00 +0000 — https://deadline.com/2026/12/video-game-movies-tv-shows-2027-beyond-1237253275/
+
+After Mario, Luigi and Sonic became movie stars – and Street Fighter and Mortal Kombat and Resident Evil brought their video game worlds to the big screen – studios, producers and writers are advancing to the next level with a raft of new adaptations. On the heels of Fallout, The Last of Us and Arcane [ ]
+
+### Coyote Vs. Acme : Read The Screenplay For Samy Burch s Take On Looney Tunes Meets The Insider
+Tue, 29 Dec 2026 23:15:00 +0000 — https://deadline.com/2026/12/coyote-vs-acme-script-read-the-screenplay-samy-burch-1237259754/
+
+Deadline s Read the Screenplay series spotlighting the scripts behind awards season s buzziest movies continues with Coyote vs. Acme, which this year became Exhibit A in a case of life imitating art. The Warner Bros Animation movie, which was greenlit during the Toby Emmerich run-era of the motion picture studio in 2019 and shelved in November [ ]
+
+### Marlin Boots Southerland s Cause Of Death Revealed; Yellowstone Actor Was 80
+Tue, 29 Dec 2026 23:08:39 +0000 — https://deadline.com/2026/12/marlin-southerland-cause-of-death-yellowstone-actor-1237259871/
+
+Marlin “Boots” Southerland, who appeared on Yellowstone, died of stomach cancer on Christmas Day, his daughter Tara told TMZ. The stuntman, horseman and real-life cowboy was apparently diagnosed in September, but his cancer was already at stage 4. Southerland died at 80. Southerland is known most recently for his role as the villain Wade Morrow [ ]
+
+### Judge Finds Sale Of Faster Access To Donald Trump s Truth Social Posts Likely Violates First And Fifth Amendments
+Tue, 29 Dec 2026 22:10:33 +0000 — https://deadline.com/2026/12/truth-truth-social-posts-first-amendment-violation-1237259806/
+
+A federal judge concluded on Tuesday that the sale of faster access to President Donald Trump’s Truth Social posts likely violated the First and Fifth Amendments. In his ruling, U.S. District Judge J. Paul Oetken also called for additional briefing on the precise scope of an anticipated preliminary injunction, something that could halt the Trump [ ]
+
+### Elizabeth Holmes Claim Feds Hid Evidence In Theranos Fraud Trial Mocked As Déjà Vu By Prosecutors
+Tue, 29 Dec 2026 22:02:48 +0000 — https://deadline.com/2026/12/elizabeth-holmes-fraud-trial-latest-1237259752/
+
+We will know for sure if the Elizabeth Holmes focused You Can See Everything documentary is up for an Oscar or not before the incarcerated ex-Theranos boss knows if she ll get a chance to vacate her fraud conviction and see her latest appeal move forward. At a short and sharp hearing today in federal court [ ]
+
+### In The Hyper-Competitive World Of Streaming, Merging Two Services Into One Is Higher Math
+Tue, 29 Dec 2026 21:45:00 +0000 — https://deadline.com/2026/12/streaming-mergers-plans-1237252679/
+
+The urge to merge, which is particularly active live in the entertainment business heading into 2027, brings the promise of streamlining the friction-filled and fragmented landscape of streaming. Even when they share the same owner, however, turning two streamers into one is trickier than the math suggests, for a host of legal, technological and strategic [ ]
+
+### Broadway Box Office Has Bountiful Christmas Week; Hamilton Tops $4 Million Take
+Tue, 29 Dec 2026 21:02:59 +0000 — https://deadline.com/2026/12/broadway-box-office-december-27-2026-1237259724/
+
+Broadway had a solid Christmas last week, with grosses for the 38 productions jumping a combined 12% over the previous week to land at $56,348,571. That s about 4% better than last year s Christmas week. Total attendance for the week ending December 27 was 341,618, about the same as the previous week but up 12% year [ ]
 
 ### Book-To-Movie Adaptations Coming Out In 2027
 Tue, 29 Dec 2026 20:45:59 +0000 — https://deadline.com/feature/book-to-movie-adaptations-1236035322/
 
 With Dune: Part Three rounding out the big book-to-movie adaptations coming out in 2026, there are many to look forward to in 2027. Suzanne Collins Hunger Games prequel novel, Sunrise on the Reaping, dominated at the box office after it hit theaters Nov. 20. Denis Villeneuve s third Dune film will take elements from Frank Herbert s [ ]
 
-### ‘Raising The Cannons’ Becomes Netflix’s Biggest New Reality Show Of 2026
-Tue, 29 Dec 2026 20:45:58 +0000 — https://deadline.com/2026/12/raising-the-cannons-netflix-biggest-new-reality-show-2026-1237259729/
-
-Nick Cannon has a lot of children and thanks to his profligate ways he now has a big hit on Netflix. The entertainer, who has 12 children with six mothers, is the star of Raising the Cannons, which just became Netflix’s biggest new reality series of the year. In its second week on the service, [ ]
-
-### The Traitors UK Host Reveals Covert Way She Communicates With Alan Cumming In The Castle
-Tue, 29 Dec 2026 20:00:00 +0000 — https://deadline.com/2026/12/the-traitors-claudia-winkleman-alan-cumming-castle-notes-1237259551/
-
-The American and UK versions of The Traitors are filmed in the same castle, giving hosts Claudia Winkleman and Alan Cumming ample opportunity to communicate. While Winkleman today revealed the pair have never met, she confirmed they have a very Traitors’ method of covertly keeping in touch. I ve not crossed paths with the brilliant Alan [ ]
-
-### The Good Daughter s Rose Byrne Meghann Fahy On Who s Truly Worthy Of The Title; Plus, Author Karin Slaughter Addresses Sequel Hopes
-Tue, 29 Dec 2026 19:15:00 +0000 — https://deadline.com/2026/12/the-good-daughter-rose-byrne-meghann-fahy-interview-1237255844/
-
-The title of Peacock’s exhilarating limited series The Good Daughter seems to suggest that only one of the two main characters is worthy of patriarchal praise. But stars Rose Byrne and Meghann Fahy hope that viewers don’t take the story by Karin Slaughter too literally while watching the six-episode thriller. “I understand how it could [ ]
-
-### ‘Spider-Man: Brand New Day’: Read The Screenplay That Finds Tom Holland’s Peter Parker In A World That Has Forgotten Him
-Tue, 29 Dec 2026 18:30:00 +0000 — https://deadline.com/2026/12/spider-man-brand-new-day-script-read-the-screenplay-1237259590/
-
-Deadline’s Read the Screenplay series spotlighting the year’s most talked-about scripts continues with Sony Pictures and Marvel Studios’ Spider-Man: Brand New Day, written by Chris McKenna and Erik Sommers, who co-wrote all four installments of the Tom Holland-led franchise based on the Marvel comic book by Stan Lee and Steve Ditko. For the latest pic, [ ]
-
-### The Rookie North Star Jay Ellis Talks Playing Black Cop On TV In 2027, Teases Multiple The Rookie Crossovers, Including Tim Lucy Visit, And More
-Tue, 29 Dec 2026 18:00:00 +0000 — https://deadline.com/2026/12/the-rookie-north-jay-ellis-crossovers-tim-lucy-interview-1237258244/
-
-Jay Ellis, who came to prominence with his series regular roles on BET s The Game revival and HBO s Insecure, has been busy juggling multiple streaming shows in the last two years: he was a series regular on Peacock s limited drama series All Her Fault and Hulu s 20somethings comedy Not Suitable For Work and has been [ ]
-
-### Francesca Eastwood Shares Final Photo She Took Of Her Dad Clint Eastwood Before His Death; Kyle Morgan Eastwood Tributes
-Tue, 29 Dec 2026 17:42:34 +0000 — https://deadline.com/2026/12/francesca-eastwood-last-photo-clint-eastwood-kyle-eastwood-1237259602/
-
-Francesca Eastwood has shared the last photo she took of her dad Clint Eastwood shortly before his death on December 22. The poignant image, which you can see above and below, shows her dad smiling outside on a sunny day. This is the last photo I took on a film camera he gave me, she [ ]
-
-### TV Casting Conundrums: From Star Trek To Warcraft , Clueless To Glee , The Biggest Roles To Be Filled In 2027
-Tue, 29 Dec 2026 17:30:00 +0000 — https://deadline.com/2026/12/tv-casting-2027-star-trek-warcraft-glee-clueless-1237256420/
-
-There are some major TV roles to be filled in 2027, including casts for major franchises like Star Trek, Fast The Furious, Warhammer and Glee, as well iconic parts such as the next Doctor Who (probably) and Voldemort. Below, we run through some of the major upcoming casting decisions for the small screen. Other [ ]
-
-### XO Kitty Star Anna Cathcart On Series Cancellation: A Corner Of My Heart Will Always Have An XO Engraved On It
-Tue, 29 Dec 2026 16:49:48 +0000 — https://deadline.com/2026/12/xo-kitty-anna-cathcart-series-cancellation-reaction-1237259583/
-
-XO Kitty star Anna Cathcart is saying farewell and thank you to Kitty Song Covey. Cathcart is reacting to the Netflix series cancellation after three seasons. A few days ago I found out that XO, Kitty is officially coming to an end, she wrote on Instagram alongside a behind-the-scenes video montage . Though I’m so [ ]
-
-### Doomsday Has Robust Second Monday Of $21M+, Ahead Of Spider-Man: Brand New Day Box Office
-Tue, 29 Dec 2026 16:33:23 +0000 — https://deadline.com/2026/12/box-office-avengers-doomsday-second-monday-1237259575/
-
-While the second Monday of Disney/Marvel s Avengers: Doomsday wasn t one for the record books, it was still pretty high at $21.2 million at 4,020 theaters, ahead of the second Mondays of Spider-Man: Brand New Day ($16.6M) and the Russo Brothers Avengers: Endgame ($10.7M) and Avengers: Infinity War ($8.2M). Its first Monday, Doomsday charted the highest-grossing [ ]
-
-### House Democrats Schedule AI Safety Hearing With Tech Titans: We Are Ready To Deliver Strong, Enforceable Guardrails
-Tue, 29 Dec 2026 16:02:48 +0000 — https://deadline.com/2026/12/ai-hearing-house-democrats-1237259573/
-
-When the Democrats take control of Congress on Sunday, there will be a blizzard of hearings and investigations, with one of the marquee events now on the schedule. Anthropic CEO Dario Amodei, Google CEO Sundar Pichai, Meta CEO Mark Zuckerberg, OpenAI CEO Sam Altman and SpaceX CEO Elon Musk are scheduled to appear at a [ ]
-
-### 82 Movies That Could Light Up Festivals In 2027, From Pedro Pascal s Gay Romance To Billie Eilish s Movie Debut Long-Awaited The Entertainment System Is Down
-Tue, 29 Dec 2026 14:00:00 +0000 — https://deadline.com/2026/12/2027-film-festival-movie-predictions-1237249363/
-
-Season’s greetings. With a new year fast approaching, here is the Deadline international film team’s annual list of movies we expect to see on the festival circuit from the Berlinale onward in 2027. As ever, we’ve focused on titles that have already started filming or are in post-production and which haven’t yet been announced for [ ]
-
 ## befores & afters
+
+### Visual effects considerations for inside a whale
+Wed, 30 Dec 2026 10:24:05 +0000 — https://beforesandafters.com/2026/12/30/visual-effects-considerations-for-inside-a-whale/
+
+Motion capturing the stomach sets with stereo robotics cameras, in infrared, for Whalefall. An excerpt from issue #75 of befores & afters magazine. Visual effects supervisor Guillaume Rocheron had been a central member of the Whale Room (the group devised to come up with ways to shoot the stomach shots in Whalefall ). He was involved in all the discussions about what practical builds would be carried out, and how filming would be achieved. He also needed to turn his mind during this R&D phase to where digital visual effects would come into play on the stomach scenes. “We needed to make sure that, for the audience, you re in a space that feels also like biology,” he shares with befores & afters . “This is a really strange problem we had to solve that none of us had had to solve before. The set is basically a character and is alive and is constantly moving. The puppet that Ramsey and Wētā Workshop made was beautiful. But we knew that for an audience, it could still feel like you were inside a puppet. It s real, it s a real space, but it s still a puppet. So we knew that the only way to solve that was to make a hybrid of practical and digital.” Weta Workshop s practical stomach build. The need to create that living tissue feeling for Jay, once he is stuck inside the whale, was also informed directly from reference. “You see videos of endoscopies or anything like this,” mentions Rocheron. “You see there are very strange ways that things move in there. You have these kinds of memb
 
 ### A graphic opening (in VHS)
 Tue, 29 Dec 2026 09:23:04 +0000 — https://beforesandafters.com/2026/12/29/a-graphic-opening-in-vhs/
@@ -178,12 +183,12 @@ Tue, 29 Dec 2026 00:28:26 +0000 — https://beforesandafters.com/2026/12/29/offi
 
 Balrog, ring forging and more. The post Official Rings of Power VFX breakdown is here appeared first on befores & afters .
 
-### On the run
-Mon, 28 Dec 2026 10:00:45 +0000 — https://beforesandafters.com/2026/12/28/on-the-run/
-
-Crop circles, car chases and the gripping train crash in Disclosure Day. An excerpt from issue #74 of befores & afters magazine. At one point in Steven Spielberg s Disclosure Day , on the run from Wardex operatives, the character Daniel makes a call in the middle of a field. His connection to things extraterrestrial seemingly come into being as a crop circle forms around him. “That was storyboarded first, then previs d to choreograph the animation of wheat laying down,” advises production visual effects supervisor Matthew Butler. “We had to work out, what do we film? What do we keep? We don t really want to have to replace our actor. That s the biggest asset there. So, we figured, let s have him on a location that s as close to the right color values for the right lighting. Adam Stockhausen and his team built a lay-down section of grass. We shot that on location, and that location we scanned and LiDAR d and texture photographed. Then, we kept some of the terrain there, but Digital Domain did the crop circle in CG. The fun thing for this shot is the dynamic simulation of wheat falling down in a choreographed way.” Daniel features in another memorable shot near a farmhouse he is hiding out in. Realizing that the agents have tracked him there, he is shown sneaking up to and into a parked car in a sweeping camera rotation that weaves over and around a fence line—all in one unbroken shot. “This was another classic Steven shot which he boarded with Adam,” relates Butler. “Then we’d
-
 ## IndieWire
+
+### IndieWire Announces Future of Filmmaking Video Contest Results — Watch the Winners
+Tue, 29 Dec 2026 23:09:48 +0000 — https://www.indiewire.com/news/events/indiewire-future-of-filmmaking-video-contest-winners-1235239777/
+
+The winners receive a scholarship to one of our Future of Filmmaking Intensives in Cannes, Venice, Austin, or London — and applications are still open for all four.
 
 ### Congress Is Summoning AI Leaders to Talk Safety — When Will It Have an Impact on Hollywood?
 Tue, 29 Dec 2026 20:30:00 +0000 — https://www.indiewire.com/news/general-news/congress-summons-ai-leaders-safety-impact-on-hollywood-1235239931/
@@ -242,6 +247,31 @@ For awards contenders, a high per-screen average at the box office can translate
 
 ## The Wrap
 
+### Meta AI Chief Apologizes for Calling Humans Offensive Slur and ‘Stupid’ at Tech Retreat
+Wed, 30 Dec 2026 01:09:56 +0000 — https://www.thewrap.com/industry-news/tech/meta-ai-chief-alexandr-wang-apologizes-for-calling-humans-slur-stupid-at-tech-retreat/
+
+Meta s chief AI officer, Alexandr Wang, apologized Tuesday for calling humans retards and stupid during a private tech retreat over the summer. Hey everyone, I apologize for language I used at a private event last summer. It was totally dumb and wrong and that s on me, Wang wrote on X . I also understand people might see these statements as confirming all of their worst opinions of me and AI. I was specifically asked to explore provocative scenarios about the future of AI in a small private setting and challenge the group’s thinking. Wang made his comments about AI and humankind in front of a group of founders over the summer, which the New York Times obtained audio of and independently confirmed. “We will all recognize that obviously the AI is going to be better at making money than us,” Wang told the gathered founders. “We’re such retards. Humans are so stupid. AI is definitely going to be better at building businesses than humans.” Wang said he had joined Meta whose AI work at the time he described as a s tshow because he be part of the most important event in the history of humanity. Wang predicted that AI would quickly replace humans in business and other areas and tech giants would become a siphon that slowly hollowed out the entirety of human society and economy, kind of like slurping a bone marrow. Despite these alarming retreat comments, Wang championed brutal pragmatism and effective altruists who harness AI for societal good. He echoed those sentiments in his apolo
+
+### Billy Evans Claims Judge Taking Elizabeth Holmes Appeal ‘Seriously,’ Asserts Theranos Tech Did Work
+Wed, 30 Dec 2026 00:07:59 +0000 — https://www.thewrap.com/industry-news/public-policy-legal/elizabeth-holmes-appeal-update-billy-evans/
+
+Elizabeth Holmes partner Billy Evans attended a hearing for the incarcerated Theranos founder on Tuesday, claiming that the judge is taking her appeal seriously. However, the court did not make a ruling nor set any briefing schedule or motion hearing date at this time, instead scheduling the next status conference for Feb. 9. Earlier this month, Holmes newly hired legal team filed a motion to vacate her inital 11-year sentence , claiming that critical data that was central to Holmes’s defense but that the Government falsely and repeatedly characterized to this Court and to Holmes as unavailable, lost, or even destroyed by Theranos. Outside the courthouse Tuesday, Evans claimed the judge was taking the appeal seriously. The judge is taking this seriously, and that s a really good sign, Evans told reporters. There are serious problems with this case, with what the prosecutors did, and we appreciate the fact that the judge is treating this with the care that it deserves. In a prepared statement, he echoed the claims in the motion, stating that an additional 28 million files that are material to her case were withheld. What we found is groundbreaking. It s a watershed moment for what it means for prosecutorial misconduct and hiding evidence in America, regardless of what people think about Elizabeth or anyone else. This is something that should be afforded to all Americans. You should be afforded a fair trial, and that didn t happen here, Evans said. The central claim in Elizabet
+
+### Trump Selling ‘Preferential Access’ to Truth Social Posts Likely Unconstitutional, Judge Rules
+Tue, 29 Dec 2026 21:49:12 +0000 — https://www.thewrap.com/industry-news/public-policy-legal/trump-media-technology-group-preferential-access-truth-social-posts-likely-unconstitutional-ruling/
+
+Trump Media & Technology Group selling real-time and preferential access to Truth Social posts from President Trump likely violates the First and Fifth Amendments of the U.S. Constitution, a federal judge ruled on Tuesday. The court concluded that TMTG, which owns the social media platform heavily favored by Trump, engaged in actionable conduct by exclusively channeling governmental information to the preferential strictures of Truth API.” Truth API is the $100,000 per month service that gives subscribers instant alerts of the president s potentially market-moving statements before the public. The court also said that the service is subject to constitutional scrutiny due to its joint activity with Trump and the White House. Additionally, the judge found that the plaintiffs demonstrated a likelihood of success on the merits of each of their constitutional claims, including that the Truth API violates their right to equal access to governmental information, (2) instantiates a time, place, and manner restriction in a public forum without any cognizable government interest, (3) imposes unconstitutional conditions on Plaintiffs’ right to be free from compelled subsidization of speech, and (4) implements a system of preferential access to governmental information in violation of basic precepts of equal protection.” However, the judge stopped short of issuing a preliminary injunction to block the service, arguing that the precise scope of the order requires additional briefing.” He 
+
+### Barry Cutler, Days of Our Lives and Seinfeld Actor, Dies at 79
+Tue, 29 Dec 2026 21:05:45 +0000 — https://www.thewrap.com/media-platforms/tv/barry-cutler-dead-days-of-our-lives-seinfeld/
+
+Barry Cutler, a character actor with a lengthy list of TV and film credits including Days Of Our Lives, Roseanne, Seinfeld, ER, Hill Street Blues Scrubs, Night Train and Deuce Bigelow: Male Gigolo, has died at 79 years old. It is with an incredibly heavy heart that we share with all of Barry s dear friends, colleagues, fellow artists, and everyone who had the privilege of knowing him, that Barry Cutler has passed away, Cutler s family wrote in a post on his Facebook page . There are certain people in this world whose presence is so unique, whose spirit is so unmistakable, and whose impact is so profound that it seems nearly impossible to imagine a world without them. Barry was one of those people. Cutler s sister Cindy Andress told media outlets that he passed away on Dec. 22 at Eisenhower Medical Center in Palm Springs due to sepsis following treatment for a gallstone. Cutler, who was born on Sept. 9, 1947, in Los Angeles, began taking acting lessons at 7 years old. His career would take off after graduating high school and joining a Hollywood stage production of The Impossible Years. His other notable credits include Sabrina the Teenage Witch, 7th Heaven, Moonlighting, Party of Five, Diagnosis Murder, Charlie Grace, Superboy, Knight Rider, Two of a Kind, Good Times, Laser Blast and The Amazing Spider-Man. In addition to his stage and screen roles, he worked with Mobile Ed Productions for nearly two decades, visiting schools dressed up as Abraham Lincoln to help teach K-12 k
+
+### The 10 Best New York Theater Productions of 2026
+Tue, 29 Dec 2026 21:00:00 +0000 — https://www.thewrap.com/creative-content/theater/best-new-york-theater-2026/
+
+The best theater of 2026 delivered everything from audacious musical reinventions to razor-sharp political comedy and deeply affecting drama. This year’s standout productions included a fresh take on F. Scott Fitzgerald, a radical reimagining of “Imitation of Life” and a new play that turned a Birthright Israel trip into a very funny, very complicated generational reckoning. Broadway debuts, powerhouse performances and unexpected hits rounded out a year that offered plenty to celebrate onstage. Here are the 10 best theater productions of 2026, ranked. The Curious Case of Benjamin Button (Credit: Joan Marcus) 10. The Curious Case of Benjamin Button (Off Broadway) In the title role, Andrew Durand achieves what Brad Pitt does in the movie that is, aging in reverse – but without the help of digital enhancing or even much makeup. Darren Clark and Jethro Compton’s score and Compton’s book, based on F. Scott Fitzgerald’s short story, are very good, although could use a little trimming. Durand, however, is that increasingly rare musical-theater performer. He’s not big and brassy but rather nuanced and understated. He gives the year’s best performance in a musical. Rumors are the show may transfer to Broadway. At the Public Theater. Alfred Molina and Sam Rockwell in A View From the Bridge (Credit: Emilio Madrid) 9. A View From the Bridge (Off Broadway) Under the sensitive direction of Neil Pepe, Sam Rockwell and Carla Gugino give a lesson on how to perform an Arthur Miller classic. Al
+
 ### Netflix’s ‘Cliff Booth’ Launches to Nearly 21 Million Views After Limited Theatrical Run
 Tue, 29 Dec 2026 20:01:20 +0000 — https://www.thewrap.com/media-platforms/streaming/the-further-mis-adventures-of-cliff-booth-netflix-ratings-emily-in-paris/
 
@@ -267,80 +297,55 @@ Tue, 29 Dec 2026 18:00:00 +0000 — https://www.thewrap.com/creative-content/wha
 
 After HBO kicked off Christmas Day with the new Harry Potter series, there s still much more to come in the new year on HBO Max. Spring 2027 will see the return of beloved series like The Pitt, I Love LA, A Knight of the Seven Kingdoms and Heated Rivalry, to name a few, while new shows like limited true crime series The Trial of Louise Woodward and DC Studios docuseries The People v. Gorilla Grodd are also set to debut. Check out the 10 shows slated to premiere on HBO in 2027, below: The Pitt Season 3 Thursday, Jan. 7 The Pitt is back in session when the HBO medical drama returns for its annual January release. Picking up the day after Noah Wyle s Dr. Robby returns from sabbatical, Season 3 will see how the time away changed Robby — if it did, at all. Season 3 will also see an expanded role for Ayesha Harris Dr. Ellis after she was elevated to series regular amid Supriya Ganesh s departure from the show. I Love LA Season 2 Sunday, Feb. 7 Jordan Firstman, Rachel Sennott and Odessa A zion in I Love LA (Credit: HBO) Rachel Sennott s I Love LA will return for its second season, and based on the first-look photos of the crew in court and Sennott s Maia as a blond, we re sure we re in for a chaotic ride ahead. Picking up after the Season 1 finale that saw Josh Hutcherson s Dylan cement his breakup with Maia after sleeping with Claire — his co-worker Maia had suspected he had feelings for — it seems like Maia will be playing the field a bit in Season 2, and keeping up with the shena
 
-### Willem Dafoe Recounts a Previously Untold Brush With Death While Filming ‘Platoon’: ‘It Could Have Been Me’
-Tue, 29 Dec 2026 17:23:52 +0000 — https://www.thewrap.com/creative-content/movies/willem-dafoe-recounts-brush-with-death-while-filming-platoon-video/
-
-Four decades after Willem Dafoe got his big break for his Oscar-nominated turn in Oliver Stone s Platoon, the actor has revealed a harrowing story about a real-life brush with death while filming that early entry in his filmography. Dafoe, who is currently starring in the haunting horror film Werwulf, appeared on Conan O Brien Needs a Friend on Monday to talk about his latest collaboration with Robert Eggers. There, Dafoe recalled a time when he nearly boarded a motorcycle to leave the set of Platoon before being stopped by a producer and ushered into a car. It didn t seem like a big deal, and these motorcycles were going to follow us, Dafoe said. It s nighttime. We go to this little town. Guys never show up. Never show up. What happened is, the motorcycle I was on and another guy, they missed the turn and went off the side of the road and had a really bad accident. Dafoe said the motorcyclists laid in the wreckage in the rural Philippines for like a day after the accident before they were eventually taken to a village to get patched up. Later, they were airlifted to Manila for more serious medical treatment. It could ve been me, Dafoe said before donning a smirk. So there s a reason for producers. Limited time &ndash; 75% off Cyber Sale Get unlimited access to TheWrap. $ 1 /week $52 billed annually &middot; Ends Dec. 31 Subscribe now Already a subscriber? Sign in Dafoe starred in Platoon as Sergeant Elias, a character who is (spoiler alert!) betrayed by Tom Berenger s Sergea
-
-### King of Queens Writer Says She Did Not Get Along With Kevin James While Working on ‘Nightmare’ Sitcom
-Tue, 29 Dec 2026 17:10:51 +0000 — https://www.thewrap.com/creative-content/tv-shows/king-of-queens-michelle-nader-kevin-james-nightmare-show/
-
-Former King of Queens writer Michelle Nader opened up about her nightmare experience working on the beloved sitcom, including not getting along with star Kevin James. I can say this openly, he knows it, I did not get along with Kevin James,” she said in an April interview of The Ok Sweetie Show that resurfaced online over the holidays, though she did not share specifics on the reasons for the strained working relationship. The writer, who now serves as showrunner in the ABC sitcom Shifting Gears and the recently canceled Hulu comedy Deli Boys, said she begrudgingly set up a nursery in her office at the CBS series after being told to return to work just weeks after giving birth. “I got hired on that show pregnant, and they were like, ‘You have to come back to work’ after two weeks, three weeks. I’m not kidding, Nader said. To go back to work after three weeks … you’re not ready to go outside. You’re supposed to be bonding with your baby.” “That was a nightmare show and a terrible experience,” she added. Limited time &ndash; 75% off Cyber Sale Get unlimited access to TheWrap. $ 1 /week $52 billed annually &middot; Ends Dec. 31 Subscribe now Already a subscriber? Sign in She opted to bring her son to work with a nanny, which Nader said brought its own set of issues. “At that point I was a co-executive producer. I had a little bit more experience and a little more clout — not a lot. So I just did it, she said. “There were times when I would nurse in my office and and stuff like t
-
-### ‘Baywatch’ Review: Fox Reboot Makes a Splash With Surprisingly Fun Retro Fantasy
-Tue, 29 Dec 2026 17:00:00 +0000 — https://www.thewrap.com/creative-content/reviews/baywatch-2027-review-fox/
-
-Is there a greater recession indicator in pop culture of this brand new year than the arrival of a “Baywatch” sequel/reboot? 10 years after a tongue-in-cheek movie version with Dwayne Johnson underperformed, Fox and Fremantle are ready to bring back what was once called by Guinness World Records the show with the largest TV audience of all-time (more than 1.1 billion, according to their numbers.) It’s all here, just as it was back in the ‘90s: the high-cut swimsuits, the inconsistent acting, and the highest accident rate of any California beach. Hobie Buchannon (Stephen Amell) is the head honcho of Baywatch, following in the footsteps of his father, Mitch. He’s grown up since his days of being the most annoying damn weiner kid on TV, and now he’s got his own parental problems to worry about. Charlie (Jessica Belkin), his long-estranged daughter, has arrived on his doorstep from Texas with a desire to reconnect and enough lifeguard hours to qualify her for a job on Hobie’s squad. Noah Beck and Jessica Belkin in Baywatch. (Michael Becker/Fox) Time has not been kind to “Baywatch.” To be more accurate, it seems to have forgotten the show altogether. Despite those gargantuan ratings — a symbol of the glorious excesses of ‘90s syndication — it’s not a series with a heavy nostalgic afterglow or decades-late critical reassessment. In fairness, “Baywatch” was always a proudly low-brow combination of soap, scenery and slow-mo shamelessness. There wasn’t much to misunderstand, although 
-
-### Brad Bird, Andy Garcia and Marlon Wayans Among Astra Film Award Honorees Exclusive
-Tue, 29 Dec 2026 16:30:00 +0000 — https://www.thewrap.com/industry-news/awards/brad-bird-andy-garcia-and-marlon-wayans-among-astra-award-honorees-exclusive/
-
-Brad Bird, Andy Garcia and Marlon Wayans will be among the talents honored by the Hollywood Creative Alliance at the Astra Film Awards on Jan. 6 in Beverly Hills, TheWrap can report exclusively. Bird will receive the Filmmaking Achievement Award, honoring his extraordinary contributions to cinema across animation and live action. A two-time Academy Award-winning director, writer and producer, Bird is best known as the creator of the globally successful The Incredibles franchise and the filmmaker behind the acclaimed animated features Ratatouille and The Iron Giant. His live-action work includes the blockbuster Mission: Impossible – Ghost Protocol and Tomorrowland. Most recently, Bird directed, wrote and produced the Golden Globe and Critics Choice Award-nominated animated feature Ray Gunn, which is also nominated for Best Animated Feature at this year s Astra Film Awards. Garcia will receive the Timeless Award for his work as an actor, director in both film and television and as a music producer. Garcia garnered Academy Award and Golden Globe Award nominations for Best Supporting Actor for his performance in Francis Ford Coppola’s “The Godfather: Part III” in 1990. He later received an Emmy Award nomination and his second Golden Globe bid for his portrayal of legendary Cuban trumpeter Arturo Sandoval in HBO’s biopic “For Love or Country: The Arturo Sandoval Story.” Wayans will receive the Legacy Award, honoring his celebrated career as an actor, comedian, writer and producer 
-
-### Elon Musk, Sam Altman and Other AI Leaders to Testify in Congress on Guardrails
-Tue, 29 Dec 2026 16:26:30 +0000 — https://www.thewrap.com/media-platforms/politics/ai-leaders-congress-testify-elon-musk-sam-altman-february-2027/
-
-Elon Musk, Sam Altman and other tech leaders on the frontlines of artificial intelligence will testify before Congress in February on safety guardrails, Rep. Frank Pallone (D-N.J.), incoming chairman of the Energy and Commerce Committee, announced Tuesday. Joining the X and OpenAI chief executives will be Anthropic CEO Dario Amodei, Meta s Mark Zuckerberg and Google s Sundar Pichai. The hearing is scheduled for Feb. 9. “The American people want Congress to establish rules of the road for A.I., and we are ready to deliver strong, enforceable guardrails,” Pallone said in a statement to the New York Times , which first reported the news. “I’m hopeful these companies will be a productive part of that process.” In a separate X post promoting the hearing, Pallone added, As Congress works to establish strong, enforceable guardrails, it is imperative that the American people hear directly from the companies developing these technologies. As Chairman of the Energy and Commerce Committee, I’m convening a hearing with the CEOs of America’s leading AI companies. As Congress works to establish strong, enforceable guardrails, it is imperative that the American people hear directly from the companies developing these… &mdash; Rep. Frank Pallone (@FrankPallone) December 29, 2026 The Feb. 9 session will mark one of the first hearings in the Democratic-led Congress as concerns around the tech giants rapidly developing AI capabilities continue mounting through the new year. Pallone and other la
-
 ## Collider
 
-### 10 Greatest Sci-Fi Movies of 2026, Ranked
-Tue, 29 Dec 2026 20:44:19 GMT — https://collider.com/greatest-sci-fi-movies-2026-ranked/
+### The 10 Best The Cure Songs of All Time, Ranked
+Wed, 30 Dec 2026 12:08:20 GMT — https://collider.com/best-the-cure-songs-all-time-ranked/
 
-2026 has been a pretty solid year for cinema as a whole, but sci-fi movies have had an especially great time. From unexpected blockbusters like Project Hail Mary to the trilogy-ending Dune: Part Three , 2026 has delivered some amazing sci-fi movies that make full use of the theatrical experience, delivering visual spectacle and thoughtful narratives at the same time.
+It’s hard to summarize The Cure , at least in terms of the band’s overall sound and genre. “Rock,” yes, technically, but a few different kinds of rock, like a lot of gothic rock, and then some stuff that’s a bit more classifiable as alternative rock. There’s also a good deal of post-punk music to be found in the band’s discography, and then not to be discounted are the poppier songs by The Cure, either.
 
-### Win Free Tickets to Our Collider Ladies Night Screening of 'River' + Cast Q&A
-Tue, 29 Dec 2026 20:35:55 GMT — https://collider.com/river-screening-jane-levy-jessica-rothe-ladies-night/
+### Michael Fassbender’s (Very) R-Rated Serial Killer Thriller From Jo Nesbø Officially Returns to Streaming
+Wed, 30 Dec 2026 12:00:19 GMT — https://collider.com/michael-fassbender-the-snowman-jo-nesbo-streaming-starz-january-2027/
 
-Collider is thrilled to announce that we’re kicking off 2027 in a big way with a very special edition of Collider Ladies Night ! We’re proud to be teaming up with Universal Pictures and Blumhouse Atomic Monster to offer readers and fans the opportunity to see an early screening of River , starring scream queens Jane Levy ( Don’t Breathe , Evil Dead ) and Jessica Rothe ( Happy Death Day films, Pulse ). The movie will be followed up by a deep dive Q&A with Levy and Rothe to discuss the behind-the-scenes details and what it takes to survive a slasher movie — or die trying — from two of the genre’s best in the business, moderated by our own Perri Nemiroff !
+Netflix recently confirmed that its hit thriller series, Jo Nesbø's Detective Hole , has been renewed for a second season. The show debuted earlier this year to solid reviews and strong viewership, giving fans of Nesbø's bestselling detective novels the adaptation that they had been waiting for. This wasn't, however, the first time Hollywood had adapted stories about detective Harry Hole . Nearly a decade ago, an ill-fated movie designed to capitalize on a boom in the Nordic Noir genre opened to poor reviews and underwhelming box-office results.
 
-### 6 Great Sci-Fi Books With Perfect Endings
-Tue, 29 Dec 2026 20:23:19 GMT — https://collider.com/best-sci-fi-books-perfect-endings/
+### HBO’s ‘Harry Potter’ Next Episode Is Officially Getting Shorter Than Expected
+Wed, 30 Dec 2026 11:30:20 GMT — https://collider.com/harry-potter-episode-3-runtime/
 
-Science fiction is one of the most intricate and layered storytelling genres, a form that demands imaginative splendor, intense worldbuilding craft, and thematically resonant visions of futuristic or alternate realities. Just conjuring such a world, regardless of whether it’s a universe-spanning epic or a tight-knit, character-based drama, is a feat that demands meticulous care and detail. As such, finding ways to end such stories, to bring the whole, expansive breadth of the creation to a fine, rewarding conclusion, is no easy feat.
+There's some particularly good news for those of you who got out of bed at three o'clock on Christmas morning to watch Harry Potter and the Philosopher's Stone . Having spent the best part of two and a half hours waiting to find out which of the four Hogwarts houses Harry Potter was going to be sorted into, something the vast majority of you have known for nearly 30 years, there was probably very little point in going back to bed. This weekend, you'll be all done with Harry Potter before nine o'clock in the evening. In fact, you'll have six minutes to spare.
 
-### 'Avengers: Doomsday' Is Officially Getting Another New Version Added to Theaters in 2027
-Tue, 29 Dec 2026 19:25:54 GMT — https://collider.com/avengers-doomsday-russo-brothers-directors-commentary-theaterears/
+### Tom Hardy’s (Very) R-Rated Crime Movie Officially Hits Free Streaming Next Month
+Wed, 30 Dec 2026 11:30:20 GMT — https://collider.com/tom-hardy-bronson-free-streaming-tubi-january-2027/
 
-Ordinarily, if you'd paid good money to go and see the latest Avengers movie at your local theater and the two gentlemen sitting behind you proceeded to talk their way through the entire thing, you'd be well within your rights to ask somebody to have them removed from the building. Mind you, if you turned around and discovered that the two gentlemen in question were Anthony and Joe Russo , you might be inclined to let them carry on. As of Friday, you can even bring the pair of them along with you.
+Hot off the success of the second season of his Paramount+ series MobLand , Tom Hardy is gearing up to get cracking on the show's third season. The crime-drama series is executive-produced by Guy Ritchie , who gave Hardy one of his earliest prominent roles in Hollywood in RocknRolla . That same year, Hardy headlined another crime movie that introduced audiences around the world to his talents . It wasn't long before Christopher Nolan cast him in the blockbuster Inception , which took Hardy's career to another level. While fans wait for the third season of MobLand , they can check out his breakout crime film, which will soon be available on a free streaming service .
 
-### Behind the Scenes of 2026’s Biggest Movies & TV Shows | Collider
-Tue, 29 Dec 2026 19:15:19 GMT — https://collider.com/video/behind-the-scenes-of-2026-s-biggest-movies-tv-shows-collider/
+### The 8 Most Immersive Fantasy Worlds in Books, Ranked
+Wed, 30 Dec 2026 11:05:18 GMT — https://collider.com/most-immersive-fantasy-worlds-books-ranked/
 
-Go behind the scenes of 2026’s biggest movies and TV shows with Collider’s exclusive celebrity interviews, set visits, and conversations with the filmmakers bringing these stories to life.
+There are few pleasures better than getting lost in a fantasy world . Enchanted forests, magical seas, and never-ending buildings can make a reader forget their own reality and live for a few hours somewhere magical. The best invented worlds can have interesting weather, different money, strange languages, old grudges, funny slang, bad food, and jokes that will make you believe you are there.
 
-### 10 Must-Watch Sci-Fi Movies, Ranked
-Tue, 29 Dec 2026 18:53:18 GMT — https://collider.com/best-sci-fi-movies-must-watch-ranked/
+### HBO Max Officially Has Every Harry Potter Movie in the Top 10 Except 3
+Wed, 30 Dec 2026 11:00:18 GMT — https://collider.com/harry-potter-franchise-streaming-success-hbo-max-december-2026/
 
-Science fiction can be fun and adventurous, or it can ask meaningful questions about ethics, humanity, and what may come next in the world. Many of the best sci-fi movies manage to combine both elements, which can create a movie night that is both exciting and meaningful. Sci-fi has always been an amazing vehicle to explore political, ethical, and social questions that can otherwise feel unapproachable.
+This Christmas has been extra special for Harry Potter fans. With the debut of the first two episodes of the new Harry Potter series , we have a new Harry ( Dominic McLaughlin ), Ron ( Alastair Stout ), and Hermione ( Arabella Stanton ), a teachers’ lounge full of new faces, and a fantastic return to Hogwarts. Created by Francesca Gardiner and directed by Mark Mylod , the series has charmed even the naysayers and is being widely discussed online .
 
-### Scarlett Johansson’s (Very) R-Rated Movie Is Officially Leaving Netflix
-Tue, 29 Dec 2026 18:15:18 GMT — https://collider.com/don-jon-streaming-exit-netflix-january-9-2027/
+### Netflix’s 6-Part “Hate Watch” Series Explodes on Streaming One Last Time
+Wed, 30 Dec 2026 10:31:18 GMT — https://collider.com/emily-in-paris-season-6-streaming-success-netflix-december-2026/
 
-Back in 2013, Scarlett Johansson starred in a movie about a man who was having considerably more success establishing a meaningful relationship with his computer than he was with any of the women in his life. Actually, come to think of it, Scarlett Johansson starred in two of those movies in 2013. And while Joaquin Phoenix was having the time of his life chatting away to Johansson's operating system in Spike Jonze 's Her , Joseph Gordon-Levitt was using his laptop for something else entirely.
+It’s hard to believe that our stay with one of Netflix's most popular yet hated shows has already come to a close. In the course of the last six seasons, we saw Emily ( Lily Collins ) go from a Chicago marketing executive who is set to bring an American mindset to a Paris marketing firm to a woman who is shaped by the French city, falling in love, eating good food, and navigating complex relationships.
 
-### Anne Hathaway and Dakota Johnson’s (Very) R-Rated Thriller Is Officially a Prime Video Smash
-Tue, 29 Dec 2026 18:00:19 GMT — https://collider.com/verity-streaming-success-prime-video/
+### 5 Near-Perfect Crime Books To Read Over a Weekend
+Wed, 30 Dec 2026 10:24:18 GMT — https://collider.com/crime-books-read-weekend/
 
-If, at any point over the Christmas holidays, your mother asked you to put on that movie on Prime Video with Anne Hathaway in it, hopefully you took a moment to establish which of the two Michael Showalter movies she was referring to. There's the one where Hathaway takes her daughter to Coachella and ends up going out with the lead singer of a boy band. That one's called The Idea of You . It's probably best you let her watch the other one in her own time.
+There's a particular pleasure in reading a crime novel whose author understands exactly when to withhold information. A seemingly harmless remark can sit unnoticed for fifty pages before suddenly becoming the most important sentence in the entire book. Equally irresistible is the experience of following a morally compromised protagonist whose disastrous decisions become more fascinating with every passing chapter.
 
-### Apple’s 700-Day Streaming Streak Proves This (Currently) 6-Part Crime Thriller Is Better Than ‘Severance’ and ‘Silo’
-Tue, 29 Dec 2026 17:45:19 GMT — https://collider.com/slow-horses-700-day-streaming-streak/
+### The 10 Best-Loved Action Movies of All Time, Ranked
+Wed, 30 Dec 2026 10:08:18 GMT — https://collider.com/best-loved-action-movies-all-time-ranked/
 
-On Friday, April 8, 2022, Apple TV subscribers sat down to watch Adam Scott discover that his wife was still alive in the quite magnificent first season finale of Severance . Now, if you were looking for something else to watch on Apple that particular evening, you might have stumbled across a brand-new British spy thriller starring Gary Oldman , which had just released its third episode. By the time Scott got back in the elevator at Lumon Industries, you'd have had another 21 episodes of Slow Horses to get through. And that was nearly two years ago.
+Watch people walk out of a great action movie . Grown men push through the exit doors a little harder than they need to. Teenagers throw practice punches in the parking lot. Somebody always drives home a bit too fast. For two hours, everyone in that dark room believed they could take on a whole building full of bad guys, and the feeling doesn't wear off right away.
 
-### The 10 Best Neo-Noirs Ever Made, Ranked
-Tue, 29 Dec 2026 17:45:19 GMT — https://collider.com/best-neo-noir-movies/
+### ‘Stick’ Creator Teases the Big Shift Coming in Season 3 After That Nail-Biting Season 2 Finale
+Wed, 30 Dec 2026 08:01:20 GMT — https://collider.com/stick-season-2-finale-creator-jason-keller-season-3-tease/
 
-The classic noir period, which roughly encompasses the 40s and 50s , was one that wasn’t openly recognized by many of the filmmakers who were making the films that defined it. Directors like Billy Wilder and Howard Hawks were making what were commonly referred to as melodramas, often pulled straight from the pages of popular detective and crime novels. It wasn’t until after the genre had reached the end of its classic period, that filmmakers really began to dig into the specifics of it, to deliberately subvert and exploit. Neo-noirs have arguably had an even larger impact on cinema than their classic predecessors based simply on the sheer quantity of them made over the past 60 plus years.
+Editor's note: The following contains spoilers for Stick Season 2.
 

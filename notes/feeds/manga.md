@@ -1,72 +1,87 @@
-# Manga — harvested 2026-12-29T20:57:23.970Z
+# Manga — harvested 2026-12-30T12:16:45.682Z
 
 ## Anime News Network
 
-### Ryōma Kitada Launches Yua-san wa (Kakko) Kawaii Manga
-Tue, 29 Dec 2026 15:00:00 -0500 — https://www.animenewsnetwork.com/news/2026-12-29/ryoma-kitada-launches-yua-san-wa-kawaii-manga/.245294
+### Shunji Etō's New Manga Launches on WEBTOON in 9 Languages
+Wed, 30 Dec 2026 04:38:22 -0500 — https://www.animenewsnetwork.com/news/2026-12-30/shunji-eto-new-manga-launches-on-webtoon-in-9-languages/.245280
 
-Manga about cute boy that wants to be cool, along with his beautiful older neighbor
+<cite>The Assassin Hero's Astra Path</cite> manga launched on December 21
 
-### Psyren ‒ Episode 10
-Tue, 29 Dec 2026 14:30:00 -0500 — https://www.animenewsnetwork.com/review/psyren/episode-10/.245335
+### Akira Akatsuki to End Glico With Landmines Manga on January 8
+Wed, 30 Dec 2026 04:32:38 -0500 — https://www.animenewsnetwork.com/news/2026-12-30/akira-akatsuki-to-end-glico-with-landmines-manga-on-january-8/.245292
 
-The <i>Psyren</i> anime's only real merit as an adaptation, is as a stark reminder that anime isn't an inherently superior medium to manga.
+Manga adaptation of Yugo Aosaki novel launched in October 2024
 
-### Hideyoshico Launches New Seventh Sense Fantasy Manga
-Tue, 29 Dec 2026 14:00:00 -0500 — https://www.animenewsnetwork.com/news/2026-12-29/hideyoshico-launches-new-seventh-sense-fantasy-manga/.245313
+### 'Dōshi Shōjo yo, Teki o Ute' Manga About Female WW2 Soviet Sniper Enters Last Arc
+Wed, 30 Dec 2026 04:26:25 -0500 — https://www.animenewsnetwork.com/news/2026-12-30/doshi-shojo-yo-teki-o-ute-manga-about-female-ww2-soviet-sniper-enters-last-arc/.245341
 
-Otherworld fantasy BL story debuts on February 25
+Manga launched in July 2023
 
-### Mihona Fujii Launches New Pappara-legal! Romantic Comedy Manga
-Tue, 29 Dec 2026 13:00:00 -0500 — https://www.animenewsnetwork.com/news/2026-12-29/mihona-fujii-launches-new-pappara-legal-romantic-comedy-manga/.245314
+### The Fed-Up Office Lady Wants to Serve the Villainess Manga to End in Volume 8
+Wed, 30 Dec 2026 04:19:41 -0500 — https://www.animenewsnetwork.com/news/2026-12-30/the-fed-up-office-lady-wants-to-serve-the-villainess-manga-to-end-in-volume-8/.245340
 
-Legal rom-com manga debuts on January 28
+Manga launched in August 2022; volume 7 shipped on December 24
 
-### Witch and Mercenary Volumes 5-6 Light Novel Review
-Tue, 29 Dec 2026 12:00:00 -0500 — https://www.animenewsnetwork.com/review/witch-and-mercenary-volumes-5-6/light-novel/.244382
+### Kou Fumimura's Manga Lover Manga Ends
+Wed, 30 Dec 2026 00:00:00 -0500 — https://www.animenewsnetwork.com/news/2026-12-30/kou-fumimura-manga-lover-manga-ends/.245232
 
-Our <i>Witch and Mercenary</i> are settling in just fine on the Unknown Continent, but they’re about to face their greatest battle yet: getting separated. And is the writing on the wall for their developing partnership?
+Manga about editor, aspiring manga creator launched in April 2025
 
-### Gintama: Smartphone Battle Chronicle Game Ends Service on February 24
-Tue, 29 Dec 2026 12:00:00 -0500 — https://www.animenewsnetwork.com/news/2026-12-29/gintama-smartphone-battle-chronicle-game-ends-service-on-february-24/.245320
+### Voice-Acting Couple Yūki Kaji, Ayana Taketatsu Appear in Wedding Ad
+Tue, 29 Dec 2026 23:59:00 -0500 — https://www.animenewsnetwork.com/interest/2026-12-29/voice-acting-couple-yuki-kaji-ayana-taketatsu-appear-in-wedding-ad/.245203
 
-Game launched on February 4 earlier this year
+It's the 1st time they have co-starred in a live-action commercial
 
-### New Konosuba Game Launches for Smartphones, PC on February 28
-Tue, 29 Dec 2026 11:00:00 -0500 — https://www.animenewsnetwork.com/news/2026-12-29/new-konosuba-game-launches-for-smartphones-pc-on-february-28/.245318
+### Piero Karasu, Shimazu's The Saint Teacher's Witchcraft Is Progressive! Manga Ends
+Tue, 29 Dec 2026 23:00:00 -0500 — https://www.animenewsnetwork.com/news/2026-12-29/piero-karasu-shimazu-the-saint-teacher-witchcraft-is-progressive-manga-ends/.245233
 
-Trailer previews game's theme song by Machico
+3rd, final volume ships digitally on February 27
 
-### 'Ippon' Again! Creator Yu Muraoka Launches Lacrosse Manga
-Tue, 29 Dec 2026 05:12:23 -0500 — https://www.animenewsnetwork.com/news/2026-12-29/ippon-again-creator-yu-muraoka-launches-lacrosse-manga/.245328
+### Takuma Morishige's Ō ga Neko ni Natta Manga Ends
+Tue, 29 Dec 2026 22:00:00 -0500 — https://www.animenewsnetwork.com/news/2026-12-29/takuma-morishige-o-ga-neko-ni-natta-manga-ends/.245234
 
-<i>Hoshikuzu Cross</i> launches on January 10
+<cite>My Neighbor Seki</cite> creator's fantasy manga launched in February 2025
 
-### Nia Liston: The Merciless Maiden Anime's New Video Reveals More Cast, New Theme Songs
-Tue, 29 Dec 2026 05:10:53 -0500 — https://www.animenewsnetwork.com/news/2026-12-29/nia-liston-the-merciless-maiden-anime-new-video-reveals-more-cast-new-theme-songs/.245329
+### Chihiro Orihi, Mushihara's Jūji Tonbo wa Sora o Tobanai Manga Ends
+Tue, 29 Dec 2026 21:00:00 -0500 — https://www.animenewsnetwork.com/news/2026-12-29/chihiro-orihi-mushihara-juji-tonbo-wa-sora-o-tobanai-manga-ends/.245270
 
-Ryōta Ōsaka, Jun Kasama, Mariya Ise, Daisuke Hirakawa join cast in 2nd part
+Final volume ships on February 26
 
-### Yū Ōhashi, Teito Yuzuriha to Launch Topman Manga on January 12
-Tue, 29 Dec 2026 05:01:46 -0500 — https://www.animenewsnetwork.com/news/2026-12-29/yu-ohashi-teito-yuzuriha-to-launch-topman-manga-on-january-12/.245327
+### Before You Go Extinct Manga Duo Launch New Manga
+Tue, 29 Dec 2026 20:00:00 -0500 — https://www.animenewsnetwork.com/news/2026-12-29/before-you-go-extinct-manga-duo-launch-new-manga/.245273
 
-Manga about legendary hitman forced to topple corrupt government
+<cite>Tomodachi ga Zombie ni Natta</cite> debuted on December 24
 
-### Silent Hill f Manga About Fox Mask Delayed to February 2027
-Tue, 29 Dec 2026 04:38:53 -0500 — https://www.animenewsnetwork.com/news/2026-12-29/silent-hill-f-manga-about-fox-mask-delayed-to-february-2027/.245326
+### Let Me Listen to Your Heartbeat Manga Ends
+Tue, 29 Dec 2026 19:00:00 -0500 — https://www.animenewsnetwork.com/news/2026-12-29/let-me-listen-to-your-heartbeat-manga-ends/.245269
 
-Manga originally slated for late 2026
+Final volume ships on February 22
 
-### Moriarty the Patriot Manga Takes 1-Issue Break
-Tue, 29 Dec 2026 00:00:00 -0500 — https://www.animenewsnetwork.com/news/2026-12-29/moriarty-the-patriot-manga-takes-1-issue-break/.245303
+### Fall in Love Like a Comic's Chitose Yagami Launches New Manga
+Tue, 29 Dec 2026 18:00:00 -0500 — https://www.animenewsnetwork.com/news/2026-12-29/fall-in-love-like-a-comic-chitose-yagami-launches-new-manga/.245274
 
-Series returns on February 4
+<cite>Kuroba Jin ni wa Koishinai?</cite> debuts on February 3
 
 ## Crunchyroll News
 
 _Nothing in the last 48 hours._
 
 ## Anime Corner
+
+### BanG Dream! MyGO!!!!! // Ave Mujica Anime Unveils Countdown Video Highlighting Taki Shiina
+Wed, 30 Dec 2026 03:02:31 GMT — https://animecorner.me/bang-dream-mygo-ave-mujica-anime-unveils-countdown-video-highlighting-taki-shiina/
+
+BanG Dream! MyGO!!!!! // Ave Mujica anime released its second countdown video on Wednesday,&hellip;
+
+### A Season for Romance: Three Series That Stand Out in Fall 2026
+Tue, 29 Dec 2026 23:56:09 GMT — https://animecorner.me/three-romance-anime-that-stand-out-in-fall-2026/
+
+Firefly Wedding, The Ramparts of Ice Season 2 and a witch asked for a love potion: three Fall 2026 romance anime that stand out.
+
+### HIDIVE to Stream Uncensored Version of MURCIÉLAGO Anime in January
+Tue, 29 Dec 2026 20:59:12 GMT — https://animecorner.me/hidive-to-stream-uncensored-version-of-murcielago-anime-in-january/
+
+HIDIVE confirmed via its website that it will stream an uncensored version of the&hellip;
 
 ### Anime Market Tops ¥4 Trillion for the First Time, With 57% Coming From Outside Japan
 Tue, 29 Dec 2026 19:53:20 GMT — https://animecorner.me/japan-anime-market-record-4-45-trillion-yen-2025/
@@ -113,21 +128,6 @@ Tue, 29 Dec 2026 11:00:02 GMT — https://animecorner.me/ace-of-the-diamond-act-
 
 Ace of the Diamond Act II Season 2 concludes with Episode 25, bringing the TV anime to 203 episodes since its October 2013 debut.
 
-### Under Ninja Manga to Enter Final Arc in March After 3-Month Hiatus
-Tue, 29 Dec 2026 06:28:21 GMT — https://animecorner.me/under-ninja-manga-to-enter-final-arc-in-march-after-3-month-hiatus/
-
-Kengo Hanazawa’s Under Ninja manga will take a break ahead of its final arc, which is scheduled to begin on March 29, 2027.
-
-### The Apothecary Diaries Cover Prompts CanCam's First-Ever Reprint for an Anime or Manga Collaboration
-Tue, 29 Dec 2026 06:11:00 GMT — https://animecorner.me/the-apothecary-diaries-cancam-issue-reprint/
-
-CanCam’s special edition with Maomao and Jinshi on the cover is getting a reprint after selling out at many stores in Japan.
-
-### The Apothecary Diaries Movie Tops 2.8 Billion Yen in 17 Days in Japan
-Tue, 29 Dec 2026 04:58:20 GMT — https://animecorner.me/the-apothecary-diaries-movie-tops-2-8-billion-yen-in-17-days-in-japan/
-
-The Apothecary Diaries’ first movie has sold over 1.91 million tickets in Japan since its December 11 premiere.
-
 ## MyAnimeList News
 
 ### Mou Ippon! Creator Begins New Manga Hoshikuzu Cross in January 2027
@@ -160,19 +160,14 @@ Mon, 28 Dec 2026 06:31:11 -0800 — https://myanimelist.net/news/75105563?_locat
 
 The Ultraman&times;Gridman Special Night: Yume no Hero Show special event at Tokyo Dome City announced a new Gridman anime project, titled Next Gridman Project on Sunday, revealing the main staff, a concept visual (pictured), and an announcement promo. Staff Director: Okamoto (Mecha-ude) Series Composition, Script: Toshizou Nemoto (Macross &Delta;) Special Effects Supervisor: Takanori Tsujimoto (Monster Strike The Animation) Music: Kow Otani (Kenja no Mago) Studio: TriF Studio Based on the Denk...
 
-### Ruri Dragon Reveals Lead Cast, Main Staff, Teaser Promo, Fall 2027 Premiere
-Mon, 28 Dec 2026 02:27:09 -0800 — https://myanimelist.net/news/75105070?_location=rss
-
-Production company Shochiku opened an official website for the Ruri Dragon television anime on Monday, revealing the lead cast, main staff, teaser visual (pictured right), and teaser promotional video. Produced by Kyoto Animation, the anime adapting Masaoki Shindou s supernatural comedy manga, will premiere in Fall 2027. Voice actress Chiaki Omigawa (Hanasaku Iroha, Soul Eater) is starring the anime as Ruri Aoki. Staff Director: Takuya Yamamura (Tsurune: Kazemai Koukou Kyuudou-bu) Series C...
-
 ## Otaku USA
 
 _Nothing in the last 48 hours._
 
 ## Anime UK News
 
-### Rock is a Lady’s Modesty Volume 1 Review
-Mon, 28 Dec 2026 10:00:42 +0000 — https://animeuknews.net/2026/12/rock-is-a-ladys-modesty-volume-1-review/
+### City Hunter The Movie: Angel Dust Review
+Wed, 30 Dec 2026 10:00:19 +0000 — https://animeuknews.net/2026/12/city-hunter-the-movie-angel-dust-review/
 
-Forced to give up a love of her father’s rock music after her mother remarries into high society, Lilisa Suzunomiya is roughly pulled back into that world after meeting fellow student Otoha Kurogane. Striking up a rivalry with the potty-mouthed drummer, the pair start a band to challenge the prim and proper façade they have to put up at school.
+Tsukasa Hojo’s 80s classic returns in this all-new action-packed film that sees titular City Hunter Ryo Saeba get involved with the hunt for Angel Dust Modified, a deadly substance that can turn people into mindless super soldiers.
 

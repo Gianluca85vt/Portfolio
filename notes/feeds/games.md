@@ -1,6 +1,11 @@
-# Games — harvested 2026-12-29T20:57:23.970Z
+# Games — harvested 2026-12-30T12:16:45.682Z
 
 ## Eurogamer
+
+### Queen's Domain, a very big hole, and the brilliant moment that changed everything
+Wed, 30 Dec 2026 10:11:00 +0000 — https://www.eurogamer.net/queens-domain-best-of-2026
+
+As 2026 draws to a close, Eurogamer is celebrating another stellar year of releases with a look at some of our favourite video game moments from the last 12 months. Today, Matt explores an island and finds a hole that flips everything on its head in Queen's Domain. Read more
 
 ### Marbles on Stream developer says it won't "abandon" AI tools after Twitch boycott and Steam review backlash
 Tue, 29 Dec 2026 15:52:10 +0000 — https://www.eurogamer.net/marbles-on-stream-ai-backlash-ceo-responds
@@ -32,28 +37,20 @@ Mon, 28 Dec 2026 12:20:10 +0000 — https://www.eurogamer.net/pokemon-winds-wave
 
 Game Freak has revealed development on Pok&eacute;mon Winds and Waves is "still going strong" but did not firm up either game's existing 2027 window. Read more
 
-### Kingdom Hearts 4 will finish development and launch in 2027, says co-director
-Mon, 28 Dec 2026 10:59:30 +0000 — https://www.eurogamer.net/kingdom-hearts-4-2027-gold-master-yasue
-
-It's happening: Kingdom Hearts 4 co-director Tai Yasue has confirmed that 2027 will be the year the hugely anticipated game will finally launch. Read more
-
-### My best gaming moment in 2026 was bullying a sweet old man in his home, via Zero Parades: For Dead Spies
-Mon, 28 Dec 2026 10:00:00 +0000 — https://www.eurogamer.net/zero-parades-for-dead-spies-best-of-2026
-
-As 2026 draws to a close, Eurogamer is celebrating another stellar year of releases with a look at some of our favourite video game moments from the last 12 months. Today, Zero Parades: For Dead Spies takes a deliciously cruel turn, for Alexis Ong. Read more
-
 ## GamesIndustry.biz
 
-### Fuse Games head Matt Webster on how Star Wars: Galactic Racer was made using distributed development | Best of 2026
-Mon, 28 Dec 2026 11:01:00 +0000 — https://www.gamesindustry.biz/fuse-games-head-matt-webster-on-how-star-wars-galactic-racer-was-made-using-distributed-development-best-of-2026
-
-GamesIndustry.biz spoke to some of the industry's most high profile figures in 2026, so to end the year, we're spotlighting some of the best features published on the site. Read more
+_Nothing in the last 48 hours._
 
 ## VG247
 
 _Nothing in the last 48 hours._
 
 ## Push Square
+
+### Game of the Year: Sammy s Top 5 PS5 Games of 2026
+Wed, 30 Dec 2026 11:00:00 GMT — https://www.pushsquare.com/features/game-of-the-year-sammys-top-5-ps5-games-of-2026
+
+Gacha way I like it. Our individual Game of the Year articles allow our lovely team of writers and editors to share their own personal PS5 picks for 2026. Today, it's the turn of big boss man Sammy Barker . 5. Arknights: Endfield Read the full article on pushsquare.com
 
 ### Game of the Year: Best PS5 Action Game of 2026
 Tue, 29 Dec 2026 20:00:00 GMT — https://www.pushsquare.com/features/game-of-the-year-best-ps5-action-game-of-2026
@@ -110,12 +107,12 @@ Mon, 28 Dec 2026 14:00:00 GMT — https://www.pushsquare.com/news/2026/12/update
 
 It's not sitting well. PS5 fans are fuming over a new global PS5 privacy policy which appears to suggest Sony can use your data to train AI tools. The document – sent out to players on Boxing Day but in effect since September 2026 – permits personal player information to be used to develop machine learning models. Read the full article on pushsquare.com
 
-### Game of the Year: Stephen s Top 5 PS5 Games of 2026
-Mon, 28 Dec 2026 11:00:00 GMT — https://www.pushsquare.com/features/game-of-the-year-stephens-top-5-ps5-games-of-2026
-
-Starting from zero. Our individual Game of the Year articles allow our lovely team of writers and editors to share their own personal PS5 picks for 2026. Today, it's the turn of assistant editor Stephen Tailby . 5. Denshattack Read the full article on pushsquare.com
-
 ## Game Developer
+
+### The five major events that shaped the game industry in 2026
+Tue, 29 Dec 2026 20:51:23 GMT — https://www.gamedeveloper.com/business/the-five-major-events-that-shaped-the-game-industry-this-year-2026-wrap-up
+
+2026 is at a close and will be remembered as a complicated year for the game industry, shaped by the prevalence of AI, an ongoing surge of layoffs, and a stellar season for video game releases.
 
 ### Paradox Interactive reportedly mandates generative AI usage in game development
 Tue, 29 Dec 2026 16:17:28 GMT — https://www.gamedeveloper.com/business/paradox-interactive-reportedly-mandates-generative-ai-usage-in-game-development
@@ -146,6 +143,31 @@ Mon, 28 Dec 2026 14:00:30 +0000 — https://www.videogameschronicle.com/features
 
 ## Polygon
 
+### 7 Greatest Werewolf Horror Movies of All Time
+Wed, 30 Dec 2026 11:00:20 GMT — https://www.polygon.com/best-werewolf-horror-movies/
+
+As you might know if you've seen it already, the only other movies like Werwulf are in Eggers' own back catalogue. There's nothing else quite like Werwulf in the Western film canon to date, and it has a genuine claim to being the best werewolf movie of all time.
+
+### 5 Hilariously Dark ‘Far Side’ Comics Starring Polar Bears
+Wed, 30 Dec 2026 09:00:20 GMT — https://www.polygon.com/best-far-side-polar-bear-comics/
+
+If you read The Far Side with any regularity, you begin to notice certain patterns in Gary Larson's classic comic strip . Although The Far Side had no central characters and each day’s strip featured a new non sequitur, Larson used certain running gags for different types of characters. Scientists , for example, were often portrayed as overgrown children who play pranks on one another or who are eager to chase after a nearby ice cream truck. Cavemen , unsurprisingly, were depicted as idiots with generally useless primitive inventions.
+
+### 6 Modern Fantasy Books That Rival The Lord of the Rings
+Wed, 30 Dec 2026 04:03:42 GMT — https://www.polygon.com/6-modern-fantasy-books-like-lord-of-the-rings/
+
+J.R.R. Tolkien's The Lord of the Rings remains one of the most remarkable achievements in fantasy literature . With the sprawling world of Middle-earth, its ancient civilizations and intricate mythology, and the unforgettable journey of friendship and sacrifice , Tolkien created a fictional landscape that feels as tangible as New York City. More than seven decades after its publication, the story of Frodo Baggins and the Fellowship continues to set the standard for epic fantasy, inspiring generations of authors to dream bigger and build worlds of their own.
+
+### 5 Hilarious ‘Peanuts’ Comics Starring Snoopy as an Ice Skater
+Wed, 30 Dec 2026 01:00:21 GMT — https://www.polygon.com/5-best-peanuts-snoopy-ice-skating/
+
+Everyone knows about the World War I Flying Ace, Snoopy’s alter ego in Peanuts , in which he flies atop his doghouse in combat with the famous Red Baron. There’s also Joe Cool, Snoopy’s suave, sunglasses-wearing persona in which he’s the coolest dog in history. But Snoopy has many, many more alter-egos , so many that I’d be concerned about him having an identity crisis.
+
+### Every kid had this experience
+Tue, 29 Dec 2026 21:51:07 GMT — https://www.polygon.com/video/every-kid-had-this-experience/
+
+Sometimes you just want to be included.
+
 ### Tom Holland's Blockbuster Video Game Adaptation Is About to Be Pulled From Streaming
 Tue, 29 Dec 2026 20:06:31 GMT — https://www.polygon.com/uncharted-movie-leaving-hulu-january-2027/
 
@@ -171,32 +193,17 @@ Tue, 29 Dec 2026 17:24:55 GMT — https://www.polygon.com/spider-man-brand-new-d
 
 Spider-Man: Brand New Day is finally available to stream, but there’s a catch: it isn’t the version originally shown in theaters. Spider-Man: Brand New Day Extended Cut dropped on Netflix on Dec. 29, marking the film's subscription streaming debut (the theatrical cut has been available to rent or buy on VOD services like Prime Video since Oct. 6). Unfortunately, initial fan reactions to Brand New Day's Extended Cut have been mixed, which is a problem since this is the only version available on Netflix.
 
-### Avengers: Doomsday Directors Officially Reveal Secret Wars’ Surprising Genre Twist
-Tue, 29 Dec 2026 17:17:32 GMT — https://www.polygon.com/avengers-doomsday-post-credits-secret-wars-genre-reveal-fantasy-marvel/
-
-Avengers: Secret Wars has been something of a mystery since it was first announced by Marvel Studios. The sequel to Avengers: Doomsday has a lot riding on it for the MCU, as it seeks to streamline a bloated franchise into a single universe and reignite interest. While Doomsday opened to record-breaking box-office numbers , critical reception among press and fans alike has not been great . But Secret Wars may change that, and Marvel boss Kevin Feige has teased that the next film will be unlike anything fans have ever seen. Now, the film's directors have revealed what they have in store.
-
-### An Unexpected 'GTA 6' Character Can't Seem To Stay Out Of The Headlines
-Tue, 29 Dec 2026 17:12:31 GMT — https://www.polygon.com/gta-6-boobie-mike-forbs-actor-threats-george-anthony-richardson-lawsuit/
-
-Boobie, the character you meet in the third chapter of Grand Theft Auto 6 , isn't meant to be particularly likable . The character's rudeness was apparently a little too convincing for some fans — and now, the performance itself is at the center of a legal dispute with GTA 6 developer Rockstar .
-
-### Review: Fox’s ‘Baywatch’ Reboot Is a Glorious Throwback to a Lost Era of Television
-Tue, 29 Dec 2026 17:00:21 GMT — https://www.polygon.com/baywatch-2027-fox-review-stephen-amell/
-
-You don't need to have seen a single episode of Baywatch to know what it is. The red swimsuits, the impossibly attractive lifeguards, and the slow-motion running have transcended generations, becoming as much a part of pop culture as the TV show itself. Nearly four decades after the original series premiered, Fox is bringing the franchise back with all of those familiar ingredients intact. The biggest surprise is how easy it is to get invested in the personal lives of a bunch of people who seemingly haven't eaten a carb since Labor Day.
-
-### Epic Games Store Gives Away Gripping Crafting Survival Game for 24 Hours
-Tue, 29 Dec 2026 16:27:31 GMT — https://www.polygon.com/the-survivalists-epic-games-store-free-holiday-offer/
-
-Epic Games is hosting a major holiday sale until Jan. 7. In addition to discounts on a wide variety of games, the Epic Games Store drops a free game every day at 11 a.m. ET. Since the start of the sale, it's given away awesome games, such as Alien: Isolation , Deathloop , and PlateUp! .
-
-### Star Wars Boss Responds to Fan Backlash Ahead of Ashoka Season 2
-Tue, 29 Dec 2026 16:01:44 GMT — https://www.polygon.com/star-wars-ahsoka-season-2-dave-filoni-rebels-season-5-backlash/
-
-2026 has been a year of change for Star Wars. Longtime franchise creative Dave Filoni , who has been involved in everything from The Clone Wars to The Mandalorian , was promoted to chief creative officer in January and has set the franchise on a new path. While Filoni has often been a fan favorite thanks to some amazing shows, his tenure as Star Wars boss hasn't been entirely smooth and fans are voicing their complaints ahead of Ahsoka season 2 , which premieres in January 2027.
-
 ## PC Gamer
+
+### PC Gamer Hardware Awards: The best webcam of 2026 is... the Yololiv Yolocam S3
+Wed, 30 Dec 2026 12:00:00 +0000 — https://www.pcgamer.com/hardware/webcams/pc-gamer-hardware-awards-the-best-webcam-of-2026-is-the-yololiv-yolocam-s3/
+
+Yololiv Yolocam S3 Though it's not the cheapest 4K webcam of the year, it does offer the best quality, and at a price that is lower than that of worse 4K webcams in the not-so-distant past. It's rocking a huge sensor, and when you get it plugged in, that shows immediately. Key specs: 4K at 30 fps / 1080p at 60 fps | 82 ° | 1/1.28" CMOS sensor | 185 g View Deal Read our full review Soooo, 2026 was great for gaming hardware, right? You just have to ignore graphics cards, memory, storage, laptops, handhelds… well, webcams were pretty good anyway. Gear of the Year (Image credit: Future) Check out more of the year's best tech in our PC Gamer Hardware Awards 2026 coverage. You've got new entries from Obsbot, Razer, and Yololiv, and the even wider adoption of 4K capture. Admittedly, 4K is still a bit overkill, but its value proposition has come further to the forefront as 4K has become cheaper, and more apps and software have adopted the resolution. I've had my grubby mitts on all sorts this year. Razer's Kiyo range saw two new options ; Obsbot's Tiny 3 and Tiny 3 Lite webcams were polished and smart, though still pretty costly. I even got a hold of Dell's Pro 5 webcam with its Windows Hello compatibility. But not one of these managed to beat out the Yololiv Yolocam S3 for pure quality. Yolocam might be a silly name, but I can assure you it's a webcam that means business. When I first saw Yololiv promise the S3 is " The closest you can get to a DSLR ", I thought it was just marketin
+
+### Playing James Bond in a videogame 'felt the closest thing to theater,' says 007: First Light lead Patrick Gibson
+Tue, 29 Dec 2026 23:07:14 +0000 — https://www.pcgamer.com/games/action/playing-james-bond-in-a-videogame-felt-the-closest-thing-to-theater-says-007-first-light-lead-patrick-gibson/
+
+IO Interactive's 007 First Light brought the developer's signature style for stealth-action and improvisational gameplay to the spectacle-driven universe of James Bond. Nominated for several awards at The Game Awards 2026, including Game of the Year, Best Performance, and much more, IO Interactive's first attempt at a James Bond spy game received great acclaim and strong sales, proving that a James Bond game can focus on more than just shoot-'em-up gameplay and replaying the greatest hits of the franchise's 60-year history. Ahead of The Game Awards 2026, we got an early look at the new round of content coming to IO Interactive's Bond game, along with the opportunity to chat with the developers from IOI, including lead actor Patrick Gibson, about the making of First Light. In addition to sharing what the positive response has meant to them, the team also explained how the seven-year project opened up new ways to tell Bond's origin story. One of the great successes of 007: First Light is that it's a Bond videogame that truly aims to deliver a more complete experience of being James Bond. While most other Bond videogames focus on action, First Light takes a more holistic approach to being an international super spy, leading players on missions where they have to use their gadgets, quick wits, social engineering, and, yes, shooting skills to succeed. Along with focusing on Bond's origin story and how he earned the codename, it embraces the medium's focus on interactivity to make 
 
 ### Steam slop is a problem, but stricter Valve curation is a fraught solution
 Tue, 29 Dec 2026 20:00:00 +0000 — https://www.pcgamer.com/games/over-35-000-games-released-on-steam-this-year-but-most-people-only-played-a-few-where-do-we-go-from-here/
@@ -223,15 +230,15 @@ Tue, 29 Dec 2026 15:00:00 +0000 — https://www.pcgamer.com/games/2026-was-an-al
 
 We are awash in the new. As we speak, 46 trillion people are playing Grand Theft Auto 6 in the most criminal Christmas period since 1927 . Fewer—but still many—are playing Path Of Exile 2. Perhaps some are getting around to Resident Evil Requiem, or Onimusha, or Queen's Domain (you should play Queen's Domain). But it has also been a year of the old. Games stately and refined have received touch-ups in their droves while others have been re-released, remastered, remembered. For those of us with one foot in the past—who look for the resurrection of the dead (updates for Pillars of Eternity) and the life of the world to come (inducement to finally beat Thief 1)—2026 has been remarkable. So while there will be plenty of roundups out there of the best games of 2026, here are a few of my own highlights: testaments to a killer year for terminal nostalgics. Pillars of Eternity 1 & 2 came back (Image credit: Obsidian) Did you hear Pillars of Eternity got controller support? Because it did, and I've had little else on my mind since it happened. A full 10 years after POE1 first released, Obsidian popped up with a gift for everyone with a Steam Deck and a crippling inability to let things go: gamepad controls for the original game and its sequel . No more valiant attempts to translate the games' default KBAM controls to a Steam Input layout—now PC players had access to the same controls that console players have enjoyed for years. Great stuff, but maybe even more remarkable was the fact 
 
-### Having correctly predicted every beat of PC gaming in 2026* I am once more using my prophetic powers to manifest a banging 2027
-Tue, 29 Dec 2026 14:00:00 +0000 — https://www.pcgamer.com/hardware/having-correctly-predicted-every-beat-of-pc-gaming-in-2026-i-am-once-more-using-my-prophetic-powers-to-manifest-a-banging-2027/
-
-Two fateful years ago, I did something that turned the winds of fate: I made a wish for 2025. Multiple wishes, in fact . And a string of them came true: Valve announced all three products I wished for during the year. Naturally, I concluded I have prophetic powers, so last Christmas I made even more predictions for 2026. Sadly, I fear my powers must have dwindled, as most of my hopeful prophecies for this year were, umm, a little wide of the mark. But don't call me a false prophet just yet, as I think I have another year in me to redeem myself. And far be it from me to rein things in, I'm going big again this year. If the embers of my foresight can be rekindled, you'd better bet I'm not playing it safe. Let's go with some predictions I hope I can manifest into being. Jacob turns to his mind's inner sanctum. There, he leans over the embers of a once-keen prophetic power and blows, sending sparks flying into the void above. He tends to the flame and looks into the fire. By Prometheus' light, what fresh gifts await? In the flames, an image stirs. We'll get a new, completely different Logitech Superstrike (Image credit: Future) Hearken, all ye Superstruck. A time is foretold where Logitech's revolutionary tech will be housed in proper form. No longer with the old; a new shell awaits. My favourite piece of gear from 2026 is the Logitech G Pro X2 Superstrike . Not because it's the best mouse of the year, but because its analogue-haptic tech brings something genuinely new to the gam
-
 ### PC Gamer Hardware Awards: The best VR headset of 2026 is... the Steam Frame
 Tue, 29 Dec 2026 14:00:00 +0000 — https://www.pcgamer.com/hardware/vr-hardware/pc-gamer-hardware-awards-the-best-vr-headset-of-2026-is-the-steam-frame/
 
 Best VR headset 2026 Steam Frame The Steam Frame is a long-awaited successor to the very popular Valve Index. It does have a slightly different focus than the high-end headset, as the Frame is aiming for everyday ease of use rather than cutting-edge tech. It ditches the lighthouse tracking in favour of more convenient inside-out tracking, which works exceptionally well, even in the dark, and the lightweight and wire-free design means no more messing around to play in virtual reality. Key specs: 2160 x 2160 | Pancake lenses | Snapdragon SoC | Wireless | 256 GB / 1 TB Read our full review When Valve revealed its lineup of hardware launches for 2026, it was the Steam Frame I was most excited for. I'm glad to say it lived up to that hype, and while its launch was dampened by the memory crisis, I can't really hold that industry-wide phenomena against the device. It's made virtual reality easier than ever to pick up and play. Gear of the Year (Image credit: Future) Check out more of the year's best tech in our PC Gamer Hardware Awards 2026 coverage. I am a self-proclaimed VR head and I've spent considerable time in most of the popular VR headsets since the days of the HTC Vive and Oculus Rift. Yet whereas some people live in their virtual reality helmets, I only dip in and out for a couple of days at a time every few months or so. I don't have the space to keep a virtual reality set-up going all-year-round. The Steam Frame changes things. It has hugely impressed me with just how pl
+
+### Having correctly predicted every beat of PC gaming in 2026* I am once more using my prophetic powers to manifest a banging 2027
+Tue, 29 Dec 2026 14:00:00 +0000 — https://www.pcgamer.com/hardware/having-correctly-predicted-every-beat-of-pc-gaming-in-2026-i-am-once-more-using-my-prophetic-powers-to-manifest-a-banging-2027/
+
+Two fateful years ago, I did something that turned the winds of fate: I made a wish for 2025. Multiple wishes, in fact . And a string of them came true: Valve announced all three products I wished for during the year. Naturally, I concluded I have prophetic powers, so last Christmas I made even more predictions for 2026. Sadly, I fear my powers must have dwindled, as most of my hopeful prophecies for this year were, umm, a little wide of the mark. But don't call me a false prophet just yet, as I think I have another year in me to redeem myself. And far be it from me to rein things in, I'm going big again this year. If the embers of my foresight can be rekindled, you'd better bet I'm not playing it safe. Let's go with some predictions I hope I can manifest into being. Jacob turns to his mind's inner sanctum. There, he leans over the embers of a once-keen prophetic power and blows, sending sparks flying into the void above. He tends to the flame and looks into the fire. By Prometheus' light, what fresh gifts await? In the flames, an image stirs. We'll get a new, completely different Logitech Superstrike (Image credit: Future) Hearken, all ye Superstruck. A time is foretold where Logitech's revolutionary tech will be housed in proper form. No longer with the old; a new shell awaits. My favourite piece of gear from 2026 is the Logitech G Pro X2 Superstrike . Not because it's the best mouse of the year, but because its analogue-haptic tech brings something genuinely new to the gam
 
 ### PC Gamer survival sicko Christopher Livingston's top 10 games of the year
 Tue, 29 Dec 2026 13:00:00 +0000 — https://www.pcgamer.com/games/pc-gamer-survival-dweeb-christopher-livingstons-top-10-games-of-the-year/
@@ -248,21 +255,16 @@ Mon, 28 Dec 2026 22:42:48 +0000 — https://www.pcgamer.com/gaming-industry/game
 
 Earlier this month, Tabletop Simulator developers Berserk Games addressed suspicion from players that it used AI-generated art and other assets in its massive 2.0 update. "Tabletop simulator has zero AI assets in the game or outside it," creator Jason Henry wrote at the time in a now-edited Reddit post . Last week, Berserk Games released a full AI statement to clear things up even more. In it, Henry reiterates that neither the new logo nor "any of the artwork, models, textures, icons or other player-facing assets" were made with generative AI. However, the statement does confirm that the developer uses "AI-assisted programming" to help it "write code more efficiently, create automated tests and investigate bugs." Henry said the game engine Tabletop Simulator uses, Unity, is phasing out some of the systems it's built on and the AI-assisted programming tools are "particularly useful" for rewriting old systems and testing new ones. "What we love most about working on Tabletop Simulator is coming up with new ideas and figuring out how to bring them to life," Henry wrote. "Spending less time rewriting existing systems gives us more time to build tools like the Object Editor and Table Builder and see what you guys create with them." Berserk Games also points to Steam's AI disclosure guidelines for why it hasn't noted this on Tabletop Simulator's store page. Valve only requires developers to disclose AI-generated assets that players can see in the game rather than code running under
 
-### In a year of great 80+ hour games, Creature Kitchen is bite-sized but plenty fulfilling
-Mon, 28 Dec 2026 17:29:20 +0000 — https://www.pcgamer.com/games/sim/in-a-year-of-great-80-hour-games-creature-kitchen-is-bite-sized-but-plenty-fulfilling/
-
-Personal Pick (Image credit: Future) In addition to our main Game of the Year Awards 2026 , each member of the PC Gamer team is shining a spotlight on a game they loved this year. We'll post new personal picks each day throughout the rest of the month. You can find them all here . I'm tired, boss. In September Valheim hit 1.0, so I put another 90 or so hours into it (having already played it for 100 over the years). In October, Enshrouded went full release so now I've banked 80 more hours there. November was all GTA 6, all the time, to the tune of well over 100 hours (and I'm still nowhere near to being done). I love those long games, games you can play every day for weeks or even months, where they legitimately feel like they become a part of your life. But after the past few overly busy months I'm feeling a special appreciation for games that let me sit down and get through them in a single evening. Not every experience needs to provide endless hours of entertainment. Some can be just as effective within a single session. (Image credit: The Rat Zone) Creature Kitchen is. It's an offbeat cooking sim where you find yourself in a creaky little cabin in the woods preparing meals for a bunch of spooky creatures and critters. I finished it in a total of three hours (though it'll take another few hours to 100% it, which I plan to do on another delightful evening over the holiday break), and those three hours were just as satisfying as any three hours in all those bigger and longer
-
-### PC Gamer's hardware reviews of 2026: The PC gear which scored the highest... and the pariahs which scored the lowest
-Mon, 28 Dec 2026 17:00:00 +0000 — https://www.pcgamer.com/hardware/pc-gamers-hardware-reviews-of-2026-the-pc-gear-which-scored-the-highest-and-the-pariahs-which-scored-the-lowest/
-
-It's kinda tempting to look back on 2026 like it was some sort of fallow year for PC gaming hardware. A hiatus in tech owing to the fact that Sam Altman was greedily gathering RAM modules like some morally bankrupt vision of Smaug coiled around a mountain of memory. Actually, that's not fair. Gear of the Year (Image credit: Future) Check out more of the year's best tech in our PC Gamer Hardware Awards 2026 coverage. All the morally bankrupt AI moguls have been just as desperate to fit out more and more data centres with as much memory as their little fists can hold onto to justify balancing the global economy on the altar of an approximation of super-intelligence. And breathe. But while we've not had either a new graphics card generation from Nvidia or AMD, or a new round of desktop CPUs from AMD or Intel—refreshes and respins aside—there has still been a huge number of products released this year. And some of them have been genuinely great, too. Monitors have been some of the shining lights of PC gaming tech released in 2026, and we've actually reviewed more screens than any other category of hardware this year. That's been followed by mice and keyboards and headsets, because if you can't buy a damned gaming PC or upgrade your graphics card, you sure as hell better be able to upgrade your setup with some stellar peripherals. We have also reviewed a ton of laptops this year, too, though that has been among our lowest average scoring category of product. And I reckon I could h
-
 ## GameSpot
 
 _Nothing in the last 48 hours._
 
 ## Rock Paper Shotgun
+
+### The sixth RPS Christmas Cracker 2026
+Wed, 30 Dec 2026 10:00:00 +0000 — https://www.rockpapershotgun.com/the-sixth-rps-christmas-cracker-2026
+
+In this strange twilight. 'twixt Yuletide and the next star voyage, the RPS treehouse hurriedly conspires. Quills scratch and parchments spill as its panicked denizens roll up their explosive-laced gambits: Christmas Crackers. This year's last, desperate chance to be funny. Time to enjoy your lovely joke! Read more
 
 ### Edwin's most anticipated PC games for 2027
 Tue, 29 Dec 2026 17:00:00 +0000 — https://www.rockpapershotgun.com/edwins-most-anticipated-pc-games-for-2027
@@ -283,9 +285,4 @@ In this strange twilight. 'twixt Yuletide and the next star voyage, the RPS tree
 Mon, 28 Dec 2026 17:00:00 +0000 — https://www.rockpapershotgun.com/callum-most-anticipated-pc-games-for-2027
 
 2027 feels like a big year. Mainly because I turn 30 and will finally be able to relate to that one Bo Burnham song where he's terrified that no one will say "Ah, you're in your twenties. You're still young" ever again. But alas, I'm currently still 28 (or, actually, 29 by the time you're reading this). So, let's cover a few of the releases that will get the coveted, highly sought-after accomplishment of being the final games Callum Williams will play as a spry young man. Read more
-
-### The fourth RPS Christmas Cracker 2026
-Mon, 28 Dec 2026 10:00:00 +0000 — https://www.rockpapershotgun.com/the-fourth-rps-christmas-cracker-2026
-
-In this strange twilight. 'twixt Yuletide and the next star voyage, the RPS treehouse hurriedly conspires. Quills scratch and parchments spill as its panicked denizens roll up their explosive-laced gambits: Christmas Crackers. This year's last, desperate chance to be funny. Time to enjoy your lovely joke! Read more
 
