@@ -14,7 +14,6 @@ artistView:
   misses:
     - "Structure: reviewers describing Doomsday kept landing on the same complaint — scenes that assume you have done reading the film never shows you. A lookup tool helps the writer check a fact. It does not help the audience hold one."
     - "Pipeline: a canon index is only as good as the person who arbitrates it, and nothing reported so far names that person or that process."
-draft: true
 ---
 
 Every production that runs long enough grows a database, and it grows one late.
