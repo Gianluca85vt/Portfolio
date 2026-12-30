@@ -2094,5 +2094,10 @@
     "at": "2026-12-29T19:26:31.517Z",
     "facebookError": "1098893486828059/feed -> HTTP 400 Error validating access token: The session has been invalidated because the user changed their password or Facebook has changed the session for security reasons.",
     "bluesky": "at://did:plc:jphedra6dqvi3ylpnenvbsch/app.bsky.feed.post/3n5tf4e3xk622"
+  },
+  "paradox-ai-mandate-show-where-it-isnt": {
+    "at": "2026-12-30T11:11:54.697Z",
+    "facebookError": "1098893486828059/feed -> HTTP 400 Error validating access token: The session has been invalidated because the user changed their password or Facebook has changed the session for security reasons.",
+    "bluesky": "at://did:plc:jphedra6dqvi3ylpnenvbsch/app.bsky.feed.post/3n5uzwt6pic2o"
   }
 }
