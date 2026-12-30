@@ -35,6 +35,11 @@ Steam this year.** Games eight years old and older took 46%.
 
 ## Read the two numbers together
 
+<figure>
+  <img src="/img/blog/steam-replay-2026-new-games-10-percent-playtime/shot-02.jpg" loading="lazy" width="1440" height="810" alt="" />
+  <figcaption>Valve, via the official Dota 2 Steam page</figcaption>
+</figure>
+
 Replay is mostly a personal year-in-review, the shareable card with your own
 hours on it. The aggregate figures sit underneath, and they are the part worth
 reading.
