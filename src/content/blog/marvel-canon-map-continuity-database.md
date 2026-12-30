@@ -35,6 +35,11 @@ He did not say when it ships, who gets an account, or how far back it indexes.
 
 ## Eighty-odd years of source material is the easy half
 
+<figure>
+  <img src="/img/blog/marvel-canon-map-continuity-database/shot-02.jpg" loading="lazy" width="1440" height="810" alt="" />
+  <figcaption>Gage Skidmore, via Wikimedia Commons (CC BY-SA)</figcaption>
+</figure>
+
 Feige's own framing leaned on the comics — the best part of nine decades of
 them, dozens of issues a month, which is nominally the reading a Marvel writer
 inherits on day one. That archive is large and it is also already indexed to
