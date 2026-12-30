@@ -1,0 +1,14 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1200 900" width="1200" height="900" role="img" aria-label="Whalefall VFX: motion-capturing a moving set">
+  <defs>
+    <linearGradient id="bg" x1="0" y1="0" x2="0.6" y2="1">
+      <stop offset="0" stop-color="#18011F"/>
+      <stop offset="1" stop-color="#5B3FBF"/>
+    </linearGradient>
+  </defs>
+  <rect width="1200" height="900" fill="url(#bg)"/>
+  <text x="80" y="140" fill="#C9B9F2" font-family="Helvetica,Arial,sans-serif" font-size="30" letter-spacing="5">WHALEFALL &#183; FILM &amp; TV</text>
+  <text x="80" y="290" fill="#FFFFFF" font-family="Helvetica,Arial,sans-serif" font-size="112" font-weight="700">A SET THAT</text>
+  <text x="80" y="400" fill="#FFFFFF" font-family="Helvetica,Arial,sans-serif" font-size="112" font-weight="700">BREATHES</text>
+  <text x="80" y="480" fill="#E6DCFB" font-family="Helvetica,Arial,sans-serif" font-size="44">motion-captured in infrared, in stereo</text>
+  <text x="80" y="560" fill="#B9A6EA" font-family="Helvetica,Arial,sans-serif" font-size="30">W&#275;t&#257; Workshop built the stomach. Tracking it was the hard part.</text>
+</svg>
