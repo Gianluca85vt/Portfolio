@@ -1,0 +1,13 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1200 900" width="1200" height="900" role="img" aria-label="Super Mario Bros. plays Hamlet through the controller port">
+  <defs>
+    <linearGradient id="g" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0" stop-color="#18011F"/>
+      <stop offset="1" stop-color="#D6294E"/>
+    </linearGradient>
+  </defs>
+  <rect width="1200" height="900" fill="url(#g)"/>
+  <text x="80" y="150" font-family="Helvetica, Arial, sans-serif" font-size="34" fill="#ffffff" opacity="0.72" letter-spacing="4">SMB1 ACE · 40KB CARTRIDGE</text>
+  <text x="80" y="340" font-family="Helvetica, Arial, sans-serif" font-size="180" font-weight="700" fill="#ffffff">37.7 MB</text>
+  <text x="80" y="420" font-family="Helvetica, Arial, sans-serif" font-size="44" fill="#ffffff" opacity="0.88">pushed in through the controller ports</text>
+  <text x="80" y="500" font-family="Helvetica, Arial, sans-serif" font-size="38" fill="#ffffff" opacity="0.7">150,646,311 input pairs · 2h41m · 2KB of RAM</text>
+</svg>
