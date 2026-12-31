@@ -1,6 +1,31 @@
-# Manga — harvested 2026-12-31T12:43:21.970Z
+# Manga — harvested 2026-12-31T20:41:42.973Z
 
 ## Anime News Network
+
+### CHIMNEY TOWN: Frozen in Time Anime Film Review
+Thu, 31 Dec 2026 12:00:00 -0500 — https://www.animenewsnetwork.com/review/chimney-town/frozen-in-time/anime-film/.244288
+
+I’m not ashamed to say I spent the last twenty minutes of this supposed children’s movie sobbing my heart out.
+
+### Rock Band Unison Square Garden Returns From Hiatus With March Concerts
+Thu, 31 Dec 2026 11:56:36 -0500 — https://www.animenewsnetwork.com/news/2026-12-31/rock-band-unison-square-garden-returns-from-hiatus-with-march-concerts/.245362
+
+Vocalist/guitarist Kosuke Saito, bass guitarist Tomoya Tabuchi perform without drummer Takao Suzuki
+
+### 'Jack-of-All-Trades, Party of None' Anime's 2nd Season Debuts in July 2027
+Thu, 31 Dec 2026 10:00:00 -0500 — https://www.animenewsnetwork.com/news/2026-12-31/jack-of-all-trades-party-of-none-anime-2nd-season-debuts-in-july-2027/.245357
+
+Teaser visual, returning staff revealed
+
+### Fate/Extra Record Game Unveils Opening Sequence, Theme Song
+Thu, 31 Dec 2026 09:45:36 -0500 — https://www.animenewsnetwork.com/news/2026-12-31/fate-extra-record-game-unveils-opening-sequence-theme-song/.245359
+
+1st of 3 <i>Fate/EXTRA Record: Kishinami Hakuno wa Wakarsetai</i> anime shorts also streamed
+
+### Monogatari Off & Monster Season Anime Gets New 'Yoimonogatari' Episode
+Thu, 31 Dec 2026 08:00:00 -0500 — https://www.animenewsnetwork.com/news/2026-12-31/monogatari-off-and-monster-season-anime-gets-new-yoimonogatari-episode/.245351
+
+"Yoimonogatari: Mayoi Snail" unveils teaser trailer
 
 ### Yaiba: Samurai Legend Makes International Space Station Debut
 Wed, 30 Dec 2026 21:00:00 -0500 — https://www.animenewsnetwork.com/interest/2026-12-30/yaiba-samurai-legend-makes-international-space-station-debut/.245350
@@ -37,36 +62,31 @@ Wed, 30 Dec 2026 12:00:00 -0500 — https://www.animenewsnetwork.com/news/2026-1
 
 <cite>Duel Masters GT4 -Girls of Traversal-</cite> features Techno Samurai
 
-### Mobile Suit Gundam Battle Operation 2 Game Ends Service, Gets Offline Version
-Wed, 30 Dec 2026 11:00:00 -0500 — https://www.animenewsnetwork.com/news/2026-12-30/mobile-suit-gundam-battle-operation-2-game-ends-service-gets-offline-version/.245348
-
-Game ends service in spring 2027
-
-### K MANGA Reports Data Breach for 3rd-Party Service KARTE
-Wed, 30 Dec 2026 10:00:42 -0500 — https://www.animenewsnetwork.com/news/2026-12-30/k-manga-reports-data-breach-for-3rd-party-service-karte/.245339
-
-Some users' reference ID numbers, birth year/month exposed, but no other data or login credentials accessed
-
-### Interview: Director Atsushi Nishigori on Making Something Truly "GROTESQQQUE"
-Wed, 30 Dec 2026 09:00:00 -0500 — https://www.animenewsnetwork.com/interview/2026-12-30/director-atsushi-nishigori-on-making-something-truly-grotesqqque/.245286
-
-"Structure-wise and style-wise, I think that the word 'grotesque' really expresses the whole film. And as for adding the Qs, I like the shape of the letter Q and think it's really cute."
-
-### Shunji Etō's New Manga Launches on WEBTOON in 9 Languages
-Wed, 30 Dec 2026 04:38:22 -0500 — https://www.animenewsnetwork.com/news/2026-12-30/shunji-eto-new-manga-launches-on-webtoon-in-9-languages/.245280
-
-<cite>The Assassin Hero's Astra Path</cite> manga launched on December 21
-
-### Akira Akatsuki to End Glico With Landmines Manga on January 8
-Wed, 30 Dec 2026 04:32:38 -0500 — https://www.animenewsnetwork.com/news/2026-12-30/akira-akatsuki-to-end-glico-with-landmines-manga-on-january-8/.245292
-
-Manga adaptation of Yugo Aosaki novel launched in October 2024
-
 ## Crunchyroll News
 
 _Nothing in the last 48 hours._
 
 ## Anime Corner
+
+### Frieren, BokuYaba, My Hero Academia, Demon Slayer and More Celebrate New Year 2027 With Anime and Manga Illustrations
+Thu, 31 Dec 2026 16:24:01 GMT — https://animecorner.me/anime-manga-new-year-2027-illustrations/
+
+Anime studios, manga artists and series including Frieren, My Hero Academia and Demon Slayer welcome 2027 with New Year’s illustrations.
+
+### Review: Ave Mujica Prima Aurora Movie Was More Than Just "Could've Been an Email"
+Thu, 31 Dec 2026 14:26:36 GMT — https://animecorner.me/review-ave-mujica-prima-aurora-movie-was-more-than-just-couldve-been-an-email/
+
+Ave Mujica prima aurora anime movie was more than just something that could've been&hellip;
+
+### Monogatari Series Announces New Yoimonogatari: Mayoi Snail Episode With Teaser Trailer
+Thu, 31 Dec 2026 13:21:18 GMT — https://animecorner.me/monogatari-series-new-anime-episode-after-karen-ogre/
+
+Aniplex revealed the first teaser for Yoimonogatari: Mayoi Snail following the New Year’s Eve broadcast of Karen Ogre.
+
+### The Fragrant Flower Blooms With Dignity Manga to End in 2027
+Thu, 31 Dec 2026 12:49:59 GMT — https://animecorner.me/the-fragrant-flower-blooms-with-dignity-manga-to-end-in-2027/
+
+Saka Mikami confirmed that The Fragrant Flower Blooms with Dignity manga will end in 2027 in a year-end message to readers.
 
 ### BanG Dream! MyGO!!!!! // Ave Mujica Anime Features Nyamu Yutenji in Countdown Video
 Thu, 31 Dec 2026 03:30:34 GMT — https://animecorner.me/bang-dream-mygo-ave-mujica-anime-features-nyamu-yutenji-in-countdown-video/
@@ -108,36 +128,21 @@ Tue, 29 Dec 2026 23:56:09 GMT — https://animecorner.me/three-romance-anime-tha
 
 Firefly Wedding, The Ramparts of Ice Season 2 and a witch asked for a love potion: three Fall 2026 romance anime that stand out.
 
-### HIDIVE to Stream Uncensored Version of MURCIÉLAGO Anime in January
-Tue, 29 Dec 2026 20:59:12 GMT — https://animecorner.me/hidive-to-stream-uncensored-version-of-murcielago-anime-in-january/
-
-HIDIVE confirmed via its website that it will stream an uncensored version of the&hellip;
-
-### Anime Market Tops ¥4 Trillion for the First Time, With 57% Coming From Outside Japan
-Tue, 29 Dec 2026 19:53:20 GMT — https://animecorner.me/japan-anime-market-record-4-45-trillion-yen-2025/
-
-Japan’s anime market hit a record ¥4.45 trillion (about $27.3 billion USD) in 2025, with 57% coming from overseas, the AJA reports.
-
-### Monogatari Returns on December 31 With New Karen Ogre Anime Episode
-Tue, 29 Dec 2026 18:38:55 GMT — https://animecorner.me/monogatari-returns-december-31-karen-ogre-anime-episode/
-
-Karen Araragi heads to the mountains for solo training in the new Monogatari episode, which airs in Japan on December 31.
-
-### Where to Watch Winter 2027 Anime: US Streaming Guide and Premiere Dates
-Tue, 29 Dec 2026 16:59:43 GMT — https://animecorner.me/winter-2027-anime-streaming-guide-premiere-dates/
-
-Find Winter 2027 anime premiere dates by streaming service in the US, including Crunchyroll, Netflix, HIDIVE, Hulu and Disney+.
-
 ## MyAnimeList News
 
-### Mou Ippon! Creator Begins New Manga Hoshikuzu Cross in January 2027
-Tue, 29 Dec 2026 09:17:04 -0800 — https://myanimelist.net/news/75109594?_location=rss
+### Rock Band Unison Square Garden Returns from Hiatus
+Thu, 31 Dec 2026 10:09:31 -0800 — https://myanimelist.net/news/75117957?_location=rss
 
-Manga creator Yuu Muraoka announced on his official X account on Monday that he will launch a new manga titled Hoshikuzu Cross (Stardust Cross) on MangaONE platform on January 10, 2027. The series will follow a biweekly Sunday release schedule. Muraoka is best known for the sports manga Mou Ippon! ("Ippon" Again!), which began serialization in Weekly Shounen Champion magazine in October 2018. The manga transferred to the Manga Cross web service in April 2023 and concluded on the renewe...
+The official website of Japanese rock band Unison Square Garden announced on Friday that the band will resume activities with Kousuke Saitou on vocals and guitar, alongside bassist Tomoya Tabuchi, following a six-month hiatus. The band also announced its first live performances since resuming activities through a four-date joint-bill tour titled Unison Square Garden Live 2027 "Re:actra," which will run from March 8 to March 22. The band entered an indefinite hiatus in July 2026 follow...
+
+### Monogatari Series: Off & Monster Season New Episode Yoimonogatari: Mayoi Snail in Production
+Thu, 31 Dec 2026 05:00:03 -0800 — https://myanimelist.net/news/75116406?_location=rss
+
+Production company Aniplex announced a new episode for the Monogatari Series: Off &amp; Monster Season anime series on Thursday, subtitled Yoimonogatari: Mayoi Snail. A teaser trailer for the episode was simultaneously unveiled following the Wazamonogatari: Karen Ogre television special s broadcast. The sequel will adapt the titular first chapter of the second volume in NisiOisiN s Monster Season light novel, Yoimonogatari. The Off &amp; Monster Season anime series streamed in 14 epis...
 
 ## Otaku USA
 
-_Nothing in the last 48 hours._
+_Feed unavailable: HTTP 520_
 
 ## Anime UK News
 

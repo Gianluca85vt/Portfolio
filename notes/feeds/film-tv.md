@@ -1,110 +1,155 @@
-# Film & TV — harvested 2026-12-31T12:43:21.970Z
+# Film & TV — harvested 2026-12-31T20:41:42.973Z
 
 ## Variety
 
-### BTS Closes 2026 Run of Arirang World Tour With 4.8 Million Fans Across 77 Sellouts
-Thu, 31 Dec 2026 11:31:56 +0000 — https://variety.com/2026/music/news/bts-sells-out-77-arirang-world-tour-shows-2026-1236986841/
+### New Year s Eve Streaming Guide: Where to Watch Tonight s Best Specials and Countdowns Live Online
+Thu, 31 Dec 2026 20:26:00 +0000 — https://variety.com/2026/shopping/news/new-years-eve-specials-2027-how-to-stream-live-online-1236987177/
 
-K-pop supergroup BTS played to 4.83 million people on its Arirang world tour in 2026, selling out all 77 dates in 30 cities, according to figures released Thursday by its label, BigHit Music. The group wrapped the year in Jakarta, Indonesia, with concerts on Dec. 26, 27 and 29. The tour opened in April in [ ]
+Ryan Seacrest, Anderson Cooper, Andy Cohen and some of the biggest names in music will help ring in 2027 on Thursday night, as the major broadcast and cable networks roll out their annual New Year’s Eve programming. This year’s festivities will see Lainey Wilson headline the Times Square celebration for ABC’s “Dick Clark’s New Year’s [ ]
 
-### ‘La Bola Negra’ Leads Spain’s 2026 Box Office to 35% Surge as Local Films Hit All-Time High
-Thu, 31 Dec 2026 11:14:07 +0000 — https://variety.com/2026/film/global/spanish-box-office-2026-la-bola-negra-1236986832/
+### What to Watch on Disney+ in January 2027
+Thu, 31 Dec 2026 20:20:00 +0000 — https://variety.com/feature/whats-on-disney-plus-new-shows-movies-1203517920/
 
-Box office in Spain soared a remarkable 35% to €613 million ($662.0 million) compared to 2025, Rentrak Spain announced Thursday. Total admissions also skyrocketed to 85.5 million, 31% up on 2025. Spanish cinema scored in 2026 its biggest box office in history of a collective €137 million ($145.2 million) gross. Its 23.2% market share of [ ]
+New year, new titles. What better way to ring in 2027 than to hunker down with a new television show, podcast or movie? Disney+ has a slew of new choices to celebrate. One anticipated series includes Season 2 of the animated sports-fantasy “Dragon Striker.” Key will return to Kal Asterock, determined to master his dragon [ ]
 
-### From Midnight in Paris to Emily in Paris, How Production Designer Anne Seibel Helped Create Hollywood s Fantasy of the French Capital
-Thu, 31 Dec 2026 11:04:18 +0000 — https://variety.com/2026/tv/global/emily-in-paris-production-designer-anne-seibel-darren-star-1236985276/
+### Palm Springs Film Awards: Emily Blunt to Present ‘The Odyssey’ Ensemble Performance Award to Elliot Page, Jon Bernthal and More (EXCLUSIVE)
+Thu, 31 Dec 2026 20:00:00 +0000 — https://variety.com/2026/film/news/the-odyssey-ensemble-performance-award-palm-springs-1236987060/
 
-Anyone who s ever watched a Hollywood movie or TV show and wanted to move to Paris immediately can probably blame Anne Seibel. The French production designer is something of a fairy godmother to American filmmakers dreaming of the city. She helped create the Paris in which Carry Bradshaw reunited with Mr. Big in Sex and [ ]
+Jon Bernthal, Lupita Nyong o, Elliot Page and Himesh Patel will attend the Palm Springs International Film Awards on Jan. 7 to receive the Ensemble Performance Award for Christopher Nolan s “The Odyssey.” They will join previously announced cast members Matt Damon, John Leguizamo, Samantha Morton and casting director John Papsidera. Emily Blunt, who starred in Nolan’s [ ]
 
-### The Odyssey and Buen Camino Power Italy s 2026 Box Office to $696 Million, Best Since 2016
-Thu, 31 Dec 2026 10:40:56 +0000 — https://variety.com/2026/film/box-office/the-odyssey-buen-camino-italy-2026-box-office-rise-1236986789/
+### Peter Walker, Marlboro Man and ‘Somerset’ Actor, Dies at 99
+Thu, 31 Dec 2026 19:40:45 +0000 — https://variety.com/2026/film/people-news/peter-walker-dead-marlboro-man-actor-1236986749/
 
-Italy s box office bounced back to pre-pandemic levels in 2026 with moviegoing admissions totalling more than 85.5 million which generated roughly €658 million ($696 million) in grosses. The Italian moviegoing rise marks a roughly 25% increase in ticket sales over 2025 and is, in overall terms, on par with the country s 2018 attendance results. Driven [ ]
+Peter Walker, the actor and face of the 1950s “Marlboro Man” advertisement, died Dec. 12 at the West Haven VA Medical Center in Connecticut. He was 99. Walker’s niece, Susan Thomas Walker, confirmed his death to Variety. On the day of his death, she shared an Instagram post in tribute, with the caption: “Filled with [ ]
 
-### Susan Boyle Says She Wants to Sing James Bond Theme
-Thu, 31 Dec 2026 09:53:14 +0000 — https://variety.com/2026/film/global/susan-boyle-wants-to-sing-james-bond-theme-1236986798/
+### Media Stocks 2026 Winners Losers: Netflix and Skydance Stumble, Disney Climbs, Lionsgate and Starz Soar, and More
+Thu, 31 Dec 2026 19:03:32 +0000 — https://variety.com/2026/biz/news/media-stocks-2026-netflix-skydance-disney-1236986996/
 
-Dua Lipa, Raye and Olivia Dean may be the current favorites, but Susan Boyle has now thrown her hat in the ring in the race to sing the next James Bond theme. The Scottish singer, who became a YouTube sensation in 2009 for her rendition of “I Dreamed a Dream” from “Les Miserables” for her [ ]
+This year was a mixed bag for Hollywood stocks, as the streaming revolution continued in full swing, AI prompted new fears of disruption, and major M A deals shifted the calculus for media investors and strategists. The biggest losers through the close of trading Dec. 30: Netflix was down 33.6% for the year, while shares of [ ]
 
-### Shah Rukh Khan s King Producers Apologize Over Durga Puja Fight Scene: There Was Never Any Intention to Hurt Religious Belief
-Thu, 31 Dec 2026 09:16:24 +0000 — https://variety.com/2026/film/news/shah-rukh-khan-king-makers-apologize-durga-puja-fight-scene-1236986792/
+### Caroline Thompson, Nightmare Before Christmas and ‘Edward Scissorhands’ Screenwriter, Dies at 70
+Thu, 31 Dec 2026 19:03:17 +0000 — https://variety.com/2026/film/people-news/caroline-thompson-dead-nightmare-before-christmas-1236987097/
 
-The producers of Shah Rukh Khan s King have issued a public apology for a fight sequence set during the Hindu festival of Durga Puja, which was cut from the Bollywood star s action thriller after a religious backlash. We received several heartfelt messages from many viewers of our film, King, about a dance and action sequence, [ ]
+Screenwriter Caroline Thompson, who penned Tim Burton s “Edward Scissorhands” and “The Nightmare Before Christmas,” died of ALS on Dec. 29 at her ranch in Santa Ynez, California. She was 70. Thompson also collaborated with Burton on Corpse Bride. Her additional credits include “The Addams Family,” “The Secret Garden” and “Homeward Bound: The Incredible Journey. She [ ]
 
-### Robert Eggers Werwulf Denied Certification in India, Censor Board Chief Confirms
-Thu, 31 Dec 2026 08:37:07 +0000 — https://variety.com/2026/film/news/robert-eggers-werwulf-denied-certification-india-1236986785/
+### Does Cliff Booth Survive His Mis-Adventures ? How Quentin Tarantino Definitively Answers That in His Novelization, Plus Other Book/Film Differences
+Thu, 31 Dec 2026 18:58:30 +0000 — https://variety.com/2026/film/news/cliff-booth-novelization-quentin-tarantino-book-differences-1236987100/
 
-Robert Eggers medieval horror film Werwulf has been refused a certificate by India s Central Board of Film Certification (CBFC), blocking its planned Jan. 1 theatrical release in the country. An examination committee found the film unfit for certification due to multiple violations of certification guidelines, CBFC chair Shashi Shekhar Vempati told Variety. The film s applicant [ ]
+Millions of viewers who ve watched The Mis-Adventures of Cliff Booth on Netflix or in theaters have come away asking a crucial question: Is the title character alive or dead at the end of the movie? (Or, if the answer might be barely alive, what are his prospects for even surviving through the length of the [ ]
 
-### Netflix Launches Chinese Sci-Fi Drama We Live in Nanjing Day-and-Date With Youku Premiere
-Thu, 31 Dec 2026 05:00:00 +0000 — https://variety.com/2026/tv/news/netflix-chinese-sci-fi-drama-we-live-in-nanjing-youku-1236985991/
+### Lana Del Rey Announces Two Albums, Stove and You ve Got a Friend, Both Due This Spring
+Thu, 31 Dec 2026 18:11:13 +0000 — https://variety.com/2026/music/news/lana-del-rey-announces-two-albums-stove-youve-got-a-friend-1236985328/
 
-Netflix has launched Chinese sci-fi drama We Live in Nanjing worldwide on the same day as its premiere in China on Youku, the Alibaba-owned streaming platform. All three of the show s platforms – Netflix, Youku and Viki – began carrying the 12-part series on Dec. 31. Ma Jiaqi plays Bai Yang, a Nanjing high schooler [ ]
+Lana Del Rey kept her promise that she d reveal something on New Year s Eve as she announced two albums, Stove and You ve Got a Friend, both releasing on April 16, 2027. The singer-songwriter revealed the pair of albums on her website along with their respective tracklists. Stove will have 16 tracks, including the previously released [ ]
 
-### Margaret Cho Says She Turned Down a $1 Million Offer From a ‘Very Famous’ Producer to ‘Have Sex With Them’
-Thu, 31 Dec 2026 04:06:03 +0000 — https://variety.com/2026/film/news/margaret-cho-turned-down-1-million-from-producer-for-sex-1236986738/
+### Adéla Drops New Song and Video, ‘Nasty Dirty Gross,’ to Close Out Blockbuster 2026
+Thu, 31 Dec 2026 17:39:38 +0000 — https://variety.com/2026/music/news/adela-drops-new-song-video-nasty-dirty-gross-1236987057/
 
-Comedian Margaret Cho says she once received a $1 million offer from a producer — but it wasn’t part of a typical business deal. “One time, a very famous producer guy offered me $1 million to have sex with them,” said Cho during Season 2 of Netflix’s “The Later Daters.” “And I said no.” Cho [ ]
+Fast-rising pop star Adéla is closing out her breakthrough year with a new song and video, “Nasty Dirty Gross,” released on the morning of New Year’s Eve. First performed at her debut solo live shows in October, the studio recording of the song arrives with a music video directed by Chris Horan. The singer is [ ]
 
-### Marvel Posts Black Widow Tribute Video After ‘Avengers: Doomsday,’ Igniting Fan Demand to Bring Scarlett Johansson Back After Disney Lawsuit
-Thu, 31 Dec 2026 01:35:00 +0000 — https://variety.com/2026/film/news/marvel-black-widow-avengers-doomsday-scarlett-johansson-1236986668/
+### Netflix s His Hers Was the Most-Watched TV Series of 2026; Dick Clark s New Year s Rockin Eve Tops Specials
+Thu, 31 Dec 2026 17:30:00 +0000 — https://variety.com/2026/tv/news/netflix-his-hers-most-watched-tv-series-2026-1236986410/
 
-Scarlett Johansson’s Black Widow may be dead in the MCU, but as was evidenced in “Avengers: Doomsday,” her memory is still alive and well. In the recently released “Avengers: Doomsday,” Chris Evans’ Steve Rogers references Natasha Romanoff s death when he asks Yelena Belova, played by Florence Pugh, if she’s her sister, then tells the superspy [ ]
+Netflix’s psychological thriller “His Hers” was the one to watch in 2026. The limited thriller was by far the No. 1 entertainment series of 2026, according to multiplatform 35-day Nielsen ratings. The series, adapted from the bestseller by Alice Feeney, attracted 25.6 million viewers, making it No. 1 among total viewers (we’re not counting [ ]
 
 ## The Hollywood Reporter
 
-### Margaret Cho Claims Very Famous Producer Offered Her $1 Million to Have Sex
-Thu, 31 Dec 2026 03:13:01 +0000 — https://www.hollywoodreporter.com/movies/movie-news/margaret-cho-claims-famous-producer-offered-1-million-sex-1236787715/
+### How to Watch the Times Square New Year’s Eve Celebration and 2027 Ball Drop Live
+Thu, 31 Dec 2026 20:19:07 +0000 — https://www.hollywoodreporter.com/tv/tv-news/watch-times-square-ball-drop-new-years-eve-2027-1236787792/
 
-The comedian opened up about the encounter during season two of Netflix's 'The Later Daters.'
+Jonathan Bennett and Jeremy Hassell return to host the free webcast Thursday night.
 
-### Vampires, the Talamasca and Incest: ‘Mayfair Witches’ EPs on Diverging From Taltos and What s Ahead in Season 3
-Thu, 31 Dec 2026 02:00:00 +0000 — https://www.hollywoodreporter.com/tv/tv-news/mayfair-witches-salem-coven-premiere-anne-rice-taltos-incest-1236786515/
+### Pendulum Director Mark Heyman Turned His New Age Cult Upbringing Into Psychological Horror
+Thu, 31 Dec 2026 20:00:16 +0000 — https://www.hollywoodreporter.com/movies/movie-features/pendulum-mark-heyman-horror-movie-1236787434/
 
-'Salem Coven' co-showrunners Esta Spalding and Thomas Schnauz breakdown some of the premiere's big setups and discuss how going in an original direction still allows them to embrace elements of Anne Rice's Mayfair family saga.
+The ‘Black Swan’ co-writer draws on a family history stranger than fiction for his feature directorial debut, starring Joseph Gordon-Levitt and Phoebe Dynevor.
 
-### Woody Allen Shuts Down Idea He Married His Daughter: It s Foolish. It s Illegal
-Thu, 31 Dec 2026 01:45:26 +0000 — https://www.hollywoodreporter.com/news/general-news/woody-allen-married-daughter-shuts-down-idea-foolish-1236787677/
+### How to Watch New Year s Eve Live: Nashville s Big Bash 2027 Online
+Thu, 31 Dec 2026 19:55:00 +0000 — https://www.hollywoodreporter.com/tv/tv-news/watch-new-years-eve-live-nashvilles-big-bash-2027-cbs-free-1236787515/
 
-The filmmaker also calls himself a "rotten human," stating that he has no excuse for growing up "with a kind of miserable nastiness that was unearned."
+Little Big Town will host, while Blake Shelton, Ella Langley, Darius Rucker, Miranda Lambert and Keith Urban are among the evening's lengthy performer lineup. Here's how to stream the special, including for free.
 
-### Rose Parade Postponed for First Time as Powerful Storm Batters California
-Thu, 31 Dec 2026 00:13:25 +0000 — https://www.hollywoodreporter.com/tv/tv-news/2027-rose-parade-postponed-first-time-storms-california-1236787672/
+### Jill Townsend, Actress in ‘Cimarron Strip’ and ‘Alfie Darling,’ Dies at 81
+Thu, 31 Dec 2026 19:48:30 +0000 — https://www.hollywoodreporter.com/tv/tv-news/jill-townsend-dead-cimarron-strip-alfie-darling-1236787964/
 
-The organizers of the annual New Year's Day tradition say that they will aim to host the parade on Jan. 2.
+She also appeared with second husband Nicol Williamson on Broadway and in ‘The Seven-Per-Cent Solution’ and starred on the BBC series ‘Poldark.’
 
-### Peter Walker, Marlboro Man and Actor in Film, Television and Broadway, Dies at 99
-Thu, 31 Dec 2026 00:09:05 +0000 — https://www.hollywoodreporter.com/tv/tv-news/peter-walker-dead-marlboro-man-broadway-twilight-zone-1236787665/
+### Andy Cohen Is Engaged to Kevin Sobieski
+Thu, 31 Dec 2026 19:30:59 +0000 — https://www.hollywoodreporter.com/lifestyle/lifestyle-news/andy-cohen-engaged-kevin-sobieski-1236787934/
 
-He kissed Elinor Donahue on ‘Father Knows Best,’ appeared with Sterling Hayden and Anita Ekberg in ‘Valerie’ and played a D.A. on ‘Somerset.’
+The Bravo boss shared the news just ahead of his and Anderson Cooper's 10th time hosting CNN's 'New Year’s Eve Live' on Thursday night.
 
-### Netflix Wins Christmas Day NFL Showdown, Bills-Broncos Set Christmas and Streaming Records
-Wed, 30 Dec 2026 23:56:30 +0000 — https://www.hollywoodreporter.com/tv/tv-news/netflix-christmas-day-nfl-showdown-bills-broncos-ratings-1236787651/
+### Jon Bernthal Reveals Side Hustle as Elite Middle School Football Coach
+Thu, 31 Dec 2026 19:18:15 +0000 — https://www.hollywoodreporter.com/lifestyle/lifestyle-news/jon-bernthal-sidwell-friends-middle-school-football-coach-1236787864/
 
-The game drew 36 million viewers, while the Bears-Packers game averaged 30.3 million, topping Fox's Seahawks-Rams game, which drew 25.6 million.
+The 'Odyssey’ and ‘The Punisher' star has returned to his alma mater, the pricey Sidwell Friends School in Washington, D.C., to channel his best Knute Rockne on the sidelines.
 
-### The Wire Reunion Shoot Dispute Escalates as Harlem Building s Attorney Pushes Back
-Wed, 30 Dec 2026 23:33:35 +0000 — https://www.hollywoodreporter.com/tv/tv-news/the-wire-reunion-shoot-harlem-building-attorney-push-back-1236787640/
+### Bob Iger Bids Adieu to Disney as He Steps Down From Board: Filled With Gratitude and Optimism
+Thu, 31 Dec 2026 18:57:27 +0000 — https://www.hollywoodreporter.com/business/business-news/bob-iger-steps-down-disney-board-directors-1236787885/
 
-The condo's lawyer says the crew "never sought to make proper arrangements"; the cast says a tenant gave permission.
+Iger stepped down as CEO earlier this year, but remained on its board until New Year's Eve.
 
-### Where to Watch Wife Swap: The Real Housewives Edition Season 2 With Lisa Barlow, Phaedra Parks and More
-Wed, 30 Dec 2026 22:45:00 +0000 — https://www.hollywoodreporter.com/tv/tv-news/watch-wife-swap-real-housewives-edition-season-2-free-cast-1236786870/
+### Target Just Released a Massive Bravo Collection That Celebrates the Channel’s Best Reality Series
+Thu, 31 Dec 2026 18:48:55 +0000 — https://www.hollywoodreporter.com/lifestyle/shopping/target-bravo-collection-where-to-buy-merch-online-1236787523/
 
-The fan-favorite franchise crossover returns with a two-episode season premiere on Wednesday, Dec. 30.
+From beauty products to collectibles, the exclusive collaboration brings Bravo’s on-screen world into your everyday life.
 
-### Clint Eastwood’s Final Resting Place Revealed
-Wed, 30 Dec 2026 22:32:40 +0000 — https://www.hollywoodreporter.com/news/general-news/clint-eastwood-dead-final-resting-place-1236787600/
+### Caroline Thompson, ‘Edward Scissorhands’ and ‘Nightmare Before Christmas’ Screenwriter, Dies at 70
+Thu, 31 Dec 2026 18:39:56 +0000 — https://www.hollywoodreporter.com/movies/movie-news/caroline-thompson-dead-edward-scissorhands-addams-family-1236787897/
 
-The Oscar-winning filmmaker and actor died on Dec. 22 at age 96.
+She also wrote on ‘Corpse Bride, ‘The Addams Family,’ ‘The Secret Garden’ and ‘Welcome to Marwen' and directed and wrote ‘Black Beauty’ and ‘Buddy.’
 
-### Amanda Seyfried Explains Why She Initially Didn t Think She Could Appear in Mamma Mia! 2
-Wed, 30 Dec 2026 21:15:19 +0000 — https://www.hollywoodreporter.com/movies/movie-news/amanda-seyfried-mamma-mia-2-didnt-want-to-do-1236787542/
+### How to Watch New Year s Eve Live 2027 With Anderson Cooper and Andy Cohen Online
+Thu, 31 Dec 2026 18:35:00 +0000 — https://www.hollywoodreporter.com/tv/tv-news/watch-new-years-eve-anderson-cooper-andy-cohen-2027-free-cnn-1236787445/
 
-The Emmy winner said the sequel was greenlit quickly after she gave birth to her first child.
+This marks the hosting duo's 10th special together. Here's where to livestream the fan-favorite, booze-filled broadcast online, including for free.
 
 ## Deadline
+
+### Caroline Thompson Dies: Edward Scissorhands The Nightmare Before Christmas Writer Was 70
+Thu, 31 Dec 2026 18:52:41 +0000 — https://deadline.com/2026/12/caroline-thompson-dead-1237260827/
+
+Caroline Thompson, the screenwriter and frequent collaborator of director Tim Burton whose credits include Edward Scissorhands and Henry Selick s The Nightmare Before Christmas, died Tuesday, December 29, of ALS (Amyotrophic Lateral Sclerosis) at her ranch in Santa Ynez, California. She was 70 years old. Her death was announced by her friend and publicist Jane Ayer, [ ]
+
+### A Look Ahead: What s Next For Politics Media In 2027
+Thu, 31 Dec 2026 18:45:00 +0000 — https://deadline.com/2026/12/politics-media-2027-whats-ahead-1237260098/
+
+It was kind of fitting that 2026 would end with a wave of stories about AI and the very imminent warning that without some kind of aggressive intervention, we’re all doomed. The year was filled with all sorts of anxieties about what’s next, largely driven by a tone-deaf class of tech titans who must be [ ]
+
+### A24 Acquires L.A. s Los Feliz Theatre; Will Close Reopen In 2027 Following Renovations
+Thu, 31 Dec 2026 17:59:32 +0000 — https://deadline.com/2026/12/a24-los-feliz-theatre-1237260786/
+
+A24 announced today that it has purchased Los Angeles Los Feliz 3 Theatre, the indie company s latest expansion into exhibition following its purchase in 2023 of New York s Cherry Lane Theater. First opened in the 1930s and a neighborhood fixture ever since, the Los Feliz was previously owned by Vintage Cinemas, founded by the Lance [ ]
+
+### Doomsday Ties Brand New Day s Record To $700M At Domestic Box Office In 13 Days
+Thu, 31 Dec 2026 17:50:48 +0000 — https://deadline.com/2026/12/box-office-avengers-doomsday-spider-man-brand-new-day-1237260768/
+
+Disney/Marvel s Avengers: Doomsday crossed the $700 million mark at the North American box office, tying Sony/Marvel s Spider-Man: Brand New Day s record to that benchmark in 13 days. The Marvel all-stars movie is expected to gross $50M in its third weekend, -57% from its second haul of $117.6M. On Wednesday, Doomsday made $19.1M, -18% from Tuesday. [ ]
+
+### The Rookie Season 9: Eric Winter Previews Tim Lucy s Post-Proposal Nightmare, Shares Reaction To His Blurred Lines Plea To Fans On Social Media
+Thu, 31 Dec 2026 17:15:00 +0000 — https://deadline.com/2026/12/the-rookie-season-9-eric-winter-tim-lucy-interview-1237257957/
+
+ABC s The Rookie put fans through the ringer for eight months, leaving them worrying about the fate of the show s favorite couple, Tim (Eric Winter) and Lucy (Melissa O Neil), who got abducted from a picturesque L.A. beach in the Season 8 finale cliffhanger seconds after Tim s romantic proposal. After a hiatus, The Rookie is returning [ ]
+
+### Peter Walker Dies: Somerset Actor, Marlboro Man Was 99
+Thu, 31 Dec 2026 17:05:31 +0000 — https://deadline.com/2026/12/peter-walker-dead-1237260744/
+
+Peter Walker, a film, TV and stage actor and model who figured prominently in the final year of NBC s soap opera Somerset, died December 12 at the West Haven VA Medical Center in Connecticut. He was 99. His death was reported by his niece, Susan Thomas Walker, to The Hollywood Reporter. In addition to a [ ]
+
+### Sudanese Drama ‘Blue Card’ Confirms Filming Has Begun; Unveils Partners First Look
+Thu, 31 Dec 2026 16:47:09 +0000 — https://deadline.com/2026/12/sudanese-drama-blue-card-filming-partners-first-look-1237260749/
+
+EXCLUSIVE: Sudanese drama Blue Card, the latest production from the team behind award-winning pictures You Will Die At Twenty and Goodbye Julia, has begun filming and released a first look image. The drama explores the unlikely friendship between a Sudanese refugee searching for stability and an Egyptian cook dreaming of a life beyond Egypt. Sudanese [ ]
+
+### Former MasterChef Host Gregg Wallace Edits YouTube Video After Viewers Spot His Naked Reflection In Hotel Kettle
+Thu, 31 Dec 2026 16:29:17 +0000 — https://deadline.com/2026/12/gregg-wallace-youtube-video-naked-reflection-masterchef-1237260740/
+
+Gregg Wallace, the MasterChef presenter fired by the BBC in a misconduct scandal, has admitted that he accidentally exposed himself in a YouTube video. Wallace filmed his stay in a Wetherspoons Hotel and posted it to his 35,000 subscribers on YouTube, but eagle-eyed viewers soon spotted the presenter s naked reflection in his room s silver kettle. [ ]
+
+### 2026 Was A Bleak Year For Female Directors, According To Annenberg Inclusion Initiative
+Thu, 31 Dec 2026 15:00:00 +0000 — https://deadline.com/2026/12/2026-bleak-year-female-directors-annenberg-study-1237260334/
+
+The number of female directors has increased over the last two decades, but there are still far fewer opportunities for women to direct the most popular movies each year, according to a new study from Dr. Stacy L. Smith and the Annenberg Inclusion Initiative. The study an update of the Initiative s Inclusion in the [ ]
 
 ### Robert Eggers’ ‘Werwulf’ Denied Certification In India
 Thu, 31 Dec 2026 09:29:37 +0000 — https://deadline.com/2026/12/robert-eggers-werwulf-india-certification-1237260631/
@@ -121,51 +166,6 @@ Thu, 31 Dec 2026 03:24:32 +0000 — https://deadline.com/2026/12/los-angeles-bom
 
 UPDATED: Amid ongoing rain, specifics pertaining to the peak of the coming wave of storms are coming into focus. Severe weather, including tornados, 60+ mph winds, and lightning are possible, a National Weather Service forecast warned this evening. In fact, this could be the most favorable severe weather pattern in this area in a very [ ]
 
-### Streaming Report Cards 2026: As Industry Hits The Black, Some Red Lights Could Soon Flash
-Thu, 31 Dec 2026 00:30:00 +0000 — https://deadline.com/2026/12/streaming-service-report-cards-2026-1237259185/
-
-All of the top players in streaming are now profitable, with NBCUniversal s Peacock finally hitting that milestone. But entering the black has hardly bred contentment. Upheaval is a pretty apt one-word summary of 2026. Longtime sector leader Netflix was convulsed by layoffs and executive turmoil after being outmaneuvered by Paramount in the Warner Bros Discovery [ ]
-
-### Rose Parade Postponed For First Time Due To Torrential Rain Pounding L.A.
-Wed, 30 Dec 2026 23:49:13 +0000 — https://deadline.com/2026/12/rose-parade-postponed-rain-los-angeles-1237260415/
-
-UPDATED with Tournament of Roses statement: The Rose Parade has been rained out. With a mega-storm hitting Los Angeles County in the final days of 2026 and the first day of 2027, the 138th annual January 1 parade is being postponed for the first time in its history, Deadline has confirmed. The plan at present [ ]
-
-### Indie Releases Ride Year-End Buzz Into 2027 Specialty Box Office Preview
-Wed, 30 Dec 2026 23:30:00 +0000 — https://deadline.com/2026/12/indie-film-preview-werwulf-the-debut-artifiical-pendulum-look-back-1237259980/
-
-Standouts Werwulf, The Debut and Artificial are holding into the year-end holiday frame along with new January 1 releases in GKids’ Look Back and Vertical s Pendulum. Robert Eggers’ Werwulf from Focus Features will add 90 screens to 2,748 after a tremendous $20 million opening Christmas weekend. Neon’s Artificial by Luca Guadagnino heads to the AMC [ ]
-
-### Record-Breaking NFL Christmas Day Game Caps Off Big Month For Netflix
-Wed, 30 Dec 2026 22:40:00 +0000 — https://deadline.com/2026/12/record-breaking-nfl-football-christmas-day-netflix-1237260298/
-
-On Christmas Day, Josh Allen, quarterback of the Buffalo Bills, threw a 46-yard “bomb touchdown” to DJ Moore with just over a minute to go as the AFC East leaders got revenge on the Denver Broncos, who beat them in overtime in the playoffs last season. The win ended the Broncos’ record run of 18 [ ]
-
-### The Wire Photo Shoot Marking Anniversary Goes Viral; Woman Involved In Incident Prompts Alleged Employer To Release Statement
-Wed, 30 Dec 2026 22:37:02 +0000 — https://deadline.com/2026/12/the-wire-karen-alleged-employer-weill-cornell-statement-1237260348/
-
-The alleged employer of a woman who has been accused of racial profiling a group of actors shooting an anniversary photo for The Wire issued a statement Wednesday, saying the incident has caused distress in the NYC community and the actions depicted on the video released do not reflect our values. Video of the incident [ ]
-
-### King s New Year Honors List: Netflix UK Chief Anne Mensah And Wallace Gromit Creator Nick Park Feted
-Wed, 30 Dec 2026 22:30:00 +0000 — https://deadline.com/2026/12/king-new-year-honors-netflix-anne-mensah-nick-park-1237260071/
-
-After helping usher seasons of The Crown to the screen, Anne Mensah has a personal date at the palace. Netflix s vice president of UK content has been awarded a CBE in King Charles III s New Year honors list for her services to television and the creative industries. Since joining Netflix in 2019, Mensah has become [ ]
-
-### Donald Trump Takes One Last Swipe At Soon-To-Be Ex-Governor Gavin Newsom With ICE Suit
-Wed, 30 Dec 2026 22:08:59 +0000 — https://deadline.com/2026/12/trump-newsom-ice-lawsuit-1237260340/
-
-Parting can be such sweet sorrow, or, if you are Donald Trump trying to stick it to Gavin Newsom one more time before the California governor leaves office in a few days, parting can be another rangy lawsuit over ICE actions in the Golden State. Just a few days before the potential 2028 POTUS candidate [ ]
-
-### ‘Hoppers’: Read The Screenplay Behind Pixar’s Box Office Hit That Finds Humor And Heart In Environmental Activism
-Wed, 30 Dec 2026 21:30:00 +0000 — https://deadline.com/2026/12/hoppers-script-read-the-screenplay-pixar-movie-1237259594/
-
-Deadline’s Read the Screenplay series continues with Disney/Pixar’s Hoppers, the animated sci-fi adventure comedy in which a young environmental activist gets a crash course in the politics of the natural world. The film is directed by Daniel Chong from a screenplay by Jesse Andrews, with the duo sharing a story-by credit. Since its March 6 [ ]
-
-### Box Office In 2027 Will Ease From This Year s Post-Covid High, But Don t Blame It All On The Paramount-WB Merger
-Wed, 30 Dec 2026 20:15:00 +0000 — https://deadline.com/2026/12/box-office-2027-preview-1237259239/
-
-Take a breath and just brace for it. Yes, brace for it. Seriously, there s a good chance that the 2027 domestic box office won t be as big as this year s post-Covid high of $10.5 billion. It doesn t mean that theatrical is dead, Wall Street media. It doesn t mean that people have changed their minds about [ ]
-
 ## befores & afters
 
 ### How Ghidroah was crafted in Godzilla Minus Zero
@@ -179,6 +179,26 @@ Wed, 30 Dec 2026 10:24:05 +0000 — https://beforesandafters.com/2026/12/30/visu
 Motion capturing the stomach sets with stereo robotics cameras, in infrared, for Whalefall. An excerpt from issue #75 of befores & afters magazine. Visual effects supervisor Guillaume Rocheron had been a central member of the Whale Room (the group devised to come up with ways to shoot the stomach shots in Whalefall ). He was involved in all the discussions about what practical builds would be carried out, and how filming would be achieved. He also needed to turn his mind during this R&D phase to where digital visual effects would come into play on the stomach scenes. “We needed to make sure that, for the audience, you re in a space that feels also like biology,” he shares with befores & afters . “This is a really strange problem we had to solve that none of us had had to solve before. The set is basically a character and is alive and is constantly moving. The puppet that Ramsey and Wētā Workshop made was beautiful. But we knew that for an audience, it could still feel like you were inside a puppet. It s real, it s a real space, but it s still a puppet. So we knew that the only way to solve that was to make a hybrid of practical and digital.” Weta Workshop s practical stomach build. The need to create that living tissue feeling for Jay, once he is stuck inside the whale, was also informed directly from reference. “You see videos of endoscopies or anything like this,” mentions Rocheron. “You see there are very strange ways that things move in there. You have these kinds of memb
 
 ## IndieWire
+
+### Filmmaker Mark Heyman Knows Plenty About Cults — That s Why His Directorial Debut Is About One
+Thu, 31 Dec 2026 20:00:00 +0000 — https://www.indiewire.com/features/interviews/mark-heyman-pendulum-cults-aronofsky-ai-1235240308/
+
+The "Black Swan" and "Skeleton Twins" screenwriter tells IndieWire about how his own childhood in "cult-ish" circumstances inspired "Pendulum," and offers his own perspective on Hollywood's (and his longtime partner Darren Aronofsky's) push into AI.
+
+### Caroline Thompson, Who Wrote Edward Scissorhands, The Addams Family, and Nightmare Before Christmas, Dead at 70
+Thu, 31 Dec 2026 18:40:21 +0000 — https://www.indiewire.com/news/obituary/caroline-thompson-dead-tim-burton-screenwriter-1235240309/
+
+The long-time Tim Burton collaborator, who also wrote "The Secret Garden" and directed "Black Beauty," had publicly shared her ALS diagnosis in July 2026.
+
+### A24 Buys Los Feliz 3 Theatre in Los Angeles
+Thu, 31 Dec 2026 17:47:07 +0000 — https://www.indiewire.com/news/breaking-news/a24-buys-los-feliz-3-theatre-east-los-angeles-1235240289/
+
+The theater has previously played home to American Cinematheque's programming and will remain open through fall 2027.
+
+### Only One Woman of Color Directed Three of the Top 100 Movies Each Year in the Last Two Decades: Nia DaCosta
+Thu, 31 Dec 2026 15:00:00 +0000 — https://www.indiewire.com/news/general-news/nia-da-costa-only-woman-color-three-top-movies-1235240087/
+
+USC Annenberg Inclusion Initiative's annual year-end study shows DaCosta joining a group that includes Greta Gerwig, Emerald Fennell, and Olivia Wilde.
 
 ### By Stepping Away from Pixar, Director Daniel Chong Was Able to Return with a Fresh Perspective for Hoppers
 Wed, 30 Dec 2026 22:30:00 +0000 — https://www.indiewire.com/features/podcast/daniel-chong-on-hoppers-filmmaker-toolkit-1235232972/
@@ -220,127 +240,107 @@ Wed, 30 Dec 2026 14:15:00 +0000 — https://www.indiewire.com/news/breaking-news
 
 Exclusive: Steven Sebring's concert doc captures the punk rock icon's full performance of the album "Horses" at Los Angeles’ Wiltern Theater.
 
-### IndieWire Announces Future of Filmmaking Video Contest Results — Watch the Winners
-Tue, 29 Dec 2026 23:09:48 +0000 — https://www.indiewire.com/news/events/indiewire-future-of-filmmaking-video-contest-winners-1235239777/
-
-The winners receive a scholarship to one of our Future of Filmmaking Intensives in Cannes, Venice, Austin, or London — and applications are still open for all four.
-
-### Congress Is Summoning AI Leaders to Talk Safety — When Will It Have an Impact on Hollywood?
-Tue, 29 Dec 2026 20:30:00 +0000 — https://www.indiewire.com/news/general-news/congress-summons-ai-leaders-safety-impact-on-hollywood-1235239931/
-
-Dario Amodei, Elon Musk, Mark Zuckerberg, Sam Altman, and Sundar Pichai will all be grilled by the incoming Democrat-led Congress.
-
-### Harry Potter Series Shatters Ratings Records for HBO Max — but Will Those Numbers Keep Their Magic?
-Tue, 29 Dec 2026 20:27:40 +0000 — https://www.indiewire.com/news/breaking-news/harry-potter-series-shatters-ratings-records-hbo-max-1235239958/
-
-"Harry Potter and the Philosopher's Stone" in its Christmas premiere drew 46.8 million cross-platform viewers, way outpacing "House of the Dragon."
-
-### Tangles Blends Old School Animation with New Tricks to Make You Laugh-Cry About Alzheimer s
-Tue, 29 Dec 2026 20:00:00 +0000 — https://www.indiewire.com/features/animation/tangles-2026-director-interview-leah-nelson-1235239876/
-
-Director Leah Nelson tells IndieWire about bringing Sarah Leavitt's very personal graphic novel to life.
-
 ## The Wrap
 
-### Amanda Seyfried Gushes Over ‘Mamma Mia’ One-Piece: The Only Thing I Was Willing to Wear
-Thu, 31 Dec 2026 02:02:27 +0000 — https://www.thewrap.com/creative-content/movies/amanda-seyfried-gushes-over-mamma-mia-one-piece/
+### Bob Iger Exits Disney Board With Gratitude Optimism
+Thu, 31 Dec 2026 20:09:10 +0000 — https://www.thewrap.com/industry-news/business/bob-iger-exits-disney-board/
 
-Amid awards buzz for her shocking performance in You Can See Everything , Amanda Seyfried stopped by Harper s Bazaar to break down some of her most iconic roles — including, of course, her turn as Sophie in Mamma Mia! In the Tuesday episode of Building Character, Seyfried revealed that Sophie s iconic one-piece bathing suit featured in the film was the only thing I was willing to wear. Sophie s style is like she doesn t really care too much about what she s wearing. She wants to be practical. She wants to be comfortable. She s very much like me in my real life, Seyfried said. The actress shouted out the iconic Ann Roth, who served as the costume designer on Mamma Mia! for giving her a look where everything that was created for Sophie felt like me . This contrasted heavily with how Seyfried spoke about the clothing for her character Karen Smith in Mean Girls (Seyfried also noted that, while she was originally going for the role of Regina George, she auditioned alongside Blake Lively, who was gunning for Karen). Karen s style is whatever Regina says she can wear, basically, Seyfried said. Everything she wears is probably something Regina didn t want to wear. I really felt like the ideal plastic with the really short skirt and the heels — which people just really shouldn t wear to school. But if I see people out in the wild, and they re Karen, they re a mouse. Duh. Seyfried spoke positively about her experience filming Mamma Mia! — particularly when it came to working with Meryl
+Bob Iger has left The Walt Disney Company, again. On the final day of 2026, Iger announced his official departure from Disney s board of directors, bringing his more than 50 years with the company to a New Year s Eve end. Today marks the end of my 52 year journey at The Walt Disney Company & I am filled with gratitude & optimism, Iger wrote on Instagram Thursday. Gratitude to all those I worked with over the years, & optimism about the future of the company under Josh D Amaro and his leadership team. Of course, Iger announced earlier this year that he was stepping down as CEO for a second time, ceding the position to Josh D Amaro . That marked the second time Iger had left the CEO position, following his departure in February 2020, when Bob Chapek took over the role. Iger eventually returned to replace Chapek after the latter was dismissed from his executive position in November 2022. By that point, Iger had already retired as executive chairman, leaving the position on Dec. 31, 2021, five years to the day before Thursday s re-retirement. It s been a ride of a lifetime for me! Iger continued. I ll end with some apt words from one of Paul McCartney s recent songs: And nothing stays the same, No one needs to cry, Nothing can reclaim the days we left behind. Happy New Year! View this post on Instagram A post shared by Robert Iger (@robertiger) In his wake, Iger leaves behind D Amaro, a 27-year Disney veteran who has served as president of Walt Disney World and Disneyland and, mo
 
-### NY Times Responds to Musk Calling Paper ‘Worst Piece of S—t Rag’ Over SpaceX, Tesla AI Report
-Thu, 31 Dec 2026 01:38:09 +0000 — https://www.thewrap.com/industry-news/tech/ny-times-responds-to-musk-calling-paper-worst-rag-over-spacex-tesla-ai-report/
+### Everything New on Paramount+ in January 2027
+Thu, 31 Dec 2026 20:00:00 +0000 — https://www.thewrap.com/creative-content/what-to-watch/everything-new-on-paramount-january-2027/
 
-The New York Times journalists who reported that workers at Elon Musk s companies used Anthropic s AI technology to train Grok, X s own AI assistant, attracted the ire of the tech founder Wednesday. Musk called the Times the worst piece of sh-t rag that has ever blighted the face of this Earth, after the exposé was published, but later took on a more explanatory voice to clarify and/or counter their reporting. Grace Kay, one of the two Times reporters who wrote the piece, then launched a final volley, claiming Musk essentially confirmed what she and Cory Weinberg reported. Here s how it all played out: On Wednesday morning, the Times published the piece, where Kay and Weinberg reported that engineers at Tesla and SpaceX were heavily using Anthropic s AI for work and coding. Moreover, sources had told the Times that Claude s answers were being used to train fellow AI agent Grok, a process called distillation that Anthropic actually prohibits. Anthropic leadership then reportedly reached out to Musk s companies, and the engineers access was shut off and projects using Anthropic to train Grok were shut down. This reporting must ve been the bee in Musk s bonnet, because he posted a profanity-laced tweet calling the publication the worst piece of sh-t rag that has ever blighted the face of this Earth. NY Times is truly the worst piece of shit rag that has ever blighted the face of this Earth. It deserves negative credibility. &mdash; Elon Musk (@elonmusk) December 30, 2026 Less th
+Paramount+ will have plenty for you to stream in the new year. The streaming service starts 2027 off with a slew of new films joining its library on the first, including the John Wick quadrilogy, the Friday the 13th series, the comedy cult classic The Nice Guys and more. The month will also see a number of series return to Paramount+, including the series finale of Yellowjackets and the season finale of Frisco King. Plus, there will be plenty of live sports to keep you satisfied. Here s everything new on Paramount+ in January 2027. Note: * denotes a film/show available exclusively to Paramount+ Premium subscribers. ** denotes Paramount+ subscribers can stream live, while all subscribers can access on-demand the day after. January 1 10 Cloverfield Lane 10 Things I Hate About You 27 Dresses The Adventures Of Sharkboy and Lavagirl The Adventures of Tintin American Woman An Imperfect Murder Astronaut * Baby Driver Basic Instinct Beautiful Creatures Beowulf Billy Madison Birthmarked * Bitch Ass * Bram Stoker’s Dracula Bullets Over Broadway * Celebrity * Chinatown Coming to America Corpse Bride Crawl Crisis * Crocodile Dundee Crocodile Dundee II Crocodile Dundee in Los Angeles The Curse of the Jade Scorpion * Daughter of the Wolf * Distorted * East of the Mountains * Ella Enchanted Erin’s Guide to Kissing Girls * Everybody Wants Some!! Everyone Says I Love You * The Exchange * Falling * Flashdance Follow Her * Frida Friday the 13th Friday the 13th Part II Friday the 13th Part III F
 
-### Rose Parade Takes First-Ever Rain Delay as L.A. Braces For Severe Thunderstorms
-Wed, 30 Dec 2026 23:59:54 +0000 — https://www.thewrap.com/culture-lifestyle/culture/rose-parade-takes-first-ever-rain-delay-as-l-a-braces-for-severe-thunderstorms/
+### The Weird, Wonderful, Woeful Movies That Defined 2026
+Thu, 31 Dec 2026 19:45:00 +0000 — https://www.thewrap.com/creative-content/movies/movies-that-defined-2026-film-analysis/
 
-For the first time in its 138-year history, the Rose Parade is being postponed due to weather conditions. CNN was first to report that the annual New Year s Day parade in Pasadena, CA will be postponed to Saturday, January 2 as Southern California braces for severe flooding from rainstorms that are expected to last through Friday afternoon, with the most intense downpours forecast for Thursday evening and Friday morning right during usual New Year s Eve festivities and when the parade was scheduled to be held. “In consultation with our partners at the City of Pasadena, the Pasadena Fire Department, and the Pasadena Police Department, and based on the most current National Weather Service forecasts, we have determined that hosting the parade that day is not a safe or viable option,” organizers said in a statement. “We know how much this day means to the participants, volunteers and fans who have spent months preparing and, in many cases, traveled great distances to be here,” the officials added. “We are grateful for your patience and support as we do everything possible to make a January 2 parade happen.” Aside from cancellations caused by World War II in the 1940s and the COVID-19 pandemic in 2021, the Rose Parade has been held on Jan. 1 every year since 1890 unless that date falls on a Sunday, in which case it has been held on Jan. 2. Since 1955, the parade has been held on New Year s Day twice under rainfall: in 2006 and 2025. Officials at the Pasadena Tournament of Roses h
+Well, that happened. As years go, 2026 was a rollercoaster, in real life and at the movies. The economy was a fiasco, all our heroes let us down, evil billionaires ruined everything, and that was just at Warner Bros. It was a year in which almost all the old blockbuster formulas faltered, almost all the breakout hits were independent in financing and/or spirit, and all your nostalgia favorites either died on the vine or violently fought back against a new generation that seemed desperate to move on. And yeah, sure, there were also a few old standby intellectual properties that couldn t lose money if they tried, and it sure seems like some of them tried. But when we look back at the cinema of 2026 in five years, 10 years or longer, we ll probably view it as a fascinating historical flashpoint. This was the year everything changed for the better, or changed for the worse, or refused to change no matter how much audiences begged. These were the films that, for better and often worse, defined 2026. May we learn from our successes, as well as our mistakes. Iron Lung, Obsession and Backrooms (Markiplier Studios/Universal Pictures/A24) The YouTube Wave YouTube filmmakers have taken Hollywood by storm before — David F. Sandberg turned his short film Lights Out into a horror hit way back in 2016 — but in 2026, they whipped up a hurricane. A series of movies from YouTube directors made a gigantic splash at the box office: Curry Barker s Obsession and Kane Parsons Backrooms hogged the h
 
-### Federal Judge Dismisses Avatar Lawsuit By Actor Claiming Her Likeness Was Used to Create Neytiri
-Wed, 30 Dec 2026 23:18:29 +0000 — https://www.thewrap.com/creative-content/movies/federal-judge-dismisses-avatar-lawsuit-by-actor-claiming-her-likeness-was-used-to-create-neytiri/
+### ‘Dune: Part Three’ Opens in China After Advance Screenings Were Canceled
+Thu, 31 Dec 2026 19:43:51 +0000 — https://www.thewrap.com/creative-content/movies/dune-part-three-opens-in-china-dalai-lama/
 
-A federal district judge has dismissed a lawsuit filed against James Cameron by Indigenous actress Q’orianka Kilcher, who claims that her likeness was illegally used by the filmmaker and his studio Lightstorm as the basis for Avatar protagonist Neytiri. The dismissal by U.S. District Court Judge Wesley Hsu did not extend to state-level legal action taken by Kilcher, and her attorneys say those lawsuits will proceed. “Today’s decision addresses only one federal claim in a lawsuit involving numerous other state claims,” Kilcher’s attorney, Arnold Peter, told the ABA Journal in a statement . “It is in no way a rejection of our case as a whole. We will now pursue the primary state claims in California state court and fully intend to continue seeking justice for as long as necessary to hold James Cameron and Disney accountable for the unauthorized commercial exploitation of Ms. Kilcher’s image and likeness.” In the lawsuit, which also names The Walt Disney Company and VFX studios involved in the making of Avatar as defendants, Kilcher claims that Cameron used a published photo of her when she was 14 during the development of the original Avatar film released in 2009 and instructed his VFX team to use it as a reference when designing Neytiri, the Na vi protagonist played by Zoe Saldana in the three-film series. The photo in question was taken shortly after Kilcher had starred in Terrence Malick s 2005 historical drama The New World as Pocahontas. “Plaintiff never consented to Defen
+After the cancellation of the Dune: Part Three premiere earlier this month following controversy over costume designs resembling the Dalai Lama, moviegoers in China turned out to see Denis Villeneuve s conclusion to his sci-fi epic trilogy. According to data from ticketing platform Maoyan, the film s Thursday opening in mainland China earned $4.6 million in ticket sales. Villeneuve s adaptation of Frank Herbert s Dune novels, starring Timothée Chalamet and Zendaya, opened in third place on New Year s Eve behind local titles Avoid Being Nobody: Extraordinary, which grossed $8.2 million, and the romance Huo Jiu Jiu, which nabbed $6.3 million. The film’s Chinese theatrical prospects came into question two weeks ago when early screenings were canceled after costume designer Jacqueline West made comments saying the robes worn by Chalamet s Paul Atreides were inspired by the Dalai Lama. “It’s inspired by a design I saw the Dalai Lama wear, but it was hand-woven in Italy,” West told W magazine in an interview earlier this month. Limited time &ndash; 75% off Cyber Sale Get unlimited access to TheWrap. $ 1 /week $52 billed annually &middot; Ends Dec. 31 Subscribe now Already a subscriber? Sign in According to sources, following the comments, China s Film Bureau notified theaters that the screenings would be canceled, citing that a “red line” had been crossed. In China, particularly in the eyes of the government, the Dalai Lama is viewed as a separatist figure, and any mention of him i
 
-### Netflix Delivers Most-Watched NFL Christmas Game Ever With 36 Million Viewers for Bills-Broncos Matchup
-Wed, 30 Dec 2026 22:40:06 +0000 — https://www.thewrap.com/media-platforms/tv/netflix-nfl-christmas-gameday-ratings-2026/
+### Margaret Cho Claims a Very Famous Producer Guy Offered Her $1 Million for Sex
+Thu, 31 Dec 2026 19:41:18 +0000 — https://www.thewrap.com/culture-lifestyle/culture/margaret-cho-later-daters-producer-sex-offer/
 
-Netflix s NFL Christmas Gameday brought in big ratings for its doubleheader, with the latter matchup becoming the most-watched game played on the holiday ever, based on Nielsen live-plus-same-day and internal Netflix data. The Packers-Bears showdown, which kicked off at the day at 1 p.m. ET, averaged 30.3 million viewers and peaked with 39 million in the fourth quarter, while the Bills-Broncos game averaged 36 million viewers later in the day — becoming the most-watched Christmas Day NFL game ever by breaking a 37-year record set by the Cincinnati Bengals vs. Minnesota Vikings matchup in 1989, which averaged 33.1 million viewers. The Bills 24-20 fourth-quarter comeback over the Broncos is also the most-streamed NFL game of all time, surpassing the previous record set by the January 2026 Packers vs. Bears overtime Wild Card playoff game, which averaged 31.6 million US viewers. Viewing of Bills vs. Broncos peaked at nearly 42 million during the fourth quarter of the game. The matchup is the biggest game of the 2026 NFL season outside of the Thanksgiving holiday. Globally, Bills vs. Broncos averaged nearly 40 million viewers, setting a new Netflix NFL viewership record, while Packers vs. Bears averaged 33.3 million viewers, with over 200 countries tuning in around the world. The streamer also boasted its most-watched NFL postgame show to date with 28.2 million U.S. viewers after the Bears-Packers game. Last year, Netflix’s Christmas Gameday broke records, with the presentation o
+Margaret Cho has claimed in a new episode of Netflix s The Later Daters that she once turned down a very famous producer guy who offered her #1 million in exchange for sex. One time, a very famous producer guy offered me $1 million to have sex with them. And I said no, the actress and comedian alleged. Cho refrained from naming the producer in question but went on to joke that the state of the economy could be reason to reconsider his offer. The economy is not really doing great. Maybe I could go back now, Cho, 58, joked. I feel like I wouldn’t get such a high resale value on this, though. I’m gonna put my VIN number in the Blue Book and figure out how much I could sell it for now, but that’s a lot of money. Cho is one of the stars of The Later Daters Season 2, which is executive produced by Michelle Obama and premiered Wednesday on Netflix. While the streaming series first season followed a group of everyday singles in the dating world, its sophomore run focuses on a group of Hollywood celebrities looking for love. In addition to Cho, the season stars Vivica A. Fox, Christie Brinkley, Caroline Rhea and Kesha s mother, fellow musician Pebe Sebert. Harvard-educated behavioral scientist and best-selling author Logan Ury also appears in The Later Daters Season 2 as its famous stars personal dating coach. Her Later Daters confession is, notably, not the first time that Cho has publicly recalled an instance in which a Hollywood executive allegedly offered her money for sex. In a 2
 
-### Clint Eastwood Death Certificate Reveals Cause of Death, Final Resting Place
-Wed, 30 Dec 2026 22:02:17 +0000 — https://www.thewrap.com/creative-content/movies/clint-eastwood-cause-of-death-final-resting-place/
+### 5 Movies That Finally Got a Streaming Release in 2026
+Thu, 31 Dec 2026 19:00:00 +0000 — https://www.thewrap.com/creative-content/movies/long-awaited-movies-finally-streaming-in-2026/
 
-Clint Eastwood s official cause of death and his final resting place have been revealed with the release of his death certificate. The legendary actor/director died on Dec 22 at the age of 96 from unspecified natural causes, according to the document which TMZ obtained. Eastwood was cremated the following day and his ashes were designated to be kept at the Carmel, California, residence of Howard Bernstein. Bernstein was Eastwood s longtime business manager and financial adviser. He also served as the secretary of the Clint Eastwood Charitable Foundation, a private grantmaking organization where Eastwood served as president, per public records. The death certificate identified Bernstein as Eastwood s healthcare power of attorney. Eastwood called Carmel, a small coastal city in Monterey County, his home for 45 years, even serving as mayor of Carmel-by-the-Sea for two years between 1986-1988. He also owned the Hog s Breath Inn for more than 20 years, and his movie memorabilia is found within the restaurant there. He passed away at his Carmel-by-the-Sea residence. After playing no-nonsense gunslingers like The Man With No Name and Dirty Harry Callahan on screen, Eastwood went on to direct Oscar-winning classic dramas like “Unforgiven” and “Million Dollar Baby.” He continued to direct to the age of 94 with his final film “Juror #2,” coming out in 2024. He is survived by his eight children, including actor Scott Eastwood, and nine grandchildren. The post Clint Eastwood Death Certif
+In the era of streaming, finding your favorite movies can be a task. With a handful of movies, it can be flat-out impossible, thanks to complicated streaming rights. But, in 2026, at least a few films finally found a streaming home. This year saw the streaming release of a movie long stuck in purgatory thanks to Harvey Weinstein, a few cult classics, one of Michael Caine s final films and more. Each of these films were previously unavailable to stream for free, if they even existed on a PVOD format to begin with. Here are five movies that finally got a streaming release in 2026. Dogma (Miramax) Dogma After finally becoming available to at least rent or buy at the end of last year, Dogma got a proper streaming service release this year, so fans could watch it for free (well, free, so long as they were subscribed to the streaming platform). At the start of December, Dogma became available to stream on Prime Video. Unfortunately, at the time of this writing, it will be gone again soon, as it leaves the streamer at the start of January. It s unclear at the moment where Dogma is headed, so you may want to stream it while you can! Uma Thurman in Kill Bill, Vol. 1 (Credit: Miramax) Kill Bill: The Whole Bloody Affair For a brief while this year, Kill Bill: The Whole Bloody Affair was streaming in its massive, bloody glory on Prime Video and also Peacock. It has since moved to a streamer called MovieSphere+ (which you can access via Prime if you have the right add-on). It first hit th
 
-### Former Trump Comms Director Says Taking Role Was ‘Sin of Pride and Ego’
-Wed, 30 Dec 2026 21:55:07 +0000 — https://www.thewrap.com/media-platforms/politics/former-trump-comms-director-sin-of-pride-and-ego/
+### Robert Eggers’ ‘Werwulf’ Denied Theatrical Release in India
+Thu, 31 Dec 2026 18:29:36 +0000 — https://www.thewrap.com/creative-content/movies/werwulf-denied-certification-in-india/
 
-Donald Trump s former communications director Anthony Scaramucci gave a mea culpa on Tuesday for his past work in the President s office. While appearing with Sidney Blumenthal and Sean Wilentz on Court of History, Scaramucci admitted that he needs to own my sins for following his dream of working with the president. I made the sin of pride and ego, and I was trying to take something and put it into my resume that didn t fit, Scaramucci said. I have to own that for the rest of my life. Scaramucci famously served as the White House communications director during Trump s first presidential term, taking over the position on July 21, 2017. However, the financier and media personality s time with Trump wouldn t be long. Only 10 days later, on July 31, Trump dismissed Scaramucci from his position, replacing him with Hope Hicks as the interim White House communications director on Aug. 16 before she assumed the position full-time on Sept. 12. This makes Scaramucci the White House communications director with the shortest official term on record; although, Scaramucci did poke fun at Katie Zacharia for lasting only five days as White House press secretary compared to his 11 as communications director. My wife hates the guy almost as much as Melania hates him, and she begged me not to do it, Scaramucci said. She begged me not to do it. Scaramucci: I have to own my sins in life. I was like, "I'm going to go work for the American president. It's a dream of mine." My wife hates the guy al
+Robert Eggers fans in India have gotten some bad news. Eggers latest horror film, Werwulf , has been denied certification by the Central Board of Film Certification (CBFC), as first reported by the Indian publication ANI . According to ANI s sources, the refusal is the result of elements allegedly glorifying Satanism, cannibalism, extreme violence and excessive depravity. To say that Eggers latest, co-written by Sjón and starring Aaron Taylor-Johnson, promotes any of these elements is a stretch. The horror film follows a man, simply known as the Man, in 14th-century England who is cursed to turn into a beast during the full moon. Yet it cannot be denied that Eggers film is, for lack of a better word, extreme. The filmmaker never shies away from the horror and brutality of the story s central themes and ideas, delivering one of the bleakest and most upsetting movies of the year. While some moviegoers were bowled over by this intense, surprisingly emotional story, others argued that it simply goes too far. Taylor-Johnson, spending most of the film without a voice, delivers an intensely physical performance in Werwulf, his second collaboration with Eggers following 2024 s Nosferatu. He is joined by Nosferatu co-star Lily-Rose Depp (playing Man s wife, Woman) and Eggers regulars Willem Dafoe and Ralph Ineson (both portraying werewolf hunters). Dialogue in the film is spoken in Middle English. Eggers fans hopefully won t have to wait too long for his next feature, as the filmmaker
 
-### Sportskeeda Retracts Melania Trump Escort Story Amid Pushback
-Wed, 30 Dec 2026 21:08:20 +0000 — https://www.thewrap.com/media-platforms/journalism/sportskeeda-retracts-melania-trump-story/
+### Caroline Thompson, Edward Scissorhands and The Nightmare Before Christmas Screenwriter, Dies at 70
+Thu, 31 Dec 2026 18:21:00 +0000 — https://www.thewrap.com/creative-content/movies/caroline-thompson-screenwriter-dies-at-70/
 
-Sportskeeda, an online sports publication, retracted a story Wednesday concerning claims that First Lady Melania Trump was an escort prior to meeting President Donald Trump . The story in question reported on claims made by former professional tennis player Martina Navratilova, who wrote on X that (Melania Trump) was an escort, met trump way later. The remarks were Ms. Navratilova s own, the Sportskeeda Editorial Team wrote in the Wednesday retraction of the Dec. 4 article. The article stated that the allegation about Mrs. Trump s past was unsubstantiated, and recorded that it had previously been denied by her counsel and retracted by the Daily Mail. Nevertheless, the Sportskeeda team moved forward with removing the article, retracting both the piece and the headline. The editorial team wrote that an unsubstantiated claim of this nature does not meet the editorial standards we hold for our platform before acknowledging that they should not have moved forward with publication. We regret any concern this may have caused to Mrs. Trump and to our readers, the editorial team concluded. Melania Trump shared the update on X on Wednesday, adding a photo of the retracted headline and simply writing, Retraction Notice. Retraction Notice https://t.co/XDeDYz4EUp pic.twitter.com/8PwQbUjubG &mdash; MELANIA TRUMP (@MELANIATRUMP) December 30, 2026 The post from Navratilova, which has seemingly been deleted from X, was in response to a Washington Post story about a rise in denials for extraor
+Caroline Thompson, the screenwriter behind such hit films as Edward Scissorhands and The Nightmare Before Christmas, died Tuesday at the age of 70, TheWrap has learned. Thompson s cause of death was Amyotrophic Lateral Sclerosis months after she made her diagnosis public in July 2026. “Caroline was brilliant, bonkers, beautiful, wrote Alan Cumming, who starred in two of Thompson s directorial efforts, Black Beauty and Buddy. She was the reason I first visited LA and she was a true and great friend for more than thirty years. She was always fun to be around and a source of endless inspiration in every aspect of her life, and indeed her death. I will never forget her joy, her laugh, her endless kindness (you never dared say you liked anything in her house or it would be in your hands before you had finished the sentence!), her love of animals and weirdness and life. There was nobody like her and now there’s a big hole in a lot of people’s lives, but oh, how lucky we were to have known her!” Thompson directed three films throughout her career: the two aforementioned features, and the 2001 Hallmark flick Snow White: The Fairest of Them All. Her latest credit was the 2018 Steve Carrell feature Welcome to Marwen, which she co-wrote alongside director Robert Zemeckis. You were the loveliest spirit companion, who could laugh the heartiest of all,” wrote Miranda Richardson, who starred in Snow White: The Fairest of Them All. So supportive of each individual’s journey, we now must supp
 
-### Pendulum Review: Joseph Gordon-Levitt Joins a Cult and It Goes as Well as You d Expect
-Wed, 30 Dec 2026 20:00:00 +0000 — https://www.thewrap.com/creative-content/movies/pendulum-review-joseph-gordon-levitt-phoebe-dynevor/
+### The 11 Best Movie Performances of 2026
+Thu, 31 Dec 2026 18:00:00 +0000 — https://www.thewrap.com/creative-content/what-to-watch/best-movie-performances-2026/
 
-The first movie of the year, which is almost always a horror movie and almost always a bad one, is a rite of passage. So 2027 must, like all other years before it, overcome this obstacle in order to fulfill its destiny and deliver other, better films. Don’t worry: We will get past “Pendulum.” We’ll probably forget about it by the end of the year. Maybe even by the end of the month. Maybe even tomorrow. “Pendulum” stars Joseph Gordon-Levitt and Phoebe Dynevor as Patrick and Abigail. They recently lost their unborn daughter. Abigail is distraught, which you can tell because she only has one emotion. Patrick is emotionally repressed, which you can tell because he grew out his beard and stopped wearing cableknit sweaters. Together they travel to a cult compound, conveniently located near a creepy gas station with lots of “Missing” posters, in search of healing. Abigail goes all-in on the healing. Patrick is only there to humor her and, in every scene, practice his squinty “skeptical” look. If you’ve seen one movie about a regular person wandering into a cult, snooping around, wondering if it’s scary or not scary, and then finding out it’s scary, then you’ve probably seen “The Wicker Man.” If you’ve seen two of these movies, the second one probably wasn’t as good as “The Wicker Man.” It’s a flimsy premise for suspense and/or terror, because every film in this genre wants to surprise the audience by revealing that the scary people are, if you can believe it, scary, and you can only
+2026 was not lacking in memorable film characters or performances. Who could look back on this year and not remember Matt Damon s Greek hero Odysseus screaming during the Sirens song in The Odyssey ? Or Inde Navarrette s Aw Shucks, cockeyed grin as blood poured down her own face in Obsession ? The year gave us almost too much to choose from with this list. As we reflected on the characters and performances that stayed with us the longest, though, there were 11 that rose above the rest. Some were given in expensive blockbuster epics. Others could be found in a few of the year s smallest and most widely overlooked films. But all of them, in the end, proved to be unforgettable. Here are the best movie performances of 2026. Rachel McAdams in Send Help (20th Century Studios) Rachel McAdams in Send Help For over 20 years, Rachel McAdams has made turning in effortlessly lived-in, tonally pitch-perfect performances look easy. Whether it be her understated, deeply felt turn in Are You There, God? It s Me, Margaret or her screwball, guns-blazing performance in Game Night, McAdams has been so consistently great that moviegoers — and Hollywood at large — have gotten into the habit of taking her for granted. And then a film like Send Help comes along. A reunion between its star and filmmaker Sam Raimi, this late January survival thriller stars McAdams as a wildly underappreciated corporate employee who finds herself the boss of her arrogant, nepo baby superior (Dylan O Brien) after they e
 
-### 7 New Shows Coming to Apple TV in 2027
-Wed, 30 Dec 2026 19:30:00 +0000 — https://www.thewrap.com/creative-content/what-to-watch/new-2027-apple-tv-shows/
+### A24 Buys Los Angeles Los Feliz Theatre, Sets Late 2027 Renovation Plans
+Thu, 31 Dec 2026 17:41:43 +0000 — https://www.thewrap.com/industry-news/business/a24-buys-los-feliz-theatre/
 
-It was a banner year for Apple TV in 2026, thanks to the breakout popularity of freshman shows like Margo s Got Money Troubles, Maximum Pleasure Guaranteed and Star City. That is to say nothing, either, of the success of Widow s Bay, the streamer s acclaimed horror comedy that premiered last spring and went on to set the record for most Emmy wins for any single season of a comedy series. Fortunately, 2027 is shaping up to be another promising year for the streamer. Apple will kick things off early in January with the debut of The Wanted Man, its new thriller starring Hugh Laurie as an organized crime boss who is betrayed and sent to a notorious prison. That same month, the streamer will add to its already impressive collection of sci-fi dramas with the Jan. 22 premiere of Neuromancer, Apple s adaptation of William Gibson s endlessly influential 1984 cyberpunk novel starring Callum Turner as a super-hacker who gets pulled into a world of digital espionage and high-stakes crime. She s Fine, the streamer s upcoming comedy about a newly divorced woman (Elizabeth Banks) who finds herself tasked with rebuilding her career, raising her three kids, figuring out who she is post-divorce and managing her father s late-life rendezvous all at the same time, is also set to premiere in late January. A few weeks later, Apple is slated to roll out Prodigies, a new romantic comedy starring Ayo Edebiri and Will Sharpe as a pair of former child prodigies who, in their 30s, begin to re-examine th
+A24 has continued its push into the theatrical exhibition space with its purchase this week of the historic Los Feliz Theatre in Los Angeles. The theater has been previously owned by Vintage Cinemas, which was founded by the late Lance Alspaugh and is currently led by Victor Martinez. The Los Feliz Theatre (oft referred to as the Los Feliz 3) opened in the 1930s and has been a go-to fixture in its Los Angeles neighborhood ever since. For the past five years, the theater has been one of the ongoing venues for the American Cinematheque , the cinema nonprofit that has programmed retrospective screenings, Q&As and other events on its main screen since 2021. The American Cinematheque will continue to helm the theater s programming until it closes for renovations in the fall. After 37 years of operating the Los Feliz Theatre, supporting independent filmmakers, and keeping the art of 35mm and 70mm exhibition alive, we are honored and proud to pass the torch to such a respected film organization like A24, Martinez said on behalf of Vintage Cinemas in a statement Thursday. We know they will carry on the work we passionately built for our beloved neighborhood of Los Feliz, as well as Silver Lake and Hollywood. We’re proud that Los Feliz will remain a destination for film lovers for many years to come, Martinez added. Lance Alspaugh always wanted to secure this building as a movie theater forever, never to be converted into a nightclub or a furniture store. Future generations will get t
 
 ## Collider
 
-### The 10 Greatest Mystery Books of the Last 100 Years, Ranked
-Thu, 31 Dec 2026 12:43:19 GMT — https://collider.com/best-mystery-books-last-100-years-ranked/
+### 7 Fantasy Books That Are Near-Perfect Masterpieces
+Thu, 31 Dec 2026 20:33:18 GMT — https://collider.com/fantasy-books-near-perfect-masterpieces/
 
-Try to pick the greatest mystery novels . Give yourself 10 slots. Confine yourself to the 1920s and 1930s. Venture not past the United Kingdom. And even then you’d have Sophie’s Choice -level decisions on which books to cut. There’s a reason that period was the Golden Age of mystery fiction, but limiting yourself to that narrow time, that small a spot on the globe, means you’re missing out on some of the best the genre has to offer.
+Fantasy is one of the most fascinating and beloved genres in fiction . Dating back centuries, fantasy speaks to our desire to dream beyond what we can see and romanticize our reality through larger-than-life tales of heroes, villains, monsters, and magic. Today, it's one of the most reliable and consistent genres, producing countless books every year, many of which become instant successes.
 
-### Henry Cavill’s (Very) R-Rated Thriller Officially Named One of the Biggest Streaming Hits of the Year
-Thu, 31 Dec 2026 12:30:19 GMT — https://collider.com/henry-cavill-biggest-streaming-hit-night-hunter/
+### Jamie Dornan’s (Very) R-Rated 6-Part Thriller Officially Hits Netflix Tomorrow
+Thu, 31 Dec 2026 20:30:19 GMT — https://collider.com/jamie-dornan-the-twin-netflix-premiere-date/
 
-Henry Cavill will go down in history as the most memorable Superman of the modern era, having portrayed the superhero in the DCEU for nearly a decade, beginning with Man of Steel in 2013. During that period, he was involved in multiple other successful projects across film and television, most notably playing Sherlock Holmes in the Netflix detective film series Enola Holmes as well as Geralt of Rivia in The Witcher before Liam Hemsworth took over the role .
+Jamie Dornan is returning to familiar territory for his first television outing of 2027. More than a decade after terrorizing Belfast as serial killer Paul Spector opposite Gillian Anderson in The Fall , the Northern Irish actor is heading back to the world of British psychological thrillers. This time around, the Golden Globe nominee is pulling double duty .
 
-### The 20 Best TV Shows of the 21st Century, Ranked
-Thu, 31 Dec 2026 12:23:18 GMT — https://collider.com/best-tv-shows-21st-century-ranked/
+### Gina Rodriguez Officially Returns for Multiple Episodes of ‘Matlock’ in 2027
+Thu, 31 Dec 2026 20:00:18 GMT — https://collider.com/matlock-season-3-cast-gina-rodriguez/
 
-To some, it may sound like a hyperbole, but it seems to be living in a television heyday. While the 20th century established the formula for the media we consume, the 21st century took the baton and dashed. A major part of that is the evolution of television through the age of the streamer. Television is no longer solely on network or premium cable; the subscription model has risen to the forefront. The 21st century has been a powerhouse era for television because ambitious, serialized storytelling, big-budget production values, streaming and digital distribution, and genre variety have all converged at once.
+Back in April, when Matlock creator Jennie Snyder Urman was asked by TV Insider if she'd be bringing any more of her old friends from Jane the Virgin back for the third season of her hit CBS legal drama, she gave a fairly definitive answer. “Yes, yes, yes, yes, yes, yes,” Urman told the publication, before adding, “It’s so fun, right? Yay. I need more.” Well, given that she said yes six times, it seems only fair that she should get to have at least one of them back more than once.
 
-### The 10 Best Dave Grohl Songs of All Time, Ranked
-Thu, 31 Dec 2026 12:20:18 GMT — https://collider.com/best-dave-grohl-songs-ranked/
+### Christina Ricci’s (Very) R-Rated 4-Part Thriller Is Officially Still a Paramount+ Hit
+Thu, 31 Dec 2026 19:30:19 GMT — https://collider.com/yellowjackets-final-season-streaming-hit-paramount-plus/
 
-Being part of one legendary rock band is an almighty achievement. Being part of two? Even better. Just look at Corey Taylor , the frontman of both Slipknot and Stone Sour , or the late Chris Cornell , who fronted Soundgarden before joining Audioslave . What about three? Almost unheard of, but Eric Clapton managed it, playing in Cream , Blind Faith , and Derek and the Dominos .
+There are plenty of things that can be said about Christina Ricci 's Misty Quigley, but there's certainly no questioning her commitment to keeping the Yellowjackets together. After all, it takes a special kind of dedication to destroy a plane's emergency transmitter to ensure that the girls on your high school's soccer team will continue to appreciate your company. More than five years after audiences learned just how far Misty was willing to go to maintain her newfound popularity, they're finally approaching the end of their time with the world's most enthusiastic Citizen Detective .
 
-### Jason Statham Officially Has 2 (Very) R-Rated Thrillers Dominating Streaming at Once
-Thu, 31 Dec 2026 12:00:19 GMT — https://collider.com/jason-statham-streaming-success-shelter-mutiny/
+### The 10 Best Horror Movies of 2026, Ranked
+Thu, 31 Dec 2026 19:12:19 GMT — https://collider.com/best-horror-movies-2026/
 
-It doesn't matter if major new releases like HBO's Harry Potter and Netflix's The Further Mis-Adventures of Cliff Booth are on offer; nothing gets between a Jason Statham fan and a rewatch of their favorite star's movies . Statham showed his hold on audiences this past weekend, with two of his most recent films finding prime spots on domestic streaming charts. Incidentally, both movies underperformed in their theatrical runs, cutting Statham's box-office hot streak short. He will almost definitely bounce back this January with The Beekeeper 2 .
+Horror has always been a largely popular genre of film in the modern day, growing an increasingly dedicated audience, whether it be films that are absolute bloodbaths from start to finish or nightmarishly terrifying in their scares and tension. 2026 has proven to be one of the best years for horror in recent memory , seeing so many monumental success stories from new up-and-coming filmmakers while also seeing the return of many absolute legends of horror history.
 
-### Every ‘SVU’ Season, Ranked
-Thu, 31 Dec 2026 11:53:19 GMT — https://collider.com/law-and-order-svu-every-season-ranked/
+### Netflix’s Biggest Spin-Off Series and Wrap-Up Movie Officially Cancelled
+Thu, 31 Dec 2026 19:00:19 GMT — https://collider.com/netflix-xo-kitty-cancelled-series-movie/
 
-Law & Order: Special Victims Unit has been the definition of a superb crime drama since 1999. Captain Olivia Benson ( Mariska Hargitay ) has been a hero amongst women since the show's first season, and her partnership with Detective Elliot Stabler ( Christopher Meloni ) is one of the best on TV. The NBC show has been on for 28 seasons and counting, and it's shown no signs of stopping anytime soon.
+In 2018, Netflix gave audiences one of the best romantic adaptations with To All the Boys I Loved Before . It catapulted Noah Centineo and Lana Condor to stardom and had many wishing for their own Peter Kavinsky. In 2023, Lara Jean Song-Covey's (Condor) kid sister, Kitty ( Anna Cathcart ) got her time to shine in the series XO, Kitty . The series has had three seasons, with Season 3 of XO, Kitty landing on the streaming service earlier in 2026. But it seems as if Kitty's story will go unfinished as new reports claim that the show will not return for a Season 4.
 
-### The 15 Greatest Romance Thriller Movies of All Time, Ranked
-Thu, 31 Dec 2026 11:42:19 GMT — https://collider.com/romance-thriller-movies-ranked/
+### Scarlett Johansson’s 122-Minute Sci-Fi Movie Officially Doubles Its Audience in Just 1 Week
+Thu, 31 Dec 2026 18:59:39 GMT — https://collider.com/ray-gunn-netflix-32-million-views-streaming/
 
-The romance and thriller genres are both intriguing in their own right. When their elements are combined, they create some of the most captivating movies, such as Alfred Hitchcock 's timeless classic, Vertigo . Typically, these films revolve around a couple, though the thriller aspects often take center stage rather than the romance itself.
+Scarlett Johansson may have left the MCU behind after not having a role in Avengers: Doomsday , but she's still one of the biggest movie stars in the world. Last year, Johansson took her talents from the MCU to the Jurassic World franchise to star in the leading role in the new reboot film, Jurassic World Rebirth , with Jonathan Bailey and Mahershala Ali . News about the next installment in the franchise is being kept under wraps for now, but Johansson is expected to return along with Ali, whatever the movie is going to look like. Still, before she returns to the world of dinosaurs in the next Jurassic film, Johansson can be seen starring alongside Sam Rockwell in one of the best Netflix movies of the entire year, Ray Gunn .
 
-### Alan Ritchson Officially Has 3 Hits on the Streaming Charts at Once
-Thu, 31 Dec 2026 11:30:19 GMT — https://collider.com/alan-ritchson-streaming-success-reacher-runner-man-with-the-bag/
+### ‘Top Gun’ Meets ‘Mission: Impossible’ in Prime Video’s 4-Season Military Thriller
+Thu, 31 Dec 2026 18:47:18 GMT — https://collider.com/top-gun-mission-impossible-series-airwolf-series-on-prime-video/
 
-2026 was a thrilling year for movies and television, with multiple box office records broken and franchise ratings reaching new highs. For movies, Spider-Man: Brand New Day and Avengers: Doomsday achieved record-breaking openings and domestic milestones, while Michael became the highest-grossing biopic in history. On the small screen, familiar franchises were all the rage, as Yellowstone spin-offs Marshals and Dutton Ranch and the Game of Thrones prequel A Knight of the Seven Kingdoms drew huge audiences alongside returning favorites like The Pitt and High Potential .
+Airwolf has the high-flying action of Top Gun and the covert ops of Mission: Impossible . The four-season military thriller, available on Prime Video , puts a Vietnam veteran in the cockpit of a supersonic helicopter, flying missions for a shadowy CIA division that might turn on him at any moment.
 
-### 5 Near-Perfect Western Novels for ‘Yellowstone’ Fans
-Thu, 31 Dec 2026 11:24:19 GMT — https://collider.com/best-near-perfect-western-novels-for-yellowstone-fans/
+### ‘Scandal’ Star Officially Joins ‘NCIS: New York’ in 2027
+Thu, 31 Dec 2026 18:45:18 GMT — https://collider.com/ncis-new-york-season-1-episode-10-cast-bellamy-young/
 
-Yellowstone is a big show in terms of its popularity, and then at this point in time, it’s also large in the sense that it’s spread out and grown in a bunch of different directions over a fair few years now. To not get bogged down too much, because this ranking is about books, for the most part, Yellowstone was created by Taylor Sheridan and John Linson , and it began in the late 2010s and ended in 2024, with there being five seasons of the neo-Western series that was also a family drama, in a way. Kevin Costner was probably the big draw early on, because he’s always been a recognizable face, and he’s had relative success within the Western genre over the decades, but Yellowstone is a whole lot more than “just” that Kevin Costner Western show nowadays.
+To give you some idea of just how long it's been since Bellamy Young last appeared in an episode of NCIS , two of the actors who joined her on the list of guest stars that particular Tuesday evening were Sean Murray and Brian Dietzen . In the intervening years, the pair have managed to rack up the best part of 1,000 episodes of television between them on CBS , while Young went off to ABC and became President of the United States. Now, nearly 23 years later, she's finally making her way back to NCIS .
 
-### The 8 Best Apple TV Crime Thrillers of All Time, Ranked
-Thu, 31 Dec 2026 11:04:18 GMT — https://collider.com/best-apple-tv-crime-thriller-shows-all-time-ranked/
+### ‘Nightmare Before Christmas’ and ‘Edward Scissorhands’ Writer Caroline Thompson Dead at 70
+Thu, 31 Dec 2026 18:39:57 GMT — https://collider.com/tim-burton-writer-caroline-thompson-dead-at-70/
 
-A detective can spend months investigating a murder, gathering evidence, interviewing witnesses, and building a case that appears almost impossible to challenge. Then one person makes an unexpected confession, and suddenly every reassuring detail becomes suspicious. That's the peculiar cruelty of a great crime thriller. The closer its characters get to understanding what happened, the more dangerous their discoveries become. Sometimes the truth is sitting in plain sight, protected by people who have far more to lose than the detective pursuing them.
+Screenwriter Caroline Thompson has died. A frequent collaborator with Tim Burton , Thompson worked on some of the filmmaker's most iconic works, including Edward Scissorhands and The Nightmare Before Christmas . Thompson was 70.
 

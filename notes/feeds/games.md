@@ -1,6 +1,31 @@
-# Games — harvested 2026-12-31T12:43:21.970Z
+# Games — harvested 2026-12-31T20:41:42.973Z
 
 ## Eurogamer
+
+### GTA 6 has sold over 65 million copies, according to new analyst estimates
+Thu, 31 Dec 2026 17:24:40 +0000 — https://www.eurogamer.net/gta-6-sales-estimate-65-million-alinea
+
+GTA 6 has reportedly sold more than 65 million copies since launch. Read more
+
+### Russia declares Metro developer 4A Games "undesirable" weeks before Metro 2039's release
+Thu, 31 Dec 2026 16:57:30 +0000 — https://www.eurogamer.net/metro-2039-4a-games-russia-undesirable-organisation
+
+Russia has declared Metro 2039 developer 4A Games an "undesirable" organisation. Read more
+
+### Stalker 2's next chapter teased in cryptic New Year video pointing to 2027
+Thu, 31 Dec 2026 15:41:00 +0000 — https://www.eurogamer.net/stalker-2-next-chapter-teaser-2027-monolith
+
+GSC Game World has released a cryptic New Year teaser for Stalker 2: Heart of Chornobyl , offering a glimpse of the game's next chapter. Read more
+
+### Warren Spector's Thick as Thieves goes open source now that development has ended
+Thu, 31 Dec 2026 14:57:00 +0000 — https://www.eurogamer.net/thick-as-thieves-open-source-warren-spector-otherside
+
+Warren Spector's stealth heist game Thick as Thieves has gone open source now developer OtherSide Entertainment has ended active development. Read more
+
+### Kingdom Come: Deliverance 2 director Daniel Vávra is building an open-world RPG on his own with AI
+Thu, 31 Dec 2026 14:13:40 +0000 — https://www.eurogamer.net/kingdom-come-deliverance-2-daniel-vavra-ai-open-world-rpg
+
+Kingdom Come: Deliverance 2 director Daniel V&aacute;vra is building an open-world RPG prototype on his own using AI and Unreal Engine. Read more
 
 ### GTA 6 is Eurogamer's game of the year 2026: Five developers from across the industry tell us why it's so special
 Thu, 31 Dec 2026 11:32:40 +0000 — https://www.eurogamer.net/gta-6-best-of-2026-developers-why-its-so-special
@@ -32,21 +57,6 @@ Wed, 30 Dec 2026 10:11:00 +0000 — https://www.eurogamer.net/queens-domain-best
 
 As 2026 draws to a close, Eurogamer is celebrating another stellar year of releases with a look at some of our favourite video game moments from the last 12 months. Today, Matt explores an island and finds a hole that flips everything on its head in Queen's Domain. Read more
 
-### Marbles on Stream developer says it won't "abandon" AI tools after Twitch boycott and Steam review backlash
-Tue, 29 Dec 2026 15:52:10 +0000 — https://www.eurogamer.net/marbles-on-stream-ai-backlash-ceo-responds
-
-The CEO of Marbles on Stream developer Pixel by Pixel Studios has insisted the studio won't stop using AI tools despite a backlash from players and streamers over the game's use of generative AI. Read more
-
-### GTA 6's credited Boobie Ike hits back at lawsuit claiming the character was based on someone else
-Tue, 29 Dec 2026 15:14:20 +0000 — https://www.eurogamer.net/gta-6-actor-lawsuit-rockstar-boobie-ike-likeness
-
-An actor who worked on GTA 6 is suing Rockstar Games , claiming the studio used his likeness for the character Boobie Ike, who is credited to a different actor. Read more
-
-### Konami wants "second and third waves" of Silent Hill games, with more Silent Hill 1 remake news to come
-Tue, 29 Dec 2026 14:30:30 +0000 — https://www.eurogamer.net/silent-hill-second-third-wave-silent-hill-1-remake-okamoto
-
-Konami has confirmed it hopes to extend its Silent Hill revival with "second and third waves" of games. Read more
-
 ## GamesIndustry.biz
 
 _Nothing in the last 48 hours._
@@ -56,6 +66,21 @@ _Nothing in the last 48 hours._
 _Nothing in the last 48 hours._
 
 ## Push Square
+
+### Game of the Year: Top 10 PS5 Soundtracks of 2026
+Thu, 31 Dec 2026 20:00:00 GMT — https://www.pushsquare.com/news/2026/12/game-of-the-year-top-10-ps5-soundtracks-of-2026
+
+"A matter of interpretation, I’d say". Game of the Year articles are always such a joy to put together. Reflecting on gaming’s best moments over the past 12 months really puts into perspective just how many amazing things this industry can push out in just one short calendar year. Read the full article on pushsquare.com
+
+### Game of the Year: #2 - 007 First Light Brings the Best of Hitman and Uncharted in One Chaotic Campaign
+Thu, 31 Dec 2026 16:00:00 GMT — https://www.pushsquare.com/features/game-of-the-year-2-007-first-light-brings-the-best-of-hitman-and-uncharted-in-one-chaotic-campaign
+
+For the players, James. For my money, IOI’s Hitman: World of Assassination trilogy is one of the greatest games of all time. So with its follow-up 007 First Light , I was really excited to see how the Danish dev would blend its approach to large level design with the gadgets and gizmos James Bond is best known for. Read the full article on pushsquare.com
+
+### Zenless Zone Zero Teases Its New Cast of Characters as Competition Hots Up in 2027
+Thu, 31 Dec 2026 15:30:00 GMT — https://www.pushsquare.com/news/2026/12/zenless-zone-zero-teases-its-new-cast-of-characters-as-competition-hots-up-in-2027
+
+Time is limited. In the increasingly crowded PS5 gacha game space, competition is at an all-time high. Following the recent release of the surprisingly strong Silver Palace , and with the highly anticipated Ananta a little over two weeks away, free-to-play titles are fighting for time more than ever. Read the full article on pushsquare.com
 
 ### Feature: Our PS5 Predictions for 2026 - Results Revealed
 Thu, 31 Dec 2026 11:00:00 GMT — https://www.pushsquare.com/features/our-ps5-predictions-for-2026-results-revealed
@@ -92,31 +117,6 @@ Wed, 30 Dec 2026 11:00:00 GMT — https://www.pushsquare.com/features/game-of-th
 
 Gacha way I like it. Our individual Game of the Year articles allow our lovely team of writers and editors to share their own personal PS5 picks for 2026. Today, it's the turn of big boss man Sammy Barker . 5. Arknights: Endfield Read the full article on pushsquare.com
 
-### Game of the Year: Best PS5 Action Game of 2026
-Tue, 29 Dec 2026 20:00:00 GMT — https://www.pushsquare.com/features/game-of-the-year-best-ps5-action-game-of-2026
-
-And... action! Alongside our Game of the Year top 10 list and personal picks from the Push Square editorial team, we are recognising the best PS5 games of 2026 in select categories. Today is the turn of the best PS5 action game of 2026 . Bronze Trophy: Pragmata Read the full article on pushsquare.com
-
-### Game of the Year: #4 - Star Wars: Galactic Racer Is One of PS5 s Absolute Best Racing Games
-Tue, 29 Dec 2026 16:00:00 GMT — https://www.pushsquare.com/features/game-of-the-year-4-star-wars-galactic-racer-is-one-of-ps5s-absolute-best-racing-games
-
-Search your feelings, you know it to be true. A long time ago in a galaxy far, far away, racing games used to be everywhere, and each one was unique and cool and exciting. Then, open world racing games stuffed with hundreds of the same licensed vehicles became the norm, and most of the interesting titles were driven away. Read the full article on pushsquare.com
-
-### Anticipated Warhammer RPG Dark Heresy Retreats from January Release Date
-Tue, 29 Dec 2026 15:30:00 GMT — https://www.pushsquare.com/news/2026/12/anticipated-warhammer-rpg-dark-heresy-retreats-from-january-release-date
-
-By the Emperor's will. Warhammer 40,000: Dark Heresy has been hit with a delay. The RPG, developed by the genre specialists at OwlCat Games, was previously set to release on the 28th January, but it's now been pushed back by about a month. Read the full article on pushsquare.com
-
-### Guide: All 120fps PS5 Games
-Tue, 29 Dec 2026 14:30:00 GMT — https://www.pushsquare.com/guides/120fps-ps5-games
-
-Gotta go fast. If you're looking for a list of all PS5 games running at 120fps (or 120Hz), then you've come to the right place. Frames-per-second is the metric attributed to the refresh rate of a given game, and it can help explain why some games look and feel "smoother" than others. Read the full article on pushsquare.com
-
-### Upcoming GTA 6 Patch Could Fix One of Fans Biggest Complaints
-Tue, 29 Dec 2026 13:15:00 GMT — https://www.pushsquare.com/news/2026/12/upcoming-gta-6-patch-could-fix-one-of-fans-biggest-complaints
-
-Back of the vignette. GTA 6 is universally beloved, but it’s not a perfect game by any stretch. One thing that’s frustrated fans since launch is its heavy use of vignetting, which darkens the image around its perimeter. Read the full article on pushsquare.com
-
 ## Game Developer
 
 ### The five major events that shaped the game industry in 2026
@@ -124,12 +124,17 @@ Tue, 29 Dec 2026 20:51:23 GMT — https://www.gamedeveloper.com/business/the-fiv
 
 2026 is at a close and will be remembered as a complicated year for the game industry, shaped by the prevalence of AI, an ongoing surge of layoffs, and a stellar season for video game releases.
 
-### Paradox Interactive reportedly mandates generative AI usage in game development
-Tue, 29 Dec 2026 16:17:28 GMT — https://www.gamedeveloper.com/business/paradox-interactive-reportedly-mandates-generative-ai-usage-in-game-development
-
-Paradox Interactive, the developer behind games like Crusader Kings, reportedly told staff that they have to use AI in development or face consequences for refusing.
-
 ## VGC
+
+### Mega Man: Dual Override is giving fans what they wanted, but is it one-and-done?
+Thu, 31 Dec 2026 16:00:38 +0000 — https://www.videogameschronicle.com/features/mega-man-dual-override-is-giving-fans-what-they-wanted-but-is-it-one-and-done/
+
+2027 Preview: Hopefully Mega Man Dual Override is the first sign that the Blue Bomber is back for good… Source
+
+### There might never be another Nintendo Switch 2 game like The Duskbloods
+Thu, 31 Dec 2026 14:00:42 +0000 — https://www.videogameschronicle.com/features/there-might-never-be-another-nintendo-switch-2-game-like-the-duskbloods/
+
+2027 Preview: Why The Duskbloods is FromSoftware's biggest gamble since Sekiro… Source
 
 ### Can Crazy Taxi World Tour deliver the goods as well as it delivers passengers?
 Wed, 30 Dec 2026 16:00:00 +0000 — https://www.videogameschronicle.com/features/crazy-taxi-world-tour-2027/
@@ -141,69 +146,67 @@ Wed, 30 Dec 2026 14:00:03 +0000 — https://www.videogameschronicle.com/features
 
 2027 Preview: Square Enix's Disney crossover is as impenetrable as it is irresistible… Source
 
-### Intergalactic: The Heretic Prophet could mark Naughty Dog s biggest creative risk in decades
-Tue, 29 Dec 2026 16:00:22 +0000 — https://www.videogameschronicle.com/features/intergalactic-the-heretic-prophet/
-
-2027 Preview: It'll soon finally be time to see what's next from PlayStation's A1 studio… Source
-
-### Will third time be the charm for Tomb Raider: Legacy of Atlantis?
-Tue, 29 Dec 2026 14:00:17 +0000 — https://www.videogameschronicle.com/features/will-third-time-be-the-charm-for-tomb-raider-legacy-of-atlantis/
-
-2027 Preview: How will the third telling of Lara's debut adventure add to the story this time? Source
-
 ## Polygon
 
-### 9 Gaming New Year's Resolutions You Might Actually Keep in 2027
-Thu, 31 Dec 2026 12:00:22 GMT — https://www.polygon.com/gaming-new-years-resolutions-2027/
+### The Witcher 3 Director Spent 14 years in Geralt's World. His New RPG Needed To Get away from It
+Thu, 31 Dec 2026 20:30:21 GMT — https://www.polygon.com/blood-dawnwalker-director-witcher-3-geralt-interview/
 
-Fun game for your New Year’s Eve: Ask your fellow gamers about their New Year's resolution. We already know exactly how this will play out: Someone will say 1440p. Someone else will hold out for 4K. A Steam Deck owner will proudly announce their goal to be 1280x800, the exact resolution of their screen, and wait for applause. Hilarious, all of you.
+Rebel Wolves CEO Konrad Tomaszkiewicz spent so long working on CD Projekt Red’s The Witcher games, he couldn’t help but think of The White Wolf when directing the 2026 vampire RPG The Blood of Dawnwalker . “I sometimes, by mistake, [said], ‘What Geralt would do? How he would think?’” Tomaszkiewicz told Polygon during an interview for the site’s GOTY Talks series .
 
-### 5 Greatest Fantasy Movies of 2001, Ranked
-Thu, 31 Dec 2026 11:01:21 GMT — https://www.polygon.com/best-fantasy-movies-of-2001-ranked/
+### 59 Years Later, Captain Kirk’s Funniest ‘Star Trek’ Episode Is Still a Sci-Fi Classic
+Thu, 31 Dec 2026 19:30:22 GMT — https://www.polygon.com/star-trek-trouble-with-tribbles-59th-anniversary/
 
-It was an especially magical year for cinema, ushering in several beloved franchises, a few animated masterpieces, and one very big green ogre. Some films would go on to become cultural phenomena, while others helped establish cinematic worlds that audiences would spend decades rewatching. Whether you’re looking to revisit the most exhilarating fantasy adventures of the year or experience some of the hits you might have missed 25 years ago, these are five of the greatest fantasy movies released in 2001, ranked.
+Star Trek has spent nearly six decades tackling some of humanity's most complicated issues. From racial prejudice and religious intolerance to the ethics of artificial intelligence, the franchise has used science fiction as a vehicle to explore subjects that are often difficult to discuss. But as much as I appreciate Star Trek ’s willingness to engage with weighty topics, I also love it when the franchise has absolutely no interest in being taken seriously.
 
-### 10 Fantasy Books That Are Page-Turners From Start to Finish
-Thu, 31 Dec 2026 10:37:21 GMT — https://www.polygon.com/fantasy-books-page-turners-start-to-finish/
+### 5 Surprising Truths Hiding in Steam's Best-Selling Games of 2026
+Thu, 31 Dec 2026 19:25:18 GMT — https://www.polygon.com/steam-best-selling-top-played-2026-analysis/
 
-The fantasy genre is known for many things: immersive worlds, epic adventure, memorable characters, and stretching the boundaries of imagination. What it hasn't always been known for is its pacing: it can take time to create languages and species, cosmologies and pantheons, histories and mythologies. For the most part, readers are happy to participate, absorbing all of this information along with the story , accepting it as the price of admission, even enjoying taking on the challenge of learning all there is to know.
+Valve recently published an extensive look at Steam in 2026, and the data from its PC gaming platform seems straightforward at first glance. No one will be shocked to hear that Valve's own games, alongside hits like Meccha Chameleon and Peak — indies practically synonymous with its platform — were among the best-selling and most-played titles this year. The lists are full of older games that will probably never leave lists like this, including Cyberpunk 2077 and Red Dead Redemption 2 . Dive a little deeper, though, and you'll find some curious data points and narratives hiding among the heap of expected PC games.
 
-### Magic: The Gathering’s Best and Worst Draft Formats of 2026 Expose a Bigger Problem
-Thu, 31 Dec 2026 10:00:21 GMT — https://www.polygon.com/mtg-magic-the-gathering-2026-draft-limited-review/
+### They KEEP asking him to say this...
+Thu, 31 Dec 2026 18:41:18 GMT — https://www.polygon.com/video/they-keep-asking-him-to-say-this/
 
-One of the best Magic: The Gathering Draft formats in years lasted barely a month. Then came one of the worst.
+It's a good line.
 
-### 31 Years Later, One 'Calvin and Hobbes' Line Remains The Greatest Quote In Comic Strip History
-Thu, 31 Dec 2026 09:04:21 GMT — https://www.polygon.com/calvin-and-hobbes-best-quote-ever/
+### 10 Worst Movies of 2026, According to Metacritic
+Thu, 31 Dec 2026 18:00:21 GMT — https://www.polygon.com/worst-movies-2026-metacritic/
 
-If you were reading comics 31 years ago, then Calvin and Hobbes likely found some way to crawl into your brain. At a moment when newspaper comics were beginning their headlong dive into functional irrelevance, Watterson insisted on keeping his work creative, fresh, creator-owned, and, perhaps most importantly, at a legible size .
+Ever heard of the expression “it’s so bad, it’s good” when describing a movie ? Well, my rebuttal is that some things are just inherently awful and don't deserve your money or time.
 
-### 9 Perfect ‘Peanuts’ Comics That Capture the Spirit of New Year’s Eve
-Thu, 31 Dec 2026 09:00:20 GMT — https://www.polygon.com/9-best-peanuts-new-years-eve-comics/
+### What Can We Learn From the State of Video Games in 2026? Nothing!
+Thu, 31 Dec 2026 17:30:20 GMT — https://www.polygon.com/video-game-industry-2026-analysis/
 
-People have a wide variety of feelings when it comes to New Year’s Eve. Some are indifferent to the occasion, treating it like just another day. Others are optimistic about the upcoming year, thinking it's full of opportunity. Still others find it depressing to look back on a year they feel like they’ve wasted and that the approach of a new year is daunting. Is it an opportunity for a fresh start? Or just another depressing reminder that some things never change even as time passes?
+But as a tumultuous 2026 comes to a close, I find myself resisting my usual instincts — and I urge you to do the same. This year was filled with so many outlier success stories, economic struggles, and white noise controversy that trying to break it down in a clean way is a one-way ticket to madness. Maybe it’s best to treat this year as an educational wash and try again in 2027.
 
-### Water Temple dungeon walkthrough in Ocarina of Time
-Wed, 30 Dec 2026 23:24:37 GMT — https://www.polygon.com/zelda-ocarina-of-time-remake-oot-water-temple-dungeon-walkthrough/
+### GTA 6 Update Quietly Hides a Highly-Requested Feature, but There’s a Catch
+Thu, 31 Dec 2026 17:14:15 GMT — https://www.polygon.com/grand-theft-auto-6-update-reduce-vignette-feature-revealed-datamine/
 
-The Water Temple is a dungeon located at the bottom of Lake Hylia in The Legend of Zelda: Ocarina of Time remake, and it's only reachable after Link has traveled into the future.
+Grand Theft Auto 6 was absolutely worth the wait of more than a decade . Rockstar's latest open-world extravaganza has been nothing short of amazing to experience since it was released in November. In addition to incredible commercial success, the game has also cleaned up at the end-of-year awards, even topping Polygon's list of the best games of 2026 . Leonida has so much to offer players, and the story of Jason and Lucia gives it all a strong heart. That isn't to say GTA 6 is perfect. Like any game, GTA 6 has its pain points, but one annoying feature fans have been begging Rockstar to fix may finally be a reality.
 
-### All gang hideout locations in GTA 6
-Wed, 30 Dec 2026 23:04:49 GMT — https://www.polygon.com/gta-6-gang-hideout-operations-locations/
+### Epic Games Store Officially Makes Co-op FPS Free to Claim for Limited Time
+Thu, 31 Dec 2026 16:13:46 GMT — https://www.polygon.com/epic-games-store-free-games-december-31-2026-pc-download/
 
-Gang hideouts in Grand Theft Auto 6 are your tickets to big paydays and a fair few rare weapons and cars. There are over two dozen gang hideouts scattered across Leonida, and while Vice City, unsurprisingly, is home to most of them, you'll find a few as far afield as Bonanza and Frogswater. GTA 6 often gives you clues about where to look — overheard conversations, for example, or suspicious happenings (or gunshots) nearby, and even tip-offs from locals fed up with gang activity. They only show up on your map after you stumble on them or hear a tip, so it can take quite a while to find them all. Or it would without this guide, anyway.
+After a holiday giveaway spree that included Deathloop and Another Crab's Treasure , Epic is back to its weekly giveaways of PC games. For a limited time, Epic users can grab a co-op FPS for free.
 
-### The Blood of Dawnwalker’s Timer Is Here To Stay, but It Could Look Very Different in Future Games
-Wed, 30 Dec 2026 22:47:54 GMT — https://www.polygon.com/the-blood-of-dawnwalker-timer-mechnic-rebel-wolves-interview-goty-talks/
+### Marvel Fans Fear a Long-Awaited Movie Just Got Canceled
+Thu, 31 Dec 2026 16:06:11 GMT — https://www.polygon.com/marvel-armor-wars-cancelled-rumor/
 
-You have to find your adoptive daughter, but you’d rather just play Gwent .
+In MCU time, six years is an incredibly long time . Since 2020, Marvel and Disney have pivoted, rearranged, and tweaked the MCU slate more times than can be counted. Those changes have come alongside announcements of new projects and the quiet cancellation of others. 2020 was also the year Marvel first announced the Armor Wars series, which would later be reworked as a movie . It's been a long time since we've heard from the troubled production, and now we may finally have the bad news fans have long expected regarding James Rhodes's potential return to the MCU .
 
-### Inside the Great Deku Tree dungeon walkthrough in Ocarina of Time
-Wed, 30 Dec 2026 21:18:35 GMT — https://www.polygon.com/zelda-ocarina-of-time-remake-oot-great-deku-tree-walkthrough-fairy-slingshot/
-
-Inside the Great Deku Tree is the first dungeon you'll encounter in The Legend of Zelda: Ocarina of Time remake , and it acts as a tutorial for what's to come in the rest of the game.
+### 6 Must-Watch Horror TV Shows of 2026, Ranked
+Thu, 31 Dec 2026 16:00:21 GMT — https://www.polygon.com/best-horror-tv-shows-2026-ranked/
 
 ## PC Gamer
+
+### 2026 was meant to be the year of Linux, but I reckon 2027 will be the year Windows gets its mojo back
+Thu, 31 Dec 2026 17:00:00 +0000 — https://www.pcgamer.com/software/operating-systems/2026-was-meant-to-be-the-year-of-linux-but-i-reckon-2027-will-be-the-year-windows-gets-its-mojo-back/
+
+With all the hype for Linux at the start of the year, many of us thought that 2026 was going to be its time to shine. In fact, the previous year was meant to be, too . At the tail end of 2025, I said that there's "still a way to go until I switch from Windows." But with the hype for open-source distros continuing into 2026, I swiftly proved myself wrong by switching over to Linux early in the year. That only lasted a while, though. I tried a few distros—Ubuntu, Fedora, OpenSUSE—but returned to Windows before long. I still have Linux ready to boot on a secondary drive, but I can't remember the last time I chose to do so. There are a number of specific reasons for this, both regarding Linux and regarding Windows, which I shan't go into now. Broadening out from my personal experience to the state of the different operating systems at large, the mass migration to Linux hasn't really happened. And while the OS is far from perfect, we've seen steady improvements to Windows over the past year. Thus, I reckon 2027 is set to be the year that Windows gets its mojo back. False hope for Linux (Image credit: Future) Despite a whole load of gamers saying they want to switch over to Linux , Linux distros still occupy under 5% of Steam's user base according to the most recent Steam hardware survey , with Windows taking up over 93% of the share. This survey isn't always the most accurate , and it's only extrapolated from the sample of respondents, but a disparity this big is almost certainly 
+
+### PC Gamer indie fanatic Jody Macgregor's top 10 games of 2026
+Thu, 31 Dec 2026 14:55:00 +0000 — https://www.pcgamer.com/games/pc-gamer-indie-fanatic-jody-macgregors-top-10-games-of-2026/
+
+In addition to our official GOTY list and personal picks , an excellent collection of 2026 games that represent the site as a whole, a few PCG staffers also wrote more personal lists of the games they loved most in 2026 . This is as personal as an end-of-year list gets, and that means no hard rules: Personal lists may contain games that aren't on PC, aren't videogames at all (board games are on the table), and games that didn't release in 2026—as long as they were played this year. 10 Crabmeat What if Dredge was first-person, deliberately awkward to control, and Australian? In Crabmeat you're a convict sentenced to a solo trawler in the Antarctic, dodging icebergs and catching crabs, sorting them by size and sending back the ones that are unpatriotically small. When vicious giant crabs start clambering onto the deck, those upsettingly spindly legs really do make them look like aquatic spiders. No thank you, the Ocean. 9 Mewgenics Turn-based tactics is all about getting to know your little guys—investing in them, caring whether they live or die. Mewgenics takes that away, with your latest squad of mad-science freak cats retiring after each run. They do mix their stats to make the next generation of kittens, but mostly you identify with the abilities given by their collars instead. One of those abilities, called Butt Scoot, lets them move an extra square and drop a maggot familiar on the square behind them. Now there's a little guy I can care about. 8 Mouse: P.I. for Hire I exp
 
 ### PC Gamer Hardware Awards 2026: All the best hardware from what's been a tough year for PC gamers
 Thu, 31 Dec 2026 12:00:00 +0000 — https://www.pcgamer.com/hardware/pc-gamer-hardware-awards-2026-all-the-best-hardware-from-whats-been-a-tough-year-for-pc-gamers/
@@ -213,7 +216,7 @@ And the winners are... (Image credit: Future) 1. Best gaming laptop: Razer Blade
 ### 'This is a call to arms,' says Game UI Database creator after AI-generated copycat website crops up
 Thu, 31 Dec 2026 03:06:04 +0000 — https://www.pcgamer.com/software/ai/this-is-a-call-to-arms-says-game-ui-database-creator-after-ai-generated-copycat-website-crops-up/
 
-Edd Coates, creator of Game UI Database 2.0 , alleged on social media this week that someone scraped his site for months and vibecoded a ripoff database, even copying the name. Coates said that thousands of screenshots from his catalog of videogame interface examples, which he offers as a resource for game developers and UI artists, were duplicated and slightly altered. The newly launched site, called "OpenGame Game UI Database," is aimed squarely at folks using generative AI to develop games. This individual has been scraping the Game UI Database for months, used AI to edit the screenshots (poorly) and created their own vibe-coded database with the SAME NAME.I won't lie, this felt like a knife my chest. Six years of work stolen from me without my consent, because theft is all they know. — @eddcoates.bsky.social ( @eddcoates.bsky.social.bsky.social ) 2026-12-31T03:06:06.238Z The creator of the OpenGame database, Rishi Prasad, responded to Coates on X , stating that his site was made by instructing AI agents to use "publicly available images" to generate a library of game UI samples. According to Prasad, 24% of the images scraped were from Game UI Database 2.0, and those have now been removed. The other images came from sources like Steam, YouTube, and fan wikis, he said. Prasad also said that he would not change the "OpenGame Game UI Database" name. "We will not rename the product, because it is—by definition—a Game UI Database," said Prasad. "Characterizing the product befor
+Edd Coates, creator of Game UI Database 2.0 , alleged on social media this week that someone scraped his site for months and vibecoded a ripoff database, even copying the name. Coates said that thousands of screenshots from his catalog of videogame interface examples, which he offers as a resource for game developers and UI artists, were duplicated and slightly altered. The newly launched site, called "OpenGame Game UI Database," is aimed squarely at folks using generative AI to develop games. This individual has been scraping the Game UI Database for months, used AI to edit the screenshots (poorly) and created their own vibe-coded database with the SAME NAME.I won't lie, this felt like a knife my chest. Six years of work stolen from me without my consent, because theft is all they know. — @eddcoates.bsky.social ( @eddcoates.bsky.social.bsky.social ) 2026-12-31T18:16:14.212Z The creator of the OpenGame database, Rishi Prasad, responded to Coates on X , stating that his site was made by instructing AI agents to use "publicly available images" to generate a library of game UI samples. According to Prasad, 24% of the images scraped were from Game UI Database 2.0, and those have now been removed. The other images came from sources like Steam, YouTube, and fan wikis, he said. Prasad also said that he would not change the "OpenGame Game UI Database" name. "We will not rename the product, because it is—by definition—a Game UI Database," said Prasad. "Characterizing the product befor
 
 ### WoW: Forever Uber-style taxi mod caught giving advantages to real money supporters
 Wed, 30 Dec 2026 23:15:21 +0000 — https://www.pcgamer.com/games/world-of-warcraft/wow-forever-uber-style-taxi-mod-caught-giving-advantages-to-real-money-supporters/
@@ -255,16 +258,6 @@ Wed, 30 Dec 2026 12:00:00 +0000 — https://www.pcgamer.com/hardware/webcams/pc-
 
 Yololiv Yolocam S3 Though it's not the cheapest 4K webcam of the year, it does offer the best quality, and at a price that is lower than that of worse 4K webcams in the not-so-distant past. It's rocking a huge sensor, and when you get it plugged in, that shows immediately. Key specs: 4K at 30 fps / 1080p at 60 fps | 82 ° | 1/1.28" CMOS sensor | 185 g View Deal Read our full review Soooo, 2026 was great for gaming hardware, right? You just have to ignore graphics cards, memory, storage, laptops, handhelds… well, webcams were pretty good anyway. Gear of the Year (Image credit: Future) Check out more of the year's best tech in our PC Gamer Hardware Awards 2026 coverage. You've got new entries from Obsbot, Razer, and Yololiv, and the even wider adoption of 4K capture. Admittedly, 4K is still a bit overkill, but its value proposition has come further to the forefront as 4K has become cheaper, and more apps and software have adopted the resolution. I've had my grubby mitts on all sorts this year. Razer's Kiyo range saw two new options ; Obsbot's Tiny 3 and Tiny 3 Lite webcams were polished and smart, though still pretty costly. I even got a hold of Dell's Pro 5 webcam with its Windows Hello compatibility. But not one of these managed to beat out the Yololiv Yolocam S3 for pure quality. Yolocam might be a silly name, but I can assure you it's a webcam that means business. When I first saw Yololiv promise the S3 is " The closest you can get to a DSLR ", I thought it was just marketin
 
-### Playing James Bond in a videogame 'felt the closest thing to theater,' says 007: First Light lead Patrick Gibson
-Tue, 29 Dec 2026 23:07:14 +0000 — https://www.pcgamer.com/games/action/playing-james-bond-in-a-videogame-felt-the-closest-thing-to-theater-says-007-first-light-lead-patrick-gibson/
-
-IO Interactive's 007 First Light brought the developer's signature style for stealth-action and improvisational gameplay to the spectacle-driven universe of James Bond. Nominated for several awards at The Game Awards 2026, including Game of the Year, Best Performance, and much more, IO Interactive's first attempt at a James Bond spy game received great acclaim and strong sales, proving that a James Bond game can focus on more than just shoot-'em-up gameplay and replaying the greatest hits of the franchise's 60-year history. Ahead of The Game Awards 2026, we got an early look at the new round of content coming to IO Interactive's Bond game, along with the opportunity to chat with the developers from IOI, including lead actor Patrick Gibson, about the making of First Light. In addition to sharing what the positive response has meant to them, the team also explained how the seven-year project opened up new ways to tell Bond's origin story. One of the great successes of 007: First Light is that it's a Bond videogame that truly aims to deliver a more complete experience of being James Bond. While most other Bond videogames focus on action, First Light takes a more holistic approach to being an international super spy, leading players on missions where they have to use their gadgets, quick wits, social engineering, and, yes, shooting skills to succeed. Along with focusing on Bond's origin story and how he earned the codename, it embraces the medium's focus on interactivity to make 
-
-### Steam slop is a problem, but stricter Valve curation is a fraught solution
-Tue, 29 Dec 2026 20:00:00 +0000 — https://www.pcgamer.com/games/over-35-000-games-released-on-steam-this-year-but-most-people-only-played-a-few-where-do-we-go-from-here/
-
-According to SteamDB , approximately 35,000 games released on Steam this year compared to 21,000 last year. Among other new tools which accelerate game development, AI is the obvious reason for the increased volume of games. Valve has struggled to keep up with the submissions, cancelling a planned Next Fest demo event while it hires more staff to help inexperienced developers get their games through the approval process. I have some sympathy for Valve's predicament. Back when Steam Direct was introduced, allowing anyone with $100 to publish a game on Steam, I was harshly critical of the decision, predicting the same slopification of the platform being criticized today (except in 2017 terms). As similar calls for stricter Steam entry requirements now come in response to AI, I have to admit that I was wrong back then. Steam did wind up hosting a lot of low-effort junk after introducing self-publishing, but I don't think Steam would be better today with its old Greenlight system, where developers had to lobby users for permission to publish their games, or with Valve employees deciding which games are good enough to sell, a system which favored big publishers when it was in place. In fact, it's now controversial when Valve opts not to sell a game, as seen with Horses this year. If Valve decreed tomorrow that it will start inspecting every game front-to-back and deciding which have too much AI in them or aren't 'good enough,' I think it'd be a disaster. Imagine making a game in g
-
 ## GameSpot
 
 ### PlayStation Plus Free Games For January 2027 Revealed
@@ -273,6 +266,16 @@ Wed, 30 Dec 2026 10:19:01 +0000 — https://www.gamespot.com/articles/playstatio
 PlayStation has revealed this month's batch of free games for PlayStation Plus subscribers. All PS Plus members will be able to claim four freebies starting January 5-- Ghost of Yotei Legends , Kena: Bridge of Spirits , Party Animals , Tails of Iron 2: Whiskers of Winter . If you haven't claimed December's PlayStation Plus free games yet, make sure to do so before next Tuesday. Just like its predecessor, Ghost of Tsushima, Ghost of Yotei also received a Legends multiplayer mode several months after launch. Players can team up to take down a demonic member of the Yotei Six in story mission arcs, and they can also tackle four-player survival and raid modes with their team. Each player can take command of one of four distinct classes--Samurai, Archer, Mercenary, or Shinobi--earn gear, and tackle higher-difficulty challenges. Sony added that the PS Plus version of Ghost of Yotei Legends is a standalone experience, and it does not require (or include) the base Ghost of Yotei game. The Legend of Zelda is a Nintendo-exclusive franchise, but the next best thing is Kena: Bridge of Spirits. Playing as a young Spirit Guide traveling to an abandoned village in search of a sacred mountain shrine; it's up to you to guide Kena and a small army of tiny spirits known as the Rot to maintain balance between the spirit and human worlds. For something different, Party Animals is a physics-based party game--and it can also be played solo--where you and friends engage in some co-op fun across multi
 
 ## Rock Paper Shotgun
+
+### Jeremy's most anticipated PC games for 2027
+Thu, 31 Dec 2026 17:00:00 +0000 — https://www.rockpapershotgun.com/jeremys-most-anticipated-pc-games-for-2027
+
+2027 has a lot that I'm looking forward to, both in terms of big-name drops and lesser-known indies. I'll hopefully be able to cover at least some of these for my work, as I have no idea how I'll find the extra hours to play all of them otherwise. (If only half of 'em would work on the Steam Deck - then I could lie awake in bed like the deviant I am, glued to the glow of my Valve-constructed handheld machine!) Read more
+
+### The RPS Selection Box: Edwin's bonus games of the year 2026
+Thu, 31 Dec 2026 16:00:00 +0000 — https://www.rockpapershotgun.com/the-rps-selection-box-edwins-bonus-games-of-the-year-2026
+
+Dear reader: please find enclosed a box containing no fewer than three cool videogames, together with an infernal mechanism. The infernal mechanism is a Geiger counter with a morsel of radioactive material that has an equal possibility of experiencing or not experiencing atomic decay, over the hour to come. If an atom does decay, the radiation will trigger a hammer on a spring, shattering a small flask of hydrocyanic acid and - wait, how does Andrew Wilson like to phrase these things. Ah yes, sunsetting the games in the box. As such, we cannot say for sure whether the games in the box are live, without opening it to check. Do not open the box, dear kind reader. Stay out here in the sunny world of hypotheticals. Even if the games prove unsunsetted, they will never be as wonderful as they are right now in your imagination. Read more
 
 ### The seventh RPS Christmas Cracker 2026
 Thu, 31 Dec 2026 10:00:00 +0000 — https://www.rockpapershotgun.com/the-seventh-rps-christmas-cracker-2026
@@ -293,14 +296,4 @@ It was tough to squeeze out Selection Box choices this year, mostly because I wa
 Wed, 30 Dec 2026 10:00:00 +0000 — https://www.rockpapershotgun.com/the-sixth-rps-christmas-cracker-2026
 
 In this strange twilight. 'twixt Yuletide and the next star voyage, the RPS treehouse hurriedly conspires. Quills scratch and parchments spill as its panicked denizens roll up their explosive-laced gambits: Christmas Crackers. This year's last, desperate chance to be funny. Time to enjoy your lovely joke! Read more
-
-### Edwin's most anticipated PC games for 2027
-Tue, 29 Dec 2026 17:00:00 +0000 — https://www.rockpapershotgun.com/edwins-most-anticipated-pc-games-for-2027
-
-Ugh, this nonsense again? I thought we'd established last year that anticipating things is bad for you. It only results in disappointment, wrinkles and gastric trouble. Still, seeing as I'm the only doofus around these parts wizened enough to grasp this truth, I will indulge you with a short list of the games I'm, shall we say, not not looking forward to in 2027. Be warned that they are all quite melancholy. I had it in mind to add a Merry Game to the list, but there is no longer the time. Still, all of these games contain the possibility of merriment. Tidying away books can be uplifting, if you keep your mind off the waters beneath. Not everything concealed by fog is malicious. Luxury retreats are in theory a nice place to be. And I guess it's reassuring to know that there really is Somebody Up There, of a sort. Enough teasing - read on. Read more
-
-### The RPS Selection Box: James' bonus games of the year 2026
-Tue, 29 Dec 2026 16:00:00 +0000 — https://www.rockpapershotgun.com/the-rps-selection-box-james-bonus-games-of-the-year-2026
-
-In a naked attempt by my colleagues to stop me contsantly bringing up Denshattack &ndash; hah, you've already failed - they've asked me to join in on sharing which of my Advent Calendar -voted games came up short. The also-rans, the close misses, the Nearly Nigels. That'd be a good name for a trophy we could give them, come to think of it. Much more regal than 'Selection Box.' And the first Nigel goes to... Read more
 
