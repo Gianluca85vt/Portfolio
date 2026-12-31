@@ -423,4 +423,29 @@ export const tracker: TrackedRelease[] = [
       { label: 'Digital Production', url: 'https://digitalproduction.com/2026/12/17/rumba-3-0-procedural-rigging-unreal-live-link/' },
     ],
   },
+  {
+    tool: 'Reevee',
+    maker: 'Chris Weiler',
+    version: '0.1.3',
+    status: 'beta',
+    date: '2026-12-30',
+    changed: [
+      'A new independent renderer for animated Blender scenes, written in Rust and Metal and running only on Macs with Apple chips. It installs as a Blender add-on, is selected in Render properties and renders with F12; the 3D viewport keeps showing EEVEE output while Reevee writes frames to disk.',
+      'On the author\u2019s own film \u2014 87 shots, 11,242 frames at 2560x1440 and 16 samples a pixel, on an M3 Max with a 40-core GPU and 48 GB \u2014 EEVEE in Blender 5.2.2 took 4 h 29 min and Reevee took 44.2 minutes, 1.43 s a frame against 0.24 s. The experimental --tween 16 flag, which fully draws every sixteenth frame and fills the rest from neighbours, brought that to 26.1 minutes.',
+      'Four releases in seven days: 0.1.0 on 24 December 2026, then 0.1.1 on the 26th (bug fixes, up to about 40% lower memory use in large scenes, macOS floor raised to 15), 0.1.2 on the 27th (smoother soft sun shadows on brick and plaster) and 0.1.3 on the 30th (opt-in faster lighting for shots with large moving objects).',
+    ],
+    watch: [
+      'Apple silicon only, macOS 15 or later, and Blender 5.2 for the add-on workflow. The author has tested on one machine, an M3 Max; M1 and M2 are expected to work with slower ray tracing and nobody has confirmed it.',
+      'Not supported: volumes, hair, subsurface scattering, caustics and displacement. Motion blur applies to the camera only, not to moving objects. Point and spot lamps render invisible, where EEVEE and Cycles draw them as bright balls. Video file output is absent, and .blend files cannot be opened directly.',
+      'Rooms render about 12 to 14% darker than a Cycles reference at the default three bounces; --bounces raises this at a cost. A closed mesh is lit inside only if a camera stands in it or one of its faces is glass, transparent or single-sided, so other closed shells get no interior light. The log names every mesh treated as a room.',
+      'Memory is the practical gate: one shot peaks as high as 16 GB and two at once up to 32 GB, so a 16 GB Mac cannot render the largest shots at 1440p. The benchmark above used the two-shots-at-once mode against a single-process EEVEE, and Blender export time is excluded.',
+      'MIT licensed, except the exporter and add-on folders, which use Blender\u2019s Python API and are GPL-3.0-or-later. The project is independent and not affiliated with Blender or the Blender Foundation.',
+      'Only BlenderNation has covered the release so far; every figure here comes from the project\u2019s own repository and release notes and has not been independently verified.',
+    ],
+    piece: '/blog/reevee-renderer-6x-faster-than-eevee/',
+    sources: [
+      { label: 'BlenderNation', url: 'https://www.blendernation.com/2026/12/30/reevee-a-new-renderer-written-in-rust-and-metal/' },
+      { label: 'Reevee project repository', url: 'https://github.com/Lacuno/reevee' },
+    ],
+  },
 ];

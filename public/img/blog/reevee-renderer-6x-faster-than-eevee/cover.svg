@@ -1,0 +1,40 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1200" height="900" viewBox="0 0 1200 900" role="img" aria-label="Reevee, an independent Rust and Metal renderer for Blender scenes, rendered an 11,242-frame film 6.1 times faster than EEVEE on an M3 Max">
+  <defs>
+    <linearGradient id="bg" x1="0" y1="0" x2="0.55" y2="1">
+      <stop offset="0" stop-color="#18011F"/>
+      <stop offset="0.52" stop-color="#2A1133"/>
+      <stop offset="1" stop-color="#BE4C00"/>
+    </linearGradient>
+  </defs>
+  <rect width="1200" height="900" fill="url(#bg)"/>
+
+  <!-- frame-queue motif, top right: 16 frames, one of them fully drawn -->
+  <g stroke="#BE4C00" stroke-opacity="0.45" fill="none" stroke-width="2">
+    <rect x="812" y="96" width="52" height="30" rx="3"/>
+    <rect x="874" y="96" width="52" height="30" rx="3"/>
+    <rect x="936" y="96" width="52" height="30" rx="3"/>
+    <rect x="998" y="96" width="52" height="30" rx="3"/>
+    <rect x="1060" y="96" width="52" height="30" rx="3"/>
+    <rect x="812" y="138" width="52" height="30" rx="3"/>
+    <rect x="936" y="138" width="52" height="30" rx="3"/>
+    <rect x="998" y="138" width="52" height="30" rx="3"/>
+    <rect x="1060" y="138" width="52" height="30" rx="3"/>
+    <rect x="812" y="180" width="52" height="30" rx="3"/>
+    <rect x="874" y="180" width="52" height="30" rx="3"/>
+    <rect x="936" y="180" width="52" height="30" rx="3"/>
+    <rect x="1060" y="180" width="52" height="30" rx="3"/>
+  </g>
+  <g fill="#FFB27A" fill-opacity="0.85">
+    <rect x="874" y="138" width="52" height="30" rx="3"/>
+    <rect x="998" y="180" width="52" height="30" rx="3"/>
+  </g>
+
+  <text x="90" y="196" font-family="Georgia, serif" font-size="29" fill="#E7D9EE" fill-opacity="0.72" letter-spacing="3">RUST AND METAL, APPLE SILICON ONLY</text>
+
+  <text x="90" y="356" font-family="Georgia, serif" font-size="160" font-weight="bold" fill="#FFFFFF">6.1x</text>
+
+  <text x="90" y="452" font-family="Georgia, serif" font-size="58" fill="#FFE2C4">faster than EEVEE</text>
+
+  <text x="90" y="548" font-family="Georgia, serif" font-size="34" fill="#E7D9EE" fill-opacity="0.82">11,242 frames: 4h 29m down to 44.2 minutes</text>
+  <text x="90" y="598" font-family="Georgia, serif" font-size="34" fill="#E7D9EE" fill-opacity="0.6">no volumes, no hair, no subsurface, no caustics</text>
+</svg>
