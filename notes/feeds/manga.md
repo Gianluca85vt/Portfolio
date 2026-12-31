@@ -1,6 +1,21 @@
-# Manga — harvested 2026-12-30T20:26:09.701Z
+# Manga — harvested 2026-12-31T12:43:21.970Z
 
 ## Anime News Network
+
+### Yaiba: Samurai Legend Makes International Space Station Debut
+Wed, 30 Dec 2026 21:00:00 -0500 — https://www.animenewsnetwork.com/interest/2026-12-30/yaiba-samurai-legend-makes-international-space-station-debut/.245350
+
+Series creator Gosho Aoyama sends congratulatory message… from space
+
+### North American Anime, Manga Releases, December 27-January 2
+Wed, 30 Dec 2026 17:00:00 -0500 — https://www.animenewsnetwork.com/news/2026-12-30/north-american-anime-manga-releases-december-27-january-2/.245310
+
+<cite>A Couple Drifting in the Wind, Ichi the Killer</cite> manga ship
+
+### Kazuki Amamiya's Himitsu no Seishun wa Yoru no Gakkō de Light Novels Get Manga Adaptation
+Wed, 30 Dec 2026 16:30:00 -0500 — https://www.animenewsnetwork.com/news/2026-12-30/kazuki-amamiya-himitsu-no-seishun-wa-yoru-no-gakko-de-light-novels-get-manga-adaptation/.245354
+
+Gomachi Yamada's manga adaptation debuts on January 19
 
 ### OMORI Manga Switches to Bimonthly Serialization
 Wed, 30 Dec 2026 14:00:00 -0500 — https://www.animenewsnetwork.com/news/2026-12-30/omori-manga-switches-to-bimonthly-serialization/.245191
@@ -47,26 +62,31 @@ Wed, 30 Dec 2026 04:32:38 -0500 — https://www.animenewsnetwork.com/news/2026-1
 
 Manga adaptation of Yugo Aosaki novel launched in October 2024
 
-### 'Dōshi Shōjo yo, Teki o Ute' Manga About Female WW2 Soviet Sniper Enters Last Arc
-Wed, 30 Dec 2026 04:26:25 -0500 — https://www.animenewsnetwork.com/news/2026-12-30/doshi-shojo-yo-teki-o-ute-manga-about-female-ww2-soviet-sniper-enters-last-arc/.245341
-
-Manga launched in July 2023
-
-### The Fed-Up Office Lady Wants to Serve the Villainess Manga to End in Volume 8
-Wed, 30 Dec 2026 04:19:41 -0500 — https://www.animenewsnetwork.com/news/2026-12-30/the-fed-up-office-lady-wants-to-serve-the-villainess-manga-to-end-in-volume-8/.245340
-
-Manga launched in August 2022; volume 7 shipped on December 24
-
-### Kou Fumimura's Manga Lover Manga Ends
-Wed, 30 Dec 2026 00:00:00 -0500 — https://www.animenewsnetwork.com/news/2026-12-30/kou-fumimura-manga-lover-manga-ends/.245232
-
-Manga about editor, aspiring manga creator launched in April 2025
-
 ## Crunchyroll News
 
 _Nothing in the last 48 hours._
 
 ## Anime Corner
+
+### BanG Dream! MyGO!!!!! // Ave Mujica Anime Features Nyamu Yutenji in Countdown Video
+Thu, 31 Dec 2026 03:30:34 GMT — https://animecorner.me/bang-dream-mygo-ave-mujica-anime-features-nyamu-yutenji-in-countdown-video/
+
+BanG Dream! MyGO!!!!! // Ave Mujica anime features Nyamu Yutenji (CV: Akane Yonezawa) accompanied&hellip;
+
+### The Fall 2026 Anime That Never Won a Week but Never Left the Top Ten
+Thu, 31 Dec 2026 00:57:37 GMT — https://animecorner.me/fall-2026-anime-never-won-a-week-never-left-top-ten/
+
+Four Fall 2026 anime made the top ten in all 12 of Anime Corner’s weekly polls without a single win, including Black Clover Season 2.
+
+### The Apothecary Diaries Author Hyuganatsu Talks Maomao and Romance: "She Has Other Priorities"
+Wed, 30 Dec 2026 22:34:13 GMT — https://animecorner.me/the-apothecary-diaries-author-hyuganatsu-manga-barcelona-2026-panel/
+
+The Apothecary Diaries author Hyuganatsu spoke at Manga Barcelona about Maomao, romance, and why Jinshi is still alive.
+
+### Interview: Macross Creator Shoji Kawamori on Modern Anime - "I Think Originality Has Decreased"
+Wed, 30 Dec 2026 20:53:37 GMT — https://animecorner.me/interview-shoji-kawamori-macross-labyrinth-manga-barcelona-2026/
+
+Macross creator Shoji Kawamori spoke with us at Manga Barcelona about originality in modern anime and the idea behind his film Labyrinth.
 
 ### The Guy She Was Interested In Wasn't a Guy at All Episode 1 Preview Images, Synopsis, Staff Revealed
 Wed, 30 Dec 2026 13:07:12 GMT — https://animecorner.me/the-guy-she-was-interested-in-wasnt-a-guy-at-all-episode-1-preview-images-synopsis/
@@ -108,26 +128,6 @@ Tue, 29 Dec 2026 16:59:43 GMT — https://animecorner.me/winter-2027-anime-strea
 
 Find Winter 2027 anime premiere dates by streaming service in the US, including Crunchyroll, Netflix, HIDIVE, Hulu and Disney+.
 
-### Nia Liston: The Merciless Maiden Cour 2 Reveals New Trailer, Four Cast Members and Theme Songs
-Tue, 29 Dec 2026 16:05:27 GMT — https://animecorner.me/nia-liston-cour-2-trailer-cast-theme-songs/
-
-Shirakami Fubuki will perform “White Dawn” as the opening theme for the second cour of Nia Liston: The Merciless Maiden, which begins January 5.
-
-### Comiket 109 Draws 140,000 Visitors on Opening Day, Returns to Three-Day Format
-Tue, 29 Dec 2026 15:42:38 GMT — https://animecorner.me/comiket-109-draws-140000-visitors-on-opening-day/
-
-Comiket 109 drew about 140,000 visitors on its opening day at Tokyo Big Sight. The three-day winter event runs through December 31.
-
-### Chiikawa Becomes Japan's 7th Highest-Grossing Anime Film of All Time, Nears 20 Billion Yen
-Tue, 29 Dec 2026 15:10:04 GMT — https://animecorner.me/chiikawa-movie-nears-20-billion-yen-at-japanese-box-office/
-
-Chiikawa has overtaken Howl’s Moving Castle to rank seventh among anime films and 11th overall at the Japanese box office.
-
-### Mugendai MewType Releases “KEEP ON” Music Video
-Tue, 29 Dec 2026 14:08:42 GMT — https://animecorner.me/mugendai-mewtype-releases-keep-on-music-video/
-
-Mugendai MewType released a music video for their song “mugamuchu” on Tuesday. The song&hellip;
-
 ## MyAnimeList News
 
 ### Mou Ippon! Creator Begins New Manga Hoshikuzu Cross in January 2027
@@ -135,16 +135,16 @@ Tue, 29 Dec 2026 09:17:04 -0800 — https://myanimelist.net/news/75109594?_locat
 
 Manga creator Yuu Muraoka announced on his official X account on Monday that he will launch a new manga titled Hoshikuzu Cross (Stardust Cross) on MangaONE platform on January 10, 2027. The series will follow a biweekly Sunday release schedule. Muraoka is best known for the sports manga Mou Ippon! ("Ippon" Again!), which began serialization in Weekly Shounen Champion magazine in October 2018. The manga transferred to the Manga Cross web service in April 2023 and concluded on the renewe...
 
-### Kyouran Reijou Nia Liston Unveils Supporting Cast, Theme Songs, Third Promo for Second Cour
-Tue, 29 Dec 2026 01:44:34 -0800 — https://myanimelist.net/news/75108513?_location=rss
-
-The official website for the television anime adaptation of Umikaze Minamino s Kyouran Reijou Nia Liston: Byoujaku Reijou ni Tensei shita Kamigoroshi no Bujin no Karei naru Musouroku (Nia Liston: The Merciless Maiden) light novel unveiled supporting cast, the theme songs, and third promotional video for the second cour on Tuesday. The second half will begin with episode 13 on January 5 at 9:25 p.m. on Tokyo MX, followed by BS Nippon TV and MBS. Cast Gasing Garde: Daisuke Hirakawa (Noblesse)...
-
 ## Otaku USA
 
 _Nothing in the last 48 hours._
 
 ## Anime UK News
+
+### Friday at the Atelier Volumes 3 and 4 Review
+Thu, 31 Dec 2026 10:00:28 +0000 — https://animeuknews.net/2026/12/friday-at-the-atelier-volumes-3-and-4-review/
+
+Friday at the Atelier comes out swinging in its final two volumes as it focuses more heavily on its characters and its central romance. Will Shunsui and Tamaki finally realise their feelings for each other? Either way, it’s going to take a lot of pushing from their friends for this relationship to work out!
 
 ### City Hunter The Movie: Angel Dust Review
 Wed, 30 Dec 2026 10:00:19 +0000 — https://animeuknews.net/2026/12/city-hunter-the-movie-angel-dust-review/

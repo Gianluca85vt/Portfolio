@@ -1,189 +1,199 @@
-# Film & TV — harvested 2026-12-30T20:26:09.701Z
+# Film & TV — harvested 2026-12-31T12:43:21.970Z
 
 ## Variety
 
-### Pendulum Review: Joseph Gordon-Levitt and Phoebe Dynevor Go on a New Age Retreat in a Sinister Cult Thriller
-Wed, 30 Dec 2026 20:00:00 +0000 — https://variety.com/2026/film/reviews/pendulum-review-joseph-gordon-levitt-phoebe-dynover-1236985892/
+### BTS Closes 2026 Run of Arirang World Tour With 4.8 Million Fans Across 77 Sellouts
+Thu, 31 Dec 2026 11:31:56 +0000 — https://variety.com/2026/music/news/bts-sells-out-77-arirang-world-tour-shows-2026-1236986841/
 
-“Pendulum” taps into cult sociopathology without pretending to be a major statement about it. More than anything, it wants to creep us out, and does. (It also made me laugh during the scene where Patrick commits an act of violence wielding a crystal large enough to be a New Age murder weapon.)
+K-pop supergroup BTS played to 4.83 million people on its Arirang world tour in 2026, selling out all 77 dates in 30 cities, according to figures released Thursday by its label, BigHit Music. The group wrapped the year in Jakarta, Indonesia, with concerts on Dec. 26, 27 and 29. The tour opened in April in [ ]
 
-### What’s New on Netflix for January 2027
-Wed, 30 Dec 2026 19:00:00 +0000 — https://variety.com/feature/whats-on-netflix-movies-shows-1203517873/
+### ‘La Bola Negra’ Leads Spain’s 2026 Box Office to 35% Surge as Local Films Hit All-Time High
+Thu, 31 Dec 2026 11:14:07 +0000 — https://variety.com/2026/film/global/spanish-box-office-2026-la-bola-negra-1236986832/
 
-Kick off the new year right with all the shows and movies coming to Netflix in January 2027. “Ginny Georgia” returns for its fourth season this month. The Millers face challenges new and old: Georgia’s pregnant and doesn’t know who the father is, it’s Austin against the world and Ginny is desperate to break [ ]
+Box office in Spain soared a remarkable 35% to €613 million ($662.0 million) compared to 2025, Rentrak Spain announced Thursday. Total admissions also skyrocketed to 85.5 million, 31% up on 2025. Spanish cinema scored in 2026 its biggest box office in history of a collective €137 million ($145.2 million) gross. Its 23.2% market share of [ ]
 
-### LGBTQ+ Consultancy Firm The Queer Agenda Launched by Former NewFest Executive Director David Hatkoff (EXCLUSIVE)
-Wed, 30 Dec 2026 18:53:51 +0000 — https://variety.com/2026/film/columns/lgbtq-consultancy-firm-queer-agenda-newfest-david-hatkoff-1236986078/
+### From Midnight in Paris to Emily in Paris, How Production Designer Anne Seibel Helped Create Hollywood s Fantasy of the French Capital
+Thu, 31 Dec 2026 11:04:18 +0000 — https://variety.com/2026/tv/global/emily-in-paris-production-designer-anne-seibel-darren-star-1236985276/
 
-Former NewFest executive director David Hatkoff has launched The Queer Agenda. The new consultancy and programming firm works with studios, streamers, brands and nonprofit organizations on cultural positioning, audience development and strategic partnerships within the LGBTQ+ community. Hatkoff exited NewFest in May after seven years leading the New York City LGBTQ+ film festival. “We’ve seen [ ]
+Anyone who s ever watched a Hollywood movie or TV show and wanted to move to Paris immediately can probably blame Anne Seibel. The French production designer is something of a fairy godmother to American filmmakers dreaming of the city. She helped create the Paris in which Carry Bradshaw reunited with Mr. Big in Sex and [ ]
 
-### Harry Potter Conjures Up Best-Ever Series Debut Ratings for Canada s Crave Streamer
-Wed, 30 Dec 2026 18:44:35 +0000 — https://variety.com/2026/tv/news/harry-potter-canada-ratings-crave-series-debut-1236986200/
+### The Odyssey and Buen Camino Power Italy s 2026 Box Office to $696 Million, Best Since 2016
+Thu, 31 Dec 2026 10:40:56 +0000 — https://variety.com/2026/film/box-office/the-odyssey-buen-camino-italy-2026-box-office-rise-1236986789/
 
-“Harry Potter and the Philosopher s Stone” premiered to monster numbers globally for HBO/HBO Max, and now numbers are coming in from platforms that carry HBO fare in other territories — starting with Canada s Crave streamer, which also experienced huge viewership for the new series. Crave reports that the two-episode premiere of the HBO Original series [ ]
+Italy s box office bounced back to pre-pandemic levels in 2026 with moviegoing admissions totalling more than 85.5 million which generated roughly €658 million ($696 million) in grosses. The Italian moviegoing rise marks a roughly 25% increase in ticket sales over 2025 and is, in overall terms, on par with the country s 2018 attendance results. Driven [ ]
 
-### Pedro Pascal Fires Back at Haters Trolling Him Over Box Office Bomb: I Haven t Heard Anything About You, and I Don t Think I Ever Will
-Wed, 30 Dec 2026 18:37:45 +0000 — https://variety.com/2026/film/news/pedro-pascal-haters-movie-flop-behemoth-doomsday-1236986083/
+### Susan Boyle Says She Wants to Sing James Bond Theme
+Thu, 31 Dec 2026 09:53:14 +0000 — https://variety.com/2026/film/global/susan-boyle-wants-to-sing-james-bond-theme-1236986798/
 
-Pedro Pascal fired back at haters in his Instagram comments who were trolling him over the box office disappointment of Behemoth, Tony Gilroy s drama film starring Pascal as a prolific cellist who battles an existential crisis after returning to Los Angeles to record film scores. The movie earned mixed reviews (79% on Rotten Tomatoes) and [ ]
+Dua Lipa, Raye and Olivia Dean may be the current favorites, but Susan Boyle has now thrown her hat in the ring in the race to sing the next James Bond theme. The Scottish singer, who became a YouTube sensation in 2009 for her rendition of “I Dreamed a Dream” from “Les Miserables” for her [ ]
 
-### Sidney Kimmel, Film Financier, Fashion Mogul and Major Philanthropist, Dies at 98
-Wed, 30 Dec 2026 18:20:50 +0000 — https://variety.com/2026/film/news/sidney-kimmel-dead-crazy-rich-asians-1236986168/
+### Shah Rukh Khan s King Producers Apologize Over Durga Puja Fight Scene: There Was Never Any Intention to Hurt Religious Belief
+Thu, 31 Dec 2026 09:16:24 +0000 — https://variety.com/2026/film/news/shah-rukh-khan-king-makers-apologize-durga-puja-fight-scene-1236986792/
 
-Sidney Kimmel, who produced Crazy Rich Asians, financed 75 features after building a fortune in the fashion business and donated more than $1 billion to causes in medicine, the arts and Judaism, died Tuesday in Beverly Hills, according to a spokesman for the family. He was 98. Kimmel founded Jones New York, which became a [ ]
+The producers of Shah Rukh Khan s King have issued a public apology for a fight sequence set during the Hindu festival of Durga Puja, which was cut from the Bollywood star s action thriller after a religious backlash. We received several heartfelt messages from many viewers of our film, King, about a dance and action sequence, [ ]
 
-### NYC Gay Bar Receives Death Threats After Airing ‘Harry Potter’ Series: ‘The Outrage Was Not Something We Were Equipped to Fully Handle’
-Wed, 30 Dec 2026 17:59:25 +0000 — https://variety.com/2026/tv/news/new-york-gay-bar-harry-potter-death-threats-1236986157/
+### Robert Eggers Werwulf Denied Certification in India, Censor Board Chief Confirms
+Thu, 31 Dec 2026 08:37:07 +0000 — https://variety.com/2026/film/news/robert-eggers-werwulf-denied-certification-india-1236986785/
 
-A New York gay bar claims to have received death threats after an employee put HBO s new Harry Potter series on the bar s TV. The Phoenix Bar in Manhattan s East Village posted a lengthy statement on their official Instagram, in which they said, The owners and team at Phoenix Bar are deeply and regretfully sorry to [ ]
+Robert Eggers medieval horror film Werwulf has been refused a certificate by India s Central Board of Film Certification (CBFC), blocking its planned Jan. 1 theatrical release in the country. An examination committee found the film unfit for certification due to multiple violations of certification guidelines, CBFC chair Shashi Shekhar Vempati told Variety. The film s applicant [ ]
 
-### The 100 Most-Watched Primetime Telecasts of 2026: Football, World Cup, Oscars — Plus So Many ‘Tracker’ and ‘Marshals’ Episodes
-Wed, 30 Dec 2026 17:00:00 +0000 — https://variety.com/2026/tv/news/most-watched-tv-2026-marshals-super-bowl-oscars-world-cup-1236984065/
+### Netflix Launches Chinese Sci-Fi Drama We Live in Nanjing Day-and-Date With Youku Premiere
+Thu, 31 Dec 2026 05:00:00 +0000 — https://variety.com/2026/tv/news/netflix-chinese-sci-fi-drama-we-live-in-nanjing-youku-1236985991/
 
-Sorry to sound like a broken record year after year, but once again it s clear: Football rules primetime. And in 2026, even with big rival events like the Winter Olympics and FIFA World Cup, the NFL grabbed more than half of this year s 100 most-watched primetime telecasts. That s 51 games, to be exact, as well [ ]
+Netflix has launched Chinese sci-fi drama We Live in Nanjing worldwide on the same day as its premiere in China on Youku, the Alibaba-owned streaming platform. All three of the show s platforms – Netflix, Youku and Viki – began carrying the 12-part series on Dec. 31. Ma Jiaqi plays Bai Yang, a Nanjing high schooler [ ]
 
-### French Box Office Bounces Back in 2026 With 18.9% Rise, Led by Spider-Man: Brand New Day
-Wed, 30 Dec 2026 16:54:59 +0000 — https://variety.com/2026/film/global/french-box-office-2026-1236986030/
+### Margaret Cho Says She Turned Down a $1 Million Offer From a ‘Very Famous’ Producer to ‘Have Sex With Them’
+Thu, 31 Dec 2026 04:06:03 +0000 — https://variety.com/2026/film/news/margaret-cho-turned-down-1-million-from-producer-for-sex-1236986738/
 
-The French box office saw a strong recovery this year with 189.8 million admissions, which represents an 18.9% rise on last year, when the total was 159.6 million. According to CNC, based on data from Rentrak running up to Dec. 28, this year’s admissions are 2.5% higher than 2024, and the best performance since the [ ]
+Comedian Margaret Cho says she once received a $1 million offer from a producer — but it wasn’t part of a typical business deal. “One time, a very famous producer guy offered me $1 million to have sex with them,” said Cho during Season 2 of Netflix’s “The Later Daters.” “And I said no.” Cho [ ]
 
-### ‘La Bola Negra’ Becomes the Second Highest-Grossing Spanish Movie of All Time in Spain
-Wed, 30 Dec 2026 16:11:06 +0000 — https://variety.com/2026/film/global/la-bola-negra-second-biggest-spanish-hit-ever-in-spain-1236986018/
+### Marvel Posts Black Widow Tribute Video After ‘Avengers: Doomsday,’ Igniting Fan Demand to Bring Scarlett Johansson Back After Disney Lawsuit
+Thu, 31 Dec 2026 01:35:00 +0000 — https://variety.com/2026/film/news/marvel-black-widow-avengers-doomsday-scarlett-johansson-1236986668/
 
-Sustained by momentum at the Oscars, Golden Globes and Spain s Goyas, Javier Calvo and Javier Ambrossi’s queer epic “La Bola Negra” has edged past J.A. Bayona’s “The Impossible” to become the second highest grossing local film of all time in its native Spain, according to Rentrak Spain. Admissions in Spain for La Bola Negra, which [ ]
+Scarlett Johansson’s Black Widow may be dead in the MCU, but as was evidenced in “Avengers: Doomsday,” her memory is still alive and well. In the recently released “Avengers: Doomsday,” Chris Evans’ Steve Rogers references Natasha Romanoff s death when he asks Yelena Belova, played by Florence Pugh, if she’s her sister, then tells the superspy [ ]
 
 ## The Hollywood Reporter
 
-### The 28 Most Anticipated TV Shows of 2027
-Wed, 30 Dec 2026 20:15:00 +0000 — https://www.hollywoodreporter.com/lists/most-anticipated-tv-shows-2027/
+### Margaret Cho Claims Very Famous Producer Offered Her $1 Million to Have Sex
+Thu, 31 Dec 2026 03:13:01 +0000 — https://www.hollywoodreporter.com/movies/movie-news/margaret-cho-claims-famous-producer-offered-1-million-sex-1236787715/
 
-The returns of 'Heated Rivalry' and 'The Studio,' an at-long-last adaptation of a great sci-fi novel and a few noteworthy remakes and spinoffs are among the shows to keep an eye on in the coming year.
+The comedian opened up about the encounter during season two of Netflix's 'The Later Daters.'
 
-### Sidney Kimmel, Fashion Mogul Turned Film Financier and Producer, Dies at 98
-Wed, 30 Dec 2026 19:42:02 +0000 — https://www.hollywoodreporter.com/movies/movie-news/sidney-kimmel-dead-producer-financier-crazy-rich-asians-1236787497/
+### Vampires, the Talamasca and Incest: ‘Mayfair Witches’ EPs on Diverging From Taltos and What s Ahead in Season 3
+Thu, 31 Dec 2026 02:00:00 +0000 — https://www.hollywoodreporter.com/tv/tv-news/mayfair-witches-salem-coven-premiere-anne-rice-taltos-incest-1236786515/
 
-A chance encounter with Yvette Mimieux got him into show business, and movies made under his watch included ‘Blame It on Rio,’ ‘9 1/2 Weeks,’ ‘Crazy Rich Asians’ and ‘Hell or High Water.’
+'Salem Coven' co-showrunners Esta Spalding and Thomas Schnauz breakdown some of the premiere's big setups and discuss how going in an original direction still allows them to embrace elements of Anne Rice's Mayfair family saga.
 
-### Chopard Will Honor Two Rising Stars and Host a Green Room Under New Golden Globes Partnership
-Wed, 30 Dec 2026 19:14:35 +0000 — https://www.hollywoodreporter.com/tv/tv-news/chopard-golden-globes-partnership-2027-green-room-award-1236787439/
+### Woody Allen Shuts Down Idea He Married His Daughter: It s Foolish. It s Illegal
+Thu, 31 Dec 2026 01:45:26 +0000 — https://www.hollywoodreporter.com/news/general-news/woody-allen-married-daughter-shuts-down-idea-foolish-1236787677/
 
-The pact will find the luxury jeweler debuting a Chopard Golden Award to be presented to two rising stars while also hosting the official Golden Globes green room during the telecast.
+The filmmaker also calls himself a "rotten human," stating that he has no excuse for growing up "with a kind of miserable nastiness that was unearned."
 
-### Wall Street s Hollywood Stock Picks for 2027
-Wed, 30 Dec 2026 19:01:14 +0000 — https://www.hollywoodreporter.com/business/business-news/wall-street-hollywood-stock-picks-2027-1236781643/
+### Rose Parade Postponed for First Time as Powerful Storm Batters California
+Thu, 31 Dec 2026 00:13:25 +0000 — https://www.hollywoodreporter.com/tv/tv-news/2027-rose-parade-postponed-first-time-storms-california-1236787672/
 
-Disney gets a price objective boost, Take-Two Interactive is a bet, while Imax and Lionsgate are touted by some media analysts.
+The organizers of the annual New Year's Day tradition say that they will aim to host the parade on Jan. 2.
 
-### Clint Eastwood s Ex-Wife Dina Ruiz Reflects on Their Nearly 20-Year Marriage as His Long-Lost Daughter Laurie Murray Shares Rare Photos
-Wed, 30 Dec 2026 18:30:52 +0000 — https://www.hollywoodreporter.com/movies/movie-news/clint-eastwood-ex-wife-dina-ruiz-long-lost-daughter-photos-1236787372/
+### Peter Walker, Marlboro Man and Actor in Film, Television and Broadway, Dies at 99
+Thu, 31 Dec 2026 00:09:05 +0000 — https://www.hollywoodreporter.com/tv/tv-news/peter-walker-dead-marlboro-man-broadway-twilight-zone-1236787665/
 
-Murray, who discovered that the filmmaker was her biological father late in her 30s, said, "I have been very lucky to love and be loved by a wonderful father."
+He kissed Elinor Donahue on ‘Father Knows Best,’ appeared with Sterling Hayden and Anita Ekberg in ‘Valerie’ and played a D.A. on ‘Somerset.’
 
-### Joyce Carol Oates Apologizes to Seth Rogen (and His Mom): I Am Genuinely Sorry
-Wed, 30 Dec 2026 18:26:42 +0000 — https://www.hollywoodreporter.com/movies/movie-news/joyce-carol-oates-apologizes-seth-rogen-mom-1236787427/
+### Netflix Wins Christmas Day NFL Showdown, Bills-Broncos Set Christmas and Streaming Records
+Wed, 30 Dec 2026 23:56:30 +0000 — https://www.hollywoodreporter.com/tv/tv-news/netflix-christmas-day-nfl-showdown-bills-broncos-ratings-1236787651/
 
-The celebrated author admits all her friends are siding with Rogen's mom.
+The game drew 36 million viewers, while the Bears-Packers game averaged 30.3 million, topping Fox's Seahawks-Rams game, which drew 25.6 million.
 
-### Jeffrey Galpin, HIV Researcher and Contributor to ‘Designing Women,’ Dies at 81
-Wed, 30 Dec 2026 18:24:35 +0000 — https://www.hollywoodreporter.com/tv/tv-news/jeffrey-galpin-dead-designing-women-hiv-researcher-1236787440/
+### The Wire Reunion Shoot Dispute Escalates as Harlem Building s Attorney Pushes Back
+Wed, 30 Dec 2026 23:33:35 +0000 — https://www.hollywoodreporter.com/tv/tv-news/the-wire-reunion-shoot-harlem-building-attorney-push-back-1236787640/
 
-He helped series creator Linda Bloodworth-Thomason with the poignant Emmy-nominated episode “Killing All the Right People.”
+The condo's lawyer says the crew "never sought to make proper arrangements"; the cast says a tenant gave permission.
 
-### Heat Vision s Top 10 Movies of 2026
-Wed, 30 Dec 2026 18:15:24 +0000 — https://www.hollywoodreporter.com/lists/heat-vision-top-10-movies-of-2026/
+### Where to Watch Wife Swap: The Real Housewives Edition Season 2 With Lisa Barlow, Phaedra Parks and More
+Wed, 30 Dec 2026 22:45:00 +0000 — https://www.hollywoodreporter.com/tv/tv-news/watch-wife-swap-real-housewives-edition-season-2-free-cast-1236786870/
 
-The genre movies that made an impact in a year defined by young filmmakers, international auteurs and established directors returning to form.
+The fan-favorite franchise crossover returns with a two-episode season premiere on Wednesday, Dec. 30.
 
-### NYC Gay Bar Profusely Apologizes for Playing HBO s Harry Potter During Happy Hour
-Wed, 30 Dec 2026 17:31:20 +0000 — https://www.hollywoodreporter.com/tv/tv-news/new-york-gay-bar-apology-harry-potter-1236787404/
+### Clint Eastwood’s Final Resting Place Revealed
+Wed, 30 Dec 2026 22:32:40 +0000 — https://www.hollywoodreporter.com/news/general-news/clint-eastwood-dead-final-resting-place-1236787600/
 
-Putting on 'Harry Potter' resulted in death threats for an iconic NYC bar: "The outrage was not something we were fully equipped to handle."
+The Oscar-winning filmmaker and actor died on Dec. 22 at age 96.
 
-### Baywatch Review: Stephen Amell Leads a Sequel Splashy Enough to Stay Afloat, but Too Frothy to Leave an Impression
-Wed, 30 Dec 2026 16:54:59 +0000 — https://www.hollywoodreporter.com/tv/tv-reviews/baywatch-review-stephen-amell-shay-mitchell-fox-1236787264/
+### Amanda Seyfried Explains Why She Initially Didn t Think She Could Appear in Mamma Mia! 2
+Wed, 30 Dec 2026 21:15:19 +0000 — https://www.hollywoodreporter.com/movies/movie-news/amanda-seyfried-mamma-mia-2-didnt-want-to-do-1236787542/
 
-Shay Mitchell and Jessica Belkin also star in 'Burn Notice' creator Matt Nix's sequel to the 1990s hit, once again following lifeguards patrolling the beaches of Los Angeles.
+The Emmy winner said the sequel was greenlit quickly after she gave birth to her first child.
 
 ## Deadline
 
+### Robert Eggers’ ‘Werwulf’ Denied Certification In India
+Thu, 31 Dec 2026 09:29:37 +0000 — https://deadline.com/2026/12/robert-eggers-werwulf-india-certification-1237260631/
+
+Robert Eggers’ latest horror film, Werwulf, has been denied certification by India’s Central Board of Film Certification (CBFC). The India news agency ANI first reported that Werwulf was refused certification due to its depictions of satanism, cannibalism, general violence and what was described by the news agency, citing unnamed sources, as “excessive depravity.” ANI reported [ ]
+
+### Shakespeare’s Globe Partners With BAFTA-Nominated Filmmaker Tina Gharavi To Develop Feature About Writer s Lost Years
+Thu, 31 Dec 2026 09:02:52 +0000 — https://deadline.com/2026/12/shakespeare-globe-tina-gharavi-feature-writer-lost-years-1237260587/
+
+Shakespeare’s Globe, the reconstructed Elizabethan playhouse on the bank of the River Thames, has appointed its first screenwriter in residence and tasked her with developing a film. Tina Gharavi, the BAFTA-nominated filmmaker behind I Am Nasrine, will explore Shakespeare’s so-called seven lost years for the feature. Bringing together archaeology, historical research, and cinematic storytelling, the [ ]
+
+### New Year s In L.A.: Torrential Rain, 60 MPH Wind Gusts, Flash Flooding Maybe Tornadoes
+Thu, 31 Dec 2026 03:24:32 +0000 — https://deadline.com/2026/12/los-angeles-bomb-cyclone-rain-1237259916/
+
+UPDATED: Amid ongoing rain, specifics pertaining to the peak of the coming wave of storms are coming into focus. Severe weather, including tornados, 60+ mph winds, and lightning are possible, a National Weather Service forecast warned this evening. In fact, this could be the most favorable severe weather pattern in this area in a very [ ]
+
+### Streaming Report Cards 2026: As Industry Hits The Black, Some Red Lights Could Soon Flash
+Thu, 31 Dec 2026 00:30:00 +0000 — https://deadline.com/2026/12/streaming-service-report-cards-2026-1237259185/
+
+All of the top players in streaming are now profitable, with NBCUniversal s Peacock finally hitting that milestone. But entering the black has hardly bred contentment. Upheaval is a pretty apt one-word summary of 2026. Longtime sector leader Netflix was convulsed by layoffs and executive turmoil after being outmaneuvered by Paramount in the Warner Bros Discovery [ ]
+
+### Rose Parade Postponed For First Time Due To Torrential Rain Pounding L.A.
+Wed, 30 Dec 2026 23:49:13 +0000 — https://deadline.com/2026/12/rose-parade-postponed-rain-los-angeles-1237260415/
+
+UPDATED with Tournament of Roses statement: The Rose Parade has been rained out. With a mega-storm hitting Los Angeles County in the final days of 2026 and the first day of 2027, the 138th annual January 1 parade is being postponed for the first time in its history, Deadline has confirmed. The plan at present [ ]
+
+### Indie Releases Ride Year-End Buzz Into 2027 Specialty Box Office Preview
+Wed, 30 Dec 2026 23:30:00 +0000 — https://deadline.com/2026/12/indie-film-preview-werwulf-the-debut-artifiical-pendulum-look-back-1237259980/
+
+Standouts Werwulf, The Debut and Artificial are holding into the year-end holiday frame along with new January 1 releases in GKids’ Look Back and Vertical s Pendulum. Robert Eggers’ Werwulf from Focus Features will add 90 screens to 2,748 after a tremendous $20 million opening Christmas weekend. Neon’s Artificial by Luca Guadagnino heads to the AMC [ ]
+
+### Record-Breaking NFL Christmas Day Game Caps Off Big Month For Netflix
+Wed, 30 Dec 2026 22:40:00 +0000 — https://deadline.com/2026/12/record-breaking-nfl-football-christmas-day-netflix-1237260298/
+
+On Christmas Day, Josh Allen, quarterback of the Buffalo Bills, threw a 46-yard “bomb touchdown” to DJ Moore with just over a minute to go as the AFC East leaders got revenge on the Denver Broncos, who beat them in overtime in the playoffs last season. The win ended the Broncos’ record run of 18 [ ]
+
+### The Wire Photo Shoot Marking Anniversary Goes Viral; Woman Involved In Incident Prompts Alleged Employer To Release Statement
+Wed, 30 Dec 2026 22:37:02 +0000 — https://deadline.com/2026/12/the-wire-karen-alleged-employer-weill-cornell-statement-1237260348/
+
+The alleged employer of a woman who has been accused of racial profiling a group of actors shooting an anniversary photo for The Wire issued a statement Wednesday, saying the incident has caused distress in the NYC community and the actions depicted on the video released do not reflect our values. Video of the incident [ ]
+
+### King s New Year Honors List: Netflix UK Chief Anne Mensah And Wallace Gromit Creator Nick Park Feted
+Wed, 30 Dec 2026 22:30:00 +0000 — https://deadline.com/2026/12/king-new-year-honors-netflix-anne-mensah-nick-park-1237260071/
+
+After helping usher seasons of The Crown to the screen, Anne Mensah has a personal date at the palace. Netflix s vice president of UK content has been awarded a CBE in King Charles III s New Year honors list for her services to television and the creative industries. Since joining Netflix in 2019, Mensah has become [ ]
+
+### Donald Trump Takes One Last Swipe At Soon-To-Be Ex-Governor Gavin Newsom With ICE Suit
+Wed, 30 Dec 2026 22:08:59 +0000 — https://deadline.com/2026/12/trump-newsom-ice-lawsuit-1237260340/
+
+Parting can be such sweet sorrow, or, if you are Donald Trump trying to stick it to Gavin Newsom one more time before the California governor leaves office in a few days, parting can be another rangy lawsuit over ICE actions in the Golden State. Just a few days before the potential 2028 POTUS candidate [ ]
+
+### ‘Hoppers’: Read The Screenplay Behind Pixar’s Box Office Hit That Finds Humor And Heart In Environmental Activism
+Wed, 30 Dec 2026 21:30:00 +0000 — https://deadline.com/2026/12/hoppers-script-read-the-screenplay-pixar-movie-1237259594/
+
+Deadline’s Read the Screenplay series continues with Disney/Pixar’s Hoppers, the animated sci-fi adventure comedy in which a young environmental activist gets a crash course in the politics of the natural world. The film is directed by Daniel Chong from a screenplay by Jesse Andrews, with the duo sharing a story-by credit. Since its March 6 [ ]
+
 ### Box Office In 2027 Will Ease From This Year s Post-Covid High, But Don t Blame It All On The Paramount-WB Merger
-Wed, 30 Dec 2026 20:15:00 +0000 — https://deadline.com/2026/12/box-office-in-2027-will-ease-from-this-years-post-covid-high-but-dont-blame-it-all-on-the-paramount-wb-merger-1237259239/
+Wed, 30 Dec 2026 20:15:00 +0000 — https://deadline.com/2026/12/box-office-2027-preview-1237259239/
 
 Take a breath and just brace for it. Yes, brace for it. Seriously, there s a good chance that the 2027 domestic box office won t be as big as this year s post-Covid high of $10.5 billion. It doesn t mean that theatrical is dead, Wall Street media. It doesn t mean that people have changed their minds about [ ]
 
-### Italian Box Office Jumps 32% In 2026 As ‘The Odyssey’ Tops Chart
-Wed, 30 Dec 2026 19:55:44 +0000 — https://deadline.com/2026/12/italy-2026-box-office-odyssey-1237260261/
-
-The Italian box office rose 32% in 2026 to $697M (€658M) with Christopher Nolan s The Odyssey, Italian comedy breakout Buen Camino and Spider-Man: Brand New Day topping the charts. Italian box office monitor Cinetel said in a release on Wednesday that preliminary data showed that more than 85.5 million tickets had been sold across 2026, [ ]
-
-### Texans-Eagles Clash Helps Amazon Score Biggest Christmas Eve Game In Over 30 Years
-Wed, 30 Dec 2026 19:38:48 +0000 — https://deadline.com/2026/12/texans-eagles-amazon-christmas-eve-football-ratings-1237260252/
-
-On Christmas Eve, the Houston Texans came back to beat the Philadelphia Eagles in a messy game that ended with a Marvin Harrison Jr. touchdown with less than a minute left to play. The rainy game was the first time that the Texans had beaten the Eagles in franchise history, but more remarkably it was [ ]
-
-### Sidney Kimmel Dies: Film Producer, Fashion Mogul Philanthropist Was 98
-Wed, 30 Dec 2026 19:30:05 +0000 — https://deadline.com/2026/12/sidney-kimmel-dead-crazy-rich-asians-1237260219/
-
-Sidney Kimmel, film financier, fashion industry icon and major philanthropist who donated more than $1 billion during his lifetime and through his estate to medical research, education and the arts, died Tuesday in Beverly Hills, according to a spokesperson for his foundation. He was 98. Once called a Quiet Giant of the fashion industry by [ ]
-
-### The Rookie : Nathan Fillion Reveals Pete Davidson Return, Teases More Visits, All Out S9 Premiere, Talks Eclipsing Castle Run Who May Do Dancing
-Wed, 30 Dec 2026 18:15:00 +0000 — https://deadline.com/2026/12/the-rookie-nathan-fillion-pete-davidson-season-9-interview-1237255823/
-
-The upcoming ninth season of ABC s The Rookie will feature a perennial fan favorite making his annual appearance and a high-profile guest star making his long-awaited return. The casting updates were shared by series star/executive producer Nathan Fillion in an interview with Deadline tied to The Rookie s two-part Season 9 premiere, which kicks off Jan. [ ]
-
-### Movie Casting Conundrums: From Bond Girls To X-Men, Daddy Issues To Call Of Duty , The Biggest Roles To Be Filled In 2027
-Wed, 30 Dec 2026 17:30:00 +0000 — https://deadline.com/2026/12/movie-roles-casting-2027-bond-girls-gambit-1237256402/
-
-There are some major movie roles to be filled in 2027 including the next James Bond villain, Aegon Targaryen, the Call of Duty leads and real-world characters such as Lisa Marie Presley (assuming she’s in the Michael sequel). Below, we run through some of the biggest casting decisions in the pipeline. Denis Villeneuve’s Bond After [ ]
-
-### Doomsday At $1.6B WW Is Third-Highest YTD; Dune 3 Hits $400M+ Worldwide Ahead Of Dune 2 Box Office Update
-Wed, 30 Dec 2026 17:17:07 +0000 — https://deadline.com/2026/12/box-office-doomsday-dune-3-global-milestone-1237260145/
-
-Disney/Marvel s Avengers: Doomsday is crossing $700M at the North American box office either today or tomorrow. Worldwide the pic stands at $1.63 billion after a $48M global Tuesday, making it third- highest-grossing YTD behind Spider-Man: Brand New Day ($2.5B) and The Odyssey ($1.8B). If it s today, on the pic s 13th day of release, then the [ ]
-
-### John Leguizamo To Receive American Cinematheque Retrospective
-Wed, 30 Dec 2026 17:00:00 +0000 — https://deadline.com/2026/12/john-leguizamo-american-cinematheque-retrospective-1237260019/
-
-EXCLUSIVE: John Leguizamo is riding high. On the heels of his much-praised performance in Christopher Nolan s The Odyssey, the actor is being given a career retrospective from The American Cinematheque. The retrospective will take place at the Aero Theatre and Los Feliz 3 from Wednesday January 9, 2027 to Sunday January 17. Among the films [ ]
-
-### Comedian Chris Spencer Signs With SMAC Entertainment
-Wed, 30 Dec 2026 16:33:47 +0000 — https://deadline.com/2026/12/chris-spencer-comedian-signs-smac-entertainment-1237260134/
-
-EXCLUSIVE: SMAC Entertainment, the management and production company co-founded by Constance Schwartz-Morini and Michael Strahan, has signed comedian, actor, writer, director, producer and host, Chris Spencer. SMAC will focus on growing Spencer s personal brand through strategic partnerships and speaking engagements, as he looks to expand his work as a producer on scripted and unscripted projects. [ ]
-
-### ‘Insecure’ Alum Jean Elie Sets Vertical Mockumentary Series ‘Living Practical’
-Wed, 30 Dec 2026 15:33:12 +0000 — https://deadline.com/2026/12/jean-elie-living-practical-mockumentary-1237260103/
-
-EXCLUSIVE: Jean Elie (Insecure) has created a vertical mockumentary series titled Living Practical. Elie produced the series through his Bassett House Pictures production outfit. He also leads the project alongside CJ Obilom (Grand Crew). The series follows Bernard (Elie) and Yvette (Obilom), a couple navigating the microaggressions of cohabitation. The official synopsis reads: Everyday relationship [ ]
-
-### 10 International TV Reboots Remakes To Look Out For In 2027
-Wed, 30 Dec 2026 14:45:00 +0000 — https://deadline.com/2026/12/international-tv-reboots-remakes-2027-1237255716/
-
-What’s old is about to be new again. As Harry Potter and the Philosopher s Stone hits TV screens, the likes of Wallander and All Creatures Great and Small have also set the tone for redos and reboots. From classic detective shows and comedy formats to iconic kids series, here are 10 upcoming reboots and remakes [ ]
-
-### Paul Mescal, John Malkovich, Lesley Manville, Rosalind Eleazar, Hannah Waddingham Lashana Lynch Among Stars Set To Hit The West End In 2027
-Wed, 30 Dec 2026 14:00:00 +0000 — https://deadline.com/2026/12/west-end-theater-2027-preview-1237259866/
-
-Paul Mescal, John Malkovich, Rosalind Eleazar, Lesley Manville, Emilia Clarke, Lashana Lynch, Uzo Aduba and Nicole Scherzinger — reprising her Tony- and Olivier-winning role in the musical Sunset Boulevard — are among a host of stars poised to command the boards in London’s West End in 2027. Deadline can reveal that another name, that of [ ]
-
 ## befores & afters
+
+### How Ghidroah was crafted in Godzilla Minus Zero
+Thu, 31 Dec 2026 09:55:43 +0000 — https://beforesandafters.com/2026/12/31/how-ghidroah-was-crafted-in-godzilla-minus-zero/
+
+An excerpt from issue #71 of befores & afters magazine. Subscribe to get the mag. Following the devastating events of Godzilla Minus One , Japan is slowly attempting to rebuild its shattered society, with the country now in 1949 and two years having passed since Godzilla s previous attack. Former kamikaze pilot Kōichi Shikishima, his partner Noriko and their adopted daughter Akiko are among those trying to piece together a new life, but the fragile recovery is soon threatened by another catastrophic monster attack. This time, for Godzilla Minus Zero , the danger is even greater, as Godzilla faces off against the legendary three-headed monster King Ghidorah, plunging Japan into another desperate struggle for survival. Returning writer, director and visual effects supervisor Takashi Yamazaki once again leads the filmmaking team, following the extraordinary success of Godzilla Minus One , which earned the Academy Award for Best Visual Effects at the 96th Oscars. Visual effects were once again central to bringing Godzilla Minus Zero to the screen, with Yamazaki and the team at Shirogumi returning to deliver an even more ambitious kaiju spectacle. The new film required the creation of extensive digital environments, large-scale destruction and intricately realized monster action, with the added challenge of delivering the spectacle on an even bigger canvas as the first Japanese production filmed for IMAX. In this excerpt from befores & afters magazine, we got to speak to the visua
 
 ### Visual effects considerations for inside a whale
 Wed, 30 Dec 2026 10:24:05 +0000 — https://beforesandafters.com/2026/12/30/visual-effects-considerations-for-inside-a-whale/
 
 Motion capturing the stomach sets with stereo robotics cameras, in infrared, for Whalefall. An excerpt from issue #75 of befores & afters magazine. Visual effects supervisor Guillaume Rocheron had been a central member of the Whale Room (the group devised to come up with ways to shoot the stomach shots in Whalefall ). He was involved in all the discussions about what practical builds would be carried out, and how filming would be achieved. He also needed to turn his mind during this R&D phase to where digital visual effects would come into play on the stomach scenes. “We needed to make sure that, for the audience, you re in a space that feels also like biology,” he shares with befores & afters . “This is a really strange problem we had to solve that none of us had had to solve before. The set is basically a character and is alive and is constantly moving. The puppet that Ramsey and Wētā Workshop made was beautiful. But we knew that for an audience, it could still feel like you were inside a puppet. It s real, it s a real space, but it s still a puppet. So we knew that the only way to solve that was to make a hybrid of practical and digital.” Weta Workshop s practical stomach build. The need to create that living tissue feeling for Jay, once he is stuck inside the whale, was also informed directly from reference. “You see videos of endoscopies or anything like this,” mentions Rocheron. “You see there are very strange ways that things move in there. You have these kinds of memb
 
-### A graphic opening (in VHS)
-Tue, 29 Dec 2026 09:23:04 +0000 — https://beforesandafters.com/2026/12/29/a-graphic-opening-in-vhs/
-
-How Backrooms’ opening sequence was made in CG, the virtual production side, and how it was given the VCR treatment. An excerpt from issue #73 of the magazine. Backrooms begins with a ‘found footage’ sequence from 1990 capturing the final moments of a researcher from the Async Research Institute. He has become separated from his group and lost within the Backrooms. When the researcher attempts a call for rescue, he is pursued by an unseen entity. The opener was entirely computer-generated (around 7,700 frames) in Blender. It was designed to reflect the Backrooms world that Parsons had already created in the YouTube series. Interestingly, notes visual effects supervisor Edward Douglas, “this was a sequence that we had filmed a version of in live-action, but when we got into the cut, we realized that this needed to be found footage, both in terms of fear factor and in representing Kane’s most authentic world. So that sequence came in fairly late in production and was entirely CG.” “Kane built a pass of it in Blender first,” says Douglas. “It s a good example of our workflow with Kane: he d build a pass in Blender, he d block it all out, do the camera moves, do an animation pass of it and pass it off to editor Greg Ng. Greg might chop it up, he might edit and re-time some of it, work in dialogue, sound effects, and find a story within it. There’d be iterations, with Kane trying new things as previs that goes back into the edit. And then at some point it settles enough that we ca
-
-### Official Rings of Power VFX breakdown is here
-Tue, 29 Dec 2026 00:28:26 +0000 — https://beforesandafters.com/2026/12/29/official-rings-of-power-vfx-breakdown-is-here/
-
-Balrog, ring forging and more. The post Official Rings of Power VFX breakdown is here appeared first on befores & afters .
-
 ## IndieWire
+
+### By Stepping Away from Pixar, Director Daniel Chong Was Able to Return with a Fresh Perspective for Hoppers
+Wed, 30 Dec 2026 22:30:00 +0000 — https://www.indiewire.com/features/podcast/daniel-chong-on-hoppers-filmmaker-toolkit-1235232972/
+
+The director of Pixar's animated hit tells IndieWire about coming back to the studio where he worked on "Inside Out" and how a detour into TV directing for the Cartoon Network helped — and how it didn't.
+
+### With the Right Lighting, ‘Shaun the Sheep: The Beast of Mossy Bottom’ Brings Halloween to New Year s Eve (or Any Other Time of Year)
+Wed, 30 Dec 2026 21:00:00 +0000 — https://www.indiewire.com/features/animation/shaun-the-sheep-beast-of-mossy-bottom-directors-interview-1235240065/
+
+Directors Steve Cox and Matthew Walker tell IndieWire about building a world that could be both scary and fun in the latest Aardman adventure.
+
+### How John Cho Pulled Off His Dangerous Role in Your Mother Your Mother Your Mother
+Wed, 30 Dec 2026 20:30:00 +0000 — https://www.indiewire.com/awards/consider-this/john-cho-interview-your-mother-your-mother-your-mother-1235239875/
+
+The Indie Spirit Award nominee talks to IndieWire about how he found a successful way into playing the Christian antagonist to Mahershala Ali's Muslim hitman in the thoughtful Amazon MGM actioner.
 
 ### Inside the Edit of the Most Suspenseful Sequences in Paper Tiger
 Wed, 30 Dec 2026 20:00:00 +0000 — https://www.indiewire.com/features/craft/editor-scott-morris-paper-tiger-making-of-interview-1235237825/
@@ -230,22 +240,47 @@ Tue, 29 Dec 2026 20:00:00 +0000 — https://www.indiewire.com/features/animation
 
 Director Leah Nelson tells IndieWire about bringing Sarah Leavitt's very personal graphic novel to life.
 
-### How Accurate Is ‘Artificial’? Inside the Deep Research and Legal Vetting That Went Into Capturing OpenAI’s Rise
-Tue, 29 Dec 2026 18:30:00 +0000 — https://www.indiewire.com/features/interviews/artificial-accurate-legal-vetting-research-openai-1235239660/
-
-Luca Guadagnino embraced Amazon’s lawyers' restrictions and worked with anonymous OpenAI insiders to get the dialogue, faces, spaces, and even Sam Altman’s couch right.
-
-### La Bola Negra Will Be the 15th Netflix Title to Join the Criterion Collection
-Tue, 29 Dec 2026 18:00:00 +0000 — https://www.indiewire.com/news/general-news/la-bola-negra-netflix-criterion-collection-1235239878/
-
-Javier Ambrossi and Javier Calvo’s Spanish-language epic will get a Blu-ray and 4K release in 2027.
-
-### This Year’s Sloan Student Prize-Winning Scripts Ask If We Can Trust the Government, Save the Planet, and More
-Tue, 29 Dec 2026 17:00:00 +0000 — https://www.indiewire.com/news/general-news/2027-sloan-student-prize-winners-scripts-1235239851/
-
-Exclusive: The Sloan Student Prizes aim to advance the professional paths of diverse, emerging filmmakers as they transition out of school and into the film industry.
-
 ## The Wrap
+
+### Amanda Seyfried Gushes Over ‘Mamma Mia’ One-Piece: The Only Thing I Was Willing to Wear
+Thu, 31 Dec 2026 02:02:27 +0000 — https://www.thewrap.com/creative-content/movies/amanda-seyfried-gushes-over-mamma-mia-one-piece/
+
+Amid awards buzz for her shocking performance in You Can See Everything , Amanda Seyfried stopped by Harper s Bazaar to break down some of her most iconic roles — including, of course, her turn as Sophie in Mamma Mia! In the Tuesday episode of Building Character, Seyfried revealed that Sophie s iconic one-piece bathing suit featured in the film was the only thing I was willing to wear. Sophie s style is like she doesn t really care too much about what she s wearing. She wants to be practical. She wants to be comfortable. She s very much like me in my real life, Seyfried said. The actress shouted out the iconic Ann Roth, who served as the costume designer on Mamma Mia! for giving her a look where everything that was created for Sophie felt like me . This contrasted heavily with how Seyfried spoke about the clothing for her character Karen Smith in Mean Girls (Seyfried also noted that, while she was originally going for the role of Regina George, she auditioned alongside Blake Lively, who was gunning for Karen). Karen s style is whatever Regina says she can wear, basically, Seyfried said. Everything she wears is probably something Regina didn t want to wear. I really felt like the ideal plastic with the really short skirt and the heels — which people just really shouldn t wear to school. But if I see people out in the wild, and they re Karen, they re a mouse. Duh. Seyfried spoke positively about her experience filming Mamma Mia! — particularly when it came to working with Meryl
+
+### NY Times Responds to Musk Calling Paper ‘Worst Piece of S—t Rag’ Over SpaceX, Tesla AI Report
+Thu, 31 Dec 2026 01:38:09 +0000 — https://www.thewrap.com/industry-news/tech/ny-times-responds-to-musk-calling-paper-worst-rag-over-spacex-tesla-ai-report/
+
+The New York Times journalists who reported that workers at Elon Musk s companies used Anthropic s AI technology to train Grok, X s own AI assistant, attracted the ire of the tech founder Wednesday. Musk called the Times the worst piece of sh-t rag that has ever blighted the face of this Earth, after the exposé was published, but later took on a more explanatory voice to clarify and/or counter their reporting. Grace Kay, one of the two Times reporters who wrote the piece, then launched a final volley, claiming Musk essentially confirmed what she and Cory Weinberg reported. Here s how it all played out: On Wednesday morning, the Times published the piece, where Kay and Weinberg reported that engineers at Tesla and SpaceX were heavily using Anthropic s AI for work and coding. Moreover, sources had told the Times that Claude s answers were being used to train fellow AI agent Grok, a process called distillation that Anthropic actually prohibits. Anthropic leadership then reportedly reached out to Musk s companies, and the engineers access was shut off and projects using Anthropic to train Grok were shut down. This reporting must ve been the bee in Musk s bonnet, because he posted a profanity-laced tweet calling the publication the worst piece of sh-t rag that has ever blighted the face of this Earth. NY Times is truly the worst piece of shit rag that has ever blighted the face of this Earth. It deserves negative credibility. &mdash; Elon Musk (@elonmusk) December 30, 2026 Less th
+
+### Rose Parade Takes First-Ever Rain Delay as L.A. Braces For Severe Thunderstorms
+Wed, 30 Dec 2026 23:59:54 +0000 — https://www.thewrap.com/culture-lifestyle/culture/rose-parade-takes-first-ever-rain-delay-as-l-a-braces-for-severe-thunderstorms/
+
+For the first time in its 138-year history, the Rose Parade is being postponed due to weather conditions. CNN was first to report that the annual New Year s Day parade in Pasadena, CA will be postponed to Saturday, January 2 as Southern California braces for severe flooding from rainstorms that are expected to last through Friday afternoon, with the most intense downpours forecast for Thursday evening and Friday morning right during usual New Year s Eve festivities and when the parade was scheduled to be held. “In consultation with our partners at the City of Pasadena, the Pasadena Fire Department, and the Pasadena Police Department, and based on the most current National Weather Service forecasts, we have determined that hosting the parade that day is not a safe or viable option,” organizers said in a statement. “We know how much this day means to the participants, volunteers and fans who have spent months preparing and, in many cases, traveled great distances to be here,” the officials added. “We are grateful for your patience and support as we do everything possible to make a January 2 parade happen.” Aside from cancellations caused by World War II in the 1940s and the COVID-19 pandemic in 2021, the Rose Parade has been held on Jan. 1 every year since 1890 unless that date falls on a Sunday, in which case it has been held on Jan. 2. Since 1955, the parade has been held on New Year s Day twice under rainfall: in 2006 and 2025. Officials at the Pasadena Tournament of Roses h
+
+### Federal Judge Dismisses Avatar Lawsuit By Actor Claiming Her Likeness Was Used to Create Neytiri
+Wed, 30 Dec 2026 23:18:29 +0000 — https://www.thewrap.com/creative-content/movies/federal-judge-dismisses-avatar-lawsuit-by-actor-claiming-her-likeness-was-used-to-create-neytiri/
+
+A federal district judge has dismissed a lawsuit filed against James Cameron by Indigenous actress Q’orianka Kilcher, who claims that her likeness was illegally used by the filmmaker and his studio Lightstorm as the basis for Avatar protagonist Neytiri. The dismissal by U.S. District Court Judge Wesley Hsu did not extend to state-level legal action taken by Kilcher, and her attorneys say those lawsuits will proceed. “Today’s decision addresses only one federal claim in a lawsuit involving numerous other state claims,” Kilcher’s attorney, Arnold Peter, told the ABA Journal in a statement . “It is in no way a rejection of our case as a whole. We will now pursue the primary state claims in California state court and fully intend to continue seeking justice for as long as necessary to hold James Cameron and Disney accountable for the unauthorized commercial exploitation of Ms. Kilcher’s image and likeness.” In the lawsuit, which also names The Walt Disney Company and VFX studios involved in the making of Avatar as defendants, Kilcher claims that Cameron used a published photo of her when she was 14 during the development of the original Avatar film released in 2009 and instructed his VFX team to use it as a reference when designing Neytiri, the Na vi protagonist played by Zoe Saldana in the three-film series. The photo in question was taken shortly after Kilcher had starred in Terrence Malick s 2005 historical drama The New World as Pocahontas. “Plaintiff never consented to Defen
+
+### Netflix Delivers Most-Watched NFL Christmas Game Ever With 36 Million Viewers for Bills-Broncos Matchup
+Wed, 30 Dec 2026 22:40:06 +0000 — https://www.thewrap.com/media-platforms/tv/netflix-nfl-christmas-gameday-ratings-2026/
+
+Netflix s NFL Christmas Gameday brought in big ratings for its doubleheader, with the latter matchup becoming the most-watched game played on the holiday ever, based on Nielsen live-plus-same-day and internal Netflix data. The Packers-Bears showdown, which kicked off at the day at 1 p.m. ET, averaged 30.3 million viewers and peaked with 39 million in the fourth quarter, while the Bills-Broncos game averaged 36 million viewers later in the day — becoming the most-watched Christmas Day NFL game ever by breaking a 37-year record set by the Cincinnati Bengals vs. Minnesota Vikings matchup in 1989, which averaged 33.1 million viewers. The Bills 24-20 fourth-quarter comeback over the Broncos is also the most-streamed NFL game of all time, surpassing the previous record set by the January 2026 Packers vs. Bears overtime Wild Card playoff game, which averaged 31.6 million US viewers. Viewing of Bills vs. Broncos peaked at nearly 42 million during the fourth quarter of the game. The matchup is the biggest game of the 2026 NFL season outside of the Thanksgiving holiday. Globally, Bills vs. Broncos averaged nearly 40 million viewers, setting a new Netflix NFL viewership record, while Packers vs. Bears averaged 33.3 million viewers, with over 200 countries tuning in around the world. The streamer also boasted its most-watched NFL postgame show to date with 28.2 million U.S. viewers after the Bears-Packers game. Last year, Netflix’s Christmas Gameday broke records, with the presentation o
+
+### Clint Eastwood Death Certificate Reveals Cause of Death, Final Resting Place
+Wed, 30 Dec 2026 22:02:17 +0000 — https://www.thewrap.com/creative-content/movies/clint-eastwood-cause-of-death-final-resting-place/
+
+Clint Eastwood s official cause of death and his final resting place have been revealed with the release of his death certificate. The legendary actor/director died on Dec 22 at the age of 96 from unspecified natural causes, according to the document which TMZ obtained. Eastwood was cremated the following day and his ashes were designated to be kept at the Carmel, California, residence of Howard Bernstein. Bernstein was Eastwood s longtime business manager and financial adviser. He also served as the secretary of the Clint Eastwood Charitable Foundation, a private grantmaking organization where Eastwood served as president, per public records. The death certificate identified Bernstein as Eastwood s healthcare power of attorney. Eastwood called Carmel, a small coastal city in Monterey County, his home for 45 years, even serving as mayor of Carmel-by-the-Sea for two years between 1986-1988. He also owned the Hog s Breath Inn for more than 20 years, and his movie memorabilia is found within the restaurant there. He passed away at his Carmel-by-the-Sea residence. After playing no-nonsense gunslingers like The Man With No Name and Dirty Harry Callahan on screen, Eastwood went on to direct Oscar-winning classic dramas like “Unforgiven” and “Million Dollar Baby.” He continued to direct to the age of 94 with his final film “Juror #2,” coming out in 2024. He is survived by his eight children, including actor Scott Eastwood, and nine grandchildren. The post Clint Eastwood Death Certif
+
+### Former Trump Comms Director Says Taking Role Was ‘Sin of Pride and Ego’
+Wed, 30 Dec 2026 21:55:07 +0000 — https://www.thewrap.com/media-platforms/politics/former-trump-comms-director-sin-of-pride-and-ego/
+
+Donald Trump s former communications director Anthony Scaramucci gave a mea culpa on Tuesday for his past work in the President s office. While appearing with Sidney Blumenthal and Sean Wilentz on Court of History, Scaramucci admitted that he needs to own my sins for following his dream of working with the president. I made the sin of pride and ego, and I was trying to take something and put it into my resume that didn t fit, Scaramucci said. I have to own that for the rest of my life. Scaramucci famously served as the White House communications director during Trump s first presidential term, taking over the position on July 21, 2017. However, the financier and media personality s time with Trump wouldn t be long. Only 10 days later, on July 31, Trump dismissed Scaramucci from his position, replacing him with Hope Hicks as the interim White House communications director on Aug. 16 before she assumed the position full-time on Sept. 12. This makes Scaramucci the White House communications director with the shortest official term on record; although, Scaramucci did poke fun at Katie Zacharia for lasting only five days as White House press secretary compared to his 11 as communications director. My wife hates the guy almost as much as Melania hates him, and she begged me not to do it, Scaramucci said. She begged me not to do it. Scaramucci: I have to own my sins in life. I was like, "I'm going to go work for the American president. It's a dream of mine." My wife hates the guy al
+
+### Sportskeeda Retracts Melania Trump Escort Story Amid Pushback
+Wed, 30 Dec 2026 21:08:20 +0000 — https://www.thewrap.com/media-platforms/journalism/sportskeeda-retracts-melania-trump-story/
+
+Sportskeeda, an online sports publication, retracted a story Wednesday concerning claims that First Lady Melania Trump was an escort prior to meeting President Donald Trump . The story in question reported on claims made by former professional tennis player Martina Navratilova, who wrote on X that (Melania Trump) was an escort, met trump way later. The remarks were Ms. Navratilova s own, the Sportskeeda Editorial Team wrote in the Wednesday retraction of the Dec. 4 article. The article stated that the allegation about Mrs. Trump s past was unsubstantiated, and recorded that it had previously been denied by her counsel and retracted by the Daily Mail. Nevertheless, the Sportskeeda team moved forward with removing the article, retracting both the piece and the headline. The editorial team wrote that an unsubstantiated claim of this nature does not meet the editorial standards we hold for our platform before acknowledging that they should not have moved forward with publication. We regret any concern this may have caused to Mrs. Trump and to our readers, the editorial team concluded. Melania Trump shared the update on X on Wednesday, adding a photo of the retracted headline and simply writing, Retraction Notice. Retraction Notice https://t.co/XDeDYz4EUp pic.twitter.com/8PwQbUjubG &mdash; MELANIA TRUMP (@MELANIATRUMP) December 30, 2026 The post from Navratilova, which has seemingly been deleted from X, was in response to a Washington Post story about a rise in denials for extraor
 
 ### Pendulum Review: Joseph Gordon-Levitt Joins a Cult and It Goes as Well as You d Expect
 Wed, 30 Dec 2026 20:00:00 +0000 — https://www.thewrap.com/creative-content/movies/pendulum-review-joseph-gordon-levitt-phoebe-dynevor/
@@ -257,95 +292,55 @@ Wed, 30 Dec 2026 19:30:00 +0000 — https://www.thewrap.com/creative-content/wha
 
 It was a banner year for Apple TV in 2026, thanks to the breakout popularity of freshman shows like Margo s Got Money Troubles, Maximum Pleasure Guaranteed and Star City. That is to say nothing, either, of the success of Widow s Bay, the streamer s acclaimed horror comedy that premiered last spring and went on to set the record for most Emmy wins for any single season of a comedy series. Fortunately, 2027 is shaping up to be another promising year for the streamer. Apple will kick things off early in January with the debut of The Wanted Man, its new thriller starring Hugh Laurie as an organized crime boss who is betrayed and sent to a notorious prison. That same month, the streamer will add to its already impressive collection of sci-fi dramas with the Jan. 22 premiere of Neuromancer, Apple s adaptation of William Gibson s endlessly influential 1984 cyberpunk novel starring Callum Turner as a super-hacker who gets pulled into a world of digital espionage and high-stakes crime. She s Fine, the streamer s upcoming comedy about a newly divorced woman (Elizabeth Banks) who finds herself tasked with rebuilding her career, raising her three kids, figuring out who she is post-divorce and managing her father s late-life rendezvous all at the same time, is also set to premiere in late January. A few weeks later, Apple is slated to roll out Prodigies, a new romantic comedy starring Ayo Edebiri and Will Sharpe as a pair of former child prodigies who, in their 30s, begin to re-examine th
 
-### Sidney Kimmel, Billionaire Fashion Mogul, Film Producer and Philanthropist, Dies at 98
-Wed, 30 Dec 2026 19:05:52 +0000 — https://www.thewrap.com/creative-content/movies/sidney-kimmel-dead-billionaire-producer-philanthropist-obit/
-
-Sidney Kimmel, the billionaire fashion industry mogul-turned-film producer and philanthropist, died Tuesday in Beverly Hills, TheWrap has learned. He was 98 years old. “My heart is shattered at the loss my beloved husband, Sidney Kimmel, his wife Caroline said in a statement. Sidney was a proud Philly boy to his core. He never forgot the city that forged his drive and spirit even as he became the quiet giant of the New York fashion industry, and a celebrated producer of over 75 Hollywood movies. He was a great man; his dedication to Philadelphia and the many institutions that bear his name reflects his deep respect and extraordinary commitment to the city of his birth. Sidney loved Philadelphia, and that was one of the many, many things we shared in our 27 beautiful years of marriage. I will love and miss him for the rest of my life.” Kimmel was born in 1928, and went on to found Jones Apparel Group, where he also served as chairman and CEO. The company grew into one of the biggest designers and marketers of clothing, footwear and accessories in the New York fashion industry, making Kimmel a fortune. He stepped down as Jones’ CEO in 2002, but stayed on as its chairman until 2014. At that point, Sycamore Partners bought the company for nearly $2.2 billion. In the 1980s, Kimmel moved into the film industry, starting his own production company: Sidney Kimmel Entertainment, now SK Global Entertainment. He went on to back several major titles, including Crazy Rich Asians, Hell or 
-
-### Everything New on Hulu in January 2027
-Wed, 30 Dec 2026 19:00:00 +0000 — https://www.thewrap.com/creative-content/what-to-watch/new-on-hulu-january-2027/
-
-It s a new year, and you know what that means: new movies. Of course, January isn t famous for the best theatrical releases of the year, but it is peak awards season, which is when a lot of the contenders start streaming. On Hulu this month, that s Fjord , the Palme d Or-winning legal drama starring Sebastian Stan and Renate Reinsve. Late January also brings the standout indie horror It Ends from last year. It s also the mid-season premiere period, which is bringing plenty of broadcast TV to Hulu in January, including The Rookie Season 9 and the first season of its Jay Ellis-led new spinoff The Rookie North, High Potential Season 3 and a new spin on Baywatch starring Stephen Amell and Shay Mitchell. Hulu also has a starry new original series, The Spot, Ed Solomon s domestic thriller starring Claire Danes and Ewan McGregor. Check out all the new movies and shows on Hulu this month below. January 1 The Blue Zones Evolution Dick Clark s New Year s Rockin Eve with Ryan Seacrest 2027 Sugar Kisses Confessions of a Shopaholic Flight Risk Garfield: The Movie The Heat The Hitchhiker s Guide to the Galaxy I, Robot John Wick John Wick: Chapter 2 John Wick: Chapter 3 – Parabellum John Wick: Chapter 4 The LEGO Movie My Cousin Vinny I Don t Know Whether to Slit My Wrists or Leave Them Long Real Steel Rio 2 Shutter (2008) Son-in-Law Taken (2008) Twilight (2008) The Twilight Saga: Breaking Dawn – Part 1 The Twilight Saga: Breaking Dawn – Part 2 The Twilight Saga: Eclipse The Twilight Saga: N
-
-### NYC Gay Bar Apologizes for Screening Harry Potter HBO Series After Death Threats
-Wed, 30 Dec 2026 18:21:48 +0000 — https://www.thewrap.com/culture-lifestyle/culture/nyc-gay-bar-phoenix-apologizes-harry-potter-death-threats/
-
-The Phoenix Bar, a lower Manhattan gay bar, has apologized at length on Wednesday after its brief screening of HBO s Harry Potter in its establishment this past weekend, telling patrons, [We are] deeply and regretfully sorry to have let our trans and non-binary patrons and employees down. In an overnight Instagram post, the bar s official account wrote, We have spent the last few days trying to find the right words and get testimonies from our staff, patrons, and regulars about how they were affected, and would like to see the family of Phoenix Bar move forward. According to the establishment s statement, a bartender working the happy hour shift at the Phoenix on Sunday was asked by a patron if they could put HBO s Harry Potter adaptation, which premiered Friday, on the bar s TVs. The request was purportedly made in an otherwise empty bar. The bartender not only fulfilled the patron s request but also, in an attempt to draw more customers in, posted an Instagram story on their personal account captioned, Last Sunday funday of the year make it count. The outrage that followed was not something that we were fully equipped to handle, the Phoenix s statement acknowledged. Our bar and bar staff became subject to many hateful comments, including, but not limited to, death threats. While we do not condone the airing of Harry Potter in our LGBTQ establishment, as we understand the tyrannic violence and transphobic rhetoric [ Potter author J.K. Rowling] preaches and financially endors
-
-### 2027 Movie Release Calendar
-Wed, 30 Dec 2026 18:00:00 +0000 — https://www.thewrap.com/creative-content/what-to-watch/2027-movie-release-dates-schedule/
-
-The new year is finally here, and with it comes 12 months of new movies as 2027 promises to be another packed year at the cinema thanks to the releases of blockbuster fare like Star Wars: Starfighter, Spider-Man: Beyond the Spider-Verse, James Gunn s Man of Tomorrow, Avengers: Secret Wars and Frozen III. It will also feature a few mega-budget franchise efforts from respected auteurs like Greta Gerwig ( Narnia: The Magician s Nephew ) and Mike Flanagan ( The Exorcist: Martyrs ). Check out TheWrap s full 2027 movie release date schedule below. Slayground (Credit: A24) January Jan. 1 Pendulum Jan. 7 Cabali and the Tiki Mug Obsession Jan. 8 Cloud Girl Artificial Billy Knight Blood Behind Us Everybody Digs Bill Evans Hurricanna The Liberation Light Pillar Power Trip Rehearsals for a Revolution Ugly Cry Vampires 2: Evil Ever After Jan. 15 The Beekeeper 2 Bunker Children of Blood and Bone Fing! River American Dollhouse Good Trip The Red Hangar The Take Tangles Jan. 16 Puella Magi Madoka Magica the Movie — Walpurgisnacht Rising Jan. 19 Renoir & Love Jan. 20 In a Whisper Jan. 21 Ringu & Ju-On: The Grudge Jan. 22 Air Bud Returns Animal Friends Lords of War The Third Parent Gods Don’t Give Gifts Tangles Jan. 28 Unbroken: The Untold Story of Shen Yun Jan. 29 Drag Karoshi Maserati: The Brothers The Rescue Slayground Witch on the Holy Night Master and Margarita The Prestige (Imax rerelease) TBD Nika & Madison Pickleheads Emma Mackey in Narnia: The Magician s Nephew (Credit: Netflix) Februa
-
-### There Are Only 3 Superhero Movies Coming Out in 2027 Here s What to Expect
-Wed, 30 Dec 2026 18:00:00 +0000 — https://www.thewrap.com/creative-content/movies/2027-superhero-movies-release-dates/
-
-A new year is upon us, and that means a new slate of films on the horizon. But just how many of them will be superhero films? Well, if you ve been feeling superhero fatigue, then this might be welcome news to you: not many. Looking ahead to 2027, there are currently only three superhero movies set to release, thanks to production delays , studio shifts and more. Marvel and DC, the two biggest studios behind this genre of film, each only have one major release next year (unless you want to count Sony s release in the Marvel column, since it is technically a Marvel hero). Here are all the new superhero movies currently set to come out in 2027. Spider-Man: Beyond the Spider-Verse (Sony Pictures Animation) Spider-Man: Beyond the Spider-Verse First up on the calendar is Sony s conclusion to the Spider-Verse trilogy: Spider-Man: Beyond the Spider-Verse hits theaters on June 18. The film comes three years after Across the Spider-Verse left fans on a massive cliffhanger where Miles Morales was captured by an alternate universe version of himself — a universe where he became Prowler, instead of Spider-Man. Per the official synopsis: With his father’s life at stake, Miles has to find his way home and fight to change a future he refuses to believe is already written. Nicholas Hoult as Lex Luthor in James Gunn s Superman sequel Man of Tomorrow (Credit: DC Studios) Man of Tomorrow DC Studios heads James Gunn and Peter Safran may have been replaced earlier this year , sending the future sl
-
-### Every Marvel Movie and Show Confirmed for 2027
-Wed, 30 Dec 2026 18:00:00 +0000 — https://www.thewrap.com/creative-content/what-to-watch/2027-marvel-movies-shows-calendar/
-
-This year was a big one for Marvel Studios , as it raced toward the culmination of the Multiverse Saga with Avengers: Doomsday. Now, what comes next? Well, not a whole lot. Doomsday was the first half of a 2-part story, set to be concluded at the end of 2027 with Avengers: Secret Wars. That doesn t mean the studio has no new releases next year, it just means there are far fewer. For the most part, fans will be able to catch mostly animated options, with a stray live-action offering in the Spring on the TV side of things. Here are all the Marvel movies and shows that are slated for 2027. Marvel Studios Your Friendly Neighborhood Spider-Man (Season 2) Marvel s animated Spider-Man series returns for its next round on Jan. 13, kicking off the year for the studio. This season, per the official synopsis, Spider-Man swings into Sophomore year as sinister forces gather, including an evil alien symbiote! But Peter is not alone as Lonnie, Harry, Nico, and Gwen Stacy are each thrust into their own transformations – testing loyalties and forging new destinies. With the line between hero and villain never thinner, Spider-Man’s greatest battle will be for his soul and the fate of everyone he cares about. Yes, we re getting Venom this season, and it should be awesome. The Water Webs arc on Spidey and His Amazing Friends (Disney Jr.) Marvel’s Spidey and his Amazing Friends For the exceptionally young Marvel fans, Spidey and his Amazing Friends returns for a new season on Jan. 29. This will m
-
-### Joyce Carol Oates Apologizes for Calling Seth Rogen ‘Thoroughly Unattractive’ After Backlash From His Mother
-Wed, 30 Dec 2026 17:52:30 +0000 — https://www.thewrap.com/creative-content/movies/joyce-carol-oates-seth-rogen-apology/
-
-Joyce Carol Oates formally apologized Wednesday for her criticisms of Seth Rogen s looks after the actor s mother called out the writer on social media. In a post on Monday, Oates offered her opinion on The Invite, lamenting that Olivia Wilde s character was married to Rogen s, who is thoroughly unattractive. Her sentiments drew harsh criticism, including from Rogen s mother, who noted that her son is married to a beautiful woman, before calling Oates not a very nice person. All my women friends who are mothers have sided with Seth Rogen s mother on this issue, Oates wrote in a follow-up post on Wednesday. You do not, you just do not say anything critical about a mother s son, & I am genuinely sorry for that; hoping to be forgiven explaining again feebly that it was a film performance I d commented on, not an actual person; a role in the film The Invite.' Representatives for Rogen did not respond to TheWrap’s request for comment. It appears that Oates did not initially realize that it was Rogen s mother replying to her online, noting that she thought it was a random tweet from someone who didn t understand that criticizing films as art or craft is not like criticizing one s neighbors or relatives. But, upon realizing that it was indeed Rogen s mother, Oates issued a formal retraction. But led now to add that indeed Seth Rogen s performance was powerful, wholly credible; the actor took considerable risks, including cringe-worthy physical comedy; & succeeded in getting under th
-
-### The 15 Best Movie Scenes of 2026
-Wed, 30 Dec 2026 17:30:00 +0000 — https://www.thewrap.com/creative-content/what-to-watch/best-2026-movie-scenes/
-
-It was another memorable year at the movies. For every low-budget breakout hit like Backrooms and Obsession, 2026 also delivered high-concept, well-executed blockbusters like The Odyssey and Godzilla Minus Zero. Looking back on it all, it s no wonder why one s list of the best movies released this year could end up looking completely different from that of the person sitting next to them. It was a year that gave us the sirens of Greek myth, the return of Once Upon a Time in Hollywood anti-hero Cliff Booth (Brad Pitt), a gonzo big-screen reimagining of Raccoon City and a talking alien rock spider. And that is to say nothing, either, of the year s animated offerings. With all of that in mind, here are the 15 best movie scenes of 2026. “The Debut” (Credit: A24) Rent’s Due, The Debut There is a very clear point-of-no-return in writer-director Jesse Eisenberg s brilliant community theater dramedy, The Debut, and it is when sheepish housewife Mona Friedman (Julianne Moore) is ordered to stay late with her tyrannical director, Jerry Blankenbuehler (Paul Giamatti). Standing alone on a stage lit only by a harsh white spotlight, Jerry commands Mona to try to actually act by reciting her character s one, recurring line, Rent s due!, over and over and over again. What begins as a simple acting exercise becomes a demolition of all of Mona s many, timid housewife walls. Jerry forces her to imagine all the worst possible outcomes if her character does not get her tenants rent, and Mona s im
-
 ## Collider
 
-### James Cameron’s ‘Titanic’ Is No Longer a Top 10 Box Office Hit Thanks to ‘Avengers: Doomsday’
-Wed, 30 Dec 2026 20:24:02 GMT — https://collider.com/avengers-doomsday-overtakes-titanic-infinity-war-domestic-box-office/
+### The 10 Greatest Mystery Books of the Last 100 Years, Ranked
+Thu, 31 Dec 2026 12:43:19 GMT — https://collider.com/best-mystery-books-last-100-years-ranked/
 
-It took an iceberg to sink the RMS Titanic in 1912, but it took Robert Downey Jr. to sink it at the domestic box office more than a century later. Nearly three decades after Leonardo DiCaprio and Kate Winslet broke the hearts of moviegoers around the world, James Cameron 's beloved romantic disaster epic has suffered a rare box office defeat. To add insult to injury, another one of the filmmaker's highest-grossing movies is next on the chopping block .
+Try to pick the greatest mystery novels . Give yourself 10 slots. Confine yourself to the 1920s and 1930s. Venture not past the United Kingdom. And even then you’d have Sophie’s Choice -level decisions on which books to cut. There’s a reason that period was the Golden Age of mystery fiction, but limiting yourself to that narrow time, that small a spot on the globe, means you’re missing out on some of the best the genre has to offer.
 
-### 3 Best Fantasy Audiobooks To Listen to Right Now
-Wed, 30 Dec 2026 20:20:19 GMT — https://collider.com/best-fantasy-audiobooks-listen-now-december-2026/
+### Henry Cavill’s (Very) R-Rated Thriller Officially Named One of the Biggest Streaming Hits of the Year
+Thu, 31 Dec 2026 12:30:19 GMT — https://collider.com/henry-cavill-biggest-streaming-hit-night-hunter/
 
-Audiobooks are one of the best ways to experience your favorite stories. After all, while there's an undeniable magic to reading a book on the page, audiobooks provide deeper, more immersive and captivating alternatives that make you feel directly in the action. Not to mention, they're extremely convenient for those whose lifestyles don't always lend themselves to sitting down and opening a book.
+Henry Cavill will go down in history as the most memorable Superman of the modern era, having portrayed the superhero in the DCEU for nearly a decade, beginning with Man of Steel in 2013. During that period, he was involved in multiple other successful projects across film and television, most notably playing Sherlock Holmes in the Netflix detective film series Enola Holmes as well as Geralt of Rivia in The Witcher before Liam Hemsworth took over the role .
 
-### HBO’s ‘Harry Potter’ Officially Beats ‘Heated Rivalry’ With an All-Time Streaming Record
-Wed, 30 Dec 2026 19:58:56 GMT — https://collider.com/hbo-harry-potter-streaming-success-crave-canada-december-2026/
+### The 20 Best TV Shows of the 21st Century, Ranked
+Thu, 31 Dec 2026 12:23:18 GMT — https://collider.com/best-tv-shows-21st-century-ranked/
 
-Move over, Shane Hollander and Ilya Rozanov. There's a new literary adaptation winning over Canadian audiences , though its leading man will be trading in the hockey stick for a broomstick. Just over a year after Hudson Williams and Connor Storrie brought Rachel Reid 's beloved hockey players to life in Heated Rivalry , another pair of fictional sports rivals has arrived on the small screen in the form of Harry Potter and Draco Malfoy.
+To some, it may sound like a hyperbole, but it seems to be living in a television heyday. While the 20th century established the formula for the media we consume, the 21st century took the baton and dashed. A major part of that is the evolution of television through the age of the streamer. Television is no longer solely on network or premium cable; the subscription model has risen to the forefront. The 21st century has been a powerhouse era for television because ambitious, serialized storytelling, big-budget production values, streaming and digital distribution, and genre variety have all converged at once.
 
-### New Star Trek Movie Will Not Replace Captain Kirk or Spock
-Wed, 30 Dec 2026 19:12:57 GMT — https://collider.com/star-trek-reboot-movie-cast-plot-details/
+### The 10 Best Dave Grohl Songs of All Time, Ranked
+Thu, 31 Dec 2026 12:20:18 GMT — https://collider.com/best-dave-grohl-songs-ranked/
 
-2026 was a tumultuous year for the Star Trek franchise, with series cancellations, the departure of a creative head, and a corporate mega-merger looming over everything like V'Ger. But as 2027 dawns, we're getting some new information about Trek 's next big-screen adventure. The franchise has been in silver screen drydock for over a decade at this point.
+Being part of one legendary rock band is an almighty achievement. Being part of two? Even better. Just look at Corey Taylor , the frontman of both Slipknot and Stone Sour , or the late Chris Cornell , who fronted Soundgarden before joining Audioslave . What about three? Almost unheard of, but Eric Clapton managed it, playing in Cream , Blind Faith , and Derek and the Dominos .
 
-### 8 Years Later, Emma Stone’s Fantastic Sci-Fi Netflix Miniseries Still Deserves a Second Look
-Wed, 30 Dec 2026 19:11:18 GMT — https://collider.com/emma-stone-maniac-netflix-sci-fi-miniseries-overlooked/
+### Jason Statham Officially Has 2 (Very) R-Rated Thrillers Dominating Streaming at Once
+Thu, 31 Dec 2026 12:00:19 GMT — https://collider.com/jason-statham-streaming-success-shelter-mutiny/
 
-With so much content streaming today, it's hard to keep track of everything each service offers — but if you go beyond the algorithm, you'll find real treasure. It's baffling that Netflix's 2018 miniseries Maniac has flown somewhat under the radar, considering what it has to offer . The cast is led by two Hollywood powerhouses, Emma Stone and Jonah Hill , and the series combines a deeply relatable premise and an always-important subject with a creative, imaginative setting. Despite all that, it still isn't as widely known and loved as it deserves to be . Maniac is a criminally underrated sci-fi gem that you should definitely sit down and watch if you haven't already.
+It doesn't matter if major new releases like HBO's Harry Potter and Netflix's The Further Mis-Adventures of Cliff Booth are on offer; nothing gets between a Jason Statham fan and a rewatch of their favorite star's movies . Statham showed his hold on audiences this past weekend, with two of his most recent films finding prime spots on domestic streaming charts. Incidentally, both movies underperformed in their theatrical runs, cutting Statham's box-office hot streak short. He will almost definitely bounce back this January with The Beekeeper 2 .
 
-### Johnny Depp Officially Eyes Potential ‘Pirates of the Caribbean 6’ Return
-Wed, 30 Dec 2026 19:03:34 GMT — https://collider.com/pirates-of-the-caribbean-6-johnny-depp-jack-sparrow-return-casting-talks/
+### Every ‘SVU’ Season, Ranked
+Thu, 31 Dec 2026 11:53:19 GMT — https://collider.com/law-and-order-svu-every-season-ranked/
 
-When Orlando Bloom 's Will Turner took over the captaincy of the Flying Dutchman at the end of Pirates of the Caribbean: At World's End , part of the deal was that he'd only be allowed to set foot on dry land once every ten years. Come May, that'll be more frequently than Johnny Depp has appeared in a Pirates of the Caribbean movie. Thankfully, it looks as though Captain Jack Sparrow might finally be getting his beloved Black Pearl back . How long he'll get to keep her is another matter entirely.
+Law & Order: Special Victims Unit has been the definition of a superb crime drama since 1999. Captain Olivia Benson ( Mariska Hargitay ) has been a hero amongst women since the show's first season, and her partnership with Detective Elliot Stabler ( Christopher Meloni ) is one of the best on TV. The NBC show has been on for 28 seasons and counting, and it's shown no signs of stopping anytime soon.
 
-### Austin Powers Will Return in 2027 With a (Very) R-Rated Twist
-Wed, 30 Dec 2026 18:49:52 GMT — https://collider.com/lookalike-trailer-austin-powers/
+### The 15 Greatest Romance Thriller Movies of All Time, Ranked
+Thu, 31 Dec 2026 11:42:19 GMT — https://collider.com/romance-thriller-movies-ranked/
 
-Here's a thoroughly unpleasant thought for those of you who went to see Austin Powers: International Man of Mystery in theaters. Remember how long Austin spent having himself cryogenically frozen while he waited for Dr. Evil to come back? Thirty years, from 1967 to 1997. Well, had somebody popped Mike Myers back in the freezer the night the movie opened, he'd be due out in May. And that's the second scariest thing you're going to read about Austin Powers today.
+The romance and thriller genres are both intriguing in their own right. When their elements are combined, they create some of the most captivating movies, such as Alfred Hitchcock 's timeless classic, Vertigo . Typically, these films revolve around a couple, though the thriller aspects often take center stage rather than the romance itself.
 
-### Every 'Harry Potter' Movie, Ranked by How Easy It Is to Rewatch
-Wed, 30 Dec 2026 18:41:19 GMT — https://collider.com/rewatchable-harry-potter-movies-ranked/
+### Alan Ritchson Officially Has 3 Hits on the Streaming Charts at Once
+Thu, 31 Dec 2026 11:30:19 GMT — https://collider.com/alan-ritchson-streaming-success-reacher-runner-man-with-the-bag/
 
-The Harry Potter series is still a beloved part of millennial culture. Despite the astounding failure of the Fantastic Beasts franchise, the Potter films are still highly regarded and celebrated, mainly thanks to their engrossing quality, high production values and cast performances.
+2026 was a thrilling year for movies and television, with multiple box office records broken and franchise ratings reaching new highs. For movies, Spider-Man: Brand New Day and Avengers: Doomsday achieved record-breaking openings and domestic milestones, while Michael became the highest-grossing biopic in history. On the small screen, familiar franchises were all the rage, as Yellowstone spin-offs Marshals and Dutton Ranch and the Game of Thrones prequel A Knight of the Seven Kingdoms drew huge audiences alongside returning favorites like The Pitt and High Potential .
 
-### Channing Tatum’s Gambit Will Be Recast for the MCU’s X-Men Reboot
-Wed, 30 Dec 2026 17:59:56 GMT — https://collider.com/mcu-x-men-reboot-gambit-confirmed-channing-tatum-recast/
+### 5 Near-Perfect Western Novels for ‘Yellowstone’ Fans
+Thu, 31 Dec 2026 11:24:19 GMT — https://collider.com/best-near-perfect-western-novels-for-yellowstone-fans/
 
-2026 has been a huge year for Marvel fans, who have watched their childhood favorite franchise add over $4 billion to its box office total and counting. The first Marvel movie to take the world by storm in theaters earlier this year was Spider-Man: Brand New Day , the fourth solo Spider-Man film starring Tom Holland . Marvel also brought in veterans such as Mark Ruffalo and Jon Bernthal to play Hulk and Punisher in the film, in addition to introducing Sadie Sink to the world as the next Jean Grey. Right now, the Marvel movie dominating the box office is Avengers: Doomsday , which is the lowest-rated movie in MCU history on Rotten Tomatoes. This hasn’t stopped it from collecting over $1.5 billion globally, though, as it pushes towards $2 billion moving into its third weekend in theaters.
+Yellowstone is a big show in terms of its popularity, and then at this point in time, it’s also large in the sense that it’s spread out and grown in a bunch of different directions over a fair few years now. To not get bogged down too much, because this ranking is about books, for the most part, Yellowstone was created by Taylor Sheridan and John Linson , and it began in the late 2010s and ended in 2024, with there being five seasons of the neo-Western series that was also a family drama, in a way. Kevin Costner was probably the big draw early on, because he’s always been a recognizable face, and he’s had relative success within the Western genre over the decades, but Yellowstone is a whole lot more than “just” that Kevin Costner Western show nowadays.
 
-### 6 Sci-Fi Trilogies Where Every Book Is a Masterpiece
-Wed, 30 Dec 2026 17:34:19 GMT — https://collider.com/sci-fi-trilogies-every-book-a-masterpiece/
+### The 8 Best Apple TV Crime Thrillers of All Time, Ranked
+Thu, 31 Dec 2026 11:04:18 GMT — https://collider.com/best-apple-tv-crime-thriller-shows-all-time-ranked/
 
-Born in the early 19th century, science fiction is a genre that has evolved quite dramatically over the last 200 years. Because it's such a wonderfully imaginative and naturally entertaining genre, and because it's so capable of reflecting the problems of the real world with its hypothetical futuristic worlds, it's one of the most timeless genres in the modern history of literature. While there are several exceptional sci-fi book trilogies from throughout history which helped redefine the genre, there are only a handful whose every installment is a near-undisputed masterpiece .
+A detective can spend months investigating a murder, gathering evidence, interviewing witnesses, and building a case that appears almost impossible to challenge. Then one person makes an unexpected confession, and suddenly every reassuring detail becomes suspicious. That's the peculiar cruelty of a great crime thriller. The closer its characters get to understanding what happened, the more dangerous their discoveries become. Sometimes the truth is sitting in plain sight, protected by people who have far more to lose than the detective pursuing them.
 

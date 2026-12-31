@@ -1,6 +1,16 @@
-# Tech — harvested 2026-12-30T20:26:09.701Z
+# Tech — harvested 2026-12-31T12:43:21.970Z
 
 ## Ars Technica
+
+### The best cars Ars Technica drove in 2026
+Thu, 31 Dec 2026 12:00:03 +0000 — https://arstechnica.com/cars/2026/12/the-best-cars-ars-technica-drove-in-2026/
+
+Well, folks, that’s once more around the sun as we move into the middle quarter of the 21st century. I don’t know if I’d describe 2026 as a banner year for the automobile, at least not here in the US. Domestic automakers continue to chase cheap returns from big, inefficient trucks and SUVs. And the various measures taken by the Trump administration to hobble electric vehicle adoption have largely worked, with EV market share yet to return to where it was at the start of 2024. By the numbers That said, we drove quite a few new EVs this year, and plenty are on the affordable end of the spectrum. More than half of the 46 cars we either reviewed or first drove in 2026 were battery EVs—24 in total. Nine were hybrids, five of them plug-ins. And the remaining 13 used only internal combustion, sometimes with a 48 V mild hybrid. There was less variety when it came to body style, with 29 SUVs and crossovers. Sedans were even outnumbered by coupes, seven to nine. But we did get to drive at least one wagon. Read full article Comments ]]>
+
+### Do drummers face higher death risk? An analysis of the Spinal Tap curse
+Wed, 30 Dec 2026 21:07:58 +0000 — https://arstechnica.com/science/2026/12/do-drummers-face-higher-death-risk-an-analysis-of-the-spinal-tap-curse/
+
+We are staunch This is Spinal Tap fans here at Ars Technica, so naturally we are familiar with the band's infamous "drummer curse." One of Spinal Tap's drummers perished in a "bizarre gardening accident"; another choked on vomit, and not necessarily his own; a third burst into flames mid-concert during a jazz and blues festival, leaving just "a green globule" behind; and a fourth blew up onstage in the film's final concert scene. But does the Grim Reaper really single out heavy metal drummers more than other band members? Inquiring minds need to know—like the inquiring minds of Keith Pennington (Metropolitan State University) and Leo Schmallenbach (University of Mannheim), authors of a new study published in the Christmas issue of the British Medical Journal. Christmas is traditionally a time for the journal to indulge in the holiday spirit by running several tongue-in-cheek satirical scientific "papers." This year's crop covers such topics as statistical issues with Santa's classification of children into "naughty" and "nice"; possible concussions suffered by Home Alone 's "wet bandits," Harry and Marv; the efficacy of video game health potions ; and why the Roman use of electrical eels to cure headaches would be unlikely to receive regulatory approval today. (Though given our secretary of Health and Human Services in 2026 , my money would be on the eels getting fast-tracked the process.) Read full article Comments ]]>
 
 ### The Trump Administration doesn t have a science policy; it has four
 Wed, 30 Dec 2026 20:12:33 +0000 — https://arstechnica.com/science/2026/12/the-trump-administration-doesnt-have-a-science-policy-it-has-four/
@@ -32,17 +42,22 @@ Tue, 29 Dec 2026 13:00:18 +0000 — https://arstechnica.com/health/2026/12/a-loo
 
 It's been a tumultuous year for health in the US, with the news often feeling consumed by the realities of having an anti-vaccine activist with no medical or scientific background as the country's top health official. The year began with the US officially withdrawing from the World Health Organization. Although the Trump administration had effectively severed ties by then, it was still a dark milestone. The US has increasingly isolated itself from global health and withdrawn lifesaving aid around the world. Infectious threats, meanwhile, continue to disregard trifling borders and politics. As the year progressed, anti-science and anti-vaccine forces only seemed to escalate as the Trump administration and Health Secretary Robert F. Kennedy Jr. continued to dismantle and thwart the government's public health, research, and medical capabilities. Still, despite slashed funding and political interference, biomedical researchers trudged on, producing advances that offer hope and a sense of normalcy. Read full article Comments ]]>
 
-### Film Technica: Our top picks for the best films of 2026
-Tue, 29 Dec 2026 12:00:15 +0000 — https://arstechnica.com/culture/2026/12/film-technica-our-top-picks-for-the-best-films-of-2026/
-
-Editor’s note: Although we’ve done our best to avoid spoiling anything too major, please note this list does include a few specific references that some might consider spoiler-y. Cinephiles have a lot of genres to choose from in our list of the best films of 2026: comedy, drama, rom-com, biopic, documentary, superhero blockbuster, sci-fi, dystopian satire, animated fantasy, historical epic, and a generous serving of horror. The entities that produced the films are equally diverse. Sure, heavy-hitter studios Sony, Warner Bros., and Universal each have two entries, as does Amazon MGM Studios, while Netflix snagged one entry for good measure. But if there's a noticeable trend in this year's list, it's the dominance of smaller, independent production companies—especially A24, which got four entries. Read full article Comments ]]>
-
-### Trump s attempts to prop up coal aren t working
-Mon, 28 Dec 2026 21:06:04 +0000 — https://arstechnica.com/science/2026/12/trumps-attempts-to-prop-up-coal-arent-working/
-
-Last week, the US Energy Information Administration released its latest report on the state of the US power grid. The report is based on data that runs through October 2026, and so should provide a pretty clear picture of what the year as a whole looked like. The data show a strong growth in demand, with power use up three percent compared to the same period a year before. The added demand is being met by a mix of generating sources—though despite the Trump administration's promises, coal use is down by over six percent, dropping it to just 15 percent of the overall generation. (You can always find the most recent month's data, along with links to past months, at the EIA website .) If you look at the fraction of the grid derived from each source of power, then not a lot has changed compared to the same period a year before. Natural gas, nuclear, hydro, and wind were all within a fraction of a percent of where they were the year prior, with any apparent differences due rounding to the nearest integer. The exceptions are solar, which is up over a percent, and coal, which is down by 1.5 percent. Read full article Comments ]]>
-
 ## The Verge
+
+### 2026’s biggest power play
+2026-12-31T07:00:00-05:00 — https://www.theverge.com/report/1057753/ai-tech-data-center-influence-energy-electricity-grids
+
+At the start of the year, Meta's new AI data center in rural Louisiana was expected to consume triple the amount of electricity annually that the City of New Orleans uses. Local utility Entergy intended to build three new gas plants to meet the energy demands of the $27 billion project. These plans were more than enough to trigger fears about how additional demand might raise electricity bills, on top of construction interrupting the quiet lives of families who had lived and farmed there for generations. "We're very nervous," one nearby resident told The Verge in February . "We can't imagine the changes that are coming." They spoke too soon … Read the full story at The Verge. ]]>
+
+### Mercedes-AMG GT 55 sounds like a V8, shifts like a supercar, and burns zero gas
+2026-12-31T07:00:00-05:00 — https://www.theverge.com/transportation/1062000/mercedes-amg-gt-55-sounds-like-a-v8-shifts-like-a-supercar-and-burns-zero-gas
+
+At Formula 1's Circuit of the Americas track in Austin, Texas, the 2027 Mercedes-AMG GT 55 4-Door Coupe throbs with the unmistakable menace of AMG's famous 4.0-liter V8. Dialed into its rear-wheel-drive Drift Mode, the Mercedes launches from a start line, laying down stripes of spent rubber like it's auditioning for a role in Grand Theft Auto VI . Tossed rudely into a corner, a throttle squeeze sends the Benz into a sideways slide, smoke pouring from its rear tires, the animal howl of a V8 resounding across the track. Moving from a handling course to the sprawling F1 circuit, I paddle through gearshifts, watching a digital tachometer ascend … Read the full story at The Verge. ]]>
+
+### The EPA won’t pull the plug on its online archive just yet
+2026-12-30T17:59:07-05:00 — https://www.theverge.com/policy/1063798/epa-web-archive-delay
+
+The seal of the Environmental Protection Agency (EPA) outside the agencys headquarters in Washington, DC, US, on Tuesday, Feb. 18, 2025. | Photo: Getty Images After initially setting a December 31st deadline to shutter its searchable web archive , the Environmental Protection Agency (EPA) now says it's going to keep the repository of tens of thousands of historical records alive for now. Dozens of health and environmental groups opposed plans to retire the archive , which scientists and advocates rely on to track down the EPA's history of research and policies going back to the 1990s. As the Trump administration has worked to roll back environmental protections , it has also attempted to take down information from federal websites about climate change and public health disparities stemming from ind … Read the full story at The Verge. ]]>
 
 ### Trump signs ban on prediction market gambling involving war and death
 2026-12-30T13:25:25-05:00 — https://www.theverge.com/news/1063637/death-bets-prediction-market-law
@@ -79,22 +94,32 @@ Neoclouds, the companies that buy Nvidia chips and rent the compute to companies
 
 After making its debut on the Pixel 10 last year , Google is now scrapping the Camera Coach feature that's designed to help you take better photos. In an email sent to Pixel users, Google says Camera Coach will be automatically removed from the Camera app on Pixel 10 and Pixel 11 devices on January 31st, 2027. It's the second AI-powered Pixel 10 launch feature to be pulled, following the removal of Daily Hub in September last year , which recommended online content and compiled information around daily weather and your calendar events. While Google withdrew Daily Hub to "enhance its performance," it makes no mention in its email as to why Cam … Read the full story at The Verge. ]]>
 
-### Trump’s strikes on Cuba put key energy shipping routes at risk
-2026-12-29T18:24:45-05:00 — https://www.theverge.com/news/1063453/cuba-us-strikes-energy-gas-shipping-costs
-
-Storage tanks stand in the evening sun at the Golden Pass LNG Terminal in Sabine Pass, TX, on Thursday, April 14, 2022. | Photo: Getty Images The Trump administration's attacks on Cuban military facilities this week suddenly thrust the security of major oil and gas shipping lanes into question. The US is the world's biggest exporter of liquefied natural gas (LNG) used for electricity and heating, and nearly all of it leaves from the Gulf Coast and passes near Cuba. The White House has tried to frame its strikes on Cuba as necessary for "securing the Western Hemisphere" - including the Straits of Florida and Yucat&aacute;n Channel through which 94 percent of LNG pass, according to a map it posted on X Monday. But the safety of those shipping routes didn't become a tangible concern until … Read the full story at The Verge. ]]>
-
-### Meta’s AI chief called humans ‘stupid’ and predicted a post-AI society where humans don’t work
-2026-12-29T17:44:41-05:00 — https://www.theverge.com/ai-artificial-intelligence/1063402/meta-ai-alexandr-wang-recording
-
-Alexandr Wang, chief AI officer of Meta, speaks at the Bloomberg Tech conference in San Francisco on June 4th, 2026. | Photo: Bloomberg via Getty Images Alexandr Wang, Meta's 29-year-old AI chief, told a room of startup founders at a private event this year that the AI his company and others are developing would "obviously" outrun their capabilities at some point, reports The New York Times . In a recording obtained by the paper, he said, "We're such retards. Humans are so stupid. AI is definitely going to be better at building businesses than humans." The quotes have a different tone from the way Meta and Mark Zuckerberg have preferred to portray its AI goals in public . Recently, Zuckerberg wrote about entrepreneurship , for example , saying in his manifesto that "everyone will have powerful … Read the full story at The Verge. ]]>
-
-### The Beats Powerbeats Pro 2 are $80 off, marking a new low price
-2026-12-29T11:30:00-05:00 — https://www.theverge.com/gadgets/1063007/beats-powerbeats-pro-2-google-nest-thermostat-deal-sale
-
-If getting more exercise is on your list of New Year’s resolutions, some of our favorite fitness earbuds, the Beats Powerbeats Pro 2 , have dropped to a new low price. Now through December 31st, you can buy the black-and-gray model for $169.99 ($80 off) at Best Buy . Other colors are also on sale for $10 more at Amazon , Best Buy , and Target , matching their Black Friday price. Beats Powerbeats Pro 2 Where to Buy: $249 $179.95 at Amazon $249 $169.99 at Best Buy $249.99 $179.99 at Target Unlike most wireless earbuds, the Powerbeats Pro 2 can pull double duty as a fitness tracker of sorts. Their built-in heart rate sensors let you monitor your heart rate using apps like Peloton, Runna, Open, and Nike Run Club, while Apple Fitness Plus subscribers can also track estimated calories burned. Apple’s latest AirPods Pro offer similar functionality, but the Beats are more platform-agnostic, with support for quick pairing and customizable controls on Android as well as Apple-specific perks like hands-free Siri, Find My support, and automatic device switching. The earbuds are comfortable and secure, too. In her review, my colleague Victoria Song found their flexible ear hooks comfortable even when wearing glasses, and the buds stayed put during runs and burpees alike. They also come with five ear tip sizes, offer IPX4 sweat and water resistance, and feature physical controls that are easy to operate with sweaty hands. As for sound, the Pro 2 deliver thumping bass, and Song credited the
-
 ## Tom's Hardware
+
+### Silver smuggling seizures surge 7X in Hong Kong — semiconductor and electronics industries drive demand for precious metal
+Thu, 31 Dec 2026 12:40:00 +0000 — https://www.tomshardware.com/tech-industry/semiconductors/silver-smuggling-seizures-surge-7x-in-hong-kong-semiconductor-and-electronics-industries-drive-demand-for-precious-metal
+
+Hong Kong Customs confiscated more than seven times as much smuggled silver in the first nine months of 2026 as in the whole of 2025, reports the South China Morning Post. The main reason behind the apparent surge in illicit silver trade is reportedly not the considerable increase in the price of the precious metal, but rather strong demand from the semiconductor and electronics industries. Hong Kong's Customs and Excise Department seized 875 kilograms of silver worth HK$ 20 million ($2.6 million) between January and September 2026, up from 120 kilograms worth HK$ 1.5 million ($192,000) during all of 2025. The authorities recorded eight cases of suspected illicit silver exports and one case of illegal imports in the first nine months of the year, compared with just one export case last year. Most of the smuggled silver that passes through Hong Kong is believed to be destined for other markets, the report claims . While silver is hardly a widely used material in front-end semiconductor production, the precious metal has numerous applications in semiconductor assembly due to its excellent electrical and thermal conductivity. In particular, the semiconductor industry uses silver-filled adhesives for die attachment, silver-plated leadframes, silver-alloy bonding wires, and silver-containing solders. Meanwhile, sintered silver die attachment is particularly attractive for high-power GaN or SiC semiconductor devices due to its ability to withstand high operating temperatures. Beyon
+
+### Software engineer cracks Nintendo Switch 2 dock check with GPT-6.3 Astra and Gemini Neon — 1,907-byte patch turns Baseus USB-C hub into a 4K 60Hz HDR dock
+Thu, 31 Dec 2026 12:20:00 +0000 — https://www.tomshardware.com/video-games/nintendo/software-engineer-cracks-nintendo-switch-2-dock-check-with-gpt-6-3-astra-and-gemini-neon-1-907-byte-patch-turns-baseus-usb-c-hub-into-a-4k-60hz-hdr-dock
+
+Gabriel de Rezende Gonçalves, a software engineer in Brazil experimenting with reverse engineering, used AI models GPT-6.3 Astra and Gemini Neon to rewrite part of a Baseus USB-C hub’s firmware , allowing it to work as a Nintendo Switch 2 dock. The patched hub runs at 4K 60Hz with HDR and sound, has wired Ethernet, and works with a USB keyboard, all while simultaneously charging. The video chip needed no changes, unlike a previous hub mod , and the device still works as an ordinary hub with a Windows laptop without any reflashing needed. Out of the box, the Baseus hub can charge the Switch 2, but nothing displays on the TV. This is because, before it sends video, the console communicates with Nintendo’s own messages via USB-C, and a typical hub doesn’t know what to say. The patch “teaches” the hub the correct replies, like a secret password, and it mimics the official dock’s identity. The changes go into the VL103 chip, which handles power and the connection messages, and the approach is carried over from hobbyist mkopec’s earlier work on a Cable Matters hub, this time at 1,907 bytes of code rather than about 540, with extra power, sleep, and timing fixes included. The original hack code has since been published. (Image credit: Gabriel de Rezende Gonçalves) Gonçalves told Tom’s Hardware by email that he owns no oscilloscope, logic analyzer, or USB-PD analyzer, the last being a tool that records what a dock and console say to each other. Instead, he used AI “extensively”: Open
+
+### Micron swaps eight-year-old 2TB SATA SSD for a 4TB PCIe 5.0 Crucial T710 worth $794 — customer endures 57-day RMA ordeal and contacts regulators to get warranty honored
+Thu, 31 Dec 2026 12:00:00 +0000 — https://www.tomshardware.com/pc-components/storage/micron-swaps-eight-year-old-2tb-sata-ssd-for-a-4tb-pcie-5-0-crucial-t710-worth-usd794-customer-endures-57-day-rma-ordeal-and-contacts-regulators-to-get-warranty-honored
+
+Amid the ongoing AI-driven silicon shortages, there's no end to stories about customers who have had to fight tooth and nail to get their malfunctioning gear replaced. Sometimes, even major players need serious encouragement to finally follow through on a replacement, and in this case, a persistent customer got their eight-year-old 2TB SATA SSD replaced with a current-gen 4TB PCIe 5.0 SSD. That was the experience of a German Tom's Hardware reader named Hans (not his real name) who recently suffered a two-month-long ordeal to get his SSD replaced under warranty. Hans shared his story, emails, and tracking receipts with us. It all started when he began an RMA process for his Crucial MX500 2TB drive, a 2.5" SATA 6Gbps SSD that debuted back in 2018. He proceeded to send it to Hungary to Micron's warranty services department, and it arrived there on Nov. 2, 2026. To its initial credit, Micron offered Hans a substantial upgrade over his MX500 in the form of a Crucial P510 2 TB NVMe drive, a simple yet speedy affair with PCIe 5.0 support and sequential speeds up to 11,000 MB/s for reads and 9,500 MB/s for writes. Not one to look a gift horse in the mouth, Hans accepted and waited. Then he waited some more. After 43 days on hold, or 23 days past the expected 20-day timeframe for replacement, he had neither his new drive nor a timeline for its arrival. During that period, Micron repeatedly assured him that his case was being handled with the highest priority—possibly leaving one to wo
+
+### Streamer stages all 29,440 words of Hamlet inside an unmodified 40KB Super Mario Bros. cartridge — ACE glitch feeds audio and visuals through controller ports at 15,700 checks per second
+Thu, 31 Dec 2026 11:30:00 +0000 — https://www.tomshardware.com/video-games/retro-gaming/streamer-stages-all-29-440-words-of-hamlet-inside-an-unmodified-40kb-super-mario-bros-cartridge-ace-glitch-feeds-audio-and-visuals-through-controller-ports-at-15-700-checks-per-second
+
+A streamer, going by the name Lazy Chill Zone, has made the 1985 NES classic Super Mario Bros. perform all five acts of Shakespeare’s Hamlet , with Mario in the title role, over 2 hours and 41 minutes. The game wasn’t modified: the pictures, subtitles, and voices all went in as controller inputs, 150,646,311 pairs of them, one for each controller. The post claims it works on original hardware, although it was presented through an emulator. To get things started, a known World 1-2 glitch, turned into an exploit by software engineer Mikola Lysenko and published on Christmas Day, lets you run your own code, known as arbitrary code execution (ACE). Lysenko says showing it off got people to “vibe code ACE demos,” although he takes no responsibility for them. The glitch is enabled by using the correct moves at the right time to scramble the game’s memory, until the console begins to treat button presses as program code. Hobbyists have already used this to put Doom and small neural networks inside the game, and it's a common exploit among several retro titles (such as Ocarina of Time ). I made Super Mario Bros. perform ALL of Hamlet.5 acts. 29,440 words. 2 hours, 41 minutes.Even the voices come through the controller ports. It took 150,646,311 pairs of controller inputs. Works on OG hardware unmodded. Theoretically doable in the 80s. pic.twitter.com/OGD3p1usYV December 29, 2026 Here, the first inputs load a tiny player program into the NES’s 2KB of memory. From that moment onward, t
+
+### Elon Musk's SpaceX reveals 605-satellite Lunarlink constellation to bring high-speed internet to the Moon — lunar satellite constellation would connect to Starlink using optical links
+Thu, 31 Dec 2026 11:00:00 +0000 — https://www.tomshardware.com/tech-industry/space/elon-musks-spacex-reveals-605-satellite-lunarlink-constellation-to-bring-high-speed-internet-to-the-moon-lunar-satellite-constellation-would-connect-to-starlink-using-optical-links
+
+Elon Musk has long wanted humanity to become an interplanetary species, and he’s taking another step towards that goal with his proposed Lunarlink satellite network. According to a SpaceX FCC filing , the company plans to put a total of 605 new satellites into space to “provide high-speed connectivity for lunar missions and infrastructure.” The plan would include 288 satellites in circular lunar orbits and 317 more distributed throughout the space between the Earth and the Moon. The proposed Lunarlink system is designed to support government and commercial lunar missions. SpaceX says that it would use radio frequency links for telemetry, tracking, and control (TT&C) and to deliver user service, but it will primarily use optical links to connect the Lunarlink constellation to the Starlink constellation, presumably to allow Earth-bound users to communicate with lunar missions and the lunar surface. Humanity is ready to establish a permanent presence on the Moon, and we're developing Lunarlink to connect with future explorers and self-growing cities.Building on the technologies used by @Starlink to connect millions of people on Earth, Lunarlink will provide the communications backbone between the Earth and the Moon and enable high-speed connectivity anywhere on the lunar surface and in cislunar space. December 29, 2026 SpaceX is already in the process of building the technologies it says are necessary to deploy Lunarlink. The satellites that will be used in this system are expec
 
 ### AI is destroying the UK job market — recruitment firm reports a near 80% drop in jobs for graduates, and programming roles are among the most impacted
 Wed, 30 Dec 2026 18:59:33 +0000 — https://www.tomshardware.com/tech-industry/artificial-intelligence/ai-is-destroying-the-job-market-in-the-uk-a-recruitment-firm-reports-a-near-80-drop-in-jobs-for-graduates-and-programming-roles-are-among-the-most-impacted
@@ -131,32 +156,47 @@ Wed, 30 Dec 2026 15:45:11 +0000 — https://www.tomshardware.com/video-games/han
 
 A handheld gaming enthusiast has developed frame generation software for the ASUS ROG Xbox Ally X using the XDNA 2 NPU built into its AMD Ryzen AI Z2 Extreme APU. Ally FrameGen allows the handheld to achieve smoother gameplay without dramatically increasing power draw. The mod even beats out popular GPU-based frame generation options, managing 10 more FPS in Death Stranding, compared to OptiScaler and Lossless scaling. SDil87’s Reddit post states that they love gaming at 13-17 W on their Xbox Ally X, but wanted smoother gameplay without using more power. They point out that frame generation software using the GPU competes with the game, decreasing native frame rates, while a 50 TOPS XNDA 2 NPU does effectively nothing for most games. Ally FrameGen — NPU-powered Frame Generation for ROG Xbox Ally X from r/XboxAlly SDil87 wanted to take advantage of that NPU, so they built Ally FrameGen, an NPU-based frame-generation overlay — the GPU can chug along as normal, without competing for resources with the frame generation software. It reportedly runs as an overlay with “no DLL swaps or injection,” meaning it won’t modify any game files that could potentially break it or trigger anti-cheat software. Since it runs as an overlay, though, the game must be in Borderless Windowed or Windowed mode. Ally FrameGen supports 2x, 3x, 4x, and adaptive FPS frame generation, but isn’t limited to games, also featuring smooth video playback. On the GitHub repository, the developer says it even works
 
-### AI researcher claims to have ‘completely solved’ the KV cache problem with 10x savings
-Wed, 30 Dec 2026 15:08:53 +0000 — https://www.tomshardware.com/tech-industry/artificial-intelligence/ai-researcher-claims-to-have-completely-solved-the-kv-cache-problem-with-10x-savings-lastkvs-memory-cut-is-conditionally-valid-but-the-post-follows-a-trend-of-hype
-
-Zefan Cai, a University of Wisconsin-Madison researcher, excitedly posted news on Christmas Day: “We’ve completely solved the KV cache problem,” referring to an AI model’s saved notes that inevitably take up more GPU memory as a conversation grows. The work behind the post is LastKV, by nine researchers at UW-Madison and Adobe, and the related paper shows a test of a 3B model’s cache, at 128K tokens, shrinking from 36 GiB to just 3.75 GiB, nearly ten times smaller. The results are valid under the right conditions — although existing models would need some retraining — but responses to the “hype,” amid a trend of similar posts, are mixed. Model designers already find ways to get the KV cache to store far less than the baseline because high-bandwidth memory (HBM), the stacked memory beside an AI GPU, is scarce and expensive. Having a smaller cache, or offloading the cache , means that a model can serve longer sessions or more users on the same core hardware. LastKV is another option, and one that, Cai claims, should work with any model out there. Cai promised to open-source it and followed up on Dec. 30 with new code and models, although the paper, the original code, and earlier weights were already public, some since August. Best Christmas gift:We've completely solved the KV cache problem.10x smaller KV memory (36 → 3.75 GiB at 128K), and better performance.We will open-source it. December 25, 2026 Normally, a model works by reading text through a stack of layers, each layer b
-
-### China's Innosilicon demos shipping DRAM-on-Logic chip with 32 TB/s of bandwidth, matches 16 stacks of HBM4 — mystery client and application kept under wraps
-Wed, 30 Dec 2026 13:20:00 +0000 — https://www.tomshardware.com/pc-components/dram/chinas-innosilicon-demos-shipping-dram-on-logic-chip-with-32-tb-s-of-bandwidth-matches-16-stacks-of-hbm4-mystery-client-and-application-kept-under-wraps
-
-One of the good things about visiting industry events like TSMC's OIP Ecosystem Workshop is to see things that nobody else has seen. And indeed, Innosilicon, a China-based developer of semiconductor IP and various processors, demonstrated what appears to be one of the industry's first commercial implementations of DRAM-on-Logic (DoL) technology at the OIP Ecosystem Workshop in Munich. The processor boasts a rather incredible memory bandwidth of up to 32 TB/s (assuming it is not a typo), or the equivalent of 16 HBM4 memory stacks that operate at 8 GT/s. What Innosilicon demonstrated is a rather large chip, presumably with multiple DRAM devices stacked directly on top of the compute die. The company told us that what it had on display was an actual product, not just a technology demonstration. Yet, for obvious reasons, Innosilicon did not disclose what exactly the processor does or who ordered it. One thing is clear: we are dealing with a processor with formidable compute capabilities that is particularly hungry for memory bandwidth. (Image credit: Innosilicon) One of the intriguing questions about the processor (assuming there is no typo in the specification, as even 3.2 TB/s would have been plenty) is: what does it take to get 32 TB/s of memory bandwidth? Assuming that Innosilicon uses DRAM devices with a rather modest data transfer rate of 2 GT/s, we are looking at a whopping 131,072-bit memory interface. If we double the data transfer rate to 4 GT/s, we are still looking at
-
-### Free tool gives Nvidia RTX 20-series and 16-series cards the Resizable BAR support Nvidia never did — RTX 2070 owner reports 17% higher FPS in Dead Space remake after driver tweaks
-Wed, 30 Dec 2026 13:00:00 +0000 — https://www.tomshardware.com/pc-components/gpus/free-tool-gives-nvidia-rtx-20-series-and-16-series-cards-the-resizable-bar-support-nvidia-never-did-rtx-2070-owner-reports-17-percent-higher-fps-in-dead-space-remake-after-driver-tweaks
-
-Despite its performance benefits in some games, Nvidia never added Resizable BAR support to its GeForce RTX 20- and GTX 16-series (codenamed Turing) graphics cards. Now, a developer who goes by the name Wallsy has released Scorpion’s Rebar, a free tool on GitHub that enables the feature on these legacy models. The tool runs off a bootable USB drive and does not require flashing the motherboard’s firmware or the graphics card’s vBIOS. One GeForce RTX 2070 owner reported a 17% gain in frame rates in the Dead Space remake after also changing Nvidia’s GeForce driver settings. A processor usually sees a graphics card’s memory through a tiny memory address window that's 256MB wide. On a graphics card with 8GB of onboard memory, that represents only 1/32 of the memory at a time, meaning larger transfers have to be broken up and serialized. Resizable BAR resizes that window to match the entire GPU memory address space, so the processor can transport game data to the graphics card without breaking it into small chunks. Some games run faster as a result. Nvidia added Resizable BAR support starting with the GeForce RTX 30-series (codenamed Ampere) graphics cards in 2021, but left out its previous Turing models . Modders got around that hurdle in 2024 with NvStrapsReBar, but it required flashing modified firmware onto the motherboard , and not everyone is comfortable with the risk involved since it could brick hardware if it goes wrong. Scorpion’s Rebar does not require flashing of any k
-
-### Broadcom's upcoming AI chip packages to consume 3,000W
-Wed, 30 Dec 2026 12:40:00 +0000 — https://www.tomshardware.com/pc-components/liquid-cooling/broadcoms-upcoming-ai-chip-packages-to-consume-3-000w-ai-xpus-pack-6-000-mm2-of-stacked-silicon-and-12-hbm-stacks-frores-multistage-liquidjet-coldplates-step-in-to-cool-extreme-hotspots
-
-Broadcom and its clients are among those few AI hardware companies that compete for the highest performance per AI accelerator possible, and extreme power consumption and heat dissipation cannot stop them. However, such accelerators require exotic cooling, so Broadcom teamed up with Frore Systems to develop custom LiquidJet coldplates that are designed to remove up to 3,000W of heat from Broadcom's next-generation 3.5D eXtreme Dimension System-in-Packages ( 3.5D XDSiP ). The two companies have developed a direct-to-chip LiquidJet coldplate tailored specifically to the power map of Broadcom's upcoming XPU, a chip that consumes over 3,000W and features hotspots with a heat flux of over 400W/cm² on its compute die and over 100W/cm² on its HBM stacks. To build its coldplates, Frore adapts etching technologies with a secret sauce to process metal wafers and produce complex 3D structures with extremely short coolant loops and multiple cooling stages. The resultant coldplate boasts a thermal resistance of 0.0079°C/W based on its maximum temperature, according to Frore. One of the problems with conventional coldplates that feature skived microchannels is that by the time coolant reaches the hottest part of a processor, it may have already absorbed quite a bit of heat. By contrast, Frore's multistage LiquidJet coldplates can direct all the coolant to the hottest areas of a processor first and then use it to cool down the rest of the SiP. Needless to say, it makes great sense to cool d
-
-### Developer brings legacy BIOS back to UEFI-only PCs with open-source tool
-Wed, 30 Dec 2026 12:20:00 +0000 — https://www.tomshardware.com/pc-components/motherboards/developer-brings-legacy-bios-back-to-uefi-only-pcs-with-open-source-tool-rebios-lets-modern-machines-boot-windows-98-xp-and-other-legacy-operating-systems
-
-Developer Mintsuki has released ReBIOS , a free and open-source tool that lets UEFI-only systems boot legacy operating systems, such as Windows 98 or XP. It starts a small hypervisor before the operating system loads that supplies the BIOS and the old hardware components that modern PCs no longer have. It's a small EFI application that loads when UEFI starts. It fires up SeaBIOS, an existing open-source BIOS, to boot the old system. The old system runs on the real hardware rather than in a typical virtual machine, so ReBIOS only imitates what is missing, such as the interrupt controllers, timer, or keyboard controller. The old operating system thinks it is on an old PC when, in reality, it is running on a new one. Motherboards have traditionally come with a Compatibility Support Module (CSM), which essentially imitates the old BIOS. For instance, earlier this year, one enthusiast got Windows 3.1X to run on his AM5 system with a Ryzen 9 9900X, as the Asus motherboard he used still had CSM. However, the industry is slowly transitioning away from CSM, so the option does not show up on many modern motherboards anymore. Back in 2017, Intel said it planned to axe CSM support from new platforms by 2020. Meanwhile, motherboard firmware keeps growing, and 64MB BIOS chips have started to appear on AMD motherboards. Those motherboards support a plethora of processors, and vendors have sometimes had to drop certain features to make space. There was a previous tool called CSMWrap that ess
-
 ## Phoronix
+
+### Claude AI Brought Linux On Late 1980s Sun Microsystems Workstations Back To Life
+Thu, 31 Dec 2026 06:59:23 -0500 — https://www.phoronix.com/news/Linux-Sun-3-LLM-Resurrection
+
+While the Linux kernel has been dropping a lot of old hardware support this year due to falling into disrepair without active maintenance and being functionally obsolete while just leading to LLM noise, one area of Linux vintage hardware support that remains active is around the Motorola 68000 "m68k" hardware support. Thanks to AI/LLMs, the Sun-3 UNIX workstations from the late 1980s have now been brought back to somewhat working order at least on Linux...
+
+### ReactOS Now Has Better Support For Layered Windows, Aero Glass Effect Finally Working
+Thu, 31 Dec 2026 06:38:01 -0500 — https://www.phoronix.com/news/ReactOS-Layered-Windows
+
+Following the recent celebrations of ReactOS improving its modern hardware support and driver fixes, they have another celebration to mark on New Year's Eve: improved support for layered windows following various fixes having been merged. In turn this fixes graphics issues affecting a number of Windows applications on ReactOS and also now allows for the likes of the Windows Aero Glass effect to work on ReactOS...
+
+### NVIDIA VA-API Driver "Ultra Direct Edition" Brings Zero-Copy Decoding, No CUDA
+Thu, 31 Dec 2026 06:30:19 -0500 — https://www.phoronix.com/news/NVIDIA-VA-API-Ultra-Direct
+
+While NVIDIA developed an open-source VA-API driver built atop Vulkan Video, coincidentally there is a major update to the open-source/third-party NVIDIA VA-API driver that originally provided VA-API support atop the NVIDIA NVDEC CUDA interfaces. With this independent driver, there is now the "Ultra Direct Edition" where they are foregoing NVIDIA's video accelerated CUDA APIs and instead interfacing directly with the NVIDIA kernel modules...
+
+### Linux 7.5 Introduces New Driver For RGB LEDs ON ASUS NVMe Enclosures
+Thu, 31 Dec 2026 06:15:50 -0500 — https://www.phoronix.com/news/ASUS-Aura-RGB-LED-Linux-7.5
+
+If you happen to have an ASUS ROG NVMe external enclosure like the ROG STRIX Arion, the "asus-aura-scsi" driver was merged for Linux 7.5 to allow controlling the RGB LED lighting with the device...
+
+### GNU Hurd Achieves Booting In UEFI - Early Support Too For Booting From An NVMe SSD
+Wed, 30 Dec 2026 21:36:00 -0500 — https://www.phoronix.com/news/GNU-Hurd-NVMe-SSD-UEFI
+
+While it was only earlier today that the GNU Hurd Q3-2026 status report was published, hours later the Q4-2026 status report was publishes ahead of New Year's Eve. The major milestone this quarter is GNU Hurd finally booting on UEFI and also achieving a successful boot from an NVMe SSD although the overall hardware support remains poor...
+
+### Intel Graphics, NVIDIA Vera & Ryzen 9 9950X3D2 Topped 2026 For Linux Fans
+Wed, 30 Dec 2026 20:46:46 -0500 — https://www.phoronix.com/news/Top-Phoronix-Articles-2026
+
+So far this year on Phoronix were 229 original Linux hardware reviews / multi-page featured benchmark articles (a 230th still should be out tomorrow...) with a wide range of CPU, GPU, and other hardware testing plus kernel performance benchmarks, Linux distribution performance tests, and more. Here is what attracted the most reader interest in 2026...
+
+### Box64 0.4.6 Released With Scalability Fixes, Better Non-4K Pagesize Handling
+Wed, 30 Dec 2026 19:05:06 -0500 — https://www.phoronix.com/news/Box64-0.4.6-Released
+
+Box64 is out with a year-end release for this user-space x86_64 emulator that works across ARM64, RISC-V 64-bit, and LoongArch Linux systems. Box64 is one of the leading options for those wanting to run x86_64 binaries likes games on ARM64 Linux platforms...
+
+### EndeavourOS Triton Released With KDE Plasma Wayland Live Session, COSMIC Option
+Wed, 30 Dec 2026 16:08:16 -0500 — https://www.phoronix.com/news/EndeavourOS-Triton
+
+Before closing out the year, EndeavourOS is out with its new "Triton" release that brings a variety of improvements to this Arch Linux based distribution...
 
 ### Open-Source Nouveau + NVK Around 60% The Performance Of NVIDIA s Driver For 2026
 Wed, 30 Dec 2026 13:45:55 -0500 — https://www.phoronix.com/review/nvidia-nouveau-eoy2026
@@ -178,47 +218,32 @@ Wed, 30 Dec 2026 10:53:04 -0500 — https://www.phoronix.com/news/Linux-7.5-Inpu
 
 Linux 7.5 input subsystem updates include the removals of some old device drivers...
 
-### Linux 7.5 Shows Up To 4.2x Improvement From Scalability Enhancements For Dentry Refcounts
-Wed, 30 Dec 2026 06:56:18 -0500 — https://www.phoronix.com/news/Linux-7.5-Dentry-Refcounts
-
-Merged on Tuesday were some late patches for the Linux 7.5 merge window but were still honored by Linus Torvalds as they contain a nice improvement to some core kernel code. As Torvalds noted, "I really like these patches, so I'm merging it asap." I like them too as another nice performance win for Linux 7.5...
-
-### Niri 26.12 Scrollable-Tiling Wayland Compositor Ships Latest Features
-Wed, 30 Dec 2026 06:37:08 -0500 — https://www.phoronix.com/news/Niri-26.12-Released
-
-Niri 26.12 released on Tuesday as the newest feature release for this scrollable-tiling Wayland compositor with its newest features for capping off 2026...
-
-### NVIDIA Develops Open-Source VA-API Driver Built Atop Vulkan Video
-Wed, 30 Dec 2026 06:11:44 -0500 — https://www.phoronix.com/news/NVIDIA-VA-API-On-Vulkan
-
-As an interesting open-source holiday present from NVIDIA, they developed a Video Acceleration API (VA-API) implementation built atop the Vulkan Video interfaces...
-
-### Ceph Seeing As Much As 5x Read Bandwidth Improvement In Linux 7.5
-Wed, 30 Dec 2026 05:57:32 -0500 — https://www.phoronix.com/news/Linux-7.5-Ceph
-
-Ceph is seeing some nice improvements in the performance department to round out 2026 with code now merged for Linux 7.5...
-
-### ReactOS Ends 2026 With Big Improvement Toward Booting On Modern Hardware & Driver Fixes
-Tue, 29 Dec 2026 19:45:43 -0500 — https://www.phoronix.com/news/ReactOS-2026-Arbiter
-
-The ReactOS project for providing an open-source operating system with Windows software/driver binary compatibility had a pretty successful 2026. This year ReactOS saw SMP progress, initial USB 3.0 support, install and usage on its NTFS driver, a big update to its DirectX stack, and onto running more games and applications like Half-Life 2. In one of the final big merges of 2026, ReactOS saw some significant work land for enhancing its ability to boot on modern hardware and fixing various driver issues...
-
-### NVIDIA RTX 50 vs. AMD RX 9000 vs. Intel Arc B-Series Linux Performance For EOY2026
-Tue, 29 Dec 2026 10:00:49 -0500 — https://www.phoronix.com/review/linux-graphics-eoy2026
-
-For those wondering how the latest NVIDIA GeForce RTX 50, AMD Radeon RX 9000 series, and Intel Arc Battlemage graphics cards are competing under Linux with the very latest drivers, here is a year-end look with the newest driver options with all testing atop CachyOS Linux.
-
-### NTFS3 Driver Sees Fixes & New Improvements With Linux 7.5
-Tue, 29 Dec 2026 08:13:40 -0500 — https://www.phoronix.com/news/Linux-7.5-NTFS3
-
-Following the merge request last week for improvements to the modern NTFS kernel driver for Linux 7.5, merged this week are improvements to the existing NTFS3 read/write kernel driver maintained by Paragon Software...
-
-### Ur Project Achieving Up To 54% Faster Performance With -O3, PGO + LTO Optimizations
-Tue, 29 Dec 2026 06:22:19 -0500 — https://www.phoronix.com/news/Ur-Project-PGO-LTO
-
-Taking shape this year has been a new Linux distribution initiative led by a former Intel Clear Linux architect. That is The Ur Project and its Sandcastle general purpose OS. Similar to the nice performance gains achieved with Intel's former Clear Linux project, The Ur Project is also making extensive use of compiler optimization techniques as they recently outlined in a new blog post...
-
 ## The Register
+
+### Ruby 4.1.0 addresses the RAMpocalypse
+Thu, 31 Dec 2026 12:30:00 +0000 — https://www.theregister.com/devops/2026/12/31/ruby-410-addresses-the-rampocalypse/5318658
+
+The core maintainers behind Ruby 4.1.0, the newest version of the language powering Ruby on Rails, understand that RAM is costly these days , so they endeavored to make Ruby use less of it during its own ops. In benchmark tests run on railsbench , Ruby 4.1 trimmed footprint requirements by 16 percent compared to Ruby 4.0, using less overhead than any previous release evaluated. “One of Ruby’s strengths has always been the ability to adapt to the demands of the era,” wrote Peter Zhu , a Ruby core committer and Shopify staff engineer, in a blog post introducing the improvements. “Driven by the AI boom, beginning around the end of 2025, computer memory has been facing a shortage and has been skyrocketing in price.” It is one of a number of ways that the language, first released in 1995 , has been updated in this release to fit the times. In addition to eradicating the latest bugs, the language refresh includes a second – and sometimes speedier – production-ready just-in-time (JIT) compiler, as well as a nimbler garbage collector for the almost-finished concurrency model, and accommodations for post-quantum cryptography that is now expected from every language going forward. Ruby is best known as the language behind the Ruby on Rails open source web framework, which is currently used on at least 486,201 live websites , according to web profiling site BuiltWith . Making the most of memory The superior memory efficiency comes from a number of refinements, Zhu explained. One is a wi
+
+### Microsoft Windows woefully behind the times at keeping time
+Thu, 31 Dec 2026 11:33:00 +0000 — https://www.theregister.com/offbeat/2026/12/31/microsoft-windows-woefully-behind-the-times-at-keeping-time/5313847
+
+Does anybody really know what time it is? Not Microsoft Windows, apparently. In a new paper from the Proceedings of the ACM on Networking, eight European researchers examined how Microsoft, Apple, Google, Ubuntu, Amazon Web Services, Cloudflare and Meta maintain time on behalf of their users. Microsoft, Apple, and Google alone are the official timekeepers for at least 6.6 billion active devices, yet all have deficiencies in timekeeping, the researchers note. Windows admin lore has long included references about the dangers of falsetickers , or inaccurate NTP times coming from Windows upstream servers. Now they have some science to confirm their suspicions. “These problems are easy to fix,” the boffins collectively wrote. Timely work The internet runs on precise time, for financial transactions, data caches, network routing and, well, pretty much everything else. In July, Australian telecom giant Telstra suffered a 12-hour mobile outage, including emergency calls, when a single NTP server in its network set its clock back to 2006. The change propagated downstream, causing multiple servers to reject certificates. France’s International Bureau of Weights and Measures (BIPM) maintains the world’s official time (kept as Coordinated Universal Time, or UTC). It collects timestamps from about 400 atomic clocks maintained by the various government labs across the globe and distributes the time around the globe via Internet servers, using the Network Time Protocol (NTP). Using the RIPE
+
+### Airbus wings it to French cloud, but leaves plenty of baggage at AWS
+Thu, 31 Dec 2026 09:15:00 +0000 — https://www.theregister.com/paas-and-iaas/2026/12/31/airbus-wings-it-to-french-cloud-but-leaves-plenty-of-baggage-at-aws/5316442
+
+Airbus has started laying the foundations to migrate 70 applications handling sensitive workloads from AWS to European cloud provider Scaleway, with the project due to finish by the end of 2028. The Register exclusively revealed a year ago that Airbus was launching a tender to move sensitive data off US cloud infrastructure and into a European provider offering digital sovereignty. In July, the company picked Scaleway . “ The first step for us is to build the landing zone,” Catherine Jestin, Airbus executive veep for digital told us. “It will be ready early next year, and then we will start the first migration. So the timeline is end of 2028 for the 70 applications.” This is no wholesale exit from AWS, as Jestin estimates the US still hosts another 600 Airbus applications. “ We are not getting rid of AWS,” Jestin told The Register . “We are currently in the process of extending our partnership with AWS. "We don't need sovereignty for everything,” she added. “Most of our applications don't require sovereignty.” Airbus also uses Google Cloud Platform, which hosts most of the information system for the A220 program in Canada. Thousands more applications still run in the company's own datacenters, and it is evaluating whether to move them to the public cloud, with Scaleway and AWS both under consideration. Nor does the planemaker intend to consolidate its datacenter estate. If anything, it will add facilities to run sensitive workloads from its Defence and Space businesses, and t
+
+### Phishers created fake video conference to fool CEO into giving up his password
+Thu, 31 Dec 2026 08:30:00 +0000 — https://www.theregister.com/security/2026/12/31/phishers-created-fake-video-conference-to-fool-ceo-into-giving-up-his-password/5318643
+
+Welcome back to PWNED, where we find new and exciting ways to suffer a security breach each week. This week’s scary tale involves an elaborate phishing attempt that led someone to install malware. Our tale of digital dysfunction comes courtesy of Shawn Munir, CEO of Yamammi Influencer Marketing . By his own admission, Munir is the victim here, but in his defense, this was one doozy of a phishing campaign. One day, Munir received an email from someone he considered an old mentor. The message read: “Hey Shawn, long time. Would love to hear what you've been up to.” As a result, Munir scheduled a call with the mentor on Microsoft Teams. When Munir logged into Teams, he saw his mentor and two other people moving around and talking to each other, but for some reason there was no sound. While he was on the call, he got a Telegram message telling him that he needed to download a software update to get the audio working. When he installed the software, it asked for the main password to his Mac, and he entered it. Little did he know that this was not the helpful update he needed. It did not fix the sound. And, after installing, he got another message on Telegram suggesting that they terminate the call and reschedule due to the audio issues. Later that evening, he got an email from his mentor saying, “I was hacked!” His security team immediately disconnected his Mac from Wi-Fi and changed all of his passwords, including both his main system password and 65 different credentials that wer
+
+### Bringing old OSes back to life on modern hardware
+Wed, 30 Dec 2026 20:01:59 +0000 — https://www.theregister.com/on-prem/2026/12/30/bringing-old-oses-back-to-life-on-modern-hardware/5318633
+
+Emulators that can run old OSes aren't new, but translation layers that make them usefully able to exploit modern kit are, for us, even more impressive. There is so much LLM-assisted development happening everywhere now that it's becoming a significant challenge for the Reg FOSS desk to find projects to write about that do not involve LLMs in any way. However, one area where we are willing to cut the prompt-fondlers some slack is in the area of improved and enhanced emulation of vintage OSes. MacPhoenix MacPhoenix is a crafty bit of emulation, but what's clever about it is subtler than it looks at first glance. Yes, it can run classic Mac OS versions from System 6.0.8 up to Mac OS 9.0.4 in your web browser. That's nifty, but we reported on Infinite Mac doing that in 2022 . What's impressive about MacPhoenix is that its Executor mode can run classic Mac applications and even Apple's Finder up to Mac OS 8.6 without using Apple's proprietary ROM firmware. Emulating Macintosh hardware is a very long established science. There have been software emulators for decades, such as vMac , which appeared around 1997. Back in the 1980s, though, devices such as Magic Sac and Spectre GCR could run real Macintosh system software on an Atari ST. Amiga users got something very similar in ReadySoft A-Max . These early efforts needed original physical ROM chips from a real Mac – so every emulator user had to take a real Mac out of service, which may be why Apple left the vendors alone. Today, so
 
 ### SpaceX unveils plans to sling satellites at the the Moon
 Wed, 30 Dec 2026 15:26:56 +0000 — https://www.theregister.com/science/2026/12/30/spacex-unveils-plans-to-sling-satellites-at-the-the-moon/5318627
@@ -255,32 +280,32 @@ Wed, 30 Dec 2026 09:26:00 +0000 — https://www.theregister.com/hpc/2026/12/30/m
 
 Public supercomputers have a problem that has little to do with floating-point arithmetic: more people want to use them than there are computing hours to go around. University researchers want to simulate everything from molecules to the universe. Manufacturers need to test designs they cannot easily build. AI startups want access to GPUs they could not otherwise afford. Governments paying for the machines would also like some scientific discoveries and economic returns for their money. The tension is visible at Oak Ridge's Leadership Computing Facility, where CTO Scott Atchley says requests for Frontier run three to five times higher than available capacity. The European Union and the UK have their own schemes for dividing publicly backed AI compute between research and industry. So when scientists and businesses both have a good case for access, who gets the GPUs? And what does the public get in exchange? The queue is longer than the machine Publicly funded computing sounds like an open door. In practice, there are different queues, and the rules depend on which one you join. At Oak Ridge, 60 percent of Frontier's traditional computing allocation goes through INCITE, a peer-reviewed scheme for large scientific projects. Another 30 percent goes through the ASCR Leadership Computing Challenge, which supports US Department of Energy priorities. The remaining 10 percent is reserved for smaller, director-approved projects, including work to get applications ready for larger runs
 
-### Google cries thief as attacker steals code from two AI models
-Tue, 29 Dec 2026 23:24:30 +0000 — https://www.theregister.com/cyber-crime/2026/12/29/google-cries-thief-as-attacker-steals-code-from-two-ai-models/5318581
-
-Google said in a government filing on Tuesday that an unidentified attacker broke into a cloud testing environment and obtained copies of code from two of its proprietary AI models, Gemini 4 Hydrogen and Carbon. This is a particularly embarrassing gaffe as, like most proprietary software companies, the Chocolate Factory jealously guards the source code for its most important commercial products, even as it makes open source contributions where advantageous to do so. Indeed, the transformer architecture that sparked the current AI boom was first described in a paper by Google researchers in 2017, and the company released some early versions of code used to train LLMs under open source licenses. Google also has its own open-weight model family, Gemma. But these are two of its most advanced models meant to compete with the latest from frontier labs Anthropic and OpenAI. Google unveiled Carbon in late October, whereupon it scored top marks in several benchmarks. In a touching bit of irony, the company boasted of Carbon's "state-of-the-art" capabilities in cybersecurity, as well as its ability to succeed in long-running tasks. Hydrogen followed two weeks later, with a focus on "rapid execution across diverse agentic workflows." The SEC filing said the intrusion occurred over Christmas Eve and Day, and that the attacker got in by exploiting a "vulnerability involving an employee credential." The company's security gurus blocked the attacker's access to the test environment, and Goo
-
-### AI-free Haiku OS seeing lots of AI-related activity
-Tue, 29 Dec 2026 19:58:57 +0000 — https://www.theregister.com/os-platforms/2026/12/29/ai-free-haiku-os-seeing-lots-of-ai-related-activity/5318553
-
-The Haiku Project, which aims to recreate the magic of BeOS in an open source operating system, explicitly bans LLM-generated contributions, but even so, a bug’s a bug, whatever found it. What’s new, though, is a whole family of forks which are embracing LLM-driven enhancements. Whether you’re pro or anti, there are goodies to try. The Haiku Project’s November activity report mentions lots of small improvements in recent weeks, and says that more is to come in the December report. One that sounds especially promising is that the team is actively working on ports for Arm64, RISC-V and SPARC, and the Raspberry Pi 4 is getting close to running: the kernel now starts successfully, but can’t mount the boot device so it stops there. The report says that the project is seeing an influx of bugs found with bots: Also worth noting is that there are now a lot of changes appearing in Haiku that are due to developers noticing problems being fixed (or 'fixed', i.e. incorrectly, in many cases) in the pro-LLM forks of Haiku. While Haiku does not accept any LLM-generated code and all changes are thus hand-written, a bug is a bug no matter how it’s discovered, so we consider this 'fair game'. When we last looked at Haiku beta 6 in September , we mentioned one "unofficial" port, called Tabby-PPC , developed by Sean Malseed, AKA YouTuber "ActionRetro" with the Claude LLM. This is an out-of-tree build of the OS that runs on G3 and G4 Power Mac hardware. There was also an unofficial Arm64 variant,
-
-### HPE boss says there's no AI bubble, just a possible shortage of bottomless money
-Tue, 29 Dec 2026 14:47:00 +0000 — https://www.theregister.com/ai-and-ml/2026/12/29/hpe-boss-says-theres-no-ai-bubble-just-a-possible-shortage-of-bottomless-money/5317461
-
-HPE chief executive Antonio Neri dismisses fears of an AI bubble, but warns the money needed to keep building infrastructure may not be limitless. "On the demand side, no bubble," Neri told The Register . "The question is: is there an infinite amount of capital?" The financing question, he suggested, is "who is willing to continue to add capital to the demand?" Hand a cloud builder $2 billion, he added, and they will build a cloud because there are enough customers to fill it. Investors are worried about how durable the cycle is and whether it has peaked. "My view is that we have not reached the peak," he said, predicting "strong demand through 2030." He pointed to Europe as one sign of demand. "Europe, as a continent, said they're going to build 90 AI large clouds. Not all of them need to be a gigafactory. And when I think about that, that basically tells me Europe is now rallying behind this. They understand the criticality of it for many reasons." HPE reported [PDF] revenue of $46.7 billion for the year ended October 31, 2026, up 36 percent year on year. Cloud & AI revenue rose 29 percent to $34.3 billion, while networking revenue increased 74 percent to $11.3 billion. Financing is nonetheless an "area of concern" for the AI industry with high interest rates in the US and inflation "not yet contained," Neri added. Investors also fear the circular nature of the AI industry, in which hyperscalers invest in model makers that then spend the money with their backers. Another wo
-
-### How I vibe-coded local replacements to several important work apps to save hundreds of dollars a year
-Tue, 29 Dec 2026 12:24:00 +0000 — https://www.theregister.com/ai-and-ml/2026/12/29/how-i-vibe-coded-local-replacements-to-several-important-work-apps-to-save-hundreds-of-dollars-a-year/5316195
-
-Earlier this year, there was a brief moment of chatter on Wall Street and among AI types about the SaaSpocalypse – the end of pricey business software subscriptions as companies started to code their own replacements with the help of AI. While I don't think the death bell is tolling for big SaaS vendors like Salesforce or Atlassian, I'm having a mini SaaSpocalypse right at my house. Software written with the help of AI agents and tailored to the way I work are already replacing subscription services I've depended on for the better part of a decade. If I can dream it, there's a good chance that, with enough encouragement, an AI agent can build it for me. This idea that AI coding assistants and agents like Claude Code, Codex, and Antigravity will free enterprises from their dependence on subscription services, a phenomenon better known as the SaaSpocolypse, has been the subject of intense debate through much of 2026. If you ask Salesforce CEO Marc Benioff, the SaaSpocolypse is utter nonsense . In an August interview with CNBC's Jim Cramer, the exec argued that AI models rely on the customer data collated by his platform, and Salesforce was stronger for it. The analysts at IDC would tend to agree , though Basecamp CEO Jason Fried in a December podcast offered a more nuanced perspective. AI is not the end for most established SaaS vendors, but it has lowered the barrier to entry to such a degree that building a successful SaaS company today has become incredibly difficult. I'm pe
-
-### Efficiency, economics, and physics: 3 reasons for the mini-boom in HPC cooling systems
-Tue, 29 Dec 2026 09:28:00 +0000 — https://www.theregister.com/hpc/2026/12/29/efficiency-economics-and-physics-3-reasons-for-the-mini-boom-in-hpc-cooling-systems/5312472
-
-The SC26 exhibition area in Chicago in November looked to be more than twice the size of what we had in St. Louis last year. But like that SC25 floor, I couldn't look anywhere without seeing some sort of cooling display. In my first 10 minutes walking the floor, I counted 20 companies I hadn't seen before at any SC show. The large industrial players from last year were back again with their massive displays, but they were joined by even more companies offering full-service systems. The size of their booths and the masses of equipment told me they weren't new to the business, they were just new to SC. There were still plenty of smaller component purveyors and specialists arrayed in every row and aisle. But one thing that stuck out to me was the large number of chip-to-rooftop one-stop shops. Many of them, if not most, offer multiple technology choices. These may have been new names at SC, but they were definitely not new to moving heat from here to there. Questions shift – answers emerging? Whether or not to liquid cool is no longer the question. Physics made that call. Today it's all about customers evaluating different technologies, vendors, scale, and costs while factoring in their unique situation and future path. Watching fluid surge through plumbing next to LEDs flipping PowerPoint marketing slides at a booth isn't going to answer those questions. A very timely new Open Compute Project paper, "Thermal Boundaries in AI Infrastructure, " [PDF], which came out in October, i
-
 ## Engadget
+
+### Google, Meta and TikTok fail to block California social media law intended to protect kids
+Thu, 31 Dec 2026 11:38:47 +0000 — https://www.engadget.com/2360828/google-meta-and-tiktok-fail-to-block-california-social-media-law-intended-to-protect-kids/
+
+A judge has denied the companies' request to block the California law, which prohibits them from offering kids features that could lead to compulsive use.
+
+### US lists which cybersecurity standards are most at risk from AI cracking
+Thu, 31 Dec 2026 10:42:58 +0000 — https://www.engadget.com/2360813/us-lists-cybersecurity-standards-ai-risk/
+
+At the start of December, the US warned about how AI threatens cybersecurity, now it's listing the most at-risk protocols.
+
+### Trump signs Death Bets Act banning prediction market wagers on wars and death
+Thu, 31 Dec 2026 05:06:20 +0000 — https://www.engadget.com/2360764/trump-signs-death-bets-act/
+
+The The Death Bets Act has been signed into law.
+
+### The TVs from CES 2027 that have been announced so far
+Wed, 30 Dec 2026 23:04:48 +0000 — https://www.engadget.com/2360609/the-tvs-from-ces-2027-that-have-been-announced/
+
+TV makers are doubling down on Micro RGB ahead of CES 2027.
+
+### Why wind power isn't as practical as solar for home use
+Wed, 30 Dec 2026 21:00:00 +0000 — https://www.engadget.com/2356477/why-wind-power-isnt-practical-as-solar-home-use/
+
+The environmental conditions need to be just right to make it worthwhile.
 
 ### Samsung is bringing a TV-sized OLED gaming monitor to CES
 Wed, 30 Dec 2026 20:13:55 +0000 — https://www.engadget.com/2360357/samsung-is-bringing-a-tv-sized-oled-gaming-monitor-to-ces/
@@ -316,31 +341,6 @@ Ever wondered why most iPhones support logging in with Face ID, but the feature 
 Wed, 30 Dec 2026 13:00:53 +0000 — https://www.engadget.com/2359799/if-congress-wants-to-take-on-tech-in-2027-it-has-plenty-of-homework-to-copy/
 
 There's no shame in borrowing Europe's legislative roadmap.
-
-### Grado GW200 review: Open-back sound that sizzles, with the usual caveats
-Wed, 30 Dec 2026 13:00:00 +0000 — https://www.engadget.com/2359214/grado-gw200-review/
-
-The GW200's open-back design delivers a rare in the room feel without wires, as long as you don't mind everyone else hearing it too.
-
-### Trump's paid access to Truth Social posts could be unconstitutional, judge says
-Wed, 30 Dec 2026 10:49:52 +0000 — https://www.engadget.com/2359775/truth-social-federal-court-ruling-likely-violates-constitution/
-
-Trump may not be able to sell early access to his Truth Social posts for much longer.
-
-### How to block any website on Chrome
-Wed, 30 Dec 2026 01:00:00 +0000 — https://www.engadget.com/2355973/how-to-block-websites-on-chrome/
-
-The internet can be dangerous, and sometimes the only way to keep the threat at bay is to block certain sites outright. Here's how to do that in Chrome.
-
-### The reason why some USB ports are white
-Wed, 30 Dec 2026 00:00:00 +0000 — https://www.engadget.com/2354142/reason-why-usb-ports-white/
-
-Older USB hardware plays by different rules, and one clue on its connector reveals that. Learn to read the sign, where it misleads and how to confirm the rest.
-
-### What Apple's iCloud link checks could mean for your security
-Tue, 29 Dec 2026 23:00:00 +0000 — https://www.engadget.com/2352889/what-apple-icloud-link-checks-mean/
-
-Apple will scan public iCloud links for harmful content starting with iOS 27.3. Here's what gets checked, and what it means for your privacy.
 
 ## TechCrunch
 
