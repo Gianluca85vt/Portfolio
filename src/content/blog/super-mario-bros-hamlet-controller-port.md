@@ -25,6 +25,11 @@ Super Mario Bros. shipped in 1985 with 32KB of program ROM and 8KB of character 
 
 ## The hole opened on Christmas Day
 
+<figure>
+  <img src="/img/blog/super-mario-bros-hamlet-controller-port/shot-02.jpg" loading="lazy" width="1440" height="810" alt="" />
+  <figcaption>Evan-Amos, Vanamo Online Game Museum, via Wikimedia Commons (public domain)</figcaption>
+</figure>
+
 Mikola Lysenko, a software engineer, had been working on a mathematical lower bound for Super Mario Bros. speedruns — a proof that no run can ever beat a certain time — and found a memory corruption bug in World 1-2 along the way. Played with the right inputs on the right frames, the game scrambles enough of its own memory that the console starts reading button presses as 6502 instructions, the native language of its CPU. Speedrunners call that arbitrary code execution. Lysenko published it on 25 December with a 3,416-frame tool-assisted run that finishes the game in 56.839 seconds, and the demos started almost immediately: Doom, a small neural network, and now a Shakespeare production.
 
 Forty kilobytes is not a lot of room, and the people who worked inside numbers like that were ruthless about it. The GoldenEye 007 decompilation finished this August after six and a half years, and what it exposed was [a 4KB texture budget and the tricks built to live inside it](/blog/goldeneye-007-decompiled-what-it-reveals/) — cartridge-era engineering is mostly a record of what had to be thrown away. ACE inverts that. The budget stops being the limit on what you can show, because you are no longer shipping anything.
