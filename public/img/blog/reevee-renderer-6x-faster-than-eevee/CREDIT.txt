@@ -1,0 +1,3 @@
+Chris Weiler, from the Reevee project's own documentation (github.com/Lacuno/reevee, MIT)
+
+- /img/blog/reevee-renderer-6x-faster-than-eevee/shot-01.jpg

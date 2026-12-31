@@ -41,6 +41,11 @@ Turn on the experimental `--tween 16` flag and it drops to 26.1 minutes, 10.3x.
 
 ## What the number is measuring
 
+<figure>
+  <img src="/img/blog/reevee-renderer-6x-faster-than-eevee/shot-01.jpg" loading="lazy" width="1440" height="810" alt="" />
+  <figcaption>Chris Weiler, from the Reevee project's own documentation (github.com/Lacuno/reevee, MIT)</figcaption>
+</figure>
+
 Weiler is unusually careful about this, and the caveats are in the README rather
 than buried in a footnote. Both Reevee runs used `reevee film`, which draws two
 shots at once and wants the full 48 GB; EEVEE ran as a single process. Blender's
