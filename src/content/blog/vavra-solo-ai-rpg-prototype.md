@@ -35,6 +35,11 @@ It is not the impossible part.
 
 ## The landscape was never the expensive bit
 
+<figure>
+  <img src="/img/blog/vavra-solo-ai-rpg-prototype/shot-02.jpg" loading="lazy" width="1440" height="810" alt="" />
+  <figcaption>Warhorse Studios, via the official Kingdom Come: Deliverance II Steam page</figcaption>
+</figure>
+
 Take 64 km² on its own. That is a heightfield, a handful of layer blends, a
 foliage scatter and World Partition streaming the cells in and out. Unreal has
 shipped that toolset for years, precisely so that one person can rough in an
