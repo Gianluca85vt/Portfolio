@@ -1,0 +1,17 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1200 900" width="1200" height="900" role="img" aria-label="Thick as Thieves open source: engine not included">
+  <defs>
+    <linearGradient id="g" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0%" stop-color="#18011F"/>
+      <stop offset="62%" stop-color="#5A0F2C"/>
+      <stop offset="100%" stop-color="#D6294E"/>
+    </linearGradient>
+  </defs>
+  <rect width="1200" height="900" fill="url(#g)"/>
+  <text x="80" y="140" font-family="Helvetica, Arial, sans-serif" font-size="34" letter-spacing="6" fill="#F2C9D4" opacity="0.85">THICK AS THIEVES</text>
+  <text x="80" y="300" font-family="Helvetica, Arial, sans-serif" font-size="190" font-weight="700" fill="#FFFFFF">MIT</text>
+  <text x="80" y="390" font-family="Helvetica, Arial, sans-serif" font-size="58" font-weight="600" fill="#FFFFFF" opacity="0.95">on the code.</text>
+  <text x="80" y="462" font-family="Helvetica, Arial, sans-serif" font-size="58" font-weight="600" fill="#F2C9D4" opacity="0.9">Bring your own engine.</text>
+  <rect x="80" y="520" width="170" height="5" fill="#D6294E"/>
+  <text x="80" y="596" font-family="Helvetica, Arial, sans-serif" font-size="32" fill="#EBD9DF" opacity="0.8">UE 5.5.4 source, studio engine patches,</text>
+  <text x="80" y="640" font-family="Helvetica, Arial, sans-serif" font-size="32" fill="#EBD9DF" opacity="0.8">Visual Studio 2022, a separate content download.</text>
+</svg>
