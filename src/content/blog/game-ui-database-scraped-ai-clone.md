@@ -45,6 +45,11 @@ out to roughly 3,600 captures lifted from one person's catalogue.
 
 ## The screenshots were never the hard part
 
+<figure>
+  <img src="/img/blog/game-ui-database-scraped-ai-clone/shot-02.jpg" loading="lazy" width="1440" height="810" alt="" />
+  <figcaption>ATLUS / SEGA, via the official Steam page for Persona 5 Royal</figcaption>
+</figure>
+
 Anybody can screenshot a menu. Press the key, crop, save. Thousands of people
 have the same PNG of the same Persona 5 inventory screen sitting in a folder,
 and that screen has been on Steam since the PC release on 21 October 2022.
