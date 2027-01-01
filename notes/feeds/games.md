@@ -1,4 +1,4 @@
-# Games — harvested 2027-01-01T13:12:00.801Z
+# Games — harvested 2027-01-01T21:00:08.760Z
 
 ## Eurogamer
 
@@ -42,21 +42,6 @@ Thu, 31 Dec 2026 10:00:00 +0000 — https://www.eurogamer.net/gta-6-game-of-the-
 
 Here's a Grand Theft Auto 6 anecdote that never made it into the review : at some point, deep into the game's fourth chapter, I successfully robbed a bank vault &ndash; although this was a very temporary kind of success. After tailing the armoured van to the bank, following its couriers inside and clumsily blasting my way through a locked door to the briefly open vault, then blasting my way back out (and blasting my way a bit further for good measure, to an already half-crumpled getaway car and out into the sticks of Leonida), I found myself in a five-star police chase. Read more
 
-### Warhammer 40,000: Dark Heresy delayed by four weeks as Owlcat takes more time to polish
-Wed, 30 Dec 2026 17:12:50 +0000 — https://www.eurogamer.net/warhammer-40000-dark-heresy-delayed-february-2027
-
-Owlcat Games has delayed Warhammer 40,000: Dark Heresy by four weeks. Read more
-
-### PlayStation's new privacy policy lets Sony use your data to train AI, and there's no dedicated opt-out
-Wed, 30 Dec 2026 16:14:20 +0000 — https://www.eurogamer.net/playstation-privacy-policy-ai-training-personal-data
-
-If you have a PlayStation account, Sony can now use your personal information to help develop and train AI, and there's no dedicated way to opt out. Read more
-
-### Valve's Best of 2026 list confirms Steam's most played games of 2026 were mostly old ones
-Wed, 30 Dec 2026 15:01:40 +0000 — https://www.eurogamer.net/steam-best-of-2026-most-played-top-sellers
-
-Valve's Best of 2026 list shows that Steam players spent much of 2026 going back to older games. Read more
-
 ## GamesIndustry.biz
 
 _Nothing in the last 48 hours._
@@ -66,6 +51,26 @@ _Nothing in the last 48 hours._
 _Nothing in the last 48 hours._
 
 ## Push Square
+
+### Game of the Year: 20 Most Anticipated PS5 Games of 2027
+Fri, 01 Jan 2027 20:00:00 GMT — https://www.pushsquare.com/features/game-of-the-year-20-most-anticipated-ps5-games-of-2027
+
+Another huge year for PS5. As has become a Push Square tradition, we're wrapping up our Game of the Year coverage by looking towards the future. Near the end of 2026, we asked the community to vote for their most anticipated PS5 games of 2027 — and thousands upon thousands of you answered the call. Read the full article on pushsquare.com
+
+### PS5 s Arknights: Endfield Doubles Down on Management Sim in Sequel-Sized Update
+Fri, 01 Jan 2027 19:00:00 GMT — https://www.pushsquare.com/news/2027/01/ps5s-arknights-endfield-doubles-down-on-management-sim-in-sequel-sized-update
+
+Plus, PSSR improvements for better visuals on PS5 Pro. Two hours ! That’s how long the livestream is for Arknights: Endfield’s sequel-sized v2.0 update, which adds a new Roman-inspired sandbox, a 3D recreation of the infamous Rhodes Island airship from the original Arknights, and adds several new management simulation minigames on the side. Read the full article on pushsquare.com
+
+### Sony Sues US Government Over Tariff Refunds, After Judge Ruled It Doesn t Need to Share Windfall with Consumers
+Fri, 01 Jan 2027 17:00:00 GMT — https://www.pushsquare.com/news/2027/01/sony-sues-us-government-over-tariff-refunds-after-judge-ruled-it-doesnt-need-to-share-windfall-with-consumers
+
+Ace attorney. Sony wants its refund on US President Donald Trump’s illegal tariffs, and has sued the government in an attempt to speed up the process. The lawsuit – filed on 28th December, according to Kotaku – follows a court ruling in December , which said the platform holder is not required to share any windfalls with customers. Read the full article on pushsquare.com
+
+### Game of the Year: #1 - GTA 6 Is the Game of the Generation
+Fri, 01 Jan 2027 16:00:00 GMT — https://www.pushsquare.com/features/game-of-the-year-1-gta-6-is-the-game-of-the-generation
+
+Starting from zero. Surprise! I bet you didn’t have GTA 6 on your Game of the Year bingo card, did you? Looking back on Rockstar’s open world, I think Game of the Year may be selling it a little short – this is a generation-defining title with the most reactive, masterfully designed sandbox of all time. Read the full article on pushsquare.com
 
 ### Feature: Happy New Year from the Push Square Team
 Fri, 01 Jan 2027 12:00:00 GMT — https://www.pushsquare.com/features/happy-new-year-from-the-push-square-team3
@@ -97,21 +102,6 @@ Thu, 31 Dec 2026 00:00:00 GMT — https://www.pushsquare.com/news/2026/12/ghost-
 
 Co-op mode available separately. As was the case with its previous game, dev Sucker Punch will be decoupling co-op spin-off Ghost of Yotei Legends and giving it away to all subscribers on PS Plus Essential . There’s no word just yet whether you’ll be able to purchase this separately, but it’s safe to assume you will, as Ghost of Tsushima Legends was flogged for $19.99/£15.99 on its own, as alluded to above. Read the full article on pushsquare.com
 
-### Game of the Year: Best PS5 Developer of 2026
-Wed, 30 Dec 2026 20:00:00 GMT — https://www.pushsquare.com/features/game-of-the-year-best-ps5-developer-of-2026
-
-Going the extra mile. Alongside our Game of the Year top 10 list and personal picks from the Push Square editorial team, we are recognising the best PS5 games of 2026 in select categories. Today is the turn of the best PS5 developer of 2026 . Bronze Trophy: IO Interactive Read the full article on pushsquare.com
-
-### PS Plus Essential Games for January 2027 Announced
-Wed, 30 Dec 2026 16:30:00 GMT — https://www.pushsquare.com/news/2026/12/ps-plus-essential-games-for-january-2027-announced
-
-A solid start to the year? Sony’s announced the first PS Plus Essential lineup of 2027, with four games up for grabs starting next week, from the 5th January. Those games are: Read the full article on pushsquare.com
-
-### Game of the Year: #3 - Resident Evil Requiem Weds the Series Greatest Pillars Under One Roof
-Wed, 30 Dec 2026 16:00:00 GMT — https://www.pushsquare.com/features/game-of-the-year-3-resident-evil-requiem-weds-the-series-greatest-pillars-under-one-roof
-
-A dual pack of Capcom specialty. For 30 years, the Resident Evil franchise has been all about survival horror. At the same time, for 21 years, it's also been about action. The two gameplay styles have let Capcom bounce between different kinds of approaches to its biggest series, creating various iterations that can lean either into survival horror or action, or even sit somewhere in between. Read the full article on pushsquare.com
-
 ## Game Developer
 
 ### Bryant Francis' top 10 games of 2026
@@ -120,6 +110,16 @@ Thu, 31 Dec 2026 23:19:25 GMT — https://www.gamedeveloper.com/design/bryant-fr
 Mature protagonist and surprising systems defined senior editor Bryant Francis' favorite games of 2026.
 
 ## VGC
+
+### I’m doing fine : Toshihiro Nagoshi breaks silence on studio closure, vows to return to his roots
+Fri, 01 Jan 2027 15:03:05 +0000 — https://www.videogameschronicle.com/news/toshihiro-nagoshi-breaks-silence-after-seeing-his-studio-closed/
+
+The Like A Dragon series creator apologizes for not being able to deliver Gang of Dragon… Source
+
+### Clockwork Revolution has more riding on it than developer InXile may have hoped
+Fri, 01 Jan 2027 14:00:47 +0000 — https://www.videogameschronicle.com/features/clockwork-revolution-has-more-riding-on-it-than-developer-inxile-may-have-hoped/
+
+2027 Preview: As the second console exclusive since Xbox's U-turn, the pressure is on it to deliver… Source
 
 ### Mega Man: Dual Override is giving fans what they wanted, but is it one-and-done?
 Thu, 31 Dec 2026 16:00:38 +0000 — https://www.videogameschronicle.com/features/mega-man-dual-override-is-giving-fans-what-they-wanted-but-is-it-one-and-done/
@@ -131,17 +131,37 @@ Thu, 31 Dec 2026 14:00:42 +0000 — https://www.videogameschronicle.com/features
 
 2027 Preview: Why The Duskbloods is FromSoftware's biggest gamble since Sekiro… Source
 
-### Can Crazy Taxi World Tour deliver the goods as well as it delivers passengers?
-Wed, 30 Dec 2026 16:00:00 +0000 — https://www.videogameschronicle.com/features/crazy-taxi-world-tour-2027/
-
-2027 Preview: Sega's reboot shows potential from what we've played, but needs to nail the landing… Source
-
-### Kingdom Hearts 4 could be the series most important entry since the original
-Wed, 30 Dec 2026 14:00:03 +0000 — https://www.videogameschronicle.com/features/kingdom-hearts-4-could-be-the-series-most-important-entry-since-the-original/
-
-2027 Preview: Square Enix's Disney crossover is as impenetrable as it is irresistible… Source
-
 ## Polygon
+
+### 3 Underrated Sci-Fi Movies on Netflix That Are 10/10 Masterpieces
+Fri, 01 Jan 2027 19:00:21 GMT — https://www.polygon.com/3-sci-fi-masterpieces-netflix-watch-january-2027/
+
+Science fiction is one of my favorite genres. From novels to films, from hard sci-fi to soft sci-fi , the genre has a long history, steadily growing from the fringes into the mainstream, becoming one of the most popular genres across media . Like horror, science fiction likely got its hooks into you as a kid, when you stumbled into a Robert Heinlein novel or a late-night Steven Spielberg movie.
+
+### ‘Dracula,’ ‘Frankenstein,’ and More Classics Officially Enter the Public Domain in 2027
+Fri, 01 Jan 2027 17:00:22 GMT — https://www.polygon.com/public-domain-list-2027/
+
+It’s the most wonderful time of year, and we’re not talking about it being New Year’s Day . While Jan. 1 usually marks a day of rest after a long year, it's also an important time for creatives everywhere because of Public Domain Day. On this day, copyright expires for older creative works such as books, films, and sound recordings, making it legal for anyone to share, copy, or adapt them without worrying about pesky license fees or, hell, even permission.
+
+### 10 Best Sci-Fi and Fantasy TV Shows of 2026, Ranked
+Fri, 01 Jan 2027 16:00:21 GMT — https://www.polygon.com/best-science-fiction-fantasy-tv-shows-2026/
+
+What makes someone a hero or a villain? All the best sci-fi and fantasy TV shows of the year were grappling with variations of that question. What price are you willing to pay for power? Is it better to live quietly in fear, or should you fight for your future? Do you need some greater authority to legitimize you, or can you forge your own destiny? Can you find compassion for those who have wronged you?
+
+### 2026’s Most Overlooked R-Rated Sci-Fi Thriller Is Now Streaming on HBO Max
+Fri, 01 Jan 2027 15:00:21 GMT — https://www.polygon.com/onslaught-2026-streaming-release-hbo-max/
+
+If the frenzy surrounding the releases of Dune: Part Three and Avengers: Doomsday proved anything, it’s that movies still matter.
+
+### How to Join the Vindictus: Defying Fate Open Beta Test
+Fri, 01 Jan 2027 14:30:21 GMT — https://www.polygon.com/vindictus-defying-fate-open-beta-details/
+
+This article was produced in collaboration with our sponsor, NEXON.
+
+### BG3's Romances Finally Get a Fan-Demanded Update After 3 Years
+Fri, 01 Jan 2027 14:00:21 GMT — https://www.polygon.com/baldurs-gate-3-romance-mod-romantic-pursuits/
+
+Be honest: How many hours did you spend in Baldur's Gate 3 doing reconnaissance on a crush? Plenty of players treated Larian's 2023 D&D RPG as a dating sim with a teensy, oh-so-distracting mind flayer problem, scrubbing every camp night for one more conversation with Astarion, one more scrap of softness from Shadowheart, or one more moment with Karlach. Then the scripted romance scenes ran out. Lots of us wanted more. A new mod might just be delivering exactly what we seek.
 
 ### The 50 Most Anticipated Games of 2027
 Fri, 01 Jan 2027 11:00:21 GMT — https://www.polygon.com/most-anticipated-games-2027/
@@ -163,37 +183,37 @@ Thu, 31 Dec 2026 22:05:32 GMT — https://www.polygon.com/fortnite-infinite-eye-
 
 The Eye of Sauron and The One Ring from the hit series The Lord of the Rings have entered the world of Fortnite Infinite Season 1 as part of a New Year's event.
 
-### The Video Games We Played the Most in 2026
-Thu, 31 Dec 2026 22:00:21 GMT — https://www.polygon.com/most-played-video-games-2026-hours/
-
-2026 was a phenomenal year for luxuriantly lengthy video games, from vast open-world experiences like Grand Theft Auto 6 to deeply customizable cozy sims like Tomodachi Life: Living the Dream to Fields of Mistria . This year, the Polygon staff split their time between the latest and greatest along with several tried-and-true favorites. These are the games we couldn't stay away from this year.
-
-### The Witcher 3 Director Spent 14 years in Geralt's World. His New RPG Needed To Get away from It
-Thu, 31 Dec 2026 20:30:21 GMT — https://www.polygon.com/blood-dawnwalker-director-witcher-3-geralt-interview/
-
-Rebel Wolves CEO Konrad Tomaszkiewicz spent so long working on CD Projekt Red’s The Witcher games, he couldn’t help but think of The White Wolf when directing the 2026 vampire RPG The Blood of Dawnwalker . “I sometimes, by mistake, [said], ‘What Geralt would do? How he would think?’” Tomaszkiewicz told Polygon during an interview for the site’s GOTY Talks series .
-
-### 59 Years Later, Captain Kirk’s Funniest ‘Star Trek’ Episode Is Still a Sci-Fi Classic
-Thu, 31 Dec 2026 19:30:22 GMT — https://www.polygon.com/star-trek-trouble-with-tribbles-59th-anniversary/
-
-Star Trek has spent nearly six decades tackling some of humanity's most complicated issues. From racial prejudice and religious intolerance to the ethics of artificial intelligence, the franchise has used science fiction as a vehicle to explore subjects that are often difficult to discuss. But as much as I appreciate Star Trek ’s willingness to engage with weighty topics, I also love it when the franchise has absolutely no interest in being taken seriously.
-
-### 5 Surprising Truths Hiding in Steam's Best-Selling Games of 2026
-Thu, 31 Dec 2026 19:25:18 GMT — https://www.polygon.com/steam-best-selling-top-played-2026-analysis/
-
-Valve recently published an extensive look at Steam in 2026, and the data from its PC gaming platform seems straightforward at first glance. No one will be shocked to hear that Valve's own games, alongside hits like Meccha Chameleon and Peak — indies practically synonymous with its platform — were among the best-selling and most-played titles this year. The lists are full of older games that will probably never leave lists like this, including Cyberpunk 2077 and Red Dead Redemption 2 . Dive a little deeper, though, and you'll find some curious data points and narratives hiding among the heap of expected PC games.
-
-### They KEEP asking him to say this...
-Thu, 31 Dec 2026 18:41:18 GMT — https://www.polygon.com/video/they-keep-asking-him-to-say-this/
-
-It's a good line.
-
-### The Next Evolution in Laptop Tech Starts With Your Screen
-Thu, 31 Dec 2026 18:30:21 GMT — https://www.polygon.com/asus-rog-nebula-zephyrus-g14-g16-laptop-next-evolution-screen/
-
-This article was produced in collaboration with our sponsor, ASUS ROG.
-
 ## PC Gamer
+
+### What we expect to see at CES 2027 – from next-gen Intel and AMD CPUs to stunning new OLED gaming monitors, I'm off to Vegas to cover the lot
+Fri, 01 Jan 2027 18:00:00 +0000 — https://www.pcgamer.com/hardware/what-we-expect-to-see-at-ces-2027-from-next-gen-intel-and-amd-cpus-to-stunning-new-oled-gaming-monitors-im-off-to-vegas-to-cover-the-lot/
+
+I'm packing my bags for another trip to sunny (yet surprisingly chilly in January) Las Vegas. Yes, the time is approaching once more, as CES 2027 runs over January 6-9. It's one of the biggest tech events of the year, and there's always a wealth of new PC gaming hardware to cover. Myself and my colleague, Jacob Ridley, will be scything our way through the hotel suites and the conference show floor, and our appointment calendars are bursting already. Ahead of the event itself, I've put together a handy list of everything we expect to see at this year's show—alongside the odd wildcard to keep everyone on their toes. It's looking like new AMD and Intel chips will make for some of the biggest announcements, but there'll be a whole lot more to keep our beady eyes on, too. Oh, and lots of AI, of course. It wouldn't be a CES without it these days. Much as I might prefer otherwise… Intel Nova Lake/Core Ultra Series 4 CPUs (Image credit: Future) Intel's next-generation Nova Lake chips feel like they've been imminent for quite some time now, and the blue team is expected to take the wraps off its Core Ultra Series 4 CPUs on January 5. The chips are expected to fall under 400-series naming schemes, a la the rumoured Core Ultra 9 4950K, and will also make use of a new LGA 1954 socket. Which means yes, you'll need a spanking new motherboard if you want to pick up a new Intel desktop CPU upgrade. Though rumour has it this platform will stick around for longer. Still, while Intel has been t
+
+### It's happening! Skyblivion finally has a release date
+Fri, 01 Jan 2027 17:50:25 +0000 — https://www.pcgamer.com/games/the-elder-scrolls/its-happening-skyblivion-finally-has-a-release-date/
+
+It's been one heck of a long ride but the unmistakable spire of the Imperial City is now visible just over the next hill. The mod that began remaking The Elder Scrolls 4: Oblivion in the Skyrim engine way back in 2012 finally, finally has a release date. Skyblivion will be released on March 20, 2027 . And this being Skyblivion, of course there's over a half hour of new footage to gawk at in the final developer diary for one of the most ambitious mod projects in history. That release date wasn't picked at random, either. Oblivion itself launched on March 20, 2006. The arrival of Skyblivion all these years later is an exciting way to celebrate that anniversary. It looks like its all coming together beautifully, with the modding team's hard work on display in every second of the video above. "Nothing in Skyblivion is procedurally generated," says the mod's project lead, "meaning that every single flower, shrub, stone, mudcrab, bandit, and everything else you encounter on your travels was hand-placed there by our landscaping department." It's not just a fresh coat of paint, either: Cities, forts, and dungeons have been expanded and rebuilt, every item in the game has been recreated from scratch, and while all the game's original quests are present, there are plenty of new enhancements. One small example from the Imperial City arena questline: once you've become top dog, you can continue the adventure by challenging former arena champions from all over Cyrodiil. Rad. Taking some o
+
+### PC Gamer crusty RPG obsessive Ted Litchfield's top 10 games of the year
+Fri, 01 Jan 2027 15:57:33 +0000 — https://www.pcgamer.com/games/pc-gamer-crusty-rpg-obsessive-ted-litchfields-top-10-games-of-the-year/
+
+In addition to our official GOTY list and personal picks , an excellent collection of 2026 games that represent the site as a whole, a few PCG staffers also wrote more personal lists of the games they loved most in 2026 . This is as personal as an end-of-year list gets, and that means no hard rules: Personal lists may contain games that aren't on PC, aren't videogames at all (board games are on the table), and games that didn't release in 2026—as long as they were played this year. 10. Fallout: New Vegas (Image credit: Obsidian Entertainment) One of my favorite games of all time. I've played it for 323 hours since 2010, but beat it for the first time in 2026. Why so low, then? Well I got through most of this playthrough in 2025. I came back to New Vegas this year to wrap up side quests, put a pin in the last bits of DLC, and show Caesar what fer at Hoover Dam. Independent Vegas forever. Tying a bow on this Obsidian great was a highlight of 2026, but these other games defined the year more for me. 9. Mina the Hollower (Image credit: Yacht Club Games) It is a testament to what a great year of games I've experienced that something as standout as Mina the Hallower comes in so low. I loved this plucky little mouse's Zeldaesque adventure⁠—the best adventure of 2026 in fact, according to PCG's wider team. It feels like Yacht Club is back in a big way, and I'm so glad Mina succeeded to such a degree that the studio has some breathing room to turn to its mothballed 3D Shovel Knight pr
+
+### The cozy game launches in January are bringing all the flavors of simulation from godly prophecies to animal villages
+Fri, 01 Jan 2027 15:00:00 +0000 — https://www.pcgamer.com/games/new-cozy-games-january-2027/
+
+January cozy game forecast: Tidy tidal wave continues 🌊 I've declared that 2027 is the gold rush era for cozy gaming and one of the clearest symptoms is the onslaught of "tidy up" games. There are tons of them launching in January , as there have been since around August last year. Some of them are good! Many of them aren't. Cozy gaming will outlast the trend easily, but it sure is making browsing for new releases difficult. Witchbrook | January 28 The most wishlisted cozy game of January ( via SteamDB ) is the magical school life sim Witchbrook that's been years (and years and years) in the making. Barring any final delays or date changes, that's scheduled to be the hotness of the month. My cozy game picks for January Hawthorn An online life sim from a lot of former big developers that looks like it might as well be Redwall Online. This is definitely the kind of cozy MMO I'm curious about more than some of the freemium cozy releases from late last year. D&D Long Rest Tavern Wizards of the Coast is taking a crack at cozy and I'm ready to hear them out since it involves building and decorating and management. This has some real zeitgeist potential after things like Baldur's Gate 3 and Legends & Lattes. January cozy games calendar Oh Apollo! (Image credit: Blue Backpack) Cozy game release dates (on PC) in November Game Release Genre Demo? Papa's Paleteria Deluxe January 5 Restaurant sim ✖️ Hearth Fable January 7 City builder ✖️ Nook Beasts January 13 Creature catching desktop 
+
+### Does gaming finally have its own D.B. Cooper? After 4 months and numerous brazen leaks, Cyberleek remains anonymous and at large
+Fri, 01 Jan 2027 14:00:00 +0000 — https://www.pcgamer.com/games/grand-theft-auto/does-gaming-finally-have-its-own-d-b-cooper-after-4-months-and-numerous-brazen-leaks-cyberleek-remains-anonymous-and-at-large/
+
+On August 18, a full three months before the console release of Grand Theft Auto 6, two video clips that looked very much like GTA 6 appeared online , along with what were purportedly screenshots of the game's full map. Their authenticity was uncertain but they sure looked real, and they kicked off what ultimately became possibly the biggest and most brazen videogame leak of all time. And somehow, the person or people behind it—Cyberleek—still hasn't been caught. The hunt for Cyberleek began almost immediately, and at the time I was confident that it wouldn't take long to track down the perpetrator. Take-Two Interactive has massive resources at its fingertips and is not shy about using them, and there was never any doubt that companies like Discord and Microsoft would cooperate with DMCA subpoena requests. Cyberleek, meanwhile, almost seemed to be daring Take-Two to catch them: Not only did the leaks continue, revealing that they likely had a recent build of the game—surely that would limit the number of potential suspects—but they posted a manifesto on their website and even began selling a crypto token. By any measure, it was the opposite of keeping a low profile. The fun seemed to end, as we all knew it would, on August 27: The cash was withdrawn , Cyberleek went to ground, Take-Two turned up the heat , and we all waited for the inevitable. Which did not happen. The Return Instead, Cyberleek came roaring back in October with a 25-minute video that, among other things, gave
+
+### EverQuest Legends and WoW: Forever won over this MMO hater by recalling the best parts of MUDs
+Fri, 01 Jan 2027 14:00:00 +0000 — https://www.pcgamer.com/games/mmo/everquest-legends-and-wow-forever-won-over-this-mmo-hater-by-recalling-the-best-parts-of-muds/
+
+In the future, historians will regard 2026 as a year of unexpecteds. Probably some political stuff happened—I wouldn't know; I've been out of the loop since I stopped watching Newsround —but mostly they will be talking about how I, Joshua Wolens, actually played some MMOs. After a lifetime of isolation I'm a level-something whatever now, and my guild burgeons. I have never been an MMO person. And yet, the dual resurrection of EverQuest (but old) and World of Warcraft (but old) has conspired to make me finally check out what the kids are calling "massively multiplayer online roleplaying games". Why did these two games manage to ensnare me where so many others have failed? Well, partially the answer is that they were both deliberately archaic, and my love for all things raddled and old is well-documented . But it was mostly the fact that, once you strip back all the layers of streamlining and optimisation that have crusted on MMOs in their decades of life, you uncover styles of play that are more organic, more deliberate, and more… MUDdy. Massively multi-user (Image credit: Daybreak) Lord knows I have wittered about MUDs before on this website, but just in case you're not up to speed: imagine an MMO you play entirely in the command line and you're more or less there. No graphics, rarely any music, and every move you make is governed by the text you input. Want to move? Type GO NORTH (or perhaps NORTH, or maybe even just N, if your MUD of choice is operating at the bleeding edge
 
 ### Warren Spector's cancelled stealth game goes open source as fate of studio remains unknown
 Thu, 31 Dec 2026 22:00:00 +0000 — https://www.pcgamer.com/games/sim/warren-spectors-cancelled-stealth-game-goes-open-source-as-fate-of-studio-remains-unknown/
@@ -225,36 +245,6 @@ Thu, 31 Dec 2026 03:06:04 +0000 — https://www.pcgamer.com/software/ai/this-is-
 
 Edd Coates, creator of Game UI Database 2.0 , alleged on social media this week that someone scraped his site for months and vibecoded a ripoff database, even copying the name. Coates said that thousands of screenshots from his catalog of videogame interface examples, which he offers as a resource for game developers and UI artists, were duplicated and slightly altered. The newly launched site, called "OpenGame Game UI Database," is aimed squarely at folks using generative AI to develop games. This individual has been scraping the Game UI Database for months, used AI to edit the screenshots (poorly) and created their own vibe-coded database with the SAME NAME.I won't lie, this felt like a knife my chest. Six years of work stolen from me without my consent, because theft is all they know. — @eddcoates.bsky.social ( @eddcoates.bsky.social.bsky.social ) 2026-12-31T18:16:14.212Z The creator of the OpenGame database, Rishi Prasad, responded to Coates on X , stating that his site was made by instructing AI agents to use "publicly available images" to generate a library of game UI samples. According to Prasad, 24% of the images scraped were from Game UI Database 2.0, and those have now been removed. The other images came from sources like Steam, YouTube, and fan wikis, he said. Prasad also said that he would not change the "OpenGame Game UI Database" name. "We will not rename the product, because it is—by definition—a Game UI Database," said Prasad. "Characterizing the product befor
 
-### WoW: Forever Uber-style taxi mod caught giving advantages to real money supporters
-Wed, 30 Dec 2026 23:15:21 +0000 — https://www.pcgamer.com/games/world-of-warcraft/wow-forever-uber-style-taxi-mod-caught-giving-advantages-to-real-money-supporters/
-
-You don't even need to know the name of the mod that's taking over World of Warcraft: Forever to understand what real-world service it's emulating: For a small gold fee, players can book "rides" to have groups of warlocks summon them to locations across the world without having to flag people down in general chat. The mod is called Wuber, and it was recently caught bending the rules behind-the-scenes to benefit users who've donated real money to the developers on Ko-fi. Just like Uber, Wuber has taken over transportation services through sheer convenience. The mod even looks like an app, letting players pick a driver, compare prices, and rate their experience. It has over one million downloads on WoW addon site CurseForge . Also like Uber, it was secretly manipulating its listings to give priority to some users over others. Reddit user Willowshanks broke the news in a post where they detailed several suspicious lines of code from the mod's GitHub page. Several lines detail preferential booking, discovery, and ranking for "verified VIG drivers" and "founders". "In short, the maintainer can privately select which characters receive preferential treatment in Wuber's booking system, without publishing a list of recipients," Willowshanks wrote. "The mechanism is confirmed by the source code." Another Reddit user did their own audit of the Wuber source code and confirmed Willowshanks' findings. They also found evidence of a hidden minimum fare, a 10-minute penalty for lowering pric
-
-### My favorite game of 2026 looks like it comes from 1996
-Wed, 30 Dec 2026 16:19:33 +0000 — https://www.pcgamer.com/games/my-favorite-game-of-2026-looks-like-it-comes-from-1996/
-
-Personal Pick (Image credit: Future) In addition to our main Game of the Year Awards 2026 , each member of the PC Gamer team is shining a spotlight on a game they loved this year. We'll post new personal picks each day throughout the rest of the month. You can find them all here . I approached Underkeep slowly at first, with caution. The last great old-timey grid-based RPG I'd played—blobbers, as they're sometimes known—was Legend of Grimrock 2, which came out in 2014. Others had come along since, but they didn't really sink their hooks into me, and I had doubts that Underkeep would either. It looked the part, but did it really have the juice? Emphatically: It has the juice. Underkeep absolutely nails the vibe of its early 1990s dungeon-crawling forebears, games like Dungeon Master, Lands of Lore, and most particularly Eye of the Beholder. Playing this feels like playing them: Embarking upon epic adventures above and underground, where good is good, evil is evil, and nuance is for lesser men who don't have the stones to get things done. It's shot straight out of 1993, preserved in amber and delivered to your doorstep untouched and uncorrupted, just like mom used to make. Except it's not, really. Underkeep's real genius is found in the way it preserves the aesthetics of those games of yore while deftly bringing its design and mechanics into the 21 st century. Its pixel-art renditions of classic D&D-style monsters, caves, and catacombs are pure Westwood, and the grid-based move
-
-### The definition of a PC is changing, and I don't mind
-Wed, 30 Dec 2026 16:19:01 +0000 — https://www.pcgamer.com/hardware/the-definition-of-a-pc-is-changing-and-i-dont-mind/
-
-It's good to try new things, and that's why earlier this year I moved my work laptop over to Ubuntu . I was expecting to learn new things about running commands in terminal, but the truth is, I haven't really needed to do all that much. It works as one might expect an operating system to work: you click on things and they, like, open and stuff. I'm not a Linux whizzkid now because I've not really had to do a whole lot different to when I was on Windows. A few more Terminal commands? I really enjoy giving the appearance of knowing what I'm doing by running an application with a single command in Terminal. Yeah, I hack stuff. Needless to say, I'm far more at risk of being hacked than hacking anyone else, especially as I go around copying and pasting code from strangers on the internet to get minor jobs done—if my company's IT team is reading this, no I don't. I'll admit I've had ups and downs with Linux over the past nine months or so. I'm also aware that Linux is only new to me and not actually an entirely new concept to planet Earth—even the idea of the 'year of Linux' is a running joke with people that have been watching the gradual rise of the Linux kernel for literal decades. That's not the point I'm getting at with this. My point is that Linux is a viable option for a lot more people now, and when I think about it—long into the night when I'm in my jimjams—I realise the very concept of what I have held to be a 'PC' since childhood has changed dramatically in a very short 
-
-### It's not a great sign that the most exciting MMO of 2026 was a restart of a 22 year old game
-Wed, 30 Dec 2026 16:00:00 +0000 — https://www.pcgamer.com/games/mmo/its-not-a-great-sign-that-the-most-exciting-mmo-of-2026-was-a-restart-of-a-22-year-old-game/
-
-2025 was a rough year for MMOs—as we pointed out back then , it was a massacre: New World ended, Greg Street's MMO had its funding pulled, Project Blackbird from Zenimax was shuttered, and a Warhammer MMO got cancelled, too. I even got all existential about it . Now that we're a year on from that bloodletting, what's the state of MMOs today? Uh, not all that much better, to be honest. There have been some interesting independent gems like Project Gorgon and Monsters & Memories , but overall we've mostly been seeing aftershocks, like the kind you get after a nasty earthquake. For starters, Zenimax got suckerpunched again by Microsoft's layoffs—which was a great bloody shame, given not only the sorrows of Project Blackbird being shuttered a year prior, but also the fact that ESO really seemed to be making an effort to turn it around. Now the remaining developers will have to carry those plans forward with a 60% reduction in staff . Destiny 2, which I'd at the least consider MMO-adjacent, announced it'd be winding down its updates (though it might be coming back , just how, we're yet to see). Stars Reach, an initially pretty exciting debut from one of the guys who made Ultima Online, is still very interesting but unfinished . World of Warcraft: Midnight had an impressive start, but has been marred by so many bugs in its subsequent patches that it literally had to slow down its update cadence. And while Final Fantasy 14: Evercold has a lot of interesting revamps promised, that'll
-
-### PC Gamer chief cozy officer Lauren Morton's top 10 games of 2026
-Wed, 30 Dec 2026 15:00:00 +0000 — https://www.pcgamer.com/games/pc-gamer-chief-cozy-officer-lauren-mortons-top-10-games-of-2026/
-
-In addition to our official GOTY list and personal picks , an excellent collection of 2026 games that represent the site as a whole, a few PCG staffers also wrote more personal lists of the games they loved most in 2026 . This is as personal as an end-of-year list gets, and that means no hard rules: Personal lists may contain games that aren't on PC, aren't videogames at all (board games are on the table), and games that didn't release in 2026—as long as they were played this year. 10 10. Thrifty Business This is the 'putting little pixel objects on shelves' of Unpacking with the lite shop management stuff of Tiny Bookshop and I'm so into it even if the vibrant '90s color palette hurts my old eyes. Meticulously organizing a shelf of dog toys for an upcoming event takes me to the kind of mental happy place that I should probably be getting from meditating or something. Thrifty Business is exactly the amount of game I wanted it to be without any extra faff. 9 9. Farm & Feast It's got a 2009 era Facebook game name and an art style to match but I swear Farm & Feast is just a solidly good restaurant sim with a smidge of crop tending. I normally go for the more narrative-driven farm sims but this is a nice break from the likes of Fields of Mistria or Stardew. It ramps up the complexity at just the right pace, adding in entrée ingredient substitutions, drink serving, cleaning, and a patience meter until suddenly you're doing this massive juggling act to keep all your customers fed a
-
-### PC Gamer Hardware Awards: The best PC case of 2026 is... the Corsair Air 5400
-Wed, 30 Dec 2026 14:00:00 +0000 — https://www.pcgamer.com/hardware/pc-cases/pc-gamer-hardware-awards-the-best-pc-case-of-2026-is-the-corsair-air-5400/
-
-Best VR headset 2026 Corsair Air 5400 What a case. This unapologetically wide beast is a classic reimagined for the modern era. And I'm old enough to have owned the last one (it didn't come out that long ago... 2014 was like... three years ago). It's not just a big wide box, this case is split into three chambers for easy access and excellent thermals. Key specs: Mini-ITX, Micro-ATX, ATX, E-ATX | Three chambers | Up to 360 mm radiator support | Black or white | 16.7 kg Read our full review I never thought I'd get a new version of the Corsair Carbide Air 540 . It was a thick, dual-chambered beast with space for a disc drive and a lot of unnecessary room. But I loved it. I thought Corsair had all but moved on entirely from the concept, until news broke of the successor I'd been waiting for all this time: the Corsair Air 5400. Gear of the Year (Image credit: Future) Check out more of the year's best tech in our PC Gamer Hardware Awards 2026 coverage. The Air 5400 is a much better case than the Carbide Air 540 ever was. Corsair has done something special with all the space offered by its overwhelmingly large cuboid frame, directing the airflow from the bottom of the case, over the components, and out of the top using specially designed guides. The Air 5400 is a triple-chamber case; that's one better than the Air 540 and more than most cases I've reviewed this year. It's not just a numbers game, the rear chamber is mostly just for cables and the power supply, but in doing so, keep
-
 ## GameSpot
 
 ### The Biggest New Game Releases Of January 2027
@@ -283,14 +273,4 @@ Dear reader: please find enclosed a box containing no fewer than three cool vide
 Thu, 31 Dec 2026 10:00:00 +0000 — https://www.rockpapershotgun.com/the-seventh-rps-christmas-cracker-2026
 
 In this strange twilight. 'twixt Yuletide and the next star voyage, the RPS treehouse hurriedly conspires. Quills scratch and parchments spill as its panicked denizens roll up their explosive-laced gambits: Christmas Crackers. This year's last, desperate chance to be funny. Time to enjoy your lovely joke! Read more
-
-### Mark's most anticipated PC games for 2027
-Wed, 30 Dec 2026 17:00:00 +0000 — https://www.rockpapershotgun.com/marks-most-anticipated-pc-games-for-2027
-
-2026 had video games. 2027 will have video games. Possibly not as many video games which are up my alley as this year did, at least judging by the currently announced releases, but there&rsquo;ll no doubt be ones which I end up loving that I&rsquo;m not pining for right now. There&rsquo;s always room for an Esoteric Ebb to come and knock my socks off. Anyway, here are four games and one chunky expansion that I&rsquo;m genuinely excited about, and are either slated for 2027 or claimed to be coming then by reports. Only one of them&rsquo;s a racing game, so I&rsquo;ve really, really exercised some serious self-discipline. Without further ado. Read more
-
-### The RPS Selection Box: Jeremy's bonus games of the year 2026
-Wed, 30 Dec 2026 16:00:00 +0000 — https://www.rockpapershotgun.com/the-rps-selection-box-jeremys-bonus-games-of-the-year-2026
-
-It was tough to squeeze out Selection Box choices this year, mostly because I was way too busy in 2026 covering guidable games to play much else. Some of those were real stinkers (I'm looking at you, Crimson Desert and Beast of Reincarnation ), so when I did have time to play something, it was usually something at least twenty years old like Final Fantasy XII , because that's what I do to keep myself functioning after experiencing an endless array of contemporary sameness. With this in mind, I haven't finished two out of the three picks below, but all of these stood out to me for one reason or another. Here's hoping that 2027 grants me a few more opportunities to smell the flowers growing atop the grassy hillock that covers the guides mines. Read more
 

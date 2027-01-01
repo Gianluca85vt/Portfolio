@@ -1,72 +1,92 @@
-# Manga — harvested 2027-01-01T13:12:00.801Z
+# Manga — harvested 2027-01-01T21:00:08.760Z
 
 ## Anime News Network
 
-### The Quintessential Quintuplets Franchise Reveals 10th Anniversary Visual, New Game in Development
-Fri, 01 Jan 2027 07:19:36 -0500 — https://www.animenewsnetwork.com/news/2027-01-01/the-quintessential-quintuplets-franchise-reveals-10th-anniversary-visual-new-game-in-development/.245373
+### Blue Box Season 2 ‒ Episode 12
+Fri, 01 Jan 2027 13:30:00 -0500 — https://www.animenewsnetwork.com/review/blue-box-season-2/episode-12/.245363
 
-Game titled <cite>Gotōbun no Hanayome: Quintet Memorial</cite> is in development
+We can just let these kids enjoy their happy Valentine's day together and assume that everything is going to work out just fine in the end.
 
-### Mushoku Tensei: Jobless Reincarnation Season 3 Anime's Part 2 Airs in July 2027
-Fri, 01 Jan 2027 06:48:49 -0500 — https://www.animenewsnetwork.com/news/2027-01-01/mushoku-tensei-jobless-reincarnation-season-3-anime-part-2-airs-in-july-2027/.245375
+### Shonen Racket Volumes 1-3 Manga Review
+Fri, 01 Jan 2027 12:00:00 -0500 — https://www.animenewsnetwork.com/review/shonen-racket/volumes-1-3/.244850
 
-Teaser visual revealed
+A stellar sports story that treats amnesia with the weight it deserves, and not as a trope.
 
-### Happy New Year From Around the Anime World: Counting Sheep Part III
-Fri, 01 Jan 2027 06:00:00 -0500 — https://www.animenewsnetwork.com/interest/2027-01-01/happy-new-year-from-around-the-anime-world-counting-sheep-part-iii/.245374
+### Voice Actor Junya Enoki Announce Marriage to TV Tokyo Announcer Yuka Takezaki
+Fri, 01 Jan 2027 11:50:43 -0500 — https://www.animenewsnetwork.com/interest/2027-01-01/voice-actor-junya-enoki-announce-marriage-to-tv-tokyo-announcer-yuka-takezaki/.245384
 
-Featuring <i>Ranma 1/2, Cosmic Princess Kaguya!, The Summer Hikaru Died, Uma Musume, Free!, Classroom of the Elite, Death Note,</i> <i>Monster Hunter</i>, Shoji Kawamori, Hajime Kamoshida, & more!
+Voice of Jujutsu Kaisen's Yūji Itadori announced his marriage on New Year's Day
 
-### Happy New Year From Around the Anime World: Counting Sheep Part II
-Fri, 01 Jan 2027 04:30:00 -0500 — https://www.animenewsnetwork.com/interest/2027-01-01/happy-new-year-from-around-the-anime-world-counting-sheep-part-ii/.245372
+### Voice Actor Lynn Announces Marriage
+Fri, 01 Jan 2027 11:18:40 -0500 — https://www.animenewsnetwork.com/interest/2027-01-01/voice-actor-lynn-announces-marriage/.245383
 
-Featuring <i>Chainsaw Man, My Hero Academia, Spy x Family, Frieren, Sound! Euphonium, RuriDragon, Made in Abyss, Lucky Star, Castlevania,</i> Gen Hoshino, & more!
+Voice of <i>Gundam: The Witch From Mercury's</i> Miorine announced her marriage… but not to Suletta's voice Kana Ichinose
 
-### Japan's Video Game Rankings, December 14-20
-Fri, 01 Jan 2027 03:30:00 -0500 — https://www.animenewsnetwork.com/news/2027-01-01/japan-video-game-rankings-december-14-20/.245343
+### Voice Actor Maki Kawase Announces Marriage
+Fri, 01 Jan 2027 11:05:36 -0500 — https://www.animenewsnetwork.com/interest/2027-01-01/voice-actor-maki-kawase-announces-marriage/.245382
 
-<cite>Rhythm Heaven Groove</cite> returns to #1
+Voice of Zombie Land Saga's Junko Konno announced her marriage in handwritten letter
 
-### Happy New Year From Around the Anime World: Counting Sheep Part I
-Fri, 01 Jan 2027 03:00:00 -0500 — https://www.animenewsnetwork.com/interest/2027-01-01/happy-new-year-from-around-the-anime-world-counting-sheep-part-i/.245370
+### Disney+ 2027 Korean Slate Includes Live-Action Series of 3 Webtoons
+Fri, 01 Jan 2027 10:15:00 -0500 — https://www.animenewsnetwork.com/news/2027-01-01/disney-2027-korean-slate-includes-live-action-series-of-3-webtoons/.245356
 
-Featuring <i>One Piece, Frieren, Jojo's Bizarre Adventure, Medalist, The Quintessential Quintuplets, Goodbye Lara, A Lull in the Sea, Black Cat,</i> Bow Ditama, <i>Dekin no Mogura: The Earthbound Mole</i>, & more!
+<i>Portraits of Delusion</i>, <i>Born Guilty</i>, <i>A Man's Man</i> will stream on Disney+, Hulu in U.S.
 
-### The Apothecary Diaries Anime Film Stays at #3, Godzilla Minus Zero Drops to #7
-Fri, 01 Jan 2027 02:30:00 -0500 — https://www.animenewsnetwork.com/news/2027-01-01/the-apothecary-diaries-anime-film-stays-at-no.3-godzilla-minus-zero-drops-to-no.7/.245323
+### This Week in Games - An Ultra-Hiatus, and Interview with the Digimon Alysion Team
+Fri, 01 Jan 2027 10:00:00 -0500 — https://www.animenewsnetwork.com/this-week-in-games/2027-01-01/an-ultra-hiatus-and-interview-with-the-digimon-alysion-team/.245324
 
-<cite>Chiikawa the Movie</cite> drops to #10
+The wait is almost over - <i>White Album 2</i>'s remaster is coming!
 
-### Comiket 109 Draws 410,000 Attendees Across 3 Days
-Fri, 01 Jan 2027 01:35:39 -0500 — https://www.animenewsnetwork.com/news/2027-01-01/comiket-109-draws-410000-attendees-across-3-days/.245367
+### Currency Reform Webtoon Gets Live-Action Series
+Fri, 01 Jan 2027 09:15:00 -0500 — https://www.animenewsnetwork.com/news/2027-01-01/currency-reform-webtoon-gets-live-action-series/.245355
 
-Event ran for 3 days from Tuesday to Thursday
+Story follows man whose life falls apart over small sum of money
 
-### In Memoriam
-Thu, 31 Dec 2026 23:50:00 -0500 — https://www.animenewsnetwork.com/news/2026-12-31/in-memoriam/.245151
+### The Winter 2027 Anime Preview Guide
+Fri, 01 Jan 2027 09:00:00 -0500 — https://www.animenewsnetwork.com/preview-guide/2027/winter/.244827
 
-To those who left us in 2026
+It's the Winter 2027 Anime Preview Guide! We're starting off with a bang with the much-anticipated adaptation of <b>Spirit Circle</b>, plus the returns of <b>Shangri-La Frontier, Disney Twisted Wonderland</b>, and <b>Mashle</b>!
 
-### LONA Original Anime's 1st 4 Minutes Streamed
-Thu, 31 Dec 2026 22:01:40 -0500 — https://www.animenewsnetwork.com/news/2026-12-31/lona-original-anime-1st-4-minutes-streamed/.245366
+### Happy New Year From Around the Anime World: Counting Sheep Part V
+Fri, 01 Jan 2027 09:00:00 -0500 — https://www.animenewsnetwork.com/interest/2027-01-01/happy-new-year-from-around-the-anime-world-counting-sheep-part-v/.245378
 
-Anime by Wit Studio debuts in April with stream by HIDIVE
+Featuring CLAMP, <i>That Time I Got Reincarnated as a Slime, Shangri-La Frontier, Slayers, Takopi's Original Sin, Sgt. Frog, Dara-san of Reiwa, Kamen Rider</i>, Akari Kito, Visual Arts/Key, Kouji Seo, & more!
 
-### Former NMB48 Idol Sayaka Yamamoto Announces Marriage
-Thu, 31 Dec 2026 18:40:01 -0500 — https://www.animenewsnetwork.com/interest/2026-12-31/former-nmb48-idol-sayaka-yamamoto-announces-marriage/.245358
+### Laid-Back Camp Season 4's Updated Visual Unveils April 1 Debut
+Fri, 01 Jan 2027 08:29:56 -0500 — https://www.animenewsnetwork.com/daily-briefs/2027-01-01/laid-back-camp-season-4-updated-visual-unveils-april-1-debut/.245379
 
-Singer announced her marriage hours before New Year's rolled in
+The official website for the television anime of Afro's Laid-Back Camp manga updated the main visual for the anime's fourth season on Friday. The visual...
 
-### Live-Action City Hunter 2 Film to Stream on Netflix on April 10
-Thu, 31 Dec 2026 18:08:29 -0500 — https://www.animenewsnetwork.com/news/2026-12-31/live-action-city-hunter-2-film-to-stream-on-netflix-on-april-10/.245365
+### Kakao Ent. to Spin Off Webtoon & Web Novel Business, Sell It to Kakao piccoma
+Fri, 01 Jan 2027 08:15:00 -0500 — https://www.animenewsnetwork.com/news/2027-01-01/kakao-ent-to-spin-off-webtoon-and-web-novel-business-sell-it-to-kakao-piccoma/.245221
 
-3 main leads return with Keiichirō Shiraki directing sequel
+New company is tentatively named KakaoPage
 
 ## Crunchyroll News
 
 _Nothing in the last 48 hours._
 
 ## Anime Corner
+
+### Voice Actress Maki Kawase Announces Marriage
+Fri, 01 Jan 2027 17:05:09 GMT — https://animecorner.me/voice-actress-maki-kawase-announces-marriage/
+
+Voice actress Maki Kawase, known for her roles in Zombie Land Saga and Kuma Kuma Kuma Bear, announced her marriage on January 1, 2027.
+
+### Zenless Zone Zero Version 3.5 Launches January 13 With Cecilia, Hugie and New Events
+Fri, 01 Jan 2027 16:55:00 GMT — https://animecorner.me/zenless-zone-zero-version-3-5-january-13-cecilia-hugie/
+
+The "In Our Times" update adds two S-Rank Agents, anniversary events, an outfit vote and a 6.6 billion Polychromes prize pool.
+
+### Everyone’s Darling Has a Secret Reveals New Visual, Second Ending Theme Song
+Fri, 01 Jan 2027 16:34:25 GMT — https://animecorner.me/everyones-darling-has-a-secret-reveals-new-visual-second-ending-theme-song/
+
+Everyone’s Darling Has a Secret anime revealed a new visual featuring Indigo Impulse and a 90-second preview of the ending theme song “promise.”
+
+### The Quintessential Quintuplets Announces New Game for 2027, Reveals Manga’s 10th Anniversary Visual
+Fri, 01 Jan 2027 13:54:26 GMT — https://animecorner.me/the-quintessential-quintuplets-quintet-memorial-game-2027/
+
+The Quintessential Quintuplets: Quintet Memorial new game is coming to PC, iOS, and Android in 2027 with an original romantic comedy story.
 
 ### Mushoku Tensei Season 3 Cour 2 Reveals July 2027 Premiere and Orsted Teaser Visual
 Fri, 01 Jan 2027 11:00:42 GMT — https://animecorner.me/mushoku-tensei-season-3-cour-2-reveals-july-2027-premiere-and-orsted-teaser-visual/
@@ -108,27 +128,12 @@ Thu, 31 Dec 2026 14:26:36 GMT — https://animecorner.me/review-ave-mujica-prima
 
 Ave Mujica prima aurora anime movie was more than just something that could've been&hellip;
 
-### Monogatari Series Announces New Yoimonogatari: Mayoi Snail Episode With Teaser Trailer
-Thu, 31 Dec 2026 13:21:18 GMT — https://animecorner.me/monogatari-series-new-anime-episode-after-karen-ogre/
-
-Aniplex revealed the first teaser for Yoimonogatari: Mayoi Snail following the New Year’s Eve broadcast of Karen Ogre.
-
-### The Fragrant Flower Blooms With Dignity Manga to End in 2027
-Thu, 31 Dec 2026 12:49:59 GMT — https://animecorner.me/the-fragrant-flower-blooms-with-dignity-manga-to-end-in-2027/
-
-Saka Mikami confirmed that The Fragrant Flower Blooms with Dignity manga will end in 2027 in a year-end message to readers.
-
-### BanG Dream! MyGO!!!!! // Ave Mujica Anime Features Nyamu Yutenji in Countdown Video
-Thu, 31 Dec 2026 03:30:34 GMT — https://animecorner.me/bang-dream-mygo-ave-mujica-anime-features-nyamu-yutenji-in-countdown-video/
-
-BanG Dream! MyGO!!!!! // Ave Mujica anime features Nyamu Yutenji (CV: Akane Yonezawa) accompanied&hellip;
-
-### The Fall 2026 Anime That Never Won a Week but Never Left the Top Ten
-Thu, 31 Dec 2026 00:57:37 GMT — https://animecorner.me/fall-2026-anime-never-won-a-week-never-left-top-ten/
-
-Four Fall 2026 anime made the top ten in all 12 of Anime Corner’s weekly polls without a single win, including Black Clover Season 2.
-
 ## MyAnimeList News
+
+### North American Anime & Manga Releases for January
+Fri, 01 Jan 2027 11:03:08 -0800 — https://myanimelist.net/news/75122095?_location=rss
+
+Here are the North American anime, manga, and light novel releases for January. Week 1: January 5 - 11 Anime Releases Mato Seihei no Slave 2 (Chained Soldier Season 2) Blu-ray Manga Releases Ai no Irezumi (Love Tattoo) Akatsuki no Yona (Yona of the Dawn) Vol.47 Belle Poup&eacute;e no Super Darling Konyaku: "Konomi ja Nai" to Iwareta Ningyou Hime, Gaman wo Yametara Ouji ga Deredere ni Natta. Jitsu ni Ui! (The Princess Groom) Vol.2 Choujun! Choujou-senpai (Super Psychic Policeman Chojo)...
 
 ### Voice Actress Lynn Announces Marriage
 Thu, 31 Dec 2026 21:19:12 -0800 — https://myanimelist.net/news/75120016?_location=rss

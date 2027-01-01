@@ -1,6 +1,41 @@
-# Film & TV — harvested 2027-01-01T13:12:00.801Z
+# Film & TV — harvested 2027-01-01T21:00:08.760Z
 
 ## Variety
+
+### Mark Rober on Hiring Jimmy Kimmel as a Fart Sommelier in New Netflix Series Schooled! and Keeping His Shows Authentic: I ll Never Run Out of Ideas
+Fri, 01 Jan 2027 19:29:00 +0000 — https://variety.com/2027/tv/global/mark-rober-schooled-jimmy-kimmel-netflix-interview-1236982744/
+
+Mark Rober is one of the most famous people on the planet, at least for those under the age of 30. Dubbed the Willy Wonka of engineering, Rober, a former NASA scientist, launched his eponymous YouTube channel in 2011. Fifteen years on, it boasts around 90 million subscribers, who tune in to watch videos titled [ ]
+
+### Rose Bowl Game Delayed to Jan. 2 Due to Heavy Rain
+Fri, 01 Jan 2027 18:53:21 +0000 — https://variety.com/2027/tv/news/rose-bowl-game-delayed-jan-2-heavy-rain-1236987547/
+
+The 2026 Rose Bowl Game has officially been delayed due to the heavy rain that is pelting Southern California. The game will now take place on Saturday, Jan. 2, per an official statement posted online, with kickoff scheduled for 1 p.m. PT/4 p.m. ET. It will also still be broadcast on ABC. Per the statement, [ ]
+
+### Small Town Trouble: Texas Mysteriously Pulled From Bravo and Removed From Peacock
+Fri, 01 Jan 2027 18:46:00 +0000 — https://variety.com/2027/tv/news/small-town-trouble-texas-pulled-from-bravo-removed-from-peacock-1236987515/
+
+In an unusual move, the freshman Bravo show Small Town Trouble: Texas has mysteriously been pulled from both the streaming service Peacock and from Bravo on Demand, not even appearing in search. Generally, Peacock viewers are able to watch even shows that have been canceled or, to use the Bravo term of art, paused, in [ ]
+
+### K-Pop Star Rain Plays Yangon on New Year s Eve, Agency Insists Myanmar Concert Had No Political Aim
+Fri, 01 Jan 2027 17:28:30 +0000 — https://variety.com/2027/music/news/kpop-star-rain-plays-myanmar-show-un-expert-plea-1236987520/
+
+K-pop star Rain went ahead with a New Year s Eve concert in Yangon, Myanmar, despite appeals from a United Nations human rights expert and pro-democracy campaigners, with his agency saying on Friday that the appearance carried no political intent. Rain, 44, whose real name is Jung Ji-hoon, began his set at 11:30 p.m. local time [ ]
+
+### Hilary Duff, Ryan Seacrest, Anderson Cooper, Andy Cohen and More Celebrate New Year s Eve: Celeb Red Carpet Photos (December 2026)
+Fri, 01 Jan 2027 17:20:10 +0000 — https://variety.com/gallery/best-red-carpet-photos-celeb-december-2026/
+
+December started with a rain day in Los Angeles. The world premiere of “Dune: Part Three” was postponed from Dec. 1 to the following day due to the storm that clobbered much of the area with rain and high winds. When the (dry) carpet was eventually rolled out, Zendaya, Timothée Chalamet, Anya Taylor-Joy and Florence [ ]
+
+### Anne Hathaway on ‘The Odyssey’ Awards Buzz, What She Knows About ‘Devil Wears Prada 3’ and Adding Taylor Swift to Her Wish List of Directors
+Fri, 01 Jan 2027 17:00:00 +0000 — https://variety.com/2027/film/features/anne-hathaway-the-odyssey-devil-wears-prada-3-taylor-swift-1236987303/
+
+In case you missed it, Anne Hathaway had a massive 2026 at the movies. The Oscar winner’s individual box office gross surged to nearly $3 billion thanks to five movies: “The Odyssey,” “The Devil Wears Prada 2,” “Mother Mary,” “The End of Oak Street” and “Verity.” Plus, three of those five releases (“The Odyssey,” “Prada” [ ]
+
+### The Most Anticipated Films of 2027
+Fri, 01 Jan 2027 16:15:00 +0000 — https://variety.com/lists/biggest-movies-2027-most-anticipated/
+
+After the domestic box office rebounded and hit $10 billion for the first time since the pandemic, the bar is set high for 2027. Luckily, there are some major movies on the horizon that should please just about everyone. For many fans, the biggest movie to watch is Avengers: Secret Wars, arriving a year after [ ]
 
 ### Wyclef Jean, Madeline Nelson Board Haiti-Shot Tribeca Film The Tropic Sun and His Eyes as Executive Producers (EXCLUSIVE)
 Fri, 01 Jan 2027 13:00:00 +0000 — https://variety.com/2027/film/news/wyclef-jean-haiti-film-tropic-sun-and-his-eyes-1236986827/
@@ -17,42 +52,37 @@ Fri, 01 Jan 2027 05:20:00 +0000 — https://variety.com/2026/music/news/alicia-k
 
 Alicia Keys, who hosted the Grammys twice previously, will return for a third stint as host for the 2027 ceremony, as the show makes its return to ABC for the first time in decades. Keys prior hosting gigs were in 2019 and 2020. The announcement came shortly into the new year on the east coast, [ ]
 
-### Ryan Seacrest Rings in 2027 on Dick Clark’s New Year s Rockin Eve
-Fri, 01 Jan 2027 05:02:00 +0000 — https://variety.com/2026/tv/news/ryan-seacrest-2027-dick-clarks-new-years-rockin-eve-1236987187/
-
-A tuxedoed Ryan Seacrest once again counted down the seconds to the start of 2027 on ABC’s “Dick Clark’s New Year’s Rockin’ Eve With Ryan Seacrest 2027” alongside a packed roster of celebs, musical guests and more on the annual broadcast. Seacrest was joined by artist and actress Rita Ora, who served as co-host [ ]
-
-### Taylor Swift Delivers Surprise Message to Fans on Dick Clark s New Year s Rockin Eve With Ryan Seacrest
-Fri, 01 Jan 2027 04:41:15 +0000 — https://variety.com/2026/music/news/taylor-swift-dick-clarks-new-years-rockin-eve-seacrest-1236987136/
-
-Taylor Swift stayed home, but she still took part in ABC s “Dick Clark s New Year s Rockin Eve With Ryan Seacrest” special this time around. Swift delivered a prerecorded message for the annual ABC broadcast that rings in the new year with host Seacrest and satellite feeds in Las Vegas and Chicago. Swift sat in front [ ]
-
-### Sri Ramakrishna Two-Part Biopic in the Works From Avijatrik Director Subhrajit Mitra (EXCLUSIVE)
-Fri, 01 Jan 2027 02:30:00 +0000 — https://variety.com/2026/film/news/sri-ramakrishna-biopic-subhrajit-mitra-1236985996/
-
-The life of Sri Ramakrishna Paramahamsa, the 19th-century Bengali mystic whose followers carried his teachings well beyond India, is headed to the big screen in a two-part feature from Subhrajit Mitra, director of the Indian National Film Award-winning Avijatrik. Titled Yugavatar Sri Ramakrishna, the project will run to about six hours across its two halves. [ ]
-
-### Kiefer Sutherland Charged With Battery and Assault by L.A. City Attorney
-Fri, 01 Jan 2027 01:17:36 +0000 — https://variety.com/2026/tv/news/kiefer-sutherland-charged-battery-assault-misdemeanors-1236987268/
-
-Kiefer Sutherland has been charged by the Los Angeles City Attorney with three misdemeanor counts of criminal threats, battery and assault likely to produce great bodily injury. The charges stem from Sutherland s arrest last Jan. 12, after an alleged assault on a rideshare driver in Hollywood. On Dec. 24, the Los Angeles County District Attorney [ ]
-
-### Los Lobos Co-Founder Louis Pérez Dies at 73
-Fri, 01 Jan 2027 00:45:33 +0000 — https://variety.com/2026/music/obituaries-people-news/los-lobos-louis-perez-dead-1236987295/
-
-Louie Pérez, the songwriter, guitarist, acoustic multi-instrumentalist and original drummer who led the East Los Angeles band Los Lobos to international prominence over the course of 53 years, died Thursday after suffering a stroke. He was 73. Perez had been sidelined by a heart attack earlier this year. “It is with heavy hearts that we [ ]
-
-### Chappell Roan Says She Got Past Hell of Writer s Block and Her Second Album Is 80% Written : I m Happy Again, Therefore It s So Much Easier to Make Fun Songs
-Fri, 01 Jan 2027 00:06:04 +0000 — https://variety.com/2026/music/news/chappell-roan-newsletter-end-year-second-album-1236987275/
-
-Chappell Roan writes a newsletter to her fans at the end of each year. As 2025 came to a close, she didn t sound in the best of spirits. Life is very hard and very dark, especially right now, she wrote at that time. “I was telling a friend that this year was the hardest year [ ]
-
-### Critic Removes Negative Harry Potter Review From Rotten Tomatoes After Being Slammed for Not Watching the Show
-Thu, 31 Dec 2026 23:49:45 +0000 — https://variety.com/2026/tv/news/critic-removes-negative-harry-potter-review-rotten-tomatoes-1236987272/
-
-YouTuber and critic Jessie Earl, known as Jessie Gender on X and YouTube, has removed her negative review of HBO s new Harry Potter series from Rotten Tomatoes after social media users complained that she admitted she had not watched the show. I have personally pulled down my review from RT. While I stand by my [ ]
-
 ## The Hollywood Reporter
+
+### Rose Bowl Game Postponed to Jan. 2 Due to Severe Weather in California
+Fri, 01 Jan 2027 19:33:53 +0000 — https://www.hollywoodreporter.com/tv/tv-news/rose-bowl-game-2027-postponed-severe-weather-california-1236788587/
+
+Kickoff is now scheduled for 1 p.m. PT / 4 p.m. ET on Saturday.
+
+### Just South of Milan, a Curated Vision of Shopping Unfolds With Fidenza Village
+Fri, 01 Jan 2027 18:14:24 +0000 — https://www.hollywoodreporter.com/lifestyle/shopping/fidenza-village-milan-bicester-collection-outlet-review-1236781144/
+
+Fidenza Village has become a shopping stop both in-the-know locals and tourists alike, with designer boutiques and restaurants nestled amongst a charming setting inspired by European hamlets
+
+### Peach Bowl Livestream: Where To Watch Georgia Bulldogs vs. BYU Cougars Game Online
+Fri, 01 Jan 2027 18:00:00 +0000 — https://www.hollywoodreporter.com/tv/tv-news/watch-georgia-byu-peach-bowl-2027-free-football-livestream-1236787419/
+
+The No. 8 Cougars face the No. 1 Bulldogs for this year's showdown in Atlanta.
+
+### TV Premiere Dates 2027: The Complete Guide
+Fri, 01 Jan 2027 15:30:00 +0000 — https://www.hollywoodreporter.com/lists/2027-tv-premiere-dates-calendar/
+
+A comprehensive, regularly updated list of start dates for series and specials on streaming, broadcast and cable.
+
+### The Great Authors We ve Lost to Social Media
+Fri, 01 Jan 2027 15:00:00 +0000 — https://www.hollywoodreporter.com/news/general-news/stephen-king-jk-rowling-joyce-carol-oates-authors-social-media-1236787417/
+
+Stephen King, J.K. Rowling, Joyce Carol Oates and the unwritten stories we might have gotten if not for the lure of X.
+
+### The Most Anticipated Movies of 2027
+Fri, 01 Jan 2027 15:00:00 +0000 — https://www.hollywoodreporter.com/lists/most-anticipated-movies-films-2027/
+
+Sequels, prequels, threequels and even some originals are coming up, with audiences expecting new ‘Lord of the Rings,' ‘The Mummy,' 'Star Wars' and Superman films.
 
 ### Netflix’s New Releases Coming in January 2027
 Fri, 01 Jan 2027 13:00:00 +0000 — https://www.hollywoodreporter.com/tv/tv-news/netflix-january-2027-new-releases-movies-tv-1236788525/
@@ -72,39 +102,54 @@ Darren Aronofsky produced the directorial debut of 'Black Swan' screenwriter Mar
 ### Alicia Keys to Return as Host of the 2027 Grammys
 Fri, 01 Jan 2027 05:21:24 +0000 — https://www.hollywoodreporter.com/music/music-news/grammys-2027-host-alicia-keys-1236788483/
 
-The 17-time Grammy winner served as the host of music's biggest night in 2019 and 2020.
-
-### Anderson Cooper Loses It When Andy Cohen Suggests Sparring With AI on NYE: Not Our Friend
-Fri, 01 Jan 2027 04:05:55 +0000 — https://www.hollywoodreporter.com/tv/tv-news/anderson-cooper-laughs-andy-cohen-suggests-sparring-ai-nye-1236788424/
-
-The Bravo mainstay had the journalist laughing again on CNN's holiday special, 'New Year’s Eve Live.'
-
-### With the Winter Classic, Hockey s Ready for Its Fashion Moment
-Fri, 01 Jan 2027 02:18:22 +0000 — https://www.hollywoodreporter.com/lifestyle/style/winter-classic-style-utah-mammoth-arrival-outfits-1236787841/
-
-Inside the Utah Mammoth's après-ski-inspired looks ahead of the 2026 NHL Winter Classic.
-
-### Critic Pulls Harry Potter Rotten Tomatoes Review Following Backlash for Not Watching Show
-Fri, 01 Jan 2027 01:50:09 +0000 — https://www.hollywoodreporter.com/tv/tv-news/critic-pulls-harry-potter-rotten-tomatoes-review-jk-rowling-1236788378/
-
-According to screenshots, Jessie Earl wrote of the HBO series, "Should not be watched, not only for being a vapid simulacrum that lacks a reason for existing outside the financial, but for the real-life harm that it is complicit in enabling."
-
-### ‘Real Housewives’ Star Wendy Osefo’s Husband Says Netflix Should Make a Movie About Their “Story” After Legal Battle
-Fri, 01 Jan 2027 00:41:08 +0000 — https://www.hollywoodreporter.com/movies/movie-news/real-housewives-wendy-osefo-husband-netflix-movie-legal-battle-1236788022/
-
-'The Real Housewives of Potomac' star and her husband Eddie Osefo were arrested on 16 insurance fraud charges in October 2025.
-
-### Kiefer Sutherland Charged in L.A. Ride-Share Driver Altercation
-Fri, 01 Jan 2027 00:36:36 +0000 — https://www.hollywoodreporter.com/news/general-news/kiefer-sutherland-charged-l-a-ride-share-driver-altercation-1236788327/
-
-The actor was arrested after the January 2026 incident.
-
-### The Best Horror Movies of 2026
-Thu, 31 Dec 2026 23:48:22 +0000 — https://www.hollywoodreporter.com/lists/the-best-horror-movies-2026/
-
-From the films that dominated the headlines for months to the ones that flew under the radar, these were the essential watches of the year.
+The 17-time Grammy winner emceed music's biggest night in 2019 and 2020.
 
 ## Deadline
+
+### 2026 U.S. Box Office Ends With $10.6B, +17% From 25 Best Since 2019; Disney Led With $2.4B
+Fri, 01 Jan 2027 19:50:06 +0000 — https://deadline.com/2027/01/2026-box-office-u-s-final-1237261234/
+
+The U.S./Canada box office is wrapping up the year with $10.6 billion, +17%, per Rentrak this morning. As we told you all along, that s the best year since 2019 s $11.4M, and possibly the eighth best annual gross the North American box office has ever seen. A more finite figure is coming soon which will determine [ ]
+
+### Rose Bowl Game Postponed Till Saturday Due To Heavy California Rain
+Fri, 01 Jan 2027 19:13:20 +0000 — https://deadline.com/2027/01/rose-bowl-game-postponed-1237261235/
+
+This year s Rose Bowl Game in Pasadena, originally set for tonight, has been delayed until Saturday, January 2, due to the heavy rains soaking Southern California and prompting flash flood and tornado warnings. The postponement the first in the event s 125-year history was just announced in a joint statement by College Football Playoff, [ ]
+
+### Marvel Cinematic Universe Racks Up $4.4B In 2026, More Than Some Studios; Reps 12% Of $35B+ Global B.O.
+Fri, 01 Jan 2027 18:46:00 +0000 — https://deadline.com/2027/01/box-office-2026-mcu-doomsday-spider-man-1237261227/
+
+Behold, and do not deny the power, of the Marvel Cinematic Universe at the global box office which racked up close to $4.4 billion at the 2026 global box office. Going off the Gower Street estimate for year-end B.O. of $35.4 billion (Rentrak is figuring $10.6B of that for North America as of today), the [ ]
+
+### Andrew Lloyd Webber Reveals Mona Lisa Musical Title, Teases Surprise Star
+Fri, 01 Jan 2027 18:19:45 +0000 — https://deadline.com/2027/01/andrew-lloyd-webber-find-the-mona-lisa-musical-1237261224/
+
+Andrew Lloyd Webber, who has long teased a new musical based on the 1911 theft from France s Louvre of the Mona Lisa, has revealed its title and hints at casting a wonderful star who just might come as a surprise. In a New Year s Eve Instagram Story on the composer s IG page, Lloyd Webber [ ]
+
+### 2027 Premiere Dates For New Returning Series On Broadcast, Streaming Cable
+Fri, 01 Jan 2027 18:00:00 +0000 — https://deadline.com/feature/2027-premiere-dates-broadcast-streaming-cable-1237260974/
+
+Here is Deadline&#x2019;s annual list of premiere dates for new and returning TV series. Updated daily, the roster covers hundreds of broadcast, cable and streaming programs debuting in 2027, many still listed as TBA (to be announced). It includes series premieres, season debuts, shows returning from hiatus and some one-offs such as live sports and [ ]
+
+### Terri White Dies: Broadway Star Of Ain’t Misbehavin’ Chicago Was 73
+Fri, 01 Jan 2027 17:31:35 +0000 — https://deadline.com/2027/01/terri-white-dead-1237261212/
+
+Terri White, the musical theater actor who launched her Broadway career as an understudy for Nell Carter in 1978 s Ain’t Misbehavin’ and ten years later starred in a major Broadway revival of the Fats Waller musical, died Monday, December 28, at a hospice facility in Miami. She was 73. Her death was announced by wife [ ]
+
+### Louie Pérez Dies: Los Lobos Guitarist Founding Member Was 73
+Fri, 01 Jan 2027 16:40:22 +0000 — https://deadline.com/2027/01/louie-perez-dead-los-lobos-1237261207/
+
+Louie Pérez, a founding member and guitarist of Los Lobos, the East Lost Angeles band whose fusion of rock and Mexican folk music fueled a decades-long career that included a breakthrough 1987 hit with its cover of Ritchie Valens adaptation of the traditional La Bamba, died Thursday, December 31. He was 73. His death was [ ]
+
+### ‘Ink’ Stars Jack O’Connell Guy Pearce Talk The Birth Of Clickbait, Old Fleet Street The Magic Of Danny Boyle: He s Indefatigable
+Fri, 01 Jan 2027 14:30:00 +0000 — https://deadline.com/2027/01/ink-jack-oconnell-guy-pearce-danny-boyle-interview-1237253433/
+
+When Danny Boyle brought James Graham’s play Ink to the screen, he locked in two major talents as his key players: Jack O’Connell as Larry Lamb, the editor who overhauled UK tabloid paper The Sun, and Guy Pearce as media magnate Rupert Murdoch. Back in 1969, when Murdoch purchased the then-flailing UK newspaper, he was, [ ]
+
+### European Film TV Biz Gears Up For Key Election Year In 2027 Amid Rise Of Far-Right
+Fri, 01 Jan 2027 13:30:00 +0000 — https://deadline.com/2027/01/european-film-tv-biz-2027-elections-1237260054/
+
+Europe is heading into a big election year in 2027 with national polls in seven territories that could have a deep impact on the region’s film and TV sectors across funding, policy and even freedom of expression. Key among these is the French presidential elections in which current opinion polls suggest far-right candidate Marine Le [ ]
 
 ### Christina Ricci Says Her Lack Of Shame Made People Uncomfortable During Topless Yellowjackets Scene
 Fri, 01 Jan 2027 13:02:09 +0000 — https://deadline.com/2027/01/christina-ricci-uncomfortable-topless-yellowjackets-scene-1237261037/
@@ -121,51 +166,6 @@ Fri, 01 Jan 2027 05:04:58 +0000 — https://deadline.com/2026/12/andy-cohen-slam
 
 As the New Year s drinks flow, Andy Cohen is ringing in 2027 with a message condemning artificial intelligence. During CNN s New Year s Eve Live broadcast on Thursday, the Emmy winner declared that bitch is not our friend as he and co-host Anderson Cooper played a game of Agree or Disagree with guest Bridget Everett, who [ ]
 
-### Taylor Swift Surprises New Year s Rockin Eve Audience With Special Message
-Fri, 01 Jan 2027 04:34:51 +0000 — https://deadline.com/2026/12/taylor-swift-surprises-new-years-rockin-eve-audience-video-1237261113/
-
-After a big year for Taylor Swift, the newlywed graced fans with a special message to help them ring in 2027. With 30 minutes left in the year, the 14x Grammy winner made a surprise video appearance during Dick Clark s New Year s Rockin Eve with Ryan Seacrest, wishing her fans high hopes and good vibes [ ]
-
-### Andy Cohen Details Proposal During New Year s Eve Coverage With Anderson Cooper
-Fri, 01 Jan 2027 03:05:15 +0000 — https://deadline.com/2026/12/andy-cohen-details-proposal-new-years-eve-anderson-cooper-1237261151/
-
-As Andy Cohen prepares to kiss his fiancé at midnight, CNN s New Year s Eve Live co-host is sharing his love story while ringing in 2027. On Thursday, the Emmy winner detailed his proposal to Kevin Sobieski while celebrating the new year with co-host Anderson Cooper, hours after announcing his engagement to the finance exec. It [ ]
-
-### 9 Video Games That Impressed Us In 2026
-Fri, 01 Jan 2027 02:30:00 +0000 — https://deadline.com/2026/12/video-games-that-impressed-in-2026-mixtape-onimusha-way-of-the-sword-marvels-wolverine-final-fantasy-resonance-end-of-year-list-1237260129/
-
-One of the joys of playing video games this year was the sheer variety of experiences I could have in a few hours or many weeks. One minute I was tapping back into my childhood nostalgia while decorating Barbie’s DreamHouse, the next I was questioning whether it was worth sacrificing another drop of blood to [ ]
-
-### How To Watch Saturday s Delayed Rose Parade On TV Streaming
-Thu, 31 Dec 2026 23:21:22 +0000 — https://deadline.com/2026/12/how-to-watch-2027-rose-parade-tv-streaming-1237261012/
-
-In a literal case of raining on the parade, the 2027 Tournament of Roses procession has been postponed until Saturday, January 2, as Mother Nature is foiling the New Year s Day festivities for the first time in 20 years. Here s a guide for how to watch the newly rescheduled weekend edition of 138th Rose Parade. [ ]
-
-### Media Stocks Winners Losers In 2026: Shares Catch Year-End Break As AI Darlings Stumble
-Thu, 31 Dec 2026 22:34:51 +0000 — https://deadline.com/2026/12/media-stocks-2026-winners-losers-1237254329/
-
-A booming box office made stars of movie theater stocks in 2026 with AMC Entertainment, Cinemark, Marcus and Imax all cracking the top 10 best performers list. Vibrant demand for live events also powered shares of Live Nation and Sphere, especially after the latter announced plans for a new orb at Universal Resort in Orlando. [ ]
-
-### Kiefer Sutherland Hit With Battery Charge More Over Alleged Uber Driver Assault; 24 Star Looking At Jail Time If Found Guilty
-Thu, 31 Dec 2026 21:47:03 +0000 — https://deadline.com/2026/12/keifer-sutherland-charged-uber-assault-1237260939/
-
-In the last 24 hours the end of 2026 and the start of 2027 aren t looking so celebratory for Kiefer Sutherland. Just days after the L.A. County District Attorney declined to pursue felony charges against the 24 star over an alleged assault of an Uber driver in Hollywood at the beginning of this year, the [ ]
-
-### Disney’s Iger Era Truly Ends: Ex-CEO Quotes Paul McCartney Amid Gratitude -Filled Board Exit
-Thu, 31 Dec 2026 21:21:18 +0000 — https://deadline.com/2026/12/disney-bob-iger-era-ends-1237260913/
-
-Former Disney CEO Bob Iger took note of his official exit from the company Thursday as he exited the company s board of directors. In an Instagram post (read it below), the executive wrote that his departure marks the end of my 52-year journey at the company. I am filled with gratitude optimism . Gratitude [ ]
-
-### Caroline Thompson Dies: Edward Scissorhands The Nightmare Before Christmas Writer Was 70
-Thu, 31 Dec 2026 18:52:41 +0000 — https://deadline.com/2026/12/caroline-thompson-dead-1237260827/
-
-Caroline Thompson, the screenwriter and frequent collaborator of director Tim Burton whose credits include Edward Scissorhands and Henry Selick s The Nightmare Before Christmas, died Tuesday, December 29, of ALS at her ranch in Santa Ynez, California. She was 70 years old. Her death was announced by her friend and publicist Jane Ayer, who noted that [ ]
-
-### A Look Ahead: What s Next For Politics Media In 2027
-Thu, 31 Dec 2026 18:45:00 +0000 — https://deadline.com/2026/12/politics-media-2027-whats-ahead-1237260098/
-
-It was kind of fitting that 2026 would end with a wave of stories about AI and the very imminent warning that without some kind of aggressive intervention, we’re all doomed. The year was filled with all sorts of anxieties about what’s next, largely driven by a tone-deaf class of tech titans who must be [ ]
-
 ## befores & afters
 
 ### Earthbending, Appa-riding and world-building
@@ -179,6 +179,16 @@ Thu, 31 Dec 2026 09:55:43 +0000 — https://beforesandafters.com/2026/12/31/how-
 An excerpt from issue #71 of befores & afters magazine. Subscribe to get the mag. Following the devastating events of Godzilla Minus One , Japan is slowly attempting to rebuild its shattered society, with the country now in 1949 and two years having passed since Godzilla s previous attack. Former kamikaze pilot Kōichi Shikishima, his partner Noriko and their adopted daughter Akiko are among those trying to piece together a new life, but the fragile recovery is soon threatened by another catastrophic monster attack. This time, for Godzilla Minus Zero , the danger is even greater, as Godzilla faces off against the legendary three-headed monster King Ghidorah, plunging Japan into another desperate struggle for survival. Returning writer, director and visual effects supervisor Takashi Yamazaki once again leads the filmmaking team, following the extraordinary success of Godzilla Minus One , which earned the Academy Award for Best Visual Effects at the 96th Oscars. Visual effects were once again central to bringing Godzilla Minus Zero to the screen, with Yamazaki and the team at Shirogumi returning to deliver an even more ambitious kaiju spectacle. The new film required the creation of extensive digital environments, large-scale destruction and intricately realized monster action, with the added challenge of delivering the spectacle on an even bigger canvas as the first Japanese production filmed for IMAX. In this excerpt from befores & afters magazine, we got to speak to the visua
 
 ## IndieWire
+
+### Gen-Z Audiences, Laser-Targeted Marketing, and Obsession -Sized Breakouts: How 2026 Showed the Way Forward for a Film Industry in Turmoil
+Fri, 01 Jan 2027 15:00:00 +0000 — https://www.indiewire.com/news/analysis/2026-showed-forward-consolidating-film-industry-obsession-1235238537/
+
+Industry leaders behind "Hunger Games," "Coyote vs. Acme," "Scary Movie," and "Hadestown" tell IndieWire why this year wasn't an "aberration."
+
+### Hollywood Is Changing, IndieWire Is Evolving with It
+Fri, 01 Jan 2027 14:15:00 +0000 — https://www.indiewire.com/news/general-news/hollywood-changing-indiewire-evolving-with-it-1235239901/
+
+Why IndieWire is introducing digital covers and new series on AI, while doubling down on investigative reporting and analysis.
 
 ### Filmmaker Mark Heyman Knows Plenty About Cults — That s Why His Directorial Debut Is About One
 Thu, 31 Dec 2026 20:00:00 +0000 — https://www.indiewire.com/features/interviews/mark-heyman-pendulum-cults-aronofsky-ai-1235240308/
@@ -205,42 +215,42 @@ Wed, 30 Dec 2026 22:30:00 +0000 — https://www.indiewire.com/features/podcast/d
 
 The director of Pixar's animated hit tells IndieWire about coming back to the studio where he worked on "Inside Out" and how a detour into TV directing for the Cartoon Network helped — and how it didn't.
 
-### With the Right Lighting, ‘Shaun the Sheep: The Beast of Mossy Bottom’ Brings Halloween to New Year s Eve (or Any Other Time of Year)
-Wed, 30 Dec 2026 21:00:00 +0000 — https://www.indiewire.com/features/animation/shaun-the-sheep-beast-of-mossy-bottom-directors-interview-1235240065/
-
-Directors Steve Cox and Matthew Walker tell IndieWire about building a world that could be both scary and fun in the latest Aardman adventure.
-
-### How John Cho Pulled Off His Dangerous Role in Your Mother Your Mother Your Mother
-Wed, 30 Dec 2026 20:30:00 +0000 — https://www.indiewire.com/awards/consider-this/john-cho-interview-your-mother-your-mother-your-mother-1235239875/
-
-The Indie Spirit Award nominee talks to IndieWire about how he found a successful way into playing the Christian antagonist to Mahershala Ali's Muslim hitman in the thoughtful Amazon MGM actioner.
-
-### Inside the Edit of the Most Suspenseful Sequences in Paper Tiger
-Wed, 30 Dec 2026 20:00:00 +0000 — https://www.indiewire.com/features/craft/editor-scott-morris-paper-tiger-making-of-interview-1235237825/
-
-Editor Scott Morris tells IndieWire about crafting the tension in three of the crime drama's most suspenseful sequences.
-
-### Original Dr. Doom Actor Promotes Petition to Release Roger Corman s Ill-Fated 1994 Fantastic Four Movie
-Wed, 30 Dec 2026 19:45:00 +0000 — https://www.indiewire.com/news/general-news/original-dr-doom-actor-release-roger-corman-fantastic-four-1235240086/
-
-Following his cameo in "Avengers: Doomsday," Joseph Culp is advocating for one of cinema's most infamous lost projects to finally see the light.
-
-### He Uploaded Thousands of DVD Commentary Tracks Without Studios Ever Filing a Copyright Takedown — Now, Spotify s Automated Review Systems Are Forcing Him to Stop
-Wed, 30 Dec 2026 19:30:00 +0000 — https://www.indiewire.com/features/interviews/gibop-over-dvd-movie-commentary-podcast-ended-spotify-ai-1235239773/
-
-The untimely end of Gibop, an RSS feed featuring daily uploads of movie commentary tracks, reflects how media rights holders can fail to be the best caretakers of the art they own.
-
-### How Robert Eggers Transformed Aaron Taylor-Johnson Into the ‘Werwulf’
-Wed, 30 Dec 2026 19:00:00 +0000 — https://www.indiewire.com/features/craft/werwulf-aaron-taylor-johnson-transformed-animal-explained-1235240076/
-
-The filmmaker tells IndieWire why they created a prosthetic version of Taylor-Johnson’s writhing, naked body for another actor (who actually played the beast) to break through.
-
-### Magnolia Acquires Patti Smith: Year of Horses, Plans February Theatrical Release
-Wed, 30 Dec 2026 14:15:00 +0000 — https://www.indiewire.com/news/breaking-news/patti-smith-year-of-horses-doc-sells-to-magnolia-1235239981/
-
-Exclusive: Steven Sebring's concert doc captures the punk rock icon's full performance of the album "Horses" at Los Angeles’ Wiltern Theater.
-
 ## The Wrap
+
+### Everything New on Streaming in January 2027
+Fri, 01 Jan 2027 20:15:00 +0000 — https://www.thewrap.com/creative-content/what-to-watch/everything-new-on-streaming-january-2027/
+
+Happy new year, folks! You ve made it to 2027, and if your resolution is to watch more TV and movies, well, that should be fairly easy. As always, the streamers are starting the new month (and in this case, new year, of course) with a round of cuts and additions. That may mean old favorites have moved, and long-awaited streaming releases might have arrived. So, we ve kept track of it all in one place for you. Here s everything new to streaming to kick off the new year. Netflix Jan. 1 “Lock Upp” Season 2 “Mark Rober’s Schooled!” “Old Dog, New Tricks” Season 2 “Too Hot to Handle: Italy” Season 2 “The Twin” “Atomic Blonde” “Best in Show” “Blade Runner 2049” “The Change-Up” “Get Hard” “House Party” (1990) “House Party 2” “House Party 3” “Kingsman: The Secret Service” “Kingsman: The Golden Circle” “The King’s Man” “Knives Out” “The Loud House” Season 6 “Madea’s Family Reunion” “Men in Black” “Men in Black II” “Men in Black 3” “Men in Black: International” “Moonfall” “Patch Adams” “Schindler’s List” “Seven” (1995) “The SpongeBob SquarePants Movie” “Sully” “The Taking of Pelham 123” “Talladega Nights: The Ballad of Ricky Bobby” “The Thing” (1982) “Wanted” (2008) Jan. 4 “The Countess of Monte Cristo” “In Time” (2011) “Raw: 2027” Jan. 5 “Culinary Class Wars” Season 3 “The Proof Is Out There” Season 2 Jan. 6 “The Body at the Mansion” “Bride of the Barrier Master” “Faceless” “Just the Two of Us” “Look Who’s Talking” (1989) “Tainted” Jan. 7 “Pan’s Labyrinth” (2006) “Poser” “Raw Weekly Re
+
+### Rose Bowl Game Postponed for First Time in 125-Year History Due to Rainstorm
+Fri, 01 Jan 2027 19:06:53 +0000 — https://www.thewrap.com/culture-lifestyle/sports/rose-bowl-postponed-rainstorm/
+
+For the first time in its 125-year history, the Rose Bowl Game has been postponed due to weather. Severe rainstorms have caused the College Football Playoff Quarterfinal between the Wake Forest Demon Deacons and Texas Longhorns, initially set for New Year s Day at 5 p.m. PT, to move to Saturday. Kickoff is now scheduled for 1 p.m. PT with the game set to be broadcast on ABC. “The safety of everyone involved is paramount. The latest weather information indicates another storm band is expected to move through the area between 2 and 3 p.m. PT. This developing forecast, combined with the significant rainfall and flooding overnight and this morning, makes postponement the responsible decision,” the official Rose Bowl Game account said in a statement posted on X . “The storm’s impact extends well beyond the stadium, affecting travel and access, stadium operations and demands on local public safety resources,” the statement continues. “Our responsibility is to consider the safety and well-being of student-athletes, coaches, fans, stadium employees, event personnel, first responders and the broader Pasadena and Los Angeles communities.” Rose Bowl Game update: pic.twitter.com/hLcRIEkpQo &mdash; Rose Bowl Game (@rosebowlgame) January 1, 2027 The delay gives officials additional time to address storm-related impacts and prepare for the game. Fans are being asked not to travel to the stadium and to retain their tickets and purchase confirmations. The Rose Bowl will provide further guidan
+
+### MS NOW s Ali Velshi Rips Trump for New Year s Golfing During One and Possibly 2 Wars
+Fri, 01 Jan 2027 18:54:11 +0000 — https://www.thewrap.com/media-platforms/journalism/ms-nows-ali-velshi-rips-trump-golfing-cuba-iran-war/
+
+Guest hosting The Last Word for Lawrence O Donnell on Wednesday, MS NOW s Ali Velshi openly ridiculed President Donald Trump for golfing in the lead-up to New Year s as one and possibly two wars continue to brew in Iran and now Cuba . The host of The 11th Hour broke down the latest news out of Iran and Cuba, with recent reports indicating the the president is back to Iran, maybe. The New York Times reports President Trump is seriously weighing a return to major military strikes in Iran, officials in the United States and Israel say, after weeks of frustration about Iranian attacks in the Strait of Hormuz and the absence of a response from Tehran from diplomatic negotiations, Velshi said during Wednesday s telecast. Remember, this is a war that Donald Trump started 305 days ago and has repeatedly claimed is over, and over in the Unites States favor. This report tonight comes three days after Donald Trump s military attack to free Cuba, which isn t going exactly as he wanted. Sharing that Cuban President Miguel Diaz-Canel responded to Trump s attack earlier this week by saying, We don’t engage in dialogue under pressure, coercion or intimidation, Velshi said that the Wall Street Journal reported that his Cuba strike is making it harder to negotiate the deal that his administration says it wants. Some people familiar with the administration s negotiating efforts worry that Trump resorted to military force without making it sufficiently clear to Cuban officials what concessions h
+
+### Elon Musk Misses Deadline for Full-Length AI Film Version of The Odyssey
+Fri, 01 Jan 2027 18:52:13 +0000 — https://www.thewrap.com/creative-content/movies/elon-musk-the-odyssey-ai-film-grok-imagine-2026-deadline-missed/
+
+Elon Musk has missed a self-imposed deadline to release his own anti-woke, AI film version of The Odyssey using Grok Imagine by the end of 2026. In July, Musk declared that the AI image and video generator would make a full-length movie of The Odyssey that is historically accurate and true to the art of Homer. He would subsequently release a seven-minute first episode of an Odyssey series made via Grok Imagine in collaboration with Wonder Studios and director Dev Walker, though a feature-length film has still not been released. Musk s failed promise comes after he was critical of Christopher Nolan s The Odyssey over the decision to use a diverse cast that included Lupita Nyong’o as Helen of Troy and Elliot Page as Sinon. Though the Grok Imagine version s first episode has racked up 8.3 million views on X, users on the platform have blasted it as asbolute s t and soulless slop with no thought or anything, with one arguing: “This is the Odyssey flop Elon predicted.” A critic at the Telegraph called it so unsettling you can feel your eyeballs twitch at its sloppy gruesomeness, while Forbes contributor Erik Kain said it was one of the worst movies I’ve ever seen.” Watch Episode 1 of our Odyssey series made with Grok Imagine. Let us know in the comments if you'd like a full breakdown of how it was done! Creative collaboration with @WonderStudiosX and director Dev Walker @glumlot_ pic.twitter.com/xpgpkqSCpq &mdash; Grok Imagine (@imagine) October 23, 2026 Meanwhile, Nolan s version
+
+### Dave Chappelle Shocks Andy Cohen With Homophobic Engagement Joke: I Thought You Was a Wife!
+Fri, 01 Jan 2027 17:52:57 +0000 — https://www.thewrap.com/media-platforms/tv/dave-chapelle-andy-cohen-engagement-joke-new-years-eve-live-cnn-interview/
+
+Dave Chapelle left Andy Cohen stunned while discussing the host s recent engagement during CNN s New Years Eve Live coverage on Thursday. Cohen and Anderson Cooper were interviewing Chappelle when he suddenly brought up Cohen s engagement to his partner Kevin Sobieski. Cohen announced the pair s engagement via social media earlier in the day. I heard some fella took the knee and is about to marry you. Is that true, Andy?, the comedian asked, to which Cohen replied: It s true. I went down on my knee. Chappelle, who was surprised to learn that Cohen proposed, responded: I don t know. I thought you was a wife. We ll we re both the men, Cohen, who was left visibly confused by the comment, replied. What can I say? Dave Chappelle asked Andy Cohen on live TV about his engagement to his boyfriend, and then told him he thought he was the wife It was 20 minutes to midnight on CNN, with Anderson Cooper standing right there "I heard some fella took the knee and is about to marry you. Is that… pic.twitter.com/gRRtRY0hrW &mdash; Levils (@builtinlevi) January 1, 2027 Later in the conversation, Chappelle brought up their mutual friend John Mayer, joking that the guitarist is crestfallen because Cohen fell for some other dude. “But when we all see each other, let’s grab a drink, man. I love you all, Chappelle concluded. Stay safe and be well, man. Let’s go get ’em in ’27.” The latest comment comes as Chappelle has faced criticism from the LGBTQ+ community in the past over jokes he s made duri
+
+### The 40 Most Anticipated TV Shows of 2027
+Fri, 01 Jan 2027 17:00:00 +0000 — https://www.thewrap.com/creative-content/tv-shows/most-anticipated-2027-tv-shows-list/
+
+2026 was a year of sweeping industry change, and the aftermath of corporate consolidation has yet to fully unfold in Hollywood and in what we watch. Still, creative highlights like Apple TV’s “Widow’s Bay” and Netflix’s “The Body” brought fresh ideas to the forefront that gathered critical awareness, while HBO’s colossal “Harry Potter” TV adaptation kicked off to record-breaking audiences. Looking to 2027, distributors across broadcast, cable and streaming are planning big TV debuts and returns to keep viewers hooked — and that includes award-worthy favorites, big-budget bets and an almost unlimited variety of procedurals. ABC brings back its hit Kaitlin Olson-led crime dramedy “High Potential” after a long hiatus, and expands the Gen Z-favorite “The Rookie” franchise with a new spinoff, while CBS introduces a new wacky investigator with “Einstein.” Fox will unveil its long-gestating “Baywatch” reboot for a dose of summer fantasy in the winter, and NBC brings back “The Rockford Files” with David Boreanaz and also a funny procedural with “Sunset P.I.” On streaming, Netflix has something to prove after a year of diminished engagement and plans to unveil its TV take on “Scooby-Doo” and “Assassin’s Creed,” while also centering a queer relationship on its crown jewel “Bridgerton.” And HBO will have new seasons of “The Pitt,” “A Knight of the Seven Kingdoms,” “The White Lotus” and so much more. Check out TheWrap’s picks for the most anticipated TV shows of 2027 below: Kaitlin Olson
+
+### How Entertainment Stocks Performed in 2026 Analysis
+Fri, 01 Jan 2027 16:00:00 +0000 — https://www.thewrap.com/industry-news/business/netflix-disney-skydance-fox-comcast-lionsgate-stock-performance-2026/
+
+Another transformative year for Hollywood has come to a close with the major streamers all seeing gains in profitability , the box office roaring back to its highest levels since the COVID pandemic and a wave of media consolidation kicking off with Paramount s $110 billion merger with Warner Bros. Discovery and Fox s $22 billion acquisition of Roku. But that didn t necessarily translate to big gains at the stock market. Instead, many of the companies in the entertainment sector continued to see their share prices slide in 2026 as the industry contended with economic uncertainty, disruption from AI and Big Tech, media consolidation and the ongoing impact of cord-cutting on the declining but still profitable linear TV business. When looking at the major studios on a year-to-date basis, Netflix and Skydance saw massive declines in their stock prices of 31.5% and 39%, respectively. Meanwhile, Fox and Comcast each finished the year roughly flat. But it wasn t all bad as Disney and Lionsgate s stocks saw major gains of 19% and 43%. Read on for TheWrap s full 2026 breakdown by company. Netflix Netflix shares closed at $62.34 apiece on Thursday, wrapping up a year that saw the company battered by its failed $83 billion pursuit of Warner Bros. Discovery s streaming and studio assets and Wall Street s concerns about its stagnating engagement growth. It also was hurt by increased competition from YouTube and a $300 million cut in its ad revenue forecast for 2026, though the ads business
 
 ### Where to Watch New Year s Eve Live: Nashville s Big Bash
 Fri, 01 Jan 2027 00:00:00 +0000 — https://www.thewrap.com/creative-content/music/how-to-watch-nashvilles-big-bash-new-years-live/
@@ -257,90 +267,55 @@ Thu, 31 Dec 2026 22:47:24 +0000 — https://www.thewrap.com/culture-lifestyle/cu
 
 John Legend shared this week that his father, Ronald Lamar Stephens, has died at 77, following a battle with cancer. I can’t remember crying so much in my life, the EGOT winner wrote in a Wednesday Instagram post. Last night, I held the hand of my beautiful, beloved father, Ronald Lamar Stephens, as he left this life. He will always be the coolest person I’ve known, the singer continued. He was a man of deep faith, a man of the Word, but he was also unfailingly inquisitive and open-minded. He spent most of his full-time working life as a United Auto Worker, building semi-trucks on an assembly line. But when he left his day job, he was a renaissance man. View this post on Instagram A post shared by John Legend (@johnlegend) He could tailor his own suit or make it himself. He could carve an ornate mirror frame or footstool from wood. He’d design the furniture and embroider it himself. He’d find ways to MacGyver and remix his way into solving any problem, building any contraption, Legend wrote of his father. He eventually started side-hustle businesses doing commissioned portrait drawings in pencil and selling his unique blend of fedora and baseball cap, Popz Topz.' Legend shared that his parents homeschooled him and his siblings and taught them what it means to be an honorable, righteous human being. When our life circumstances required him to be a single father, he figured it out and made a way out of no way, Legend added. I will always know what it means to be a great father 
 
-### The 8 Best New Movies and Shows to Stream This Weekend on Netflix, HBO and More
-Thu, 31 Dec 2026 22:31:47 +0000 — https://www.thewrap.com/creative-content/what-to-watch/best-new-movies-shows-streaming-this-weekend-jan-1-3/
-
-As 2026 comes to a close and 2027 begins, many of the premier streaming services have opted to kick the new year off in quiet fashion this weekend. Netflix hosts the bulk of this week s biggest premieres. The streamer s arrivals this week include the star-studded second season of one of its many dating reality series, as well as a comedy special starring two former Daily Show colleagues and a new limited series starring Jamie Dornan and Mackenzie Davis. Elsewhere, HBO Max hosts the streaming premiere of a buzzy new documentary, while two very different blockbusters have made their long-awaited VOD debuts this week. Here are the best new movies and shows to stream this weekend. Tom Cruise in Digger (Credit: Warner Bros.) Digger (2026) Digger, one of the year s most divisive films, finally hit the video-on-demand market this week. Director Alejandro González Iñárritu s swing-for-the-fences satirical black comedy stars an unrecognizable Tom Cruise as an elderly, arrogant oil magnate who is tasked with saving the world from the ecological apocalypse that he started. An absurdist, searing takedown of our modern times, Digger divided both moviegoers and critics when it was released in theaters in early October. Since then, though, it has garnered more than its fair share of passionate defenders. Now, you have the chance to make up your own mind about Digger and stream it from the comfort of your home. Joseph Zada and McKenna Grace in The Hunger Games: Sunrise on the Reaping (Credit
-
-### Kiefer Sutherland Charged With Battery in Ride-Share Altercation
-Thu, 31 Dec 2026 22:26:10 +0000 — https://www.thewrap.com/industry-news/public-policy-legal/kiefer-sutherland-charged-battery-uber-altercation/
-
-Kiefer Sutherland was charged Wednesday with battery and other offenses in a case concerning an alleged Jan. 12 assault of an Uber driver . Sutherland was hit with three misdemeanor charges Wednesday: criminal threats, battery and assault by means of force likely to produce great bodily injury. This came days after the L.A. County district attorney s office decided not to pursue felony charges against the actor for the incident earlier in 2026. If Sutherland is found guilty of the charges filed by new L.A. City Attorney Marissa Roy, the 24 star could face more than two years in county jail and fines totaling around $10,000. Roy assumed office Dec. 14 after defeating incumbent Hydee Feldstein Soto and, later, John McKinney in the runoff. In addition to the alleged threats, Roy alleged in court documents that Sutherland did willfully and unlawfully use force and violence and did willfully and unlawfully commit an assault upon the person of RAFAEL M. by any means of force likely to produce great bodily injury. Sutherland s team did not immediately respond to TheWrap s request for comment. No one was injured in the January incident, though the LAPD said at the time that the driver was physically assaulted. Sutherland was booked on suspicion of making felony criminal threats before being released after posting $50,000 bail. Sutherland has been arrested multiple times over the course of his career, with incidents largely concentrated between the late 1980s and the 2000s and primari
-
-### Disneyland to Close Early as Southern California Braces for Severe Storms and Flooding
-Thu, 31 Dec 2026 21:10:04 +0000 — https://www.thewrap.com/culture-lifestyle/culture/disneyland-to-close-early-as-southern-california-braces-for-severe-storms-and-flooding/
-
-In a rare move, Disneyland will close early as Southern California faces ongoing severe storms and flooding. The theme park will now close at 10 p.m. while it s sister park, Disney California Adventure, will close at 8 p.m. on Friday, Jan 1. According to the Disneyland mobile app, the Downtown Disney District will close at 11 p.m. that day. We appreciate our guests understanding and flexibility during this storm as we prioritize cast and guest safety, the park told media in a statement . The New Year s Eve celebration is still proceeding as scheduled and the park will close a 2 a.m. following a fireworks show at 9 p.m. and midnight according to Disneyland’s website . Limited time &ndash; 75% off Cyber Sale Get unlimited access to TheWrap. $ 1 /week $52 billed annually &middot; Ends Dec. 31 Subscribe now Already a subscriber? Sign in The National Weather Service forecasted that the atmospheric river storm will bring between three to eight inches in the valleys of Los Angeles, Ventura, Santa Barbara and San Luis Obispo counties, with as much as 16 inches in foothill and mountain areas. Thunderstorms and severe flooding are expected, along with potential waterspouts. A National Weather Service flood watch remains in effect for a portion of Southwest California through the morning of Saturday, Jan. 2. “Excessive runoff may result in flooding of rivers, creeks, streams, and other low-lying and flood-prone locations,” the warning states . “Creeks and streams may rise out of their b
-
-### Bob Iger Exits Disney Board With Gratitude Optimism
-Thu, 31 Dec 2026 20:09:10 +0000 — https://www.thewrap.com/industry-news/business/bob-iger-exits-disney-board/
-
-Bob Iger has left The Walt Disney Company, again. On the final day of 2026, Iger announced his official departure from Disney s board of directors, bringing his more than 50 years with the company to a New Year s Eve end. Today marks the end of my 52 year journey at The Walt Disney Company & I am filled with gratitude & optimism, Iger wrote on Instagram Thursday. Gratitude to all those I worked with over the years, & optimism about the future of the company under Josh D Amaro and his leadership team. Of course, Iger announced earlier this year that he was stepping down as CEO for a second time, ceding the position to Josh D Amaro . That marked the second time Iger had left the CEO position, following his departure in February 2020, when Bob Chapek took over the role. Iger eventually returned to replace Chapek after the latter was dismissed from his executive position in November 2022. By that point, Iger had already retired as executive chairman, leaving the position on Dec. 31, 2021, five years to the day before Thursday s re-retirement. It s been a ride of a lifetime for me! Iger continued. I ll end with some apt words from one of Paul McCartney s recent songs: And nothing stays the same, No one needs to cry, Nothing can reclaim the days we left behind. Happy New Year! View this post on Instagram A post shared by Robert Iger (@robertiger) In his wake, Iger leaves behind D Amaro, a 27-year Disney veteran who has served as president of Walt Disney World and Disneyland and, mo
-
-### Everything New on Paramount+ in January 2027
-Thu, 31 Dec 2026 20:00:00 +0000 — https://www.thewrap.com/creative-content/what-to-watch/everything-new-on-paramount-january-2027/
-
-Paramount+ will have plenty for you to stream in the new year. The streaming service starts 2027 off with a slew of new films joining its library on the first, including the John Wick quadrilogy, the Friday the 13th series, the comedy cult classic The Nice Guys and more. The month will also see a number of series return to Paramount+, including the series finale of Yellowjackets and the season finale of Frisco King. Plus, there will be plenty of live sports to keep you satisfied. Here s everything new on Paramount+ in January 2027. Note: * denotes a film/show available exclusively to Paramount+ Premium subscribers. ** denotes Paramount+ subscribers can stream live, while all subscribers can access on-demand the day after. January 1 10 Cloverfield Lane 10 Things I Hate About You 27 Dresses The Adventures Of Sharkboy and Lavagirl The Adventures of Tintin American Woman An Imperfect Murder Astronaut * Baby Driver Basic Instinct Beautiful Creatures Beowulf Billy Madison Birthmarked * Bitch Ass * Bram Stoker’s Dracula Bullets Over Broadway * Celebrity * Chinatown Coming to America Corpse Bride Crawl Crisis * Crocodile Dundee Crocodile Dundee II Crocodile Dundee in Los Angeles The Curse of the Jade Scorpion * Daughter of the Wolf * Distorted * East of the Mountains * Ella Enchanted Erin’s Guide to Kissing Girls * Everybody Wants Some!! Everyone Says I Love You * The Exchange * Falling * Flashdance Follow Her * Frida Friday the 13th Friday the 13th Part II Friday the 13th Part III F
-
-### The Weird, Wonderful, Woeful Movies That Defined 2026
-Thu, 31 Dec 2026 19:45:00 +0000 — https://www.thewrap.com/creative-content/movies/movies-that-defined-2026-film-analysis/
-
-Well, that happened. As years go, 2026 was a rollercoaster, in real life and at the movies. The economy was a fiasco, all our heroes let us down, evil billionaires ruined everything, and that was just at Warner Bros. It was a year in which almost all the old blockbuster formulas faltered, almost all the breakout hits were independent in financing and/or spirit, and all your nostalgia favorites either died on the vine or violently fought back against a new generation that seemed desperate to move on. And yeah, sure, there were also a few old standby intellectual properties that couldn t lose money if they tried, and it sure seems like some of them tried. But when we look back at the cinema of 2026 in five years, 10 years or longer, we ll probably view it as a fascinating historical flashpoint. This was the year everything changed for the better, or changed for the worse, or refused to change no matter how much audiences begged. These were the films that, for better and often worse, defined 2026. May we learn from our successes, as well as our mistakes. Iron Lung, Obsession and Backrooms (Markiplier Studios/Universal Pictures/A24) The YouTube Wave YouTube filmmakers have taken Hollywood by storm before — David F. Sandberg turned his short film Lights Out into a horror hit way back in 2016 — but in 2026, they whipped up a hurricane. A series of movies from YouTube directors made a gigantic splash at the box office: Curry Barker s Obsession and Kane Parsons Backrooms hogged the h
-
-### ‘Dune: Part Three’ Opens in China After Advance Screenings Were Canceled
-Thu, 31 Dec 2026 19:43:51 +0000 — https://www.thewrap.com/creative-content/movies/dune-part-three-opens-in-china-dalai-lama/
-
-After the cancellation of the Dune: Part Three premiere earlier this month following controversy over costume designs resembling the Dalai Lama, moviegoers in China turned out to see Denis Villeneuve s conclusion to his sci-fi epic trilogy. According to data from ticketing platform Maoyan, the film s Thursday opening in mainland China earned $4.6 million in ticket sales. Villeneuve s adaptation of Frank Herbert s Dune novels, starring Timothée Chalamet and Zendaya, opened in third place on New Year s Eve behind local titles Avoid Being Nobody: Extraordinary, which grossed $8.2 million, and the romance Huo Jiu Jiu, which nabbed $6.3 million. The film’s Chinese theatrical prospects came into question two weeks ago when early screenings were canceled after costume designer Jacqueline West made comments saying the robes worn by Chalamet s Paul Atreides were inspired by the Dalai Lama. “It’s inspired by a design I saw the Dalai Lama wear, but it was hand-woven in Italy,” West told W magazine in an interview earlier this month. Limited time &ndash; 75% off Cyber Sale Get unlimited access to TheWrap. $ 1 /week $52 billed annually &middot; Ends Dec. 31 Subscribe now Already a subscriber? Sign in According to sources, following the comments, China s Film Bureau notified theaters that the screenings would be canceled, citing that a “red line” had been crossed. In China, particularly in the eyes of the government, the Dalai Lama is viewed as a separatist figure, and any mention of him i
-
 ## Collider
 
-### Russell Crowe’s (Very) R-Rated Action Movie Officially Crowned #1 on Streaming
-Fri, 01 Jan 2027 13:00:18 GMT — https://collider.com/russell-crowe-the-get-out-streaming-success-paramount-plus-december-2026/
+### Hailee Steinfeld’s Superhero Sequel Is Officially One of 2027’s Most Anticipated Movies
+Fri, 01 Jan 2027 20:57:11 GMT — https://collider.com/spider-man-beyond-the-spider-verse-2027-most-anticipated-movies-ranking/
 
-Russell Crowe is now more than 20 years removed from his last Academy Award nomination, though it looked for a while like he was going to earn an Oscar nod as recently as this year. In 2025, Crowe delivered one of the most underrated performances of his career in Nuremberg , the WWII legal thriller written and directed by James Vanderbilt that was something of a passion project for Crowe. When Nuremberg was on the film festival circuit in the months leading up to release, there was buzz that Crowe was going to receive an Oscar nomination for his commanding performance as Hermann Göring in the film, but the Academy ultimately passed on nominating him. Still, Crowe will always have his Oscar for starring in Gladiator , and also nominations for his work in A Beautiful Mind and The Insider .
+2026 was a great year for superhero movies and TV shows, but there are even more exciting projects on the horizon for 2027 and beyond. One of the first releases from 2026 that comes to mind is Spider-Man: Brand New Day , the fourth MCU Spider-Man movie starring Tom Holland as the web-slinger, Peter Parker. After the success of Spider-Man: No Way Home in 2021, it’s fair to say that there was plenty of hype around Spider-Man 4 on its way into theaters last summer, but it was impossible to predict that the movie would gross over $2.5 billion at the box office to become one of the highest-grossing movies of all time. There are rumors that Marvel and Sony are developing another Spider-Man movie, but nothing concrete has been confirmed as of early 2027.
 
-### ‘Yellowjackets’ Showrunners Officially Confirm Why [SPOILER] Had To Die That Way
-Fri, 01 Jan 2027 13:00:18 GMT — https://collider.com/yellowjackets-season-4-episode-7-showrunners-hannah-death-ashley-lyle-bart-nickerson/
+### Johnny Depp’s Comeback Hit Officially Removed From Nearly 3K Theaters
+Fri, 01 Jan 2027 20:30:18 GMT — https://collider.com/ebenezer-johnny-depp-comeback-hit-removed-3000-theaters-box-office/
 
-This interview contains spoilers for Yellowjackets Season 4, Episode 7.
+After a broadly successful theatrical run, Ebenezer hit the PVOD market this week, just in time for the Christmas holidays. The new movie, an adaptation of Charles Dickens ' "A Christmas Carol," also serves as Johnny Depp 's return to mainstream Hollywood. The actor was sidelined due to personal legal issues for nearly a decade, but is slowly returning to the professional spotlight. Next year, he will star in the vampire action movie Day Drinker , directed by Marc Webb . He is also circling a return to the blockbuster Pirates of the Caribbean franchise , which has remained in limbo ever since his departure.
 
-### The 8 Most Immersive Sci-Fi Audiobooks of All Time, Ranked
-Fri, 01 Jan 2027 12:57:18 GMT — https://collider.com/most-immersive-sci-fi-audiobooks-all-time-ranked/
+### 3 Most Thrilling Action Movies To Watch on Netflix This Weekend (January 2-3)
+Fri, 01 Jan 2027 20:29:18 GMT — https://collider.com/most-thrilling-netflix-action-movies-watch-weekend-january-2-2027/
 
-Audiobooks were born around the early 1930s as "talking books," designed to allow blind and visually impaired readers to experience the stories that they couldn't access through the printed page. Since then, the art of the audiobook has evolved tremendously. No longer just a tool for accessibility, audiobooks are now a globally popular medium in and of themselves, with some of the most cinematic and immersive productions that listeners have ever been treated to.
+2027 is here, and what better way to start the year than with an explosive and exhilarating action movie to get the blood pumping? Now that the holidays are behind us and we've done all the eating and cheering we can, it's time to make things a little more badass with a heavy, relentless adventure that reminds us just how exciting cinema can be.
 
-### The 8 Best Thriller Books in Literary History
-Fri, 01 Jan 2027 12:45:18 GMT — https://collider.com/best-thriller-books-literary-history/
+### The 10 Best Standalone Sci-Fi Books of All Time, Ranked
+Fri, 01 Jan 2027 20:08:18 GMT — https://collider.com/best-standalone-sci-fi-books-all-time-ranked/
 
-There's something deeply satisfying about realizing a fictional character is in terrible danger several pages before they do. That’s thriller in a nutshell for you . You recognize the warning signs, begin questioning everybody's motives, and develop an almost ridiculous emotional investment in decisions being made by people who have never existed. Then the character opens the wrong door, trusts the wrong stranger, or says something they really should have kept to themselves. Suddenly, you're reading with the concentration of somebody trying to prevent an actual catastrophe.
+Science fiction was born all the way back in the early 19th century, and it has continued to evolve more dramatically than most other speculative fiction genres as the years have passed. The boom of sci-fi literature came between the 1930s and 1950s, kickstarted by the popularity of pulp magazines and paperbacks. Soon enough, writers as foundational as Isaac Asimov and Frank Herbert were writing what are still remembered as some of the greatest book series in the history of speculative fiction.
 
-### The 6 Best Fantasy Books Released Since 2010, According to Goodreads
-Fri, 01 Jan 2027 12:36:18 GMT — https://collider.com/best-fantasy-books-since-2010-goodreads/
+### Ben Stiller and Ariana Grande’s ‘Meet the Parents’ Sequel Officially Hits Digital This Week
+Fri, 01 Jan 2027 19:30:18 GMT — https://collider.com/ben-stiller-focker-in-law-digital-release-removed-2000-theaters-box-office/
 
-Finishing a great fantasy novel can be an absolutely miserable experience. You've spent hundreds of pages worrying about people who don't exist, memorized the political history of kingdoms that have never appeared on a map, and developed an emotional attachment to somebody who might be killed before the next chapter. Then the final page comes. Suddenly, returning to the real world feels like a deeply unreasonable demand.
+Released as counter-programming during the crowded Thanksgiving frame, Focker In-Law braved another wave of competition during the equally packed Christmas week . The movie has now entered the second phase of its journey, having been released on PVOD platforms a few days ago. That said, it's still playing in a considerable number of theaters nationwide, despite having lost a chunk of them over the course of its run. Focker In-Law is the fourth installment of a long-running comedy franchise headlined by Ben Stiller .
 
-### Ryan Gosling’s 2026 Sci-Fi Masterpiece Soars Onto Prime Video’s Top 10
-Fri, 01 Jan 2027 12:30:18 GMT — https://collider.com/ryan-gosling-project-hail-mary-streaming-success-prime-video-december-2026/
+### ‘The Sopranos’ Meets ‘The Studio’ in Paramount+’s Gritty Crime Miniseries
+Fri, 01 Jan 2027 19:28:19 GMT — https://collider.com/the-sopranos-meets-the-studio-paramount-plus-miniseries-the-offer/
 
-Ryan Gosling and sci-fi just go hand in hand. Blade Runner 2049 is widely hailed as one of the greatest sci-fi movies of all time. Later this year, he’s set to lead the biggest sci-fi franchise of all time with Star Wars: Starfighter . But before Gosling takes on a galaxy far, far away, there’s one space flick of his from earlier this year that had the world in a chokehold and quickly became everyone's favorite sci-fi film of 2026. As people look back over everything that came out this year, this wholesome little movie has become a favorite holiday-season rewatch.
+Even if The Godfather wasn’t considered to be one of the greatest films ever made, the fascinating story behind its production would still be legendary. At a time when Paramount Pictures was beginning to take risks on up-and-coming filmmakers with something to prove, studio head Robert Evans enlisted the ambitious producer Albert Ruddy to put together an adaptation of the hit gangster novel by Mario Puzo , which was so authentic that it attracted the attention of the real mafia. Paramount+’s 10-part miniseries The Offer makes a fast-moving weekend binge out of the studio battles and real-life mob pressure behind the film .
 
-### The 5 Best Netflix Murder Mystery Miniseries, Ranked
-Fri, 01 Jan 2027 12:22:18 GMT — https://collider.com/best-netflix-murder-mystery-miniseries-ranked/
+### Lady Gaga and Adam Driver’s (Very) R-Rated 158-Minute Crime Movie Is Officially Streaming for Free
+Fri, 01 Jan 2027 19:00:18 GMT — https://collider.com/house-of-gucci-free-streaming-tubi-january-2027/
 
-Few things are more inherently entertaining than a well-done, classical murder mystery, and it's a niche that Netflix has certainly taken advantage of. In an era of “prestige television” where services have generally moved away from the “case-of-the-week” style procedurals that would air on networks, generally having 22 episodes per season, this sort of comfortable, cozy mystery story has become almost absent from Netflix’s ecosystem. While this may have once been seen as a negative that detracts from Netflix's achievements as a streamer, it has become a reality of the business. If anything, Netflix has recognized the fact that viewers do not want to wait several years between seasons of a show (which can often result in a decline in interest) and has thus made more limited event programs.
+Get ready to ring in the new year with a star-studded crime biopic from Ridley Scott . Lady Gaga and Adam Driver headline House of Gucci , the most fashionable tale of murder and betrayal you'll ever see. And now, you can see it for free.
 
-### The 5 Best Westerns of 2026, Ranked
-Fri, 01 Jan 2027 12:07:18 GMT — https://collider.com/best-western-movies-of-2026-ranked/
+### ‘Avengers: Doomsday’ Is About to Become One of the 10 Highest Grossing Movies Ever
+Fri, 01 Jan 2027 18:56:21 GMT — https://collider.com/avengers-doomsday-global-box-office-1-7-billion/
 
-The western has been declared dead more times than any other genre, and yet it keeps turning up at its own funeral with a new hat. Ask 10 people what a western actually is and you might get eleven answers. Every decade someone writes the obituary, and every time a movie or TV giant sends the writer back to scribble a correction. Some insist the bones of a western must come from six-shooters at high noon, real Clint Eastwood (RIP) vibes. Others say it's really a story about a lone stranger riding into a troubled town, and one guy at the end of the bar might try to convince you that Star Wars qualifies.
+Whether it was Disney Plus shows like Wonder Man and VisionQuest , or big-screen releases like Spider-Man: Brand New Day and Avengers: Doomsday , Marvel had plenty of content to offer fans in 2026. Turning the page into 2027, there is only expected to be one release on the big screen, Avengers: Secret Wars , but that's if the movie isn't delayed into the early months of 2028 to give the post-production team enough time to finish VFX and CGI work. After Spider-Man: Brand New Day earned over $2.5 billion during its entire run at the global box office, it set a high bar for Avengers: Doomsday to clear, but it's well on its way to doing that. Despite some polarizing reviews, fans just can't get enough of Robert Downey Jr 's return to the MCU as Doctor Doom.
 
-### Leonardo DiCaprio’s ‘Se7en’ Rival Leaves Apple TV as a Streaming Hit
-Fri, 01 Jan 2027 12:00:19 GMT — https://collider.com/leonardo-dicaprio-shutter-island-streaming-success-apple-tv/
+### HBO’s ‘Harry Potter’ Officially Reveals New Episode 3 Images Ahead of New Time Slot
+Fri, 01 Jan 2027 18:54:03 GMT — https://collider.com/harry-potter-episode-3-images-hbo/
 
-Leonardo DiCaprio truly is a generational actor, and he's delivered some of the greatest thrillers of modern cinema . There's Don't Look Up , Once Upon a Time in Hollywood , Killers of the Flower Moon , and just last year, he led the Best Picture winner One Battle After Another . But now, it's one of his older classics that's back in the spotlight.
+There's a distinct disadvantage to being a fan of the most popular sport in the wizarding world. Between the Bludgers threatening to knock players unconscious and the considerable distance separating them from the ground, a friendly game of Quidditch can easily end with a trip to the Hospital Wing. Fortunately, the students of Hogwarts School of Witchcraft and Wizardry have found a considerably safer way to indulge in their favorite pastime .
 
-### 10 Returning TV Shows of 2027, Ranked by Hype
-Fri, 01 Jan 2027 11:48:18 GMT — https://collider.com/returning-tv-shows-2027-ranked-hype/
+### Mckenna Grace’s Hunger Games Prequel Takes Over Digital After Leaving 2K Theaters
+Fri, 01 Jan 2027 18:30:18 GMT — https://collider.com/hunger-games-sunrise-on-the-reaping-removed-2000-theaters-box-office-digital-debut/
 
-Spoiler Alert: This list contains spoilers for multiple shows. Distance makes the heart grow fonder. In today's TV landscape, unless you're still on a network, there’s no guarantee you’ll return every year. That just means the hype heightens! It’s not guaranteed that every brilliant show will be renewed, so when it gets the green light, anticipation for its return grows. After an exciting 2026, the roster of titles coming back for more in 2027 is quite impressive .
+After a tremendous theatrical run that began the week before Thanksgiving , The Hunger Games: Sunrise on the Reaping entered the second phase of its journey this week, when it debuted on PVOD platforms. The sixth installment of the dystopian sci-fi franchise also happens to be its second consecutive prequel , after The Hunger Games: The Ballad of Songbirds and Snakes . That film, released in 2023, concluded its run as the lowest-grossing installment of the franchise. Sunrise on the Reaping has more than doubled its global box-office take so far.
 
