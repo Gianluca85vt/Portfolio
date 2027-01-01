@@ -32,6 +32,11 @@ Then you read the build instructions and the scale of it arrives.
 
 ## What you need before the project will open
 
+<figure>
+  <img src="/img/blog/thick-as-thieves-open-source-unreal/shot-02.jpg" loading="lazy" width="1440" height="810" alt="" />
+  <figcaption>OtherSide Entertainment / Megabit Publishing, via the official Steam page</figcaption>
+</figure>
+
 The repository is code. Not the game — the code. Content ships separately,
 through the releases page, and the reports on how big that download is do not
 agree with each other: one puts it above 250GB of development assets, another
