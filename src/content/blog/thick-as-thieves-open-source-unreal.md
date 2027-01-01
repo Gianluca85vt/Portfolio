@@ -19,7 +19,6 @@ artistView:
   misses:
     - "Content: the repository holds code and not levels, and an immersive sim's design lives in its maps - nav volumes, audio occlusion, AI perception tuned room by room - rather than in its classes."
     - "Assets: pulling third-party material out of an Unreal project breaks references downstream, so whoever forks this spends the first weeks clearing material and redirector errors before building anything."
-draft: true
 ---
 
 Somewhere in the last week of December 2026, OtherSide Entertainment pushed
