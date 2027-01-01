@@ -1,6 +1,11 @@
-# Games — harvested 2026-12-31T20:41:42.973Z
+# Games — harvested 2027-01-01T13:12:00.801Z
 
 ## Eurogamer
+
+### Eurogamer readers' top 50 games of 2026 - "I really didn't want to be this basic"
+Fri, 01 Jan 2027 10:00:00 +0000 — https://www.eurogamer.net/eurogamer-readers-top-50-best-games-of-2026
+
+That's it, the year is done, and another new one begins. Happy New Year! May 2027 bring you many pleasant surprises and the time you need to clear your gaming backlogs. Read more
 
 ### GTA 6 has sold over 65 million copies, according to new analyst estimates
 Thu, 31 Dec 2026 17:24:40 +0000 — https://www.eurogamer.net/gta-6-sales-estimate-65-million-alinea
@@ -52,11 +57,6 @@ Wed, 30 Dec 2026 15:01:40 +0000 — https://www.eurogamer.net/steam-best-of-2026
 
 Valve's Best of 2026 list shows that Steam players spent much of 2026 going back to older games. Read more
 
-### Queen's Domain, a very big hole, and the brilliant moment that changed everything
-Wed, 30 Dec 2026 10:11:00 +0000 — https://www.eurogamer.net/queens-domain-best-of-2026
-
-As 2026 draws to a close, Eurogamer is celebrating another stellar year of releases with a look at some of our favourite video game moments from the last 12 months. Today, Matt explores an island and finds a hole that flips everything on its head in Queen's Domain. Read more
-
 ## GamesIndustry.biz
 
 _Nothing in the last 48 hours._
@@ -66,6 +66,11 @@ _Nothing in the last 48 hours._
 _Nothing in the last 48 hours._
 
 ## Push Square
+
+### Feature: Happy New Year from the Push Square Team
+Fri, 01 Jan 2027 12:00:00 GMT — https://www.pushsquare.com/features/happy-new-year-from-the-push-square-team3
+
+Take part in our reader survey for 2027. Are there flying cars yet? Man, 2027 is already a disappointment, huh? Real talk, I always like to take an opportunity in these posts to thank you for another year. It’s no secret that times are tough for traditional gaming media, but Push Square – and the wider Hookshot Media family, of course – continues to punch above its weight and forge ahead. Read the full article on pushsquare.com
 
 ### Game of the Year: Top 10 PS5 Soundtracks of 2026
 Thu, 31 Dec 2026 20:00:00 GMT — https://www.pushsquare.com/news/2026/12/game-of-the-year-top-10-ps5-soundtracks-of-2026
@@ -107,22 +112,12 @@ Wed, 30 Dec 2026 16:00:00 GMT — https://www.pushsquare.com/features/game-of-th
 
 A dual pack of Capcom specialty. For 30 years, the Resident Evil franchise has been all about survival horror. At the same time, for 21 years, it's also been about action. The two gameplay styles have let Capcom bounce between different kinds of approaches to its biggest series, creating various iterations that can lean either into survival horror or action, or even sit somewhere in between. Read the full article on pushsquare.com
 
-### GTA 6 s Relationship Now Much More Difficult to Maintain in Secret Rockstar Tweak
-Wed, 30 Dec 2026 12:30:00 GMT — https://www.pushsquare.com/news/2026/12/gta-6s-relationship-now-much-more-difficult-to-maintain-in-secret-rockstar-tweak
-
-Not-so hot together. GTA 6 may do its very best to fool you into thinking its open world is real, but like almost any game its systems are based on numbers changing in the background. Jason and Lucia’s relationship is one such example: do activities together and you’ll earn points, which will begin to decay when you spend time apart. This is how you end up Hot Together or going your separate ways, dramatically affecting the ending you receive . Read the full article on pushsquare.com
-
-### Game of the Year: Sammy s Top 5 PS5 Games of 2026
-Wed, 30 Dec 2026 11:00:00 GMT — https://www.pushsquare.com/features/game-of-the-year-sammys-top-5-ps5-games-of-2026
-
-Gacha way I like it. Our individual Game of the Year articles allow our lovely team of writers and editors to share their own personal PS5 picks for 2026. Today, it's the turn of big boss man Sammy Barker . 5. Arknights: Endfield Read the full article on pushsquare.com
-
 ## Game Developer
 
-### The five major events that shaped the game industry in 2026
-Tue, 29 Dec 2026 20:51:23 GMT — https://www.gamedeveloper.com/business/the-five-major-events-that-shaped-the-game-industry-this-year-2026-wrap-up
+### Bryant Francis' top 10 games of 2026
+Thu, 31 Dec 2026 23:19:25 GMT — https://www.gamedeveloper.com/design/bryant-francis-top-10-games-of-the-year-2026-wrap-up
 
-2026 is at a close and will be remembered as a complicated year for the game industry, shaped by the prevalence of AI, an ongoing surge of layoffs, and a stellar season for video game releases.
+Mature protagonist and surprising systems defined senior editor Bryant Francis' favorite games of 2026.
 
 ## VGC
 
@@ -148,6 +143,31 @@ Wed, 30 Dec 2026 14:00:03 +0000 — https://www.videogameschronicle.com/features
 
 ## Polygon
 
+### The 50 Most Anticipated Games of 2027
+Fri, 01 Jan 2027 11:00:21 GMT — https://www.polygon.com/most-anticipated-games-2027/
+
+And as much of a cliché as it is to say, there really is something for everyone: puzzle-platformers that fire up your brain, action roguelikes that let you turn it off, a genuinely impressive Zelda clone sandwiched between remakes of beloved JRPGs. Plus, there are at least two steampunk shooters vying to be the next BioShock. And this is to say nothing of the various new entries in Nintendo’s, PlayStation’s, and Xbox’s biggest series. It’s gonna be a big year. Here are the 50 most anticipated games of 2027.
+
+### 37 Years Later, 'Calvin and Hobbes' Still Has the Perfect Response to New Year’s Resolutions
+Fri, 01 Jan 2027 09:00:20 GMT — https://www.polygon.com/calvin-and-hobbes-new-years-resolutions/
+
+Calvin is a kid with a lot of opinions. Throughout the 10-year run of Calvin and Hobbes , cartoonist Bill Watterson often used his six-year-old character to deliver thoughtful rants about issues such as the environment, human nature, fate, and even life and death. While it sometimes made Calvin sound older than his years, fans of the strip embraced these comics because they knew Calvin was always a deep thinker , as many kids are, and it gave Calvin a sense of depth and realism. Sure, he loved to jump in a red wagon and ride down a hillside, but his brain might be focused on just how quickly life passes us by.
+
+### 10 Perfect 'Peanuts' Comics to Help You Ring in the New Year
+Fri, 01 Jan 2027 05:00:22 GMT — https://www.polygon.com/best-peanuts-new-years-day-comics/
+
+Charles Schulz’s comic strip Peanuts ran for 50 years. It began on Oct. 2, 1950, and concluded on Feb. 13, 2000. Over that time, Charlie Brown, Lucy, Snoopy , and the rest of the Peanuts gang saw the arrival of 50 different years, even if they didn’t seem to age a single day in that time. And despite their permanent adolescence, the characters often pointed out the passing of the previous year and the arrival of a new one.
+
+### Eye of Sauron and The One Ring location in Fortnite Infinite Season 1
+Thu, 31 Dec 2026 22:05:32 GMT — https://www.polygon.com/fortnite-infinite-eye-sauron-one-ring-location-live-event/
+
+The Eye of Sauron and The One Ring from the hit series The Lord of the Rings have entered the world of Fortnite Infinite Season 1 as part of a New Year's event.
+
+### The Video Games We Played the Most in 2026
+Thu, 31 Dec 2026 22:00:21 GMT — https://www.polygon.com/most-played-video-games-2026-hours/
+
+2026 was a phenomenal year for luxuriantly lengthy video games, from vast open-world experiences like Grand Theft Auto 6 to deeply customizable cozy sims like Tomodachi Life: Living the Dream to Fields of Mistria . This year, the Polygon staff split their time between the latest and greatest along with several tried-and-true favorites. These are the games we couldn't stay away from this year.
+
 ### The Witcher 3 Director Spent 14 years in Geralt's World. His New RPG Needed To Get away from It
 Thu, 31 Dec 2026 20:30:21 GMT — https://www.polygon.com/blood-dawnwalker-director-witcher-3-geralt-interview/
 
@@ -168,35 +188,22 @@ Thu, 31 Dec 2026 18:41:18 GMT — https://www.polygon.com/video/they-keep-asking
 
 It's a good line.
 
-### 10 Worst Movies of 2026, According to Metacritic
-Thu, 31 Dec 2026 18:00:21 GMT — https://www.polygon.com/worst-movies-2026-metacritic/
+### The Next Evolution in Laptop Tech Starts With Your Screen
+Thu, 31 Dec 2026 18:30:21 GMT — https://www.polygon.com/asus-rog-nebula-zephyrus-g14-g16-laptop-next-evolution-screen/
 
-Ever heard of the expression “it’s so bad, it’s good” when describing a movie ? Well, my rebuttal is that some things are just inherently awful and don't deserve your money or time.
-
-### What Can We Learn From the State of Video Games in 2026? Nothing!
-Thu, 31 Dec 2026 17:30:20 GMT — https://www.polygon.com/video-game-industry-2026-analysis/
-
-But as a tumultuous 2026 comes to a close, I find myself resisting my usual instincts — and I urge you to do the same. This year was filled with so many outlier success stories, economic struggles, and white noise controversy that trying to break it down in a clean way is a one-way ticket to madness. Maybe it’s best to treat this year as an educational wash and try again in 2027.
-
-### GTA 6 Update Quietly Hides a Highly-Requested Feature, but There’s a Catch
-Thu, 31 Dec 2026 17:14:15 GMT — https://www.polygon.com/grand-theft-auto-6-update-reduce-vignette-feature-revealed-datamine/
-
-Grand Theft Auto 6 was absolutely worth the wait of more than a decade . Rockstar's latest open-world extravaganza has been nothing short of amazing to experience since it was released in November. In addition to incredible commercial success, the game has also cleaned up at the end-of-year awards, even topping Polygon's list of the best games of 2026 . Leonida has so much to offer players, and the story of Jason and Lucia gives it all a strong heart. That isn't to say GTA 6 is perfect. Like any game, GTA 6 has its pain points, but one annoying feature fans have been begging Rockstar to fix may finally be a reality.
-
-### Epic Games Store Officially Makes Co-op FPS Free to Claim for Limited Time
-Thu, 31 Dec 2026 16:13:46 GMT — https://www.polygon.com/epic-games-store-free-games-december-31-2026-pc-download/
-
-After a holiday giveaway spree that included Deathloop and Another Crab's Treasure , Epic is back to its weekly giveaways of PC games. For a limited time, Epic users can grab a co-op FPS for free.
-
-### Marvel Fans Fear a Long-Awaited Movie Just Got Canceled
-Thu, 31 Dec 2026 16:06:11 GMT — https://www.polygon.com/marvel-armor-wars-cancelled-rumor/
-
-In MCU time, six years is an incredibly long time . Since 2020, Marvel and Disney have pivoted, rearranged, and tweaked the MCU slate more times than can be counted. Those changes have come alongside announcements of new projects and the quiet cancellation of others. 2020 was also the year Marvel first announced the Armor Wars series, which would later be reworked as a movie . It's been a long time since we've heard from the troubled production, and now we may finally have the bad news fans have long expected regarding James Rhodes's potential return to the MCU .
-
-### 6 Must-Watch Horror TV Shows of 2026, Ranked
-Thu, 31 Dec 2026 16:00:21 GMT — https://www.polygon.com/best-horror-tv-shows-2026-ranked/
+This article was produced in collaboration with our sponsor, ASUS ROG.
 
 ## PC Gamer
+
+### Warren Spector's cancelled stealth game goes open source as fate of studio remains unknown
+Thu, 31 Dec 2026 22:00:00 +0000 — https://www.pcgamer.com/games/sim/warren-spectors-cancelled-stealth-game-goes-open-source-as-fate-of-studio-remains-unknown/
+
+After coming to an abrupt end earlier this year, Thick as Thieves will live on through the community. OtherSide Entertainment, originally led by veteran developer Warren Spector, has decided to release the full source code for anyone to use. "We are going to release the game as an open-source project, giving you the opportunity to keep playing, creating and experimenting and see where you head in the shadows," OtherSide wrote in a Steam post . The previous update for the game added peer-to-peer connections so players could continue to play online co-op—which will remain intact indefinitely. And anyone who owns the game will be able to continue playing it on Steam. The source code is all available on GitHub with all of its third-party assets removed. Basically, that means it's missing a bunch of stuff from the regular Steam version of the game. Everything else works, though, so it can be revived if someone is determined enough to do so. The announcement post doesn't mention the fate of OtherSide, however. Thick as Thieves released in May to lukewarm reception. PC Gamer's own Jody Macgregor wasn't very impressed with its singleplayer mode and wished the studio would've labeled it an early access game. A few months later, OtherSide went through two rounds of layoffs , leaving the studio with "fewer than 10" employees. A spokesperson for the studio told Game Developer at the time that there were "currently no plans for the studio to work on any future games." This last update to 
+
+### Queen's Domain devs agreed on no sequels, but want to make a Resident Evil-style game next
+Thu, 31 Dec 2026 20:43:37 +0000 — https://www.pcgamer.com/games/rpg/queens-domain-devs-agreed-on-no-sequels-but-want-to-make-a-resident-evil-style-game-next/
+
+The bizarre retro-inspired RPG Queen's Domain was easily one of the biggest surprises this year, as PC Gamer's Ted Litchfield can attest to. But the developers behind it don't plan on making a sequel as their next game. Speaking to Polygon , Eric Berger of Freshly Baked Games said he and collaborator Bradley Boothe decided against doing sequels in general. "One of our core principles we decided on pretty early on with the studio is that we were gonna probably not approach sequels ever, but that we were gonna make everything we make in one connected universe," Berger said. I haven't gotten far enough into Queen's Domain to see its weird world open all the way up, but I know it eventually does. Most of the game is a love letter to FromSoftware's old King's Field series: The setting is rich and there are characters who are iconic enough to elicit a cheer if they were to make a comeback in a future game. Although we probably won't see a direct sequel, Berger suggested that there are plenty of stories left to tell in the broader Queen's Domain universe. One of those games might even be inspired by Resident Evil 4 and 5, particularly the way those older entries in the series leaned much harder into the action than the modern ones. Berger explained that he's a huge fan of RPGs letting you become absurdly powerful—which isn't surprising given the ridiculous weapon you can grab early on in Queen's Domain . For as much as he likes FromSoftware, he wants to see more RPGs that let you st
 
 ### 2026 was meant to be the year of Linux, but I reckon 2027 will be the year Windows gets its mojo back
 Thu, 31 Dec 2026 17:00:00 +0000 — https://www.pcgamer.com/software/operating-systems/2026-was-meant-to-be-the-year-of-linux-but-i-reckon-2027-will-be-the-year-windows-gets-its-mojo-back/
@@ -248,24 +255,19 @@ Wed, 30 Dec 2026 14:00:00 +0000 — https://www.pcgamer.com/hardware/pc-cases/pc
 
 Best VR headset 2026 Corsair Air 5400 What a case. This unapologetically wide beast is a classic reimagined for the modern era. And I'm old enough to have owned the last one (it didn't come out that long ago... 2014 was like... three years ago). It's not just a big wide box, this case is split into three chambers for easy access and excellent thermals. Key specs: Mini-ITX, Micro-ATX, ATX, E-ATX | Three chambers | Up to 360 mm radiator support | Black or white | 16.7 kg Read our full review I never thought I'd get a new version of the Corsair Carbide Air 540 . It was a thick, dual-chambered beast with space for a disc drive and a lot of unnecessary room. But I loved it. I thought Corsair had all but moved on entirely from the concept, until news broke of the successor I'd been waiting for all this time: the Corsair Air 5400. Gear of the Year (Image credit: Future) Check out more of the year's best tech in our PC Gamer Hardware Awards 2026 coverage. The Air 5400 is a much better case than the Carbide Air 540 ever was. Corsair has done something special with all the space offered by its overwhelmingly large cuboid frame, directing the airflow from the bottom of the case, over the components, and out of the top using specially designed guides. The Air 5400 is a triple-chamber case; that's one better than the Air 540 and more than most cases I've reviewed this year. It's not just a numbers game, the rear chamber is mostly just for cables and the power supply, but in doing so, keep
 
-### PC Gamer's most-read news stories of 2026: Fallout, layoffs, crime, and more Fallout
-Wed, 30 Dec 2026 14:00:00 +0000 — https://www.pcgamer.com/games/pc-gamers-most-read-news-stories-of-2026-fallout-layoffs-crime-and-more-fallout/
-
-It's once again that time of year—the end of it!—where we pause, look back at 12 months of PC gaming news coverage, and quietly say to ourselves, 'Man.' And then I picture that horse staring off into the sea, and I think, "Yeah. I get it. Man ." Ah, but it wasn't all existential gut-punches: Every year has its ups and down, and 2026 was no exception. Our most popular news stories of the past year run through an eclectic mix of everything from amusingly weird behavior to crime, celebrities, AI, and yes, even videogames. Collectively, our most popular stories of the year reflect a deep interest in the people who make the videogame industry what it is: Stories about layoffs were distressingly common and the rise of AI was on everyone's mind, but there were also moments of joy found in people sharing their love of games like Baldur's Gate and Fallout, and Tim Cain served up some real wisdom on the roots and value of finding your own happiness. Fallout was also very popular in its own right, featuring in no fewer than six of our most-read stories of the year—you guys really like Fallout! So here we go: A look back at our most-read news stories of 2026. Happy new year! 20 - Today I learned that Excel incorrectly assumes 1900 was a leap year, and Microsoft will never fix it because the whole house of cards would collapse (Image credit: Valve) "I thought that can't be right, surely everything would have fallen over long ago," Rich Stanton wrote in April of this long-known-yet-unknown
-
-### PC Gamer Hardware Awards: The best webcam of 2026 is... the Yololiv Yolocam S3
-Wed, 30 Dec 2026 12:00:00 +0000 — https://www.pcgamer.com/hardware/webcams/pc-gamer-hardware-awards-the-best-webcam-of-2026-is-the-yololiv-yolocam-s3/
-
-Yololiv Yolocam S3 Though it's not the cheapest 4K webcam of the year, it does offer the best quality, and at a price that is lower than that of worse 4K webcams in the not-so-distant past. It's rocking a huge sensor, and when you get it plugged in, that shows immediately. Key specs: 4K at 30 fps / 1080p at 60 fps | 82 ° | 1/1.28" CMOS sensor | 185 g View Deal Read our full review Soooo, 2026 was great for gaming hardware, right? You just have to ignore graphics cards, memory, storage, laptops, handhelds… well, webcams were pretty good anyway. Gear of the Year (Image credit: Future) Check out more of the year's best tech in our PC Gamer Hardware Awards 2026 coverage. You've got new entries from Obsbot, Razer, and Yololiv, and the even wider adoption of 4K capture. Admittedly, 4K is still a bit overkill, but its value proposition has come further to the forefront as 4K has become cheaper, and more apps and software have adopted the resolution. I've had my grubby mitts on all sorts this year. Razer's Kiyo range saw two new options ; Obsbot's Tiny 3 and Tiny 3 Lite webcams were polished and smart, though still pretty costly. I even got a hold of Dell's Pro 5 webcam with its Windows Hello compatibility. But not one of these managed to beat out the Yololiv Yolocam S3 for pure quality. Yolocam might be a silly name, but I can assure you it's a webcam that means business. When I first saw Yololiv promise the S3 is " The closest you can get to a DSLR ", I thought it was just marketin
-
 ## GameSpot
 
-### PlayStation Plus Free Games For January 2027 Revealed
-Wed, 30 Dec 2026 10:19:01 +0000 — https://www.gamespot.com/articles/playstation-plus-essential-free-games-for-january-2027/
+### The Biggest New Game Releases Of January 2027
+Fri, 01 Jan 2027 09:00:00 +0000 — https://www.gamespot.com/articles/the-biggest-new-game-releases-of-january-2027/
 
-PlayStation has revealed this month's batch of free games for PlayStation Plus subscribers. All PS Plus members will be able to claim four freebies starting January 5-- Ghost of Yotei Legends , Kena: Bridge of Spirits , Party Animals , Tails of Iron 2: Whiskers of Winter . If you haven't claimed December's PlayStation Plus free games yet, make sure to do so before next Tuesday. Just like its predecessor, Ghost of Tsushima, Ghost of Yotei also received a Legends multiplayer mode several months after launch. Players can team up to take down a demonic member of the Yotei Six in story mission arcs, and they can also tackle four-player survival and raid modes with their team. Each player can take command of one of four distinct classes--Samurai, Archer, Mercenary, or Shinobi--earn gear, and tackle higher-difficulty challenges. Sony added that the PS Plus version of Ghost of Yotei Legends is a standalone experience, and it does not require (or include) the base Ghost of Yotei game. The Legend of Zelda is a Nintendo-exclusive franchise, but the next best thing is Kena: Bridge of Spirits. Playing as a young Spirit Guide traveling to an abandoned village in search of a sacred mountain shrine; it's up to you to guide Kena and a small army of tiny spirits known as the Rot to maintain balance between the spirit and human worlds. For something different, Party Animals is a physics-based party game--and it can also be played solo--where you and friends engage in some co-op fun across multi
+It's the start of a new year, and typically, January is a sparse month when it comes to new releases. With the festive dust settling and a number of big games lined up for February and March releases, this is the month for smaller titles to shine before things get hectic. That doesn't mean that there aren't any big games arriving, but if there's one trend that you'll spot below, it's that publishers are banking on nostalgia to attract audiences in January. Between a reimagining of Danganronpa 2 with a completely new killing-game scenario, the revival of a Sega Saturn classic, and the return of a PSP-era RPG, January looks to offer a rich selection of remasters and remakes. Several of the games listed below also combine mechanics from genres that traditionally occupy different corners of the market, and in terms of big-budget releases, we've got the PS5 release of Forza Horizon 6, Ananta could be the weirdest open-world F2P game of the year, and Sega is telling an ambitious story with Stranger Than Heaven. For a closer look at what the rest of the year holds, check out our feature on 2027's upcoming games . BrokenLore: Ascend https://www.youtube.com/watch?v=8H3LOj07o_8&pp=ygUaQnJva2VuTG9yZTogQXNjZW5kIHRyYWlsZXI%3D Release date: January 7 Platforms: PC, PS5, Xbox Series X|S A horror game built around the fear of heights, Ascend turns climbing a tower into a source of vertical tension. Two climbers enter Elysium Tower as part of a stunt, but they quickly find their attempt to go
 
 ## Rock Paper Shotgun
+
+### The final RPS Christmas Cracker 2026
+Fri, 01 Jan 2027 10:00:00 +0000 — https://www.rockpapershotgun.com/the-final-rps-christmas-cracker-2026
+
+In this strange twilight. 'twixt Yuletide and the next star voyage, the RPS treehouse hurriedly conspires. Quills scratch and parchments spill as its panicked denizens roll up their explosive-laced gambits: Christmas Crackers. This year's last, desperate chance to be funny. Time to enjoy your lovely joke! Read more
 
 ### Jeremy's most anticipated PC games for 2027
 Thu, 31 Dec 2026 17:00:00 +0000 — https://www.rockpapershotgun.com/jeremys-most-anticipated-pc-games-for-2027
@@ -291,9 +293,4 @@ Wed, 30 Dec 2026 17:00:00 +0000 — https://www.rockpapershotgun.com/marks-most-
 Wed, 30 Dec 2026 16:00:00 +0000 — https://www.rockpapershotgun.com/the-rps-selection-box-jeremys-bonus-games-of-the-year-2026
 
 It was tough to squeeze out Selection Box choices this year, mostly because I was way too busy in 2026 covering guidable games to play much else. Some of those were real stinkers (I'm looking at you, Crimson Desert and Beast of Reincarnation ), so when I did have time to play something, it was usually something at least twenty years old like Final Fantasy XII , because that's what I do to keep myself functioning after experiencing an endless array of contemporary sameness. With this in mind, I haven't finished two out of the three picks below, but all of these stood out to me for one reason or another. Here's hoping that 2027 grants me a few more opportunities to smell the flowers growing atop the grassy hillock that covers the guides mines. Read more
-
-### The sixth RPS Christmas Cracker 2026
-Wed, 30 Dec 2026 10:00:00 +0000 — https://www.rockpapershotgun.com/the-sixth-rps-christmas-cracker-2026
-
-In this strange twilight. 'twixt Yuletide and the next star voyage, the RPS treehouse hurriedly conspires. Quills scratch and parchments spill as its panicked denizens roll up their explosive-laced gambits: Christmas Crackers. This year's last, desperate chance to be funny. Time to enjoy your lovely joke! Read more
 
