@@ -40,6 +40,11 @@ end.
 
 ## What was on those cels
 
+<figure>
+  <img src="/img/blog/akira-4k-35mm-print-grade/shot-02.jpg" loading="lazy" width="1440" height="810" alt="" />
+  <figcaption>Photographs of a 35mm release print and a Philips DP70 projector with 35mm film threaded through the gate, via Wikimedia Commons</figcaption>
+</figure>
+
 Katsuhiro Otomo's film went out in Japan in July 1988 on roughly 160,000 cels,
 two to three times what a feature of that length would normally consume. The
 palette ran to 327 colours, of which 50 were mixed for this production and
