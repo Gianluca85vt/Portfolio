@@ -1,0 +1,14 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1200 900" width="1200" height="900">
+  <defs>
+    <linearGradient id="bg" x1="0" y1="0" x2="0.4" y2="1">
+      <stop offset="0" stop-color="#18011F"/>
+      <stop offset="1" stop-color="#1F6F5C"/>
+    </linearGradient>
+  </defs>
+  <rect width="1200" height="900" fill="url(#bg)"/>
+  <text x="80" y="150" font-family="Helvetica, Arial, sans-serif" font-size="34" fill="#9FE3CE" letter-spacing="6">SOLO + AI + UNREAL</text>
+  <text x="80" y="330" font-family="Helvetica, Arial, sans-serif" font-size="210" font-weight="700" fill="#FFFFFF">64 km²</text>
+  <text x="80" y="410" font-family="Helvetica, Arial, sans-serif" font-size="46" fill="#E6FBF3">in three weeks, by one person</text>
+  <text x="80" y="480" font-family="Helvetica, Arial, sans-serif" font-size="38" fill="#9FE3CE">and area was never the expensive part</text>
+  <rect x="80" y="530" width="220" height="5" fill="#9FE3CE"/>
+</svg>
