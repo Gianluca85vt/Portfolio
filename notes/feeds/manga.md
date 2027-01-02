@@ -1,6 +1,21 @@
-# Manga — harvested 2027-01-01T21:00:08.760Z
+# Manga — harvested 2027-01-02T11:45:37.977Z
 
 ## Anime News Network
+
+### Finnish Creator Enewald's The White Witch Runs Beneath a Starless Sky Manga Launches in Comic Zenon
+Sat, 02 Jan 2027 05:15:00 -0500 — https://www.animenewsnetwork.com/news/2027-01-02/finnish-creator-enewald-the-white-witch-runs-beneath-a-starless-sky-manga-launches-in-comic-zenon/.245353
+
+1st chapter launched in English, Japanese on December 25
+
+### Crunchyroll Reveals English Dub Cast, Staff for The Fledgling Demon Lord's Starter Shop Anime
+Sat, 02 Jan 2027 03:05:37 -0500 — https://www.animenewsnetwork.com/news/2027-01-02/crunchyroll-reveals-english-dub-cast-staff-for-the-fledgling-demon-lord-starter-shop-anime/.245389
+
+1st episode of simulcast dub starring Brandon Allan Majella available now
+
+### Walking in Your Tracks Boys-Love Manga Gets Live-Action Series
+Sat, 02 Jan 2027 02:34:23 -0500 — https://www.animenewsnetwork.com/news/2027-01-02/walking-in-your-tracks-boys-love-manga-gets-live-action-series/.245388
+
+Story centers on wheelchair user who meets newbie caregiver
 
 ### Blue Box Season 2 ‒ Episode 12
 Fri, 01 Jan 2027 13:30:00 -0500 — https://www.animenewsnetwork.com/review/blue-box-season-2/episode-12/.245363
@@ -47,26 +62,26 @@ Fri, 01 Jan 2027 09:00:00 -0500 — https://www.animenewsnetwork.com/preview-gui
 
 It's the Winter 2027 Anime Preview Guide! We're starting off with a bang with the much-anticipated adaptation of <b>Spirit Circle</b>, plus the returns of <b>Shangri-La Frontier, Disney Twisted Wonderland</b>, and <b>Mashle</b>!
 
-### Happy New Year From Around the Anime World: Counting Sheep Part V
-Fri, 01 Jan 2027 09:00:00 -0500 — https://www.animenewsnetwork.com/interest/2027-01-01/happy-new-year-from-around-the-anime-world-counting-sheep-part-v/.245378
-
-Featuring CLAMP, <i>That Time I Got Reincarnated as a Slime, Shangri-La Frontier, Slayers, Takopi's Original Sin, Sgt. Frog, Dara-san of Reiwa, Kamen Rider</i>, Akari Kito, Visual Arts/Key, Kouji Seo, & more!
-
-### Laid-Back Camp Season 4's Updated Visual Unveils April 1 Debut
-Fri, 01 Jan 2027 08:29:56 -0500 — https://www.animenewsnetwork.com/daily-briefs/2027-01-01/laid-back-camp-season-4-updated-visual-unveils-april-1-debut/.245379
-
-The official website for the television anime of Afro's Laid-Back Camp manga updated the main visual for the anime's fourth season on Friday. The visual...
-
-### Kakao Ent. to Spin Off Webtoon & Web Novel Business, Sell It to Kakao piccoma
-Fri, 01 Jan 2027 08:15:00 -0500 — https://www.animenewsnetwork.com/news/2027-01-01/kakao-ent-to-spin-off-webtoon-and-web-novel-business-sell-it-to-kakao-piccoma/.245221
-
-New company is tentatively named KakaoPage
-
 ## Crunchyroll News
 
 _Nothing in the last 48 hours._
 
 ## Anime Corner
+
+### Shangri-La Frontier Game Reveals New Key Visual Featuring Wethermon, New Info Coming January 7
+Sat, 02 Jan 2027 08:53:00 GMT — https://animecorner.me/shangri-la-frontier-the-seven-colossi-new-key-visual/
+
+Shangri-La Frontier: The Seven Colossi revealed a key visual with Sunraku and Wethermon ahead of a January 7 stream with new info on the game.
+
+### Press Conference: The Ancient Magus' Bride Author Kore Yamazaki on Making Manga - "It's About Creating a Connection"
+Sat, 02 Jan 2027 07:31:48 GMT — https://animecorner.me/press-conference-kore-yamazaki-ancient-magus-bride-manga-barcelona-2026/
+
+The Ancient Magus’ Bride author Kore Yamazaki talks about how Chise and Elias were created, her love of folklore, and her advice for new manga artists.
+
+### BanG Dream! MyGO!!!!! // Ave Mujica Anime Highlights Umiri Yahata in Fifth Countdown Video
+Sat, 02 Jan 2027 03:04:14 GMT — https://animecorner.me/bang-dream-mygo-ave-mujica-umiri-yahata-countdown-video/
+
+Mei Okada reprises her role as Ave Mujica’s bassist Umiri Yahata, also known as Timoris, in the sequel premiering on January 8.
 
 ### Voice Actress Maki Kawase Announces Marriage
 Fri, 01 Jan 2027 17:05:09 GMT — https://animecorner.me/voice-actress-maki-kawase-announces-marriage/
@@ -113,22 +128,22 @@ Fri, 01 Jan 2027 03:21:20 GMT — https://animecorner.me/bang-dream-mygo-ave-muj
 
 BanG Dream! MyGO!!!!! // Ave Mujica anime revealed its fourth countdown video, featuring Soyo&hellip;
 
-### Voice Actor Junya Enoki Announces Marriage to TV Tokyo Announcer Yuka Takezaki
-Fri, 01 Jan 2027 02:08:54 GMT — https://animecorner.me/voice-actor-junya-enoki-announces-marriage-to-tv-tokyo-announcer-yuka-takezaki/
-
-Voice actor Junya Enoki has announced his marriage to TV Tokyo announcer Yuka Takezaki.&hellip;
-
-### Frieren, BokuYaba, My Hero Academia, Demon Slayer and More Celebrate New Year 2027 With Anime and Manga Illustrations
-Thu, 31 Dec 2026 16:24:01 GMT — https://animecorner.me/anime-manga-new-year-2027-illustrations/
-
-Anime studios, manga artists and series including Frieren, My Hero Academia and Demon Slayer welcome 2027 with New Year’s illustrations.
-
-### Review: Ave Mujica Prima Aurora Movie Was More Than Just "Could've Been an Email"
-Thu, 31 Dec 2026 14:26:36 GMT — https://animecorner.me/review-ave-mujica-prima-aurora-movie-was-more-than-just-couldve-been-an-email/
-
-Ave Mujica prima aurora anime movie was more than just something that could've been&hellip;
-
 ## MyAnimeList News
+
+### Voice Actress Aimi Tanaka Announces Marriage
+Fri, 01 Jan 2027 23:49:17 -0800 — https://myanimelist.net/news/75124416?_location=rss
+
+Voice actress Aimi Tanaka announced her marriage on her official X account on Saturday. Tanaka shared the news through a written message, stating, "To everyone who has always supported me, this is a personal matter, but I am pleased to announce that I have gotten married." She also expressed her gratitude to her supporters and reaffirmed her dedication to her work. "I will never forget my gratitude toward all of you and will continue to devote myself to my work even more. I would...
+
+### Winter 2027 Simulcast List
+Fri, 01 Jan 2027 16:11:05 -0800 — https://myanimelist.net/news/75123022?_location=rss
+
+In this thread, you ll find a comprehensive list of television anime acquired for simulcast release during the Winter 2027 season. Anime series licensed for home video release can be found here. This post will be continuously updated as more simulcasts are announced. Feel free to post in this thread if you find a series that we are missing. Akiba Pass TV (German-speaking Europe) Shin Samurai-den Yaiba: Kaguya-hen (Yaiba: Samurai Legend Season 2) Toratsugumi: Tsugumi Project (Tsugumi Project...
+
+### Q1 2027 Anime & Manga Licenses
+Fri, 01 Jan 2027 16:09:19 -0800 — https://myanimelist.net/news/75123018?_location=rss
+
+In this thread, you ll find a comprehensive list of anime and manga licensed in the fourth quarter (Jan-Mar) of 2027. Winter 2027 anime which were licensed before the quarter began will also be carried over for convenience. Please note that the anime licenses are for home video release; simulcast acquisitions for Winter 2027 can be found here. Digital releases are noted with an asterisk (*). This post will be continuously updated as more licenses are announced. If you have a license that we...
 
 ### North American Anime & Manga Releases for January
 Fri, 01 Jan 2027 11:03:08 -0800 — https://myanimelist.net/news/75122095?_location=rss
@@ -166,13 +181,13 @@ _Nothing in the last 48 hours._
 
 ## Anime UK News
 
+### Autumn 2026 Overview
+Sat, 02 Jan 2027 10:00:18 +0000 — https://animeuknews.net/2027/01/autumn-2026-overview/
+
+The Autumn 2026 series have come to an end – but did they all stay the course? The Anime UK News reviewers are here to deliver their final verdicts on their chosen titles!
+
 ### Akira in 35mm: An Essay
 Fri, 01 Jan 2027 10:00:38 +0000 — https://animeuknews.net/2027/01/akira-in-35mm-an-essay/
 
 Getting the chance to watch the 1988 film in its original format speaks volumes about how technology has changed, and perhaps shows us that the old formats were better.
-
-### Friday at the Atelier Volumes 3 and 4 Review
-Thu, 31 Dec 2026 10:00:28 +0000 — https://animeuknews.net/2026/12/friday-at-the-atelier-volumes-3-and-4-review/
-
-Friday at the Atelier comes out swinging in its final two volumes as it focuses more heavily on its characters and its central romance. Will Shunsui and Tamaki finally realise their feelings for each other? Either way, it’s going to take a lot of pushing from their friends for this relationship to work out!
 

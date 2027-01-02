@@ -1,4 +1,4 @@
-# Tech — harvested 2027-01-01T21:00:08.760Z
+# Tech — harvested 2027-01-02T11:45:37.977Z
 
 ## Ars Technica
 
@@ -42,12 +42,12 @@ Thu, 31 Dec 2026 12:00:03 +0000 — https://arstechnica.com/cars/2026/12/the-bes
 
 Well, folks, that’s once more around the sun as we move into the middle quarter of the 21st century. I don’t know if I’d describe 2026 as a banner year for the automobile, at least not here in the US. Domestic automakers continue to chase cheap returns from big, inefficient trucks and SUVs. And the various measures taken by the Trump administration to hobble electric vehicle adoption have largely worked, with EV market share yet to return to where it was at the start of 2024. By the numbers That said, we drove quite a few new EVs this year, and plenty are on the affordable end of the spectrum. More than half of the 46 cars we either reviewed or first drove in 2026 were battery EVs—24 in total. Nine were hybrids, five of them plug-ins. And the remaining 13 used only internal combustion, sometimes with a 48 V mild hybrid. There was less variety when it came to body style, with 29 SUVs and crossovers. Sedans were even outnumbered by coupes, seven to nine. But we did get to drive at least one wagon. Read full article Comments ]]>
 
-### Do drummers face higher death risk? An analysis of the Spinal Tap curse
-Wed, 30 Dec 2026 21:07:58 +0000 — https://arstechnica.com/science/2026/12/do-drummers-face-higher-death-risk-an-analysis-of-the-spinal-tap-curse/
-
-We are staunch This is Spinal Tap fans here at Ars Technica, so naturally we are familiar with the band's infamous "drummer curse." One of Spinal Tap's drummers perished in a "bizarre gardening accident"; another choked on vomit, and not necessarily his own; a third burst into flames mid-concert during a jazz and blues festival, leaving just "a green globule" behind; and a fourth blew up onstage in the film's final concert scene. But does the Grim Reaper really single out heavy metal drummers more than other band members? Inquiring minds need to know—like the inquiring minds of Keith Pennington (Metropolitan State University) and Leo Schmallenbach (University of Mannheim), authors of a new study published in the Christmas issue of the British Medical Journal. Christmas is traditionally a time for the journal to indulge in the holiday spirit by running several tongue-in-cheek satirical scientific "papers." This year's crop covers such topics as statistical issues with Santa's classification of children into "naughty" and "nice"; possible concussions suffered by Home Alone 's "wet bandits," Harry and Marv; the efficacy of video game health potions ; and why the Roman use of electrical eels to cure headaches would be unlikely to receive regulatory approval today. (Though given our secretary of Health and Human Services in 2026 , my money would be on the eels getting fast-tracked through the process.) Read full article Comments ]]>
-
 ## The Verge
+
+### Plaud says a hacker may have accessed your private recordings and conversations
+2027-01-01T16:08:31-05:00 — https://www.theverge.com/tech/1064085/plaud-data-breach-december-2026-ai-recorder
+
+Has someone ever recorded you with a Plaud AI voice recorder? It's possible that a hacker now has a complete recording, transcription, and / or AI summary of things you said. Plaud just announced a data breach , one where a hacker actually accessed the data. Plaud is one of the most popular brands of standalone AI voice recorders and notetakers, one that may have recently crossed half a billion dollars in total sales . It sells AI pins and credit-card-shaped recording devices , as well as a new set of AI recording earbuds , and says it has over 3 million users worldwide. On December 15th, the company says it detected a "cybersecurity incident … Read the full story at The Verge. ]]>
 
 ### Google raises Pixel 11 prices by up to $350
 2027-01-01T13:03:32-05:00 — https://www.theverge.com/tech/1063999/google-pixel-11-price-hike
@@ -94,12 +94,22 @@ At the start of the year, Meta's new AI data center in rural Louisiana was expec
 
 At Formula 1's Circuit of the Americas track in Austin, Texas, the 2027 Mercedes-AMG GT 55 4-Door Coupe throbs with the unmistakable menace of AMG's famous 4.0-liter V8. Dialed into its rear-wheel-drive Drift Mode, the Mercedes launches from a start line, laying down stripes of spent rubber like it's auditioning for a role in Grand Theft Auto VI . Tossed rudely into a corner, a throttle squeeze sends the Benz into a sideways slide, smoke pouring from its rear tires, the animal howl of a V8 resounding across the track. Moving from a handling course to the sprawling F1 circuit, I paddle through gearshifts, watching a digital tachometer ascend … Read the full story at The Verge. ]]>
 
-### The EPA won’t pull the plug on its online archive just yet
-2026-12-30T17:59:07-05:00 — https://www.theverge.com/policy/1063798/epa-web-archive-delay
-
-The seal of the Environmental Protection Agency (EPA) outside the agencys headquarters in Washington, DC, US, on Tuesday, Feb. 18, 2025. | Photo: Getty Images After initially setting a December 31st deadline to shutter its searchable web archive , the Environmental Protection Agency (EPA) now says it's going to keep the repository of tens of thousands of historical records alive for now. Dozens of health and environmental groups opposed plans to retire the archive , which scientists and advocates rely on to track down the EPA's history of research and policies going back to the 1990s. As the Trump administration has worked to roll back environmental protections , it has also attempted to take down information from federal websites about climate change and public health disparities stemming from ind … Read the full story at The Verge. ]]>
-
 ## Tom's Hardware
+
+### PewDiePie releases ‘uncensored’ AI model he trained at home, free to run on your own PC — YouTuber says OpenAI banned him at least a dozen more times
+Sat, 02 Jan 2027 11:30:00 +0000 — https://www.tomshardware.com/tech-industry/artificial-intelligence/pewdiepie-releases-uncensored-ai-model-he-trained-at-home-free-to-run-on-your-own-pc-youtuber-says-openai-banned-him-at-least-a-dozen-more-times
+
+On Dec. 31, PewDiePie, the popular YouTuber, released Ajax , a free and uncensored AI model that will run on a normal PC. He first showed it off three months ago and has since trained it at home, in a process that nearly made him quit, getting the model into a file as small as 5.8GB. During the process, he says OpenAI banned him at least a dozen more times, and, in response to comments made by CEO Sam Altman about people holding scarce memory, he said, “They want to take my GPUs, yours as well, over my dead body.” Ajax is a fine-tuned model, which is the result of a process of taking an open model and training it further, usually for a specific task. In this case, the base is Alibaba’s Qwen3.5-9B, which has 9 billion parameters, or trained values. This model is popular for tweaking due to its small size, or simply used stock, for instance on a jailbroken PS4 to add LLM capabilities to the console. Ajax, which he credits “99.99%” to the Qwen team, is designed to work inside Odysseus, his free AI app that you can host yourself. Aside from the advantages of privacy in being able to use a model like this locally, it’s also uncensored and abliterated, which means that built-in refusals are removed. He said that this was a difficult enough process to delay the release. The only limit he has intended to keep is one that prevents the model from being used to harm others, or to help one harm oneself, although this refusal did not work in the three released versions tested on Jan. 1 by
+
+### Linux kernel dev revives his 47-year-old Sun-3 workstation by cleaning up bit-rot in Motorola 68000 CPU code — Claude helps fix Linux code for Sun-3, Macintosh, and Palm Pilot with SMP support
+Sat, 02 Jan 2027 11:00:00 +0000 — https://www.tomshardware.com/software/linux/linux-kernel-dev-revives-his-47-year-old-sun-3-workstation-by-cleaning-up-bit-rot-in-motorola-68000-cpu-code-claude-helps-fix-linux-code-for-sun-3-macintosh-and-palm-pilot-with-smp-support
+
+The Motorola 68000 (68k) series of CPUs was absolutely everywhere in the 1980s, powering all sorts of workstations, home computers, and consoles. The chip family was both affordable and easy to program, being ahead of the competition at the time in performance and price both. It was ensconced in Macintosh and Commodore Amiga computers, Sega's Genesis console, and copious amounts of UNIX workstations from Sun Microsystems. A Linux kernel developer recently resurrected old code to make his Sun-3 and other machines of the era live again, with help from Claude. The effort was performed by Daniel Palmer, who posted his tale in a message to the m68k section of the Linux kernel mailing list. He remarked that machine-specific code for many m68k computers, especially lesser-known ones, was "bit rotten," meaning buggy and unmaintained. Popular setups like the Amiga 1200/4000 were predictably running well. His initial goal was to just have a virtual Sun-3 bootable in the QEMU emulator. His guidance and Claude's hands seemingly proved quite effective, as he managed to cook up support for many machines beyond the Sun-3, including Macintosh computers and even Palm Pilot handhelds. Palmer says he's "pretty sure [the revised code] can boot Linux on anything with an m68k CPU now," and he even got multi-processor support (SMP) working. The fresh bytes piqued the interest of another developer, who tried it on one of his several Sun3/60s and got it to start the kernel successfully. Palmer noted 
+
+### Samsung's massive 49-inch Odyssey OLED G9 drops to an all-time low of $745 at Amazon
+Fri, 01 Jan 2027 21:43:18 +0000 — https://www.tomshardware.com/monitors/gaming-monitors/samsungs-massive-49-inch-odyssey-oled-g9-drops-to-an-all-time-low-of-usd745-at-amazon-save-usd554-on-this-qd-oled-ultrawide
+
+Samsung's 49-inch Odyssey OLED G9 (G91SD) is down to its lowest-ever price on Amazon: You can now snag it for $746, down from $1,300. That adds up to a massive $554, or 43%, in savings on this majestic monitor. Equipped with a dual-QHD QD-OLED panel, the Samsung Odyssey OLED G9 can replace two 27-inch 1440p monitors for both gaming and productivity. Check out this deal at Amazon This particular model of the Samsung Odyssey OLED G9 comes with a 49-inch, 5,120 x 1,440, 32:9 panel with a 1800R curvature. It runs at 144Hz with a 0.03ms gray-to-gray response time. It's also VESA DisplayHDR True Black 400 certified; it supports HDR10+ Gaming, and works with both Nvidia G-Sync and AMD FreeSync Premium Pro. Those specs all put together make it a real beast. Samsung packs 110 pixels per inch, so even though this display is nothing short of gigantic, the visuals should be sharp and clear. Given the QD-OLED panel, you can expect next-level immersion when gaming, with deep blacks and great contrast. Samsung promises to deliver faithful color reproduction without pixel light bleed. Many OLED monitor fans worry about burn-in, but Samsung goes out of its way to prevent that with logo and taskbar detection. The monitor adjusts brightness on static images to automatically prevent burn-in. Lowest price ever The Samsung Odyssey OLED G9 (G91SD) is the cheapest it's ever been, available for just $746, which means $554 off its regular price. It packs a dual QHD QD-OLED 49-inch display with a 1800R
 
 ### AMD’s next-gen RDNA 5 GPUs could pack 3X the compute units of the flagship RX 9070 XT — latest Adrenalin driver reportedly leaves room for up to 192
 Fri, 01 Jan 2027 19:10:18 +0000 — https://www.tomshardware.com/pc-components/gpus/amds-next-gen-rdna-5-gpus-could-pack-3x-the-compute-units-of-the-flagship-rx-9070-xt-latest-adrenalin-driver-reportedly-leaves-room-for-up-to-192
@@ -146,27 +156,17 @@ Fri, 01 Jan 2027 14:40:00 +0000 — https://www.tomshardware.com/pc-components/g
 
 A sleek and affordable Apple MacBook Air M4 has been accelerated to compete with heavyweights like the M5 Ultra Mac Studio and M4 Max Mac Studio . All that was needed was a USB4/Thunderbolt eGPU (and supporting hardware) and Jeff Geerling’s Windfall , which is a modern Metal AMD/Nvidia driver for macOS on Arm. In tests shown off by Geerling, his slim and light MacBook Air M4’s LLM performance was accelerated from 47 to 221 tok/s, and a Blender render time was cut from 60 to 7 seconds using the eGPU rig with a beefy Nvidia RTX PRO 6000 slotted in. Windfall is an interesting solution that could eventually give aspiring Mac creatives a lot more flexibility with their hardware path. Geerling suggests that up-and-coming professional content creators might not be able to afford something like an M5 Ultra Mac Studio or M4 Max Mac Studio with oodles of RAM at the beginning of their careers. But with a usable eGPU driver, they don’t need to cope with a massive outlay up front. Like the video host, they could get a more modest consumer-level Mac, and lean on a GPU of their own choice to “accelerate compute like crazy.” We’ve already let the cat out of the bag regarding performance in the intro. But to recap a little more thoroughly, Geerling used Llama 3.2 3B in LM Studio for an indicative before-and-after LLM processing benchmark . Using a prompt requesting a 10,000-word essay on horological history using the regular MacBook Air M4 resulted in text generation at 47 tok/s. Next, using 
 
-### LibreCodec adds free native Windows support for HEVC and AV1 along with hundreds of video, image, and audio formats
-Fri, 01 Jan 2027 14:20:00 +0000 — https://www.tomshardware.com/software/windows/librecodec-adds-free-native-windows-support-for-hevc-and-av1-along-with-hundreds-of-video-image-and-audio-formats-software-can-also-act-as-a-drop-in-replacement-for-community-codec-packs
-
-Most every Windows user has been in a situation where they needed to open HEVC, HEIC, and AV1 files and had to resort to third-party software. Adding insult to injury, Windows may offer a paid download of the corresponding codecs, thanks to the insane licensing situation of some formats. You can now sidestep all the madness with LibreCodec, a free package that adds native Windows support for most every video, image, and audio codec under the sun, including hundreds of legacy formats. After installation, Windows' built-in Media Player and Photos app ought to open hundreds of formats, plus Explorer should display thumbnails and file properties. Notably, A/V support ranges from contemporary Blu-ray media (unencrypted), MP4, and MKV containers to old video and audio formats like Bink, Smacker, and FLIC files. LibreCodec should fix the common issue of playing back a video but hearing no sound due to the lack of audio codecs, too. (Image credit: LibreCodec project) The current version plays back 3,875 out of 3,912 test files from FFmpeg's collection, or 99% of them. LibreCodec also claims to do a decent job of using hardware video decoding when it's available, and falling back to CPU decoding when it's not. By way of comparison, stock Windows only opens 985 of those. LibreCodec does all this by providing a Windows Media Foundation (WMF) and Windows Imaging Component (WIC) wrapper for FFmpeg, dav1d, libjxl, Game Music Emu, mpg123, and lots of other libraries. Both WMF and WIC are th
-
-### Startup's free DLSS rival brings AI upscaling and ray reconstruction to Nvidia, AMD, and Intel GPUs
-Fri, 01 Jan 2027 14:00:00 +0000 — https://www.tomshardware.com/pc-components/gpus/startups-free-dlss-rival-brings-ai-upscaling-and-ray-reconstruction-to-nvidia-amd-and-intel-gpus-claims-up-to-30-percent-speed-lead-over-nvidia-but-only-at-native-4k
-
-Apex Compute, a chip startup, has released AI upscaling and ray reconstruction for its free DLSS alternative, Apex Neural Rendering (ANR). Both features run on Nvidia, AMD, and Intel GPUs, while Nvidia still officially limits DLSS to its own RTX cards. Apex Compute claims its upscaler is up to 30% faster than Nvidia’s DLSS Super Resolution , with better image quality to boot, but that gain only shows up in one mode, when the game already renders at native 4K; no other mode shows more than a 6% lead. Today we're launching ANR Super Resolution, ANR Ray Reconstruction, and the ANR SDK.Delivering up to 30% faster performance and higher-quality rendering than NVIDIA DLSS Super Resolution, and up to 10% faster performance than DLSS Ray Reconstruction.Built for DirectX 12 and… pic.twitter.com/6Nd47wxdIV December 30, 2026 Super resolution is a feature that renders a game at a low resolution before using AI to rebuild a sharper, full-size image. Ray reconstruction , on the other hand, cleans up the remnant noise of ray tracing and can upscale in the same step. ANR first launched in November with only frame generation — this inserts AI-created frames between rendered ones — but as of Dec. 30, it has added the other two, so it now has counterparts to all three. (Image credit: Apex Compute) The technology works because a game with DLSS already prepares the data an upscaler would need, such as a low-resolution image, depth, and motion; ANR effectively takes DLSS’s place, using the same da
-
-### Invisible 1-pixel image triggers credit card skimmer hidden inside a fake CSS font
-Fri, 01 Jan 2027 13:50:00 +0000 — https://www.tomshardware.com/tech-industry/cyber-security/malicious-1-pixel-image-on-checkout-page-triggers-credit-card-skimmer-disguised-javascript-steals-details-while-allowing-the-purchase-to-go-through
-
-Security researchers discovered malicious JavaScript that stole customers’ card details on affected webpages while disguising itself as a font. According to Scott Helme , the CEO of cybersecurity firm Report URI, the attack is triggered when a 1-pixel image loads on the page, which then fires a browser’s onload event to execute the malware hidden inside an icon. The malicious code then hides the real Stripe form, and displays a fake one that captures the customer’s card data. To cover its tracks, it forwards the stolen data to complete the transaction, meaning the buyer would receive their item and the merchant gets paid. We found a card skimmer hiding inside an icon!An invisible 1px image runs the "font" as JavaScript using onload. It hides the real Stripe form, shows a fake one, steals the card data, then completes the payment through Stripe.The customer gets their order and the attackers get their full card details, nobody would notice. December 30, 2026 This isn't a new attack vector; security researchers have seen fake fonts carrying malicious JavaScript as far back as 2022, and they discovered an image that triggered an onload for a malicious file from an external server a year later. However, what makes this attack different from the incidents mentioned earlier is that the malicious code is embedded directly in the website's CSS. It’s encoded in Base64, so that it’s not human-readable without conversion and looks like a harmless or inconsequential “font” file. Another 
-
 ## Phoronix
+
+### Steam On Linux Ends 2026 With 4.4% Marketshare
+Fri, 01 Jan 2027 19:25:26 -0500 — https://www.phoronix.com/news/Steam-Survey-December-2026
+
+Valve today updated the Steam Survey with the results for December 2026. Steam on Linux ended the year with a nice bump to its userbase...
 
 ### Microsoft Triples The Size Of Their Hyper-V / Azure Linux Maintainer Team
 Fri, 01 Jan 2027 15:48:16 -0500 — https://www.phoronix.com/news/Microsoft-More-Hyper-V-Linux
 
-Don't expect Microsoft to slow down their open-source/Linux contributions in 2027, especially as it pertains to Hyper-V and in turn their Azure infrastructure where Linux continues to dominate among their customers. In newly-merged changes for Linux 7.5, the Microsoft Hyper-V/Azure maintainership team has been tripled...
+Don't expect Microsoft to slow down their open-source/Linux contributions in 2027, especially as it pertains to Hyper-V and in turn their Azure infrastructure where Linux continues to dominate among their customers. In newly-merged changes for Linux 7.5, the Microsoft Hyper-V/Azure maintainership team has been nearly tripled...
 
 ### Linux 7.5 Continues Hardening The Network Code Against Malicious APs
 Fri, 01 Jan 2027 09:58:27 -0500 — https://www.phoronix.com/news/Linux-7.5-More-Networking
@@ -218,12 +218,12 @@ Thu, 31 Dec 2026 06:59:23 -0500 — https://www.phoronix.com/news/Linux-Sun-3-LL
 
 While the Linux kernel has been dropping a lot of old hardware support this year due to falling into disrepair without active maintenance and being functionally obsolete while just leading to LLM noise, one area of Linux vintage hardware support that remains active is around the Motorola 68000 "m68k" hardware support. Thanks to AI/LLMs, the Sun-3 UNIX workstations from the late 1980s have now been brought back to somewhat working order at least on Linux...
 
-### ReactOS Now Has Better Support For Layered Windows, Aero Glass Effect Finally Working
-Thu, 31 Dec 2026 06:38:01 -0500 — https://www.phoronix.com/news/ReactOS-Layered-Windows
-
-Following the recent celebrations of ReactOS improving its modern hardware support and driver fixes, they have another celebration to mark on New Year's Eve: improved support for layered windows following various fixes having been merged. In turn this fixes graphics issues affecting a number of Windows applications on ReactOS and also now allows for the likes of the Windows Aero Glass effect to work on ReactOS...
-
 ## The Register
+
+### As AI cranks up datacenter voltage, solid-state transformers take the strain
+Sat, 02 Jan 2027 10:15:00 +0000 — https://www.theregister.com/on-prem/2027/01/02/as-ai-cranks-up-datacenter-voltage-solid-state-transformers-take-the-strain/5317741
+
+Datacenters are planning a move to 800-volt DC power distribution in response to higher rack power densities driven by AI servers, a tricky move made possible by advances in technology. The AI boom has fueled datacenter construction to house servers packed with increasingly power-hungry GPUs and other accelerators. Nvidia's Blackwell generation , for example, consume up to 1,200 W each. As a result, while traditional server racks typically operate at a power level of 10 kW or below, some datacenter operators are planning for AI racks that will reach 1 MW – a huge increase. Nvidia is one of those pushing for 800 V DC, claiming it simplifies electrical distribution as it requires fewer conversion steps while delivering enough power for future upgrades. "We've been working with them on this for years," said Steve Carlini, vice president of innovation and datacenter at energy infrastructure firm Schneider Electric. "And yeah, we've reached the limits of physics," he told The Register . "It's mainly the power. It's not really the cooling. It's mainly the power, getting the power to the servers." Existing power distribution systems become increasingly cumbersome as rack demand rises. Higher-voltage DC distribution can reduce the current needed compared with lower-voltage DC systems, cutting conductor requirements and resistive losses. It can also simplify the chain of power conversions between the grid and the servers. But there may be an intermediate step before all datacenters ge
 
 ### Meet Blood, an agent-first programming language coders actually enjoy
 Fri, 01 Jan 2027 16:30:00 +0000 — https://www.theregister.com/devops/2027/01/01/meet-blood-an-agent-first-programming-language-coders-actually-enjoy/5318776
@@ -275,17 +275,17 @@ Thu, 31 Dec 2026 12:30:00 +0000 — https://www.theregister.com/devops/2026/12/3
 
 The core maintainers behind Ruby 4.1.0, the newest version of the language powering Ruby on Rails, understand that RAM is costly these days , so they endeavored to make Ruby use less of it during its own ops. In benchmark tests run on railsbench , Ruby 4.1 trimmed footprint requirements by 16 percent compared to Ruby 4.0, using less overhead than any previous release evaluated. “One of Ruby’s strengths has always been the ability to adapt to the demands of the era,” wrote Peter Zhu , a Ruby core committer and Shopify staff engineer, in a blog post introducing the improvements. “Driven by the AI boom, beginning around the end of 2025, computer memory has been facing a shortage and has been skyrocketing in price.” It is one of a number of ways that the language, first released in 1995 , has been updated in this release to fit the times. In addition to eradicating the latest bugs, the language refresh includes a second – and sometimes speedier – production-ready just-in-time (JIT) compiler, as well as a nimbler garbage collector for the almost-finished concurrency model, and accommodations for post-quantum cryptography that is now expected from every language going forward. Ruby is best known as the language behind the Ruby on Rails open source web framework, which is currently used on at least 486,201 live websites , according to web profiling site BuiltWith . Making the most of memory The superior memory efficiency comes from a number of refinements, Zhu explained. One is a wi
 
-### Microsoft Windows woefully behind the times at keeping time
-Thu, 31 Dec 2026 11:33:00 +0000 — https://www.theregister.com/offbeat/2026/12/31/microsoft-windows-woefully-behind-the-times-at-keeping-time/5313847
-
-Does anybody really know what time it is? Not Microsoft Windows, apparently. In a new paper from the Proceedings of the ACM on Networking, eight European researchers examined how Microsoft, Apple, Google, Ubuntu, Amazon Web Services, Cloudflare and Meta maintain time on behalf of their users. Microsoft, Apple, and Google alone are the official timekeepers for at least 6.6 billion active devices, yet all have deficiencies in timekeeping, the researchers note. Windows admin lore has long included references about the dangers of falsetickers , or inaccurate NTP times coming from Windows upstream servers. Now they have some science to confirm their suspicions. “These problems are easy to fix,” the boffins collectively wrote. Timely work The internet runs on precise time, for financial transactions, data caches, network routing and, well, pretty much everything else. In July, Australian telecom giant Telstra suffered a 12-hour mobile outage, including emergency calls, when a single NTP server in its network set its clock back to 2006. The change propagated downstream, causing multiple servers to reject certificates. France’s International Bureau of Weights and Measures (BIPM) maintains the world’s official time (kept as Coordinated Universal Time, or UTC). It collects timestamps from about 400 atomic clocks maintained by the various government labs across the globe and distributes the time around the globe via Internet servers, using the Network Time Protocol (NTP). Using the RIPE
-
-### Airbus wings it to French cloud, but leaves plenty of baggage at AWS
-Thu, 31 Dec 2026 09:15:00 +0000 — https://www.theregister.com/paas-and-iaas/2026/12/31/airbus-wings-it-to-french-cloud-but-leaves-plenty-of-baggage-at-aws/5316442
-
-Airbus has started laying the foundations to migrate 70 applications handling sensitive workloads from AWS to European cloud provider Scaleway, with the project due to finish by the end of 2028. The Register exclusively revealed a year ago that Airbus was launching a tender to move sensitive data off US cloud infrastructure and into a European provider offering digital sovereignty. In July, the company picked Scaleway . “ The first step for us is to build the landing zone,” Catherine Jestin, Airbus executive veep for digital told us. “It will be ready early next year, and then we will start the first migration. So the timeline is end of 2028 for the 70 applications.” This is no wholesale exit from AWS, as Jestin estimates the US still hosts another 600 Airbus applications. “ We are not getting rid of AWS,” Jestin told The Register . “We are currently in the process of extending our partnership with AWS. "We don't need sovereignty for everything,” she added. “Most of our applications don't require sovereignty.” Airbus also uses Google Cloud Platform, which hosts most of the information system for the A220 program in Canada. Thousands more applications still run in the company's own datacenters, and it is evaluating whether to move them to the public cloud, with Scaleway and AWS both under consideration. Nor does the planemaker intend to consolidate its datacenter estate. If anything, it will add facilities to run sensitive workloads from its Defence and Space businesses, and t
-
 ## Engadget
+
+### Snap's $350 million settlement includes increased protections from online predators
+Sat, 02 Jan 2027 01:39:00 +0000 — https://www.engadget.com/2361769/snaps-350-million-settlement-includes-increased-protections-from-online-predators/
+
+NC Attorney General Jeff Jackson provided more info on the various changes Snap will make for teen users.
+
+### Anthropic says some Claude user data was 'unintentionally' sent to a fraud detection vendor
+Fri, 01 Jan 2027 22:36:00 +0000 — https://www.engadget.com/2361715/anthropic-claude-user-data-unintentionally-sent-to-a-fraud-detection-vendor/
+
+Anthropic said the data includes chat titles, page addresses and device locations from various Claude apps.
 
 ### Plaud users' recordings, transcriptions and AI summaries were accessed in a recent breach
 Fri, 01 Jan 2027 16:50:29 +0000 — https://www.engadget.com/2361670/plaud-users-recordings-transcriptions-and-ai-summaries-were-accessed-in-cybersecurity-incident/
@@ -321,26 +321,6 @@ A new law requires that all major internet browsers in 2027 provide a privacy se
 Thu, 31 Dec 2026 13:00:00 +0000 — https://www.engadget.com/2360448/google-shouldnt-have-launched-googlebooks-in-2026/
 
 The economic climate and the launch of the MacBook Neo made 2026 a terrible time to debut Googlebooks.
-
-### Google, Meta and TikTok fail to block California social media law intended to protect kids
-Thu, 31 Dec 2026 11:38:47 +0000 — https://www.engadget.com/2360828/google-meta-and-tiktok-fail-to-block-california-social-media-law-intended-to-protect-kids/
-
-A judge has denied the companies' request to block the California law, which prohibits them from offering kids features that could lead to compulsive use.
-
-### US lists which cybersecurity standards are most at risk from AI cracking
-Thu, 31 Dec 2026 10:42:58 +0000 — https://www.engadget.com/2360813/us-lists-cybersecurity-standards-ai-risk/
-
-At the start of December, the US warned about how AI threatens cybersecurity, now it's listing the most at-risk protocols.
-
-### Trump signs Death Bets Act banning prediction market wagers on wars and death
-Thu, 31 Dec 2026 05:06:20 +0000 — https://www.engadget.com/2360764/trump-signs-death-bets-act/
-
-The The Death Bets Act has been signed into law.
-
-### The TVs from CES 2027 that have been announced so far
-Wed, 30 Dec 2026 23:04:48 +0000 — https://www.engadget.com/2360609/the-tvs-from-ces-2027-that-have-been-announced/
-
-TV makers are doubling down on Micro RGB ahead of CES 2027.
 
 ## TechCrunch
 

@@ -1,6 +1,16 @@
-# Film & TV — harvested 2027-01-01T21:00:08.760Z
+# Film & TV — harvested 2027-01-02T11:45:37.977Z
 
 ## Variety
+
+### Spider-Man, The Odyssey and Avengers: Doomsday Drive 2026 U.K., Ireland Box Office to $1.78 Billion, Fourth-Best Year on Record
+Sat, 02 Jan 2027 08:08:08 +0000 — https://variety.com/2027/film/box-office/spiderman-odyssey-avengers-2026-uk-ireland-box-office-1236987599/
+
+Spider-Man: Brand New Day, The Odyssey and Avengers: Doomsday carried the U.K. and Ireland box office to £1.33 billion ($1.78 billion) in 2026, up 24% on the previous year and the fourth-highest annual total the territory has recorded in sterling terms, according to Rentrak. The result is the market s best since 2019. It landed 3% [ ]
+
+### 20 Best Movies New to Streaming in January: Primetime, Fjord, Hope, Buddy, Frankenstein: The Reborn Cut and More
+Fri, 01 Jan 2027 22:10:00 +0000 — https://variety.com/lists/best-movies-streaming-january-2027/
+
+The new year in streaming kicks off with a double dose of Robert Pattinson. What could be better? HBO Max will be the streaming home for Primetime, Pattinson s buzzy A24 drama about To Catch a Predator host Chris Hansen. The movie was a box office hit in the fall with $65 million grossed at the [ ]
 
 ### Mark Rober on Hiring Jimmy Kimmel as a Fart Sommelier in New Netflix Series Schooled! and Keeping His Shows Authentic: I ll Never Run Out of Ideas
 Fri, 01 Jan 2027 19:29:00 +0000 — https://variety.com/2027/tv/global/mark-rober-schooled-jimmy-kimmel-netflix-interview-1236982744/
@@ -42,17 +52,17 @@ Fri, 01 Jan 2027 13:00:00 +0000 — https://variety.com/2027/film/news/wyclef-je
 
 Fugees co-founder Wyclef Jean and music executive Madeline Nelson have joined The Tropic Sun and His Eyes, a Haiti-shot film that premiered at the 2026 Tribeca Festival, as executive producers. The film is the directorial debut of Haitian American filmmaker Elisee Junior St Preux, who also wrote and produced it. At Tribeca, the jury gave [ ]
 
-### Dave Chappelle Makes Homophobic Joke About Andy Cohen s Engagement During New Year s Eve Live : I Thought You Was a Wife!
-Fri, 01 Jan 2027 05:55:27 +0000 — https://variety.com/2026/tv/news/dave-chappelle-homophobic-joke-andy-cohen-engagement-1236987354/
-
-Andy Cohen and Anderson Cooper were interviewing comedian Dave Chappelle during the Dec. 31 “New Year’s Eve Live” on CNN when the comedian hit a sour note while asking Cohen about his recent engagement. “Andy, I heard some fella took the knee and is about to marry you. Is that true, Andy?” Chappelle asked. “It’s [ ]
-
-### Alicia Keys Set to Return as Grammys Host for First Time Since 2020
-Fri, 01 Jan 2027 05:20:00 +0000 — https://variety.com/2026/music/news/alicia-keys-grammys-host-2027-return-1236987254/
-
-Alicia Keys, who hosted the Grammys twice previously, will return for a third stint as host for the 2027 ceremony, as the show makes its return to ABC for the first time in decades. Keys prior hosting gigs were in 2019 and 2020. The announcement came shortly into the new year on the east coast, [ ]
-
 ## The Hollywood Reporter
+
+### When and Where to Watch the 2027 Rose Parade and Rose Bowl Game After Historic Weather Delay
+Sat, 02 Jan 2027 04:27:53 +0000 — https://www.hollywoodreporter.com/tv/tv-news/watch-rose-parade-rose-bowl-game-2027-free-saturday-jan-2-1236788285/
+
+For the first time since the inaugural 1890 parade and 1902 game, both events were postponed due to weather.
+
+### The Most Anticipated Horror Movies of 2027
+Fri, 01 Jan 2027 23:00:16 +0000 — https://www.hollywoodreporter.com/lists/2027-new-horror-movie-releases/
+
+From major studio releases and reimagined classics to original projects from rising indie filmmakers, The Hollywood Reporter rounds up scary films debuting this year.
 
 ### Rose Bowl Game Postponed to Jan. 2 Due to Severe Weather in California
 Fri, 01 Jan 2027 19:33:53 +0000 — https://www.hollywoodreporter.com/tv/tv-news/rose-bowl-game-2027-postponed-severe-weather-california-1236788587/
@@ -74,15 +84,15 @@ Fri, 01 Jan 2027 15:30:00 +0000 — https://www.hollywoodreporter.com/lists/2027
 
 A comprehensive, regularly updated list of start dates for series and specials on streaming, broadcast and cable.
 
-### The Great Authors We ve Lost to Social Media
-Fri, 01 Jan 2027 15:00:00 +0000 — https://www.hollywoodreporter.com/news/general-news/stephen-king-jk-rowling-joyce-carol-oates-authors-social-media-1236787417/
-
-Stephen King, J.K. Rowling, Joyce Carol Oates and the unwritten stories we might have gotten if not for the lure of X.
-
 ### The Most Anticipated Movies of 2027
 Fri, 01 Jan 2027 15:00:00 +0000 — https://www.hollywoodreporter.com/lists/most-anticipated-movies-films-2027/
 
 Sequels, prequels, threequels and even some originals are coming up, with audiences expecting new ‘Lord of the Rings,' ‘The Mummy,' 'Star Wars' and Superman films.
+
+### The Great Authors We ve Lost to Social Media
+Fri, 01 Jan 2027 15:00:00 +0000 — https://www.hollywoodreporter.com/news/general-news/stephen-king-jk-rowling-joyce-carol-oates-authors-social-media-1236787417/
+
+Stephen King, J.K. Rowling, Joyce Carol Oates and the unwritten stories we might have gotten if not for the lure of X.
 
 ### Netflix’s New Releases Coming in January 2027
 Fri, 01 Jan 2027 13:00:00 +0000 — https://www.hollywoodreporter.com/tv/tv-news/netflix-january-2027-new-releases-movies-tv-1236788525/
@@ -94,17 +104,27 @@ Fri, 01 Jan 2027 09:00:07 +0000 — https://www.hollywoodreporter.com/movies/mov
 
 We were supposed to get a full-length "historically accurate" and anti-woke version of 'The Odyssey.' This is what we lost in 2026.
 
-### Pendulum Review: Joseph Gordon-Levitt and Phoebe Dynevor in a Sincere if Schlocky New Age Horror Flick
-Fri, 01 Jan 2027 06:04:14 +0000 — https://www.hollywoodreporter.com/movies/movie-reviews/pendulum-review-joseph-gordon-levitt-phoebe-dynevor-1236787724/
-
-Darren Aronofsky produced the directorial debut of 'Black Swan' screenwriter Mark Heyman, which follows a grieving couple caught in a creepy spiritual retreat.
-
-### Alicia Keys to Return as Host of the 2027 Grammys
-Fri, 01 Jan 2027 05:21:24 +0000 — https://www.hollywoodreporter.com/music/music-news/grammys-2027-host-alicia-keys-1236788483/
-
-The 17-time Grammy winner emceed music's biggest night in 2019 and 2020.
-
 ## Deadline
+
+### Fox 11 s Ross Palombo Interviews Hancock Park Man About Storm, Fails To Recognize He s Talking To Thomas Lennon
+Sat, 02 Jan 2027 01:44:17 +0000 — https://deadline.com/2027/01/fox-11-ross-palombo-interviews-thomas-lennon-hancock-park-1237261334/
+
+Fox 11 s Ross Palombo is clearly no fan of Reno 911! While doing a live weather update from the Hancock Park area Jan. 1, he turned to ask a man waiting in his car if he witnessed the heavy flooding on nearby Rossmore Avenue. That man turned out to be actor Thomas Lennon, but Palombo [ ]
+
+### Small Town Trouble: Texas Unexpectedly Pulled From Peacock, Bravo On Demand
+Sat, 02 Jan 2027 00:53:01 +0000 — https://deadline.com/2027/01/small-town-trouble-texas-pulled-from-peacock-bravo-1237261327/
+
+Small Town Trouble: Texas has gone missing. The Texas-based reality series that follows a group of conservatives with supposed small-town values was reportedly pulled from Peacock and Bravo on Demand after the first season finale aired Dec. 23. No announcement of its sudden departure was made. The series debuted Nov. 18 on Bravo, and then [ ]
+
+### Brendan Dassey s Life Sentence Commuted; Wisconsin Man Was Featured In Making a Murderer
+Fri, 01 Jan 2027 23:40:54 +0000 — https://deadline.com/2027/01/making-a-murderer-brendan-dassey-sentence-commutation-1237261263/
+
+Wisconsin s governor has commuted the sentence of Brendan Dassey, who was given life in prison 20 years ago for his alleged participation in the 2005 death of 25-year-old photographer Teresa Halbach. Dassey was the subject of the 2016 Netflix docuseries Making a Murderer, which went on to win four Emmys. Dassey is now eligible to [ ]
+
+### Twister s Sean Whalen Playfully Reprises Role From 1996 Movie Amid Reports Of Tornados In So Cal
+Fri, 01 Jan 2027 22:14:18 +0000 — https://deadline.com/2027/01/twisters-sean-whalen-spoofs-role-tornados-1237261255/
+
+At least Sean Whalen is finding a little levity amid reports of very extreme weather in Southern California. The actor who played a storm chasing navigator named Allan Sanders in the 1996 movie Twister donned a Hawaiian shirt and a pair of shades before supposedly going out to chase tornadoes. In reality, two twisters have [ ]
 
 ### 2026 U.S. Box Office Ends With $10.6B, +17% From 25 Best Since 2019; Disney Led With $2.4B
 Fri, 01 Jan 2027 19:50:06 +0000 — https://deadline.com/2027/01/2026-box-office-u-s-final-1237261234/
@@ -146,37 +166,12 @@ Fri, 01 Jan 2027 14:30:00 +0000 — https://deadline.com/2027/01/ink-jack-oconne
 
 When Danny Boyle brought James Graham’s play Ink to the screen, he locked in two major talents as his key players: Jack O’Connell as Larry Lamb, the editor who overhauled UK tabloid paper The Sun, and Guy Pearce as media magnate Rupert Murdoch. Back in 1969, when Murdoch purchased the then-flailing UK newspaper, he was, [ ]
 
-### European Film TV Biz Gears Up For Key Election Year In 2027 Amid Rise Of Far-Right
-Fri, 01 Jan 2027 13:30:00 +0000 — https://deadline.com/2027/01/european-film-tv-biz-2027-elections-1237260054/
-
-Europe is heading into a big election year in 2027 with national polls in seven territories that could have a deep impact on the region’s film and TV sectors across funding, policy and even freedom of expression. Key among these is the French presidential elections in which current opinion polls suggest far-right candidate Marine Le [ ]
-
-### Christina Ricci Says Her Lack Of Shame Made People Uncomfortable During Topless Yellowjackets Scene
-Fri, 01 Jan 2027 13:02:09 +0000 — https://deadline.com/2027/01/christina-ricci-uncomfortable-topless-yellowjackets-scene-1237261037/
-
-SPOILERS: This post contains details about the Yellowjackets, Season 4 episode Oops! All Berries With the final stretch of Yellowjackets upon us, viewers saw a whole new side of Misty in this week s episode. Christina Ricci told Deadline she made people uncomfortable on set while filming her topless scene in Tai s (Tawny Cypress) concussion dream [ ]
-
-### Alicia Keys Returns To Host 2027 Grammys On ABC
-Fri, 01 Jan 2027 05:20:00 +0000 — https://deadline.com/2026/12/alicia-keys-host-2027-grammys-1237260894/
-
-Seventeen-time Grammy winner Alicia Keys will be back to host the 2027 Grammys as the awards show makes the move to ABC. This will be Keys third time as host of the music awards show, after previously hosting in 2019 and 2020 on CBS. The announcement came just after midnight Friday, live on ABC and [ ]
-
-### Andy Cohen Slams AI During CNN s New Year s Eve Live : That B*tch Is Not Our Friend
-Fri, 01 Jan 2027 05:04:58 +0000 — https://deadline.com/2026/12/andy-cohen-slams-ai-cnn-new-years-eve-live-1237261189/
-
-As the New Year s drinks flow, Andy Cohen is ringing in 2027 with a message condemning artificial intelligence. During CNN s New Year s Eve Live broadcast on Thursday, the Emmy winner declared that bitch is not our friend as he and co-host Anderson Cooper played a game of Agree or Disagree with guest Bridget Everett, who [ ]
-
 ## befores & afters
 
 ### Earthbending, Appa-riding and world-building
 Fri, 01 Jan 2027 10:40:33 +0000 — https://beforesandafters.com/2027/01/01/earthbending-appa-riding-and-world-building/
 
 Issue #76 of befores & afters magazine covers the visual effects of Avatar: The Last Airbender, s2. DIGITAL MAGAZINE members can download the issue right now from the shop post. The world of Avatar: The Last Airbender expands considerably in the second season of Netflix’s live- action adaptation, as Aang (Gordon Cormier), Katara (Kiawentiio) and Sokka (Ian Ousley) venture deeper into the Earth Kingdom. Following their hard-fought victory defending the Northern Water Tribe, the trio embark on a mission to convince the elusive Earth King to join the fight against the Fire Nation and its ruler, Fire Lord Ozai (Daniel Dae Kim). Their journey takes them towards the seemingly impenetrable city of Ba Sing Se, where they encounter political intrigue, powerful new enemies and the young earthbending prodigy Toph (Miyako). Visual effects aided in depicting the manipulation of earth, water, fire and air, the creation of fantastical creatures, expansive digital landscapes and the integration of elemental effects with live-action performances. The visual effects effort was led by production visual effects supervisor Marion Spates and production visual effects producer Adam Chazen. They oversaw several visual effects vendors, including Eyeline, Framestore, Accenture Song, Rodeo FX, Important Looking Pirates, Image Engine, Pixomondo, Outpost VFX, Futureworks and Atomic Pictures. In this special issue of befores & afters magazine, we break down prominent element bending moments, major new cre
-
-### How Ghidroah was crafted in Godzilla Minus Zero
-Thu, 31 Dec 2026 09:55:43 +0000 — https://beforesandafters.com/2026/12/31/how-ghidroah-was-crafted-in-godzilla-minus-zero/
-
-An excerpt from issue #71 of befores & afters magazine. Subscribe to get the mag. Following the devastating events of Godzilla Minus One , Japan is slowly attempting to rebuild its shattered society, with the country now in 1949 and two years having passed since Godzilla s previous attack. Former kamikaze pilot Kōichi Shikishima, his partner Noriko and their adopted daughter Akiko are among those trying to piece together a new life, but the fragile recovery is soon threatened by another catastrophic monster attack. This time, for Godzilla Minus Zero , the danger is even greater, as Godzilla faces off against the legendary three-headed monster King Ghidorah, plunging Japan into another desperate struggle for survival. Returning writer, director and visual effects supervisor Takashi Yamazaki once again leads the filmmaking team, following the extraordinary success of Godzilla Minus One , which earned the Academy Award for Best Visual Effects at the 96th Oscars. Visual effects were once again central to bringing Godzilla Minus Zero to the screen, with Yamazaki and the team at Shirogumi returning to deliver an even more ambitious kaiju spectacle. The new film required the creation of extensive digital environments, large-scale destruction and intricately realized monster action, with the added challenge of delivering the spectacle on an even bigger canvas as the first Japanese production filmed for IMAX. In this excerpt from befores & afters magazine, we got to speak to the visua
 
 ## IndieWire
 
@@ -210,12 +205,12 @@ Thu, 31 Dec 2026 15:00:00 +0000 — https://www.indiewire.com/news/general-news/
 
 USC Annenberg Inclusion Initiative's annual year-end study shows DaCosta joining a group that includes Greta Gerwig, Emerald Fennell, and Olivia Wilde.
 
-### By Stepping Away from Pixar, Director Daniel Chong Was Able to Return with a Fresh Perspective for Hoppers
-Wed, 30 Dec 2026 22:30:00 +0000 — https://www.indiewire.com/features/podcast/daniel-chong-on-hoppers-filmmaker-toolkit-1235232972/
-
-The director of Pixar's animated hit tells IndieWire about coming back to the studio where he worked on "Inside Out" and how a detour into TV directing for the Cartoon Network helped — and how it didn't.
-
 ## The Wrap
+
+### Brendan Dassey, Subject of Netflix’s ‘Making a Murderer,’ Gets Life Prison Sentence Commuted
+Sat, 02 Jan 2027 00:17:21 +0000 — https://www.thewrap.com/industry-news/public-policy-legal/brendan-dassey-making-a-murderer-life-sentence-commuted/
+
+Brendan Dassey, the subject of the Netflix docuseries Making a Murderer, has had his life prison sentence commuted by outgoing Wisconsin Gov. Tony Evers. As a result, he will now be eligible for parole on Feb. 8, 2036. Per his attorneys, he previously would ve had to wait until 2048 to ask a judge to release him — a request that could have been denied. Out of more than 1,800 applicants, Dassey is one of only 59 whose sentences were commuted. It is true that freedom is still more than nine years away, and Brendan s friends and family had hoped that his release would come much sooner, Dassey s attorneys said in a statement on Friday. This commutation, however, represents some light at the end of a very long tunnel. The move comes as Evers prepares to leave office on Monday. A commutation is a reduction of a prison sentence and not a pardon, which restores rights to a convicted person. Dassey, who is now 37 years old, has been incarcerated since the age of 16, when he was arrested in connection with the 2005 murder of 25-year-old photographer Teresa Halbach. A jury later found him guilty of first-degree intentional homicide, mutilating a corpse and second-degree sexual assault involving the use of force. Evers took the action despite opposition from the victim’s family members, who testified during a Dec. 11 hearing that letting him out early would send a “painful message.” In their statement, Dassey s attorneys argued that he gave a confession that law enforcement leaders, lega
 
 ### Everything New on Streaming in January 2027
 Fri, 01 Jan 2027 20:15:00 +0000 — https://www.thewrap.com/creative-content/what-to-watch/everything-new-on-streaming-january-2027/
@@ -262,60 +257,55 @@ Thu, 31 Dec 2026 23:00:00 +0000 — https://www.thewrap.com/creative-content/tv-
 
 You ve officially made it to the end of 2026. And, as always, you ll be able to ring in the new year with one of the biggest TV specials out there: Dick Clark s New Year s Rockin Eve. The ABC special has been the nation’s most-watched New Year’s Eve celebration for more than 50 years, and is a staple in many homes. Once again, Ryan Seacrest is hosting, and he ll be throwing it over to celebrations across the country, as well as dozens of performances. Here s everything you need to know to tune into the celebration. What time does the special start? New Year s Rockin Eve officially kicks off live at 8 p.m. ET. Can I stream it? Yes, you can! For the first time ever, New Year s Rockin Eve will be available live on Disney+ alongside the ABC broadcast. You can also watch the special on Hulu on New Year s Day. What cities are they in this year? This year, New Year s Rockin Eve will be broadcasting from New York, Las Vegas and Chicago. Who s hosting? Well, as the title indicates, the core celebration will be hosted by Ryan Seacrest. But, Rita Ora will be hosting in NYC, Druski will be hosting in Chicago, and Julianne Hough will handle Las Vegas hosting duties alongside Rob Gronkowski. Who s performing? Hilary Duff, Lainey Wilson, The Smashing Pumpkins, Carly Rae Jepsen and a whole bunch more are all set to perform across the various cities the show is broadcasting in on New Year s Eve. Ezra Sosa and Julia Stiles will also exclusively perform their unaired freestyle dance from Season
 
-### John Legend Mourns the Loss of His Father Following Cancer Battle
-Thu, 31 Dec 2026 22:47:24 +0000 — https://www.thewrap.com/culture-lifestyle/culture/john-legends-mourns-fathers-death/
-
-John Legend shared this week that his father, Ronald Lamar Stephens, has died at 77, following a battle with cancer. I can’t remember crying so much in my life, the EGOT winner wrote in a Wednesday Instagram post. Last night, I held the hand of my beautiful, beloved father, Ronald Lamar Stephens, as he left this life. He will always be the coolest person I’ve known, the singer continued. He was a man of deep faith, a man of the Word, but he was also unfailingly inquisitive and open-minded. He spent most of his full-time working life as a United Auto Worker, building semi-trucks on an assembly line. But when he left his day job, he was a renaissance man. View this post on Instagram A post shared by John Legend (@johnlegend) He could tailor his own suit or make it himself. He could carve an ornate mirror frame or footstool from wood. He’d design the furniture and embroider it himself. He’d find ways to MacGyver and remix his way into solving any problem, building any contraption, Legend wrote of his father. He eventually started side-hustle businesses doing commissioned portrait drawings in pencil and selling his unique blend of fedora and baseball cap, Popz Topz.' Legend shared that his parents homeschooled him and his siblings and taught them what it means to be an honorable, righteous human being. When our life circumstances required him to be a single father, he figured it out and made a way out of no way, Legend added. I will always know what it means to be a great father 
-
 ## Collider
 
-### Hailee Steinfeld’s Superhero Sequel Is Officially One of 2027’s Most Anticipated Movies
-Fri, 01 Jan 2027 20:57:11 GMT — https://collider.com/spider-man-beyond-the-spider-verse-2027-most-anticipated-movies-ranking/
+### Tom Hiddleston’s 12-Part Fantasy Masterpiece Officially Proves Its Worth at No. 1
+Sat, 02 Jan 2027 11:30:18 GMT — https://collider.com/tom-hiddleston-loki-streaming-success-disney-plus/
 
-2026 was a great year for superhero movies and TV shows, but there are even more exciting projects on the horizon for 2027 and beyond. One of the first releases from 2026 that comes to mind is Spider-Man: Brand New Day , the fourth MCU Spider-Man movie starring Tom Holland as the web-slinger, Peter Parker. After the success of Spider-Man: No Way Home in 2021, it’s fair to say that there was plenty of hype around Spider-Man 4 on its way into theaters last summer, but it was impossible to predict that the movie would gross over $2.5 billion at the box office to become one of the highest-grossing movies of all time. There are rumors that Marvel and Sony are developing another Spider-Man movie, but nothing concrete has been confirmed as of early 2027.
+One of Marvel's most acclaimed TV series continues to grow in streaming popularity following the release of Avengers: Doomsday . This Marvel original was included on a "must-watch" list to help fans prepare for the blockbuster, as well as a shorter list provided by the movie's filmmakers. Now that Avengers: Doomsday is out, fans have been revisiting the series following the titular character's brief appearance in the latest film.
 
-### Johnny Depp’s Comeback Hit Officially Removed From Nearly 3K Theaters
-Fri, 01 Jan 2027 20:30:18 GMT — https://collider.com/ebenezer-johnny-depp-comeback-hit-removed-3000-theaters-box-office/
+### 8 Elite Netflix Series to Binge Right Now
+Sat, 02 Jan 2027 11:06:18 GMT — https://collider.com/elite-netflix-shows-binge/
 
-After a broadly successful theatrical run, Ebenezer hit the PVOD market this week, just in time for the Christmas holidays. The new movie, an adaptation of Charles Dickens ' "A Christmas Carol," also serves as Johnny Depp 's return to mainstream Hollywood. The actor was sidelined due to personal legal issues for nearly a decade, but is slowly returning to the professional spotlight. Next year, he will star in the vampire action movie Day Drinker , directed by Marc Webb . He is also circling a return to the blockbuster Pirates of the Caribbean franchise , which has remained in limbo ever since his departure.
+Over the last decade or so, Netflix has produced some spectacular shows that transformed what people thought was possible on the small screen. Now, to be fair, the streaming service has also produced plenty of average shows, and a lot of what can only be called slop, so it’s not like everything on the platform is gold. However, the streamer’s greatest shows continue to draw audiences and acclaim, and some of them even rank among the best TV shows of all time.
 
-### 3 Most Thrilling Action Movies To Watch on Netflix This Weekend (January 2-3)
-Fri, 01 Jan 2027 20:29:18 GMT — https://collider.com/most-thrilling-netflix-action-movies-watch-weekend-january-2-2027/
+### Florence Pugh’s 3-Part Sci-Fi Epic Is a 10/10 Weekend Binge
+Sat, 02 Jan 2027 11:04:18 GMT — https://collider.com/florence-pugh-sci-fi-epic-dune-perfect-weekend-binge/
 
-2027 is here, and what better way to start the year than with an explosive and exhilarating action movie to get the blood pumping? Now that the holidays are behind us and we've done all the eating and cheering we can, it's time to make things a little more badass with a heavy, relentless adventure that reminds us just how exciting cinema can be.
+Since Florence Pugh ’s breakout role in the haunting Midsommar , she has been the definitive talent of her generation. That was even before she was part of the generational accomplishment of Denis Villeneuve ’s Dune saga. Once considered unadaptable, the Arrival director perfectly managed the thick tome of Frank Herbert ’s first book by splitting it into two movies.
 
-### The 10 Best Standalone Sci-Fi Books of All Time, Ranked
-Fri, 01 Jan 2027 20:08:18 GMT — https://collider.com/best-standalone-sci-fi-books-all-time-ranked/
+### 8 Netflix Miniseries With Masterpiece-Level Endings
+Sat, 02 Jan 2027 11:02:18 GMT — https://collider.com/netflix-miniseries-with-endings-masterpieces/
 
-Science fiction was born all the way back in the early 19th century, and it has continued to evolve more dramatically than most other speculative fiction genres as the years have passed. The boom of sci-fi literature came between the 1930s and 1950s, kickstarted by the popularity of pulp magazines and paperbacks. Soon enough, writers as foundational as Isaac Asimov and Frank Herbert were writing what are still remembered as some of the greatest book series in the history of speculative fiction.
+The standards of a beautiful movie or TV series ending should be high. They should perhaps be as high as to match the standard of HBO’s Chernobyl ’s ending. Or The Godfather trilogy’s ending. Or perhaps The Dark Knight trilogy’s ending. That is the benchmark that this list chases, but in a Netflix miniseries.
 
-### Ben Stiller and Ariana Grande’s ‘Meet the Parents’ Sequel Officially Hits Digital This Week
-Fri, 01 Jan 2027 19:30:18 GMT — https://collider.com/ben-stiller-focker-in-law-digital-release-removed-2000-theaters-box-office/
+### Taylor Sheridan Admits He “Hates” Being on His Own Sets
+Sat, 02 Jan 2027 11:00:18 GMT — https://collider.com/taylor-sheridan-hates-directing-comments/
 
-Released as counter-programming during the crowded Thanksgiving frame, Focker In-Law braved another wave of competition during the equally packed Christmas week . The movie has now entered the second phase of its journey, having been released on PVOD platforms a few days ago. That said, it's still playing in a considerable number of theaters nationwide, despite having lost a chunk of them over the course of its run. Focker In-Law is the fourth installment of a long-running comedy franchise headlined by Ben Stiller .
+Over the years, Taylor Sheridan had developed a reputation for being an exacting taskmaster who would manage every aspect of production on his hit shows . In time, however, Sheridan found that he would have to delegate responsibilities because of his prolific output . In a new interview, the television mogul spoke about how tedious he finds it to be on set and why he doesn't direct his material any longer. He said that he has built a team of close collaborators who are willing to go to the ends of the earth for him, which is how he can maintain a steady output without having to get into the minute details.
 
-### ‘The Sopranos’ Meets ‘The Studio’ in Paramount+’s Gritty Crime Miniseries
-Fri, 01 Jan 2027 19:28:19 GMT — https://collider.com/the-sopranos-meets-the-studio-paramount-plus-miniseries-the-offer/
+### ‘The Big Bang Theory’ Officially Becomes the No. 1 Most-Watched Show on TV
+Sat, 02 Jan 2027 10:40:18 GMT — https://collider.com/the-big-bang-theory-nielsen-ratings-december-2026-847-million-minutes-watched/
 
-Even if The Godfather wasn’t considered to be one of the greatest films ever made, the fascinating story behind its production would still be legendary. At a time when Paramount Pictures was beginning to take risks on up-and-coming filmmakers with something to prove, studio head Robert Evans enlisted the ambitious producer Albert Ruddy to put together an adaptation of the hit gangster novel by Mario Puzo , which was so authentic that it attracted the attention of the real mafia. Paramount+’s 10-part miniseries The Offer makes a fast-moving weekend binge out of the studio battles and real-life mob pressure behind the film .
+HBO is known for taking some big swings with its series, and while the platform has developed a sterling reputation thanks to some of its finest prestige dramas, it has also branched out into other genres in recent years. Not all that long ago, HBO revolutionized the fantasy genre with all eight seasons of Game of Thrones , the mostly-beloved series based on the collection of novels by George R.R. Martin .
 
-### Lady Gaga and Adam Driver’s (Very) R-Rated 158-Minute Crime Movie Is Officially Streaming for Free
-Fri, 01 Jan 2027 19:00:18 GMT — https://collider.com/house-of-gucci-free-streaming-tubi-january-2027/
+### Alan Ritchson’s R-Rated Sci-Fi Thriller Officially Ends 2026 as One of the Year’s Best Movies
+Sat, 02 Jan 2027 10:20:18 GMT — https://collider.com/alan-ritchson-war-machine-netflix-years-best-2026/
 
-Get ready to ring in the new year with a star-studded crime biopic from Ridley Scott . Lady Gaga and Adam Driver headline House of Gucci , the most fashionable tale of murder and betrayal you'll ever see. And now, you can see it for free.
+2026 has been a good year for streaming fans. Big-budget box office disappointments – like Guy Ritchie ’s In The Grey , Hugh Jackman ’s The Death of Robin Hood , and Prime Video’s Masters of the Universe – found their redemption on streaming. Meanwhile, some straight-to-streaming movies – like Karl Urban ’s The Bluff , Matt Damon and Ben Affleck ’s The Rip , Cillian Murphy ’s Peaky Blinders: The Immortal Man – all found immense success.
 
-### ‘Avengers: Doomsday’ Is About to Become One of the 10 Highest Grossing Movies Ever
-Fri, 01 Jan 2027 18:56:21 GMT — https://collider.com/avengers-doomsday-global-box-office-1-7-billion/
+### 8 Detective Book Series That Get Better With Every Installment
+Sat, 02 Jan 2027 10:18:19 GMT — https://collider.com/detective-book-series-better-every-installment/
 
-Whether it was Disney Plus shows like Wonder Man and VisionQuest , or big-screen releases like Spider-Man: Brand New Day and Avengers: Doomsday , Marvel had plenty of content to offer fans in 2026. Turning the page into 2027, there is only expected to be one release on the big screen, Avengers: Secret Wars , but that's if the movie isn't delayed into the early months of 2028 to give the post-production team enough time to finish VFX and CGI work. After Spider-Man: Brand New Day earned over $2.5 billion during its entire run at the global box office, it set a high bar for Avengers: Doomsday to clear, but it's well on its way to doing that. Despite some polarizing reviews, fans just can't get enough of Robert Downey Jr 's return to the MCU as Doctor Doom.
+No one likes a sequel. And if you're in the business of writing 15 or 20 of them, you've given yourself far too many opportunities to disappoint people. That’s why plenty of detective series have jumped the shark. The cop who made a living solving murders in a small town is now somehow the only man capable of averting an international crisis. Other writers have gone to the same well one too many times and found it's run dry. By the 10th book in a series, the prospect of spending yet another weekend at a country house with a wealthy old man and half a dozen people who stand to inherit his money isn't all that enticing.
 
-### HBO’s ‘Harry Potter’ Officially Reveals New Episode 3 Images Ahead of New Time Slot
-Fri, 01 Jan 2027 18:54:03 GMT — https://collider.com/harry-potter-episode-3-images-hbo/
+### ‘Law & Order’ Star Officially Joins Netflix’s Next ‘Night Agent’
+Sat, 02 Jan 2027 10:00:18 GMT — https://collider.com/netflix-amc-bannerman-cast-luke-kirby/
 
-There's a distinct disadvantage to being a fan of the most popular sport in the wizarding world. Between the Bludgers threatening to knock players unconscious and the considerable distance separating them from the ground, a friendly game of Quidditch can easily end with a trip to the Hospital Wing. Fortunately, the students of Hogwarts School of Witchcraft and Wizardry have found a considerably safer way to indulge in their favorite pastime .
+While superheroes might be the rave now, given the exploits of Avengers: Doomsday at the box office . There is another genre that typically has its audience actively engaging their prefrontal cortex actively: spy fiction. Once Daniel Craig retired as the iconic spy, James Bond , after No Time to Die in 2021, the rumor mill went into overdrive. And for the next five years, it churned name after name before settling on Robert Pattinson . The Bond franchise is one of the most popular in the world, and has consistently inspired studios to explore the world of espionage .
 
-### Mckenna Grace’s Hunger Games Prequel Takes Over Digital After Leaving 2K Theaters
-Fri, 01 Jan 2027 18:30:18 GMT — https://collider.com/hunger-games-sunrise-on-the-reaping-removed-2000-theaters-box-office-digital-debut/
+### ABC’s Hit Detective Series Draws 660 Million Minutes Viewed Ahead of Season 5
+Sat, 02 Jan 2027 09:40:18 GMT — https://collider.com/abc-will-trent-660-million-minutes-viewed-nielsen-ratings-december-2026/
 
-After a tremendous theatrical run that began the week before Thanksgiving , The Hunger Games: Sunrise on the Reaping entered the second phase of its journey this week, when it debuted on PVOD platforms. The sixth installment of the dystopian sci-fi franchise also happens to be its second consecutive prequel , after The Hunger Games: The Ballad of Songbirds and Snakes . That film, released in 2023, concluded its run as the lowest-grossing installment of the franchise. Sunrise on the Reaping has more than doubled its global box-office take so far.
+There are fewer indicators that show what people are watching on TV and streaming around America better than the Nielsen ratings, which are released at the end of every week. The only catch is that it takes Nielsen some time to gather its data, so the ratings usually fall a few weeks behind. For example, the most accurate ratings we have right now at the time of writing are for the week of November 30–December 6 .
 

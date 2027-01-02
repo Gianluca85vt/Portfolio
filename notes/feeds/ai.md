@@ -1,4 +1,4 @@
-# AI — harvested 2027-01-01T21:00:08.760Z
+# AI — harvested 2027-01-02T11:45:37.977Z
 
 ## OpenAI
 
@@ -6,8 +6,7 @@ _Nothing in the last 48 hours._
 
 ## Hugging Face
 
-### Agentic Resource Discovery 1.0 and Banyan: Connecting Agents to the World's Open Data
-Thu, 31 Dec 2026 00:00:00 GMT — https://huggingface.co/blog/agentic-resource-discovery
+_Nothing in the last 48 hours._
 
 ## Google DeepMind
 

@@ -1,4 +1,4 @@
-# Review radar — updated 2027-01-01
+# Review radar — updated 2027-01-02
 
 Built by `scripts/harvest-embargoes.mjs` from Steam's upcoming releases,
 sorted by date and filtered to titles priced at €25 or more. That price line is
@@ -24,12 +24,12 @@ _Nothing inside three days._
 
 | Title | Publisher | Release | Away | Reviews from | Price |
 |---|---|---|---|---|---|
-| Danganronpa 2x2 | Spike Chunsoft Co., Ltd. | 2027-01-13 | 12d | 2027-01-12 | €59.99 |
-| STRANGER THAN HEAVEN | SEGA | 2027-01-14 | 13d | 2027-01-13 | €69.99 |
+| Danganronpa 2x2 | Spike Chunsoft Co., Ltd. | 2027-01-13 | 11d | 2027-01-12 | €59.99 |
+| STRANGER THAN HEAVEN | SEGA | 2027-01-14 | 12d | 2027-01-13 | €69.99 |
 
 ---
 
-*1500 upcoming titles scanned, 1483 with a firm date inside
+*1500 upcoming titles scanned, 1474 with a firm date inside
 14 days, 2 above the price line. Titles showing
 "Q4 2026" or "To be announced" are dropped: a quarter says nothing about when
 reviews arrive.*

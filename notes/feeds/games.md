@@ -1,6 +1,11 @@
-# Games — harvested 2027-01-01T21:00:08.760Z
+# Games — harvested 2027-01-02T11:45:37.977Z
 
 ## Eurogamer
+
+### "Smashing the forces of AI slop" - developers tell us their favourite video games of 2026
+Sat, 02 Jan 2027 10:05:20 +0000 — https://www.eurogamer.net/developers-tell-us-their-favourite-games-2026
+
+It's been another stellar year for video game releases, as Eurogamer's Top 50 Games of 2026 and our readers' top 50 picks can attest. But what's caught the eye of the people behind the games? Once again, as part of our end of year celebrations , we've spoken with developers to find out which new games have resonated with them the most as the year has gone on. And it's made for another fascinating list. Here we have a little bit of everything: mechanical code-cracking contraptions, introspective astronauts, awkward house parties, and even some old favourites reborn. That's just for starters though. For more 2026 picks, read on... Read more
 
 ### Eurogamer readers' top 50 games of 2026 - "I really didn't want to be this basic"
 Fri, 01 Jan 2027 10:00:00 +0000 — https://www.eurogamer.net/eurogamer-readers-top-50-best-games-of-2026
@@ -32,16 +37,6 @@ Thu, 31 Dec 2026 14:13:40 +0000 — https://www.eurogamer.net/kingdom-come-deliv
 
 Kingdom Come: Deliverance 2 director Daniel V&aacute;vra is building an open-world RPG prototype on his own using AI and Unreal Engine. Read more
 
-### GTA 6 is Eurogamer's game of the year 2026: Five developers from across the industry tell us why it's so special
-Thu, 31 Dec 2026 11:32:40 +0000 — https://www.eurogamer.net/gta-6-best-of-2026-developers-why-its-so-special
-
-So there you have it! GTA 6 is Eurogamer's game of the year . It's a stellar achievement: a video game as impossibly vast and deep as it is brilliant. Or as we wrote when it took the top spot on our 2026 list, " GTA 6 is astounding because it's so many separate things, executed so surprisingly well, that it adds up to something almost overwhelmingly powerful." Read more
-
-### We cannot allow Grand Theft Auto 6 to be the last game of its kind
-Thu, 31 Dec 2026 10:00:00 +0000 — https://www.eurogamer.net/gta-6-game-of-the-year-cannot-be-last-game-of-its-kind
-
-Here's a Grand Theft Auto 6 anecdote that never made it into the review : at some point, deep into the game's fourth chapter, I successfully robbed a bank vault &ndash; although this was a very temporary kind of success. After tailing the armoured van to the bank, following its couriers inside and clumsily blasting my way through a locked door to the briefly open vault, then blasting my way back out (and blasting my way a bit further for good measure, to an already half-crumpled getaway car and out into the sticks of Leonida), I found myself in a five-star police chase. Read more
-
 ## GamesIndustry.biz
 
 _Nothing in the last 48 hours._
@@ -51,6 +46,11 @@ _Nothing in the last 48 hours._
 _Nothing in the last 48 hours._
 
 ## Push Square
+
+### Talking Point: What Are You Playing This Weekend? - Issue 665
+Sat, 02 Jan 2027 00:00:00 GMT — https://www.pushsquare.com/features/talking-point-what-are-you-playing-this-weekend-issue-665
+
+The first of 2027. Welcome to the first WAYP of 2027! This series has been running weekly for over 10 years now, so we’d be crazy to stop at this point. Graham Banas I think it's time to finish off 007 First Light . Gotta get ready for a new Bond coming sometime relatively soon after all, right? Read the full article on pushsquare.com
 
 ### Game of the Year: 20 Most Anticipated PS5 Games of 2027
 Fri, 01 Jan 2027 20:00:00 GMT — https://www.pushsquare.com/features/game-of-the-year-20-most-anticipated-ps5-games-of-2027
@@ -92,16 +92,6 @@ Thu, 31 Dec 2026 15:30:00 GMT — https://www.pushsquare.com/news/2026/12/zenles
 
 Time is limited. In the increasingly crowded PS5 gacha game space, competition is at an all-time high. Following the recent release of the surprisingly strong Silver Palace , and with the highly anticipated Ananta a little over two weeks away, free-to-play titles are fighting for time more than ever. Read the full article on pushsquare.com
 
-### Feature: Our PS5 Predictions for 2026 - Results Revealed
-Thu, 31 Dec 2026 11:00:00 GMT — https://www.pushsquare.com/features/our-ps5-predictions-for-2026-results-revealed
-
-Who's the all-seer? The year 2026 is over, and as 2027 whirs into motion, it's time to look back on all the predictions the Push Square team made about what this past year would bring. As is tradition, we each cooked up three predictions about 2026, and now we must see who was most accurate in their musings about what might happen. Who had the most accurate predictions? Who totally biffed it? Read the full article on pushsquare.com
-
-### Ghost of Yotei Legends Getting Standalone PS5 Release for PS Plus
-Thu, 31 Dec 2026 00:00:00 GMT — https://www.pushsquare.com/news/2026/12/ghost-of-yotei-legends-getting-standalone-ps5-release-for-ps-plus
-
-Co-op mode available separately. As was the case with its previous game, dev Sucker Punch will be decoupling co-op spin-off Ghost of Yotei Legends and giving it away to all subscribers on PS Plus Essential . There’s no word just yet whether you’ll be able to purchase this separately, but it’s safe to assume you will, as Ghost of Tsushima Legends was flogged for $19.99/£15.99 on its own, as alluded to above. Read the full article on pushsquare.com
-
 ## Game Developer
 
 ### Bryant Francis' top 10 games of 2026
@@ -110,6 +100,16 @@ Thu, 31 Dec 2026 23:19:25 GMT — https://www.gamedeveloper.com/design/bryant-fr
 Mature protagonist and surprising systems defined senior editor Bryant Francis' favorite games of 2026.
 
 ## VGC
+
+### Russia brands Metro 2039 studio 4A Games as undesirable organization
+Sat, 02 Jan 2027 11:36:35 +0000 — https://www.videogameschronicle.com/news/russia-brands-metro-2039-studio-4a-games-as-undesirable-organization/
+
+Russian players and streamers are potentially at risk if they support Metro 2039… Source
+
+### PlayStation Plus s Monthly Games for January 2027 include Ghost of Yotei Legends
+Sat, 02 Jan 2027 11:06:14 +0000 — https://www.videogameschronicle.com/news/playstation-pluss-monthly-games-for-january-2027/
+
+Four more PS Plus games will be available to claim starting January 5… Source
 
 ### I’m doing fine : Toshihiro Nagoshi breaks silence on studio closure, vows to return to his roots
 Fri, 01 Jan 2027 15:03:05 +0000 — https://www.videogameschronicle.com/news/toshihiro-nagoshi-breaks-silence-after-seeing-his-studio-closed/
@@ -133,55 +133,55 @@ Thu, 31 Dec 2026 14:00:42 +0000 — https://www.videogameschronicle.com/features
 
 ## Polygon
 
-### 3 Underrated Sci-Fi Movies on Netflix That Are 10/10 Masterpieces
-Fri, 01 Jan 2027 19:00:21 GMT — https://www.polygon.com/3-sci-fi-masterpieces-netflix-watch-january-2027/
+### Karl Urban’s R-Rated 116-Minute Action Fantasy Officially Lands on Prime Video
+Sat, 02 Jan 2027 11:00:20 GMT — https://www.polygon.com/mortal-kombat-2-streaming-hbo-max-prime-video/
 
-Science fiction is one of my favorite genres. From novels to films, from hard sci-fi to soft sci-fi , the genre has a long history, steadily growing from the fringes into the mainstream, becoming one of the most popular genres across media . Like horror, science fiction likely got its hooks into you as a kid, when you stumbled into a Robert Heinlein novel or a late-night Steven Spielberg movie.
+Video game movies are having a moment. A glance at the list of 2026 releases shows titles that anyone who’s ever owned a console or walked through an arcade can recognize. Some of these films drew considerable crowds and, in some cases, really good reviews . This wasn’t the case a couple of decades ago. During the ‘90s and 2000s, video game movies were the butt of jokes and clear examples of why the video game medium was so difficult to translate. Movies like 1993’s Super Mario Bros. and 1994’s Street Fighter have achieved cult status due to their clunky dialogue and goofy film-making. But they were also really simple and kind of awesome.
 
-### ‘Dracula,’ ‘Frankenstein,’ and More Classics Officially Enter the Public Domain in 2027
-Fri, 01 Jan 2027 17:00:22 GMT — https://www.polygon.com/public-domain-list-2027/
+### 5 Best Gothic Horror Movies To Binge This Winter
+Sat, 02 Jan 2027 10:52:20 GMT — https://www.polygon.com/gothic-horror-movies-binge-winter/
 
-It’s the most wonderful time of year, and we’re not talking about it being New Year’s Day . While Jan. 1 usually marks a day of rest after a long year, it's also an important time for creatives everywhere because of Public Domain Day. On this day, copyright expires for older creative works such as books, films, and sound recordings, making it legal for anyone to share, copy, or adapt them without worrying about pesky license fees or, hell, even permission.
+Robert Eggers’ Werwulf is a fascinating showcase of gothic folk horror, with its grimy, nightmarish tone defining the themes of guilt and doom. While Werwulf is an excellent recent release to watch this winter, here are five of the best gothic horror movies that are better appreciated during the colder months.
 
-### 10 Best Sci-Fi and Fantasy TV Shows of 2026, Ranked
-Fri, 01 Jan 2027 16:00:21 GMT — https://www.polygon.com/best-science-fiction-fantasy-tv-shows-2026/
+### 68 Years Ago, 'Peanuts' Delivered Its Most Ruthless Take on New Year’s Resolutions
+Sat, 02 Jan 2027 09:00:20 GMT — https://www.polygon.com/peanuts-comics-lucy-new-years/
 
-What makes someone a hero or a villain? All the best sci-fi and fantasy TV shows of the year were grappling with variations of that question. What price are you willing to pay for power? Is it better to live quietly in fear, or should you fight for your future? Do you need some greater authority to legitimize you, or can you forge your own destiny? Can you find compassion for those who have wronged you?
+The whole point of New Year’s resolutions is self-improvement. They represent an opportunity for people to address their shortcomings and work to overcome them , like losing weight or making healthier choices. Or a resolution may be a goal someone can accomplish in the new year, such as finishing a home project that’s been left incomplete for a while. Whatever a New Year’s resolution may be, it’s about self-improvement, not changing other people .
 
-### 2026’s Most Overlooked R-Rated Sci-Fi Thriller Is Now Streaming on HBO Max
-Fri, 01 Jan 2027 15:00:21 GMT — https://www.polygon.com/onslaught-2026-streaming-release-hbo-max/
+### James Cameron’s R-Rated 137-Minute Sci-Fi Action Masterpiece Officially Lands on Peacock
+Sat, 02 Jan 2027 04:47:56 GMT — https://www.polygon.com/aliens-james-cameron-peacock-streaming/
 
-If the frenzy surrounding the releases of Dune: Part Three and Avengers: Doomsday proved anything, it’s that movies still matter.
+In an action movie, there’s nothing worse than an underwhelming final battle. While Shang-Chi and the Legend of the Ten Rings was one of the best post- Avengers: Endgame movies of the Marvel Cinematic Universe , its final battle became a disconnected CGI fest that was hard to follow. For Teenage Mutant Ninja Turtles: The Secret of the Ooze , the sequel’s fun energy was undermined when a mutated Shredder died after collapsing a dock onto himself before a fight could even begin .
 
-### How to Join the Vindictus: Defying Fate Open Beta Test
-Fri, 01 Jan 2027 14:30:21 GMT — https://www.polygon.com/vindictus-defying-fate-open-beta-details/
+### Ryan Gosling’s R-Rated 164-Minute Sci-Fi Flop Officially Lands on Netflix
+Sat, 02 Jan 2027 04:28:31 GMT — https://www.polygon.com/blade-runner-2049-streaming-netflix-january-2027/
 
-This article was produced in collaboration with our sponsor, NEXON.
+Ridley Scott's impact on the world of movies can't be overstated. The director has defined genre storytelling for the past few decades with franchises like Gladiator and Alien , while also delivering emotional dramas like Thelma & Louise and House of Gucci . This month, one of the most beloved films he has been associated with has found a whole new life on streaming.
 
-### BG3's Romances Finally Get a Fan-Demanded Update After 3 Years
-Fri, 01 Jan 2027 14:00:21 GMT — https://www.polygon.com/baldurs-gate-3-romance-mod-romantic-pursuits/
+### 5 Classic Nintendo Games That Are So Good They Never Need a Remake
+Sat, 02 Jan 2027 04:07:17 GMT — https://www.polygon.com/classic-nintendo-games-no-remakes/
 
-Be honest: How many hours did you spend in Baldur's Gate 3 doing reconnaissance on a crush? Plenty of players treated Larian's 2023 D&D RPG as a dating sim with a teensy, oh-so-distracting mind flayer problem, scrubbing every camp night for one more conversation with Astarion, one more scrap of softness from Shadowheart, or one more moment with Karlach. Then the scripted romance scenes ran out. Lots of us wanted more. A new mod might just be delivering exactly what we seek.
+Nintendo's excellent The Legend of Zelda: Ocarina of Time remake stoked waves of nostalgia among Zelda fans. The original version of that game offered no shortage of spectacular moments, from the journey into the Great Deku Tree at the very beginning (Link’s first foray into a genuinely 3D dungeon), to the twisting corridors of the Forest Temple, to the shadowy ledges and false security of the Shadow Temple. And the remake provided a reason to revisit all of Ocarina 's best moments.
 
-### The 50 Most Anticipated Games of 2027
-Fri, 01 Jan 2027 11:00:21 GMT — https://www.polygon.com/most-anticipated-games-2027/
+### 10 Years Later, J.J. Abrams' Near-Perfect Space Sci-Fi is Officially Free to Stream
+Sat, 02 Jan 2027 04:03:35 GMT — https://www.polygon.com/star-trek-beyond-streaming-tubi-january-2027/
 
-And as much of a cliché as it is to say, there really is something for everyone: puzzle-platformers that fire up your brain, action roguelikes that let you turn it off, a genuinely impressive Zelda clone sandwiched between remakes of beloved JRPGs. Plus, there are at least two steampunk shooters vying to be the next BioShock. And this is to say nothing of the various new entries in Nintendo’s, PlayStation’s, and Xbox’s biggest series. It’s gonna be a big year. Here are the 50 most anticipated games of 2027.
+Some franchises inspire strong, specific opinions among their fans. Star Trek is one of those franchises. Whether fans are debating which show is the franchise's best or unpacking the films set in Gene Roddenberry's idyllic future, there is a lot to love (and fight over) about Star Trek. The original series, set in the 23rd century, let fans imagine a future in which we could explore the universe, accept each other without hatred, and discover new worlds that no man has explored before. But one of the best films within the Star Trek franchise is now streaming on Tubi, and it is time that it gets the respect it deserves.
 
-### 37 Years Later, 'Calvin and Hobbes' Still Has the Perfect Response to New Year’s Resolutions
-Fri, 01 Jan 2027 09:00:20 GMT — https://www.polygon.com/calvin-and-hobbes-new-years-resolutions/
+### A Ridiculous Weather-Related Bug Helped Define the Combat in Mewgenics
+Sat, 02 Jan 2027 03:17:23 GMT — https://www.polygon.com/mewgenics-radical-rat-rain-bug-combat/
 
-Calvin is a kid with a lot of opinions. Throughout the 10-year run of Calvin and Hobbes , cartoonist Bill Watterson often used his six-year-old character to deliver thoughtful rants about issues such as the environment, human nature, fate, and even life and death. While it sometimes made Calvin sound older than his years, fans of the strip embraced these comics because they knew Calvin was always a deep thinker , as many kids are, and it gave Calvin a sense of depth and realism. Sure, he loved to jump in a red wagon and ride down a hillside, but his brain might be focused on just how quickly life passes us by.
+Look, Radical Rat is supposed to be a menace. The sunglasses-wearing boss waits at the end of the Alley, the first area in Mewgenics . His whole act revolves around lobbing bombs at your cats. In an early build, though, a passing rain shower left him empty-handed. "What if it's raining? Now what does he do?" co-creator Edmund McMillen, who made The Binding of Isaac and co-created Super Meat Boy , told Polygon during our GOTY Talks series from 2026. "He does nothing."
 
-### 10 Perfect 'Peanuts' Comics to Help You Ring in the New Year
-Fri, 01 Jan 2027 05:00:22 GMT — https://www.polygon.com/best-peanuts-new-years-day-comics/
+### Zelda: Breath of the Wild Officially Saved Nintendo's Franchise
+Sat, 02 Jan 2027 03:15:20 GMT — https://www.polygon.com/legend-of-zelda-breath-of-the-wild-saved-the-series/
 
-Charles Schulz’s comic strip Peanuts ran for 50 years. It began on Oct. 2, 1950, and concluded on Feb. 13, 2000. Over that time, Charlie Brown, Lucy, Snoopy , and the rest of the Peanuts gang saw the arrival of 50 different years, even if they didn’t seem to age a single day in that time. And despite their permanent adolescence, the characters often pointed out the passing of the previous year and the arrival of a new one.
+The Legend of Zelda: Ocarina of Time ’s remake is a huge success. Beyond receiving effusive praise from critics , who say this revamp strengthens what made the original one of the best games ever made , it has already sold more than 5.2 million copies , which Nintendo says gives it the "highest global sales for any Nintendo-published Nintendo Switch 2 game in its first four days." It's also the system's highest-selling title after Mario Kart World, which has moved over 16 million copies.
 
-### Eye of Sauron and The One Ring location in Fortnite Infinite Season 1
-Thu, 31 Dec 2026 22:05:32 GMT — https://www.polygon.com/fortnite-infinite-eye-sauron-one-ring-location-live-event/
+### New Doom Team Game and Wolfenstein 3 Are Officially Coming From Xbox
+Sat, 02 Jan 2027 02:30:20 GMT — https://www.polygon.com/wolfenstein-3-doom-new-xbox-games/
 
-The Eye of Sauron and The One Ring from the hit series The Lord of the Rings have entered the world of Fortnite Infinite Season 1 as part of a New Year's event.
+Xbox celebrated its 25th anniversary in November, and it marked the occasion by spoiling fans left and right. Xbox games like Minecraft , Microsoft Flight Simulator 2024 , Gears E-Day , and more received celebratory freebies. Beyond the free in-game items, players were lucky enough to get a few exciting announcements coming from Bethesda-owned studios, Doom developer Id Software and Wolfenstein developer MachineGames.
 
 ## PC Gamer
 
@@ -205,15 +205,15 @@ Fri, 01 Jan 2027 15:00:00 +0000 — https://www.pcgamer.com/games/new-cozy-games
 
 January cozy game forecast: Tidy tidal wave continues 🌊 I've declared that 2027 is the gold rush era for cozy gaming and one of the clearest symptoms is the onslaught of "tidy up" games. There are tons of them launching in January , as there have been since around August last year. Some of them are good! Many of them aren't. Cozy gaming will outlast the trend easily, but it sure is making browsing for new releases difficult. Witchbrook | January 28 The most wishlisted cozy game of January ( via SteamDB ) is the magical school life sim Witchbrook that's been years (and years and years) in the making. Barring any final delays or date changes, that's scheduled to be the hotness of the month. My cozy game picks for January Hawthorn An online life sim from a lot of former big developers that looks like it might as well be Redwall Online. This is definitely the kind of cozy MMO I'm curious about more than some of the freemium cozy releases from late last year. D&D Long Rest Tavern Wizards of the Coast is taking a crack at cozy and I'm ready to hear them out since it involves building and decorating and management. This has some real zeitgeist potential after things like Baldur's Gate 3 and Legends & Lattes. January cozy games calendar Oh Apollo! (Image credit: Blue Backpack) Cozy game release dates (on PC) in November Game Release Genre Demo? Papa's Paleteria Deluxe January 5 Restaurant sim ✖️ Hearth Fable January 7 City builder ✖️ Nook Beasts January 13 Creature catching desktop 
 
-### Does gaming finally have its own D.B. Cooper? After 4 months and numerous brazen leaks, Cyberleek remains anonymous and at large
-Fri, 01 Jan 2027 14:00:00 +0000 — https://www.pcgamer.com/games/grand-theft-auto/does-gaming-finally-have-its-own-d-b-cooper-after-4-months-and-numerous-brazen-leaks-cyberleek-remains-anonymous-and-at-large/
-
-On August 18, a full three months before the console release of Grand Theft Auto 6, two video clips that looked very much like GTA 6 appeared online , along with what were purportedly screenshots of the game's full map. Their authenticity was uncertain but they sure looked real, and they kicked off what ultimately became possibly the biggest and most brazen videogame leak of all time. And somehow, the person or people behind it—Cyberleek—still hasn't been caught. The hunt for Cyberleek began almost immediately, and at the time I was confident that it wouldn't take long to track down the perpetrator. Take-Two Interactive has massive resources at its fingertips and is not shy about using them, and there was never any doubt that companies like Discord and Microsoft would cooperate with DMCA subpoena requests. Cyberleek, meanwhile, almost seemed to be daring Take-Two to catch them: Not only did the leaks continue, revealing that they likely had a recent build of the game—surely that would limit the number of potential suspects—but they posted a manifesto on their website and even began selling a crypto token. By any measure, it was the opposite of keeping a low profile. The fun seemed to end, as we all knew it would, on August 27: The cash was withdrawn , Cyberleek went to ground, Take-Two turned up the heat , and we all waited for the inevitable. Which did not happen. The Return Instead, Cyberleek came roaring back in October with a 25-minute video that, among other things, gave
-
 ### EverQuest Legends and WoW: Forever won over this MMO hater by recalling the best parts of MUDs
 Fri, 01 Jan 2027 14:00:00 +0000 — https://www.pcgamer.com/games/mmo/everquest-legends-and-wow-forever-won-over-this-mmo-hater-by-recalling-the-best-parts-of-muds/
 
 In the future, historians will regard 2026 as a year of unexpecteds. Probably some political stuff happened—I wouldn't know; I've been out of the loop since I stopped watching Newsround —but mostly they will be talking about how I, Joshua Wolens, actually played some MMOs. After a lifetime of isolation I'm a level-something whatever now, and my guild burgeons. I have never been an MMO person. And yet, the dual resurrection of EverQuest (but old) and World of Warcraft (but old) has conspired to make me finally check out what the kids are calling "massively multiplayer online roleplaying games". Why did these two games manage to ensnare me where so many others have failed? Well, partially the answer is that they were both deliberately archaic, and my love for all things raddled and old is well-documented . But it was mostly the fact that, once you strip back all the layers of streamlining and optimisation that have crusted on MMOs in their decades of life, you uncover styles of play that are more organic, more deliberate, and more… MUDdy. Massively multi-user (Image credit: Daybreak) Lord knows I have wittered about MUDs before on this website, but just in case you're not up to speed: imagine an MMO you play entirely in the command line and you're more or less there. No graphics, rarely any music, and every move you make is governed by the text you input. Want to move? Type GO NORTH (or perhaps NORTH, or maybe even just N, if your MUD of choice is operating at the bleeding edge
+
+### Does gaming finally have its own D.B. Cooper? After 4 months and numerous brazen leaks, Cyberleek remains anonymous and at large
+Fri, 01 Jan 2027 14:00:00 +0000 — https://www.pcgamer.com/games/grand-theft-auto/does-gaming-finally-have-its-own-d-b-cooper-after-4-months-and-numerous-brazen-leaks-cyberleek-remains-anonymous-and-at-large/
+
+On August 18, a full three months before the console release of Grand Theft Auto 6, two video clips that looked very much like GTA 6 appeared online , along with what were purportedly screenshots of the game's full map. Their authenticity was uncertain but they sure looked real, and they kicked off what ultimately became possibly the biggest and most brazen videogame leak of all time. And somehow, the person or people behind it—Cyberleek—still hasn't been caught. The hunt for Cyberleek began almost immediately, and at the time I was confident that it wouldn't take long to track down the perpetrator. Take-Two Interactive has massive resources at its fingertips and is not shy about using them, and there was never any doubt that companies like Discord and Microsoft would cooperate with DMCA subpoena requests. Cyberleek, meanwhile, almost seemed to be daring Take-Two to catch them: Not only did the leaks continue, revealing that they likely had a recent build of the game—surely that would limit the number of potential suspects—but they posted a manifesto on their website and even began selling a crypto token. By any measure, it was the opposite of keeping a low profile. The fun seemed to end, as we all knew it would, on August 27: The cash was withdrawn , Cyberleek went to ground, Take-Two turned up the heat , and we all waited for the inevitable. Which did not happen. The Return Instead, Cyberleek came roaring back in October with a 25-minute video that, among other things, gave
 
 ### Warren Spector's cancelled stealth game goes open source as fate of studio remains unknown
 Thu, 31 Dec 2026 22:00:00 +0000 — https://www.pcgamer.com/games/sim/warren-spectors-cancelled-stealth-game-goes-open-source-as-fate-of-studio-remains-unknown/
@@ -240,11 +240,6 @@ Thu, 31 Dec 2026 12:00:00 +0000 — https://www.pcgamer.com/hardware/pc-gamer-ha
 
 And the winners are... (Image credit: Future) 1. Best gaming laptop: Razer Blade 16 2. Best gaming handheld: Acer Predator Atlas 8 3. Best gaming CPU: Intel Core Ultra 7 270K Plus 4. Best GPU: AMD Radeon RX 9070 GRE 5. Best gaming keyboard: Wooting 60HE V2 6. Best gaming headset: PowerA LucidSound LS500 7. Best gaming monitor: Alienware AW3426DW 8. Best gaming mouse: Razer Viper V4 Pro 9. Best VR headset: Steam Frame 10. Best webcam: YoLoLive YoloCam S3 11. Best PC case: Corsair Air 5400 12. Best PC controller: GameSir Nova Lite 2 We're at the end of the year, which of course means a whole lot of looking backwards. And it's hard not to look back on 2026 with a great deal of disappointment and not a little angst. It's been a difficult period for PC gaming hardware, because of something I'm honestly rather sick of writing about: the memory crisis and the ensuing price hikes and price gouging that has accompanied it. But it's important not to forget there has been some fantastic hardware released this year, too. Maybe we didn't get new, more affordable graphics cards, or SSDs without ludicrous price tags, but there has never been a better time to buy a new gaming monitor, for example. You can also kit out your entire desktop with peripherals sporting premium features for less than the price of GTA VI's Ultimate Edition. If you want to enjoy the budget end of PC gaming, peripherals and high-spec gaming monitors have really well and truly over-delivered in 2026. We also saw PC gam
 
-### 'This is a call to arms,' says Game UI Database creator after AI-generated copycat website crops up
-Thu, 31 Dec 2026 03:06:04 +0000 — https://www.pcgamer.com/software/ai/this-is-a-call-to-arms-says-game-ui-database-creator-after-ai-generated-copycat-website-crops-up/
-
-Edd Coates, creator of Game UI Database 2.0 , alleged on social media this week that someone scraped his site for months and vibecoded a ripoff database, even copying the name. Coates said that thousands of screenshots from his catalog of videogame interface examples, which he offers as a resource for game developers and UI artists, were duplicated and slightly altered. The newly launched site, called "OpenGame Game UI Database," is aimed squarely at folks using generative AI to develop games. This individual has been scraping the Game UI Database for months, used AI to edit the screenshots (poorly) and created their own vibe-coded database with the SAME NAME.I won't lie, this felt like a knife my chest. Six years of work stolen from me without my consent, because theft is all they know. — @eddcoates.bsky.social ( @eddcoates.bsky.social.bsky.social ) 2026-12-31T18:16:14.212Z The creator of the OpenGame database, Rishi Prasad, responded to Coates on X , stating that his site was made by instructing AI agents to use "publicly available images" to generate a library of game UI samples. According to Prasad, 24% of the images scraped were from Game UI Database 2.0, and those have now been removed. The other images came from sources like Steam, YouTube, and fan wikis, he said. Prasad also said that he would not change the "OpenGame Game UI Database" name. "We will not rename the product, because it is—by definition—a Game UI Database," said Prasad. "Characterizing the product befor
-
 ## GameSpot
 
 ### The Biggest New Game Releases Of January 2027
@@ -253,6 +248,11 @@ Fri, 01 Jan 2027 09:00:00 +0000 — https://www.gamespot.com/articles/the-bigges
 It's the start of a new year, and typically, January is a sparse month when it comes to new releases. With the festive dust settling and a number of big games lined up for February and March releases, this is the month for smaller titles to shine before things get hectic. That doesn't mean that there aren't any big games arriving, but if there's one trend that you'll spot below, it's that publishers are banking on nostalgia to attract audiences in January. Between a reimagining of Danganronpa 2 with a completely new killing-game scenario, the revival of a Sega Saturn classic, and the return of a PSP-era RPG, January looks to offer a rich selection of remasters and remakes. Several of the games listed below also combine mechanics from genres that traditionally occupy different corners of the market, and in terms of big-budget releases, we've got the PS5 release of Forza Horizon 6, Ananta could be the weirdest open-world F2P game of the year, and Sega is telling an ambitious story with Stranger Than Heaven. For a closer look at what the rest of the year holds, check out our feature on 2027's upcoming games . BrokenLore: Ascend https://www.youtube.com/watch?v=8H3LOj07o_8&pp=ygUaQnJva2VuTG9yZTogQXNjZW5kIHRyYWlsZXI%3D Release date: January 7 Platforms: PC, PS5, Xbox Series X|S A horror game built around the fear of heights, Ascend turns climbing a tower into a source of vertical tension. Two climbers enter Elysium Tower as part of a stunt, but they quickly find their attempt to go
 
 ## Rock Paper Shotgun
+
+### What are we all playing this weekend?
+Sat, 02 Jan 2027 08:00:00 +0000 — https://www.rockpapershotgun.com/what-are-we-all-playing-this-weekend-415
+
+Well, well, well, who is this fresh-faced fellow beaming out from my calendar. 2027, how the devil are you? I hope you're going to treat us well. Your sibling, 2026, I think it's fair to say, had some good days and some bad. We all do, of course. Well, while I have you 2027, I should tell you what the RPS team are up to on their holidays. Read more
 
 ### The final RPS Christmas Cracker 2026
 Fri, 01 Jan 2027 10:00:00 +0000 — https://www.rockpapershotgun.com/the-final-rps-christmas-cracker-2026
@@ -268,9 +268,4 @@ Thu, 31 Dec 2026 17:00:00 +0000 — https://www.rockpapershotgun.com/jeremys-mos
 Thu, 31 Dec 2026 16:00:00 +0000 — https://www.rockpapershotgun.com/the-rps-selection-box-edwins-bonus-games-of-the-year-2026
 
 Dear reader: please find enclosed a box containing no fewer than three cool videogames, together with an infernal mechanism. The infernal mechanism is a Geiger counter with a morsel of radioactive material that has an equal possibility of experiencing or not experiencing atomic decay, over the hour to come. If an atom does decay, the radiation will trigger a hammer on a spring, shattering a small flask of hydrocyanic acid and - wait, how does Andrew Wilson like to phrase these things. Ah yes, sunsetting the games in the box. As such, we cannot say for sure whether the games in the box are live, without opening it to check. Do not open the box, dear kind reader. Stay out here in the sunny world of hypotheticals. Even if the games prove unsunsetted, they will never be as wonderful as they are right now in your imagination. Read more
-
-### The seventh RPS Christmas Cracker 2026
-Thu, 31 Dec 2026 10:00:00 +0000 — https://www.rockpapershotgun.com/the-seventh-rps-christmas-cracker-2026
-
-In this strange twilight. 'twixt Yuletide and the next star voyage, the RPS treehouse hurriedly conspires. Quills scratch and parchments spill as its panicked denizens roll up their explosive-laced gambits: Christmas Crackers. This year's last, desperate chance to be funny. Time to enjoy your lovely joke! Read more
 
